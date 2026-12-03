@@ -167,52 +167,89 @@ ch:[
  "⟦그리고 거기 앉아 오래된 미지의 세계를 곱씹고 있자니, 데이지네 부두 끝의 초록 불빛을 처음 알아보았을 때 개츠비가 느꼈을 경이가 떠올랐다.|And as I sat there brooding on the old, unknown world, I thought of Gatsby’s wonder when he first picked out the green light at the end of Daisy’s dock.⟧ ⟦그는 먼 길을 와서 이 푸른 잔디밭에 이르렀고, 그의 꿈은 너무 가까워 보여 놓칠 리 없을 것 같았으리라. 그는 그 꿈이 이미 자기 뒤에 있다는 걸 몰랐다. 도시 너머 저 광막한 어둠 어딘가, 공화국의 어두운 들판이 밤 아래 굽이치는 그곳에.|He had come a long way to this blue lawn, and his dream must have seemed so close that he could hardly fail to grasp it. He did not know that it was already behind him, somewhere back in that vast obscurity beyond the city, where the dark fields of the republic rolled on under the night.⟧",
  "⟦개츠비는 초록 불빛을 믿었다. 해마다 우리 앞에서 멀어져 가는 그 황홀한 미래를. 그때는 그것이 우리를 피해 갔지만, 상관없다. 내일 우리는 더 빨리 달리고, 더 멀리 팔을 뻗을 것이다…… 그리고 어느 맑은 아침에——|Gatsby believed in the green light, the orgiastic future that year by year recedes before us. It eluded us then, but that’s no matter—tomorrow we will run faster, stretch out our arms further … And one fine morning—⟧ ⟦그렇게 우리는 물결을 거스르는 배처럼, 쉼 없이 과거로 떠밀리면서도 앞으로 나아간다.|So we beat on, boats against the current, borne back ceaselessly into the past.⟧"],
  q:{"ko": "친구에 대한 우정은 그가 살아 있을 때 보여 주는 법을 배웁시다. 죽은 뒤가 아니라. … 그 뒤로는 모든 걸 내버려 두는 게 내 원칙이오.", "en": "Let us learn to show our friendship for a man when he is alive and not after he is dead,…After that my own rule is to let everything alone.", "who": "마이어 울프심의 말, 제9장"},
- note:"개츠비의 장례식에 온 사람은 아버지와 목사, 하인 몇과 우편배달부, 이름도 모르는 안경 쓴 남자뿐이었다. 수백 명이 드나들던 집이었다. 살아 있을 때 우정을 보이자고 말한 울프심도 오지 않았다. 내 곁에 누가 있는지는 붐비는 날보다 아무도 오지 않는 날에 드러난다. 그날 닉이 한 일은 대단하지 않았다. 남들이 받지 않는 전화를 몇 통 더 걸었을 뿐이다."}
+ note:"개츠비의 장례식에 간 사람은 닉과 개츠비의 아버지, 목사, 하인 너덧과 우편배달부, 그리고 이름도 모르는 안경 쓴 남자뿐이었다. 수백 명이 드나들던 집이었다. 살아 있을 때 우정을 보이자고 말한 울프심도 오지 않았다. 내 곁에 누가 있는지는 붐비는 날보다 아무도 오지 않는 날에 드러난다. 그날 닉이 한 일은 대단하지 않았다. 남들이 받지 않는 전화를 몇 통 더 걸었을 뿐이다."}
 ]};
+/* 등장인물 — ch: 이 앱에서 이름이 처음 나오는 장(1부터). 리더에서는 지금 읽는 장까지 나온 인물만 보여 준다.
+   main: 책 소개 화면에도 보여 줄 중심인물. 설명은 원문(Gutenberg #64317)에서 확인한 사실만, 그 인물이 처음 나오는 대목 기준으로. */
+window.BOOK.cast=[
+ {n:'닉 캐러웨이',o:'Nick Carraway',r:'이야기하는 사람',ch:1,main:1,d:'중서부 출신. 1915년 뉴헤이븐(예일)을 졸업하고, 1922년 봄 채권 일을 배우러 동부로 와서 웨스트에그의 작은 집을 빌린다. 옆집이 개츠비의 저택이다.'},
+ {n:'제이 개츠비',o:'Jay Gatsby',r:'옆집 저택의 주인',ch:1,main:1,d:'웨스트에그의 대저택에서 여름밤마다 화려한 파티를 여는 사람. 손님은 넘쳐나지만 그가 누구인지, 어디서 왔는지 아는 사람은 없다. 닉이 그를 처음 본 밤, 그는 만 건너편의 초록 불빛을 향해 팔을 뻗고 있었다.'},
+ {n:'데이지 뷰캐넌',o:'Daisy Buchanan',r:'닉의 먼 친척',ch:1,main:1,d:'닉의 먼 친척으로, 만 건너편 이스트에그에 산다. 낮고 들뜬, 사람을 끌어당기는 목소리를 지녔다.'},
+ {n:'톰 뷰캐넌',o:'Tom Buchanan',r:'데이지의 남편',ch:1,main:1,d:'닉의 대학 동창. 뉴헤이븐 시절 이름난 미식축구 선수였고, 집안이 엄청난 부자다. 단단한 몸과 오만한 태도로 사람을 누른다.'},
+ {n:'조던 베이커',o:'Jordan Baker',r:'데이지의 친구',ch:1,main:1,d:'데이지의 친구인 골프 선수. 꼿꼿한 자세와 세상을 향한 권태롭고 거만한 얼굴을 지녔고, 닉과 가까워진다.'},
+ {n:'머틀 윌슨',o:'Myrtle Wilson',r:'정비소 주인의 아내',ch:2,d:'재의 계곡에 있는 정비소 주인 조지 윌슨의 아내. 톰 뷰캐넌의 정부다.'},
+ {n:'조지 윌슨',o:'George B. Wilson',r:'정비소 주인',ch:2,d:'재의 계곡에서 작은 정비소를 하는 사람. 창백하고 기운 없는 남자로, 아내 머틀과 정비소 위층에 산다.'},
+ {n:'캐서린',o:'Catherine',r:'머틀의 동생',ch:2,d:'머틀의 동생. 서른쯤 된 가냘프고 세련된 여자로, 뉴욕 아파트의 파티에서 닉에게 개츠비에 관한 소문을 들려준다.'},
+ {n:'마이어 울프심',o:'Meyer Wolfshiem',r:'개츠비의 친구',ch:4,d:'뉴욕의 지하 식당에서 개츠비가 닉에게 소개한 사람. 개츠비는 그를 1919년 월드 시리즈를 조작한 사람이라고 말한다.'},
+ {n:'댄 코디',o:'Dan Cody',r:'요트의 주인',ch:6,d:'몬태나 구리로 큰돈을 번 백만장자. 슈피리어 호에 요트를 대어 두었다가, 열일곱 살의 제임스 개츠를 만난다.'},
+ {n:'클립스프링어',o:'Klipspringer',r:'‘하숙인’',ch:9,d:'개츠비의 집에 너무 자주 머물러 ‘하숙인’이라고 불린 사람. 피아노를 친다.'},
+ {n:'헨리 C. 개츠',o:'Henry C. Gatz',r:'개츠비의 아버지',ch:9,d:'미네소타의 작은 마을에서 전보를 보내고 달려온 개츠비의 아버지.'}
+];
+/* 책을 덮으며 — 마지막 장 뒤에 이어지는 면. 줄거리는 원작 전체 기준(결말 포함).
+   says·lessons·readings는 편집부의 읽기다(작가의 말이 아님). facts는 출처를 적은 사실만. ask는 후기 쓰기 전 생각해 볼 질문. */
+window.BOOK.after={
+ plot:['1922년 봄, 닉 캐러웨이는 뉴욕 근교 웨스트에그의 작은 집으로 이사 온다. 옆집 대저택의 주인 개츠비는 여름밤마다 수백 명이 드나드는 파티를 열지만, 정작 그를 아는 사람은 없다. 만 건너편 이스트에그에는 닉의 먼 친척 데이지가 남편 톰과 산다. 톰에게는 재의 계곡 정비소 주인의 아내 머틀이라는 정부가 있다.',
+  '조던 베이커에게서 닉은 개츠비의 비밀을 듣는다. 1917년 루이빌에서 장교 개츠비와 데이지는 사랑했고, 그가 전쟁에 나간 사이 데이지는 톰과 결혼했다. 개츠비의 저택도, 파티도, 만 건너편이 보이는 자리도 모두 데이지를 다시 만나기 위한 것이었다. 닉의 집에서 다시 만난 두 사람은 오 년의 시간을 거슬러 오르는 듯하다.',
+  '가장 더운 날, 플라자 호텔의 방에서 개츠비는 데이지가 톰을 사랑한 적이 없다고 말해 주기를 바라지만, 데이지는 끝내 그렇게 말하지 못한다. 돌아오는 길에 개츠비의 차를 몰던 데이지가 머틀을 치어 죽게 한다. 개츠비는 그 책임을 대신 지려 하고, 톰에게서 차 주인을 들은 윌슨은 수영장에 있던 개츠비를 쏜 뒤 자신도 목숨을 끊는다. 수백 명이 드나들던 집의 장례식에는 몇 사람만 온다. 닉은 동부를 떠나며 초록 불빛을 생각한다.'],
+ says:[{h:'과거는 되풀이할 수 없다',p:'“과거를 되풀이할 수 없다고요? … 아니, 물론 할 수 있지요!” 개츠비의 이 말은 소설 전체가 품은 질문이다. 그는 오 년 전의 한순간을 되찾으려고 모든 것을 바꾸었지만, 시간은 그가 바라던 데이지가 아니라 지금의 데이지를 돌려준다.'},
+  {h:'꿈의 크기와 그 꿈이 향한 곳',p:'가난한 농부의 아들 제임스 개츠는 스스로 ‘제이 개츠비’라는 인물을 지어냈다. 소설은 그 상상력과 희망의 크기를 아름답게 그리면서도, 그것이 돈과 한 사람의 환상으로 모일 때 얼마나 쉽게 부서지는지 보여 준다.'},
+  {h:'부주의한 사람들',p:'닉은 톰과 데이지를 ‘부주의한 사람들’이라고 부른다. 물건과 사람을 부숴 놓고 돈과 무관심 속으로 물러나 남이 치우게 하는 사람들. 화려한 세계의 가장 큰 비용은 늘 그 바깥의 사람이 치른다.'}],
+ lessons:['붙잡고 있는 ‘그때 그 사람’, ‘그때의 나’가 있다면, 그리운 것이 그 사람인지 그 시절의 내 마음인지 나누어 보자. 둘은 생각보다 자주 다르다.',
+  '목표를 위해 나를 통째로 다시 만드는 일은 멋지지만, 그 목표가 ‘누군가의 인정’ 하나뿐일 때는 위태롭다. 이루고 싶은 것 옆에 ‘그걸 이룬 뒤의 나는 어떤 하루를 보낼까’를 함께 적어 보자.',
+  '사람이 많이 모이는 날보다 아무도 오지 않는 날에 곁에 있어 주는 사람이 진짜다. 닉처럼, 그리고 반대로 내가 누군가에게 그런 사람인지도.'],
+ readings:[{h:'‘아메리칸 드림’에 대한 소설로',p:'누구나 노력하면 무엇이든 될 수 있다는 미국의 꿈을, 그 꿈이 돈과 계급의 벽에 부딪히는 순간으로 그린 소설로 가장 널리 읽힌다. 마지막 장의 초록 불빛은 해마다 우리 앞에서 멀어지는 미래 그 자체로 확장된다.'},
+  {h:'상징으로 읽기',p:'데이지네 부두 끝의 초록 불빛, 재의 계곡을 내려다보는 T. J. 에클버그 박사의 거대한 눈, 오래된 부자의 이스트에그와 새로운 부자의 웨스트에그. 윌슨은 그 눈을 보며 “하나님은 모든 걸 보셔”라고 되뇐다. 이 상징들이 무엇을 뜻하는지는 지금도 읽는 사람마다 다르게 풀린다.'},
+  {h:'믿을 수 있는 화자인가',p:'닉은 첫 장에서 자신이 남을 쉽게 판단하지 않는 사람이라고 말하지만, 이야기 내내 누구보다 많이 판단한다. 그래서 이 소설을 닉이라는 한 사람의 눈으로 걸러진 기억으로, 그의 개츠비에 대한 동경까지 포함해 읽는 해석도 있다.'},
+  {h:'재즈 시대의 초상으로',p:'피츠제럴드는 1922년 단편집 『재즈 시대 이야기』를 펴낸 작가로, 금주법 아래 술과 음악과 돈이 넘치던 1920년대 미국을 그린 대표 작가로 꼽힌다. 파티의 소란과 그 뒤의 허무가 그 시대의 얼굴로 읽힌다.'}],
+ facts:[{t:'1925년, 처음에는 잘 팔리지 않았다',p:'초판 약 2만 부, 이어 3천 부를 더 찍은 것이 피츠제럴드 생전의 전부였다. 제2차 세계대전 때 군인들에게 나눠 준 문고판(약 15만 부)으로 다시 읽히기 시작해 미국 문학의 고전이 되었다.'},
+  {t:'T. S. 엘리엇의 편지',p:'1925년 12월 31일, 시인 T. S. 엘리엇은 피츠제럴드에게 이 소설이 “헨리 제임스 이후 미국 소설이 내디딘 첫걸음”으로 보인다고 썼다.'}],
+ ask:['개츠비는 ‘위대한’ 사람이었을까요? 제목의 ‘위대한’은 진심일까요, 반어일까요?','데이지는 왜 끝내 톰을 사랑한 적이 없다고 말하지 못했을까요?','나에게 ‘초록 불빛’은 무엇인가요? 그것은 가까워지고 있나요, 멀어지고 있나요?']
+};
 /* 그림 속 움직임(장마다) — [종류, 중심x, 중심y, 반경x, 반경y, 세기, 속도, 빛]. 0번은 표지. */
 window.BOOK.scene=[
  {t:'#1b2633',fx:'glint:55,15',bgm:'bay',m:[['ripple',.5,.15,.5,.12,.0015,1.2],['sway',.12,.38,.1,.12,.003,.9],['sway',.92,.5,.08,.12,.003,1],['drift',.72,.17,.08,.05,.003,.6],['sway',.5,.9,.5,.1,.003,1.1]]},
  {t:'#16201f',bgm:'green',m:[['light',.28,.27,.03,.04,0,1.6,1.2],['ripple',.5,.7,.5,.3,.0016,1],['ripple',.28,.45,.06,.15,.002,1.3],['drift',.5,.15,.5,.15,.004,.8]]},
  {t:'#1a1a1a',fx:'dust:cool',bgm:'ash',m:[['drift',.38,.2,.25,.2,.008,1.2],['drift',.62,.38,.1,.1,.006,1.4]]},
- {t:'#2a2418',fx:'flecks',bgm:'party',m:[['sway',.5,.1,.5,.1,.003,.8],['sway',.45,.75,.25,.15,.002,1.6]]},
- {t:'#1d1a1e',fx:'dust:warm',bgm:'city',m:[['breathe',.38,.62,.12,.12,.003,1.3],['breathe',.73,.5,.1,.12,.003,1.1],['sway',.6,.15,.08,.08,.004,1.2],['light',.73,.58,.03,.03,0,2,1]]},
+ {t:'#2a2418',fx:'flecks',bgm:'party',m:[['sway',.5,.1,.5,.1,.003,.8],['sway',.45,.75,.25,.15,.002,1.6],['sway',.62,.52,.2,.14,.0022,2.1],['sway',.3,.55,.14,.12,.002,1.9],['breathe',.5,.62,.08,.1,.0025,1.4],['light',.4,.45,.3,.2,0,.6,.25]]},
+ {t:'#1d1a1e',fx:'dust:warm',bgm:'city',m:[['breathe',.38,.62,.12,.12,.003,1.3],['breathe',.73,.5,.1,.12,.003,1.1],['sway',.6,.15,.08,.08,.004,1.2],['light',.73,.58,.03,.03,0,2,1],['sway',.27,.07,.1,.07,.004,1.4],['breathe',.8,.78,.1,.1,.0025,1.2],['light',.9,.5,.08,.2,0,1.1,.35]]},
  {t:'#1a2418',fx:'dust:warm',bgm:'rain5',m:[['sway',.5,.25,.5,.25,.004,.9],['sway',.35,.6,.2,.15,.003,1.1],['ripple',.75,.8,.25,.18,.002,1.4]]},
  {t:'#1f1d1a',bgm:'yacht',m:[['ripple',.5,.6,.5,.15,.0018,1.1],['sway',.67,.3,.07,.18,.002,.7],['drift',.33,.23,.05,.08,.006,1.2],['drift',.5,.1,.5,.1,.004,.6]]},
  {t:'#1f1c14',fx:'dust:warm',bgm:'heat',m:[['drift',.6,.7,.35,.25,.0025,1.6],['sway',.15,.2,.15,.2,.004,.9],['sway',.9,.4,.1,.15,.004,1],['sway',.2,.45,.08,.08,.003,1.2],['breathe',.43,.47,.05,.07,.003,1.2]]},
  {t:'#18202a',fx:'petals',bgm:'pool',m:[['ripple',.55,.68,.35,.07,.0015,1],['sway',.5,.88,.5,.12,.003,1.1],['drift',.5,.2,.5,.2,.003,.6]]},
  {t:'#1c1f24',fx:'dust:cool',bgm:'current',m:[['sway',.5,.52,.5,.06,.0025,1.2],['sway',.1,.78,.05,.05,.004,1.4],['sway',.29,.78,.04,.05,.004,1.3],['sway',.72,.85,.05,.05,.004,1.2],['drift',.5,.25,.5,.25,.005,.7]]}
 ];
-/* 음악 — 기기에서 그 자리에서 연주하는 창작곡(녹음 파일이 생기면 src만 넣는다). 형식은 book-demian.js의 설명과 같다.
-   개츠비는 1920년대 재즈 시대의 소리로: 원작 3장 파티의 코넷·밴조 악단, 5장 클립스프링어의 피아노, 8장의 블루스에서 편성을 빌렸다.
+/* 음악 — 기기에서 그 자리에서 연주하는 창작곡(녹음 파일이 생기면 src만 넣는다). 형식·필드는 book-demian.js의 설명과 같다.
+   개츠비는 1920년대 재즈 시대의 소리로: 원작 3장 파티의 악단(오보에·트롬본·색소폰·비올·코넷·피콜로·북), 5장 클립스프링어의 피아노에서 편성을 빌렸다.
    st: ballad 재즈 발라드 · stride 스트라이드 피아노 · charleston 찰스턴 · blues 블루스 · tango 탱고 · waltz 왈츠.
-   sw 스윙(8분음표 앞쪽 길이), band 리듬 악기(브러시·베이스), oct 선율 옥타브, rec 78회전 레코드 소리. */
+   sw 스윙(8분음표 앞쪽 길이), band:false 베이스 없이, oct 선율 옥타브, rec 78회전 레코드 소리(fade: 절정에서는 레코드가 걷히고 맑은 소리로),
+   drums brush(브러시)·jazz(재즈 드럼)·tango·soft(팀파니). */
 window.BOOK.tracks={
- bay:{t:'만 건너편의 오후',st:'ballad',key:1,mode:'major',bpm:66,sw:.62,rub:.1,band:false,lead:['piano'],rv:'room',wet:.35,
+ bay:{t:'만 건너편의 오후',st:'ballad',key:1,mode:'major',bpm:66,sw:.62,rub:.1,lead:['piano','strings','sax'],color:'celesta',drums:'brush',peak:2,rv:'room',wet:.35,
   prog:['I:6','#I:dim7','II:m7','V:7','III:m7','VI:7','II:m7','V:9'],progB:['IV:maj7','IV:m6','I:6','VI:7','II:9','V:7','I:6','V:7b9']},
- green:{t:'초록 불빛',st:'ballad',key:3,mode:'major',bpm:60,sw:.64,rub:.08,lead:['tpt','piano'],pad:true,rv:'hall',wet:.4,
+ green:{t:'초록 불빛',st:'ballad',key:3,mode:'major',bpm:60,sw:.64,rub:.08,lead:['tpt','sax','strings'],color:'celesta',bass:'cello',drums:'brush',peak:3,rv:'hall',wet:.4,
   prog:['I:6','IV:9','III:m7','VI:7b9','II:m7','V:7b9','I:6','V:7'],progB:['IV:maj7','IV:m6','I:6','VI:7','II:m7','bII:7','I:6','V:7']},
- ash:{t:'재의 계곡',st:'blues',key:7,mode:'minor',sc:'blues',bpm:60,lead:['clar','piano'],rec:true,rv:'room',wet:.3,amb:'wind',
+ ash:{t:'재의 계곡',st:'blues',key:7,mode:'minor',sc:'blues',bpm:60,lead:['clar','sax','tpt'],pad:'none',drums:'brush',peak:2,rec:true,rv:'room',wet:.3,amb:'wind',
   prog:['I:m7','IV:m7','I:m7','I:m7','IV:m7','IV:m7','I:m7','I:m7','bVI:7','V:7','I:m7','V:7'],
   progB:['I:m7','IV:m7','I:m7','I:7','IV:m7','IV:m7','I:m7','VI:m7b5','II:m7b5','V:7b9','I:m7','V:7b9']},
- party:{t:'노란 칵테일 음악',st:'charleston',key:10,mode:'major',bpm:156,sw:.6,lead:['tpt','clar'],rec:true,rv:'room',wet:.25,
+ party:{t:'노란 칵테일 음악',st:'charleston',key:10,mode:'major',bpm:156,sw:.6,lead:['tpt','clar','sax'],pad:'none',brass:true,drums:'jazz',peak:3,rec:'fade',rv:'room',wet:.25,
   prog:['I:6','I:6','VI:7','VI:7','II:7','V:7','I:6','V:7','I:6','I:7','IV:6','IV:m6','I:6','VI:7','II:7','V:7'],
   progB:['III:7','III:7','VI:7','VI:7','II:7','II:7','V:7','V:7']},
- city:{t:'42번가의 점심',st:'stride',key:8,mode:'major',bpm:116,sw:.64,lead:['piano'],oct:true,rec:true,rv:'room',wet:.25,
+ city:{t:'42번가의 점심',st:'stride',key:8,mode:'major',bpm:116,sw:.64,lead:['piano','clar','tpt'],pad:'none',oct:true,drums:'jazz',peak:2,rec:true,rv:'room',wet:.25,
   prog:['I:maj','#I:dim7','II:m7','V:7','I:maj','VI:7','II:7','V:7'],progB:['IV:maj','#IV:dim7','I:6','VI:7','II:7','V:7','I:6','V:7']},
- rain5:{t:'비 오는 날의 차',st:'ballad',key:5,mode:'major',bpm:64,sw:.62,rub:.1,band:false,lead:['piano','clar'],pad:true,rv:'room',wet:.4,amb:'rain',
+ rain5:{t:'비 오는 날의 차',st:'ballad',key:5,mode:'major',bpm:64,sw:.62,rub:.1,lead:['piano','clar','strings'],color:'harp',drums:'brush',peak:2,rv:'room',wet:.4,amb:'rain',
   prog:['I:maj7','I:6','VII:m7b5','III:7','VI:m7','II:7','II:m7','V:7'],progB:['IV:maj7','bVII:9','III:m7','VI:7b9','II:m7','V:7','I:6','V:7b9']},
- yacht:{t:'호수 위의 요트',st:'waltz',key:7,mode:'major',m:3,bpm:100,band:true,lead:['clar','piano'],rv:'hall',wet:.3,amb:'wind',
+ yacht:{t:'호수 위의 요트',st:'waltz',key:7,mode:'major',m:3,bpm:100,band:true,lead:['clar','violin','strings'],color:'harp',drums:'none',peak:3,rv:'hall',wet:.3,amb:'wind',
   prog:['I:maj','III:m','IV:maj','#IV:dim7','I:maj','VI:7','II:m7','V:7'],progB:['IV:maj','IV:m6','I:maj','VI:m','II:7','II:7','V:7','V:7']},
- heat:{t:'가장 더운 날',st:'tango',key:9,mode:'minor',bpm:108,lead:['violin','piano'],rec:true,rv:'room',wet:.25,
+ heat:{t:'가장 더운 날',st:'tango',key:9,mode:'minor',bpm:108,lead:['violin','sax','strings'],pad:'none',bass:'sub',drums:'tango',peak:3,rec:'fade',rv:'room',wet:.25,
   prog:['I:m','IV:m','V:7','I:m','bVI:maj','II:m7b5','V:7','I:m'],progB:['bIII:maj','bVII:7','bIII:maj','V:7','IV:m','I:m','II:m7b5','V:7b9']},
- pool:{t:'노랗게 물드는 나무',st:'ballad',key:0,mode:'minor',bpm:54,sw:.6,rub:.12,band:false,lead:['tpt','piano'],pad:true,rv:'hall',wet:.45,
+ pool:{t:'노랗게 물드는 나무',st:'ballad',key:0,mode:'minor',bpm:54,sw:.6,rub:.12,band:false,lead:['tpt','cello','strings'],bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.45,
   prog:['I:m6','IV:m7','bVII:7','bIII:maj7','bVI:maj7','II:m7b5','V:7b9','I:m6'],progB:['IV:m7','bVII:7','bIII:maj7','VI:m7b5','II:m7b5','V:7b9','I:m6','V:7b9']},
- current:{t:'물결을 거슬러',st:'ballad',key:1,mode:'major',bpm:64,sw:.62,rub:.1,lead:['piano','tpt'],pad:true,rv:'hall',wet:.4,
+ current:{t:'물결을 거슬러',st:'ballad',key:1,mode:'major',bpm:64,sw:.62,rub:.1,lead:['piano','tpt','strings'],color:'harp',bass:'cello',drums:'brush',peak:3,rv:'hall',wet:.4,
   prog:['I:6','bVII:9','IV:maj7','IV:m6','III:m7','VI:7b9','II:m7','V:7'],progB:['VI:m7','III:m7','IV:maj7','I:6','II:m7','III:7','VI:m7','V:7']}
 };
 window.BOOK.playlists=[
  {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 1920년대 재즈 시대의 양식으로 지은 열 곡.',cover:'img/g1.webp'},
- {id:'jazz',t:'재즈 시대의 밤',d:'정원 파티의 코넷과 밴조, 스트라이드 피아노, 탱고. 78회전 레코드처럼 좁고 따뜻한 소리로.',cover:'img/g4.webp',tracks:['party','city','heat','yacht']},
+ {id:'jazz',t:'재즈 시대의 밤',d:'원작 3장 파티 악단의 코넷과 색소폰, 북처럼. 스트라이드 피아노와 탱고까지, 78회전 레코드의 좁고 따뜻한 소리로.',cover:'img/g4.webp',tracks:['party','city','heat','yacht']},
  {id:'night',t:'초록 불빛 아래',d:'만 건너편을 바라보던 밤처럼. 낮게 우는 코넷과 피아노, 현악의 느린 발라드.',cover:'img/g0.webp',tracks:['green','current','pool','bay']},
  {id:'rain',t:'비 갠 오후',d:'빗소리 속 피아노와 클라리넷, 재의 계곡의 블루스, 호수 위의 왈츠.',cover:'img/g5.webp',tracks:['rain5','ash','yacht']}
 ];

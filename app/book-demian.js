@@ -199,6 +199,40 @@ ch:[
  note:'평생 곁에 있어 줄 스승은 없다. 데미안이 마지막에 남긴 말처럼, 길잡이는 결국 내 안으로 옮겨 와야 한다. 흔들릴 때 바깥의 정답을 찾기 전에, 잠시 눈을 감고 내 안의 목소리에 귀 기울여 보자. 그 얼굴이 이제는 나를 닮아 있을 것이다.'}
 ]};
 
+/* 등장인물 — ch: 이 앱에서 이름이 처음 나오는 장(1부터). 리더에서는 지금 읽는 장까지 나온 인물만 보여 준다(줄거리 미리 알려 주지 않기).
+   main: 책 소개 화면에도 보여 줄 중심인물. 설명은 원문(Gutenberg #41907)에서 확인한 사실만, 그 인물이 처음 나오는 대목 기준으로. */
+window.BOOK.cast=[
+ {n:'에밀 싱클레어',o:'Emil Sinclair',r:'이야기의 ‘나’',ch:1,main:1,d:'라틴어 학교에 다니는 소년. 밝고 단정한 부모의 집에서 자라지만, 그 바깥의 어둡고 낯선 세계에 끌린다. 열 살 무렵부터 청년이 될 때까지 자기 자신에게 이르는 길을 걷는다.'},
+ {n:'막스 데미안',o:'Max Demian',r:'친구이자 인도자',ch:5,main:1,d:'싱클레어의 학교에 새로 온, 몇 살 위의 학생. 부유한 과부의 아들로, 아이들 사이에서 어른처럼 낯설고 완성된 사람처럼 보인다. 카인 이야기를 거꾸로 읽어 준다.'},
+ {n:'프란츠 크로머',o:'Franz Kromer',r:'어린 날의 공포',ch:3,main:1,d:'열세 살쯤 된 재단사의 아들. 공립학교에 다니는 거칠고 힘센 소년으로, 싱클레어가 지어낸 도둑질 이야기를 빌미로 그를 붙잡아 둔다.'},
+ {n:'리나',o:'Lina',r:'집의 하녀',ch:2,d:'싱클레어 집의 하녀. 저녁 기도 때 거실 문가에 앉아 맑은 목소리로 찬송을 따라 부를 때는 밝은 세계의 사람이지만, 부엌과 장작 헛간에서는 다른 세계의 사람이 된다.'},
+ {n:'알폰스 베크',o:'Alfons Beck',r:'하숙의 최고참',ch:8,d:'싱클레어가 지내는 하숙집에서 가장 나이 많은 학생. 어린 학생들을 늘 아저씨처럼 놀리듯 대한다. 그와 함께 술집에 드나들며 싱클레어의 방황이 시작된다.'},
+ {n:'베아트리체',o:'Beatrice',r:'이름 없는 소녀',ch:8,main:1,d:'공원에서 마주친 키 크고 날씬한 소녀. 싱클레어는 그녀와 한마디도 나눈 적이 없지만, 그녀에게 베아트리체라는 이름을 붙이고 그 모습을 그리기 시작한다.'},
+ {n:'피스토리우스',o:'Pistorius',r:'오르간 연주자',ch:10,main:1,d:'이름난 목사의 아들. 신학을 공부하다 국가시험을 앞두고 그만둔 뒤 음악가가 되었다. 변두리의 작은 교회에서 바흐와 옛 오르간 음악을 연주하고, 벽난로 앞에서 싱클레어와 아브락사스를 이야기한다.'},
+ {n:'크나우어',o:'Knauer',r:'동급생',ch:11,d:'작고 여린, 붉은 금발의 동급생. 금욕과 욕망 사이에서 괴로워하다, 어느 저녁 싱클레어의 집 앞에서 그를 기다려 비밀스러운 가르침을 청한다.'},
+ {n:'에바 부인',o:'Frau Eva',r:'데미안의 어머니',ch:12,main:1,d:'데미안의 어머니. 옛 집에서 그녀의 사진을 본 싱클레어는, 그것이 자신이 꿈에서 보고 그려 온 얼굴임을 알아본다.'}
+];
+/* 책을 덮으며 — 마지막 장 뒤에 이어지는 면. 줄거리는 원작 전체 기준(결말 포함).
+   says·lessons·readings는 편집부의 읽기다(작가의 말이 아님). facts는 출처를 적은 사실만. ask는 후기 쓰기 전 생각해 볼 질문. */
+window.BOOK.after={
+ plot:['열 살 남짓한 에밀 싱클레어는 사과를 훔쳤다는 거짓말 하나로 프란츠 크로머에게 붙잡힌다. 밝고 단정한 부모의 집과 그 바깥의 어두운 세계 사이에서 떨던 그를 꺼내 준 것은 새로 온 학생 막스 데미안이다. 데미안은 카인의 표식을 ‘남다른 사람의 표지’로 거꾸로 읽어 주고, 크로머는 그 뒤로 싱클레어 앞에 나타나지 않는다.',
+  '다른 도시의 학교로 떠난 싱클레어는 알폰스 베크와 술집을 드나들며 무너지다가, 공원에서 본 소녀에게 베아트리체라는 이름을 붙이고 다시 일어선다. 꿈에서 본 새를 그려 보내자 데미안에게서 쪽지가 온다. “새는 알에서 나오려고 싸운다. 알은 세계다. … 그 신의 이름은 아브락사스.” 오르간 연주자 피스토리우스는 그에게 아브락사스와 자기 안의 목소리를 가르치지만, 싱클레어는 결국 그에게서도 떠난다.',
+  '대학에 간 싱클레어는 데미안을 다시 만나고, 꿈속의 얼굴과 같은 그의 어머니 에바 부인에게 이른다. 그러나 곧 전쟁이 시작되고, 소위인 데미안도 싱클레어도 전선으로 간다. 부상을 입고 누운 싱클레어 곁에 데미안이 있다. 그는 에바 부인의 입맞춤을 전하고, 이튿날 아침 그 자리에는 낯선 사람이 누워 있다. 싱클레어는 어두운 거울 속에서 데미안을 닮은 자기 얼굴을 본다.'],
+ says:[{h:'남이 정해 준 길이 아니라 자기 안에서 들리는 길을',p:'“나는 내 안에서 저절로 솟아 나오려는 것, 그것대로 살아 보려 했을 뿐이다.” 이 소설은 그렇게 살아 보려 한 한 사람의 기록이다. 착한 아이의 세계도, 반항하는 아이의 세계도 결국 남이 만든 틀이었다. 싱클레어가 끝까지 찾는 것은 어느 편에 설지가 아니라, 누구의 목소리로 살지다.'},
+  {h:'밝음과 어둠은 둘 다 내 것이다',p:'아브락사스는 신과 악마를 함께 품은 신으로 나온다. 싱클레어는 어두운 충동을 없애려 하지 않고, 그것까지 자기 일부로 받아들일 때 비로소 한 사람이 된다. 깨끗한 쪽만 남기려는 마음이 오히려 사람을 쪼갠다는 이야기다.'},
+  {h:'인도자는 언젠가 떠나보내야 한다',p:'크로머에게서 데미안으로, 데미안에게서 피스토리우스로, 다시 에바 부인으로. 싱클레어는 매번 누군가에게 기대어 자라지만, 그 사람을 넘어서는 순간도 매번 찾아온다. 마지막에 데미안이 사라지고 거울 속에 싱클레어 자신이 남는 것이 그 끝이다.'}],
+ lessons:['누가 내게 ‘맞는 길’을 알려 주기를 기다리는 동안, 정작 내 안의 목소리는 점점 작아진다. 오늘 하루 중 남의 기대가 아니라 내 마음이 고른 일이 무엇이었는지 적어 보자.',
+  '불안이나 질투, 분노 같은 감정은 지워야 할 얼룩이 아니라 나를 알려 주는 신호일 수 있다. 싫은 감정이 올라올 때 ‘왜 이런 마음이 들지’를 한 번 더 물어보는 것만으로도 알 껍데기에 금이 간다.',
+  '나를 일으켜 준 사람에게 고마워하는 일과, 그 사람과 다른 길을 가는 일은 함께 할 수 있다. 존경하던 사람과 생각이 달라졌다면, 그것은 배신이 아니라 자란 흔적이다.'],
+ readings:[{h:'성장소설로 읽기',p:'유년의 두 세계에서 시작해 청년이 될 때까지를 따라가는, 독일 문학의 ‘교양소설(성장소설)’ 전통 위에 선 작품으로 읽힌다. 다만 바깥 사건보다 꿈·그림·대화 같은 안쪽의 사건이 줄거리를 끌고 간다는 점이 다르다.'},
+  {h:'융 심리학으로 읽기',p:'헤세는 1916년부터 이듬해까지 칼 융의 제자인 요제프 베른하르트 랑에게 정신분석을 받았고, 『데미안』은 그 시기에 쓰였다. 그래서 데미안·에바 부인을 싱클레어 안의 또 다른 자아나 원형으로, 이야기 전체를 ‘자기 자신이 되어 가는 과정’으로 읽는 해석이 많다.'},
+  {h:'전쟁 세대의 책으로 읽기',p:'소설은 제1차 세계대전이 끝난 이듬해에 나왔고, 결말은 전쟁 한가운데에서 맺어진다. 낡은 세계가 무너지는 것을 본 젊은 세대가 이 책을 자기 이야기로 받아들였다. 토마스 만은 훗날 이 책이 전쟁 직후 한 세대에게 준 충격을 ‘잊을 수 없다’고 썼다.'},
+  {h:'종교와 신화의 언어로 읽기',p:'카인과 아벨, 십자가의 두 도둑, 탕자의 귀향, 야곱의 씨름 같은 성경 이야기가 장마다 다시 읽힌다. 아브락사스는 고대 영지주의 문헌에 나오는 이름으로, 소설에서는 신과 악마를 하나로 품은 신을 가리킨다.'}],
+ facts:[{t:'1919년, ‘에밀 싱클레어’라는 이름으로',p:'헤세는 이 책을 주인공의 이름으로 펴냈다. 신인에게 주는 폰타네 상이 이 책에 돌아가자 헤세는 작가가 자신임을 밝히고 상을 사양했고, 뒤에 나온 판부터 헤세의 이름이 실렸다.'},
+  {t:'정신분석의 시기에 쓰인 소설',p:'1916~1917년 융의 제자 J. B. 랑과의 분석 상담은 꿈과 그림이 중요한 이 소설의 바탕이 되었다고 알려져 있다.'},
+  {t:'토마스 만의 서문',p:'1940년대 미국판 서문에서 토마스 만은 제1차 세계대전 직후 『데미안』이 한 세대 전체에 미친 ‘전율과도 같은 영향’을 떠올렸다.'}],
+ ask:['싱클레어에게 크로머 같은 존재, 데미안 같은 존재가 내 삶에도 있었나요?','“알은 세계다.” 지금 내가 깨고 나와야 할 알은 무엇일까요?','에바 부인과 데미안이 정말 있었던 사람일까요, 싱클레어 안의 누군가일까요?']
+};
 /* ---- 화면 연출(본문과 무관) ----
    scene[i] : i=0 표지, 1~13 장.  t : 책 둘레 배경색.  fx : 그림 위 입자(stars·shoot·dust·rain·petals·fireflies·embers·flecks·glint).
    m : 그림 속 움직임 [종류, 중심x, 중심y, 반경x, 반경y, 세기, 빠르기, 빛] — 좌표는 그림 크기에 대한 비율(0~1).
@@ -222,48 +256,52 @@ window.BOOK.scene=[
 ];
 
 /* ---- 플레이리스트(웹툰 BGM처럼): 기기에서 그 자리에서 연주하는 창작곡. 원곡·녹음 파일 없음 ----
-   st 양식(nocturne 녹턴·lied 가곡풍·waltz 왈츠·quartet 현악 사중주·chorale 코랄·passacaglia 파사칼리아·requiem 엘레지),
+   곡은 장면의 큐(cue)처럼 흐른다: 도입 → 주제 → 다른 악기가 받는 주제 → 절정 → 숨 고르기 → 다시 주제 → 맺음.
+   절정 앞에서는 소리가 차오르고(라이저·심벌 스웰·북 필인) 첫 박에 임팩트가 들어간다. peak가 절정의 세기(2 잔잔·3 크게).
+   st 양식(nocturne 녹턴·lied 가곡풍·waltz 왈츠·quartet 현악 사중주·pulse 낮은 현의 반복 음형·chorale 코랄·passacaglia 파사칼리아·requiem 엘레지),
    key 으뜸음(0=다 … 11=나), mode 장조·단조, bpm 빠르기, m 박자(기본 4), rub 마디 끝 늦추기,
-   prog A 화성 진행 / progB B 화성 진행('도수:화음', b·#은 반음 내림·올림), lead [A 선율 악기, B 선율 악기],
-   pad·harp·trem·choir·ped 반주 편성, rv 잔향(room·hall·church), wet 잔향 양, amb 환경음(rain·fire·wind).
-   녹음 파일이 생기면 src:'audio/xxx.mp3'를 넣으면 그 파일을 튼다.
+   prog A 화성 진행 / progB 절정의 화성 진행('도수:화음', b·#은 반음 내림·올림),
+   lead [주제 악기, 주제를 받는 악기, 절정의 악기], color 반짝이는 분산화음(harp·celesta·mbox),
+   pad 배경 화음(str 현악·choir 합창·organ·synth), bass 저음(sub 낮은 울림·cello), pulse 반복 음형(str·pizz·piano),
+   drums 타악(cine 영화식 북·soft 팀파니·march 행진 북), brass 절정의 호른, choir 합창, trem 떨림활, ped 오르간 페달,
+   rv 잔향(room·hall·church), wet 잔향 양, amb 환경음(rain·fire·wind). 녹음 파일이 생기면 src:'audio/xxx.mp3'.
    데미안은 독일 낭만주의의 소리로: 싱클레어가 사랑한 바흐와 오르간, 피스토리우스가 저녁 교회에서 들려준 북스테후데의 파사칼리아(원작 5장)에서 형식만 빌렸다. */
 window.BOOK.tracks={
- arch:{t:'홍예문 아래서',st:'nocturne',key:2,mode:'minor',bpm:66,rub:.12,lead:['piano','cello'],pad:'str',rv:'hall',wet:.4,
+ arch:{t:'홍예문 아래서',st:'nocturne',key:2,mode:'minor',bpm:66,rub:.1,lead:['piano','cello','strings'],color:'harp',bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.4,
   prog:['I:m','bVI:maj','IV:m','V:7','I:m','bIII:maj','IV:m6','V:7'],progB:['bVI:maj','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7','I:m','V:7']},
- road:{t:'밤길',st:'lied',key:9,mode:'minor',bpm:80,rub:.08,lead:['piano','violin'],rv:'hall',wet:.3,
+ road:{t:'밤길',st:'pulse',key:9,mode:'minor',bpm:84,rub:.05,lead:['piano','violin','strings'],pulse:'pizz',bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.35,
   prog:['I:m','IV:m','V:7','I:m','bVI:maj','II:m7b5','V:7','I:m'],progB:['bIII:maj','bVII:7','bIII:maj','V:7','bVI:maj','IV:m','V:sus4','V:7']},
- lamp:{t:'등불 켜진 거실',st:'waltz',key:5,mode:'major',m:3,bpm:92,lead:['mbox','piano'],rv:'room',wet:.35,
+ lamp:{t:'등불 켜진 거실',st:'waltz',key:5,mode:'major',m:3,bpm:92,lead:['mbox','piano','violin'],color:'celesta',drums:'none',peak:2,rv:'room',wet:.35,
   prog:['I:maj','VI:m','II:m7','V:7','I:maj','IV:maj','V:7','I:maj'],progB:['IV:maj','III:m','VI:m','II:7','IV:maj','I:maj','II:m7','V:7']},
- bridge:{t:'다리 밑 첫 번째 아치',st:'quartet',key:0,mode:'minor',bpm:58,rub:.1,trem:7,lead:['violin','cello'],rv:'hall',wet:.35,amb:'wind',
+ bridge:{t:'다리 밑 첫 번째 아치',st:'pulse',key:0,mode:'minor',bpm:76,trem:8,lead:['cello','violin','strings'],pulse:'str',bass:'sub',drums:'cine',brass:true,peak:3,rv:'hall',wet:.35,amb:'wind',
   prog:['I:m','II:m7b5','V:7b9','I:m','bVI:maj','IV:m','VII:dim7','V:7'],progB:['IV:m','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7b9','I:m','V:7']},
- rain:{t:'가로등과 빗소리',st:'nocturne',key:4,mode:'minor',bpm:60,rub:.12,lead:['piano'],pad:'str',rv:'room',wet:.45,amb:'rain',
+ rain:{t:'가로등과 빗소리',st:'nocturne',key:4,mode:'minor',bpm:60,rub:.12,lead:['piano','cello','violin'],pulse:'pizz',bass:'cello',drums:'soft',peak:2,rv:'room',wet:.45,amb:'rain',
   prog:['I:m','IV:m','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7','I:m'],progB:['bVI:maj','V:7','I:m','IV:m','bII:maj','V:7','I:m','V:7']},
- mark:{t:'이마의 표식',st:'nocturne',key:11,mode:'minor',m:3,bpm:58,rub:.1,lead:['piano','cello'],pad:'choir',harp:true,rv:'hall',wet:.45,
+ mark:{t:'이마의 표식',st:'nocturne',key:11,mode:'minor',m:3,bpm:58,rub:.1,lead:['piano','cello','choir'],pad:'choir',color:'celesta',choir:true,bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.45,
   prog:['I:m','I:m','bVI:maj','bVI:maj','IV:m','bVII:7','bIII:maj','V:7'],progB:['bVI:maj','bII:maj','I:m','V:7','IV:m6','bVI:maj','II:m7b5','V:7b9']},
- home:{t:'돌아온 집',st:'lied',key:3,mode:'major',bpm:72,rub:.08,lead:['piano','cello'],rv:'hall',wet:.3,
+ home:{t:'돌아온 집',st:'lied',key:3,mode:'major',bpm:72,rub:.08,lead:['piano','cello','strings'],color:'harp',bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.35,
   prog:['I:maj','VI:m7','II:m7','V:7','I:maj','IV:maj','IV:m6','V:7'],progB:['VI:m','III:m','IV:maj','I:maj','bVI:maj','IV:m','V:7sus4','V:7']},
- cross:{t:'세 개의 십자가',st:'chorale',key:7,mode:'minor',bpm:54,rub:.15,lead:['organ','choir'],choir:true,ped:true,rv:'church',wet:.55,
+ cross:{t:'세 개의 십자가',st:'chorale',key:7,mode:'minor',bpm:54,rub:.15,lead:['organ','choir','choir'],choir:true,ped:true,drums:'soft',peak:3,rv:'church',wet:.55,
   prog:['I:m','bIII:maj','IV:m','V:maj','I:m','bVI:maj','IV:m','V:maj'],progB:['bIII:maj','bVII:maj','I:m','V:maj','bVI:maj','bIII:maj','IV:m','V:maj']},
- beatrice:{t:'창가의 초상',st:'nocturne',key:8,mode:'major',m:3,bpm:63,rub:.1,lead:['piano','violin'],pad:'str',harp:true,rv:'hall',wet:.4,
+ beatrice:{t:'창가의 초상',st:'nocturne',key:8,mode:'major',m:3,bpm:63,rub:.1,lead:['piano','violin','strings'],color:'harp',bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.4,
   prog:['I:maj','VI:m','II:m','V:7','III:m','VI:7','II:m','V:7'],progB:['IV:maj','IV:m6','I:maj','VI:7','II:m','V:7','I:maj','V:7']},
- egg:{t:'알은 세계다',st:'chorale',key:4,mode:'major',bpm:50,rub:.15,lead:['choir','organ'],choir:true,rv:'church',wet:.5,
-  prog:['I:maj','III:m','IV:maj','I:maj','VI:m','IV:maj','II:m7','V:maj'],progB:['IV:maj','V:maj','III:m','VI:m','II:m','bVII:maj','IV:maj','V:maj']},
- fire:{t:'벽난로와 오르간',st:'passacaglia',key:2,mode:'minor',bpm:63,lead:['organ'],ped:true,rv:'church',wet:.5,amb:'fire',
+ egg:{t:'알은 세계다',st:'pulse',key:4,mode:'minor',bpm:80,lead:['horn','strings','choir'],pad:'choir',choir:true,brass:true,bass:'sub',drums:'cine',peak:3,rv:'church',wet:.4,
+  prog:['I:m','bVI:maj','bIII:maj','bVII:maj','I:m','bVI:maj','IV:m','V:sus4'],progB:['bVI:maj','bVII:maj','I:m','I:m','bVI:maj','bVII:maj','IV:maj','V:maj']},
+ fire:{t:'벽난로와 오르간',st:'passacaglia',key:2,mode:'minor',bpm:63,lead:['organ','organ','organ'],ped:true,choir:true,drums:'none',peak:3,rv:'church',wet:.5,amb:'fire',
   prog:['I:m','bVII:maj','bVI:maj','V:maj','I:m','bVII:maj','bVI:maj','V:7'],progB:['I:m','bVII:7','bVI:maj','V:7','I:m','bVII:maj','bVI:maj','V:7b9']},
- dawn:{t:'새벽의 첫 빛',st:'quartet',key:7,mode:'major',bpm:64,rub:.08,lead:['violin','cello'],rv:'hall',wet:.4,
+ dawn:{t:'새벽의 첫 빛',st:'pulse',key:7,mode:'major',bpm:72,lead:['violin','cello','strings'],pulse:'str',color:'harp',brass:true,bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.4,
   prog:['I:maj','III:m7','IV:maj','I:maj','VI:m7','II:7','V:sus4','V:7'],progB:['VI:m','IV:maj','I:maj','V:maj','bVII:maj','IV:maj','II:m7','V:7']},
- star:{t:'바다 위의 별',st:'nocturne',key:1,mode:'major',bpm:58,rub:.12,lead:['piano','violin'],pad:'choir',harp:true,rv:'hall',wet:.5,
+ star:{t:'바다 위의 별',st:'nocturne',key:1,mode:'major',bpm:58,rub:.12,lead:['piano','violin','choir'],pad:'choir',color:'celesta',choir:true,bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.5,
   prog:['I:maj','IV:maj','VI:m','III:m','IV:maj','I:maj','II:m7','V:7'],progB:['bVI:maj','bVII:7','I:maj','VI:m','IV:maj','IV:m6','II:m7','V:7']},
- mirror:{t:'검은 거울',st:'requiem',key:10,mode:'minor',bpm:52,lead:['cello','violin'],rv:'church',wet:.5,amb:'wind',
+ mirror:{t:'검은 거울',st:'requiem',key:10,mode:'minor',bpm:56,lead:['cello','violin','strings'],brass:true,choir:true,bass:'sub',drums:'march',peak:3,rv:'church',wet:.45,amb:'wind',
   prog:['I:m','bVI:maj','IV:m','V:maj','I:m','bII:maj','V:7','I:m'],progB:['bIII:maj','bVII:maj','bVI:maj','V:maj','IV:m','bVI:maj','II:m7b5','V:7']}
 };
 window.BOOK.playlists=[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 장마다 양식과 조성을 달리해 지은 열네 곡.',cover:'img/c1.webp'},
- {id:'piano',t:'밤의 피아노',d:'낭만주의 녹턴과 가곡풍 피아노. 둘째 주제는 첼로와 바이올린이 받아 불러요.',cover:'img/c0.webp',tracks:['arch','road','rain','home','beatrice','star']},
- {id:'organ',t:'저녁 교회의 오르간',d:'피스토리우스가 저녁 교회에서 들려주던 북스테후데의 파사칼리아처럼, 같은 저음 위에 변주를 쌓은 곡과 코랄.',cover:'img/c9.webp',tracks:['fire','cross','egg','mirror']},
- {id:'rain',t:'빗소리 서재',d:'창밖의 빗소리와 낮은 현악 사중주, 드문드문 떨어지는 피아노.',cover:'img/c4.webp',tracks:['rain','mark','bridge']},
- {id:'dawn',t:'새벽 현악',d:'천천히 밝아 오는 현악 사중주와 오르골 왈츠. 마지막 장을 덮은 뒤에.',cover:'img/c8.webp',tracks:['dawn','beatrice','lamp']}
+ {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 장면마다 양식과 조성을 달리해 지은 열네 곡.',cover:'img/c1.webp'},
+ {id:'piano',t:'밤의 피아노',d:'피아노가 주제를 열고 첼로와 바이올린이 받아 부르다, 절정에서 현악이 차오르는 녹턴과 가곡.',cover:'img/c0.webp',tracks:['arch','road','rain','home','beatrice','star']},
+ {id:'epic',t:'알을 깨고',d:'낮은 현이 걸음을 재촉하고, 북과 호른과 합창이 차오르는 장면들. 다리 밑의 위협, 알을 깨는 새, 전쟁.',cover:'img/c8.webp',tracks:['egg','bridge','mirror','dawn']},
+ {id:'organ',t:'저녁 교회의 오르간',d:'피스토리우스가 저녁 교회에서 들려주던 북스테후데의 파사칼리아처럼 같은 저음 위에 변주를 쌓은 곡, 그리고 코랄과 합창.',cover:'img/c9.webp',tracks:['fire','cross','mark']},
+ {id:'dawn',t:'새벽 현악',d:'빗소리 속 첼로, 천천히 밝아 오는 현악과 하프, 오르골 왈츠. 마지막 장을 덮은 뒤에.',cover:'img/c4.webp',tracks:['dawn','rain','lamp','beatrice']}
 ];
 /* 책 소개·출처 — 앱 화면이 책마다 읽어 쓰는 정보 */
 Object.assign(window.BOOK,{
