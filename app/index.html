@@ -4,19 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<title>오래된 문장 · 데미안</title>
+<meta name="description" content="고전을 30~40쪽으로. 『데미안』 『위대한 개츠비』를 원문 문장과 그림, 음악과 함께 읽는 책.">
+<title>오래된 문장</title>
 <style>
 /*FONTS*/
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.5.woff2) format('woff2-variations');unicode-range:U+d464-d477, U+d47a-d47b, U+d47d-d47f, U+d481-d487, U+d489-d48a, U+d48c, U+d48e-d4e7, U+d4e9-d503, U+d505-d506}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.8.woff2) format('woff2-variations');unicode-range:U+d257-d27f, U+d281-d29b, U+d29d-d29f, U+d2a1-d2ab, U+d2ad-d2b7, U+d2ba-d2bb, U+d2bd-d2bf, U+d2c1-d2c7, U+d2c9-d2ef, U+d2f2-d2f3, U+d2f5-d2f7, U+d2f9-d2fe}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.11.woff2) format('woff2-variations');unicode-range:U+d04b-d04f, U+d051-d057, U+d059-d06b, U+d06d-d06f, U+d071-d073, U+d075-d07b, U+d07e-d0a3, U+d0a6-d0a7, U+d0a9-d0ab, U+d0ad-d0b3, U+d0b6, U+d0b8, U+d0ba-d0bf, U+d0c2-d0c3, U+d0c5-d0c7, U+d0c9-d0cf, U+d0d2, U+d0d6-d0db, U+d0de-d0df, U+d0e1-d0e3, U+d0e5-d0eb, U+d0ee-d0f0, U+d0f2-d104}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.13.woff2) format('woff2-variations');unicode-range:U+cef0-cef3, U+cef6, U+cef9-ceff, U+cf01-cf03, U+cf05-cf07, U+cf09-cf0f, U+cf11-cf12, U+cf14-cf1b, U+cf1d-cf1f, U+cf21-cf2f, U+cf31-cf53, U+cf56-cf57, U+cf59-cf5b, U+cf5d-cf63, U+cf66, U+cf68, U+cf6a-cf6f, U+cf71-cf84, U+cf86-cf8b, U+cf8d-cfa1}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.15.woff2) format('woff2-variations');unicode-range:U+cd92-cd93, U+cd96-cd97, U+cd99-cd9b, U+cd9d-cda3, U+cda6-cda8, U+cdaa-cdaf, U+cdb1-cdc3, U+cdc5-cdcb, U+cdcd-cde7, U+cde9-ce03, U+ce05-ce1f, U+ce22-ce34, U+ce36-ce3b}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.22.woff2) format('woff2-variations');unicode-range:U+c8e9-c8f4, U+c8f6-c8fb, U+c8fe-c8ff, U+c901-c903, U+c905-c90b, U+c90e-c910, U+c912-c917, U+c919-c92b, U+c92d-c94f, U+c951-c953, U+c955-c96b, U+c96d-c973, U+c975-c987, U+c98a-c98b, U+c98d-c98f, U+c991-c995}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.23.woff2) format('woff2-variations');unicode-range:U+c841-c84b, U+c84d-c86f, U+c872-c873, U+c875-c877, U+c879-c87f, U+c882-c884, U+c887-c88a, U+c88d-c8c3, U+c8c5-c8df, U+c8e1-c8e8}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.24.woff2) format('woff2-variations');unicode-range:U+c779-c77b, U+c77e-c782, U+c786, U+c78b, U+c78d, U+c78f, U+c792-c793, U+c795, U+c797, U+c799-c79f, U+c7a2, U+c7a7-c7ab, U+c7ae-c7bb, U+c7bd-c7c0, U+c7c2-c7c7, U+c7c9-c7dc, U+c7de-c7ff, U+c802-c803, U+c805-c807, U+c809, U+c80b-c80f, U+c812, U+c814, U+c817-c81b, U+c81e-c81f, U+c821-c823, U+c825-c82e, U+c830-c837, U+c839-c83b, U+c83d-c840}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.26.woff2) format('woff2-variations');unicode-range:U+c5f5-c5fb, U+c5fe, U+c602-c605, U+c607, U+c609-c60f, U+c611-c61a, U+c61c-c623, U+c626-c627, U+c629-c62b, U+c62d, U+c62f-c632, U+c636, U+c638, U+c63a-c63f, U+c642-c643, U+c645-c647, U+c649-c652, U+c656-c65b, U+c65d-c65f, U+c661-c663, U+c665-c677, U+c679-c67b, U+c67d-c693, U+c696-c697, U+c699-c69b, U+c69d-c6a3, U+c6a6, U+c6a8, U+c6aa-c6af, U+c6b2-c6b3, U+c6b5-c6b7, U+c6b9-c6ba}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.31.woff2) format('woff2-variations');unicode-range:U+c26a-c26b, U+c26d-c26f, U+c271-c273, U+c275-c27b, U+c27e-c287, U+c289-c28f, U+c291-c297, U+c299-c29a, U+c29c-c2a3, U+c2a5-c2a7, U+c2a9-c2ab, U+c2ad-c2b3, U+c2b6, U+c2b8, U+c2ba-c2bb, U+c2bd-c2db, U+c2de-c2df, U+c2e1-c2e2, U+c2e5-c2ea, U+c2ee, U+c2f0, U+c2f2-c2f5, U+c2f7, U+c2fa-c2fb, U+c2fd-c2ff, U+c301-c307, U+c309-c30c, U+c30e-c312, U+c315-c323, U+c325-c328, U+c32a}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.32.woff2) format('woff2-variations');unicode-range:U+c1bc-c1c3, U+c1c5-c1df, U+c1e1-c1fb, U+c1fd-c203, U+c205-c20c, U+c20e, U+c210-c217, U+c21a-c21b, U+c21d-c21e, U+c221-c227, U+c229-c22a, U+c22c, U+c22e, U+c230, U+c233-c24f, U+c251-c257, U+c259-c269}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.33.woff2) format('woff2-variations');unicode-range:U+c101-c11b, U+c11f, U+c121-c123, U+c125-c12b, U+c12e, U+c132-c137, U+c13a-c13b, U+c13d-c13f, U+c141-c147, U+c14a, U+c14c-c153, U+c155-c157, U+c159-c15b, U+c15d-c166, U+c169-c16f, U+c171-c177, U+c179-c18b, U+c18e-c18f, U+c191-c193, U+c195-c19b, U+c19d-c19e, U+c1a0, U+c1a2-c1a4, U+c1a6-c1bb}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.37.woff2) format('woff2-variations');unicode-range:U+be56, U+be58, U+be5c-be5f, U+be62-be63, U+be65-be67, U+be69-be74, U+be76-be7b, U+be7e-be7f, U+be81-be8e, U+be90, U+be92-bea7, U+bea9-becf, U+bed2-bed3, U+bed5-bed6, U+bed9-bee3, U+bee6-bf06}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.43.woff2) format('woff2-variations');unicode-range:U+ba30-ba37, U+ba3a-ba3b, U+ba3d-ba3f, U+ba41-ba47, U+ba49-ba4a, U+ba4c, U+ba4e-ba53, U+ba56-ba57, U+ba59-ba5b, U+ba5d-ba63, U+ba65-ba66, U+ba68-ba6f, U+ba71-ba73, U+ba75-ba77, U+ba79-ba84, U+ba86, U+ba88-baa7, U+baaa, U+baad-baaf, U+bab1-bab7, U+baba, U+babc, U+babe-bae5}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.48.woff2) format('woff2-variations');unicode-range:U+b6a7-b6aa, U+b6ac-b6b0, U+b6b2-b6ef, U+b6f1-b727, U+b72a-b72b, U+b72d-b72e, U+b731-b737, U+b739-b73a, U+b73c-b743, U+b745-b74c}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.50.woff2) format('woff2-variations');unicode-range:U+b55f, U+b562-b583, U+b585-b59f, U+b5a2-b5a3, U+b5a5-b5a7, U+b5a9-b5b2, U+b5b5-b5ba, U+b5bd-b604}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.54.woff2) format('woff2-variations');unicode-range:U+b27c-b283, U+b285-b28f, U+b292-b293, U+b295-b297, U+b29a-b29f, U+b2a1-b2a4, U+b2a7-b2a9, U+b2ab, U+b2ad-b2c7, U+b2ca-b2cb, U+b2cd-b2cf, U+b2d1-b2d7, U+b2da, U+b2dc, U+b2de-b2e3, U+b2e7, U+b2e9-b2ea, U+b2ef-b2f3, U+b2f6, U+b2f8, U+b2fa-b2fb, U+b2fd-b2fe, U+b302-b303, U+b305-b307, U+b309-b30f, U+b312, U+b316-b31b, U+b31d-b341}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.56.woff2) format('woff2-variations');unicode-range:U+b120-b122, U+b126-b127, U+b129-b12b, U+b12d-b133, U+b136, U+b138, U+b13a-b13f, U+b142-b143, U+b145-b14f, U+b151-b153, U+b156-b157, U+b159-b177, U+b17a-b17b, U+b17d-b17f, U+b181-b187, U+b189-b18c, U+b18e-b191, U+b195-b1a7, U+b1a9-b1cb, U+b1cd-b1d5}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.57.woff2) format('woff2-variations');unicode-range:U+b05f-b07b, U+b07e-b07f, U+b081-b083, U+b085-b08b, U+b08d-b097, U+b09b, U+b09d-b09f, U+b0a2-b0a7, U+b0aa, U+b0b0, U+b0b2, U+b0b6-b0b7, U+b0b9-b0bb, U+b0bd-b0c3, U+b0c6-b0c7, U+b0ca-b0cf, U+b0d1-b0df, U+b0e1-b0e4, U+b0e6-b107, U+b10a-b10b, U+b10d-b10f, U+b111-b112, U+b114-b117, U+b119-b11a, U+b11c-b11f}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.59.woff2) format('woff2-variations');unicode-range:U+af03-af07, U+af09-af2b, U+af2e-af33, U+af35-af3b, U+af3e-af40, U+af44-af47, U+af4a-af5c, U+af5e-af63, U+af65-af7f, U+af81-afab}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.60.woff2) format('woff2-variations');unicode-range:U+ae56-ae5b, U+ae5e-ae60, U+ae62-ae64, U+ae66-ae67, U+ae69-ae6b, U+ae6d-ae83, U+ae85-aebb, U+aebf, U+aec1-aec3, U+aec5-aecb, U+aece, U+aed0, U+aed2-aed7, U+aed9-aef3, U+aef5-af02}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.62.woff2) format('woff2-variations');unicode-range:U+ace2-ace3, U+ace5-ace6, U+ace9-acef, U+acf2, U+acf4, U+acf7-acfb, U+acfe-acff, U+ad01-ad03, U+ad05-ad0b, U+ad0d-ad10, U+ad12-ad1b, U+ad1d-ad33, U+ad35-ad48, U+ad4a-ad4f, U+ad51-ad6b, U+ad6e-ad6f, U+ad71-ad72, U+ad77-ad7c, U+ad7e, U+ad80, U+ad82-ad87, U+ad89-ad8b, U+ad8d-ad8f, U+ad91-ad9b}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.71.woff2) format('woff2-variations');unicode-range:U+81-82, U+84, U+a2-a5, U+a7-a8, U+aa, U+ac, U+b1-b3, U+b6, U+b8-ba, U+bc-be, U+c0, U+c2, U+c6-cb, U+ce-d0, U+d4, U+d8-d9, U+db-dc, U+de-df, U+e6, U+eb, U+ee-f0, U+f4, U+f7-f9, U+fb, U+fe-ff, U+111, U+126-127, U+132-133, U+138, U+13f-142, U+149-14b, U+152-153, U+166-167, U+2bc, U+2c7, U+2d0, U+2d8-2d9, U+2db-2dd, U+391-394, U+396-3a1, U+3a3-3a9, U+3b2-3b6, U+3b8, U+3bc, U+3be-3c1, U+3c3-3c9, U+2010, U+2015-2016, U+2018-2019, U+201b, U+201f-2021, U+2025, U+2030, U+2033-2036, U+203c, U+203e, U+2042, U+2074, U+207a-207f, U+2081-2084, U+2109, U+2113, U+2116, U+2121, U+2126, U+212b, U+2153-2154}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.72.woff2) format('woff2-variations');unicode-range:U+e8, U+2da, U+2160, U+2194, U+3054, U+3058, U+306d, U+3086, U+308d, U+30ac, U+30bb, U+30c4, U+30cd-30ce, U+30e2, U+3132, U+3146, U+3149, U+339d, U+4e3b, U+4f0a, U+4fdd, U+4fe1, U+5409, U+540c, U+5834, U+592a-592b, U+5b9a, U+5dde, U+5e0c, U+5e73, U+5f0f, U+60f3, U+653f, U+661f, U+662f, U+667a, U+683c, U+6b4c, U+6c11, U+767c, U+76ee, U+76f4, U+77f3, U+79d1, U+7a7a, U+7b2c, U+7d22, U+8207, U+8a00, U+8a71, U+9280, U+9580, U+958b, U+96c6, U+9762, U+98df, U+9ed1, U+ac2d, U+adc8, U+add3, U+af48, U+b014, U+b134-b135, U+b158, U+b2aa, U+b35f, U+b6a4, U+b9cf, U+bb63, U+bd23, U+be91, U+c29b, U+c3f4, U+c42c, U+c55c, U+c573, U+c58f, U+c78c, U+c7dd, U+c8f5, U+cad1, U+cc48, U+cf10, U+cf20, U+d03c, U+d07d, U+d2a0, U+d30e, U+d38d, U+d3a8, U+d3c8, U+d5e5, U+d5f9, U+d6e4, U+f90a, U+ff02, U+ff1c}
@@ -148,6 +160,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .take b{display:block;font-size:16px;font-weight:700}
 .take span{display:block;margin-top:6px;font:15px/1.7 var(--serif);color:var(--ink2)}
 .shelf .bk{width:clamp(118px,14vw,150px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:24px 16px}
+.bk .bar{margin-top:8px}
 .bk .meta{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;margin-top:10px}
 .bk .meta b{display:block;font-size:14px;font-weight:600;line-height:1.4}
 .bk .meta small{display:block;font-size:12.5px;color:var(--mute)}
@@ -369,19 +383,20 @@ input[type=range]{width:100%;height:40px;accent-color:#3a6df0}
  <a class="logo" href="#home" aria-label="오래된 문장 홈">오래된 문장</a>
  <nav class="tabs" aria-label="주요 메뉴">
   <a href="#home" data-v="home"><svg class="i" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg>홈</a>
-  <a href="#demian" data-v="demian"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/><path d="M6 18.5a2 2 0 0 1 2-2h10"/></svg>데미안</a>
+  <a href="#shelf" data-v="shelf"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/><path d="M6 18.5a2 2 0 0 1 2-2h10"/></svg>서재</a>
   <a href="#notes" data-v="notes"><svg class="i" viewBox="0 0 24 24"><path d="M7 3.5h10v17l-5-3.6-5 3.6z"/></svg>밑줄</a>
  </nav>
 </div></header>
 
 <main class="view" id="v-home"></main>
-<main class="view" id="v-demian" hidden></main>
+<main class="view" id="v-shelf" hidden></main>
+<main class="view" id="v-book" hidden></main>
 <main class="view" id="v-notes" hidden></main>
 
-<section class="reader" id="v-read" hidden aria-label="데미안 읽기">
+<section class="reader" id="v-read" hidden aria-label="책 읽기">
  <div class="amb" aria-hidden="true"><img alt="" id="bdA"><img alt="" id="bdB"></div>
  <header class="rtop">
-  <a class="ib" href="#demian" aria-label="책 정보로 돌아가기"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+  <a class="ib" id="rback" href="#home" aria-label="책 정보로 돌아가기"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
   <div class="ttl" id="rttl"></div>
   <button class="ib" id="bToc" type="button" aria-label="목차" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h10"/></svg></button>
   <button class="ib" id="bPl" type="button" aria-label="플레이리스트" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24"><path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></button>
@@ -423,9 +438,10 @@ input[type=range]{width:100%;height:40px;accent-color:#3a6df0}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="book-demian.js"></script>
+<script src="book-gatsby.js"></script>
 <script>
 {
-const B=window.BOOK,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const BOOKS=window.BOOKS,IDS=Object.keys(BOOKS),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
 const ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV'];
 const store={get(k,d){try{const v=localStorage.getItem('ob-'+k);return v===null?d:JSON.parse(v)}catch(_){return d}},set(k,v){try{localStorage.setItem('ob-'+k,JSON.stringify(v))}catch(_){}}};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -440,23 +456,29 @@ const IC={
  arrow:'<svg class="i" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>'};
 const EQ='<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>';
 /* ---- 분량(종이책 환산): 본문 + 해설 + 인용 카드, 1쪽 650자, 분당 500자 ---- */
-const PAGES=[{...B.cover,t:B.title,cover:1},...B.ch];
 const chars=c=>(c.p||[]).reduce((n,p)=>n+plain(p).length,0)+(c.note||'').length+(c.q&&!c.cover?c.q.ko.length:0);
-const TOTAL=PAGES.reduce((n,c)=>n+chars(c),0)+B.take.reduce((n,t)=>n+t.join('').length,0);
-const nPages=Math.round(TOTAL/650),nMin=Math.round(TOTAL/500);
-const SC=B.scene;
+const pagesOf=b=>[{...b.cover,t:b.title,cover:1},...b.ch];
+const stats=b=>{const t=pagesOf(b).reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,x)=>n+x.join('').length,0);return{pages:Math.round(t/650),min:Math.round(t/500)}};
+/* 책마다 따로 저장(데미안은 1판과 같은 이름을 그대로 써서 읽던 위치가 이어진다) */
+const kk=(k,b=B)=>b.id==='demian'?k:k+':'+b.id;
+const readHref=(n,b=B)=>`#read-${b.id}-${n}`;
+const orig=q=>q.de||q.en||'';
+let B,PAGES,SC,TR,PL;
+function setBook(id){if(B&&B.id===id)return;B=BOOKS[id]||BOOKS[IDS[0]];PAGES=pagesOf(B);SC=B.scene;TR=B.tracks;PL=B.playlists;counts=[];loadedCh=-1;
+ cur=Math.min(store.get(kk('pos'),0),PAGES.length-1);visited=new Set(store.get(kk('visited'),[]));if(!PL.some(p=>p.id===S.pl))S.pl='scene';
+ $('#rback').href='#book-'+B.id;store.set('last',B.id)}
 /* 목록용 작은 그림. 그림이 없는 장은 장 번호와 제목만 */
 const thumb=(c,i)=>c.img?`<img src="${c.img}" width="1280" height="960" alt="" loading="lazy" decoding="async">`:`<span class="typo"><i>${ROM[i]}</i><b>${esc(c.t)}</b></span>`;
-const COVER=()=>`<span class="cover"><img src="${B.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${B.title}</b><small>${B.author}</small></span></span>`;
+const COVER=(b=B)=>`<span class="cover"><img src="${b.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${b.title}</b><small>${b.author}</small></span></span>`;
 /* ---- 본문 조판 ---- */
-const mark=s=>esc(s).replace(/⟦([^|⟧]+)\|([^⟧]+)⟧/g,'<span class="o" tabindex="0" role="button" data-de="$2">$1</span><span class="de" lang="de">$2</span>');
+const mark=s=>esc(s).replace(/⟦([^|⟧]+)\|([^⟧]+)⟧/g,`<span class="o" tabindex="0" role="button" data-de="$2">$1</span><span class="de" lang="${B.lang}">$2</span>`);
 let saved=store.get('saved',[]);
-const key=(i,k)=>i+':'+k,isSaved=id=>saved.some(x=>x.id===id);
+const key=(i,k)=>(B.id==='demian'?'':B.id+'/')+i+':'+k,isSaved=id=>saved.some(x=>x.id===id);
 const saveBtn=(id,label)=>`<button class="ib sv" type="button" data-save="${id}" aria-pressed="${isSaved(id)}" aria-label="${label} 밑줄에 저장">${IC.heart}</button>`;
-const quote=(q,i,btn=true)=>`<blockquote class="q"><p class="qk">“${esc(q.ko)}”</p>${q.de?`<p class="qd" lang="de">${esc(q.de)}</p>`:''}<footer>${esc(q.who)}${btn?saveBtn(key(i,'q'),'이 문장'):''}</footer></blockquote>`;
+const quote=(q,i,btn=true)=>`<blockquote class="q"><p class="qk">“${esc(q.ko)}”</p>${orig(q)?`<p class="qd" lang="${B.lang}">${esc(orig(q))}</p>`:''}<footer>${esc(q.who)}${btn?saveBtn(key(i,'q'),'이 문장'):''}</footer></blockquote>`;
 function bodyHTML(c,i){
  if(c.cover)return `<div class="tp"><h2>${B.title}</h2><p class="s1">${B.sub}</p><p class="s2">${B.author} 지음<br>${B.langName} 원문(${B.year})에서 옮기고 줄임</p><p class="s3">오래된 문장</p></div>
-  <div class="how">${quote(c.q,0,false)}<p><u>점선 밑줄</u>이 있는 문장은 헤세의 ${B.langName} 원문을 직접 옮긴 것입니다. 누르면 원문이 보이고, 위쪽 Aa에서 모두 함께 볼 수도 있어요. 밑줄이 없는 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 장 끝의 「지금, 나에게」는 편집자의 글입니다.</p><p>쪽을 넘기려면 책의 오른쪽을 누르거나 → 키를 누르세요. 폰에서는 옆으로 밀어도 됩니다.</p></div>`;
+  <div class="how">${quote(c.q,0,false)}<p><u>점선 밑줄</u>이 있는 문장은 ${B.authorShort}의 ${B.langName} 원문을 직접 옮긴 것입니다. 누르면 원문이 보이고, 위쪽 Aa에서 모두 함께 볼 수도 있어요. 밑줄이 없는 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 장 끝의 「지금, 나에게」는 편집자의 글입니다.</p><p>쪽을 넘기려면 책의 오른쪽을 누르거나 → 키를 누르세요. 폰에서는 옆으로 밀어도 됩니다.</p></div>`;
  const at=c.qAt??c.p.length,sp=c.spots||[];
  return `<div class="op"><i>${ROM[i]}</i><h2>${esc(c.t)}</h2><small>${esc(c.sub)}</small></div>`+
   c.p.map((t,k)=>(k===at?quote(c.q,i):'')+`<p>${mark(t)}</p>`+
@@ -471,7 +493,7 @@ function plateHTML(c,i){
 }
 /* ---- 리더 상태 ---- */
 const reader=$('#v-read'),bk=$('#bk'),flow=$('#flow'),vp=$('#vp'),meas=$('#meas'),plateEl=$('#plate');
-let cur=Math.min(store.get('pos',0),PAGES.length-1),pg=0,counts=[],single=false,D={},loadedCh=-1,visited=new Set(store.get('visited',[]));
+let cur=0,pg=0,counts=[],single=false,D={},loadedCh=-1,visited=new Set();
 const S=Object.assign({fs:2,lh:1,ff:'serif',th:'paper',de:false,mo:true,vol:55,pl:'scene',amb:true},store.get('set',{}));
 if(!['paper','white','night'].includes(S.th))S.th='paper';
 const FS=[14,15,16,17.5,19],LH=[1.7,1.85,2],THS=[['paper','미색'],['white','흰 종이'],['night','밤']];
@@ -505,8 +527,8 @@ function loadChapter(){
  const pic=$('#pic');
  if(pic){Live.attach(pic,pic.querySelector('img'),s.m);FX.set(s.fx,pic)}else{Live.detach();FX.set('',null)}
  loadedCh=cur;
- visited.add(cur);store.set('visited',[...visited]);
- if(location.hash!=='#read-'+cur)try{history.replaceState(null,'','#read-'+cur)}catch(_){}
+ visited.add(cur);store.set(kk('visited'),[...visited]);
+ if(location.hash!==readHref(cur))try{history.replaceState(null,'',readHref(cur))}catch(_){}
  const n=PAGES[cur+1];if(n&&n.img){const im=new Image();im.decoding='async';im.src=n.img}
  Player.follow();
 }
@@ -526,7 +548,7 @@ function render(dir){
  $('#prog').style.width=(no/T*100)+'%';
  $('#prev').disabled=cur===0&&pg<=0;$('#next').disabled=cur===PAGES.length-1&&pg>=counts[cur]-1;
  document.title=`${cur?ROM[cur]+'. '+c.t:B.title} · 오래된 문장`;
- store.set('pos',cur);store.set('pf',pg<0?-1:pg/counts[cur]);
+ store.set(kk('pos'),cur);store.set(kk('pf'),pg<0?-1:pg/counts[cur]);
  if(dir&&!onPlate&&!reduceMQ.matches){const r=$('#rp');vp.classList.remove('nx','pv');r.classList.remove('turn');void vp.offsetWidth;vp.classList.add(dir>0?'nx':'pv');r.classList.add('turn')}
  hidePop();
 }
@@ -661,7 +683,9 @@ const Music=(()=>{
   dusk:{r:53,s:[0,2,4,7,9],c:[[0,4,7],[-3,0,4],[5,9,12],[-1,2,7]]},
   umber:{r:57,s:[0,3,5,7,10],c:[[0,3,7],[-4,0,3],[-7,-4,0],[-2,2,5]]},
   deep:{r:52,s:[0,2,3,7,10],c:[[0,3,7],[-2,2,5],[-4,0,3],[-5,-1,2]]},
-  dawn:{r:55,s:[0,2,4,7,9],c:[[0,4,7,11],[5,9,12,16],[-3,0,4,7],[2,5,9,14]]}};
+  dawn:{r:55,s:[0,2,4,7,9],c:[[0,4,7,11],[5,9,12,16],[-3,0,4,7],[2,5,9,14]]},
+  jazz:{r:53,s:[0,2,3,4,7,9,10],c:[[0,4,7,11,14],[-3,0,3,7,10],[2,5,9,12,16],[-5,-1,2,5,9]]},
+  blue:{r:50,s:[0,3,5,6,7,10],c:[[0,3,7,10],[5,8,12,15],[-2,2,5,9],[-5,-1,2,5]]}};
  let ac,master,bus,noise,lfo,timer=0,tr=null,sc=SCL.night,ci=0,tBed=0,tLead=0,level=.5,amb=null,file=null,on=false,offT=0;
  const R=Math.random,hz=n=>440*2**((n-69)/12);
  function init(){
@@ -721,12 +745,11 @@ const Music=(()=>{
  };
 })();
 /* ---- 플레이리스트(웹툰 BGM처럼 고르기) ---- */
-const PL=B.playlists,TR=B.tracks;
 const Player=(()=>{
  let ti=0,adv=0,manual=null,lastCh=-1;
  const pl=()=>PL.find(p=>p.id===S.pl)||PL[0];
  const list=p=>p.tracks?p.tracks:SC.map(s=>s.bgm);
- function trackId(){const p=pl();if(!p.tracks)return manual||SC[reader.hidden?Math.min(store.get('pos',0),SC.length-1):cur].bgm;return p.tracks[ti%p.tracks.length]}
+ function trackId(){const p=pl();if(!p.tracks)return manual||SC[Math.min(cur,SC.length-1)].bgm;return p.tracks[ti%p.tracks.length]}
  async function start(){
   try{await Music.play(TR[trackId()]);clearInterval(adv);if(pl().tracks)adv=setInterval(()=>{ti++;Music.play(TR[trackId()]);ui()},150000)}
   catch(_){toast('이 브라우저에서는 음악을 재생할 수 없어요')}
@@ -767,8 +790,8 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-mtoggle],[data-mnext],[data-open-pl],[data-pl],[data-tr],[data-pl-play],#oAmb');if(!b)return;
  if(b.matches('[data-mtoggle]'))Player.toggle();
  else if(b.matches('[data-mnext]'))Player.nextTrack();
- else if(b.matches('[data-open-pl]')){renderPl();sheet($('#sPl'),true)}
- else if(b.matches('[data-pl-play]')){const id=b.dataset.plPlay;if(Music.on&&S.pl===id)Player.stop();else Player.choose(id)}
+ else if(b.matches('[data-open-pl]')){if(b.dataset.book&&reader.hidden)setBook(b.dataset.book);renderPl();sheet($('#sPl'),true)}
+ else if(b.matches('[data-pl-play]')){if(b.dataset.book&&reader.hidden&&b.dataset.book!==B.id){Player.stop();setBook(b.dataset.book)}const id=b.dataset.plPlay;if(Music.on&&S.pl===id)Player.stop();else Player.choose(id)}
  else if(b.matches('[data-pl]'))Player.choose(b.dataset.pl);
  else if(b.matches('[data-tr]'))Player.choose(S.pl,b.dataset.tr);
  else if(b.id==='oAmb'){S.amb=!S.amb;store.set('set',S);Music.amb();renderPl()}
@@ -814,7 +837,7 @@ document.addEventListener('visibilitychange',()=>{motion();if(document.hidden){w
 reduceMQ.addEventListener?.('change',()=>{if(!reader.hidden)motion()});
 /* ---- 밑줄 저장 ---- */
 let tt;function toast(s){const t=$('#toast');t.textContent=s;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200)}
-function itemOf(id){const [i,k]=id.split(':'),c=PAGES[+i];return k==='q'?{id,ko:c.q.ko,de:c.q.de,who:c.q.who,i:+i}:{id,ko:c.note,de:'',who:`「지금, 나에게」 · ${ROM[+i]}. ${c.t}`,i:+i}}
+function itemOf(id){const [i,k]=id.replace(/^.*\//,'').split(':'),c=PAGES[+i],bk={b:B.id,bt:B.title,au:B.author,lang:B.lang};return k==='q'?{id,ko:c.q.ko,de:orig(c.q),who:c.q.who,i:+i,...bk}:{id,ko:c.note,de:'',who:`「지금, 나에게」 · ${ROM[+i]}. ${c.t}`,i:+i,...bk}}
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-save]');if(!b)return;const id=b.dataset.save;
  if(isSaved(id)){saved=saved.filter(x=>x.id!==id);toast('밑줄에서 뺐어요')}else{saved.unshift({...itemOf(id),at:Date.now()});toast('밑줄에 저장했어요')}
@@ -828,77 +851,88 @@ const SOON=[
  {t:'향연',a:'플라톤',y:'기원전 4세기',c:'#b7a48c',mk:'<svg viewBox="0 0 60 40" fill="none" stroke="#fff" stroke-width="1.3"><path d="M18 6h24l-3 12a9 9 0 0 1-18 0zM30 27v8M22 37h16"/></svg>'},
  {t:'노인과 바다',a:'어니스트 헤밍웨이',y:'1952',c:'#2d5269',mk:'<svg viewBox="0 0 60 40" fill="none" stroke="#fff" stroke-width="1.3"><path d="M30 2v24M30 4l14 20H30M10 28h40l-6 6H16zM2 38c6-3 10 3 16 0s10 3 16 0 10 3 16 0"/></svg>'}];
 let wish=new Set(store.get('wish',[]));
-const HI=B.ch.findIndex(c=>/알에서/.test(c.t))+1,HQ=PAGES[HI];
+const progOf=b=>{const n=b.ch.length,pos=Math.min(store.get(kk('pos',b),0),n),seen=store.get(kk('visited',b),[]);return{pos,started:pos>0||seen.length>1,pct:Math.round(pos/n*100),done:seen.length}};
+const plRows=b=>`<div class="pls">${b.playlists.map(p=>`<div class="pl"><span class="pc"><img src="${p.cover}" alt="" loading="lazy" decoding="async"></span><span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><button class="pp" type="button" data-pl-play="${p.id}" data-book="${b.id}" aria-label="재생">${IC.play}</button></div>`).join('')}</div>`;
+const takeList=b=>`<ol class="take">${b.take.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol>`;
+const sceneRail=b=>`<div class="rail">${b.ch.map((c,k)=>`<a class="scard" href="${readHref(k+1,b)}"><span class="pic">${thumb(c,k+1)}${c.img?`<span class="n">${ROM[k+1]}</span>`:''}</span><b>${esc(c.t)}</b><p>${esc(c.q.ko)}</p></a>`).join('')}</div>`;
 function renderHome(){
- const pos=Math.min(store.get('pos',0),PAGES.length-1),started=visited.size>1||pos>0,pct=Math.round(pos/(PAGES.length-1)*100);
+ const F=BOOKS[IDS[IDS.length-1]],fq=F.ch[F.feature-1],fp=progOf(F);
+ const lastB=BOOKS[store.get('last','')],lp=lastB&&progOf(lastB);
  $('#v-home').innerHTML=`
- <section class="banner" aria-label="이번 주의 고전"><img class="kb" src="img/c1.webp" width="1280" height="960" alt="" fetchpriority="high" decoding="async">
-  <div class="say"><span class="eyebrow">이번 주의 고전 · 헤르만 헤세</span><h1>${B.title}</h1>
-   <blockquote>“${esc(HQ.q.ko.split('. ').slice(0,2).join('. '))}.”</blockquote><span class="by">${ROM[HI]}장 「${esc(HQ.t)}」에서</span>
-   <div class="acts"><a class="btn" href="#read-${started?pos:0}">${started?'이어 읽기':'읽기 시작'}</a><button class="btn line" type="button" data-open-pl>플레이리스트</button></div></div>
+ <section class="banner" aria-label="새로 나온 고전"><img class="kb" src="${F.banner}" width="1280" height="960" alt="" fetchpriority="high" decoding="async">
+  <div class="say"><span class="eyebrow">새로 나온 고전 · ${F.author}</span><h1>${F.title}</h1>
+   <blockquote>“${esc(fq.q.ko)}”</blockquote><span class="by">${ROM[F.feature]}장 「${esc(fq.t)}」에서</span>
+   <div class="acts"><a class="btn" href="${readHref(fp.started?fp.pos:0,F)}">${fp.started?'이어 읽기':'읽기 시작'}</a><a class="btn line" href="#book-${F.id}">책 소개</a></div></div>
  </section>
- ${started?`<section class="sec" aria-label="이어 읽기"><a class="cont" href="#read-${pos}">${COVER()}<span><small>읽고 있는 책</small><b>${B.title}</b><small>${pos?ROM[pos]+'. '+esc(PAGES[pos].t):'표지'} · ${pct}%</small><span class="bar"><i style="width:${pct}%"></i></span></span>${IC.arrow}</a></section>`:''}
- <section class="sec"><div class="hd"><h2>장면으로 읽는 데미안</h2><a href="#demian">전체 목차</a></div>
-  <div class="rail">${B.ch.map((c,k)=>`<a class="scard" href="#read-${k+1}"><span class="pic">${thumb(c,k+1)}${c.img?`<span class="n">${ROM[k+1]}</span>`:''}</span><b>${esc(c.t)}</b><p>${esc(c.q.ko)}</p></a>`).join('')}</div></section>
- <section class="sec"><div class="hd"><h2>데미안 플레이리스트</h2><small>읽는 동안 켜 두세요</small></div>
-  <div class="pls">${PL.map(p=>`<div class="pl"><span class="pc"><img src="${p.cover}" alt="" loading="lazy" decoding="async"></span><span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><button class="pp" type="button" data-pl-play="${p.id}" aria-label="재생">${IC.play}</button></div>`).join('')}</div></section>
- <section class="sec"><div class="hd"><h2>이 책이 남기는 세 가지</h2></div>
-  <ol class="take">${B.take.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol></section>
+ ${lp&&lp.started?`<section class="sec" aria-label="이어 읽기"><a class="cont" href="${readHref(lp.pos,lastB)}">${COVER(lastB)}<span><small>읽고 있는 책</small><b>${lastB.title}</b><small>${lp.pos?ROM[lp.pos]+'. '+esc(lastB.ch[lp.pos-1].t):'표지'} · ${lp.pct}%</small><span class="bar"><i style="width:${lp.pct}%"></i></span></span>${IC.arrow}</a></section>`:''}
+ <section class="sec"><div class="hd"><h2>오래된 문장의 책</h2><a href="#shelf">서재 전체</a></div>
+  <div class="rail shelf">${IDS.slice().reverse().map(id=>{const b=BOOKS[id],s=stats(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${b.title}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div></a>`}).join('')}</div></section>
+ ${IDS.slice().reverse().map(id=>{const b=BOOKS[id];return`<section class="sec"><div class="hd"><h2>장면으로 읽는 ${b.title}</h2><a href="#book-${id}">전체 목차</a></div>${sceneRail(b)}</section>`}).join('')}
+ <section class="sec"><div class="hd"><h2>${F.title} 플레이리스트</h2><small>읽는 동안 켜 두세요</small></div>${plRows(F)}</section>
+ <section class="sec"><div class="hd"><h2>『${F.title}』이 남기는 세 가지</h2></div>${takeList(F)}</section>
  <section class="sec"><div class="hd"><h2>곧 만나요</h2><small>저작권이 끝난 고전부터 차례로</small></div>
   <div class="rail shelf">${SOON.map((b,k)=>`<article class="bk"><div class="cover plain" style="--c:${b.c}"><span class="mk">${b.mk}</span><span><b>${b.t}</b><small>${b.a}</small></span></div><div class="meta"><span><b>${b.t}</b><small>${b.a} · ${b.y}</small></span><button class="ib" type="button" data-wish="${k}" aria-pressed="${wish.has(k)}" aria-label="${b.t} 찜하기">${IC.heart}</button></div></article>`).join('')}</div></section>
- <footer class="foot">원문: Hermann Hesse, 『Demian』(1919), Project Gutenberg #41907. 번역·축약·「지금, 나에게」·삽화 구성: 오래된 문장 편집부.<br>음악은 기기에서 바로 연주되는 창작곡입니다. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
+ <footer class="foot">${IDS.map(id=>{const b=BOOKS[id];return`원문: ${esc(b.source)}. ${esc(b.art)}.`}).join('<br>')}<br>번역·축약·「지금, 나에게」: 오래된 문장 편집부. 음악은 기기에서 바로 연주되는 창작곡입니다. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
  Player.ui();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const k=+b.dataset.wish;wish.has(k)?wish.delete(k):wish.add(k);store.set('wish',[...wish]);b.setAttribute('aria-pressed',wish.has(k));toast(wish.has(k)?`『${SOON[k].t}』을 찜했어요. 나오면 가장 먼저 보여 드릴게요`:'찜을 해제했어요')});
+/* ---- 서재 ---- */
+function renderShelf(){
+ $('#v-shelf').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>서재</h2><small>${IDS.length}권</small></div>
+  <div class="grid">${IDS.slice().reverse().map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${b.title}</b><small>${b.author} · 약 ${s.pages}쪽 · ${p.started?p.pct+'% 읽음':'아직 안 읽음'}</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div></section>
+ <section class="sec"><div class="hd"><h2>곧 만나요</h2></div><div class="grid">${SOON.map((b,k)=>`<article class="bk"><div class="cover plain" style="--c:${b.c}"><span class="mk">${b.mk}</span><span><b>${b.t}</b><small>${b.a}</small></span></div><div class="meta"><span><b>${b.t}</b><small>${b.a} · ${b.y}</small></span><button class="ib" type="button" data-wish="${k}" aria-pressed="${wish.has(k)}" aria-label="${b.t} 찜하기">${IC.heart}</button></div></article>`).join('')}</div></section>`;
+ Player.ui();
+}
 /* ---- 책 정보 ---- */
 function renderBook(){
- const pos=Math.min(store.get('pos',0),PAGES.length-1);
- $('#v-demian').innerHTML=`
+ const p=progOf(B),st=stats(B);
+ $('#v-book').innerHTML=`
  <section class="bi">${COVER()}
-  <div><span class="tag">고전 소설 · 독일 · ${B.year}</span><h1>${B.title}</h1><p class="by">${B.author} 지음 · 독일어 원문에서 옮기고 줄임</p>
-   <div class="facts"><div><b>${B.ch.length}장</b><span>장마다 그림</span></div><div><b>약 ${nPages}쪽</b><span>종이책 환산</span></div><div><b>약 ${nMin}분</b><span>읽는 시간</span></div></div>
-   <div class="acts"><a class="btn" href="#read-${pos}">${pos?'이어 읽기':'읽기 시작'}</a><button class="btn sub" type="button" data-open-pl>플레이리스트</button></div></div>
+  <div><span class="tag">${esc(B.tag)}</span><h1>${B.title}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>
+   <div class="facts"><div><b>${B.ch.length}장</b><span>장마다 그림</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
+   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a><button class="btn sub" type="button" data-open-pl data-book="${B.id}">플레이리스트</button></div></div>
  </section>
- <section class="sec"><div class="hd"><h2>책 소개</h2></div><div class="prose">
-  <p>“새는 알에서 나오려고 싸운다. 알은 세계다.” 이 한 문장으로 기억되는 소설. 밝고 반듯한 부모님의 집과 그 문밖의 어둡고 수상한 골목, 두 세계 사이에서 흔들리던 소년 에밀 싱클레어가 이마에 ‘표식’을 지닌 친구 막스 데미안을 만나 자기 자신에게로 가는 길을 걷기 시작합니다.</p>
-  <p>『데미안』은 1919년 ‘에밀 싱클레어’라는 이름으로 처음 나왔습니다. 헤세는 이야기 속 주인공의 이름 뒤에 숨어 이 책을 세상에 내보냈고, 제1차 세계대전을 막 지나온 젊은 독자들은 이 책을 자기 이야기처럼 읽었습니다.</p>
-  <p>이 판은 원작의 줄거리와 결정적인 문장을 따라가며 분량을 줄였습니다. 원문을 옮긴 문장에는 점선 밑줄을 그어 두었고, 장마다 오늘을 사는 우리에게 건네는 짧은 글을 붙였습니다.</p></div></section>
- <section class="sec"><div class="hd"><h2>이 책이 남기는 세 가지</h2></div>
-  <ol class="take">${B.take.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol></section>
- <section class="sec"><div class="hd"><h2>목차</h2><small>${B.ch.length}개의 장 · 약 ${nMin}분</small></div>
-  <ol class="toc">${B.ch.map((c,k)=>{const i=k+1;return`<li class="${visited.has(i)?'done':''}"><a href="#read-${i}"><span class="th">${thumb(c,i)}</span><span><small>${ROM[i]} · ${esc(c.sub)}</small><b>${esc(c.t)}</b></span><em>${visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'}</em></a></li>`}).join('')}</ol></section>
- <section class="sec"><div class="hd"><h2>플레이리스트</h2><small>웹툰 BGM처럼, 장면에 맞춰</small></div>
-  <div class="pls">${PL.map(p=>`<div class="pl"><span class="pc"><img src="${p.cover}" alt="" loading="lazy" decoding="async"></span><span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><button class="pp" type="button" data-pl-play="${p.id}" aria-label="재생">${IC.play}</button></div>`).join('')}</div></section>
- <section class="sec"><p class="about"><u>점선 밑줄</u>은 헤세의 독일어 원문(1919)을 직접 옮긴 문장입니다. 누르면 원문이 함께 보여요. 원문은 Project Gutenberg #41907과 한 글자씩 대조했습니다. 밑줄이 없는 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 헤세의 말이 아니라 편집자의 글입니다.</p></section>`;
+ <section class="sec"><div class="hd"><h2>책 소개</h2></div><div class="prose">${B.intro.map(x=>`<p>${esc(x)}</p>`).join('')}</div></section>
+ <section class="sec"><div class="hd"><h2>이 책이 남기는 세 가지</h2></div>${takeList(B)}</section>
+ <section class="sec"><div class="hd"><h2>목차</h2><small>${B.ch.length}개의 장 · 약 ${st.min}분</small></div>
+  <ol class="toc">${B.ch.map((c,k)=>{const i=k+1;return`<li class="${visited.has(i)?'done':''}"><a href="${readHref(i)}"><span class="th">${thumb(c,i)}</span><span><small>${ROM[i]} · ${esc(c.sub)}</small><b>${esc(c.t)}</b></span><em>${visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'}</em></a></li>`}).join('')}</ol></section>
+ <section class="sec"><div class="hd"><h2>플레이리스트</h2><small>웹툰 BGM처럼, 장면에 맞춰</small></div>${plRows(B)}</section>
+ <section class="sec"><p class="about"><u>점선 밑줄</u>은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 문장입니다. 누르면 원문이 함께 보여요. 원문은 ${esc(B.source.replace(/^.*\), /,''))}과 한 글자씩 대조했습니다. 밑줄이 없는 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 ${B.authorShort}의 말이 아니라 편집자의 글입니다.${B.artNote?' '+esc(B.artNote):''}</p></section>`;
+ document.title=`${B.title} · 오래된 문장`;
  Player.ui();
 }
 /* ---- 밑줄 ---- */
 function renderNotes(){
- $('#v-notes').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>밑줄</h2><small>${saved.length}개의 문장</small></div>${saved.length?`<div class="notes">${saved.map(s=>`<article class="nt"><p><mark>${esc(s.ko)}</mark></p>${s.de?`<i lang="de">${esc(s.de)}</i>`:''}<small>${esc(s.who)}</small><div class="acts"><button class="ib" type="button" data-copy="${s.id}" aria-label="문장 복사"><svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V5a1 1 0 0 1 1-1h9"/></svg></button><a class="ib" href="#read-${s.i}" aria-label="이 장면으로 가기"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/></svg></a><button class="ib" type="button" data-save="${s.id}" aria-pressed="true" aria-label="밑줄에서 빼기" style="margin-left:auto">${IC.heart}</button></div></article>`).join('')}</div>`:`<div class="empty"><p>아직 밑줄 그은 문장이 없어요.<br>읽다가 마음에 남는 문장의 ♡를 눌러 보세요.</p><a class="btn" href="#read-${Math.min(store.get('pos',0),PAGES.length-1)}">읽으러 가기</a></div>`}</section>`;
+ $('#v-notes').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>밑줄</h2><small>${saved.length}개의 문장</small></div>${saved.length?`<div class="notes">${saved.map(s=>{const b=BOOKS[s.b||'demian']||B;return`<article class="nt"><p><mark>${esc(s.ko)}</mark></p>${s.de?`<i lang="${b.lang}">${esc(s.de)}</i>`:''}<small>${esc(b.title)} · ${esc(s.who)}</small><div class="acts"><button class="ib" type="button" data-copy="${s.id}" aria-label="문장 복사"><svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V5a1 1 0 0 1 1-1h9"/></svg></button><a class="ib" href="${readHref(s.i,b)}" aria-label="이 장면으로 가기"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/></svg></a><button class="ib" type="button" data-save="${s.id}" aria-pressed="true" aria-label="밑줄에서 빼기" style="margin-left:auto">${IC.heart}</button></div></article>`}).join('')}</div>`:`<div class="empty"><p>아직 밑줄 그은 문장이 없어요.<br>읽다가 마음에 남는 문장의 ♡를 눌러 보세요.</p><a class="btn" href="#shelf">서재로 가기</a></div>`}</section>`;
  Player.ui();
 }
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const s=saved.find(x=>x.id===b.dataset.copy);if(!s)return;
- try{await navigator.clipboard.writeText(`“${s.ko}”\n— ${s.who}, 헤르만 헤세 『데미안』`);toast('문장을 복사했어요')}catch(_){toast('복사할 수 없었어요. 길게 눌러 직접 복사해 주세요')}});
-/* ---- 화면 전환(#home · #demian · #read-N · #notes) ---- */
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const s=saved.find(x=>x.id===b.dataset.copy);if(!s)return;const bk=BOOKS[s.b||'demian']||B;
+ try{await navigator.clipboard.writeText(`“${s.ko}”\n— ${s.who}, ${bk.author} 『${bk.title}』`);toast('문장을 복사했어요')}catch(_){toast('복사할 수 없었어요. 길게 눌러 직접 복사해 주세요')}});
+/* ---- 화면 전환(#home · #shelf · #book-ID · #read-ID-N · #notes). 1판 주소(#demian, #read-N)도 받는다 ---- */
 async function fontsReady(){try{await Promise.all([document.fonts.load("400 16px 'Munjang Buri'",'가'),document.fonts.load("600 16px 'Munjang Buri'",'가')]);await document.fonts.ready}catch(_){}}
 async function route(){
- const h=location.hash.slice(1)||'home',m=h.match(/^read-(\d+)$/);
- const v=m?'read':['home','demian','notes'].includes(h)?h:'home';
- for(const id of['home','demian','notes'])$('#v-'+id).hidden=v!==id;
+ let h=location.hash.slice(1)||'home';
+ if(h==='demian')h='book-demian';
+ const lg=h.match(/^read-(\d+)$/);if(lg)h='read-demian-'+lg[1];
+ const mr=h.match(/^read-([a-z]+)-(\d+)$/),mb=h.match(/^book-([a-z]+)$/);
+ const bid=(mr||mb)&&BOOKS[(mr||mb)[1]]?(mr||mb)[1]:null;
+ const v=mr&&bid?'read':mb&&bid?'book':['home','shelf','notes'].includes(h)?h:'home';
+ if(bid)setBook(bid);
+ for(const id of['home','shelf','book','notes'])$('#v-'+id).hidden=v!==id;
  const wasHidden=reader.hidden;
  reader.hidden=v!=='read';$('#top').hidden=v==='read';document.body.classList.toggle('lock',v==='read');document.body.classList.toggle('dk',v==='read');
- $$('.tabs a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $$('.tabs a').forEach(a=>a.dataset.v===(v==='book'?'shelf':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $$('.sheet.open').forEach(s=>s.classList.remove('open'));hidePop();
- if(v==='home')renderHome();if(v==='demian')renderBook();if(v==='notes')renderNotes();
+ if(v==='home')renderHome();if(v==='shelf')renderShelf();if(v==='book')renderBook();if(v==='notes')renderNotes();
  if(v==='read'){
-  const i=Math.min(+m[1],PAGES.length-1);
+  const i=Math.min(+mr[2],PAGES.length-1);
   if(wasHidden||!counts.length){await fontsReady();if(reader.hidden)return;layout()}
-  if(i!==cur||wasHidden){const same=i===store.get('pos',-1);openAt(i,same?store.get('pf',0):null)}
- }else{motion();window.scrollTo(0,0);document.title='오래된 문장 · 데미안'}
+  if(i!==cur||wasHidden||loadedCh<0){const same=i===store.get(kk('pos'),-1);openAt(i,same?store.get(kk('pf'),0):null)}
+ }else{motion();window.scrollTo(0,0);if(v!=='book')document.title='오래된 문장'}
  Player.ui();
 }
 window.addEventListener('hashchange',route);
-applySet();route();
+setBook(store.get('last','')||IDS[0]);applySet();route();
 }
 </script>
 </body>

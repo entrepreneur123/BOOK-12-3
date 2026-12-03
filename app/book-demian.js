@@ -247,3 +247,15 @@ window.BOOK.playlists=[
  {id:'rain',t:'빗소리 서재',d:'창밖의 빗소리, 낮은 현악, 드문드문 떨어지는 피아노.',cover:'img/c4.webp',tracks:['rain','mark','bridge']},
  {id:'dawn',t:'새벽 현악',d:'천천히 밝아 오는 현악과 오르골. 마지막 장을 덮은 뒤에.',cover:'img/c8.webp',tracks:['dawn','beatrice','egg','lamp']}
 ];
+/* 책 소개·출처 — 앱 화면이 책마다 읽어 쓰는 정보 */
+Object.assign(window.BOOK,{
+ authorShort:'헤세',authorEn:'Hermann Hesse',titleEn:'Demian',tag:'고전 소설 · 독일 · 1919',
+ banner:'img/c1.webp',feature:9,
+ source:'Hermann Hesse, 『Demian』(1919), Project Gutenberg #41907',sourceUrl:'https://gutenberg.pglaf.org/cache/epub/41907/pg41907.txt',
+ art:'삽화: 오래된 문장 편집부',
+ intro:[
+  '“새는 알에서 나오려고 싸운다. 알은 세계다.” 이 한 문장으로 기억되는 소설. 밝고 반듯한 부모님의 집과 그 문밖의 어둡고 수상한 골목, 두 세계 사이에서 흔들리던 소년 에밀 싱클레어가 이마에 ‘표식’을 지닌 친구 막스 데미안을 만나 자기 자신에게로 가는 길을 걷기 시작합니다.',
+  '『데미안』은 1919년 ‘에밀 싱클레어’라는 이름으로 처음 나왔습니다. 헤세는 이야기 속 주인공의 이름 뒤에 숨어 이 책을 세상에 내보냈고, 제1차 세계대전을 막 지나온 젊은 독자들은 이 책을 자기 이야기처럼 읽었습니다.',
+  '이 판은 원작의 줄거리와 결정적인 문장을 따라가며 분량을 줄였습니다. 원문을 옮긴 문장에는 점선 밑줄을 그어 두었고, 장마다 오늘을 사는 우리에게 건네는 짧은 글을 붙였습니다.']
+});
+(window.BOOKS=window.BOOKS||{})[window.BOOK.id]=window.BOOK;
