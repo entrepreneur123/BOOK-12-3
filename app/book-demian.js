@@ -221,31 +221,49 @@ window.BOOK.scene=[
  {t:'#10131c',fx:'dust:cool',bgm:'mirror',m:[['fire',.313,.185,.012,.02,.005,1.6,1],['light',.313,.19,.05,.07,0,2.2,.9],['drift',.82,.3,.12,.3,.004,.5],['breathe',.28,.72,.14,.14,.0025,1],['breathe',.72,.68,.16,.16,.0025,1.2],['sway',.55,.52,.05,.06,.003,.8]]}
 ];
 
-/* ---- 플레이리스트(웹툰 BGM처럼): 기기에서 즉석 연주하는 창작곡. 원곡·녹음 파일 없음 ----
-   sc 조성(night·dusk·umber·deep·dawn), bed 바탕 악기(pad·strings·organ·choir), lead 선율(piano·musicbox·none),
-   amb 환경음(rain·fire·wind), gap 선율 간격(초). 나중에 녹음 파일이 생기면 src:'audio/xxx.mp3'를 넣으면 그 파일을 튼다. */
+/* ---- 플레이리스트(웹툰 BGM처럼): 기기에서 그 자리에서 연주하는 창작곡. 원곡·녹음 파일 없음 ----
+   st 양식(nocturne 녹턴·lied 가곡풍·waltz 왈츠·quartet 현악 사중주·chorale 코랄·passacaglia 파사칼리아·requiem 엘레지),
+   key 으뜸음(0=다 … 11=나), mode 장조·단조, bpm 빠르기, m 박자(기본 4), rub 마디 끝 늦추기,
+   prog A 화성 진행 / progB B 화성 진행('도수:화음', b·#은 반음 내림·올림), lead [A 선율 악기, B 선율 악기],
+   pad·harp·trem·choir·ped 반주 편성, rv 잔향(room·hall·church), wet 잔향 양, amb 환경음(rain·fire·wind).
+   녹음 파일이 생기면 src:'audio/xxx.mp3'를 넣으면 그 파일을 튼다.
+   데미안은 독일 낭만주의의 소리로: 싱클레어가 사랑한 바흐와 오르간, 피스토리우스가 저녁 교회에서 들려준 북스테후데의 파사칼리아(원작 5장)에서 형식만 빌렸다. */
 window.BOOK.tracks={
- arch:{t:'홍예문 아래서',sc:'night',bed:'pad',lead:'piano',gap:2.8},
- road:{t:'밤길',sc:'night',bed:'pad',lead:'piano',gap:2.3},
- lamp:{t:'등불 켜진 거실',sc:'dusk',bed:'pad',lead:'musicbox',gap:1.9},
- bridge:{t:'다리 밑 첫 번째 아치',sc:'umber',bed:'strings',lead:'none',amb:'wind'},
- rain:{t:'가로등과 빗소리',sc:'night',bed:'strings',lead:'piano',gap:3.4,amb:'rain'},
- mark:{t:'이마의 표식',sc:'deep',bed:'strings',lead:'piano',gap:3},
- home:{t:'돌아온 집',sc:'dusk',bed:'pad',lead:'piano',gap:2},
- cross:{t:'세 개의 십자가',sc:'deep',bed:'organ',lead:'none'},
- beatrice:{t:'창가의 초상',sc:'dusk',bed:'strings',lead:'musicbox',gap:2.4},
- egg:{t:'알은 세계다',sc:'deep',bed:'choir',lead:'piano',gap:2.6},
- fire:{t:'벽난로와 오르간',sc:'umber',bed:'organ',lead:'none',amb:'fire'},
- dawn:{t:'새벽의 첫 빛',sc:'dawn',bed:'strings',lead:'musicbox',gap:2.8},
- star:{t:'바다 위의 별',sc:'night',bed:'choir',lead:'piano',gap:3},
- mirror:{t:'검은 거울',sc:'deep',bed:'organ',lead:'piano',gap:4,amb:'wind'}
+ arch:{t:'홍예문 아래서',st:'nocturne',key:2,mode:'minor',bpm:66,rub:.12,lead:['piano','cello'],pad:'str',rv:'hall',wet:.4,
+  prog:['I:m','bVI:maj','IV:m','V:7','I:m','bIII:maj','IV:m6','V:7'],progB:['bVI:maj','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7','I:m','V:7']},
+ road:{t:'밤길',st:'lied',key:9,mode:'minor',bpm:80,rub:.08,lead:['piano','violin'],rv:'hall',wet:.3,
+  prog:['I:m','IV:m','V:7','I:m','bVI:maj','II:m7b5','V:7','I:m'],progB:['bIII:maj','bVII:7','bIII:maj','V:7','bVI:maj','IV:m','V:sus4','V:7']},
+ lamp:{t:'등불 켜진 거실',st:'waltz',key:5,mode:'major',m:3,bpm:92,lead:['mbox','piano'],rv:'room',wet:.35,
+  prog:['I:maj','VI:m','II:m7','V:7','I:maj','IV:maj','V:7','I:maj'],progB:['IV:maj','III:m','VI:m','II:7','IV:maj','I:maj','II:m7','V:7']},
+ bridge:{t:'다리 밑 첫 번째 아치',st:'quartet',key:0,mode:'minor',bpm:58,rub:.1,trem:7,lead:['violin','cello'],rv:'hall',wet:.35,amb:'wind',
+  prog:['I:m','II:m7b5','V:7b9','I:m','bVI:maj','IV:m','VII:dim7','V:7'],progB:['IV:m','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7b9','I:m','V:7']},
+ rain:{t:'가로등과 빗소리',st:'nocturne',key:4,mode:'minor',bpm:60,rub:.12,lead:['piano'],pad:'str',rv:'room',wet:.45,amb:'rain',
+  prog:['I:m','IV:m','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7','I:m'],progB:['bVI:maj','V:7','I:m','IV:m','bII:maj','V:7','I:m','V:7']},
+ mark:{t:'이마의 표식',st:'nocturne',key:11,mode:'minor',m:3,bpm:58,rub:.1,lead:['piano','cello'],pad:'choir',harp:true,rv:'hall',wet:.45,
+  prog:['I:m','I:m','bVI:maj','bVI:maj','IV:m','bVII:7','bIII:maj','V:7'],progB:['bVI:maj','bII:maj','I:m','V:7','IV:m6','bVI:maj','II:m7b5','V:7b9']},
+ home:{t:'돌아온 집',st:'lied',key:3,mode:'major',bpm:72,rub:.08,lead:['piano','cello'],rv:'hall',wet:.3,
+  prog:['I:maj','VI:m7','II:m7','V:7','I:maj','IV:maj','IV:m6','V:7'],progB:['VI:m','III:m','IV:maj','I:maj','bVI:maj','IV:m','V:7sus4','V:7']},
+ cross:{t:'세 개의 십자가',st:'chorale',key:7,mode:'minor',bpm:54,rub:.15,lead:['organ','choir'],choir:true,ped:true,rv:'church',wet:.55,
+  prog:['I:m','bIII:maj','IV:m','V:maj','I:m','bVI:maj','IV:m','V:maj'],progB:['bIII:maj','bVII:maj','I:m','V:maj','bVI:maj','bIII:maj','IV:m','V:maj']},
+ beatrice:{t:'창가의 초상',st:'nocturne',key:8,mode:'major',m:3,bpm:63,rub:.1,lead:['piano','violin'],pad:'str',harp:true,rv:'hall',wet:.4,
+  prog:['I:maj','VI:m','II:m','V:7','III:m','VI:7','II:m','V:7'],progB:['IV:maj','IV:m6','I:maj','VI:7','II:m','V:7','I:maj','V:7']},
+ egg:{t:'알은 세계다',st:'chorale',key:4,mode:'major',bpm:50,rub:.15,lead:['choir','organ'],choir:true,rv:'church',wet:.5,
+  prog:['I:maj','III:m','IV:maj','I:maj','VI:m','IV:maj','II:m7','V:maj'],progB:['IV:maj','V:maj','III:m','VI:m','II:m','bVII:maj','IV:maj','V:maj']},
+ fire:{t:'벽난로와 오르간',st:'passacaglia',key:2,mode:'minor',bpm:63,lead:['organ'],ped:true,rv:'church',wet:.5,amb:'fire',
+  prog:['I:m','bVII:maj','bVI:maj','V:maj','I:m','bVII:maj','bVI:maj','V:7'],progB:['I:m','bVII:7','bVI:maj','V:7','I:m','bVII:maj','bVI:maj','V:7b9']},
+ dawn:{t:'새벽의 첫 빛',st:'quartet',key:7,mode:'major',bpm:64,rub:.08,lead:['violin','cello'],rv:'hall',wet:.4,
+  prog:['I:maj','III:m7','IV:maj','I:maj','VI:m7','II:7','V:sus4','V:7'],progB:['VI:m','IV:maj','I:maj','V:maj','bVII:maj','IV:maj','II:m7','V:7']},
+ star:{t:'바다 위의 별',st:'nocturne',key:1,mode:'major',bpm:58,rub:.12,lead:['piano','violin'],pad:'choir',harp:true,rv:'hall',wet:.5,
+  prog:['I:maj','IV:maj','VI:m','III:m','IV:maj','I:maj','II:m7','V:7'],progB:['bVI:maj','bVII:7','I:maj','VI:m','IV:maj','IV:m6','II:m7','V:7']},
+ mirror:{t:'검은 거울',st:'requiem',key:10,mode:'minor',bpm:52,lead:['cello','violin'],rv:'church',wet:.5,amb:'wind',
+  prog:['I:m','bVI:maj','IV:m','V:maj','I:m','bII:maj','V:7','I:m'],progB:['bIII:maj','bVII:maj','bVI:maj','V:maj','IV:m','bVI:maj','II:m7b5','V:7']}
 };
 window.BOOK.playlists=[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 그림과 문장에 맞춰 고른 열네 곡.',cover:'img/c1.webp'},
- {id:'piano',t:'밤 산책 피아노',d:'잔잔한 피아노와 앰비언트. 한 문장에 오래 머물고 싶을 때.',cover:'img/c0.webp',tracks:['road','arch','home','star']},
- {id:'organ',t:'저녁 교회의 오르간',d:'닫힌 교회 문 옆 돌에 앉아 오르간 소리를 듣던 싱클레어의 저녁처럼.',cover:'img/c9.webp',tracks:['fire','cross','mirror']},
- {id:'rain',t:'빗소리 서재',d:'창밖의 빗소리, 낮은 현악, 드문드문 떨어지는 피아노.',cover:'img/c4.webp',tracks:['rain','mark','bridge']},
- {id:'dawn',t:'새벽 현악',d:'천천히 밝아 오는 현악과 오르골. 마지막 장을 덮은 뒤에.',cover:'img/c8.webp',tracks:['dawn','beatrice','egg','lamp']}
+ {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 장마다 양식과 조성을 달리해 지은 열네 곡.',cover:'img/c1.webp'},
+ {id:'piano',t:'밤의 피아노',d:'낭만주의 녹턴과 가곡풍 피아노. 둘째 주제는 첼로와 바이올린이 받아 불러요.',cover:'img/c0.webp',tracks:['arch','road','rain','home','beatrice','star']},
+ {id:'organ',t:'저녁 교회의 오르간',d:'피스토리우스가 저녁 교회에서 들려주던 북스테후데의 파사칼리아처럼, 같은 저음 위에 변주를 쌓은 곡과 코랄.',cover:'img/c9.webp',tracks:['fire','cross','egg','mirror']},
+ {id:'rain',t:'빗소리 서재',d:'창밖의 빗소리와 낮은 현악 사중주, 드문드문 떨어지는 피아노.',cover:'img/c4.webp',tracks:['rain','mark','bridge']},
+ {id:'dawn',t:'새벽 현악',d:'천천히 밝아 오는 현악 사중주와 오르골 왈츠. 마지막 장을 덮은 뒤에.',cover:'img/c8.webp',tracks:['dawn','beatrice','lamp']}
 ];
 /* 책 소개·출처 — 앱 화면이 책마다 읽어 쓰는 정보 */
 Object.assign(window.BOOK,{

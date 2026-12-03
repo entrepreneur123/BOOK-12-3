@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""오래된 문장 사이트 배포: Cloudflare Workers + KV.
+
+  python3 scripts/deploy_site.py <배포할 폴더> [--account ID] [--name oraedoen-munjang]
+
+폴더(index.html·book-*.js·fonts/·img/)의 파일을 KV에 '버전/경로' 키로 올리고,
+그 버전을 가리키는 작은 Worker(scripts/site_worker.js)를 올린다. 새 버전 파일이 모두 올라간 뒤에
+Worker가 바뀌므로 배포 중에도 사이트가 섞이지 않는다. 주소: https://<name>.<계정 서브도메인>.workers.dev
+
+인증: CLOUDFLARE_API_TOKEN 환경 변수(이 저장소의 클라우드 세션에서는 프록시가 넣어 준다).
+img/는 저장소에 없다(아티팩트 「오래된 문장」에만 있음). 배포 폴더에 직접 넣어야 한다.
+"""
+import base64, hashlib, json, os, subprocess, sys, time, urllib.request, urllib.error, uuid
+
+API = 'https://api.cloudflare.com/client/v4'
+CT = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
+      '.woff2': 'font/woff2', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml',
+      '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4'}
+
+
+def call(method, path, body=None, ctype='application/json'):
+    data = body if isinstance(body, (bytes, type(None))) else json.dumps(body).encode()
+    req = urllib.request.Request(API + path, data=data, method=method)
+    req.add_header('Authorization', 'Bearer ' + os.environ.get('CLOUDFLARE_API_TOKEN', 'proxy'))
+    if data is not None:
+        req.add_header('Content-Type', ctype)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            out = json.load(r)
+    except urllib.error.HTTPError as e:
+        out = json.loads(e.read() or b'{}')
+    if not out.get('success'):
+        raise SystemExit(f'{method} {path} 실패: {out.get("errors")}')
+    return out.get('result')
+
+
+def main():
+    args = sys.argv[1:]
+    if not args:
+        raise SystemExit(__doc__)
+    root = os.path.abspath(args[0])
+    opt = dict(zip(args[1::2], args[2::2]))
+    acct = opt.get('--account') or os.environ.get('CLOUDFLARE_ACCOUNT_ID') or call('GET', '/accounts')[0]['id']
+    name = opt.get('--name', 'oraedoen-munjang')
+    A = f'/accounts/{acct}'
+
+    files = []
+    for d, _, fs in os.walk(root):
+        for f in sorted(fs):
+            p = os.path.join(d, f)
+            rel = os.path.relpath(p, root).replace(os.sep, '/')
+            if rel.startswith('.') or rel == '_headers':
+                continue
+            ext = os.path.splitext(f)[1].lower()
+            if ext not in CT:
+                raise SystemExit(f'형식을 모르는 파일: {rel}')
+            files.append((rel, open(p, 'rb').read(), CT[ext]))
+    if not any(r == 'index.html' for r, _, _ in files):
+        raise SystemExit('index.html이 없습니다')
+    site_hash = hashlib.sha256(b''.join(r.encode() + hashlib.sha256(b).digest() for r, b, _ in files)).hexdigest()[:10]
+    ver = time.strftime('%Y%m%d%H%M') + '-' + site_hash
+
+    title = name + '-site'
+    ns = next((n['id'] for n in call('GET', f'{A}/storage/kv/namespaces?per_page=100') if n['title'] == title), None)
+    if not ns:
+        ns = call('POST', f'{A}/storage/kv/namespaces', {'title': title})['id']
+    batch, size = [], 0
+    def flush():
+        nonlocal batch, size
+        if batch:
+            call('PUT', f'{A}/storage/kv/namespaces/{ns}/bulk', batch)
+        batch, size = [], 0
+    for rel, b, ct in files:
+        batch.append({'key': f'{ver}/{rel}', 'value': base64.b64encode(b).decode(), 'base64': True,
+                      'metadata': {'ct': ct, 'h': hashlib.sha256(b).hexdigest()[:16]}})
+        size += len(b)
+        if len(batch) >= 50 or size > 20_000_000:
+            flush()
+    flush()
+    print(f'KV {title}: {len(files)}개 파일 → {ver}/')
+
+    src = open(os.path.join(os.path.dirname(__file__), 'site_worker.js'), 'rb').read()
+    meta = {'main_module': 'worker.js', 'compatibility_date': '2025-09-01',
+            'bindings': [{'type': 'kv_namespace', 'name': 'SITE', 'namespace_id': ns},
+                         {'type': 'plain_text', 'name': 'VERSION', 'text': ver}]}
+    bd = uuid.uuid4().hex
+    body = (f'--{bd}\r\nContent-Disposition: form-data; name="metadata"\r\nContent-Type: application/json\r\n\r\n'
+            f'{json.dumps(meta)}\r\n--{bd}\r\nContent-Disposition: form-data; name="worker.js"; filename="worker.js"\r\n'
+            f'Content-Type: application/javascript+module\r\n\r\n').encode() + src + f'\r\n--{bd}--\r\n'.encode()
+    call('PUT', f'{A}/workers/scripts/{name}', body, f'multipart/form-data; boundary={bd}')
+    call('POST', f'{A}/workers/scripts/{name}/subdomain', {'enabled': True, 'previews_enabled': False})
+    sub = call('GET', f'{A}/workers/subdomain')['subdomain']
+    print(f'배포 완료: https://{name}.{sub}.workers.dev  (버전 {ver})')
+
+
+if __name__ == '__main__':
+    main()

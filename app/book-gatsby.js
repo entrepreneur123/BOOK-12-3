@@ -182,23 +182,38 @@ window.BOOK.scene=[
  {t:'#18202a',fx:'petals',bgm:'pool',m:[['ripple',.55,.68,.35,.07,.0015,1],['sway',.5,.88,.5,.12,.003,1.1],['drift',.5,.2,.5,.2,.003,.6]]},
  {t:'#1c1f24',fx:'dust:cool',bgm:'current',m:[['sway',.5,.52,.5,.06,.0025,1.2],['sway',.1,.78,.05,.05,.004,1.4],['sway',.29,.78,.04,.05,.004,1.3],['sway',.72,.85,.05,.05,.004,1.2],['drift',.5,.25,.5,.25,.005,.7]]}
 ];
-/* 음악 — 기기에서 즉석 연주하는 창작곡. 녹음 파일이 생기면 src만 넣는다. */
+/* 음악 — 기기에서 그 자리에서 연주하는 창작곡(녹음 파일이 생기면 src만 넣는다). 형식은 book-demian.js의 설명과 같다.
+   개츠비는 1920년대 재즈 시대의 소리로: 원작 3장 파티의 코넷·밴조 악단, 5장 클립스프링어의 피아노, 8장의 블루스에서 편성을 빌렸다.
+   st: ballad 재즈 발라드 · stride 스트라이드 피아노 · charleston 찰스턴 · blues 블루스 · tango 탱고 · waltz 왈츠.
+   sw 스윙(8분음표 앞쪽 길이), band 리듬 악기(브러시·베이스), oct 선율 옥타브, rec 78회전 레코드 소리. */
 window.BOOK.tracks={
- bay:{t:'만 건너편의 오후',sc:'dusk',bed:'pad',lead:'piano',gap:2.6},
- green:{t:'초록 불빛',sc:'night',bed:'choir',lead:'piano',gap:3},
- ash:{t:'재의 계곡',sc:'blue',bed:'strings',lead:'none',amb:'wind'},
- party:{t:'노란 칵테일 음악',sc:'jazz',bed:'pad',lead:'piano',gap:1.2},
- city:{t:'42번가의 점심',sc:'jazz',bed:'strings',lead:'piano',gap:1.8},
- rain5:{t:'비 오는 날의 차',sc:'dawn',bed:'strings',lead:'musicbox',gap:2.6,amb:'rain'},
- yacht:{t:'호수 위의 요트',sc:'umber',bed:'strings',lead:'none',amb:'wind'},
- heat:{t:'가장 더운 날',sc:'blue',bed:'pad',lead:'piano',gap:2.2},
- pool:{t:'노랗게 물드는 나무',sc:'deep',bed:'strings',lead:'piano',gap:3.2},
- current:{t:'물결을 거슬러',sc:'night',bed:'choir',lead:'piano',gap:3}
+ bay:{t:'만 건너편의 오후',st:'ballad',key:1,mode:'major',bpm:66,sw:.62,rub:.1,band:false,lead:['piano'],rv:'room',wet:.35,
+  prog:['I:6','#I:dim7','II:m7','V:7','III:m7','VI:7','II:m7','V:9'],progB:['IV:maj7','IV:m6','I:6','VI:7','II:9','V:7','I:6','V:7b9']},
+ green:{t:'초록 불빛',st:'ballad',key:3,mode:'major',bpm:60,sw:.64,rub:.08,lead:['tpt','piano'],pad:true,rv:'hall',wet:.4,
+  prog:['I:6','IV:9','III:m7','VI:7b9','II:m7','V:7b9','I:6','V:7'],progB:['IV:maj7','IV:m6','I:6','VI:7','II:m7','bII:7','I:6','V:7']},
+ ash:{t:'재의 계곡',st:'blues',key:7,mode:'minor',sc:'blues',bpm:60,lead:['clar','piano'],rec:true,rv:'room',wet:.3,amb:'wind',
+  prog:['I:m7','IV:m7','I:m7','I:m7','IV:m7','IV:m7','I:m7','I:m7','bVI:7','V:7','I:m7','V:7'],
+  progB:['I:m7','IV:m7','I:m7','I:7','IV:m7','IV:m7','I:m7','VI:m7b5','II:m7b5','V:7b9','I:m7','V:7b9']},
+ party:{t:'노란 칵테일 음악',st:'charleston',key:10,mode:'major',bpm:156,sw:.6,lead:['tpt','clar'],rec:true,rv:'room',wet:.25,
+  prog:['I:6','I:6','VI:7','VI:7','II:7','V:7','I:6','V:7','I:6','I:7','IV:6','IV:m6','I:6','VI:7','II:7','V:7'],
+  progB:['III:7','III:7','VI:7','VI:7','II:7','II:7','V:7','V:7']},
+ city:{t:'42번가의 점심',st:'stride',key:8,mode:'major',bpm:116,sw:.64,lead:['piano'],oct:true,rec:true,rv:'room',wet:.25,
+  prog:['I:maj','#I:dim7','II:m7','V:7','I:maj','VI:7','II:7','V:7'],progB:['IV:maj','#IV:dim7','I:6','VI:7','II:7','V:7','I:6','V:7']},
+ rain5:{t:'비 오는 날의 차',st:'ballad',key:5,mode:'major',bpm:64,sw:.62,rub:.1,band:false,lead:['piano','clar'],pad:true,rv:'room',wet:.4,amb:'rain',
+  prog:['I:maj7','I:6','VII:m7b5','III:7','VI:m7','II:7','II:m7','V:7'],progB:['IV:maj7','bVII:9','III:m7','VI:7b9','II:m7','V:7','I:6','V:7b9']},
+ yacht:{t:'호수 위의 요트',st:'waltz',key:7,mode:'major',m:3,bpm:100,band:true,lead:['clar','piano'],rv:'hall',wet:.3,amb:'wind',
+  prog:['I:maj','III:m','IV:maj','#IV:dim7','I:maj','VI:7','II:m7','V:7'],progB:['IV:maj','IV:m6','I:maj','VI:m','II:7','II:7','V:7','V:7']},
+ heat:{t:'가장 더운 날',st:'tango',key:9,mode:'minor',bpm:108,lead:['violin','piano'],rec:true,rv:'room',wet:.25,
+  prog:['I:m','IV:m','V:7','I:m','bVI:maj','II:m7b5','V:7','I:m'],progB:['bIII:maj','bVII:7','bIII:maj','V:7','IV:m','I:m','II:m7b5','V:7b9']},
+ pool:{t:'노랗게 물드는 나무',st:'ballad',key:0,mode:'minor',bpm:54,sw:.6,rub:.12,band:false,lead:['tpt','piano'],pad:true,rv:'hall',wet:.45,
+  prog:['I:m6','IV:m7','bVII:7','bIII:maj7','bVI:maj7','II:m7b5','V:7b9','I:m6'],progB:['IV:m7','bVII:7','bIII:maj7','VI:m7b5','II:m7b5','V:7b9','I:m6','V:7b9']},
+ current:{t:'물결을 거슬러',st:'ballad',key:1,mode:'major',bpm:64,sw:.62,rub:.1,lead:['piano','tpt'],pad:true,rv:'hall',wet:.4,
+  prog:['I:6','bVII:9','IV:maj7','IV:m6','III:m7','VI:7b9','II:m7','V:7'],progB:['VI:m7','III:m7','IV:maj7','I:6','II:m7','III:7','VI:m7','V:7']}
 };
 window.BOOK.playlists=[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 그림과 문장에 맞춰 고른 열 곡.',cover:'img/g1.webp'},
- {id:'jazz',t:'재즈 시대의 밤',d:'정원의 파티와 시내의 점심. 조금 들뜬 피아노.',cover:'img/g4.webp',tracks:['party','city','bay']},
- {id:'night',t:'초록 불빛 아래',d:'만 건너편을 바라보던 밤처럼, 느리고 낮은 합창과 피아노.',cover:'img/g0.webp',tracks:['green','current','pool']},
- {id:'rain',t:'비 갠 오후',d:'빗소리와 오르골, 바람 소리. 창가에서 읽을 때.',cover:'img/g5.webp',tracks:['rain5','ash','yacht']}
+ {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 1920년대 재즈 시대의 양식으로 지은 열 곡.',cover:'img/g1.webp'},
+ {id:'jazz',t:'재즈 시대의 밤',d:'정원 파티의 코넷과 밴조, 스트라이드 피아노, 탱고. 78회전 레코드처럼 좁고 따뜻한 소리로.',cover:'img/g4.webp',tracks:['party','city','heat','yacht']},
+ {id:'night',t:'초록 불빛 아래',d:'만 건너편을 바라보던 밤처럼. 낮게 우는 코넷과 피아노, 현악의 느린 발라드.',cover:'img/g0.webp',tracks:['green','current','pool','bay']},
+ {id:'rain',t:'비 갠 오후',d:'빗소리 속 피아노와 클라리넷, 재의 계곡의 블루스, 호수 위의 왈츠.',cover:'img/g5.webp',tracks:['rain5','ash','yacht']}
 ];
 (window.BOOKS=window.BOOKS||{})[window.BOOK.id]=window.BOOK;
