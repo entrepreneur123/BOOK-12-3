@@ -301,11 +301,20 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .pop{position:fixed;z-index:30;max-width:min(380px,calc(100vw - 24px));padding:12px 14px;border-radius:10px;background:#1f1e1d;color:#efe9de;font:italic 14.5px/1.6 var(--latin);box-shadow:0 12px 30px -10px #000a}
 .pop small{display:block;margin-bottom:4px;font:600 11px/1 var(--ui);font-style:normal;opacity:.6;letter-spacing:.06em}
 /* 한 면씩(폰·좁은 창) */
+.single .wrap{place-items:start center}
 .single .bookobj{width:var(--pw)}
-.single .lp,.single .rp{border-radius:4px;box-shadow:1px 1px 0 var(--pedge),2px 2px 0 var(--paper),3px 3px 0 var(--pedge)}
-.single .lp::after,.single .rp::after{display:none}
-.single .bookobj:not(.onplate) .lp{display:none}
-.single .bookobj.onplate .rp{display:none}
+.single .rp{border-radius:4px;box-shadow:0 -10px 30px -12px #0007,1px 1px 0 var(--pedge),2px 2px 0 var(--paper),3px 3px 0 var(--pedge)}
+.single .rp::after{display:none}
+/* 폰: 그림은 화면 위쪽에 늘 떠 있고, 책장이 그 위에 살짝 겹쳐 놓인다. 쪽을 넘길수록 그림이 사르르 내려간다 */
+.single .lp{position:fixed;left:0;top:0;width:100vw;height:var(--band);background:transparent;box-shadow:none;border-radius:0;overflow:hidden;z-index:0}
+.single .lp .rh{display:none}
+.single .lp::after{left:0;right:0;top:auto;bottom:0;width:auto;height:45%;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--tint,#15171f) 70%,transparent))}
+.single .plate{justify-content:flex-start}
+.single .pic{width:calc(var(--band) * 4 / 3);max-width:100%;margin:0 auto;transform:translateY(var(--drift,0px)) scale(1.12);transition:transform 1.6s cubic-bezier(.3,.6,.2,1)}
+.single .plate figcaption{display:none}
+.single .plate.typo2{color:#ece8e1;justify-content:center;padding-bottom:12%}
+.single .plate.typo2 .rn,.single .plate.typo2 p{color:#ece8e1b3}.single .plate.typo2 h3{color:#ece8e1}.single .plate.typo2 .ru{background:#ece8e155}
+.single .rtop{background:linear-gradient(180deg,#000a,transparent)}
 @media(prefers-reduced-motion:reduce){.vp.nx .flow,.vp.pv .flow,.turn .sheen,.eq i,.kb,.plate{animation:none!important}.amb img,.reader,.prog i,.pic>canvas.live{transition:none}}
 .still .pic>canvas.live,.still .pic>canvas.fx{display:none}
 /* ---------- 시트 ---------- */
@@ -469,14 +478,16 @@ const FS=[14,15,16,17.5,19],LH=[1.7,1.85,2],THS=[['paper','미색'],['white','�
 const moving=()=>S.mo&&!reduceMQ.matches;
 /* 판형: 가로가 넉넉하면 펼친 두 면, 아니면 한 면. 글은 CSS 다단으로 쪽마다 나눈다 */
 function layout(){
- const W=innerWidth,H=$('#wrap').clientHeight||innerHeight-108;
- single=W<900||W/H<1.25;reader.classList.toggle('single',single);
+ const W=innerWidth,Ht=innerHeight,wrap=$('#wrap');
+ single=W<900||W/(Ht-108)<1.25;reader.classList.toggle('single',single);
+ if(single){const band=Math.round(Math.min(W*.75,Ht*.4));reader.style.setProperty('--band',band+'px');wrap.style.top=Math.max(56,band-Math.round(band*.2))+'px'}else wrap.style.top='';
+ const H=wrap.clientHeight||Ht-108;
  let pw,ph;
- if(single){pw=Math.min(W-24,560);ph=Math.min(H-20,pw*1.8)}else{ph=Math.min(H-28,(W-80)/2*1.42);pw=ph/1.42}
+ if(single){pw=Math.min(W-24,560);ph=Math.min(H-12,pw*1.8)}else{ph=Math.min(H-28,(W-80)/2*1.42);pw=ph/1.42}
  pw=Math.floor(pw);ph=Math.floor(ph);
  for(const el of[bk,reader]){el.style.setProperty('--pw',pw+'px');el.style.setProperty('--ph',ph+'px')}
  const mx=Math.round(pw*(single?.09:.115)),mt=Math.round(ph*.085),mb=Math.round(ph*.095),cw=pw-2*mx,chh=ph-mt-mb,G=mx*2;
- D={pw,ph,cw,chh,G};
+ D={pw,ph,cw,chh,G,band:parseFloat(reader.style.getPropertyValue('--band'))||0};
  for(const f of[flow,meas]){f.style.width=cw+'px';f.style.height=chh+'px';f.style.columnWidth=cw+'px';f.style.columnGap=G+'px'}
  vp.style.cssText=`left:${mx}px;top:${mt}px;width:${cw}px;height:${chh}px`;
  counts=PAGES.map((c,i)=>{meas.innerHTML=bodyHTML(c,i);return Math.max(1,Math.round((meas.scrollWidth+G)/(cw+G)))});
@@ -500,11 +511,11 @@ function loadChapter(){
  Player.follow();
 }
 /* 움직임은 그림이 보일 때만 돈다(폰에서 글 쪽을 볼 때·탭이 숨었을 때·설정에서 끈 때는 멈춤) */
-function motion(){const v=!reader.hidden&&!document.hidden&&moving()&&!!$('#pic')&&(!single||pg<0);Live.toggle(v);FX.toggle(v)}
+function motion(){const v=!reader.hidden&&!document.hidden&&moving()&&!!$('#pic');Live.toggle(v);FX.toggle(v)}
 function render(dir){
- const onPlate=single&&pg<0;
- bk.classList.toggle('onplate',onPlate);
+ const onPlate=false;
  if(loadedCh!==cur)loadChapter();
+ if(single){const pic=$('#pic');if(pic)pic.style.setProperty('--drift',(counts[cur]>1?pg/(counts[cur]-1):0)*Math.round(D.band*.05)+'px')}
  if(!onPlate)flow.style.transform=`translateX(${-pg*(D.cw+D.G)}px)`;
  Live.resize();FX.resize();motion();
  const c=PAGES[cur],no=before(cur)+Math.max(0,pg)+1,T=total();
@@ -513,19 +524,19 @@ function render(dir){
  $('#rttl').textContent=cur?`${ROM[cur]}. ${c.t}`:B.title;
  $('#where').textContent=onPlate?`${cur?ROM[cur]:'표지'} · 그림`:`${no} / ${T}쪽`;
  $('#prog').style.width=(no/T*100)+'%';
- $('#prev').disabled=cur===0&&pg<=(single?-1:0);$('#next').disabled=cur===PAGES.length-1&&pg>=counts[cur]-1;
+ $('#prev').disabled=cur===0&&pg<=0;$('#next').disabled=cur===PAGES.length-1&&pg>=counts[cur]-1;
  document.title=`${cur?ROM[cur]+'. '+c.t:B.title} · 오래된 문장`;
  store.set('pos',cur);store.set('pf',pg<0?-1:pg/counts[cur]);
  if(dir&&!onPlate&&!reduceMQ.matches){const r=$('#rp');vp.classList.remove('nx','pv');r.classList.remove('turn');void vp.offsetWidth;vp.classList.add(dir>0?'nx':'pv');r.classList.add('turn')}
  hidePop();
 }
 function turn(d){
- const last=PAGES.length-1,first=single?-1:0;
+ const last=PAGES.length-1,first=0;
  if(d>0){if(pg<counts[cur]-1)pg++;else if(cur<last){cur++;pg=first}else return toast('마지막 쪽이에요')}
  else{if(pg>first)pg--;else if(cur>0){cur--;pg=counts[cur]-1}else return}
  render(d);
 }
-function openAt(i,frac){cur=Math.max(0,Math.min(PAGES.length-1,i));pg=frac==null||frac<0?(single?-1:0):Math.min(counts[cur]-1,Math.floor(frac*counts[cur]+.001));render(0)}
+function openAt(i,frac){cur=Math.max(0,Math.min(PAGES.length-1,i));pg=frac==null||frac<0?0:Math.min(counts[cur]-1,Math.floor(frac*counts[cur]+.001));render(0)}
 function relayout(){const f=pg<0?null:pg/counts[cur];layout();openAt(cur,f)}
 $('#prev').addEventListener('click',()=>turn(-1));$('#next').addEventListener('click',()=>turn(1));
 /* 누르기: 오른쪽=다음 쪽, 왼쪽=이전 쪽 · 옆으로 밀기 */
@@ -536,7 +547,7 @@ bk.addEventListener('pointercancel',()=>{sx=null});
 bk.addEventListener('click',e=>{
  if(swiped){swiped=false;return}
  const o=e.target.closest('.o');if(o){showPop(o);return}
- if(e.target.closest('button,a,input'))return;
+ if(e.target.closest('button,a,input')||(single&&e.target.closest('#lp')))return;
  const r=bk.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;
  turn(x>(single?.3:.5)?1:-1);
 });
