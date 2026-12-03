@@ -33,7 +33,7 @@
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만.
 - 배포 아티팩트: 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b (예전 AI 삽화가 있던 cc2304ca-e941-42a8-a498-1619cc356989는 더 쓰지 않음).
-- 배포 사이트(공개): https://oraedoen-munjang.gridclash.workers.dev — Cloudflare Worker + KV. 배포 폴더(index.html·book-*.js·fonts/·img/·music/)를 만들어 `CLOUDFLARE_ACCOUNT_ID=d97dacc05aedb06382f9157ef00d0811 python3 scripts/deploy_site.py <폴더>`. img/·music/은 저장소에 없으니(용량) 아티팩트에서 받아 폴더에 넣는다. 1MB 넘는 파일은 KV에 내용 해시 키(blob/)로 한 번만 올라가고, 배포마다 바로 앞 버전 하나만 남기고 지난 키를 지운다. 배포 스크립트가 D1 `oraedoen-munjang-db`(후기)와 KV `_salt`도 만들어 묶는다. 같은 계정의 다른 Worker·KV·D1(gridclash-*, play*, tessyvox-build, D1 gridclash)은 건드리지 않는다. 배포 뒤 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
+- 배포 사이트(공개): https://oraedoen-munjang.gridclash.workers.dev — Cloudflare Worker + KV. 배포 폴더(index.html·book-*.js·fonts/·img/·music/)를 만들어 `CLOUDFLARE_ACCOUNT_ID=d97dacc05aedb06382f9157ef00d0811 python3 scripts/deploy_site.py <폴더>`. img/·music/은 저장소에 없으니(용량) 아티팩트에서 받아 폴더에 넣는다. 모든 파일은 KV에 내용 해시 키(`blob/<sha256>`)로 한 번만 올라가고 버전마다 경로표 `<버전>/_m` 하나만 쓴다(무료 KV는 계정 전체 하루 쓰기·지우기 각 1,000번, UTC 0시 초기화: 배포 한 번 = 바뀐 파일 수 + 1번). 배포마다 바로 앞 경로표 하나만 남기고, 어느 표도 가리키지 않는 blob은 지운다. 배포 스크립트가 D1 `oraedoen-munjang-db`(후기)와 KV `_salt`도 만들어 묶는다. 같은 계정의 다른 Worker·KV·D1(gridclash-*, play*, tessyvox-build, D1 gridclash)은 건드리지 않는다. 배포 뒤 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
 - 음악 점검: 새 녹음은 ffmpeg `ebur128=peak=true`로 통합 음량(-20 LUFS 안팎)·피크(0 dBFS 미만)를 재고, 원본 md5를 출처의 값과 대조한다.
 - 새 책 추가: `app/book-<id>.js`를 만들고 index.html에 `<script>`를 한 줄 더한다(마지막에 넣은 책이 홈의 대표 책). 원문 인용은 `⟦한국어|원문⟧`, 인용 카드는 `q:{ko, de|en, who}` + `qAt`(카드가 들어갈 문단).
 

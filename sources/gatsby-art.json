@@ -602,5 +602,901 @@
   "use": "9장 11번 문단",
   "why": "A sailing ship under the full moon off a shore: the night on the beach and the 'old island here that flowered once for Dutch sailors' eyes.'"
  },
- "_note": "g0~g9: 시카고 미술관(AIC API·IIIF). 그 밖의 그림: AIC(is_public_domain) 또는 메트로폴리탄(isPublicDomain)이 퍼블릭 도메인으로 표시한 작품, API로 다시 확인함. src=받은 크기, file=여백을 다듬은 뒤 크기."
+ "g01e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11121,
+  "title": "Flower Garden and Bungalow, Bermuda",
+  "artist": "Winslow Homer",
+  "life": "1836–1910",
+  "date": "1899",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/11121",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP-21451-001.jpg",
+  "src": [
+   4000,
+   2671
+  ],
+  "file": [
+   1280,
+   852
+  ],
+  "crop": [
+   0.0234,
+   0.0242,
+   0.9783,
+   0.9758
+  ],
+  "use": "1장 2번 문단",
+  "cap": "윈슬로 호머 〈꽃밭과 방갈로, 버뮤다〉 1899년 · 메트로폴리탄 미술관",
+  "why": "Nick rents a modest bungalow on arrival (‘한 달 80달러짜리 낡은 방갈로에 혼자 짐을 풀었다’), and Homer's low white bungalow by the water gives that small, plain house."
+ },
+ "g01f": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11307,
+  "title": "Eaton's Neck, Long Island",
+  "artist": "John Frederick Kensett",
+  "life": "1816–1872",
+  "date": "1872",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/11307",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap74.29.jpg",
+  "src": [
+   2844,
+   1373
+  ],
+  "file": [
+   1280,
+   618
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "1장 3번 문단",
+  "cap": "존 프레더릭 켄셋 〈롱아일랜드 이턴스넥〉 1872년 · 메트로폴리탄 미술관",
+  "why": "A real Long Island headland jutting into the Sound matches ‘롱아일랜드 해협이라는 거대한 젖은 앞마당으로 튀어나와 있다’."
+ },
+ "g01g": {
+  "museum": "Art Institute of Chicago",
+  "id": 138036,
+  "title": "Symphony in White, No. III",
+  "artist": "Peter von Halm (after James McNeill Whistler)",
+  "life": "1854–1923",
+  "date": "1908",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/138036",
+  "image": "https://www.artic.edu/iiif/2/dae417bd-b2c0-80e0-4771-5c4953c7f08b/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1241
+  ],
+  "file": [
+   1280,
+   870
+  ],
+  "crop": [
+   0.0266,
+   0.0356,
+   0.9734,
+   0.9101
+  ],
+  "use": "1장 5번 문단",
+  "cap": "페터 폰 할름(휘슬러 원작) 〈흰색 교향곡 3번〉 1908년 · 시카고 미술관",
+  "why": "Whistler's composition (reproduced in von Halm's etching) shows two young women in white lounging on a huge white sofa, exactly ‘그 위에 두 젊은 여자가 … 둘 다 흰 드레스 차림이었다’."
+ },
+ "g01h": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11329,
+  "title": "Twilight on the Sound, Darien, Connecticut",
+  "artist": "John Frederick Kensett",
+  "life": "1816–1872",
+  "date": "1872",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/11329",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap74.24.jpg",
+  "src": [
+   2777,
+   1272
+  ],
+  "file": [
+   1280,
+   586
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "1장 9번 문단",
+  "cap": "존 프레더릭 켄셋 〈해협의 황혼, 코네티컷 대리언〉 1872년 · 메트로폴리탄 미술관",
+  "why": "Dusk over Long Island Sound suits Daisy's confession ‘어둑한 현관 앞에서’ and Nick's drive home along the shore in p10."
+ },
+ "g02d": {
+  "museum": "Art Institute of Chicago",
+  "id": 28795,
+  "title": "Old Million Eyes",
+  "artist": "Joseph Pennell",
+  "life": "1857–1926",
+  "date": "1909",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/28795",
+  "image": "https://www.artic.edu/iiif/2/b37d7883-c21d-b004-ac8f-0a26975b9a43/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2071
+  ],
+  "file": [
+   1005,
+   1280
+  ],
+  "crop": [
+   0.09,
+   0.05,
+   0.9,
+   0.89
+  ],
+  "use": "2장 1번 문단",
+  "cap": "조지프 페넬 〈늙은 백만 개의 눈〉 1909년 · 시카고 미술관",
+  "why": "A many-windowed industrial hulk named ‘Old Million Eyes’ looming over a bleak ground echoes ‘이 엄숙한 쓰레기장 위에서 하염없이 생각에 잠겨 있다’—the watching eyes over the ash dump."
+ },
+ "g02e": {
+  "museum": "Art Institute of Chicago",
+  "id": 16545,
+  "title": "Brooklyn Bridge",
+  "artist": "Henry Ward Ranger",
+  "life": "1858–1916",
+  "date": "1899",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/16545",
+  "image": "https://www.artic.edu/iiif/2/a4717de1-d95c-fd87-a9c7-688da84abcf9/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1304
+  ],
+  "file": [
+   1280,
+   989
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "2장 4번 문단",
+  "cap": "헨리 워드 레인저 〈브루클린 다리〉 1899년 · 시카고 미술관",
+  "why": "Arrival in the city—‘뉴욕에 닿자 머틀 윌슨은 연보랏빛 택시를 골라 탔고’—is given by a warm view over New York rooftops and the East River bridges."
+ },
+ "g02f": {
+  "museum": "Art Institute of Chicago",
+  "id": 80604,
+  "title": "Portrait after a Costume Ball (Portrait of Madame Dietz-Monnin)",
+  "artist": "Hilaire Germain Edgar Degas",
+  "life": "1834–1917",
+  "date": "1879",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/80604",
+  "image": "https://www.artic.edu/iiif/2/a56877d3-f08c-e469-2b4c-81823ea30e40/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1926
+  ],
+  "file": [
+   1121,
+   1280
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "2장 6번 문단",
+  "cap": "에드가 드가 〈가장무도회 뒤의 초상(디에츠모냉 부인)〉 1879년 · 시카고 미술관",
+  "why": "A showy woman in a pale gown and boa, posing with hauteur, fits Myrtle after ‘크림색 드레스로 갈아입자 … 강렬한 생기는 위압적인 오만으로 바뀌어 있었다’."
+ },
+ "g02g": {
+  "museum": "Art Institute of Chicago",
+  "id": 16571,
+  "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+  "artist": "Claude Monet",
+  "life": "1840–1926",
+  "date": "1877",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/16571",
+  "image": "https://www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1265
+  ],
+  "file": [
+   1280,
+   953
+  ],
+  "crop": [
+   0.012,
+   0.0119,
+   0.988,
+   0.9814
+  ],
+  "use": "2장 11번 문단",
+  "cap": "클로드 모네 〈생라자르역, 노르망디 열차의 도착〉 1877년 · 시카고 미술관",
+  "why": "A cavernous, smoky train shed suits the chapter's last line, ‘펜실베이니아역의 차가운 아래층에 … 네 시 기차를 기다리고 있었다’ (a Paris station standing in for Penn Station)."
+ },
+ "g03d": {
+  "museum": "Art Institute of Chicago",
+  "id": 133504,
+  "title": "The Orchestra",
+  "artist": "Jean Louis Forain",
+  "life": "1852–1931",
+  "date": "c. 1880",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/133504",
+  "image": "https://www.artic.edu/iiif/2/f8480fdf-15cf-e9b9-59b9-3e37d61a436a/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2051
+  ],
+  "file": [
+   1083,
+   1280
+  ],
+  "crop": [
+   0.016,
+   0.0183,
+   0.988,
+   0.9634
+  ],
+  "use": "3장 1번 문단",
+  "cap": "장루이 포랭 〈오케스트라〉 1880년경 · 시카고 미술관",
+  "why": "Singers and musicians under blazing chandeliers match ‘불빛은 더 밝아지고, 이제 악단은 노란 칵테일 음악을 연주하며, 목소리들의 오페라는 한 음 높아진다’."
+ },
+ "g03e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 12306,
+  "title": "Terrace, Vizcaya",
+  "artist": "John Singer Sargent",
+  "life": "1856–1925",
+  "date": "1917",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/12306",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/50.130.81n.jpg",
+  "src": [
+   2282,
+   1509
+  ],
+  "file": [
+   1280,
+   825
+  ],
+  "crop": [
+   0.02,
+   0.03,
+   0.98,
+   0.965
+  ],
+  "use": "3장 3번 문단",
+  "cap": "존 싱어 사전트 〈비스카야의 테라스〉 1917년 · 메트로폴리탄 미술관",
+  "why": "The marble balustrade and urn of an American Gilded-Age mansion by the sea set the scene ‘그때 대리석 계단 위에 조던 베이커가 나타났다’."
+ },
+ "g03f": {
+  "museum": "Art Institute of Chicago",
+  "id": 39014,
+  "title": "Library of Winchester College",
+  "artist": "William Bennett (after Frederick MacKenzie, 1787–1854)",
+  "life": "1811–1871",
+  "date": "n.d.",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/39014",
+  "image": "https://www.artic.edu/iiif/2/1846d992-352f-9cfa-1b93-0106658cdcb5/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1991
+  ],
+  "file": [
+   1078,
+   1280
+  ],
+  "crop": [
+   0.0235,
+   0.0267,
+   0.9706,
+   0.9783
+  ],
+  "use": "3장 4번 문단",
+  "cap": "윌리엄 베넷(프레더릭 매켄지 원화) 〈윈체스터 칼리지 도서관〉 연도 미상 · 시카고 미술관",
+  "why": "A vaulted English college library lined with real books is the room in ‘주인을 찾아 들어간 고딕풍 서재에서는’ where Owl Eyes marvels that the books are real."
+ },
+ "g03g": {
+  "museum": "Art Institute of Chicago",
+  "id": 41591,
+  "title": "The Waltz",
+  "artist": "Anders Zorn",
+  "life": "1860–1920",
+  "date": "1891",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/41591",
+  "image": "https://www.artic.edu/iiif/2/ad50fa2f-5968-e5e8-8354-94be69c395bc/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2576
+  ],
+  "file": [
+   878,
+   1280
+  ],
+  "crop": [
+   0.0194,
+   0.0146,
+   0.978,
+   0.9288
+  ],
+  "use": "3장 8번 문단",
+  "cap": "안데르스 소른 〈왈츠〉 1891년 · 시카고 미술관",
+  "why": "Couples whirling in a dark, lamplit ballroom match ‘아가씨들은 남자들의 어깨에 머리를 기대고 장난스레 품으로 쓰러졌다’ while Gatsby watches alone."
+ },
+ "g03h": {
+  "museum": "Art Institute of Chicago",
+  "id": 13508,
+  "title": "The Letter",
+  "artist": "Mary Cassatt",
+  "life": "1844–1926",
+  "date": "1890–91",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/13508",
+  "image": "https://www.artic.edu/iiif/2/1fb50815-11e5-2191-a4ed-8e0e5801cc15/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2446
+  ],
+  "file": [
+   842,
+   1280
+  ],
+  "crop": [
+   0.1682,
+   0.1109,
+   0.8825,
+   0.8591
+  ],
+  "use": "3장 13번 문단",
+  "cap": "메리 커샛 〈편지〉 1890–91년 · 시카고 미술관",
+  "why": "A woman sealing a letter at her desk fits ‘나는 매주 편지를 쓰고 ‘사랑을 담아, 닉’이라고 서명하고 있었다’."
+ },
+ "g04e": {
+  "museum": "Art Institute of Chicago",
+  "id": 14630,
+  "title": "Venice, Palazzo Dario",
+  "artist": "Claude Monet",
+  "life": "1840–1926",
+  "date": "1908",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/14630",
+  "image": "https://www.artic.edu/iiif/2/64c38f6d-f0d5-b553-a27e-3552550f351a/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1378
+  ],
+  "file": [
+   1280,
+   1045
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "4장 3번 문단",
+  "cap": "클로드 모네 〈베네치아, 다리오 궁〉 1908년 · 시카고 미술관",
+  "why": "A palace façade on Venice's Grand Canal illustrates Nick's mock vision ‘나는 대운하 가 그의 궁전에서 타오르는 호랑이 가죽들을 보았다’."
+ },
+ "g04f": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 13176,
+  "title": "Anna Dwight Weir Reading a Letter",
+  "artist": "Julian Alden Weir",
+  "life": "1852–1919",
+  "date": "ca. 1890",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/13176",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap66.193.jpg",
+  "src": [
+   1432,
+   1957
+  ],
+  "file": [
+   936,
+   1280
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "4장 7번 문단",
+  "cap": "줄리언 올던 위어 〈편지를 읽는 애나 드와이트 위어〉 1890년경 · 메트로폴리탄 미술관",
+  "why": "A young woman all in white bent over a letter matches Daisy on her wedding eve, ‘다른 손에는 편지 한 통을 들고서요’ (she ‘늘 하얀 옷을 입었고요’)."
+ },
+ "g04g": {
+  "museum": "Art Institute of Chicago",
+  "id": 104167,
+  "title": "From Courtlandt Street Ferry",
+  "artist": "Joseph Pennell",
+  "life": "1857–1926",
+  "date": "1908",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/104167",
+  "image": "https://www.artic.edu/iiif/2/7d00fef3-4738-781a-f5a2-ee009fb59423/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2236
+  ],
+  "file": [
+   977,
+   1280
+  ],
+  "crop": [
+   0.035,
+   0.045,
+   0.9,
+   0.9
+  ],
+  "use": "4장 8번 문단",
+  "cap": "조지프 페넬 〈코틀랜트가 페리에서〉 1908년 · 시카고 미술관",
+  "why": "Skyscrapers lit against the night sky carry p8–9's turn from the June-night stars to ‘어두운 처마 장식과 눈부신 간판들을 따라 몸 없는 얼굴이 떠다니는’ city."
+ },
+ "g05e": {
+  "museum": "Art Institute of Chicago",
+  "id": 80733,
+  "title": "Portrait of a Woman Wearing a Hat (Madame Letellier)",
+  "artist": "Paul-César Helleu",
+  "life": "1859–1927",
+  "date": "c. 1899",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/80733",
+  "image": "https://www.artic.edu/iiif/2/b86e5062-55f7-7ace-7338-ac3f6a512d78/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2598
+  ],
+  "file": [
+   825,
+   1048
+  ],
+  "crop": [
+   0.1885,
+   0.1683,
+   0.6778,
+   0.5717
+  ],
+  "use": "5장 2번 문단",
+  "cap": "폴 세자르 엘뢰 〈모자를 쓴 여인(르텔리에 부인)〉 1899년경 · 시카고 미술관",
+  "why": "An elegant woman's face tilted under a broad hat matches ‘라벤더색 삼각 모자 아래 비스듬히 기울어진 데이지의 얼굴’."
+ },
+ "g05g": {
+  "museum": "Art Institute of Chicago",
+  "id": 64715,
+  "title": "After a Summer Shower",
+  "artist": "George Inness",
+  "life": "1825–1894",
+  "date": "1894",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/64715",
+  "image": "https://www.artic.edu/iiif/2/a9546ba5-6191-4e04-e209-d22a10e7d0d7/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1279
+  ],
+  "file": [
+   1280,
+   971
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "5장 4번 문단",
+  "cap": "조지 이니스 〈여름 소나기 뒤〉 1894년 · 시카고 미술관",
+  "why": "Sunlit trees and a rainbow after a shower match ‘커다란 나무 아래서 반 시간 … 해가 다시 났을 때 돌아가 보니’."
+ },
+ "g05h": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 437170,
+  "title": "The Music Room",
+  "artist": "Mihály Munkácsy",
+  "life": "1844–1900",
+  "date": "1878",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/437170",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DT224403.jpg",
+  "src": [
+   3811,
+   2889
+  ],
+  "file": [
+   1280,
+   954
+  ],
+  "crop": [
+   0.0117,
+   0.0533,
+   0.9633,
+   0.9885
+  ],
+  "use": "5장 5번 문단",
+  "cap": "미하이 문카치 〈음악실〉 1878년 · 메트로폴리탄 미술관",
+  "why": "A richly furnished music room with piano and lounging guests illustrates the house tour, ‘그의 집 음악실과 살롱과 침실들을 도는 내내’."
+ },
+ "g06e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 19523,
+  "title": "Low Tide, Riverside Yacht Club",
+  "artist": "Theodore Robinson",
+  "life": "1852–1896",
+  "date": "1894",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/19523",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP161239.jpg",
+  "src": [
+   3811,
+   2874
+  ],
+  "file": [
+   1280,
+   964
+  ],
+  "crop": [
+   0.0185,
+   0.0207,
+   0.9815,
+   0.9815
+  ],
+  "use": "6장 3번 문단",
+  "cap": "시어도어 로빈슨 〈썰물, 리버사이드 요트 클럽〉 1894년 · 메트로폴리탄 미술관",
+  "why": "Moored yachts and a yacht club give the world Gatz enters when Cody buys him ‘요트 모자’ and he serves ‘오 년 동안 그 배에서’."
+ },
+ "g06f": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11380,
+  "title": "Nocturne",
+  "artist": "John La Farge",
+  "life": "1835–1910",
+  "date": "ca. 1885",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/11380",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DT256385.jpg",
+  "src": [
+   3083,
+   3712
+  ],
+  "file": [
+   1144,
+   1280
+  ],
+  "crop": [
+   0.14,
+   0.14,
+   0.85,
+   0.8
+  ],
+  "use": "6장 8번 문단",
+  "cap": "존 라파지 〈녹턴〉 1885년경 · 메트로폴리탄 미술관",
+  "why": "A single morning-glory opening against a night-blue ground pictures ‘그녀는 그를 위해 꽃처럼 피어났고, 화신(化身)은 완성되었다’."
+ },
+ "g07e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 13183,
+  "title": "Idle Hours",
+  "artist": "Julian Alden Weir",
+  "life": "1852–1919",
+  "date": "1888",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/13183",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap88.7.jpg",
+  "src": [
+   2502,
+   1761
+  ],
+  "file": [
+   1280,
+   901
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "7장 1번 문단",
+  "cap": "줄리언 올던 위어 〈한가한 시간〉 1888년 · 메트로폴리탄 미술관",
+  "why": "Two figures in white sprawled on a dark sofa before gauzy, light-filtering curtains match ‘데이지와 조던은 커다란 소파 위에 누워 있었다 … 제 흰 드레스를 짓누르고 있는 은빛 우상들처럼’."
+ },
+ "g07f": {
+  "museum": "Art Institute of Chicago",
+  "id": 81576,
+  "title": "Mrs. Potter Palmer",
+  "artist": "Anders Zorn",
+  "life": "1860–1920",
+  "date": "1893",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/81576",
+  "image": "https://www.artic.edu/iiif/2/6f3dc71a-683d-7ad6-e24a-a97c4877f30d/full/1686,/0/default.jpg",
+  "src": [
+   843,
+   1547
+  ],
+  "file": [
+   743,
+   1280
+  ],
+  "crop": [
+   0.012,
+   0.0113,
+   0.988,
+   0.9271
+  ],
+  "use": "7장 3번 문단",
+  "cap": "안데르스 소른 〈포터 파머 부인〉 1893년 · 시카고 미술관",
+  "why": "A tiaraed society queen in shimmering white and gold embodies ‘하얀 궁전 높은 곳의 왕의 딸, 황금의 아가씨’."
+ },
+ "g07h": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 13182,
+  "title": "The Green Bodice",
+  "artist": "Julian Alden Weir",
+  "life": "1852–1919",
+  "date": "by 1898",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/13182",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap06.1302.jpg",
+  "src": [
+   1663,
+   2355
+  ],
+  "file": [
+   904,
+   1280
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "7장 8번 문단",
+  "cap": "줄리언 올던 위어 〈초록 보디스〉 1898년 이전 · 메트로폴리탄 미술관",
+  "why": "A downcast young woman doubled by her mirror reflection mirrors Daisy's split heart: ‘한때 그 사람을 사랑한 건 맞아요. 하지만 당신도 사랑했어요.’"
+ },
+ "g07i": {
+  "museum": "Art Institute of Chicago",
+  "id": 29564,
+  "title": "Nocturne: Furnace",
+  "artist": "James McNeill Whistler",
+  "life": "1834–1903",
+  "date": "1879/80",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/29564",
+  "image": "https://www.artic.edu/iiif/2/fc2a0e0a-9bef-b5c9-138f-1e5d2764f81f/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1281
+  ],
+  "file": [
+   1280,
+   935
+  ],
+  "crop": [
+   0.0331,
+   0.0395,
+   0.9652,
+   0.9363
+  ],
+  "use": "7장 14번 문단",
+  "cap": "제임스 맥닐 휘슬러 〈녹턴: 가마〉 1879–80년 · 시카고 미술관",
+  "why": "Figures glimpsed in a lit opening from the surrounding dark match Nick watching through ‘식료품실 창의 블라인드 틈으로 … 부엌 식탁에 마주 앉아 있었다’."
+ },
+ "g08d": {
+  "museum": "Art Institute of Chicago",
+  "id": 4749,
+  "title": "Mrs. George Swinton (Elizabeth Ebsworth)",
+  "artist": "John Singer Sargent",
+  "life": "1856–1925",
+  "date": "1897",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/4749",
+  "image": "https://www.artic.edu/iiif/2/074c1b1b-fe92-01ce-9e62-cc99369142dd/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   3174
+  ],
+  "file": [
+   681,
+   1280
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.9864
+  ],
+  "use": "8장 2번 문단",
+  "cap": "존 싱어 사전트 〈조지 스윈턴 부인〉 1897년 · 시카고 미술관",
+  "why": "A young society woman in gleaming white satin is the Daisy Gatsby saw ‘은처럼 빛나며 가난한 이들의 뜨거운 몸부림 위에서 안전하고 당당한’."
+ },
+ "g08f": {
+  "museum": "Art Institute of Chicago",
+  "id": 182843,
+  "title": "Coal Wharves, Staten Island, No. II",
+  "artist": "Joseph Pennell",
+  "life": "1857–1926",
+  "date": "1909",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/182843",
+  "image": "https://www.artic.edu/iiif/2/95682cb9-dd92-12d1-b870-1a628941f5d7/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1111
+  ],
+  "file": [
+   1264,
+   572
+  ],
+  "crop": [
+   0.115,
+   0.1,
+   0.865,
+   0.615
+  ],
+  "use": "8장 9번 문단",
+  "cap": "조지프 페넬 〈스태튼아일랜드 석탄 부두 2번〉 1909년 · 시카고 미술관",
+  "why": "A grey industrial waste under a widening sky matches the dawn over the ash heaps, ‘걷혀 가는 밤 속에서 막 창백하고 거대하게 떠오른 T. J. 에클버그 박사의 눈’."
+ },
+ "g08g": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 359417,
+  "title": "The Long Road – Argilla Road, Ipswich",
+  "artist": "Arthur Wesley Dow",
+  "life": "1857–1922",
+  "date": "ca. 1898–1912",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/359417",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP838314.jpg",
+  "src": [
+   3467,
+   2505
+  ],
+  "file": [
+   1280,
+   771
+  ],
+  "crop": [
+   0.1422,
+   0.1871,
+   0.8645,
+   0.7898
+  ],
+  "use": "8장 10번 문단",
+  "cap": "아서 웨슬리 다우 〈긴 길—입스위치 아질라 로드〉 1898–1912년경 · 메트로폴리탄 미술관",
+  "why": "An empty country road curving into the distance follows Wilson on foot: ‘그는 웨스트에그에서 누군가에게 개츠비의 집으로 가는 길을 물었다’."
+ },
+ "g09f": {
+  "museum": "Art Institute of Chicago",
+  "id": 129771,
+  "title": "Boy Reading",
+  "artist": "François Bonvin",
+  "life": "1817–1887",
+  "date": "c. 1861",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/129771",
+  "image": "https://www.artic.edu/iiif/2/35dd4704-c15a-ae71-283d-1744b40fc449/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2543
+  ],
+  "file": [
+   849,
+   1280
+  ],
+  "crop": [
+   0.0219,
+   0.0119,
+   0.9881,
+   0.9781
+  ],
+  "use": "9장 5번 문단",
+  "cap": "프랑수아 봉뱅 〈책 읽는 소년〉 1861년경 · 시카고 미술관",
+  "why": "A boy absorbed in a book on his lap evokes young Jimmy's copy of ‘낡은 『호팔롱 캐시디』 한 권’ with its self-improvement schedule."
+ },
+ "g09h": {
+  "museum": "Art Institute of Chicago",
+  "id": 28801,
+  "title": "Rebuilding Fifth Avenue",
+  "artist": "Joseph Pennell",
+  "life": "1857–1926",
+  "date": "1908",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/28801",
+  "image": "https://www.artic.edu/iiif/2/a5980cef-ae37-d4e8-1c3e-638c32f82ca4/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   2351
+  ],
+  "file": [
+   976,
+   1280
+  ],
+  "crop": [
+   0.075,
+   0.045,
+   0.93,
+   0.85
+  ],
+  "use": "9장 9번 문단",
+  "cap": "조지프 페넬 〈다시 짓는 5번가〉 1908년 · 시카고 미술관",
+  "why": "Fifth Avenue being torn down and rebuilt frames ‘10월 말 어느 오후, 5번가에서 톰 뷰캐넌을 만났다’ and the careless people who ‘물건이며 생명을 부숴 놓고는’."
+ },
+ "g09i": {
+  "museum": "Art Institute of Chicago",
+  "id": 69844,
+  "title": "The Lonely Farm, Nantucket",
+  "artist": "George Inness",
+  "life": "1825–1894",
+  "date": "1892",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/69844",
+  "image": "https://www.artic.edu/iiif/2/f4269701-8862-2c0e-efb3-e5cd97fc7c09/full/1686,/0/default.jpg",
+  "src": [
+   1686,
+   1121
+  ],
+  "file": [
+   1280,
+   852
+  ],
+  "crop": [
+   0.012,
+   0.012,
+   0.988,
+   0.988
+  ],
+  "use": "9장 12번 문단",
+  "cap": "조지 이니스 〈외딴 농장, 낸터킷〉 1892년 · 시카고 미술관",
+  "why": "Dark fields under a stormy evening sky illustrate ‘공화국의 어두운 들판이 밤 아래 굽이치는 그곳에’."
+ },
+ "g09j": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11979,
+  "title": "Moonlight Marine",
+  "artist": "Albert Pinkham Ryder",
+  "life": "1847–1917",
+  "date": "1870–90",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/11979",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DT240273.jpg",
+  "src": [
+   3777,
+   3594
+  ],
+  "file": [
+   1280,
+   1218
+  ],
+  "crop": [
+   0.02,
+   0.02,
+   0.98,
+   0.98
+  ],
+  "use": "9장 13번 문단",
+  "cap": "앨버트 핀컴 라이더 〈달빛 바다〉 1870–90년 · 메트로폴리탄 미술관",
+  "why": "A small sailboat pressing through dark moonlit waves gives the closing image ‘그렇게 우리는 물결을 거스르는 배처럼 … 앞으로 나아간다’."
+ },
+ "_note": "g0~g9: 시카고 미술관(AIC API·IIIF). 그 밖의 그림: AIC(is_public_domain) 또는 메트로폴리탄(isPublicDomain)이 퍼블릭 도메인으로 표시한 작품, API로 다시 확인함. src=받은 크기, file=여백을 다듬은 뒤 크기. 2026-12 추가분(g01e~g09j 32점): 미술관 API로 퍼블릭 도메인 표시와 작가 사망 연도(1955년 이전)를 다시 확인함. crop=원본 대비 잘라 낸 범위(0~1)."
 }

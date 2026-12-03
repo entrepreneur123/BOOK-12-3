@@ -1,4 +1,4 @@
-// 오래된 문장 사이트: KV에 '버전/경로'로 올린 정적 파일을 내주고(scripts/deploy_site.py가 VERSION과 SITE를 묶어 올림), /api/는 독자 후기(D1).
+// 오래된 문장 사이트: KV에 내용 해시 키(blob/<sha256>)로 올린 정적 파일을 버전별 경로표(<버전>/_m)로 찾아 내주고(scripts/deploy_site.py가 VERSION과 SITE를 묶어 올림), /api/는 독자 후기(D1).
 const CSP = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline'",
@@ -116,6 +116,16 @@ const cacheFor = (p) =>
   : p.endsWith('.js') ? 'public, max-age=300, must-revalidate'
   : 'public, max-age=86400, stale-while-revalidate=604800';
 
+/* 경로→[해시, 형식] 표: 버전이 같으면 한 번 읽어 isolate 안에 둔다 */
+let MAN = null, MANV = '';
+async function manifest(env) {
+  if (MANV !== env.VERSION || !MAN) {
+    MAN = (await env.SITE.get(`${env.VERSION}/_m`, { type: 'json', cacheTtl: 86400 })) || {};
+    MANV = env.VERSION;
+  }
+  return MAN;
+}
+
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
@@ -129,14 +139,10 @@ export default {
     try { p = decodeURIComponent(url.pathname).replace(/^\/+/, ''); } catch { p = '\0'; }
     if (p === '' || p.endsWith('/')) p += 'index.html';
     const ok = !p.includes('..') && !p.includes('\0');
-    let { value, metadata } = ok
-      ? await env.SITE.getWithMetadata(`${env.VERSION}/${p}`, { type: 'stream', cacheTtl: 86400 })
-      : { value: null, metadata: null };
-    /* 큰 파일(음악)은 버전 키가 내용 해시 키(blob/…)를 가리킨다: 배포마다 다시 올리지 않으려고 */
-    if (value && metadata && metadata.blob) {
-      value.cancel();
-      value = await env.SITE.get(metadata.blob, { type: 'stream', cacheTtl: 86400 });
-    }
+    /* 파일은 내용 해시 키(blob/<sha256>)에 한 번만 올리고, 버전마다 경로→해시 표(<버전>/_m) 하나만 둔다 */
+    const m = ok ? (await manifest(env))[p] : null;
+    let value = m ? await env.SITE.get(`blob/${m[0]}`, { type: 'stream', cacheTtl: 86400 }) : null;
+    const metadata = m ? { h: m[0].slice(0, 16), ct: m[1] } : null;
     if (!value) {
       return new Response('<!doctype html><meta charset="utf-8"><title>없는 페이지 · 오래된 문장</title><p style="font:16px/1.6 system-ui;margin:20vh auto;max-width:28em;padding:0 20px">찾는 페이지가 없어요. <a href="/">오래된 문장 처음으로</a></p>',
         { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache' } });

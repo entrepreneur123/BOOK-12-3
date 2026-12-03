@@ -3,7 +3,8 @@
 
   python3 scripts/deploy_site.py <배포할 폴더> [--account ID] [--name oraedoen-munjang]
 
-폴더(index.html·book-*.js·fonts/·img/)의 파일을 KV에 '버전/경로' 키로 올리고, 독자 후기 DB(D1 '<name>-db')를 맞춘 뒤,
+폴더(index.html·book-*.js·fonts/·img/·music/)의 파일을 KV에 내용 해시 키(blob/<sha256>)로 한 번씩만 올리고
+(이미 있는 파일은 건너뜀), 버전마다 경로→해시 표('<버전>/_m') 하나를 쓴 뒤, 독자 후기 DB(D1 '<name>-db')를 맞춘 뒤,
 그 버전을 가리키는 작은 Worker(scripts/site_worker.js)를 올린다. 새 버전 파일이 모두 올라간 뒤에
 Worker가 바뀌므로 배포 중에도 사이트가 섞이지 않는다. 주소: https://<name>.<계정 서브도메인>.workers.dev
 
@@ -91,7 +92,8 @@ def main():
     ns = next((n['id'] for n in call('GET', f'{A}/storage/kv/namespaces?per_page=100') if n['title'] == title), None)
     if not ns:
         ns = call('POST', f'{A}/storage/kv/namespaces', {'title': title})['id']
-    # 큰 파일(음악)은 내용 해시 키 'blob/<해시>'에 한 번만 올리고, 버전 키에는 가리키는 표만 둔다(배포마다 다시 올리지 않음)
+    # 모든 파일은 내용 해시 키 'blob/<sha256>'에 한 번만 올리고, 버전마다 경로→[해시, 형식] 표 '<버전>/_m' 하나만 쓴다.
+    # (Workers 무료 KV는 하루 쓰기 1,000번: 배포마다 바뀐 파일 수 + 1번만 쓴다)
     have = set()
     cur = ''
     while True:
@@ -104,27 +106,28 @@ def main():
         cur = (out.get('result_info') or {}).get('cursor')
         if not cur:
             break
-    batch, size = [], 0
+    batch, size, sent = [], 0, 0
     def flush():
         nonlocal batch, size
         if batch:
             call('PUT', f'{A}/storage/kv/namespaces/{ns}/bulk', batch)
         batch, size = [], 0
+    man = {}
     for rel, b, ct in files:
         h = hashlib.sha256(b).hexdigest()
-        if len(b) > BLOB:
-            if f'blob/{h}' not in have:
-                batch.append({'key': f'blob/{h}', 'value': base64.b64encode(b).decode(), 'base64': True})
-                size += len(b)
-                have.add(f'blob/{h}')
-            batch.append({'key': f'{ver}/{rel}', 'value': '-', 'metadata': {'ct': ct, 'h': h[:16], 'blob': f'blob/{h}'}})
-        else:
-            batch.append({'key': f'{ver}/{rel}', 'value': base64.b64encode(b).decode(), 'base64': True,
-                          'metadata': {'ct': ct, 'h': h[:16]}})
-            size += len(b)
+        man[rel] = [h, ct]
+        if f'blob/{h}' in have:
+            continue
+        batch.append({'key': f'blob/{h}', 'value': base64.b64encode(b).decode(), 'base64': True})
+        have.add(f'blob/{h}')
+        size += len(b)
+        sent += 1
         if len(batch) >= 50 or size > 20_000_000:
             flush()
     flush()
+    # 표는 파일이 다 올라간 뒤에 쓴다(표가 가리키는 파일이 늘 있도록)
+    call('PUT', f'{A}/storage/kv/namespaces/{ns}/bulk', [{'key': f'{ver}/_m', 'value': json.dumps(man, ensure_ascii=False)}])
+    print(f'새로 올린 파일 {sent}개 (나머지 {len(files) - sent}개는 그대로)')
     print(f'KV {title}: {len(files)}개 파일 → {ver}/')
 
     # 독자 후기 DB(D1): 없으면 만들고, 표는 매번 'IF NOT EXISTS'로 맞춘다. 해시 소금은 KV에 한 번만 만들어 둔다.
@@ -158,7 +161,7 @@ def main():
 
 
 def prune(A, ns, ver):
-    """지난 버전은 바로 앞 하나만 남기고(열려 있던 화면이 이어 읽도록) 지운다. 아무 버전도 가리키지 않는 blob도 지운다."""
+    """지난 버전 표는 바로 앞 하나만 남기고(되돌릴 때를 위해) 지운다. 남은 표가 가리키지 않는 blob도 지운다."""
     keys, cur = [], ''
     while True:
         req = urllib.request.Request(f'{API}{A}/storage/kv/namespaces/{ns}/keys?limit=1000' + (f'&cursor={cur}' if cur else ''))
@@ -170,9 +173,11 @@ def prune(A, ns, ver):
         if not cur:
             break
     vers = sorted({k['name'].split('/', 1)[0] for k in keys if '/' in k['name'] and k['name'][:1].isdigit()})
-    prev = [v for v in vers if v < ver]
+    prev = [v for v in vers if v < ver and any(k['name'] == f'{v}/_m' for k in keys)]
     keep = {ver} | ({max(prev)} if prev else set())
-    used = {(k.get('metadata') or {}).get('blob') for k in keys if k['name'].split('/', 1)[0] in keep}
+    used = set()
+    for v in keep:
+        used |= {f'blob/{h}' for h, _ in json.loads(kv_get(A, ns, f'{v}/_m') or '{}').values()}
     dead = [k['name'] for k in keys if (k['name'][:1].isdigit() and '/' in k['name'] and k['name'].split('/', 1)[0] not in keep)
             or (k['name'].startswith('blob/') and k['name'] not in used)]
     for i in range(0, len(dead), 1000):
