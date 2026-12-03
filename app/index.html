@@ -324,7 +324,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 흐린 층: 같은 그림을 미리 흐리게 만든 작은 파일(img/b/)로 깔고, 그림 밖은 거울처럼 이어 붙인다 */
 .bd{position:absolute;inset:0;overflow:hidden;background:var(--tint)}
 .bd .kb>img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none}
-.bd .kb>.mx{left:100%;transform:scaleX(-1)}.bd .kb>.my{top:100%;transform:scaleY(-1)}.bd .kb>.mxy{left:100%;top:100%;transform:scale(-1)}
+.bd .kb>.mx{left:calc(100% - 2px);transform:scaleX(-1)}.bd .kb>.my{top:calc(100% - 2px);transform:scaleY(-1)}.bd .kb>.mxy{left:calc(100% - 2px);top:calc(100% - 2px);transform:scale(-1)}
 .bd .kb>.fb{filter:blur(28px)}
 /* 선명한 층: 그림 자리 밖으로 갈수록 투명해진다 */
 .stage{position:absolute;inset:0;z-index:1;margin:0;overflow:hidden;
