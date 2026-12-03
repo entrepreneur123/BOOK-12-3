@@ -32,22 +32,23 @@
 - 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 데스크톱·폰 화면과 콘솔 오류 확인.
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만.
-- 배포 아티팩트: 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b (데미안 삽화 원본은 cc2304ca-e941-42a8-a498-1619cc356989).
-- 배포 사이트(공개): https://oraedoen-munjang.gridclash.workers.dev — Cloudflare Worker + KV. 배포 폴더(index.html·book-*.js·fonts/·img/)를 만들어 `CLOUDFLARE_ACCOUNT_ID=d97dacc05aedb06382f9157ef00d0811 python3 scripts/deploy_site.py <폴더>`. img/는 저장소에 없으니 아티팩트에서 받아 폴더에 넣는다. 배포 스크립트가 D1 `oraedoen-munjang-db`(후기)와 KV `_salt`도 만들어 묶는다. 같은 계정의 다른 Worker·KV·D1(gridclash-*, play*, tessyvox-build, D1 gridclash)은 건드리지 않는다. 배포 뒤 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
-- 음악 점검: 곡을 OfflineAudioContext로 렌더해 오류·클리핑·실시간 부하를 재고, 음높이 분포로 적어 둔 조성과 맞는지 본다.
+- 배포 아티팩트: 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b (예전 AI 삽화가 있던 cc2304ca-e941-42a8-a498-1619cc356989는 더 쓰지 않음).
+- 배포 사이트(공개): https://oraedoen-munjang.gridclash.workers.dev — Cloudflare Worker + KV. 배포 폴더(index.html·book-*.js·fonts/·img/·music/)를 만들어 `CLOUDFLARE_ACCOUNT_ID=d97dacc05aedb06382f9157ef00d0811 python3 scripts/deploy_site.py <폴더>`. img/·music/은 저장소에 없으니(용량) 아티팩트에서 받아 폴더에 넣는다. 1MB 넘는 파일은 KV에 내용 해시 키(blob/)로 한 번만 올라가고, 배포마다 바로 앞 버전 하나만 남기고 지난 키를 지운다. 배포 스크립트가 D1 `oraedoen-munjang-db`(후기)와 KV `_salt`도 만들어 묶는다. 같은 계정의 다른 Worker·KV·D1(gridclash-*, play*, tessyvox-build, D1 gridclash)은 건드리지 않는다. 배포 뒤 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
+- 음악 점검: 새 녹음은 ffmpeg `ebur128=peak=true`로 통합 음량(-20 LUFS 안팎)·피크(0 dBFS 미만)를 재고, 원본 md5를 출처의 값과 대조한다.
 - 새 책 추가: `app/book-<id>.js`를 만들고 index.html에 `<script>`를 한 줄 더한다(마지막에 넣은 책이 홈의 대표 책). 원문 인용은 `⟦한국어|원문⟧`, 인용 카드는 `q:{ko, de|en, who}` + `qAt`(카드가 들어갈 문단).
 
 ## 5. 디자인 2판 원칙
 - 앱 화면: 흰 바탕·검은 글씨, 색은 표지와 그림이 맡는다(실제 책 앱 문법). 글꼴은 Pretendard(화면), 마루 부리 서브셋 'Munjang Buri'(본문).
 - 리더: 왼쪽 절반을 그림이 꽉 채우고, 그림의 하늘빛이 흐려진 채 글 쪽 배경까지 번진다. 그림 위로 별·비·불티 등이 움직인다(`BOOK.scene`).
-  - 넓은 가로 화면(가로 900px 이상이고 가로/세로 1.1 이상: 아이패드 가로·데스크톱)은 위처럼 나란히. 폰·세로 화면은 화면 위쪽 10분의 4(`--sh`)에 그림이 고정되어 계속 움직이고, 글은 그 아래에서만 스크롤되며 경계를 넘으면 흐려지며 사라진다. 그림과 글 사이에 선이 보이면 안 된다: 그림 아랫단을 흐리게 뒤집어 비춘 빛이 글 자리까지 이어지고 장의 빛깔이 천천히 짙어진다.
-  - 그림을 자를 때 남길 곳은 `scene[i].f=[x,y]`(0~1). 없으면 그림 속 움직임(불꽃·숨결·빛)이 모인 곳.
+  - 넓은 가로 화면(가로 900px 이상이고 가로/세로 1.1 이상: 아이패드 가로·데스크톱)은 위처럼 나란히. 폰·세로 화면은 화면 위쪽 10분의 3(`--sh`)에 그림이 고정되어 계속 움직이고, 글은 그 아래에서만 스크롤되며 경계를 넘으면 흐려지며 사라진다. 그림과 글 사이에 선이 보이면 안 된다: 그림 아랫단을 흐리게 뒤집어 비춘 빛이 글 자리까지 이어지고 장의 빛깔이 천천히 짙어진다.
+  - 장마다 그림 여러 장: `ch.pics=[{at 문단 번호, img, cap, f:[x,y], w, h, m 움직임, fx 입자}]`. 글을 내려 그 문단이 화면 42% 선에 닿으면 위 그림이 천천히 겹쳐 바뀐다. 그림 비율은 w·h대로(가로·세로 그림 모두), 자를 때 남길 곳은 f(0~1). pics[0]에 m이 없으면 `scene[i].m`을 쓴다.
+  - 그림은 미술관이 퍼블릭 도메인으로 표시한 실제 작품만(작가 1955년 이전 사망 + 미술관 PD/CC0 표시). AI 생성 그림을 쓰지 않는다. 캡션: 작가 〈원제〉 연도 · 소장처. 출처는 `sources/*-art.json`.
   - 3판(펼친 책·쪽 넘김)은 `backup/v3-book/`에 보관.
-- 플레이리스트: 웹툰 BGM처럼 여러 버전을 고른다(`BOOK.tracks`, `BOOK.playlists`). 지금은 기기에서 즉석 연주하는 창작곡, 녹음 파일이 생기면 `src`만 넣는다.
-  - 곡마다 양식·조성·빠르기·화성 진행(A·B)·편성을 적는다(필드 설명은 book-demian.js 주석). 곡 이름이 씨앗이라 주제 선율은 늘 같다.
-  - 음악 엔진 3판(index.html `MU`·`Music`): 몇 마디씩 OfflineAudioContext로 미리 렌더해 실시간 컨텍스트에 이어 붙인다(끊김 방지, 20초 앞서·숨김 탭 45초). 느린 기기는 악기 줄이기(lite) → 샘플레이트 32k→24k로 스스로 낮춘다. 영화·웹툰식 흐름: 도입→A→A2→B(절정: 상승음·북 채움·충격음)→다리→A3→맺음. 필드: lead[A,A2,B]·color·pad·bass·pulse·drums·brass·choir·trem·peak·rec·rv·wet·amb 등.
-  - 점검: 곡 전체를 렌더해 클리핑·NaN·실시간 비율(rtf)·구간별 세기(절정이 실제로 커지는지)를 재고, 음높이 분포로 조성을 확인한다. `?debug`로 열면 `window.__M.stat`에서 끊김 횟수를 볼 수 있다.
-  - 책의 시대와 원작에 근거해 고른다: 데미안은 독일 낭만주의(녹턴·가곡·현악 사중주·코랄·오르간, 원작의 북스테후데 파사칼리아), 개츠비는 1920년대 재즈(찰스턴·스트라이드·블루스·탱고, 78회전 레코드 소리). 플레이리스트 설명에 원작 사실을 쓸 때는 원문으로 확인한다.
+- 음악: 저작권이 끝난 실제 연주 녹음만(Musopen String Quartet, archive.org `MusopenCollectionAsFlac` = Public Domain Mark 1.0). 신시사이저·AI 생성 음악은 쓰지 않는다.
+  - `BOOK.tracks={id:{t 곡 이름, by 작곡가, perf 연주, src 'music/<id>.mp4', url 출처, lic}}`, `BOOK.playlists`(scene = 장면 따라 듣기, cover '@3' = 3장 첫 그림), 장면 `scene[i].bgm` 곡·`amb` 환경음(rain·wind·fire, 녹음 아래 작게).
+  - 처리: 앞뒤 무음 다듬기 → 통합 음량 -20 LUFS(실피크 -1 dBTP 이하) → AAC 128k, MP4 그릇(.mp4, faststart: 아티팩트가 .m4a를 받지 않음). 출처·md5·처리는 `sources/music.json`.
+  - 책의 시대와 원작에 근거해 고른다: 데미안은 독일·오스트리아·체코 현악 사중주(모차르트·하이든·베토벤·멘델스존·수크), 개츠비는 드보르자크가 미국에서 쓴 「아메리카」(1893)와 보로딘. 플레이리스트 설명의 사실(작곡 연도·헌정 등)은 출처로 확인한 것만.
+- 풀이(`BOOK.gloss=[{w 낱말, ch 장, k 종류(종교·시대·말뜻·흐름·인물), d 설명}]`): 요즘 독자에게 낯선 말·종교 용어·시대 배경·빠르게 건너뛴 전개를 형광펜으로 표시하고, 누르면 ‘편집부 풀이’ 카드. 장마다 낱말의 첫 등장에만. 설명은 원문·사전으로 확인한 사실만(근거: `sources/*-gloss.json`).
 - 등장인물(`BOOK.cast`: n 이름·o 원어·r 역할·d 설명·ch 첫 등장 장·main 주요 인물): 처음 나오는 장(ch)까지 읽은 사람에게만 보여 준다(스포일러 방지). 설명은 원문으로 확인한 사실만.
 - 책을 덮으며(`BOOK.after`): plot(결말 포함, 가림막)·says·lessons·readings(편집부의 읽기로 표시)·facts(출처 있는 사실만)·ask(후기 질문). 안에 쓰는 인용은 본문의 ⟦⟧ 번역과 글자까지 같게.
 - 독자 후기: 사이트 Worker `/api/reviews|replies|like|delete|report` + D1(`<이름>-db`). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
@@ -56,7 +57,7 @@
 ## 6. 저장소 구조
 - `app/index.html` — 앱 화면(홈·책 소개·리더·밑줄). 아티팩트로 배포.
 - `app/book-demian.js`, `app/book-gatsby.js` — 원고 데이터(책 하나 = 파일 하나, `window.BOOKS`에 등록).
-- `app/img/` — 삽화(아티팩트 서버에만 있음, 아티팩트 간 복사로 배포). 개츠비 그림 g0~g9는 시카고 미술관 CC0 작품(출처: `sources/gatsby-art.json`, AIC API·IIIF 843px).
+- `app/img/`·`app/music/` — 그림·음악(용량 때문에 저장소에 없음: 아티팩트와 배포 폴더에만). 개츠비 그림은 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`.
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
 - `scripts/site_worker.js` — 사이트 Worker(정적 파일 KV + 후기 API D1). `scripts/deploy_site.py`가 올리고 D1 스키마를 적용.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.

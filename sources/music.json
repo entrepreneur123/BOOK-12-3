@@ -1,0 +1,229 @@
+{
+ "_note": "모든 곡: Musopen String Quartet 연주. Musopen이 2012년 Kickstarter 모금으로 녹음해 퍼블릭 도메인으로 공개(archive.org 항목 MusopenCollectionAsFlac, licenseurl = Public Domain Mark 1.0). 작곡가는 모두 1935년 이전 사망. 처리: ffmpeg 앞뒤 무음 다듬기(-55 dB), 통합 음량 -20 LUFS(실피크 -1 dBTP 넘지 않게 낮춤), 0.4초 페이드 인, AAC-LC 128 kbps 44.1 kHz, faststart. 원본 FLAC은 archive.org가 준 md5와 대조함.",
+ "item": "https://archive.org/details/MusopenCollectionAsFlac",
+ "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "tracks": {
+  "k465a": {
+   "book": "demian",
+   "file": "app/music/k465a.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-01-AdagioAllegro.flac",
+   "md5": "4721178e102fa958a707be17022725ab",
+   "bytes": 83398705,
+   "length_s": 513.15,
+   "commons": {
+    "title": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - I. Adagio - Allegro (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._19_in_C_major,_K465_%27Dissonance%27_-_I._Adagio_-_Allegro_(Musopen_String_Quartet).flac"
+   }
+  },
+  "k465b": {
+   "book": "demian",
+   "file": "app/music/k465b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-02-AndanteCantabile.flac",
+   "md5": "aeb7b56170ee6a8d4edc09921436fbee",
+   "bytes": 72104295,
+   "length_s": 461.29,
+   "commons": {
+    "title": "File:Mozart - String Quartet No. 19 in C major, K465 'Dissonance' - II. Andante cantabile (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._19_in_C_major,_K465_%27Dissonance%27_-_II._Andante_cantabile_(Musopen_String_Quartet).flac"
+   }
+  },
+  "k421a": {
+   "book": "demian",
+   "file": "app/music/k421a.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.15inDMinorK421/WolfgangAmadeusMozart-StringQuartetNo.15InDMinorK421-01-AllegroModerato.flac",
+   "md5": "f8d9a23a9297d85a94e909ca03833fc6",
+   "bytes": 71122696,
+   "length_s": 460.53,
+   "commons": {
+    "title": "File:Mozart - String Quartet No. 15 in D minor, K421 - I. Allegro moderato (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_I._Allegro_moderato_(Musopen_String_Quartet).flac"
+   }
+  },
+  "k421b": {
+   "book": "demian",
+   "file": "app/music/k421b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.15inDMinorK421/WolfgangAmadeusMozart-StringQuartetNo.15InDMinorK421-02-Andante.flac",
+   "md5": "fa490f13fc972ba13710bd0c640f8d95",
+   "bytes": 45814596,
+   "length_s": 315.21,
+   "commons": {
+    "title": "File:Mozart - String Quartet No. 15 in D minor, K421 - II. Andante (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_II._Andante_(Musopen_String_Quartet).flac"
+   }
+  },
+  "men2": {
+   "book": "demian",
+   "file": "app/music/men2.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mendelssohn_StringQuartetNo.6inFMinorOp.80/FelixMendelssohn-StringQuartetNo.6InFMinorOp.80-02-AllegroAssai.flac",
+   "md5": "b6a8902a449f24d697f0f94561c20bb3",
+   "bytes": 48120299,
+   "length_s": 298.9,
+   "commons": {
+    "title": "File:Mendelssohn - String Quartet No. 6 in F minor, Op. 80 - II. Allegro assai (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_String_Quartet_No._6_in_F_minor,_Op._80_-_II._Allegro_assai_(Musopen_String_Quartet).flac"
+   }
+  },
+  "men3": {
+   "book": "demian",
+   "file": "app/music/men3.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mendelssohn_StringQuartetNo.6inFMinorOp.80/FelixMendelssohn-StringQuartetNo.6InFMinorOp.80-03-Adagio.flac",
+   "md5": "a017cc029726f5269e033ed7d8a04433",
+   "bytes": 77347176,
+   "length_s": 486.49,
+   "commons": {
+    "title": "File:Mendelssohn - String Quartet No. 6 in F minor, Op. 80 - III. Adagio (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_String_Quartet_No._6_in_F_minor,_Op._80_-_III._Adagio_(Musopen_String_Quartet).flac"
+   }
+  },
+  "men4": {
+   "book": "demian",
+   "file": "app/music/men4.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mendelssohn_StringQuartetNo.6inFMinorOp.80/FelixMendelssohn-StringQuartetNo.6InFMinorOp.80-04-Fuga.flac",
+   "md5": "63a57bb4cffd36e161ad97286f2ab113",
+   "bytes": 62990665,
+   "length_s": 374.52,
+   "commons": {
+    "title": "File:Mendelssohn - String Quartet No. 6 in F minor, Op. 80 - IV. Finale - Allegro molto (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mendelssohn_-_String_Quartet_No._6_in_F_minor,_Op._80_-_IV._Finale_-_Allegro_molto_(Musopen_String_Quartet).flac"
+   }
+  },
+  "lv18b": {
+   "book": "demian",
+   "file": "app/music/lv18b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.flac",
+   "md5": "c889a41fe87dcc9161f2ce92da0cc497",
+   "bytes": 63109280,
+   "length_s": 421.81,
+   "commons": {
+    "title": "File:Beethoven - String Quartet No. 6 in B flat major, Op. 18 No. 6 - II. Adagio, ma non troppo (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Beethoven_-_String_Quartet_No._6_in_B_flat_major,_Op._18_No._6_-_II._Adagio,_ma_non_troppo_(Musopen_String_Quartet).flac"
+   }
+  },
+  "lv18d": {
+   "book": "demian",
+   "file": "app/music/lv18d.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-04-adagioLaMalinconia.flac",
+   "md5": "9e12fc9bb2a2164e098ac6323244d2ec",
+   "bytes": 74340097,
+   "length_s": 492.52
+  },
+  "lark": {
+   "book": "demian",
+   "file": "app/music/lark.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-02-AdagioCantabile.flac",
+   "md5": "64225ebff29595de4f6fe31874b75d97",
+   "bytes": 43505187,
+   "length_s": 291.75
+  },
+  "suk": {
+   "book": "demian",
+   "file": "app/music/suk.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Suk_Meditation/JosefSuk-Meditation.flac",
+   "md5": "7e1f394d084bf3ec79e7f6fd80e1fddf",
+   "bytes": 65797149,
+   "length_s": 405.45,
+   "commons": {
+    "title": "File:Suk - Meditation on the Old Czech Chorale Saint Wenceslas, Op. 35a (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Suk_-_Meditation_on_the_Old_Czech_Chorale_Saint_Wenceslas,_Op._35a_(Musopen_String_Quartet).flac"
+   }
+  },
+  "am1": {
+   "book": "gatsby",
+   "file": "app/music/am1.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Dvorak_StringQuartetNo.12inFMajorOp.96/AntonnDvorak-StringQuartetNo.12InFMajorOp.96American-01-AllegroMaNonTroppo.flac",
+   "md5": "e69bda6b826ef6fcaba2730064159c7c",
+   "bytes": 75455956,
+   "length_s": 475.64,
+   "commons": {
+    "title": "File:Dvořák - String Quartet No. 12 in F major, Op. 96 'American' - I. Allegro ma non troppo (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_String_Quartet_No._12_in_F_major,_Op._96_%27American%27_-_I._Allegro_ma_non_troppo_(Musopen_String_Quartet).flac"
+   }
+  },
+  "am2": {
+   "book": "gatsby",
+   "file": "app/music/am2.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Dvorak_StringQuartetNo.12inFMajorOp.96/AntonnDvorak-StringQuartetNo.12InFMajorOp.96American-02-Lento.flac",
+   "md5": "9a5356706a7bf689349d3ab4a970efe5",
+   "bytes": 72971300,
+   "length_s": 471.45,
+   "commons": {
+    "title": "File:Dvořák - String Quartet No. 12 in F major, Op. 96 'American' - II. Lento (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_String_Quartet_No._12_in_F_major,_Op._96_%27American%27_-_II._Lento_(Musopen_String_Quartet).flac"
+   }
+  },
+  "am3": {
+   "book": "gatsby",
+   "file": "app/music/am3.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Dvorak_StringQuartetNo.12inFMajorOp.96/AntonnDvorak-StringQuartetNo.12InFMajorOp.96American-03-MoltoVivace.flac",
+   "md5": "6709377327166929d8695f3d3cbd5fc1",
+   "bytes": 38625555,
+   "length_s": 250.02,
+   "commons": {
+    "title": "File:Dvořák - String Quartet No. 12 in F major, Op. 96 'American' - III. Molto vivace (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_String_Quartet_No._12_in_F_major,_Op._96_%27American%27_-_III._Molto_vivace_(Musopen_String_Quartet).flac"
+   }
+  },
+  "am4": {
+   "book": "gatsby",
+   "file": "app/music/am4.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Dvorak_StringQuartetNo.12inFMajorOp.96/AntonnDvorak-StringQuartetNo.12InFMajorOp.96American-04-Finale-VivaceMaNonTroppo.flac",
+   "md5": "3b4e81d95d2619f6884a5bbaa5f23ea7",
+   "bytes": 55135418,
+   "length_s": 351.59
+  },
+  "dumka": {
+   "book": "gatsby",
+   "file": "app/music/dumka.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Dvorak_StringQuartetNo.10inEFlatOp.51/AntonnDvorak-StringQuartetNo.10InEFlatOp.51-02-Dumka.flac",
+   "md5": "64b725618aeb7dfccd05b8b1f49275c1",
+   "bytes": 73182454,
+   "length_s": 465.76,
+   "commons": {
+    "title": "File:Dvořák - String Quartet No. 10 in E flat major, Op. 51 (B92) - II. Dumka. Andante con moto - Vivace (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_String_Quartet_No._10_in_E_flat_major,_Op._51_(B92)_-_II._Dumka._Andante_con_moto_-_Vivace_(Musopen_String_Quartet).flac"
+   }
+  },
+  "romanza": {
+   "book": "gatsby",
+   "file": "app/music/romanza.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Dvorak_StringQuartetNo.10inEFlatOp.51/AntonnDvorak-StringQuartetNo.10InEFlatOp.51-03-Romanza.flac",
+   "md5": "c326e2ac7bd978e5e84b4ee6c7609609",
+   "bytes": 56985407,
+   "length_s": 367.12,
+   "commons": {
+    "title": "File:Dvořák - String Quartet No. 10 in E flat major, Op. 51 (B92) - III. Romanza. Andante con moto (Musopen String Quartet).flac",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dvo%C5%99%C3%A1k_-_String_Quartet_No._10_in_E_flat_major,_Op._51_(B92)_-_III._Romanza._Andante_con_moto_(Musopen_String_Quartet).flac"
+   }
+  },
+  "noct": {
+   "book": "gatsby",
+   "file": "app/music/noct.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Borodin_StringQuartetNo.2inDMajor/AlexanderBorodin-StringQuartetNo.2InDMajor-03-NocturneAndante.flac",
+   "md5": "f9f4f2a1d340b448168c84b0e9229e6f",
+   "bytes": 89501570,
+   "length_s": 547.36
+  },
+  "bor1b": {
+   "book": "gatsby",
+   "file": "app/music/bor1b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Borodin_StringQuartetNo.1inAMajor/AlexanderBorodin-StringQuartetNo.1InAMajor-02-AndanteConMoto.flac",
+   "md5": "58a0a89c25182ef74214b0c8eb6b76c1",
+   "bytes": 83356507,
+   "length_s": 517.83
+  }
+ }
+}

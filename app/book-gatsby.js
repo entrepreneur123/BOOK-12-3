@@ -16,13 +16,13 @@ tag:'고전 소설 · 미국 · 1925',
 banner:'img/g1.webp',feature:6,
 source:'F. Scott Fitzgerald, 『The Great Gatsby』(1925), Project Gutenberg #64317',
 sourceUrl:'https://gutenberg.pglaf.org/cache/epub/64317/pg64317.txt',
-art:'그림: 시카고 미술관 소장 퍼블릭 도메인 작품(CC0)',
+art:'그림: 시카고 미술관·메트로폴리탄 미술관 소장 퍼블릭 도메인 작품',
 artNote:'그림은 소설의 장면을 그린 것이 아니라, 소설보다 앞선 시대 미국 화가와 사진가의 작품 가운데 장의 분위기에 맞는 것을 고른 것입니다.',
 intro:[
  '“그렇게 우리는 물결을 거스르는 배처럼, 쉼 없이 과거로 떠밀리면서도 앞으로 나아간다.” 이 마지막 문장으로 기억되는 소설. 1922년 봄, 뉴욕 근교 롱아일랜드로 이사 온 닉 캐러웨이는 옆집 저택에서 밤마다 파티를 여는 남자 제이 개츠비를 알게 됩니다. 개츠비가 밤바다 건너 작은 초록 불빛을 바라보는 까닭은, 오 년 전 사랑했던 여자 데이지가 그 건너편에 살기 때문입니다.',
  '『위대한 개츠비』는 1925년에 나왔습니다. 피츠제럴드는 ‘재즈 시대’라는 말을 널리 알린 작가이고, 이 소설에는 밀주로 번 돈과 밤새 이어지는 파티, 새로 부자가 된 사람들과 대대로 부자였던 사람들 사이의 보이지 않는 선이 담겨 있습니다. 이야기는 그 여름을 두 해 뒤에 돌아보는 닉의 목소리로 전해집니다.',
  '이 판은 아홉 개의 장을 따라 줄거리와 결정적인 문장을 살리며 분량을 줄였습니다. 원문을 옮긴 문장에는 점선 밑줄을 그어 두었고, 장마다 오늘을 사는 우리에게 건네는 짧은 글을 붙였습니다.'],
-cover:{img:'img/g1.webp',cap:"차일드 해섬 〈New England Headlands〉 1899 · 시카고 미술관",
+cover:{img:'img/g1.webp',cap:"차일드 해섬 〈뉴잉글랜드의 곶〉 1899년 · 시카고 미술관",
  q:{ko:'그러니 금빛 모자를 써라, 그것이 그녀의 마음을 움직인다면. 높이 뛸 수 있다면 그녀를 위해서도 뛰어올라라. 그녀가 ‘금빛 모자를 쓰고 높이 뛰어오르는 연인이여, 당신이어야만 해요!’ 하고 외칠 때까지.',
   en:'Then wear the gold hat, if that will move her; If you can bounce high, bounce for her too, Till she cry “Lover, gold-hatted, high-bouncing lover, I must have you!”',
   who:'책머리의 제사(題詞) · 토머스 파크 딘빌리에'}},
@@ -32,7 +32,11 @@ take:[
  ['부주의한 사람들','부숴 놓고 물러나는 쪽이 아니라, 치우는 쪽에 서기.']
 ],
 ch:[
-{t:"초록 불빛",sub:"제1장에서",img:"img/g0.webp",cap:"제임스 맥닐 휘슬러 〈Nocturne: Blue and Gold—Southampton Water〉 1872 · 시카고 미술관",qAt:2,p:[
+{t:"초록 불빛",sub:"제1장에서",img:"img/g0.webp",cap:"제임스 맥닐 휘슬러 〈녹턴: 청색과 금색—사우샘프턴 워터〉 1872년 · 시카고 미술관",pics:[{at:0,img:"img/g0.webp",cap:"제임스 맥닐 휘슬러 〈녹턴: 청색과 금색—사우샘프턴 워터〉 1872년 · 시카고 미술관",f:[0.28, 0.32],w:1280,h:960},
+  {at:4,img:"img/g01b.webp",cap:"윌리엄 메릿 체이스 〈어린것을 위하여〉 1896년경 · 메트로폴리탄 미술관",f:[0.4, 0.5],w:1092,h:1252},
+  {at:7,img:"img/g01c.webp",cap:"클래런스 H. 화이트 〈분수〉 1905–1906년, 사진 · 시카고 미술관",f:[0.6, 0.6],w:817,h:1018,m:[["ripple", 0.5, 0.86, 0.3, 0.1, 0.0016, 1]]},
+  {at:11,img:"img/g01d.webp",cap:"윈슬로 호머 〈달빛, 우드 아일랜드 등대〉 1894년 · 메트로폴리탄 미술관",f:[0.55, 0.45],w:1266,h:965,fx:"stars",m:[["ripple", 0.5, 0.62, 0.5, 0.3, 0.0016, 1], ["light", 0.68, 0.4, 0.12, 0.08, 0, 0.7, 0.35]]}],
+ qAt:2,p:[
  "⟦내가 지금보다 어리고 상처받기 쉽던 시절, 아버지는 내게 충고를 하나 해 주셨고, 나는 그 뒤로 줄곧 그 말을 마음속에서 이리저리 굴려 왔다.|In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.⟧ ⟦“누군가를 비판하고 싶어질 때면,” 아버지는 말했다. “이 세상 모든 사람이 네가 누려 온 혜택을 누리지는 못했다는 걸 기억하거라.”|Whenever you feel like criticizing anyone,” he told me, “just remember that all the people in this world haven’t had the advantages that you’ve had.⟧ ⟦그래서 나는 모든 판단을 유보하는 편이다.|In consequence, I’m inclined to reserve all judgements⟧",
  "⟦그런데 이렇게 내 관용을 자랑해 놓고서, 나는 그것에도 한계가 있음을 털어놓아야겠다.|And, after boasting this way of my tolerance, I come to the admission that it has a limit.⟧ ⟦오직 개츠비만이, 이 책에 제 이름을 내준 그 사람만이 그런 내 반응에서 예외였다. 내가 꾸밈없이 경멸하는 모든 것을 대표하던 개츠비만이.|Only Gatsby, the man who gives his name to this book, was exempt from my reaction—Gatsby, who represented everything for which I have an unaffected scorn.⟧ ⟦아니, 개츠비는 끝내 괜찮았다. 개츠비를 먹잇감으로 삼은 것, 그의 꿈이 지나간 자리에 떠돌던 더러운 먼지가 한동안 나로 하여금 사람들의 덧없는 슬픔과 숨 가쁜 환희에 마음을 닫게 했을 뿐이다.|No—Gatsby turned out all right at the end; it is what preyed on Gatsby, what foul dust floated in the wake of his dreams that temporarily closed out my interest in the abortive sorrows and short-winded elations of men.⟧",
  "1915년에 뉴헤이븐에서 대학을 마치고 전쟁에 다녀오자 ⟦중서부는 이제 세상의 따뜻한 중심이 아니라 우주의 너덜너덜한 가장자리처럼 보였다|Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe⟧. 그래서 나는 동부로 가서 채권 일을 배우기로 했고, 22년 봄에 뉴욕 근교의 한 달 80달러짜리 낡은 방갈로에 혼자 짐을 풀었다. 하루 이틀 외롭던 어느 아침, 나보다 늦게 온 남자가 길에서 나를 세웠다. ⟦“웨스트에그 마을엔 어떻게 가나요?”|How do you get to West Egg village?⟧ ⟦나는 길을 알려 주었다. 그리고 걸음을 옮기면서 나는 더는 외롭지 않았다.|I told him. And as I walked on I was lonely no longer.⟧",
@@ -47,7 +51,10 @@ ch:[
  "집에 와서 마당에 앉아 있을 때였다. ⟦쉰 피트쯤 떨어진 곳에서 한 형체가 이웃 저택의 그늘에서 나와, 두 손을 주머니에 넣은 채 은빛 후춧가루 같은 별들을 바라보고 있었다.|fifty feet away a figure had emerged from the shadow of my neighbour’s mansion and was standing with his hands in his pockets regarding the silver pepper of the stars.⟧ 개츠비 본인인 듯했다. ⟦그는 어두운 바다를 향해 묘한 몸짓으로 두 팔을 뻗었고, 멀리 떨어져 있었는데도 나는 그가 떨고 있었다고 맹세할 수 있었다.|he stretched out his arms toward the dark water in a curious way, and, far as I was from him, I could have sworn he was trembling.⟧ ⟦나도 모르게 바다 쪽을 보았다. 아무것도 보이지 않았다. 작고 아득한 초록 불빛 하나, 어느 선창 끝일지도 모를 그 불빛 말고는.|Involuntarily I glanced seaward—and distinguished nothing except a single green light, minute and far away, that might have been the end of a dock.⟧ ⟦다시 개츠비를 찾았을 때 그는 사라지고 없었고, 나는 불안한 어둠 속에 다시 혼자였다.|When I looked once more for Gatsby he had vanished, and I was alone again in the unquiet darkness.⟧"],
  q:{"ko": "그것은 비범한 희망의 재능, 내가 다른 누구에게서도 본 적 없고 앞으로도 다시 찾기 어려울 낭만적인 준비성이었다.", "en": "it was an extraordinary gift for hope, a romantic readiness such as I have never found in any other person and which it is not likely I shall ever find again.", "who": "제1장"},
  note:"데이지는 가장 긴 날을 늘 기다리다 놓친다고 말하고, 같은 밤 잔디밭의 한 남자는 건너편의 작은 불빛을 향해 팔을 뻗는다. 기다리기만 하는 사람과 손을 뻗는 사람. 닉은 판단을 미루겠다며 이 장을 열지만, 데이지의 말에서 진실하지 않은 기색을 느낀 순간은 그대로 적어 둔다. 판단을 미룬다는 것은 눈을 감는 일이 아니라, 끝까지 지켜본 뒤로 판단을 넘기는 일이다."},
-{t:"재의 계곡",sub:"제2장에서",img:"img/g2.webp",cap:"앨프리드 스티글리츠 〈The Railroad Yard, Winter〉 1903, 사진 · 시카고 미술관",qAt:10,p:[
+{t:"재의 계곡",sub:"제2장에서",img:"img/g2.webp",cap:"앨프리드 스티글리츠 〈겨울의 철도 조차장〉 1903년, 사진 · 시카고 미술관",pics:[{at:0,img:"img/g2.webp",cap:"앨프리드 스티글리츠 〈겨울의 철도 조차장〉 1903년, 사진 · 시카고 미술관",f:[0.6, 0.5],w:1280,h:960},
+  {at:5,img:"img/g02b.webp",cap:"앙리 드 툴루즈로트레크 〈물랭 루주에서〉 1892–95년 · 시카고 미술관",f:[0.45, 0.45],w:843,h:736},
+  {at:9,img:"img/g02c.webp",cap:"앨프리드 스티글리츠 〈옛 뉴욕과 새 뉴욕〉 1910년, 사진 · 시카고 미술관",f:[0.42, 0.35],w:782,h:1044}],
+ qAt:10,p:[
  "⟦웨스트에그와 뉴욕 사이 중간쯤에서 자동차 도로는 서둘러 철길과 만나 4분의 1마일을 나란히 달린다. 어떤 황량한 땅에서 몸을 움츠려 비켜 가려는 것이다.|About halfway between West Egg and New York the motor road hastily joins the railroad and runs beside it for a quarter of a mile, so as to shrink away from a certain desolate area of land.⟧ ⟦이곳은 재의 계곡이다. 재가 밀처럼 자라 둔덕과 언덕과 기괴한 정원을 이루는 환상의 농장, 재가 집과 굴뚝과 피어오르는 연기의 모양을 띠다가 마침내 초월적인 노력 끝에 잿빛 사람들이 되는 곳. 그들은 가루 날리는 공기 속을 희미하게, 이미 부스러지며 움직인다.|This is a valley of ashes—a fantastic farm where ashes grow like wheat into ridges and hills and grotesque gardens; where ashes take the forms of houses and chimneys and rising smoke and, finally, with a transcendent effort, of ash-grey men, who move dimly and already crumbling through the powdery air.⟧",
  "⟦T. J. 에클버그 박사의 눈은 파랗고 거대하다. 망막 하나의 높이가 1야드다.|The eyes of Doctor T. J. Eckleburg are blue and gigantic—their retinas are one yard high.⟧ ⟦그 눈은 얼굴 없이, 존재하지 않는 코 위에 걸친 거대한 노란 안경 너머로 내다본다.|They look out of no face, but, instead, from a pair of enormous yellow spectacles which pass over a nonexistent nose.⟧ ⟦그러나 그의 눈은, 햇볕과 비 아래 칠하지 않은 숱한 날들로 조금 흐려진 채, 이 엄숙한 쓰레기장 위에서 하염없이 생각에 잠겨 있다.|But his eyes, dimmed a little by many paintless days, under sun and rain, brood on over the solemn dumping ground.⟧",
  "기차는 이곳에서 늘 적어도 1분은 멈춰 섰다. ⟦내가 톰 뷰캐넌의 정부를 처음 만난 것도 그 때문이었다.|it was because of this that I first met Tom Buchanan’s mistress.⟧ 어느 일요일 오후 톰과 함께 뉴욕행 기차를 탔는데, 잿더미 옆에서 기차가 서자 그는 벌떡 일어나 내 팔꿈치를 잡고 나를 말 그대로 끌어내렸다. ⟦“내리자고.” 그가 우겼다. “내 여자를 소개해 주고 싶어.”|We’re getting off,” he insisted. “I want you to meet my girl.⟧",
@@ -62,7 +69,10 @@ ch:[
  "자정 무렵, 톰과 머틀은 그녀에게 데이지의 이름을 입에 올릴 권리가 있느냐를 두고 언성을 높였다. ⟦“데이지! 데이지! 데이지!” 윌슨 부인이 소리쳤다. “부르고 싶을 때마다 부를 거야! 데이지! 데이—”|Daisy! Daisy! Daisy!” shouted Mrs. Wilson. “I’ll say it whenever I want to! Daisy! Dai—⟧ ⟦톰 뷰캐넌은 짧고 능숙한 동작으로, 편 손바닥으로 그녀의 코를 부러뜨렸다.|Making a short deft movement, Tom Buchanan broke her nose with his open hand.⟧ 욕실 바닥에는 피 묻은 수건이 널렸고, 그녀는 소파에서 피를 흘리며 베르사유 태피스트리 위에 잡지를 펼쳐 덮으려 애썼다. 나는 모자를 집어 들고 그 집을 나왔다. 그 뒤 나는 펜실베이니아역의 차가운 아래층에 반쯤 잠든 채 누워 네 시 기차를 기다리고 있었다."],
  q:{"ko": "나는 안에 있으면서 동시에 밖에 있었다. 삶의 무궁무진한 다채로움에 매혹되는 동시에 거부감을 느끼면서.", "en": "I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life.", "who": "제2장"},
  note:"에클버그 박사의 눈은 신의 눈이 아니라, 어느 안과 의사가 세워 두고 잊어버린 광고판이다. 그 아래에서 머틀은 드레스를 갈아입자 말투까지 바뀌고, 톰은 이름 하나를 못 견뎌 손을 든다. 닉은 그 방에 앉아서도 창밖 행인의 눈으로 그 방을 올려다본다. 휩쓸린 자리에서 반 발짝 물러난 그 시선 덕분에 그는 그날 밤 그 방을 걸어 나올 수 있었는지도 모른다."},
-{t:"푸른 정원",sub:"제3장에서",img:"img/g3.webp",cap:"모리스 프렌더개스트 〈The Terrace Bridge, Central Park〉 1901 · 시카고 미술관",qAt:7,p:[
+{t:"푸른 정원",sub:"제3장에서",img:"img/g3.webp",cap:"모리스 프렌더개스트 〈센트럴파크의 테라스 다리〉 1901년 · 시카고 미술관",pics:[{at:0,img:"img/g3.webp",cap:"모리스 프렌더개스트 〈센트럴파크의 테라스 다리〉 1901년 · 시카고 미술관",f:[0.5, 0.5],w:1280,h:960},
+  {at:5,img:"img/g03b.webp",cap:"제임스 맥닐 휘슬러 〈크레모른 정원 2번〉 1870–80년경 · 메트로폴리탄 미술관",f:[0.5, 0.6],w:1270,h:647,m:[["light", 0.5, 0.55, 0.4, 0.3, 0, 0.6, 0.25], ["sway", 0.5, 0.12, 0.5, 0.12, 0.003, 0.8]]},
+  {at:10,img:"img/g03c.webp",cap:"앨프리드 스티글리츠 〈야망의 도시〉 1910년, 사진 · 시카고 미술관",f:[0.55, 0.4],w:813,h:1067,fx:""}],
+ qAt:7,p:[
  "⟦여름밤 내내 이웃집에서 음악이 흘러나왔다. 그의 푸른 정원에서는 남자들과 아가씨들이 속삭임과 샴페인과 별들 사이를 나방처럼 오갔다.|There was music from my neighbour’s house through the summer nights. In his blue gardens men and girls came and went like moths among the whisperings and the champagne and the stars.⟧ ⟦금요일마다 뉴욕의 과일 가게에서 오렌지와 레몬 다섯 상자가 도착했고, 월요일마다 그 오렌지와 레몬은 과육 없는 반쪽 껍질의 피라미드가 되어 그의 뒷문을 나섰다.|Every Friday five crates of oranges and lemons arrived from a fruiterer in New York—every Monday these same oranges and lemons left his back door in a pyramid of pulpless halves.⟧",
  "⟦지구가 해에게서 비틀거리며 멀어질수록 불빛은 더 밝아지고, 이제 악단은 노란 칵테일 음악을 연주하며, 목소리들의 오페라는 한 음 높아진다.|The lights grow brighter as the earth lurches away from the sun, and now the orchestra is playing yellow cocktail music, and the opera of voices pitches a key higher.⟧ ⟦파티가 시작되었다.|The party has begun.⟧",
  "⟦사람들은 초대받지 않았다. 그냥 그곳에 갔다.|People were not invited—they went there.⟧ 하지만 나는 정말로 초대를 받았다. 어느 토요일 아침, 울새 알처럼 파란 제복의 운전사가 가져온 격식 갖춘 쪽지에는 그날 밤 ‘작은 파티’에 와 주면 영광이겠다는 말과 함께, 위엄 있는 필체로 제이 개츠비라는 서명이 있었다.",
@@ -79,7 +89,10 @@ ch:[
  "잠시 나는 그녀를 사랑한다고 생각했다. 하지만 고향에 정리해야 할 관계가 남아 있었다. 나는 매주 편지를 쓰고 ‘사랑을 담아, 닉’이라고 서명하고 있었다. ⟦누구나 자신에게 기본 덕목 가운데 적어도 하나는 있다고 여기는데, 내 경우는 이것이다. 나는 내가 아는 몇 안 되는 정직한 사람 가운데 하나다.|Everyone suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.⟧"],
  q:{"ko": "그 미소는 당신이 이해받고 싶은 만큼만 당신을 이해했고, 당신이 스스로를 믿고 싶은 만큼 당신을 믿었으며, 당신이 가장 좋은 모습으로 전하고 싶었던 바로 그 인상을 정확히 받았다고 확신시켜 주었다.", "en": "It understood you just so far as you wanted to be understood, believed in you as you would like to believe in yourself, and assured you that it had precisely the impression of you that, at your best, you hoped to convey.", "who": "제3장"},
  note:"조던은 남들이 알아서 피해 갈 거라 믿고 차를 몬다. 개츠비의 미소는 상대가 이해받고 싶은 만큼만 이해해 준다. 둘 다 상대가 맞춰 주리라는 기대 위에 서 있다. 그리고 닉은 고향의 여자에게 매주 ‘사랑을 담아’라고 서명하면서, 자신을 몇 안 되는 정직한 사람이라 부른다. 남의 부정직은 금방 보이고, 제 것은 늘 한 박자 늦게 보인다."},
-{t:"만 건너편",sub:"제4장에서",img:"img/g4.webp",cap:"윌리엄 글래큰스 〈At Mouquin’s〉 1905 · 시카고 미술관",qAt:9,p:[
+{t:"만 건너편",sub:"제4장에서",img:"img/g04a.webp",cap:"조지프 페넬 〈23번가 페리에서 본 뉴욕—아침 안개 속〉 1908년 · 시카고 미술관",pics:[{at:0,img:"img/g04a.webp",cap:"조지프 페넬 〈23번가 페리에서 본 뉴욕—아침 안개 속〉 1908년 · 시카고 미술관",f:[0.5, 0.55],w:700,h:543},
+  {at:4,img:"img/g4.webp",cap:"윌리엄 글래큰스 〈무캥 식당에서〉 1905년 · 시카고 미술관",f:[0.45, 0.45],w:1280,h:960,m:[['breathe',.38,.62,.12,.12,.003,1.3],['breathe',.73,.5,.1,.12,.003,1.1],['sway',.6,.15,.08,.08,.004,1.2],['light',.73,.58,.03,.03,0,2,1],['sway',.27,.07,.1,.07,.004,1.4],['breathe',.8,.78,.1,.1,.0025,1.2],['light',.9,.5,.08,.2,0,1.1,.35]]},
+  {at:6,img:"img/g04c.webp",cap:"퍼낸드 렁그런 〈카페에서〉 1882–84년 · 시카고 미술관",f:[0.3, 0.55],w:843,h:635}],
+ qAt:9,p:[
  "⟦일요일 아침, 해안을 따라 늘어선 마을들에서 교회 종이 울리는 동안, 세상과 그 정부(情婦)가 개츠비의 집으로 돌아와 그의 잔디밭에서 떠들썩하게 반짝였다.|On Sunday morning while church bells rang in the villages alongshore, the world and its mistress returned to Gatsby’s house and twinkled hilariously on his lawn.⟧ ⟦“그 사람 밀주업자래.” 그의 칵테일과 꽃들 사이 어딘가를 오가며 젊은 아가씨들이 말했다.|“He’s a bootlegger,” said the young ladies, moving somewhere between his cocktails and his flowers.⟧",
  "7월 말 어느 아침, 개츠비가 처음으로 나를 찾아왔다. 그의 크림색 차를 타고 점심을 먹으러 시내로 가던 길에, 그는 말을 끝맺지 못하고 머뭇거리더니 불쑥 물었다. ⟦“대체 나를 어떻게 생각해요?”|what’s your opinion of me, anyhow?⟧ 내가 얼버무리기 시작하자 그가 말을 끊었다. ⟦“나는 중서부의 어느 부유한 집안 아들입니다—다들 돌아가셨지만. 미국에서 자랐지만 교육은 옥스퍼드에서 받았어요. 조상들이 여러 해 동안 대대로 거기서 교육을 받았거든요. 집안 전통이지요.”|“I am the son of some wealthy people in the Middle West—all dead now. I was brought up in America but educated at Oxford, because all my ancestors have been educated there for many years. It is a family tradition.”⟧",
  "⟦그는 ‘옥스퍼드에서 교육받았다’는 말을 서둘러 넘기거나, 삼키거나, 그 말에 목이 메었다. 전에도 그 말로 애먹은 적이 있다는 듯이.|He hurried the phrase “educated at Oxford,” or swallowed it, or choked on it, as though it had bothered him before.⟧ ⟦“중서부 어디요?” 내가 무심하게 물었다. “샌프란시스코.”|“What part of the Middle West?” I inquired casually. “San Francisco.”⟧ 그 뒤로는 유럽의 수도들에서 젊은 라자처럼 살았다고 했다. ⟦“보석을, 주로 루비를 모으고, 큰 짐승을 사냥하고, 그림도 조금 그리고, 오로지 나만을 위한 일들을 하면서, 오래전 내게 일어난 아주 슬픈 일을 잊으려 애썼지요.”|collecting jewels, chiefly rubies, hunting big game, painting a little, things for myself only, and trying to forget something very sad that had happened to me long ago.⟧",
@@ -92,7 +105,10 @@ ch:[
  "조던의 말로는, 개츠비는 데이지의 이름이라도 볼까 하여 몇 년이나 시카고 신문을 읽어 왔다. 데이지에게는 알리지 말고, 그저 차 마시러 초대하면 된다고 했다. ⟦개츠비나 톰 뷰캐넌과 달리, 내게는 어두운 처마 장식과 눈부신 간판들을 따라 몸 없는 얼굴이 떠다니는 여자가 없었다. 그래서 나는 곁에 있는 여자를 끌어당기며 팔에 힘을 주었다.|Unlike Gatsby and Tom Buchanan, I had no girl whose disembodied face floated along the dark cornices and blinding signs, and so I drew up the girl beside me, tightening my arms.⟧"],
  q:{"ko": "그는 오 년을 기다렸고, 저택을 사서 아무렇게나 날아드는 나방들에게 별빛을 나누어 주었다—어느 오후 낯선 사람의 정원으로 ‘건너올’ 수 있기 위해서.", "en": "He had waited five years and bought a mansion where he dispensed starlight to casual moths—so that he could “come over” some afternoon to a stranger’s garden.", "who": "제4장"},
  note:"개츠비는 훈장과 사진까지 꺼내 보인 뒤에야 부탁이 있다고 말하고, 그 부탁마저 조던의 입을 빌린다. 내용은 단순하다. 이웃집으로 그녀를 차 마시러 불러 달라는 것, 그리고 자기가 잠깐 건너가게 해 달라는 것. 오래 품은 말일수록 무대가 커지고, 무대가 커질수록 정작 할 말은 작아진다. 저택 한 채가 남의 집 정원으로 건너가기 위한 핑계였다."},
-{t:"셔츠와 시계",sub:"제5장에서",img:"img/g5.webp",cap:"존 헨리 트와크트먼 〈The White Bridge〉 1895년 이후 · 시카고 미술관",qAt:9,p:[
+{t:"셔츠와 시계",sub:"제5장에서",img:"img/g5.webp",cap:"존 헨리 트와크트먼 〈하얀 다리〉 1895년 이후 · 시카고 미술관",pics:[{at:0,img:"img/g5.webp",cap:"존 헨리 트와크트먼 〈하얀 다리〉 1895년 이후 · 시카고 미술관",f:[0.5, 0.5],w:1280,h:960},
+  {at:1,img:"img/g05b.webp",cap:"윈슬로 호머 〈걷히는 폭풍, 메인 해안〉 1894년 · 시카고 미술관",f:[0.45, 0.6],w:843,h:592,fx:"rain",m:[["drift", 0.5, 0.25, 0.5, 0.25, 0.005, 0.9], ["ripple", 0.5, 0.72, 0.5, 0.12, 0.0016, 1.2]]},
+  {at:7,img:"img/g05d.webp",cap:"제임스 맥닐 휘슬러 〈녹턴: 배터시의 템스강〉 1878년 · 메트로폴리탄 미술관",f:[0.5, 0.55],w:1271,h:845,fx:"rain",m:[["ripple", 0.5, 0.72, 0.5, 0.25, 0.0014, 0.9], ["drift", 0.5, 0.2, 0.5, 0.2, 0.003, 0.5]]}],
+ qAt:9,p:[
  "그날 밤 새벽 두 시에 웨스트에그로 돌아오니, 개츠비의 집이 탑에서 지하실까지 온통 불을 밝히고 있었다. 내일 데이지를 차 마시러 초대하겠다고 하자 그는 폐를 끼치고 싶지 않다고 했다. 모레가 어떠냐고 묻자 그는 잠시 생각하더니 마지못한 듯 말했다. ⟦“잔디를 좀 깎고 싶군요.”|“I want to get the grass cut,”⟧ 덥수룩한 내 잔디밭과 잘 손질된 그의 잔디밭 사이에는 선명한 경계선이 있었다. ⟦그가 말한 건 내 잔디일 거라고 나는 짐작했다.|I suspected that he meant my grass.⟧",
  "이튿날 데이지에게 전화해 차를 마시러 오라고 하면서 톰은 데려오지 말라고 두 번 일렀더니, ⟦“‘톰’이 누군데요?” 그녀가 천진하게 물었다.|“Who is ‘Tom’?” she asked innocently.⟧ 약속한 날은 비가 억수같이 쏟아졌다. 개츠비가 보낸 사람이 내 잔디를 깎았고, 두 시에는 그의 집에서 꽃이 온실째 건너왔다. 한 시간 뒤, ⟦흰 플란넬 양복에 은빛 셔츠, 금빛 넥타이 차림의 개츠비가 서둘러 들어왔다. 그는 창백했고, 눈 밑에는 잠 못 이룬 거무스름한 흔적이 있었다.|Gatsby in a white flannel suit, silver shirt, and gold-coloured tie, hurried in. He was pale, and there were dark signs of sleeplessness beneath his eyes.⟧",
  "그는 넋 나간 눈으로 책장을 넘기다가 일어나 집에 가겠다고 했다. ⟦“아무도 차 마시러 안 와요. 너무 늦었어요!”|“Nobody’s coming to tea. It’s too late!”⟧ ⟦“바보 같은 소리 말아요. 이제 겨우 4시 2분 전이에요.”|“Don’t be silly; it’s just two minutes to four.”⟧ 그 순간 차 소리가 들렸다. 마당으로 나가 보니 ⟦라벤더색 삼각 모자 아래 비스듬히 기울어진 데이지의 얼굴이 밝고 황홀한 미소를 띠고 나를 내다보았다.|Daisy’s face, tipped sideways beneath a three-cornered lavender hat, looked out at me with a bright ecstatic smile.⟧",
@@ -104,8 +120,12 @@ ch:[
  "작별 인사를 하러 갔을 때 개츠비의 얼굴에는 당혹한 기색이 돌아와 있었다. ⟦거의 오 년! 그날 오후에도 데이지가 그의 꿈에 못 미치는 순간들이 분명 있었을 것이다—그녀의 잘못이 아니라, 그의 환상이 지닌 거대한 생명력 때문에.|Almost five years! There must have been moments even that afternoon when Daisy tumbled short of his dreams—not through her own fault, but because of the colossal vitality of his illusion.⟧ ⟦그것은 그녀를 넘어서, 모든 것을 넘어서 있었다.|It had gone beyond her, beyond everything.⟧",
  "⟦그들은 나를 잊고 있었다.|They had forgotten me⟧ ⟦나는 한 번 더 그들을 보았고, 그들은 강렬한 삶에 사로잡힌 채 아득하게 나를 마주 보았다. 그러고 나서 나는 방을 나와 대리석 계단을 내려가 빗속으로 걸어 나갔고, 그들을 그곳에 함께 남겨 두었다.|I looked once more at them and they looked back at me, remotely, possessed by intense life. Then I went out of the room and down the marble steps into the rain, leaving them there together.⟧"],
  q:{"ko": "어떤 불길도, 어떤 싱그러움도 한 남자가 자신의 유령 같은 마음속에 쌓아 둘 수 있는 것에 맞설 수는 없다.", "en": "No amount of fire or freshness can challenge what a man can store up in his ghostly heart.", "who": "제5장"},
- note:"오 년을 기다린 재회에서 개츠비가 처음 한 일은 시계를 떨어뜨릴 뻔한 것이고, 데이지가 운 것은 셔츠 앞에서였다. 큰 감정은 늘 엉뚱한 물건에 걸려 넘어진다. 그리고 바라던 사람이 눈앞에 온 날, 건너편 부두의 초록 불빛은 그냥 불빛으로 돌아간다. 오래 그리워한 것을 손에 넣는 순간 무언가 하나는 반드시 줄어든다는 것을, 이 장은 숨기지 않는다."},
-{t:"슈피리어 호의 소년",sub:"제6장에서",img:"img/g6.webp",cap:"제임스 맥닐 휘슬러 〈Grey and Silver: Old Battersea Reach〉 1863 · 시카고 미술관",qAt:7,p:[
+ note:"오 년을 기다린 재회에서 개츠비는 벽난로 위 시계를 떨어뜨릴 뻔했고, 데이지가 운 것은 셔츠 앞에서였다. 큰 감정은 늘 엉뚱한 물건에 걸려 넘어진다. 그리고 바라던 사람이 눈앞에 온 날, 건너편 부두의 초록 불빛은 그냥 불빛으로 돌아간다. 오래 그리워한 것을 손에 넣는 순간 무언가 하나는 반드시 줄어든다는 것을, 이 장은 숨기지 않는다."},
+{t:"슈피리어 호의 소년",sub:"제6장에서",img:"img/g6.webp",cap:"제임스 맥닐 휘슬러 〈회색과 은색: 옛 배터시 강변〉 1863년 · 시카고 미술관",pics:[{at:0,img:"img/g6.webp",cap:"제임스 맥닐 휘슬러 〈회색과 은색: 옛 배터시 강변〉 1863년 · 시카고 미술관",f:[0.6, 0.6],w:1280,h:960},
+  {at:2,img:"img/g06b.webp",cap:"윈슬로 호머 〈하루의 끝, 애디론댁〉 1890년 · 시카고 미술관",f:[0.5, 0.6],w:826,h:573,m:[["ripple", 0.5, 0.75, 0.5, 0.22, 0.0016, 1], ["sway", 0.8, 0.3, 0.2, 0.25, 0.003, 0.8]]},
+  {at:4,img:"img/g06c.webp",cap:"앨프리드 스티글리츠 〈출발선으로, 모리스 파크〉 1904년, 사진 · 시카고 미술관",f:[0.6, 0.55],w:804,h:928},
+  {at:7,img:"img/g06d.webp",cap:"존 앳킨슨 그림쇼 〈밤의 오솔길〉 1872년 · 시카고 미술관",f:[0.4, 0.6],w:843,h:1130,m:[["sway", 0.5, 0.22, 0.5, 0.22, 0.003, 0.7]]}],
+ qAt:7,p:[
  "⟦제임스 개츠—그것이 실제로, 적어도 법적으로는 그의 이름이었다.|James Gatz—that was really, or at least legally, his name.⟧ 노스다코타 출신의 그는 열일곱 살에, 댄 코디의 요트가 슈피리어 호에서 가장 위험한 여울 위에 닻을 내리는 것을 본 순간 이름을 바꾸었다. ⟦그날 오후 찢어진 초록 저지와 캔버스 바지 차림으로 해변을 어슬렁거리던 것은 제임스 개츠였지만, 노 젓는 배를 빌려 투올로미호까지 저어 가서, 바람이 불면 반 시간 안에 배가 두 동강 날 수도 있다고 코디에게 알린 것은 이미 제이 개츠비였다.|It was James Gatz who had been loafing along the beach that afternoon in a torn green jersey and a pair of canvas pants, but it was already Jay Gatsby who borrowed a rowboat, pulled out to the Tuolomee, and informed Cody that a wind might catch him and break him up in half an hour.⟧",
  "그의 부모는 무기력하고 변변치 못한 농사꾼이었고, 그의 상상력은 한 번도 그들을 부모로 받아들인 적이 없었다. ⟦진실은, 롱아일랜드 웨스트에그의 제이 개츠비가 자기 자신에 대한 플라톤적 관념에서 솟아났다는 것이다.|The truth was that Jay Gatsby of West Egg, Long Island, sprang from his Platonic conception of himself.⟧ ⟦그래서 그는 열일곱 살 소년이 지어낼 법한 바로 그런 제이 개츠비를 지어냈고, 이 관념에 끝까지 충실했다.|So he invented just the sort of Jay Gatsby that a seventeen-year-old boy would be likely to invent, and to this conception he was faithful to the end.⟧",
  "그는 일 년 넘게 슈피리어 호 남쪽 기슭을 떠돌며 조개를 캐고 연어를 잡았다. 밤이면 기괴하고 환상적인 공상들이 그를 찾아왔다. ⟦그 몽상들은 현실의 비현실성에 대한 만족스러운 암시였고, 세상의 반석이 요정의 날개 위에 단단히 세워져 있다는 약속이었다.|they were a satisfactory hint of the unreality of reality, a promise that the rock of the world was founded securely on a fairy’s wing.⟧ 그리고 그날, ⟦노에 기대 쉬며 난간 두른 갑판을 올려다보던 어린 개츠에게, 그 요트는 세상의 모든 아름다움과 화려함을 뜻했다.|To young Gatz, resting on his oars and looking up at the railed deck, that yacht represented all the beauty and glamour in the world.⟧",
@@ -117,7 +137,11 @@ ch:[
  "⟦그래서 그는 별에 부딪혀 울린 소리굽쇠에 귀 기울이며 잠시 더 기다렸다. 그러고는 그녀에게 입 맞추었다. 그의 입술이 닿자 그녀는 그를 위해 꽃처럼 피어났고, 화신(化身)은 완성되었다.|So he waited, listening for a moment longer to the tuning-fork that had been struck upon a star. Then he kissed her. At his lips’ touch she blossomed for him like a flower and the incarnation was complete.⟧ 그의 이야기를 들으며 나는 오래전 어디선가 들은 무언가를 떠올릴 뻔했다. ⟦그러나 입술에서는 아무 소리도 나오지 않았고, 내가 거의 기억해 낼 뻔했던 것은 영원히 전할 수 없는 것이 되었다.|But they made no sound, and what I had almost remembered was uncommunicable forever.⟧"],
  q:{"ko": "과거를 되풀이할 수 없다고요? … 아니, 물론 할 수 있지요!", "en": "Can’t repeat the past?…Why of course you can!", "who": "개츠비의 말, 제6장"},
  note:"열일곱 살의 제임스 개츠는 노를 저어 요트로 가는 사이 새 이름을 입었다. 그 이름에 걸맞은 집과 셔츠와 파티를 갖춘 지금, 그가 바라는 것은 오 년 전 그 가을밤으로 돌아가는 것뿐이다. 과거를 되돌리려는 사람이 정말 붙잡고 싶은 것은 대개 그때의 자기 자신이다. 닉이 무언가를 기억해 내려다 놓친 것처럼, 지나간 시간은 같은 모양으로 돌아오지 않는다."},
-{t:"가장 더운 날",sub:"제7장에서",img:"img/g7.webp",cap:"윌리엄 메릿 체이스 〈A City Park〉 1887년경 · 시카고 미술관",qAt:4,p:[
+{t:"가장 더운 날",sub:"제7장에서",img:"img/g7.webp",cap:"윌리엄 메릿 체이스 〈도시의 공원〉 1887년경 · 시카고 미술관",pics:[{at:0,img:"img/g7.webp",cap:"윌리엄 메릿 체이스 〈도시의 공원〉 1887년경 · 시카고 미술관",f:[0.45, 0.55],w:1280,h:960},
+  {at:6,img:"img/g07b.webp",cap:"앨프리드 스티글리츠 〈레이크조지, 오크론〉 1912–13년, 사진 · 시카고 미술관",f:[0.5, 0.5],w:826,h:658},
+  {at:10,img:"img/g07c.webp",cap:"조지 이니스 〈풍경, 해 질 녘〉 1887–89년 · 시카고 미술관",f:[0.5, 0.5],w:843,h:517,m:[["light", 0.5, 0.3, 0.4, 0.15, 0, 0.5, 0.3]]},
+  {at:13,img:"img/g07d.webp",cap:"조지 이니스 〈월출〉 1891년 · 시카고 미술관",f:[0.45, 0.45],w:843,h:1011,fx:"stars"}],
+ qAt:4,p:[
  "⟦개츠비를 향한 호기심이 절정에 이르렀을 때, 어느 토요일 밤 그의 집에 불이 켜지지 않았다.|It was when curiosity about Gatsby was at its highest that the lights in his house failed to go on one Saturday night⟧ 그는 일주일 전 하인들을 모두 내보내고 울프심이 챙겨 주려는 사람들로 바꿔 들였다. 다음 날 전화로 그가 말했다. ⟦“입이 무거운 사람이 필요했어요. 데이지가 꽤 자주 오거든요. 오후에요.”|I wanted somebody who wouldn’t gossip. Daisy comes over quite often—in the afternoons.⟧ ⟦그러니까 그 거대한 객줏집 전체가, 그녀 눈에 어린 못마땅함 하나에 카드로 지은 집처럼 무너져 내린 것이었다.|So the whole caravansary had fallen in like a card house at the disapproval in her eyes.⟧",
  "⟦이튿날은 찌는 듯했다. 여름의 거의 마지막 날이었고, 틀림없이 가장 더운 날이었다.|The next day was broiling, almost the last, certainly the warmest, of the summer.⟧ 나는 개츠비와 함께 뷰캐넌 저택을 찾아갔다. ⟦차양으로 그늘을 잘 드리운 방은 어둡고 서늘했다. 데이지와 조던은 커다란 소파 위에 누워 있었다. 선풍기의 노래하는 바람에 맞서 제 흰 드레스를 짓누르고 있는 은빛 우상들처럼.|The room, shadowed well with awnings, was dark and cool. Daisy and Jordan lay upon an enormous couch, like silver idols weighing down their own white dresses against the singing breeze of the fans.⟧ 톰이 마실 것을 만들러 나가자 데이지는 개츠비에게 다가가 그의 얼굴을 끌어당겨 입을 맞추었다. ⟦“내가 당신 사랑하는 거 알죠.” 그녀가 속삭였다.|You know I love you,” she murmured.⟧",
  "점심 자리에서 ⟦“오늘 오후엔 뭘 하고 지내지?” 데이지가 외쳤다. “그다음 날은, 또 앞으로 삼십 년은?”|What’ll we do with ourselves this afternoon?” cried Daisy, “and the day after that, and the next thirty years?⟧ 그녀는 시내에 가자고 졸랐다. ⟦개츠비의 눈길이 그녀에게로 흘러갔다. “아, 당신은 참 시원해 보여요.” 그녀가 외쳤다.|Gatsby’s eyes floated toward her. “Ah,” she cried, “you look so cool.⟧ ⟦그녀는 그에게 사랑한다고 말해 버린 것이었고, 톰 뷰캐넌은 그것을 보았다.|She had told him that she loved him, and Tom Buchanan saw.⟧ 톰은 서둘러, 다 같이 시내로 가자고 했다.",
@@ -135,7 +159,11 @@ ch:[
  "나는 집 쪽을 살피러 돌아갔다. 식료품실 창의 블라인드 틈으로 보니, 데이지와 톰이 식은 프라이드치킨 한 접시를 사이에 두고 부엌 식탁에 마주 앉아 있었다. ⟦누가 보아도 그들이 함께 무언가를 꾸미고 있다고 말했을 것이다.|anybody would have said that they were conspiring together.⟧ 개츠비는 데이지가 잠자리에 들 때까지 여기서 기다리겠다고 했다. ⟦그래서 나는 걸어 나왔고, 그를 달빛 속에 그대로 서 있게 두었다. 아무것도 아닌 것을 지키는 그를.|So I walked away and left him standing there in the moonlight—watching over nothing.⟧"],
  q:{"ko": "그녀 목소리엔 돈이 가득해요.", "en": "Her voice is full of money", "who": "개츠비의 말, 제7장"},
  note:"이 장에서 결정적인 장면은 고함이 오가는 플라자 호텔이 아니라 그 뒤의 부엌이다. 식은 치킨을 앞에 둔 두 사람은 행복하지도 불행하지도 않은데, 그 덤덤함이 밖에서 밤새 기다리는 사람을 지운다. 누가 옳은지 가리는 말다툼보다, 다툼이 끝난 뒤 누가 누구 곁에 앉아 있는지가 관계를 더 정확히 말해 줄 때가 있다."},
-{t:"수영장",sub:"제8장에서",img:"img/g8.webp",cap:"차일드 해섬 〈The Little Pond, Appledore〉 1890 · 시카고 미술관",qAt:6,p:[
+{t:"수영장",sub:"제8장에서",img:"img/g08a.webp",cap:"에드바르 뭉크 〈창가의 소녀〉 1893년 · 시카고 미술관",pics:[{at:0,img:"img/g08a.webp",cap:"에드바르 뭉크 〈창가의 소녀〉 1893년 · 시카고 미술관",f:[0.62, 0.4],w:825,h:1246,fx:""},
+  {at:5,img:"img/g08b.webp",cap:"차일드 해섬 〈생클루〉 1889년 · 시카고 미술관",f:[0.55, 0.55],w:783,h:489},
+  {at:8,img:"img/g08c.webp",cap:"앨프리드 스티글리츠 〈인간의 손〉 1902년, 사진 · 시카고 미술관",f:[0.5, 0.45],w:815,h:615,fx:"dust:cool",m:[["drift", 0.48, 0.22, 0.12, 0.22, 0.006, 1.1]]},
+  {at:11,img:"img/g8.webp",cap:"차일드 해섬 〈작은 연못, 애플도어〉 1890년 · 시카고 미술관",f:[0.5, 0.6],w:1280,h:960,m:[['ripple',.55,.68,.35,.07,.0015,1],['sway',.5,.88,.5,.12,.003,1.1],['drift',.5,.2,.5,.2,.003,.6]]}],
+ qAt:6,p:[
  "⟦밤새 잠을 이룰 수 없었다. 해협에서는 무적이 쉬지 않고 신음했고, 나는 기괴한 현실과 사납고 무서운 꿈 사이에서 반쯤 앓으며 뒤척였다.|I couldn’t sleep all night; a foghorn was groaning incessantly on the Sound, and I tossed half-sick between grotesque reality and savage, frightening dreams.⟧ 새벽녘 나는 개츠비에게 건너갔다. ⟦“아무 일도 없었어요.” 그가 힘없이 말했다. “기다렸는데, 네 시쯤 그녀가 창가에 와서 잠깐 서 있다가 불을 껐어요.”|Nothing happened,” he said wanly. “I waited, and about four o’clock she came to the window and stood there for a minute and then turned out the light.⟧ 나는 떠나 있으라고 했지만 그는 데이지를 두고 갈 수 없었다.",
  "바로 그 밤, 그는 내게 젊은 날의 이야기를 들려주었다. 데이지는 그가 처음 알게 된 ‘좋은 집안’ 아가씨였다. 그는 캠프 테일러의 장교로 그녀 집에 드나들었다. 그는 무일푼이었다. ⟦결국 고요한 10월의 어느 밤 그는 데이지를 가졌다. 그녀의 손을 잡을 진짜 자격이 없었기에 가진 것이었다.|eventually he took Daisy one still October night, took her because he had no real right to touch her hand.⟧",
  "그는 가질 수 있는 만큼 갖고 떠날 생각이었을지도 모른다. 그러나 ⟦이제 그는 자신이 성배를 좇는 일에 몸을 바쳤다는 걸 알게 되었다.|now he found that he had committed himself to the following of a grail.⟧ ⟦그는 그녀와 결혼한 것처럼 느꼈다. 그게 다였다.|He felt married to her, that was all.⟧ ⟦개츠비는 부가 가두어 지켜 주는 젊음과 신비를, 수많은 옷의 싱그러움을, 그리고 은처럼 빛나며 가난한 이들의 뜨거운 몸부림 위에서 안전하고 당당한 데이지를 압도적으로 의식했다.|Gatsby was overwhelmingly aware of the youth and mystery that wealth imprisons and preserves, of the freshness of many clothes, and of Daisy, gleaming like silver, safe and proud above the hot struggles of the poor.⟧",
@@ -151,7 +179,11 @@ ch:[
  "운전사는 총소리를 들었다. 역에서 곧장 달려온 나와 운전사, 집사, 정원사, 넷이서 수영장으로 내려갔다. 매트리스가 물 위를 떠가고 있었다. ⟦한 무리의 나뭇잎이 닿자 매트리스는 천천히 돌며, 측량기의 다리처럼 물속에 가느다란 붉은 원을 그렸다.|The touch of a cluster of leaves revolved it slowly, tracing, like the leg of transit, a thin red circle in the water.⟧ ⟦우리가 개츠비를 데리고 집으로 향하기 시작한 뒤에야 정원사가 조금 떨어진 풀밭에서 윌슨의 시신을 발견했고, 참극은 완결되었다.|It was after we started with Gatsby toward the house that the gardener saw Wilson’s body a little way off in the grass, and the holocaust was complete.⟧"],
  q:{"ko": "그 사람들은 썩어 빠진 족속이에요. … 당신 하나가 그 무리 전부를 합친 것만큼 값어치가 있어요.", "en": "They’re a rotten crowd,…You’re worth the whole damn bunch put together.", "who": "닉의 말, 제8장"},
  note:"개츠비는 여름 내내 한 번도 쓰지 않은 수영장에 마지막 날에야 들어간다. 오지 않을 전화를 기다리면서. 닉은 그를 처음부터 끝까지 못마땅해했지만, 헤어지기 직전 돌아서서 한 번 칭찬한다. 그 말을 해 둔 것을 그는 두고두고 다행으로 여긴다. 하려던 말은 다음 기회가 오리라 믿을 때 가장 쉽게 미뤄진다."},
-{t:"물결을 거슬러",sub:"제9장에서",img:"img/g9.webp",cap:"윌리엄 메릿 체이스 〈Wind-Swept Sands〉 1894 · 시카고 미술관",qAt:5,p:[
+{t:"물결을 거슬러",sub:"제9장에서",img:"img/g9.webp",cap:"윌리엄 메릿 체이스 〈바람 부는 모래밭〉 1894년 · 시카고 미술관",pics:[{at:0,img:"img/g9.webp",cap:"윌리엄 메릿 체이스 〈바람 부는 모래밭〉 1894년 · 시카고 미술관",f:[0.5, 0.55],w:1280,h:960},
+  {at:2,img:"img/g09b.webp",cap:"빌헬름 함메르쇠이 〈달빛, 스트란가데 30번지〉 1900–1906년 · 메트로폴리탄 미술관",f:[0.45, 0.45],w:1268,h:1013,fx:""},
+  {at:8,img:"img/g09d.webp",cap:"조지 가드너 시먼스 〈겨울 해〉 1909년경 · 시카고 미술관",f:[0.55, 0.5],w:843,h:556,m:[["ripple", 0.55, 0.62, 0.3, 0.2, 0.0016, 1]]},
+  {at:11,img:"img/g09e.webp",cap:"데이비드 존슨 케네디 〈항구 어귀—달빛〉 1881년 · 메트로폴리탄 미술관",f:[0.48, 0.55],w:1280,h:767,fx:"stars",m:[["ripple", 0.5, 0.78, 0.5, 0.18, 0.0015, 1], ["light", 0.83, 0.58, 0.04, 0.05, 0, 1, 0.6]]}],
+ qAt:5,p:[
  "⟦두 해가 지난 지금, 그날의 나머지와 그날 밤과 이튿날은 개츠비의 현관문을 끝없이 드나들던 경찰과 사진기자와 신문기자들의 행렬로만 기억된다.|After two years I remember the rest of that day, and that night and the next day, only as an endless drill of police and photographers and newspaper men in and out of Gatsby’s front door.⟧ 검시 심리에서 윌슨은 ‘슬픔으로 실성한’ 사람으로 정리되었다. ⟦나는 어느새 개츠비의 편에, 혼자 서 있었다.|I found myself on Gatsby’s side, and alone.⟧",
  "그를 발견하고 30분 뒤 데이지에게 전화했지만, 그녀와 톰은 이미 짐을 챙겨 떠난 뒤였다. ⟦그의 항의는 내 머릿속에서 계속되었다.|his protest continued in my brain⟧ ⟦“이봐요, 친구, 나한테 누군가를 데려와 줘야 해요. 애써 줘야 해요. 혼자서는 이걸 견딜 수 없어요.”|Look here, old sport, you’ve got to get somebody for me. You’ve got to try hard. I can’t go through this alone.⟧ 울프심은 오지 않겠다는 편지를 보내왔다.",
  "사흘째 되던 날, 미네소타에서 헨리 C. 개츠가 전보를 보내고 달려왔다. ⟦개츠비의 아버지였다. 엄숙한 노인으로, 몹시 무력하고 당황한 모습이었으며, 따뜻한 9월인데도 길고 값싼 외투를 껴입고 있었다.|It was Gatsby’s father, a solemn old man, very helpless and dismayed, bundled up in a long cheap ulster against the warm September day.⟧ ⟦“지미를 어디 두었소?”|Where have they got Jimmy?⟧ 아들을 보고 나와 처음으로 홀의 높이와 화려함을 둘러보았고, ⟦그의 슬픔에는 경외 어린 자부심이 섞이기 시작했다.|his grief began to be mixed with an awed pride.⟧",
@@ -167,7 +199,7 @@ ch:[
  "⟦그리고 거기 앉아 오래된 미지의 세계를 곱씹고 있자니, 데이지네 부두 끝의 초록 불빛을 처음 알아보았을 때 개츠비가 느꼈을 경이가 떠올랐다.|And as I sat there brooding on the old, unknown world, I thought of Gatsby’s wonder when he first picked out the green light at the end of Daisy’s dock.⟧ ⟦그는 먼 길을 와서 이 푸른 잔디밭에 이르렀고, 그의 꿈은 너무 가까워 보여 놓칠 리 없을 것 같았으리라. 그는 그 꿈이 이미 자기 뒤에 있다는 걸 몰랐다. 도시 너머 저 광막한 어둠 어딘가, 공화국의 어두운 들판이 밤 아래 굽이치는 그곳에.|He had come a long way to this blue lawn, and his dream must have seemed so close that he could hardly fail to grasp it. He did not know that it was already behind him, somewhere back in that vast obscurity beyond the city, where the dark fields of the republic rolled on under the night.⟧",
  "⟦개츠비는 초록 불빛을 믿었다. 해마다 우리 앞에서 멀어져 가는 그 황홀한 미래를. 그때는 그것이 우리를 피해 갔지만, 상관없다. 내일 우리는 더 빨리 달리고, 더 멀리 팔을 뻗을 것이다…… 그리고 어느 맑은 아침에——|Gatsby believed in the green light, the orgiastic future that year by year recedes before us. It eluded us then, but that’s no matter—tomorrow we will run faster, stretch out our arms further … And one fine morning—⟧ ⟦그렇게 우리는 물결을 거스르는 배처럼, 쉼 없이 과거로 떠밀리면서도 앞으로 나아간다.|So we beat on, boats against the current, borne back ceaselessly into the past.⟧"],
  q:{"ko": "친구에 대한 우정은 그가 살아 있을 때 보여 주는 법을 배웁시다. 죽은 뒤가 아니라. … 그 뒤로는 모든 걸 내버려 두는 게 내 원칙이오.", "en": "Let us learn to show our friendship for a man when he is alive and not after he is dead,…After that my own rule is to let everything alone.", "who": "마이어 울프심의 말, 제9장"},
- note:"개츠비의 장례식에 간 사람은 닉과 개츠비의 아버지, 목사, 하인 너덧과 우편배달부, 그리고 이름도 모르는 안경 쓴 남자뿐이었다. 수백 명이 드나들던 집이었다. 살아 있을 때 우정을 보이자고 말한 울프심도 오지 않았다. 내 곁에 누가 있는지는 붐비는 날보다 아무도 오지 않는 날에 드러난다. 그날 닉이 한 일은 대단하지 않았다. 남들이 받지 않는 전화를 몇 통 더 걸었을 뿐이다."}
+ note:"개츠비의 장례식에 간 사람은 닉과 개츠비의 아버지, 목사, 하인 너덧과 우편배달부, 그리고 이름도 모르는 안경 쓴 남자뿐이었다. 수백 명이 드나들던 집이었다. 살아 있을 때 우정을 보이자고 말한 울프심도 오지 않았다. 내 곁에 누가 있는지는 붐비는 날보다 아무도 오지 않는 날에 드러난다. 그 며칠 동안 닉이 한 일은 대단하지 않았다. 아무도 받지 않는 전화를 걸고, 장례식 날 아침 울프심을 찾아가고, 목사에게 조금만 더 기다려 달라고 했을 뿐이다."}
 ]};
 /* 등장인물 — ch: 이 앱에서 이름이 처음 나오는 장(1부터). 리더에서는 지금 읽는 장까지 나온 인물만 보여 준다.
    main: 책 소개 화면에도 보여 줄 중심인물. 설명은 원문(Gutenberg #64317)에서 확인한 사실만, 그 인물이 처음 나오는 대목 기준으로. */
@@ -190,7 +222,7 @@ window.BOOK.cast=[
 window.BOOK.after={
  plot:['1922년 봄, 닉 캐러웨이는 뉴욕 근교 웨스트에그의 작은 집으로 이사 온다. 옆집 대저택의 주인 개츠비는 여름밤마다 수백 명이 드나드는 파티를 열지만, 정작 그를 아는 사람은 없다. 만 건너편 이스트에그에는 닉의 먼 친척 데이지가 남편 톰과 산다. 톰에게는 재의 계곡 정비소 주인의 아내 머틀이라는 정부가 있다.',
   '조던 베이커에게서 닉은 개츠비의 비밀을 듣는다. 1917년 루이빌에서 장교 개츠비와 데이지는 사랑했고, 그가 전쟁에 나간 사이 데이지는 톰과 결혼했다. 개츠비의 저택도, 파티도, 만 건너편이 보이는 자리도 모두 데이지를 다시 만나기 위한 것이었다. 닉의 집에서 다시 만난 두 사람은 오 년의 시간을 거슬러 오르는 듯하다.',
-  '가장 더운 날, 플라자 호텔의 방에서 개츠비는 데이지가 톰을 사랑한 적이 없다고 말해 주기를 바라지만, 데이지는 끝내 그렇게 말하지 못한다. 돌아오는 길에 개츠비의 차를 몰던 데이지가 머틀을 치어 죽게 한다. 개츠비는 그 책임을 대신 지려 하고, 톰에게서 차 주인을 들은 윌슨은 수영장에 있던 개츠비를 쏜 뒤 자신도 목숨을 끊는다. 수백 명이 드나들던 집의 장례식에는 몇 사람만 온다. 닉은 동부를 떠나며 초록 불빛을 생각한다.'],
+  '가장 더운 날, 플라자 호텔의 방에서 개츠비는 데이지가 톰을 사랑한 적이 없다고 말해 주기를 바란다. 데이지는 마지못해 그렇게 말하지만, 곧 “한때는 그 사람도 사랑했어요”라며 물러선다. 돌아오는 길에 개츠비의 차를 몰던 데이지가 머틀을 치어 죽게 한다. 개츠비는 그 책임을 대신 지려 하고, 톰에게서 차 주인을 들은 윌슨은 수영장에 있던 개츠비를 쏜 뒤 자신도 목숨을 끊는다. 수백 명이 드나들던 집의 장례식에는 몇 사람만 온다. 닉은 동부를 떠나며 초록 불빛을 생각한다.'],
  says:[{h:'과거는 되풀이할 수 없다',p:'“과거를 되풀이할 수 없다고요? … 아니, 물론 할 수 있지요!” 개츠비의 이 말은 소설 전체가 품은 질문이다. 그는 오 년 전의 한순간을 되찾으려고 모든 것을 바꾸었지만, 시간은 그가 바라던 데이지가 아니라 지금의 데이지를 돌려준다.'},
   {h:'꿈의 크기와 그 꿈이 향한 곳',p:'가난한 농부의 아들 제임스 개츠는 스스로 ‘제이 개츠비’라는 인물을 지어냈다. 소설은 그 상상력과 희망의 크기를 아름답게 그리면서도, 그것이 돈과 한 사람의 환상으로 모일 때 얼마나 쉽게 부서지는지 보여 준다.'},
   {h:'부주의한 사람들',p:'닉은 톰과 데이지를 ‘부주의한 사람들’이라고 부른다. 물건과 사람을 부숴 놓고 돈과 무관심 속으로 물러나 남이 치우게 하는 사람들. 화려한 세계의 가장 큰 비용은 늘 그 바깥의 사람이 치른다.'}],
@@ -201,56 +233,92 @@ window.BOOK.after={
   {h:'상징으로 읽기',p:'데이지네 부두 끝의 초록 불빛, 재의 계곡을 내려다보는 T. J. 에클버그 박사의 거대한 눈, 오래된 부자의 이스트에그와 새로운 부자의 웨스트에그. 윌슨은 그 눈을 보며 “하나님은 모든 걸 보셔”라고 되뇐다. 이 상징들이 무엇을 뜻하는지는 지금도 읽는 사람마다 다르게 풀린다.'},
   {h:'믿을 수 있는 화자인가',p:'닉은 첫 장에서 자신이 남을 쉽게 판단하지 않는 사람이라고 말하지만, 이야기 내내 누구보다 많이 판단한다. 그래서 이 소설을 닉이라는 한 사람의 눈으로 걸러진 기억으로, 그의 개츠비에 대한 동경까지 포함해 읽는 해석도 있다.'},
   {h:'재즈 시대의 초상으로',p:'피츠제럴드는 1922년 단편집 『재즈 시대 이야기』를 펴낸 작가로, 금주법 아래 술과 음악과 돈이 넘치던 1920년대 미국을 그린 대표 작가로 꼽힌다. 파티의 소란과 그 뒤의 허무가 그 시대의 얼굴로 읽힌다.'}],
- facts:[{t:'1925년, 처음에는 잘 팔리지 않았다',p:'초판 약 2만 부, 이어 3천 부를 더 찍은 것이 피츠제럴드 생전의 전부였다. 제2차 세계대전 때 군인들에게 나눠 준 문고판(약 15만 부)으로 다시 읽히기 시작해 미국 문학의 고전이 되었다.'},
+ facts:[{t:'1925년, 처음에는 잘 팔리지 않았다',p:'초판 약 2만 부에 이어 3천 부를 더 찍었지만, 피츠제럴드가 살아 있는 동안에는 끝내 크게 팔리지 않았다. 제2차 세계대전 때 군인들에게 나눠 준 문고판(약 15만 부)으로 다시 읽히기 시작해 미국 문학의 고전이 되었다.'},
   {t:'T. S. 엘리엇의 편지',p:'1925년 12월 31일, 시인 T. S. 엘리엇은 피츠제럴드에게 이 소설이 “헨리 제임스 이후 미국 소설이 내디딘 첫걸음”으로 보인다고 썼다.'}],
- ask:['개츠비는 ‘위대한’ 사람이었을까요? 제목의 ‘위대한’은 진심일까요, 반어일까요?','데이지는 왜 끝내 톰을 사랑한 적이 없다고 말하지 못했을까요?','나에게 ‘초록 불빛’은 무엇인가요? 그것은 가까워지고 있나요, 멀어지고 있나요?']
+ ask:['개츠비는 ‘위대한’ 사람이었을까요? 제목의 ‘위대한’은 진심일까요, 반어일까요?','데이지는 왜 ‘톰을 사랑한 적 없다’는 말을 끝까지 지키지 못했을까요?','나에게 ‘초록 불빛’은 무엇인가요? 그것은 가까워지고 있나요, 멀어지고 있나요?']
 };
 /* 그림 속 움직임(장마다) — [종류, 중심x, 중심y, 반경x, 반경y, 세기, 속도, 빛]. 0번은 표지. */
 window.BOOK.scene=[
- {t:'#1b2633',fx:'glint:55,15',bgm:'bay',m:[['ripple',.5,.15,.5,.12,.0015,1.2],['sway',.12,.38,.1,.12,.003,.9],['sway',.92,.5,.08,.12,.003,1],['drift',.72,.17,.08,.05,.003,.6],['sway',.5,.9,.5,.1,.003,1.1]]},
- {t:'#16201f',bgm:'green',m:[['light',.28,.27,.03,.04,0,1.6,1.2],['ripple',.5,.7,.5,.3,.0016,1],['ripple',.28,.45,.06,.15,.002,1.3],['drift',.5,.15,.5,.15,.004,.8]]},
- {t:'#1a1a1a',fx:'dust:cool',bgm:'ash',m:[['drift',.38,.2,.25,.2,.008,1.2],['drift',.62,.38,.1,.1,.006,1.4]]},
- {t:'#2a2418',fx:'flecks',bgm:'party',m:[['sway',.5,.1,.5,.1,.003,.8],['sway',.45,.75,.25,.15,.002,1.6],['sway',.62,.52,.2,.14,.0022,2.1],['sway',.3,.55,.14,.12,.002,1.9],['breathe',.5,.62,.08,.1,.0025,1.4],['light',.4,.45,.3,.2,0,.6,.25]]},
- {t:'#1d1a1e',fx:'dust:warm',bgm:'city',m:[['breathe',.38,.62,.12,.12,.003,1.3],['breathe',.73,.5,.1,.12,.003,1.1],['sway',.6,.15,.08,.08,.004,1.2],['light',.73,.58,.03,.03,0,2,1],['sway',.27,.07,.1,.07,.004,1.4],['breathe',.8,.78,.1,.1,.0025,1.2],['light',.9,.5,.08,.2,0,1.1,.35]]},
- {t:'#1a2418',fx:'dust:warm',bgm:'rain5',m:[['sway',.5,.25,.5,.25,.004,.9],['sway',.35,.6,.2,.15,.003,1.1],['ripple',.75,.8,.25,.18,.002,1.4]]},
- {t:'#1f1d1a',bgm:'yacht',m:[['ripple',.5,.6,.5,.15,.0018,1.1],['sway',.67,.3,.07,.18,.002,.7],['drift',.33,.23,.05,.08,.006,1.2],['drift',.5,.1,.5,.1,.004,.6]]},
- {t:'#1f1c14',fx:'dust:warm',bgm:'heat',m:[['drift',.6,.7,.35,.25,.0025,1.6],['sway',.15,.2,.15,.2,.004,.9],['sway',.9,.4,.1,.15,.004,1],['sway',.2,.45,.08,.08,.003,1.2],['breathe',.43,.47,.05,.07,.003,1.2]]},
- {t:'#18202a',fx:'petals',bgm:'pool',m:[['ripple',.55,.68,.35,.07,.0015,1],['sway',.5,.88,.5,.12,.003,1.1],['drift',.5,.2,.5,.2,.003,.6]]},
- {t:'#1c1f24',fx:'dust:cool',bgm:'current',m:[['sway',.5,.52,.5,.06,.0025,1.2],['sway',.1,.78,.05,.05,.004,1.4],['sway',.29,.78,.04,.05,.004,1.3],['sway',.72,.85,.05,.05,.004,1.2],['drift',.5,.25,.5,.25,.005,.7]]}
+ {t:'#1b2633',fx:'glint:55,15',bgm:'am2',m:[['ripple',.5,.15,.5,.12,.0015,1.2],['sway',.12,.38,.1,.12,.003,.9],['sway',.92,.5,.08,.12,.003,1],['drift',.72,.17,.08,.05,.003,.6],['sway',.5,.9,.5,.1,.003,1.1]]},
+ {t:'#16201f',bgm:'am2',m:[['light',.28,.27,.03,.04,0,1.6,1.2],['ripple',.5,.7,.5,.3,.0016,1],['ripple',.28,.45,.06,.15,.002,1.3],['drift',.5,.15,.5,.15,.004,.8]]},
+ {t:'#1a1a1a',fx:'dust:cool',bgm:'dumka',amb:'wind',m:[['drift',.38,.2,.25,.2,.008,1.2],['drift',.62,.38,.1,.1,.006,1.4]]},
+ {t:'#2a2418',fx:'flecks',bgm:'am4',m:[['sway',.5,.1,.5,.1,.003,.8],['sway',.45,.75,.25,.15,.002,1.6],['sway',.62,.52,.2,.14,.0022,2.1],['sway',.3,.55,.14,.12,.002,1.9],['breathe',.5,.62,.08,.1,.0025,1.4],['light',.4,.45,.3,.2,0,.6,.25]]},
+ {t:'#1d1a1e',fx:'dust:warm',bgm:'am3'},
+ {t:'#1a2418',fx:'dust:warm',bgm:'romanza',amb:'rain',m:[['sway',.5,.25,.5,.25,.004,.9],['sway',.35,.6,.2,.15,.003,1.1],['ripple',.75,.8,.25,.18,.002,1.4]]},
+ {t:'#1f1d1a',bgm:'noct',amb:'wind',m:[['ripple',.5,.6,.5,.15,.0018,1.1],['sway',.67,.3,.07,.18,.002,.7],['drift',.33,.23,.05,.08,.006,1.2],['drift',.5,.1,.5,.1,.004,.6]]},
+ {t:'#1f1c14',fx:'dust:warm',bgm:'am1',m:[['drift',.6,.7,.35,.25,.0025,1.6],['sway',.15,.2,.15,.2,.004,.9],['sway',.9,.4,.1,.15,.004,1],['sway',.2,.45,.08,.08,.003,1.2],['breathe',.43,.47,.05,.07,.003,1.2]]},
+ {t:'#18202a',fx:'petals',bgm:'bor1b'},
+ {t:'#1c1f24',fx:'dust:cool',bgm:'am2',m:[['sway',.5,.52,.5,.06,.0025,1.2],['sway',.1,.78,.05,.05,.004,1.4],['sway',.29,.78,.04,.05,.004,1.3],['sway',.72,.85,.05,.05,.004,1.2],['drift',.5,.25,.5,.25,.005,.7]]}
 ];
-/* 음악 — 기기에서 그 자리에서 연주하는 창작곡(녹음 파일이 생기면 src만 넣는다). 형식·필드는 book-demian.js의 설명과 같다.
-   개츠비는 1920년대 재즈 시대의 소리로: 원작 3장 파티의 악단(오보에·트롬본·색소폰·비올·코넷·피콜로·북), 5장 클립스프링어의 피아노에서 편성을 빌렸다.
-   st: ballad 재즈 발라드 · stride 스트라이드 피아노 · charleston 찰스턴 · blues 블루스 · tango 탱고 · waltz 왈츠.
-   sw 스윙(8분음표 앞쪽 길이), band:false 베이스 없이, oct 선율 옥타브, rec 78회전 레코드 소리(fade: 절정에서는 레코드가 걷히고 맑은 소리로),
-   drums brush(브러시)·jazz(재즈 드럼)·tango·soft(팀파니). */
+/* ---- 음악: 저작권이 끝난 실제 연주 녹음(현악 사중주). 출처·처리는 book-demian.js의 설명과 같다(sources/music.json) ----
+   개츠비는 드보르자크가 미국에서 쓴 「아메리카」 사중주(1893)를 중심에: 초록 불빛의 장면마다 2악장 렌토가 돌아온다. */
 window.BOOK.tracks={
- bay:{t:'만 건너편의 오후',st:'ballad',key:1,mode:'major',bpm:66,sw:.62,rub:.1,lead:['piano','strings','sax'],color:'celesta',drums:'brush',peak:2,rv:'room',wet:.35,
-  prog:['I:6','#I:dim7','II:m7','V:7','III:m7','VI:7','II:m7','V:9'],progB:['IV:maj7','IV:m6','I:6','VI:7','II:9','V:7','I:6','V:7b9']},
- green:{t:'초록 불빛',st:'ballad',key:3,mode:'major',bpm:60,sw:.64,rub:.08,lead:['tpt','sax','strings'],color:'celesta',bass:'cello',drums:'brush',peak:3,rv:'hall',wet:.4,
-  prog:['I:6','IV:9','III:m7','VI:7b9','II:m7','V:7b9','I:6','V:7'],progB:['IV:maj7','IV:m6','I:6','VI:7','II:m7','bII:7','I:6','V:7']},
- ash:{t:'재의 계곡',st:'blues',key:7,mode:'minor',sc:'blues',bpm:60,lead:['clar','sax','tpt'],pad:'none',drums:'brush',peak:2,rec:true,rv:'room',wet:.3,amb:'wind',
-  prog:['I:m7','IV:m7','I:m7','I:m7','IV:m7','IV:m7','I:m7','I:m7','bVI:7','V:7','I:m7','V:7'],
-  progB:['I:m7','IV:m7','I:m7','I:7','IV:m7','IV:m7','I:m7','VI:m7b5','II:m7b5','V:7b9','I:m7','V:7b9']},
- party:{t:'노란 칵테일 음악',st:'charleston',key:10,mode:'major',bpm:156,sw:.6,lead:['tpt','clar','sax'],pad:'none',brass:true,drums:'jazz',peak:3,rec:'fade',rv:'room',wet:.25,
-  prog:['I:6','I:6','VI:7','VI:7','II:7','V:7','I:6','V:7','I:6','I:7','IV:6','IV:m6','I:6','VI:7','II:7','V:7'],
-  progB:['III:7','III:7','VI:7','VI:7','II:7','II:7','V:7','V:7']},
- city:{t:'42번가의 점심',st:'stride',key:8,mode:'major',bpm:116,sw:.64,lead:['piano','clar','tpt'],pad:'none',oct:true,drums:'jazz',peak:2,rec:true,rv:'room',wet:.25,
-  prog:['I:maj','#I:dim7','II:m7','V:7','I:maj','VI:7','II:7','V:7'],progB:['IV:maj','#IV:dim7','I:6','VI:7','II:7','V:7','I:6','V:7']},
- rain5:{t:'비 오는 날의 차',st:'ballad',key:5,mode:'major',bpm:64,sw:.62,rub:.1,lead:['piano','clar','strings'],color:'harp',drums:'brush',peak:2,rv:'room',wet:.4,amb:'rain',
-  prog:['I:maj7','I:6','VII:m7b5','III:7','VI:m7','II:7','II:m7','V:7'],progB:['IV:maj7','bVII:9','III:m7','VI:7b9','II:m7','V:7','I:6','V:7b9']},
- yacht:{t:'호수 위의 요트',st:'waltz',key:7,mode:'major',m:3,bpm:100,band:true,lead:['clar','violin','strings'],color:'harp',drums:'none',peak:3,rv:'hall',wet:.3,amb:'wind',
-  prog:['I:maj','III:m','IV:maj','#IV:dim7','I:maj','VI:7','II:m7','V:7'],progB:['IV:maj','IV:m6','I:maj','VI:m','II:7','II:7','V:7','V:7']},
- heat:{t:'가장 더운 날',st:'tango',key:9,mode:'minor',bpm:108,lead:['violin','sax','strings'],pad:'none',bass:'sub',drums:'tango',peak:3,rec:'fade',rv:'room',wet:.25,
-  prog:['I:m','IV:m','V:7','I:m','bVI:maj','II:m7b5','V:7','I:m'],progB:['bIII:maj','bVII:7','bIII:maj','V:7','IV:m','I:m','II:m7b5','V:7b9']},
- pool:{t:'노랗게 물드는 나무',st:'ballad',key:0,mode:'minor',bpm:54,sw:.6,rub:.12,band:false,lead:['tpt','cello','strings'],bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.45,
-  prog:['I:m6','IV:m7','bVII:7','bIII:maj7','bVI:maj7','II:m7b5','V:7b9','I:m6'],progB:['IV:m7','bVII:7','bIII:maj7','VI:m7b5','II:m7b5','V:7b9','I:m6','V:7b9']},
- current:{t:'물결을 거슬러',st:'ballad',key:1,mode:'major',bpm:64,sw:.62,rub:.1,lead:['piano','tpt','strings'],color:'harp',bass:'cello',drums:'brush',peak:3,rv:'hall',wet:.4,
-  prog:['I:6','bVII:9','IV:maj7','IV:m6','III:m7','VI:7b9','II:m7','V:7'],progB:['VI:m7','III:m7','IV:maj7','I:6','II:m7','III:7','VI:m7','V:7']}
+ am1:{t:"현악 사중주 12번 「아메리카」 1악장 알레그로 마 논 트로포",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am1.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ am2:{t:"현악 사중주 12번 「아메리카」 2악장 렌토",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am2.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ am3:{t:"현악 사중주 12번 「아메리카」 3악장 몰토 비바체",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am3.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ am4:{t:"현악 사중주 12번 「아메리카」 4악장 피날레: 비바체 마 논 트로포",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am4.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ dumka:{t:"현악 사중주 10번 내림마장조 2악장 「둠카」",by:'드보르자크',perf:'Musopen String Quartet',src:'music/dumka.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ romanza:{t:"현악 사중주 10번 내림마장조 3악장 로망스",by:'드보르자크',perf:'Musopen String Quartet',src:'music/romanza.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ noct:{t:"현악 사중주 2번 3악장 「녹턴」",by:'보로딘',perf:'Musopen String Quartet',src:'music/noct.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ bor1b:{t:"현악 사중주 1번 2악장 안단테 콘 모토",by:'보로딘',perf:'Musopen String Quartet',src:'music/bor1b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
 };
 window.BOOK.playlists=[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 1920년대 재즈 시대의 양식으로 지은 열 곡.',cover:'img/g1.webp'},
- {id:'jazz',t:'재즈 시대의 밤',d:'원작 3장 파티 악단의 코넷과 색소폰, 북처럼. 스트라이드 피아노와 탱고까지, 78회전 레코드의 좁고 따뜻한 소리로.',cover:'img/g4.webp',tracks:['party','city','heat','yacht']},
- {id:'night',t:'초록 불빛 아래',d:'만 건너편을 바라보던 밤처럼. 낮게 우는 코넷과 피아노, 현악의 느린 발라드.',cover:'img/g0.webp',tracks:['green','current','pool','bay']},
- {id:'rain',t:'비 갠 오후',d:'빗소리 속 피아노와 클라리넷, 재의 계곡의 블루스, 호수 위의 왈츠.',cover:'img/g5.webp',tracks:['rain5','ash','yacht']}
+ {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 드보르자크와 보로딘의 현악 사중주 여덟 곡.',cover:'@1'},
+ {id:'america',t:'「아메리카」 사중주 전곡',d:'드보르자크가 1893년 여름, 아이오와의 작은 마을 스필빌에서 휴가를 보내며 쓴 곡. 사흘 만에 스케치하고 열사흘 만에 완성했다.',cover:'@5',tracks:['am1','am2','am3','am4']},
+ {id:'night',t:'밤의 현악',d:'초록 불빛을 바라보는 밤에. 보로딘이 아내에게 바친 사중주의 「녹턴」과 드보르자크의 느린 악장들.',cover:'@6',tracks:['am2','noct','romanza','bor1b']}
+];
+/* 풀이: 본문에서 처음 나오는 곳을 누르면 뜻·시대 배경·건너뛴 이야기가 나온다. 편집부 풀이, 근거(원문 줄 번호 등)는 sources/gatsby-gloss.json */
+window.BOOK.gloss=[
+ {"w": "뉴헤이븐", "ch": 1, "k": "시대", "d": "코네티컷주의 도시로, 예일 대학교가 있는 곳이다. 원작의 닉은 1915년 이곳에서 대학을 마쳤고, 톰 역시 뉴헤이븐 시절 이름난 미식축구 선수였다."},
+ {"w": "전쟁에 다녀오자", "ch": 1, "k": "시대", "d": "1차 세계대전(1914~1918)을 말한다. 미국은 1917년에 참전했다. 원작에서 닉은 이 전쟁을 ‘뒤늦은 튜턴족의 대이동’이라고 비꼬아 부른다."},
+ {"w": "중서부", "ch": 1, "k": "말뜻", "d": "미국 한가운데 북쪽 내륙, 일리노이·미네소타·위스콘신 등을 이르는 말. 닉의 집안은 중서부의 한 도시에서 3대째 자리 잡고 살아온 집안이다."},
+ {"w": "채권 일", "ch": 1, "k": "시대", "d": "회사나 정부가 발행한 채권을 사고파는 증권업. 닉은 ‘아는 사람은 다 채권 일을 했다’며 1922년 봄 이 일을 배우러 동부로 왔다. 1920년대 뉴욕 월가는 호황기였다."},
+ {"w": "웨스트에그", "ch": 1, "k": "시대", "d": "롱아일랜드 북쪽 해안의 가상 마을. 흔히 실제 그레이트넥을 본뜬 곳으로 보며, 피츠제럴드도 1920년대 초 그곳에 살았다. 소설에서는 ‘덜 세련된’ 쪽이다."},
+ {"w": "이스트에그", "ch": 1, "k": "시대", "d": "만 건너편의 가상 마을. 흔히 맨해셋넥(샌즈포인트 일대)을 본뜬 곳으로 본다. 원작은 ‘유행을 이끄는 이스트에그’의 하얀 궁전들이라고 적는다."},
+ {"w": "재의 계곡", "ch": 2, "k": "시대", "d": "뉴욕 퀸스 플러싱 일대에 실제로 있던 거대한 재 하치장(코로나 재 매립지)이 모델로 꼽힌다. 이곳은 훗날 1939년 세계박람회장을 거쳐 지금의 플러싱 메도스-코로나 공원이 되었다."},
+ {"w": "T. J. 에클버그 박사", "ch": 2, "k": "말뜻", "d": "한 안과 의사가 퀸스에서 손님을 끌려고 세운 낡은 광고판이다. 원작은 그 의사가 영원한 실명에 빠졌거나, 광고판을 잊고 이사 갔을 거라고 적는다."},
+ {"w": "빌헬름 황제", "ch": 2, "k": "인물", "d": "독일 제국의 마지막 황제 빌헬름 2세. 갓 끝난 1차 대전에서 미국과 싸운 나라의 군주여서, 그의 친척이라는 소문에는 수상쩍다는 뉘앙스가 깔려 있다."},
+ {"w": "가톨릭", "ch": 2, "k": "종교", "d": "가톨릭 교회는 혼인을 깨뜨릴 수 없는 성사로 보아 이혼을 인정하지 않는다. 그래서 ‘아내가 가톨릭이라 이혼을 못 한다’는 핑계가 그럴듯하게 들린다."},
+ {"w": "펜실베이니아역", "ch": 2, "k": "흐름", "d": "원작에서 닉은 취한 채 맥키 씨를 따라 엘리베이터를 타고 나갔다가, 기억이 끊긴 채 그의 침대 곁에 서 있다. 그다음 장면이 맨해튼의 큰 기차역(1910년 개장)에서 새벽 네 시 기차를 기다리는 모습이다."},
+ {"w": "튼튼한 판지", "ch": 3, "k": "말뜻", "d": "책장의 책이 가짜 책등일 줄 알았다는 말이다. 그는 이어 개츠비가 ‘책장을 자르지 않았다’고 감탄한다. 당시 책은 접힌 종이를 칼로 갈라 가며 읽었으니, 아무도 읽지 않았다는 뜻이다."},
+ {"w": "제1사단", "ch": 3, "k": "시대", "d": "1차 대전 때 프랑스 전선에서 싸운 미 육군 제1보병사단. 원작에서 닉은 이 사단의 제28보병연대, 상대는 제16보병연대에 있었다고 말한다."},
+ {"w": "친구", "ch": 3, "k": "말뜻", "d": "개츠비의 말버릇 ‘old sport’를 옮긴 말. 영국 상류층풍의 다소 예스러운 호칭이라, 옥스퍼드 출신이라는 그의 자기 연출과 겹쳐 읽힌다. 닉은 이 친근한 말에 그 이상의 친밀함은 없었다고 적는다."},
+ {"w": "옥스퍼드", "ch": 3, "k": "시대", "d": "영국 옥스퍼드 대학교. 미국 상류층에게도 최고의 명문으로 통했다. 조던은 개츠비가 ‘옥스퍼드 출신’이라고 했다는 말을 믿지 않는다."},
+ {"w": "단발머리", "ch": 3, "k": "시대", "d": "원문은 ‘French bob’. 1920년대 짧은 단발은 ‘플래퍼’라 불린 신세대 여성의 상징이었다. 재즈와 짧은 치마, 거리낌 없는 음주와 흡연이 이들의 이미지였다."},
+ {"w": "공을 옮겼다는", "ch": 3, "k": "말뜻", "d": "골프에서는 공이 놓인 그대로 쳐야 하고, 치기 나쁜 자리라고 손으로 옮기면 규칙 위반이다. 원작에서 이 일은 신문에 날 뻔했다가 캐디가 진술을 철회하면서 가라앉았다."},
+ {"w": "고향에 정리해야 할 관계", "ch": 3, "k": "흐름", "d": "원작 1장에서 데이지 부부는 닉이 서부의 한 여자와 약혼했다는 소문을 들었다고 묻고, 닉은 ‘가난해서 못 한다’며 부인한다. 그 소문도 그가 동부로 온 이유 가운데 하나였다."},
+ {"w": "기본 덕목", "ch": 3, "k": "말뜻", "d": "원문은 ‘cardinal virtues’. 플라톤에서 비롯해 기독교 전통이 이어받은 네 가지 으뜸 덕(지혜·정의·용기·절제)을 가리킨다. 닉은 그 목록에 없는 ‘정직’을 자기 덕목으로 내세운다."},
+ {"w": "세상과 그 정부", "ch": 4, "k": "말뜻", "d": "‘온갖 사람들’을 뜻하는 영어 관용구 ‘the world and his wife(세상과 그 아내)’를 ‘그 정부’로 비튼 말이다. 개츠비의 파티에 몰려드는 사람들의 품행을 슬쩍 비꼰다."},
+ {"w": "밀주업자", "ch": 4, "k": "시대", "d": "금주법 시대에 술을 몰래 만들거나 들여와 판 사람. 미국은 1919년 비준된 수정헌법 18조에 따라 1920년 1월부터 술의 제조·판매·운송을 금지했지만, 파티에는 술이 넘쳐 났다."},
+ {"w": "샌프란시스코", "ch": 4, "k": "말뜻", "d": "샌프란시스코는 태평양 연안의 서부 도시로, 중서부가 아니다. ‘중서부 어디냐’는 물음에 엉뚱한 답이 나오면서 그의 이력이 첫마디부터 어긋난다."},
+ {"w": "몬테네그로", "ch": 4, "k": "시대", "d": "발칸반도 아드리아해 연안의 작은 왕국으로, 1차 대전에서 연합국 편에 섰다. 원작에 묘사된 메달에는 ‘다닐로 훈장, 몬테네그로, 니콜라스 왕’이라는 글이 둘려 있다."},
+ {"w": "마이어 울프심", "ch": 4, "k": "인물", "d": "개츠비의 사업 친구로 소개되는 도박꾼. 1919년 월드 시리즈 승부 조작의 배후로 지목된 뉴욕 도박계 거물 아널드 로스스타인이 모델로 널리 여겨진다."},
+ {"w": "월드 시리즈", "ch": 4, "k": "시대", "d": "미국 프로야구 챔피언 결정전. 1919년 시카고 화이트삭스 선수 여덟 명이 도박꾼들과 짜고 일부러 져 준 ‘블랙삭스 스캔들’을 가리키며, 이 선수들은 야구계에서 영구 추방되었다."},
+ {"w": "플라자 호텔", "ch": 4, "k": "시대", "d": "1907년 문을 연 뉴욕의 최고급 호텔. 센트럴파크 남쪽 끝 5번가 모퉁이에 있으며 지금도 영업한다. 조던은 이곳 티가든에서 데이지의 옛이야기를 들려준다."},
+ {"w": "루이빌", "ch": 4, "k": "시대", "d": "켄터키주 오하이오강 가의 도시로, 켄터키 더비 경마로 이름난 남부의 중심지다. 데이지와 조던이 소녀 시절을 함께 보낸 곳이다."},
+ {"w": "커다란 옷장 두 개", "ch": 5, "k": "흐름", "d": "원작에서 개츠비는 ‘영국에 내 옷을 사 주는 사람이 있다’며, 봄과 가을 철마다 그가 골라 보내 준다고 말한다. 옷장에는 셔츠가 벽돌처럼 열두 장씩 쌓여 있었다."},
+ {"w": "슈피리어 호", "ch": 6, "k": "시대", "d": "미국과 캐나다 사이 오대호 가운데 가장 큰 호수로, 미네소타·위스콘신·미시간과 맞닿아 있다. 넓이가 남한의 5분의 4쯤 된다."},
+ {"w": "플라톤적 관념", "ch": 6, "k": "말뜻", "d": "플라톤은 눈앞의 사물 너머에 완전한 원형(이데아)이 있다고 보았다. 개츠비가 현실의 자기가 아니라, 머릿속에 그린 이상적인 자기 모습에서 태어났다는 뜻이다."},
+ {"w": "몬태나 구리", "ch": 6, "k": "시대", "d": "19세기 말 몬태나주 뷰트 일대는 세계적인 구리 산지였고, 전기가 보급되며 구리로 큰돈을 번 이들이 쏟아졌다. 원작의 코디는 네바다 은광과 유콘 등 1875년 이래 온갖 광산 붐을 거친 인물이다."},
+ {"w": "간수", "ch": 6, "k": "말뜻", "d": "원문은 jailor. 술에 취하면 무슨 일을 벌일지 모르는 코디를 지키고 단속하는 일까지 맡았다는 뜻이다. 원작은 개츠비가 술을 거의 마시지 않게 된 것도 간접적으로 코디 때문이라고 적는다."},
+ {"w": "화신(化身)", "ch": 6, "k": "종교", "d": "원문 incarnation은 기독교에서 신이 사람의 몸을 입고 온 일(성육신)을 가리키는 말이기도 하다. 형언할 수 없던 개츠비의 꿈이 데이지라는 한 사람의 몸을 얻었다는 뜻으로 읽힌다."},
+ {"w": "객줏집", "ch": 7, "k": "말뜻", "d": "원문 caravansary는 중동·중앙아시아에서 낙타 대상(隊商)들이 묵어 가던 큰 숙소다. 손님이 끝없이 드나들던 개츠비의 저택을 빗댄 말이다."},
+ {"w": "휴전 뒤", "ch": 7, "k": "시대", "d": "1918년 11월 11일 1차 대전 휴전 뒤, 미군은 귀국을 기다리던 장병 일부를 영국·프랑스 대학에 보내 몇 달간 공부하게 했다. 개츠비도 ‘영국이나 프랑스 어느 대학이든 갈 수 있었다’고 말한다."},
+ {"w": "카피올라니", "ch": 7, "k": "흐름", "d": "원작에서 톰은 ‘카피올라니에서도?’, ‘펀치볼에서 당신 신발 젖지 말라고 안아 내려 준 그날도?’라고 묻는다. 둘 다 하와이 호놀룰루의 지명으로, 두 사람이 함께한 하와이 시절을 떠올리게 한다."},
+ {"w": "뒷골목 약국", "ch": 7, "k": "시대", "d": "금주법 아래에서도 약용 알코올은 의사 처방으로 약국에서 살 수 있었다. 톰은 개츠비와 울프심이 뉴욕과 시카고의 뒷골목 약국들을 사들여 곡물 알코올을 팔았다고 말한다."},
+ {"w": "검시 심리", "ch": 7, "k": "흐름", "d": "여기서 이야기는 닉의 눈을 떠나, 나중에 열린 검시 심리(사망 원인을 가리는 공식 심리)의 증언으로 사고 순간을 되짚는다. 닉 일행이 정비소에 닿기 전의 일이다."},
+ {"w": "때려 봐", "ch": 7, "k": "흐름", "d": "그날 오후 윌슨은 마이클리스에게 ‘아내를 위층에 가둬 뒀다, 모레까지 거기 있다가 우리는 이사 간다’고 태연히 말했다. 저녁 일곱 시가 지나 머틀이 남편과 다투다 뛰쳐나온 것이다."},
+ {"w": "캠프 테일러", "ch": 8, "k": "시대", "d": "1차 대전 때 켄터키주 루이빌 근교에 있던 미 육군 훈련소(캠프 재커리 테일러). 개츠비는 처음엔 이곳의 다른 장교들과 함께, 나중엔 혼자 데이지의 집을 찾았다."},
+ {"w": "성배", "ch": 8, "k": "종교", "d": "예수가 최후의 만찬에서 썼다고 전하는 잔. 중세 아서왕 전설의 기사들은 이것을 찾아 평생을 떠돌았다. 손에 넣기 어려운 숭고한 대상을 좇는 일에 몸을 바쳤다는 뜻이다."},
+ {"w": "전쟁에서 놀랄 만큼 잘해 냈다", "ch": 8, "k": "시대", "d": "원작에 따르면 그는 전선에 가기 전 이미 대위였고, 아르곤 전투 뒤 소령으로 진급해 사단 기관총 부대를 지휘했다. 1918년 가을의 뫼즈-아르곤 공세는 1차 대전에서 미군이 치른 가장 큰 작전이다."},
+ {"w": "하나님은 모든 걸 보셔", "ch": 8, "k": "종교", "d": "기독교는 신이 모든 것을 본다고 가르친다. 윌슨은 아내의 잘못을 신이 보았다고 믿으며, 2장의 안과 광고판 눈을 그 신의 눈처럼 올려다본다."},
+ {"w": "세 시간 동안은 행방이 묘연했다", "ch": 8, "k": "흐름", "d": "원작에 따르면 그는 걸어서 포트 루스벨트와 개즈힐을 지났다. 경찰은 그가 노란 차를 찾아 정비소들을 돌았으리라 보았지만, 그를 봤다는 정비소 주인은 끝내 나타나지 않았다."},
+ {"w": "참극", "ch": 8, "k": "말뜻", "d": "원문은 holocaust. 본래 ‘통째로 태워 바치는 제물’이라는 그리스어에서 온 말로, 이 시절에는 대참사·몰살을 뜻했다. 나치의 유대인 학살을 가리키는 이름으로 굳어진 것은 훨씬 뒤의 일이다."},
+ {"w": "클립스프링어", "ch": 9, "k": "인물", "d": "개츠비 집에 하도 자주 머물러 ‘하숙인’이라 불리던 손님. 원작 5장에서는 개츠비의 청으로 데이지 앞에서 피아노를 쳤다."},
+ {"w": "호팔롱 캐시디", "ch": 9, "k": "시대", "d": "클래런스 멀퍼드가 20세기 초에 쓴 서부 소설의 카우보이 주인공 이름이자 책 제목이다. 훗날 영화와 라디오·TV 서부극으로도 큰 인기를 끌었다."},
+ {"w": "일과표", "ch": 9, "k": "시대", "d": "시간 단위로 하루를 짜고 아래에 다짐을 적는 형식은 벤저민 프랭클린이 『자서전』에 남긴 일과표·덕목 목록에 자주 비견된다. 원작의 목록에는 6시 기상, 아령 운동, 전기 공부, 웅변 연습 등이 있다."},
+ {"w": "루터교 목사", "ch": 9, "k": "종교", "d": "루터교는 16세기 마르틴 루터의 종교개혁을 잇는 개신교 교파다. 목사는 뉴욕 퀸스의 플러싱에서 왔다."},
+ {"w": "굵은 이슬비", "ch": 9, "k": "종교", "d": "원작에서는 무덤가에서 누군가 “비 맞는 죽은 이는 복되도다”라고 중얼거리고, 올빼미 눈의 남자가 “아멘”이라고 답한다. 장례 날 내리는 비를 복으로 여기던 옛 영국 속담에서 온 말이다."},
+ {"w": "네덜란드 선원들", "ch": 9, "k": "시대", "d": "1609년 네덜란드 동인도회사의 의뢰로 헨리 허드슨이 이 일대를 탐사했고, 네덜란드는 맨해튼에 뉴암스테르담을 세웠다. 뒷날의 뉴욕이다."}
 ];
 (window.BOOKS=window.BOOKS||{})[window.BOOK.id]=window.BOOK;

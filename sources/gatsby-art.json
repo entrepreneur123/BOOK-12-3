@@ -118,5 +118,489 @@
    843,
    721
   ]
- }
+ },
+ "g01b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 10468,
+  "title": "For the Little One",
+  "artist": "William Merritt Chase (American, Williamsburg, Indiana 1849–1916 New York)",
+  "date": "ca. 1896",
+  "pd": true,
+  "credit": "Amelia B. Lazarus Fund, by exchange, 1917",
+  "page": "https://www.metmuseum.org/art/collection/search/10468",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP161212.jpg",
+  "src": [
+   1120,
+   1280
+  ],
+  "file": [
+   1092,
+   1252
+  ],
+  "use": "1장 4번 문단",
+  "why": "Sunlit white room with open windows at Shinnecock, Long Island, a woman in white: the Buchanans' airy room of white curtains and white dresses."
+ },
+ "g01c": {
+  "museum": "Art Institute of Chicago",
+  "id": 66755,
+  "title": "The Fountain",
+  "artist": "Clarence H. White American, 1871–1925",
+  "date": "1905/1906",
+  "pd": true,
+  "credit": "Alfred Stieglitz Collection",
+  "page": "https://www.artic.edu/artworks/66755",
+  "image": "https://www.artic.edu/iiif/2/c5d586ee-2ee7-4f52-95e1-3b59d7beab3d/full/843,/0/default.jpg",
+  "src": [
+   835,
+   1040
+  ],
+  "file": [
+   817,
+   1018
+  ],
+  "use": "1장 7번 문단",
+  "why": "A woman in white in a dim garden by a fountain before a house: Daisy on the dusky porch after dinner."
+ },
+ "g01d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11127,
+  "title": "Moonlight, Wood Island Light",
+  "artist": "Winslow Homer (American, Boston, Massachusetts 1836–1910 Prouts Neck, Maine)",
+  "date": "1894",
+  "pd": true,
+  "credit": "Gift of George A. Hearn, in memory of Arthur Hoppock Hearn, 1911",
+  "page": "https://www.metmuseum.org/art/collection/search/11127",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP232469.jpg",
+  "src": [
+   1280,
+   973
+  ],
+  "file": [
+   1266,
+   965
+  ],
+  "use": "1장 11번 문단",
+  "why": "Moonlit dark sea with a lighthouse in the title: Gatsby reaching toward a light across the night water."
+ },
+ "g02b": {
+  "museum": "Art Institute of Chicago",
+  "id": 61128,
+  "title": "At the Moulin Rouge",
+  "artist": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+  "date": "1892–95",
+  "pd": true,
+  "credit": "Helen Birch Bartlett Memorial Collection",
+  "page": "https://www.artic.edu/artworks/61128",
+  "image": "https://www.artic.edu/iiif/2/defb4004-b500-218d-3d9b-9a02423f097d/full/843,/0/default.jpg",
+  "src": [
+   843,
+   736
+  ],
+  "file": [
+   843,
+   736
+  ],
+  "use": "2장 5번 문단",
+  "why": "Crowded, drunken, harshly lit gathering of the 1890s: Myrtle's loud, smoky apartment party."
+ },
+ "g02c": {
+  "museum": "Art Institute of Chicago",
+  "id": 66733,
+  "title": "Old and New New York",
+  "artist": "Alfred Stieglitz American, 1864–1946",
+  "date": "1910",
+  "pd": true,
+  "credit": "Alfred Stieglitz Collection",
+  "page": "https://www.artic.edu/artworks/66733",
+  "image": "https://www.artic.edu/iiif/2/013a6313-fcba-a840-b75c-72a33a4fdc01/full/843,/0/default.jpg",
+  "src": [
+   805,
+   1058
+  ],
+  "file": [
+   782,
+   1044
+  ],
+  "use": "2장 9번 문단",
+  "why": "Manhattan buildings rising over the street, c.1910: the city high above where Nick watches the yellow windows."
+ },
+ "g03b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 13223,
+  "title": "Cremorne Gardens, No. 2",
+  "artist": "James McNeill Whistler (American, Lowell, Massachusetts 1834–1903 London)",
+  "date": "ca. 1870–80",
+  "pd": true,
+  "credit": "John Stewart Kennedy Fund, 1912",
+  "page": "https://www.metmuseum.org/art/collection/search/13223",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DT2780.jpg",
+  "src": [
+   1280,
+   655
+  ],
+  "file": [
+   1270,
+   647
+  ],
+  "use": "3장 5번 문단",
+  "why": "Elegant crowd in a pleasure garden at night: Gatsby's moonlit party where Nick meets him."
+ },
+ "g03c": {
+  "museum": "Art Institute of Chicago",
+  "id": 66711,
+  "title": "The City of Ambitions",
+  "artist": "Alfred Stieglitz American, 1864–1946",
+  "date": "1910",
+  "pd": true,
+  "credit": "Alfred Stieglitz Collection",
+  "page": "https://www.artic.edu/artworks/66711",
+  "image": "https://www.artic.edu/iiif/2/8f151c10-a7b8-dfc3-a0e8-344838573d9f/full/843,/0/default.jpg",
+  "src": [
+   827,
+   1074
+  ],
+  "file": [
+   813,
+   1067
+  ],
+  "use": "3장 10번 문단",
+  "why": "Manhattan skyline across the water, 1910: Nick's lonely evening walks in the enchanted metropolitan twilight."
+ },
+ "g04a": {
+  "museum": "Art Institute of Chicago",
+  "id": 180718,
+  "title": "N.Y. from 23rd St. Ferry—In the Mist of a Morning",
+  "artist": "Joseph Pennell American, 1857-1926",
+  "date": "1908",
+  "pd": true,
+  "credit": "The Joseph Brooks Fair Collection",
+  "page": "https://www.artic.edu/artworks/180718",
+  "image": "https://www.artic.edu/iiif/2/51cffe64-388d-3843-1a99-1c1facb922b7/full/843,/0/default.jpg",
+  "src": [
+   700,
+   543
+  ],
+  "file": [
+   700,
+   543
+  ],
+  "use": "4장 0번 문단",
+  "why": "Manhattan's towers in morning mist across the river: the drive into the city with Gatsby."
+ },
+ "g04c": {
+  "museum": "Art Institute of Chicago",
+  "id": 59908,
+  "title": "In the Café",
+  "artist": "Fernand Lungren (American, 1857–1932)",
+  "date": "1882–84",
+  "pd": true,
+  "credit": "Charles H. and Mary F. S. Worcester Collection",
+  "page": "https://www.artic.edu/artworks/59908",
+  "image": "https://www.artic.edu/iiif/2/7e242ca2-5c5f-bb08-ccff-7e8ef645deaf/full/843,/0/default.jpg",
+  "src": [
+   843,
+   635
+  ],
+  "file": [
+   843,
+   635
+  ],
+  "use": "4장 6번 문단",
+  "why": "A young woman sitting very straight at a table in a lamp-lit café: Jordan Baker in the Plaza tea-garden telling Daisy's story."
+ },
+ "g05b": {
+  "museum": "Art Institute of Chicago",
+  "id": 16779,
+  "title": "Breaking Storm, Coast of Maine",
+  "artist": "Winslow Homer American, 1836-1910",
+  "date": "1894",
+  "pd": true,
+  "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+  "page": "https://www.artic.edu/artworks/16779",
+  "image": "https://www.artic.edu/iiif/2/6794f986-98db-4e2e-9b38-8d13b7201d10/full/843,/0/default.jpg",
+  "src": [
+   843,
+   592
+  ],
+  "file": [
+   843,
+   592
+  ],
+  "use": "5장 1번 문단",
+  "why": "A storm breaking over the water: the pouring rain of the reunion day, then the sun shining again."
+ },
+ "g05d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 337702,
+  "title": "Nocturne (Nocturne: The Thames at Battersea)",
+  "artist": "James McNeill Whistler (American, Lowell, Massachusetts 1834–1903 London)",
+  "date": "1878",
+  "pd": true,
+  "credit": "Harris Brisbane Dick Fund, 1917",
+  "page": "https://www.metmuseum.org/art/collection/search/337702",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP813769.jpg",
+  "src": [
+   1280,
+   845
+  ],
+  "file": [
+   1271,
+   845
+  ],
+  "use": "5장 7번 문단",
+  "why": "Mist on night water with a lone boat: 'If it wasn't for the mist we could see your home across the bay.'"
+ },
+ "g06b": {
+  "museum": "Art Institute of Chicago",
+  "id": 16785,
+  "title": "The End of the Day, Adirondacks",
+  "artist": "Winslow Homer American, 1836-1910",
+  "date": "1890",
+  "pd": true,
+  "credit": "Mr. and Mrs. Martin A. Ryerson Collection",
+  "page": "https://www.artic.edu/artworks/16785",
+  "image": "https://www.artic.edu/iiif/2/c3152f34-b272-5bc5-bf52-031c467bb57a/full/843,/0/default.jpg",
+  "src": [
+   843,
+   593
+  ],
+  "file": [
+   826,
+   573
+  ],
+  "use": "6장 2번 문단",
+  "why": "A rowboat on a lake at dusk: young Gatz on Lake Superior resting on his oars."
+ },
+ "g06c": {
+  "museum": "Art Institute of Chicago",
+  "id": 66723,
+  "title": "Going to the Post, Morris Park",
+  "artist": "Alfred Stieglitz American, 1864–1946",
+  "date": "1904",
+  "pd": true,
+  "credit": "Alfred Stieglitz Collection",
+  "page": "https://www.artic.edu/artworks/66723",
+  "image": "https://www.artic.edu/iiif/2/0ea38b81-167e-03a2-26dd-5046a88bf66d/full/843,/0/default.jpg",
+  "src": [
+   813,
+   938
+  ],
+  "file": [
+   804,
+   928
+  ],
+  "use": "6장 4번 문단",
+  "why": "Riders and horses before a crowd, 1904: Tom's party arriving on horseback."
+ },
+ "g06d": {
+  "museum": "Art Institute of Chicago",
+  "id": 273331,
+  "title": "Lane Scene at Night",
+  "artist": "John Atkinson Grimshaw (English, 1836–1893)",
+  "date": "1872",
+  "pd": true,
+  "credit": "The Harry B. and Bessie K. Braude Memorial Endowment Fund; purchased with funds provided by Frances and Edward Blair; European Painting and Sculpture Purchase Fund",
+  "page": "https://www.artic.edu/artworks/273331",
+  "image": "https://www.artic.edu/iiif/2/cf36b3c1-c792-8529-822e-ddcacfcc26e2/full/843,/0/default.jpg",
+  "src": [
+   843,
+   1130
+  ],
+  "file": [
+   843,
+   1130
+  ],
+  "use": "6장 7번 문단",
+  "why": "A moonlit lane strewn with autumn leaves: the autumn night when the sidewalk was white with moonlight."
+ },
+ "g07b": {
+  "museum": "Art Institute of Chicago",
+  "id": 66337,
+  "title": "Lake George, Oaklawn",
+  "artist": "Alfred Stieglitz American, 1864–1946",
+  "date": "1912/13",
+  "pd": true,
+  "credit": "Alfred Stieglitz Collection",
+  "page": "https://www.artic.edu/artworks/66337",
+  "image": "https://www.artic.edu/iiif/2/966028eb-a34d-674b-976c-dfa439965b2a/full/843,/0/default.jpg",
+  "src": [
+   843,
+   675
+  ],
+  "file": [
+   826,
+   658
+  ],
+  "use": "7장 6번 문단",
+  "why": "A heavy, curtained Victorian parlor: the large, stifling parlor of the Plaza suite."
+ },
+ "g07c": {
+  "museum": "Art Institute of Chicago",
+  "id": 64740,
+  "title": "Landscape, Sunset",
+  "artist": "George Inness (American, 1825–1894)",
+  "date": "1887–89",
+  "pd": true,
+  "credit": "Edward B. Butler Collection",
+  "page": "https://www.artic.edu/artworks/64740",
+  "image": "https://www.artic.edu/iiif/2/0b66bb30-3170-f7d1-543a-93e02ffe194f/full/843,/0/default.jpg",
+  "src": [
+   843,
+   517
+  ],
+  "file": [
+   843,
+   517
+  ],
+  "use": "7장 10번 문단",
+  "why": "A blood-red sunset over dark woods: driving 'on toward death through the cooling twilight.'"
+ },
+ "g07d": {
+  "museum": "Art Institute of Chicago",
+  "id": 64754,
+  "title": "Moonrise",
+  "artist": "George Inness (American, 1825–1894)",
+  "date": "1891",
+  "pd": true,
+  "credit": "Edward B. Butler Collection",
+  "page": "https://www.artic.edu/artworks/64754",
+  "image": "https://www.artic.edu/iiif/2/4425984b-e241-6413-1404-cdac0fb06518/full/843,/0/default.jpg",
+  "src": [
+   843,
+   1011
+  ],
+  "file": [
+   843,
+   1011
+  ],
+  "use": "7장 13번 문단",
+  "why": "A lone figure standing in a field under the rising moon: Gatsby left 'standing there in the moonlight—watching over nothing.'"
+ },
+ "g08a": {
+  "museum": "Art Institute of Chicago",
+  "id": 154235,
+  "title": "The Girl by the Window",
+  "artist": "Edvard Munch (Norwegian, 1863–1944)",
+  "date": "1893",
+  "pd": true,
+  "credit": "Searle Family Trust and Goldabelle McComb Finn endowments; Charles H. and Mary F. S. Worcester Collection",
+  "page": "https://www.artic.edu/artworks/154235",
+  "image": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/843,/0/default.jpg",
+  "src": [
+   843,
+   1246
+  ],
+  "file": [
+   825,
+   1246
+  ],
+  "use": "8장 0번 문단",
+  "why": "A woman in white at a moonlit curtained window: 'she came to the window and stood there a minute and then turned out the light.'"
+ },
+ "g08b": {
+  "museum": "Art Institute of Chicago",
+  "id": 53231,
+  "title": "Saint-Cloud",
+  "artist": "Childe Hassam American, 1859-1935",
+  "date": "1889",
+  "pd": true,
+  "credit": "Bequest of Marion E. Merrill",
+  "page": "https://www.artic.edu/artworks/53231",
+  "image": "https://www.artic.edu/iiif/2/c6f933da-b9af-0c38-340c-0e2bc737ad1e/full/843,/0/default.jpg",
+  "src": [
+   827,
+   533
+  ],
+  "file": [
+   783,
+   489
+  ],
+  "use": "8장 5번 문단",
+  "why": "Morning lawn and stone steps of a great park: the last breakfast and farewell on Gatsby's lawn."
+ },
+ "g08c": {
+  "museum": "Art Institute of Chicago",
+  "id": 66749,
+  "title": "The Hand of Man",
+  "artist": "Alfred Stieglitz American, 1864–1946",
+  "date": "1902",
+  "pd": true,
+  "credit": "Alfred Stieglitz Collection",
+  "page": "https://www.artic.edu/artworks/66749",
+  "image": "https://www.artic.edu/iiif/2/4eaeb7a8-850c-877f-a758-0f194c352162/full/843,/0/default.jpg",
+  "src": [
+   835,
+   633
+  ],
+  "file": [
+   815,
+   615
+  ],
+  "use": "8장 8번 문단",
+  "why": "Smoky railyard under a pale sky: dawn over the ash heaps and the eyes of Doctor T. J. Eckleburg."
+ },
+ "g09b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 441933,
+  "title": "Moonlight, Strandgade 30",
+  "artist": "Vilhelm Hammershøi (Danish, Copenhagen 1864–1916 Copenhagen)",
+  "date": "1900–1906",
+  "pd": true,
+  "credit": "Purchase, European Paintings Funds, and Annette de la Renta Gift, 2012",
+  "page": "https://www.metmuseum.org/art/collection/search/441933",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP273105.jpg",
+  "src": [
+   1280,
+   1022
+  ],
+  "file": [
+   1268,
+   1013
+  ],
+  "use": "9장 2번 문단",
+  "why": "An empty room in moonlight: Gatsby's father in the hollow house, waiting for mourners who never come."
+ },
+ "g09d": {
+  "museum": "Art Institute of Chicago",
+  "id": 64476,
+  "title": "The Winter Sun",
+  "artist": "George Gardner Symons (American, 1861–1930)",
+  "date": "about 1909",
+  "pd": true,
+  "credit": "Friends of American Art Collection",
+  "page": "https://www.artic.edu/artworks/64476",
+  "image": "https://www.artic.edu/iiif/2/d1cda60c-c21d-9fbc-8195-4e7c3d6e9650/full/843,/0/default.jpg",
+  "src": [
+   843,
+   556
+  ],
+  "file": [
+   843,
+   556
+  ],
+  "use": "9장 8번 문단",
+  "why": "A snowbound river under a low winter sun: Nick's decision to go home to the Middle West."
+ },
+ "g09e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 11305,
+  "title": "Entrance to Harbor—Moonlight",
+  "artist": "David Johnson Kennedy (1816/17–1898)",
+  "date": "1881",
+  "pd": true,
+  "credit": "Rogers Fund, 1968",
+  "page": "https://www.metmuseum.org/art/collection/search/11305",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/APS2413.jpg",
+  "src": [
+   1280,
+   767
+  ],
+  "file": [
+   1280,
+   767
+  ],
+  "use": "9장 11번 문단",
+  "why": "A sailing ship under the full moon off a shore: the night on the beach and the 'old island here that flowered once for Dutch sailors' eyes.'"
+ },
+ "_note": "g0~g9: 시카고 미술관(AIC API·IIIF). 그 밖의 그림: AIC(is_public_domain) 또는 메트로폴리탄(isPublicDomain)이 퍼블릭 도메인으로 표시한 작품, API로 다시 확인함. src=받은 크기, file=여백을 다듬은 뒤 크기."
 }

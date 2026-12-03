@@ -1,0 +1,921 @@
+{
+ "_note": "데미안 그림: 메트로폴리탄 미술관(isPublicDomain)·시카고 미술관(is_public_domain)이 퍼블릭 도메인으로 표시한 작품만, API로 다시 확인함. 작가는 모두 1944년 이전 사망. 액자·종이 여백은 잘라 냄. 예전 AI 삽화(c0~c10, s_*)는 쓰지 않는다.",
+ "d00a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438947,
+  "title": "An Overgrown Mineshaft",
+  "artist": "Carl Gustav Carus",
+  "life": "1789–1869",
+  "date": "ca. 1824",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438947",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-34303-001.jpg",
+  "file": [
+   956,
+   1280
+  ],
+  "use": "표지",
+  "cap": "카를 구스타프 카루스 〈풀로 뒤덮인 갱도〉 1824년경 · 메트로폴리탄 미술관",
+  "why": "A dark doorway sunk in green earth: the threshold Sinclair must cross into himself."
+ },
+ "d01a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 441967,
+  "title": "View over Hallingdal",
+  "artist": "Johan Christian Dahl",
+  "life": "1788–1857",
+  "date": "1844",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/441967",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP278466.jpg",
+  "file": [
+   1280,
+   846
+  ],
+  "use": "1장 0번 문단",
+  "cap": "요한 크리스티안 달 〈할링달을 내려다본 풍경〉 1844년 · 메트로폴리탄 미술관",
+  "why": "A vast dusk valley for a story that must go back to the far origins of a life."
+ },
+ "d01b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438417,
+  "title": "Two Men Contemplating the Moon",
+  "artist": "Caspar David Friedrich",
+  "life": "1774–1840",
+  "date": "ca. 1825–30",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438417",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-31997-001-NEW.jpg",
+  "file": [
+   1280,
+   1024
+  ],
+  "use": "1장 2번 문단",
+  "cap": "카스파르 다비트 프리드리히 〈달을 바라보는 두 남자〉 1825–30년경 · 메트로폴리탄 미술관",
+  "why": "The seeker who once looked to the stars, now turning to listen inward."
+ },
+ "d01c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 439333,
+  "title": "Wanderer in the Storm",
+  "artist": "Julius von Leypold",
+  "life": "1806–1874",
+  "date": "1835",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/439333",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-34308-001.jpg",
+  "file": [
+   1280,
+   961
+  ],
+  "use": "1장 6번 문단",
+  "cap": "율리우스 폰 라이폴트 〈폭풍 속의 방랑자〉 1835년 · 메트로폴리탄 미술관",
+  "why": "A lone walker on a storm-bent path: every life as a road toward oneself."
+ },
+ "d01d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 376775,
+  "title": "View of Weinheim on the River Neckar",
+  "artist": "Carl Philipp Fohr",
+  "life": "1795–1818",
+  "date": "1800–1818",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/376775",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP146224.jpg",
+  "file": [
+   1280,
+   877
+  ],
+  "use": "1장 8번 문단",
+  "cap": "카를 필리프 포르 〈네카어강 변의 바인하임 풍경〉 1800–1818년 · 메트로폴리탄 미술관",
+  "why": "A small German town with its old tower, where the Latin-school story begins."
+ },
+ "d02a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438848,
+  "title": "Parochialstrasse in Berlin",
+  "artist": "Eduard Gaertner",
+  "life": "1801–1877",
+  "date": "1831",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438848",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP157664.jpg",
+  "file": [
+   887,
+   1280
+  ],
+  "use": "2장 0번 문단",
+  "cap": "에두아르트 게르트너 〈베를린 파로키알 거리〉 1831년 · 메트로폴리탄 미술관",
+  "why": "Narrow lanes, gabled houses and a church tower: the remembered streets of childhood."
+ },
+ "d02b": {
+  "museum": "Art Institute of Chicago",
+  "id": 65847,
+  "title": "A Family Meal",
+  "artist": "Evert Pieters",
+  "life": "1856–1932",
+  "date": "1890s (?)",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/65847",
+  "image": "https://www.artic.edu/iiif/2/d5b9b3c8-66b4-d061-43ee-307cc42e1ae6/full/843,/0/default.jpg",
+  "file": [
+   826,
+   1103
+  ],
+  "use": "2장 1번 문단",
+  "cap": "에베르트 피터르스 〈가족의 식사〉 1890년대(?) · 시카고 미술관",
+  "why": "The bright, orderly world of home: clean table, window light, mother and children."
+ },
+ "d02c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 436531,
+  "title": "Peasant Woman Cooking by a Fireplace",
+  "artist": "Vincent van Gogh",
+  "life": "1853–1890",
+  "date": "1885",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/436531",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DT2163.jpg",
+  "file": [
+   1111,
+   1280
+  ],
+  "use": "2장 2번 문단",
+  "cap": "빈센트 반 고흐 〈난롯가에서 요리하는 농부 여인〉 1885년 · 메트로폴리탄 미술관",
+  "why": "The other world inside the same house: the dim kitchen, servants' stories by the fire."
+ },
+ "d03a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 368216,
+  "title": "The Grove with Boys",
+  "artist": "Johann Christoph Erhard",
+  "life": "1795–1822",
+  "date": "1817",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/368216",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824252.jpg",
+  "file": [
+   1280,
+   1021
+  ],
+  "use": "3장 0번 문단",
+  "cap": "요한 크리스토프 에르하르트 〈소년들이 있는 숲〉 1817년 · 메트로폴리탄 미술관",
+  "why": "Boys idling outdoors on a free afternoon, before Kromer joins them."
+ },
+ "d03b": {
+  "museum": "Art Institute of Chicago",
+  "id": 17501,
+  "title": "The Old Bridge at Mantes",
+  "artist": "Eugène Delacroix",
+  "life": "1798–1863",
+  "date": "c. 1827",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/17501",
+  "image": "https://www.artic.edu/iiif/2/3c9cf237-317e-1b3c-c0c4-26959b2e84be/full/843,/0/default.jpg",
+  "file": [
+   806,
+   542
+  ],
+  "use": "3장 1번 문단",
+  "cap": "외젠 들라크루아 〈망트의 옛 다리〉 1827년경 · 시카고 미술관",
+  "why": "Low stone arches over slow water, where the boys hide and Sinclair tells his lie."
+ },
+ "d04a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 359761,
+  "title": "Day (Le Jour), from the series, Dreams (Songes), plate VI",
+  "artist": "Odilon Redon",
+  "life": "1840–1916",
+  "date": "1891",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/359761",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824896.jpg",
+  "file": [
+   941,
+   1280
+  ],
+  "use": "4장 0번 문단",
+  "cap": "오딜롱 르동 〈낮(Le Jour)〉, 『꿈(Songes)』 연작 6번 1891년 · 메트로폴리탄 미술관",
+  "why": "A dark interior facing a bright window: the boy in the shadow of his own home."
+ },
+ "d04b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 440726,
+  "title": "The Artist's Sitting Room in Ritterstrasse",
+  "artist": "Adolph Menzel",
+  "life": "1815–1905",
+  "date": "1851",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/440726",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP232136.jpg",
+  "file": [
+   1111,
+   1280
+  ],
+  "use": "4장 3번 문단",
+  "cap": "아돌프 멘첼 〈리터슈트라세 화가의 거실〉 1851년 · 메트로폴리탄 미술관",
+  "why": "A lamp-lit bourgeois sitting room: the family circle he now stands outside."
+ },
+ "d04c": {
+  "museum": "Art Institute of Chicago",
+  "id": 17335,
+  "title": "Moonlight. Night in St Cloud",
+  "artist": "Edvard Munch",
+  "life": "1863–1944",
+  "date": "1895",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/17335",
+  "image": "https://www.artic.edu/iiif/2/53109c2c-7a19-2232-10b2-c05af5986c84/full/843,/0/default.jpg",
+  "file": [
+   578,
+   696
+  ],
+  "use": "4장 5번 문단",
+  "cap": "에드바르 뭉크 〈달빛. 생클루의 밤〉 1895년 · 시카고 미술관",
+  "why": "A darkened room and pale light: lying awake, watching the gap in the door."
+ },
+ "d04d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 384476,
+  "title": "Die Chaussee, from the series Vier Landschaften",
+  "artist": "Max Klinger",
+  "life": "1857–1920",
+  "date": "1883",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/384476",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824015.jpg",
+  "file": [
+   904,
+   1280
+  ],
+  "use": "4장 10번 문단",
+  "cap": "막스 클링거 〈가로수 길(Die Chaussee)〉, 『네 개의 풍경』 연작 1883년 · 메트로폴리탄 미술관",
+  "why": "A bleak tree-lined road: the nightmare of waiting behind roadside trees."
+ },
+ "d05a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 436825,
+  "title": "Valdemar Hjartvar Købke (1813–1893), the Artist's Brother",
+  "artist": "Christen Købke",
+  "life": "1810–1848",
+  "date": "ca. 1838",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/436825",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DT6486.jpg",
+  "file": [
+   1101,
+   1280
+  ],
+  "use": "5장 0번 문단",
+  "cap": "크리스텐 쾨브케 〈화가의 동생 발데마르 히아르트바르 쾨브케(1813–1893)〉 1838년경 · 메트로폴리탄 미술관",
+  "why": "A grave, self-possessed young man: Demian arriving like a grown gentleman."
+ },
+ "d05b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 376771,
+  "title": "Pilgrim at the Gate (Einsiedler an der Pforte)",
+  "artist": "Karl Blechen",
+  "life": "1798–1840",
+  "date": "1827",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/376771",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP160798.jpg",
+  "file": [
+   1039,
+   1280
+  ],
+  "use": "5장 1번 문단",
+  "cap": "카를 블레헨 〈문 앞의 순례자〉 1827년 · 메트로폴리탄 미술관",
+  "why": "An old vaulted gateway: the arched door with its worn crest that Demian noticed."
+ },
+ "d05c": {
+  "museum": "Art Institute of Chicago",
+  "id": 79266,
+  "title": "Cain and Abel",
+  "artist": "Odilon Redon",
+  "life": "1840–1916",
+  "date": "1886",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/79266",
+  "image": "https://www.artic.edu/iiif/2/4ab7693a-5539-72c2-10b0-b3d88f66d7e8/full/843,/0/default.jpg",
+  "file": [
+   814,
+   1212
+  ],
+  "use": "5장 2번 문단",
+  "cap": "오딜롱 르동 〈카인과 아벨〉 1886년 · 시카고 미술관",
+  "why": "The strong striking the weak: the Cain story Demian turns upside down."
+ },
+ "d05d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 435975,
+  "title": "A Lane through the Trees",
+  "artist": "Camille Corot",
+  "life": "1796–1875",
+  "date": "ca. 1870–73",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/435975",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP332562.jpg",
+  "file": [
+   980,
+   1280
+  ],
+  "use": "5장 7번 문단",
+  "cap": "카미유 코로 〈숲 사이로 난 길〉 1870–73년경 · 메트로폴리탄 미술관",
+  "why": "Figures on a shaded lane: walks home from school beside the strange new boy."
+ },
+ "d06a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 782305,
+  "title": "A Bedroom in Bernstorff Palace near Copenhagen",
+  "artist": "Johan Vilhelm Gertner",
+  "life": "1818–1871",
+  "date": "ca. 1845",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/782305",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-15574-001.jpg",
+  "file": [
+   1056,
+   1280
+  ],
+  "use": "6장 0번 문단",
+  "cap": "요한 빌헬름 게르트너 〈코펜하겐 근교 베른스토르프 궁전의 침실〉 1845년경 · 메트로폴리탄 미술관",
+  "why": "A shut, red-lit bedroom: the fever in which the world seemed to belong to Kromer."
+ },
+ "d06b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 383913,
+  "title": "View of the Courtyard of the Castle at Döben",
+  "artist": "Carl Gustav Carus",
+  "life": "1789–1869",
+  "date": "1800–1869",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/383913",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP800157.jpg",
+  "file": [
+   1280,
+   938
+  ],
+  "use": "6장 1번 문단",
+  "cap": "카를 구스타프 카루스 〈되벤성 안뜰 풍경〉 1800–1869년 · 메트로폴리탄 미술관",
+  "why": "Old walls and a gateway in a small town: the lane where Kromer turns and flees."
+ },
+ "d06c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 439065,
+  "title": "The Family of Mr. Westphal in the Conservatory",
+  "artist": "Eduard Gaertner",
+  "life": "1801–1877",
+  "date": "1836",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/439065",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP152116.jpg",
+  "file": [
+   1077,
+   1280
+  ],
+  "use": "6장 4번 문단",
+  "cap": "에두아르트 게르트너 〈온실 속 베스트팔 씨 가족〉 1836년 · 메트로폴리탄 미술관",
+  "why": "A storybook family idyll: the prodigal's return that felt too perfect to be true."
+ },
+ "d07a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 375840,
+  "title": "The Choirstalls in the Mainz Cathedral",
+  "artist": "Adolph Menzel",
+  "life": "1815–1905",
+  "date": "1869",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/375840",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP834498.jpg",
+  "file": [
+   1280,
+   999
+  ],
+  "use": "7장 0번 문단",
+  "cap": "아돌프 멘첼 〈마인츠 대성당의 성가대석〉 1869년 · 메트로폴리탄 미술관",
+  "why": "Dim church stalls: the confirmation lessons where Demian sits beside him."
+ },
+ "d07b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 435972,
+  "title": "Honfleur: Calvary",
+  "artist": "Camille Corot",
+  "life": "1796–1875",
+  "date": "ca. 1830",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/435972",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DT10697.jpg",
+  "file": [
+   1280,
+   932
+  ],
+  "use": "7장 3번 문단",
+  "cap": "카미유 코로 〈옹플뢰르: 칼베르(십자가상)〉 1830년경 · 메트로폴리탄 미술관",
+  "why": "A cross on a hill above the sea: the Golgotha story Demian reads against the grain."
+ },
+ "d07c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 780292,
+  "title": "The Hall of Antiquities at Charlottenborg Palace, Copenhagen",
+  "artist": "Adam August Müller",
+  "life": "1811–1844",
+  "date": "1830",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/780292",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-15576-001.jpg",
+  "file": [
+   978,
+   1280
+  ],
+  "use": "7장 6번 문단",
+  "cap": "아담 아우구스트 뮐러 〈코펜하겐 샤를로텐보르 궁전의 고대 조각실〉 1830년 · 메트로폴리탄 미술관",
+  "why": "A youth among ancient statues: Demian gone still as stone, utterly within himself."
+ },
+ "d07d": {
+  "museum": "Art Institute of Chicago",
+  "id": 215327,
+  "title": "In a Railway Carriage (After a Night's Journey)",
+  "artist": "Adolph Friedrich Erdmann von Menzel",
+  "life": "1815–1905",
+  "date": "1851",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/215327",
+  "image": "https://www.artic.edu/iiif/2/ad73c788-4259-ebbd-45e8-2e185bbb43bd/full/843,/0/default.jpg",
+  "file": [
+   802,
+   660
+  ],
+  "use": "7장 10번 문단",
+  "cap": "아돌프 멘첼 〈기차 객실에서(밤 여행을 마치고)〉 1851년 · 시카고 미술관",
+  "why": "Travellers in a railway compartment: Sinclair taken away to school in St."
+ },
+ "d08a": {
+  "museum": "Art Institute of Chicago",
+  "id": 186311,
+  "title": "The Card Game",
+  "artist": "Adolph Friedrich Erdmann von Menzel",
+  "life": "1815–1905",
+  "date": "1899",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/186311",
+  "image": "https://www.artic.edu/iiif/2/fce8ce45-b47d-7e48-8b31-8952fe6f22d9/full/843,/0/default.jpg",
+  "file": [
+   814,
+   616
+  ],
+  "use": "8장 0번 문단",
+  "cap": "아돌프 멘첼 〈카드 놀이〉 1899년 · 시카고 미술관",
+  "why": "Men crowded round tables in smoke: the taverns of his reckless student months."
+ },
+ "d08b": {
+  "museum": "Art Institute of Chicago",
+  "id": 16551,
+  "title": "Beata Beatrix",
+  "artist": "Dante Gabriel Rossetti",
+  "life": "1828–1882",
+  "date": "1871–72",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/16551",
+  "image": "https://www.artic.edu/iiif/2/194674a2-f451-65f7-ba46-6aac4d894f0b/full/843,/0/default.jpg",
+  "file": [
+   506,
+   616
+  ],
+  "use": "8장 3번 문단",
+  "cap": "단테 게이브리얼 로세티 〈베아타 베아트릭스〉 1871–72년 · 시카고 미술관",
+  "why": "Sinclair names her after an English Pre-Raphaelite Beatrice picture (the novel names no painter); this is Rossetti's Beatrice."
+ },
+ "d08c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438545,
+  "title": "Léon Pallière (1787–1820) in His Room at the Villa Medici, Rome",
+  "artist": "Jean Alaux",
+  "life": "1786–1864",
+  "date": "1817",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438545",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DT235903.jpg",
+  "file": [
+   1003,
+   1280
+  ],
+  "use": "8장 4번 문단",
+  "cap": "장 알로 〈로마 메디치 빌라의 자기 방에 있는 레옹 팔리에르(1787–1820)〉 1817년 · 메트로폴리탄 미술관",
+  "why": "A young man alone in his room with paper and pictures: painting the dream face."
+ },
+ "d08d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 436833,
+  "title": "Red Sunset",
+  "artist": "Arkhyp Kuindzhi (Arkhip Ivanovich Kuindzhi)",
+  "life": "1841–1910",
+  "date": "1905–8",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/436833",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DT2557.jpg",
+  "file": [
+   1280,
+   916
+  ],
+  "use": "8장 7번 문단",
+  "cap": "아르히프 쿠인지 〈붉은 노을〉 1905–8년 · 메트로폴리탄 미술관",
+  "why": "A red sun burning low: the portrait glowing in the west window at sunset."
+ },
+ "d09a": {
+  "museum": "Art Institute of Chicago",
+  "id": 79492,
+  "title": "Captive Pegasus",
+  "artist": "Odilon Redon",
+  "life": "1840–1916",
+  "date": "1889",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/79492",
+  "image": "https://www.artic.edu/iiif/2/09d55af7-aee1-62b8-3103-244371c4ca48/full/843,/0/default.jpg",
+  "file": [
+   546,
+   566
+  ],
+  "use": "9장 0번 문단",
+  "cap": "오딜롱 르동 〈사로잡힌 페가수스〉 1889년 · 시카고 미술관",
+  "why": "A winged creature straining to break free: the painted bird forcing its way out."
+ },
+ "d09b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 356778,
+  "title": "Eyes Closed",
+  "artist": "Odilon Redon",
+  "life": "1840–1916",
+  "date": "1890",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/356778",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824897.jpg",
+  "file": [
+   1121,
+   1280
+  ],
+  "use": "9장 2번 문단",
+  "cap": "오딜롱 르동 〈감은 눈〉 1890년 · 메트로폴리탄 미술관",
+  "why": "A sleeping, ageless face: the recurring dream of the mother-figure who is also Demian."
+ },
+ "d09c": {
+  "museum": "Art Institute of Chicago",
+  "id": 79318,
+  "title": "Vision, plate eight from In Dreams",
+  "artist": "Odilon Redon",
+  "life": "1840–1916",
+  "date": "1879",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/79318",
+  "image": "https://www.artic.edu/iiif/2/760bde1b-925d-e033-2dfb-75ddd8ddb093/full/843,/0/default.jpg",
+  "file": [
+   425,
+   588
+  ],
+  "use": "9장 3번 문단",
+  "cap": "오딜롱 르동 〈환영〉, 『꿈속에서』 연작 8번 1879년 · 시카고 미술관",
+  "why": "A great luminous eye before tiny figures: awe at the unknown name Abraxas."
+ },
+ "d09d": {
+  "museum": "Art Institute of Chicago",
+  "id": 106589,
+  "title": "The Egg",
+  "artist": "Odilon Redon",
+  "life": "1840–1916",
+  "date": "1885",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/106589",
+  "image": "https://www.artic.edu/iiif/2/ebfcb14d-9efc-a454-7935-fe64f407e00e/full/843,/0/default.jpg",
+  "file": [
+   581,
+   707
+  ],
+  "use": "9장 6번 문단",
+  "cap": "오딜롱 르동 〈알〉 1885년 · 시카고 미술관",
+  "why": "The egg itself: the world he now sees he must break out of."
+ },
+ "d10a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 372204,
+  "title": "A Portal of a Church",
+  "artist": "Ernst Ferdinand Oehme",
+  "life": "1797–1855",
+  "date": "1820s",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/372204",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP-33651-001.jpg",
+  "file": [
+   1076,
+   1280
+  ],
+  "use": "10장 0번 문단",
+  "cap": "에른스트 페르디난트 외메 〈어느 교회의 정문〉 1820년대 · 메트로폴리탄 미술관",
+  "why": "A church doorway at dusk: sitting outside the locked church, listening to the organ."
+ },
+ "d10b": {
+  "museum": "Art Institute of Chicago",
+  "id": 216794,
+  "title": "Young Clergyman Reading",
+  "artist": "Martinus Rørbye",
+  "life": "1803–1848",
+  "date": "1836",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/216794",
+  "image": "https://www.artic.edu/iiif/2/462bae40-e526-294c-4639-a3c360dfa94e/full/843,/0/default.jpg",
+  "file": [
+   822,
+   1188
+  ],
+  "use": "10장 1번 문단",
+  "cap": "마르티누스 뢰르뷔에 〈책 읽는 젊은 성직자〉 1836년 · 시카고 미술관",
+  "why": "A theologian absorbed in a book: Pistorius, the pastor's son among his books."
+ },
+ "d10c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 385496,
+  "title": "Hunters resting in a forest at night",
+  "artist": "Kilian Christoffer Zoll",
+  "life": "1818–1860",
+  "date": "1830–60",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/385496",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP804029.jpg",
+  "file": [
+   1280,
+   890
+  ],
+  "use": "10장 3번 문단",
+  "cap": "킬리안 크리스토페르 솔 〈밤 숲에서 쉬는 사냥꾼들〉 1830–60년 · 메트로폴리탄 미술관",
+  "why": "Men lying around a glowing fire in the dark: watching the flames in silence."
+ },
+ "d11a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438952,
+  "title": "View from the Citadel Ramparts in Copenhagen by Moonlight",
+  "artist": "Martinus Rørbye",
+  "life": "1803–1848",
+  "date": "1839",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438952",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-34305-001.jpg",
+  "file": [
+   1066,
+   1280
+  ],
+  "use": "11장 0번 문단",
+  "cap": "마르티누스 뢰르뷔에 〈달밤, 코펜하겐 성채 성벽에서 바라본 풍경〉 1839년 · 메트로폴리탄 미술관",
+  "why": "Figures in the blue night: Knauer waiting outside the house to talk of spirits."
+ },
+ "d11b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 371674,
+  "title": "Jacob Wrestling with the Angel",
+  "artist": "Eugène Delacroix",
+  "life": "1798–1863",
+  "date": "1850",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/371674",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP-12340-001.jpg",
+  "file": [
+   895,
+   1280
+  ],
+  "use": "11장 3번 문단",
+  "cap": "외젠 들라크루아 〈천사와 씨름하는 야곱〉 1850년 · 메트로폴리탄 미술관",
+  "why": "Jacob wrestling the angel: 'I will not let you go unless you bless me.'"
+ },
+ "d11c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 382342,
+  "title": "Virgil's Tomb with a View of the Bay of Naples in the Moonlight",
+  "artist": "Carl Georg Anton Graeb",
+  "life": "1816–1884",
+  "date": "1860–84",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/382342",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP830549.jpg",
+  "file": [
+   865,
+   1280
+  ],
+  "use": "11장 4번 문단",
+  "cap": "카를 게오르크 안톤 그레프 〈달빛 속 나폴리만이 보이는 베르길리우스의 무덤〉 1860–84년 · 메트로폴리탄 미술관",
+  "why": "A dark opening under a cold moon: the restless night walk to the unfinished building."
+ },
+ "d11d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438849,
+  "title": "Landscape",
+  "artist": "Carl Rottmann",
+  "life": "1797–1850",
+  "date": "ca. 1835–45",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438849",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP136056.jpg",
+  "file": [
+   1280,
+   1070
+  ],
+  "use": "11장 6번 문단",
+  "cap": "카를 로트만 〈풍경〉 1835–45년경 · 메트로폴리탄 미술관",
+  "why": "A pale, cold first light on the horizon: leading Knauer out into the grey dawn."
+ },
+ "d12a": {
+  "museum": "Art Institute of Chicago",
+  "id": 270002,
+  "title": "Interior. The Music Room, Strandgade 30",
+  "artist": "Vilhelm Hammershøi",
+  "life": "1864–1916",
+  "date": "1907",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/270002",
+  "image": "https://www.artic.edu/iiif/2/15a0f792-0c21-406e-3e4d-ac8c2393c873/full/843,/0/default.jpg",
+  "file": [
+   822,
+   978
+  ],
+  "use": "12장 0번 문단",
+  "cap": "빌헬름 함메르쇠이 〈실내. 음악실, 스트란가데 30번지〉 1907년 · 시카고 미술관",
+  "why": "A quiet room in an old house: Demian's former home and its album of photographs."
+ },
+ "d12b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 439343,
+  "title": "Copenhagen Harbor by Moonlight",
+  "artist": "Johan Christian Dahl",
+  "life": "1788–1857",
+  "date": "1846",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/439343",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-17567-001.jpg",
+  "file": [
+   1280,
+   828
+  ],
+  "use": "12장 1번 문단",
+  "cap": "요한 크리스티안 달 〈달빛 비치는 코펜하겐 항구〉 1846년 · 메트로폴리탄 미술관",
+  "why": "A city under racing night clouds: the windy evening Demian steps out of the dark."
+ },
+ "d12c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 384468,
+  "title": "At the Gate (from the series A Love)",
+  "artist": "Max Klinger",
+  "life": "1857–1920",
+  "date": "1887–1903",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/384468",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824006.jpg",
+  "file": [
+   887,
+   1280
+  ],
+  "use": "12장 3번 문단",
+  "cap": "막스 클링거 〈문 앞에서〉, 『사랑』 연작 1887–1903년 · 메트로폴리탄 미술관",
+  "why": "A man bowing to a woman at the garden gate: Sinclair kissing Frau Eva's hand."
+ },
+ "d12d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 439344,
+  "title": "Two Men before a Waterfall at Sunset",
+  "artist": "Johan Christian Dahl",
+  "life": "1788–1857",
+  "date": "1823",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/439344",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-34315-001.jpg",
+  "file": [
+   1150,
+   1280
+  ],
+  "use": "12장 5번 문단",
+  "cap": "요한 크리스티안 달 〈해 질 녘 폭포 앞의 두 남자〉 1823년 · 메트로폴리탄 미술관",
+  "why": "Two kindred figures before a sunset: the circle of those who bear the mark."
+ },
+ "d12e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 441379,
+  "title": "The North Cape by Moonlight",
+  "artist": "Peder Balke",
+  "life": "1804–1887",
+  "date": "1848",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/441379",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-1740-001_cropped.jpg",
+  "file": [
+   1280,
+   924
+  ],
+  "use": "12장 8번 문단",
+  "cap": "페데르 발케 〈달빛 속의 노르카프〉 1848년 · 메트로폴리탄 미술관",
+  "why": "A moonlit sea cliff: the youth who loved a star and leapt from the heights."
+ },
+ "d13a": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438951,
+  "title": "An Evening beside Lake Arresø",
+  "artist": "Johan Thomas Lundbye",
+  "life": "1818–1848",
+  "date": "ca. 1837",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438951",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP169473.jpg",
+  "file": [
+   1280,
+   957
+  ],
+  "use": "13장 0번 문단",
+  "cap": "요한 토마스 룬비 〈아레스 호숫가의 저녁〉 1837년경 · 메트로폴리탄 미술관",
+  "why": "A lone walker at dusk: groping forward along one's own path."
+ },
+ "d13b": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 788905,
+  "title": "Schloss Milkel in Moonlight",
+  "artist": "Carl Gustav Carus",
+  "life": "1789–1869",
+  "date": "ca. 1833–35",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/788905",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-16387-001.jpg",
+  "file": [
+   996,
+   1280
+  ],
+  "use": "13장 2번 문단",
+  "cap": "카를 구스타프 카루스 〈달빛 속의 밀켈 성〉 1833–35년경 · 메트로폴리탄 미술관",
+  "why": "A house in a moonlit garden: the last evening with Frau Eva under small stars."
+ },
+ "d13c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 435683,
+  "title": "Island of the Dead",
+  "artist": "Arnold Böcklin",
+  "life": "1827–1901",
+  "date": "1880",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/435683",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-47457-001.jpg",
+  "file": [
+   1280,
+   762
+  ],
+  "use": "13장 3번 문단",
+  "cap": "아르놀트 뵈클린 〈죽음의 섬〉 1880년 · 메트로폴리탄 미술관",
+  "why": "A boat bearing a white figure to the dead: the young men leaving with love and death on their faces."
+ },
+ "d13d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 436632,
+  "title": "Moonrise",
+  "artist": "Henri-Joseph Harpignies",
+  "life": "1819–1916",
+  "date": "1885",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/436632",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP238263.jpg",
+  "file": [
+   1280,
+   686
+  ],
+  "use": "13장 4번 문단",
+  "cap": "앙리조제프 아르피니 〈월출〉 1885년 · 메트로폴리탄 미술관",
+  "why": "A dark line of trees under a night sky: the sentry by the poplar in Flanders."
+ },
+ "d13e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 336630,
+  "title": "Interior of a Military Hospital",
+  "artist": "Eugène Delacroix",
+  "life": "1798–1863",
+  "date": "1828 or earlier",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/336630",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP851162.jpg",
+  "file": [
+   1280,
+   1069
+  ],
+  "use": "13장 5번 문단",
+  "cap": "외젠 들라크루아 〈군 병원 내부〉 1828년 이전 · 메트로폴리탄 미술관",
+  "why": "Wounded men on pallets in a hall: waking beside Demian on the next mattress."
+ },
+ "d13f": {
+  "museum": "Art Institute of Chicago",
+  "id": 193826,
+  "title": "Night, from On Death Part I",
+  "artist": "Max Klinger",
+  "life": "1857–1920",
+  "date": "1888–89",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/193826",
+  "image": "https://www.artic.edu/iiif/2/b9aa1f7c-73bb-2c4b-a29c-f846e0bbe2d9/full/843,/0/default.jpg",
+  "file": [
+   620,
+   624
+  ],
+  "use": "13장 8번 문단",
+  "cap": "막스 클링거 〈밤〉, 『죽음에 대하여』 제1부 1888–89년 · 시카고 미술관",
+  "why": "A figure bent over dark water at night: looking into the black mirror and finding Demian."
+ }
+}

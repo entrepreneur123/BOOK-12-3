@@ -129,9 +129,14 @@ export default {
     try { p = decodeURIComponent(url.pathname).replace(/^\/+/, ''); } catch { p = '\0'; }
     if (p === '' || p.endsWith('/')) p += 'index.html';
     const ok = !p.includes('..') && !p.includes('\0');
-    const { value, metadata } = ok
+    let { value, metadata } = ok
       ? await env.SITE.getWithMetadata(`${env.VERSION}/${p}`, { type: 'stream', cacheTtl: 86400 })
       : { value: null, metadata: null };
+    /* 큰 파일(음악)은 버전 키가 내용 해시 키(blob/…)를 가리킨다: 배포마다 다시 올리지 않으려고 */
+    if (value && metadata && metadata.blob) {
+      value.cancel();
+      value = await env.SITE.get(metadata.blob, { type: 'stream', cacheTtl: 86400 });
+    }
     if (!value) {
       return new Response('<!doctype html><meta charset="utf-8"><title>없는 페이지 · 오래된 문장</title><p style="font:16px/1.6 system-ui;margin:20vh auto;max-width:28em;padding:0 20px">찾는 페이지가 없어요. <a href="/">오래된 문장 처음으로</a></p>',
         { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache' } });
@@ -152,6 +157,16 @@ export default {
     if (inm.includes(etag)) {
       value.cancel();
       return new Response(null, { status: 304, headers: h });
+    }
+    h.set('Accept-Ranges', 'bytes');
+    /* 음악 파일: 아이폰 사파리는 바이트 범위(Range) 요청에 206으로 답해야 재생한다 */
+    const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('Range') || '');
+    if (range && (range[1] || range[2])) {
+      const buf = await new Response(value).arrayBuffer(), n = buf.byteLength;
+      let a = range[1] ? +range[1] : Math.max(0, n - +range[2]), b = range[1] && range[2] ? Math.min(+range[2], n - 1) : n - 1;
+      if (a >= n || a > b) { h.set('Content-Range', `bytes */${n}`); return new Response(null, { status: 416, headers: h }); }
+      h.set('Content-Range', `bytes ${a}-${b}/${n}`); h.set('Content-Length', String(b - a + 1));
+      return new Response(req.method === 'HEAD' ? null : buf.slice(a, b + 1), { status: 206, headers: h });
     }
     if (req.method === 'HEAD') { value.cancel(); return new Response(null, { headers: h }); }
     return new Response(value, { headers: h });

@@ -13,9 +13,10 @@ img/는 저장소에 없다(아티팩트 「오래된 문장」에만 있음). �
 import base64, hashlib, json, os, subprocess, sys, time, urllib.request, urllib.error, uuid
 
 API = 'https://api.cloudflare.com/client/v4'
+BLOB = 1_000_000  # 이보다 큰 파일은 내용 해시로 한 번만 저장
 CT = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
       '.woff2': 'font/woff2', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml',
-      '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4'}
+      '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.mp4': 'audio/mp4'}
 
 SCHEMA = [
     'CREATE TABLE IF NOT EXISTS reviews(id INTEGER PRIMARY KEY, book TEXT NOT NULL, nick TEXT NOT NULL, body TEXT NOT NULL, stars INTEGER NOT NULL DEFAULT 0, dev TEXT NOT NULL, ip TEXT NOT NULL, created INTEGER NOT NULL, likes INTEGER NOT NULL DEFAULT 0, replies INTEGER NOT NULL DEFAULT 0, reports INTEGER NOT NULL DEFAULT 0, hidden INTEGER NOT NULL DEFAULT 0)',
@@ -90,6 +91,19 @@ def main():
     ns = next((n['id'] for n in call('GET', f'{A}/storage/kv/namespaces?per_page=100') if n['title'] == title), None)
     if not ns:
         ns = call('POST', f'{A}/storage/kv/namespaces', {'title': title})['id']
+    # 큰 파일(음악)은 내용 해시 키 'blob/<해시>'에 한 번만 올리고, 버전 키에는 가리키는 표만 둔다(배포마다 다시 올리지 않음)
+    have = set()
+    cur = ''
+    while True:
+        q = f'{A}/storage/kv/namespaces/{ns}/keys?prefix=blob/&limit=1000' + (f'&cursor={cur}' if cur else '')
+        req = urllib.request.Request(API + q)
+        req.add_header('Authorization', 'Bearer ' + os.environ.get('CLOUDFLARE_API_TOKEN', 'proxy'))
+        with urllib.request.urlopen(req, timeout=60) as r:
+            out = json.load(r)
+        have |= {k['name'] for k in out['result']}
+        cur = (out.get('result_info') or {}).get('cursor')
+        if not cur:
+            break
     batch, size = [], 0
     def flush():
         nonlocal batch, size
@@ -97,9 +111,17 @@ def main():
             call('PUT', f'{A}/storage/kv/namespaces/{ns}/bulk', batch)
         batch, size = [], 0
     for rel, b, ct in files:
-        batch.append({'key': f'{ver}/{rel}', 'value': base64.b64encode(b).decode(), 'base64': True,
-                      'metadata': {'ct': ct, 'h': hashlib.sha256(b).hexdigest()[:16]}})
-        size += len(b)
+        h = hashlib.sha256(b).hexdigest()
+        if len(b) > BLOB:
+            if f'blob/{h}' not in have:
+                batch.append({'key': f'blob/{h}', 'value': base64.b64encode(b).decode(), 'base64': True})
+                size += len(b)
+                have.add(f'blob/{h}')
+            batch.append({'key': f'{ver}/{rel}', 'value': '-', 'metadata': {'ct': ct, 'h': h[:16], 'blob': f'blob/{h}'}})
+        else:
+            batch.append({'key': f'{ver}/{rel}', 'value': base64.b64encode(b).decode(), 'base64': True,
+                          'metadata': {'ct': ct, 'h': h[:16]}})
+            size += len(b)
         if len(batch) >= 50 or size > 20_000_000:
             flush()
     flush()
@@ -132,6 +154,30 @@ def main():
     call('POST', f'{A}/workers/scripts/{name}/subdomain', {'enabled': True, 'previews_enabled': False})
     sub = call('GET', f'{A}/workers/subdomain')['subdomain']
     print(f'배포 완료: https://{name}.{sub}.workers.dev  (버전 {ver})')
+    prune(A, ns, ver)
+
+
+def prune(A, ns, ver):
+    """지난 버전은 바로 앞 하나만 남기고(열려 있던 화면이 이어 읽도록) 지운다. 아무 버전도 가리키지 않는 blob도 지운다."""
+    keys, cur = [], ''
+    while True:
+        req = urllib.request.Request(f'{API}{A}/storage/kv/namespaces/{ns}/keys?limit=1000' + (f'&cursor={cur}' if cur else ''))
+        req.add_header('Authorization', 'Bearer ' + os.environ.get('CLOUDFLARE_API_TOKEN', 'proxy'))
+        with urllib.request.urlopen(req, timeout=60) as r:
+            out = json.load(r)
+        keys += out['result']
+        cur = (out.get('result_info') or {}).get('cursor')
+        if not cur:
+            break
+    vers = sorted({k['name'].split('/', 1)[0] for k in keys if '/' in k['name'] and k['name'][:1].isdigit()})
+    prev = [v for v in vers if v < ver]
+    keep = {ver} | ({max(prev)} if prev else set())
+    used = {(k.get('metadata') or {}).get('blob') for k in keys if k['name'].split('/', 1)[0] in keep}
+    dead = [k['name'] for k in keys if (k['name'][:1].isdigit() and '/' in k['name'] and k['name'].split('/', 1)[0] not in keep)
+            or (k['name'].startswith('blob/') and k['name'] not in used)]
+    for i in range(0, len(dead), 1000):
+        call('POST', f'{A}/storage/kv/namespaces/{ns}/bulk/delete', dead[i:i + 1000])
+    print(f'지난 버전 정리: 키 {len(dead)}개 삭제, 남긴 버전 {sorted(keep)}')
 
 
 if __name__ == '__main__':

@@ -11,7 +11,7 @@ author:'헤르만 헤세',
 year:1919,
 lang:'de',
 langName:'독일어',
-cover:{img:'img/c0.webp',cap:'옛 집의 홍예문, 이맛돌의 문장(紋章)',th:'indigo',mood:'night',
+cover:{img:'img/d00a.webp',cap:"카를 구스타프 카루스 〈풀로 뒤덮인 갱도〉 1824년경 · 메트로폴리탄 미술관",f:[0.4, 0.62],th:'indigo',mood:'night',
  q:{ko:'나는 내 안에서 저절로 솟아 나오려는 것, 그것대로 살아 보려 했을 뿐이다. 그것이 왜 그토록 어려웠을까?',de:'Ich wollte ja nichts als das zu leben versuchen, was von selber aus mir heraus wollte. Warum war das so sehr schwer?',who:'『데미안』 첫머리'}},
 take:[
  ['알을 깨는 용기','익숙한 세계를 떠나는 일은 파괴가 아니라 탄생이다.'],
@@ -19,7 +19,12 @@ take:[
  ['나에게로 가는 길','깨어난 사람에게 의무는 하나, 자기 자신을 찾는 것.']
 ],
 ch:[
-{t:'길',sub:'머리말',img:'img/c1.webp',cap:'언덕 위의 작은 도시, 밤길',th:'indigo',mood:'night',p:[
+{t:'길',sub:'머리말',img:'img/d01a.webp',cap:"요한 크리스티안 달 〈할링달을 내려다본 풍경〉 1844년 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d01a.webp",cap:"요한 크리스티안 달 〈할링달을 내려다본 풍경〉 1844년 · 메트로폴리탄 미술관",f:[0.5, 0.45],w:1280,h:846},
+  {at:2,img:"img/d01b.webp",cap:"카스파르 다비트 프리드리히 〈달을 바라보는 두 남자〉 1825–30년경 · 메트로폴리탄 미술관",f:[0.42, 0.45],w:1280,h:1024,fx:"stars",m:[["light", 0.55, 0.55, 0.08, 0.08, 0, 0.6, 0.5], ["drift", 0.5, 0.15, 0.5, 0.15, 0.003, 0.6]]},
+  {at:6,img:"img/d01c.webp",cap:"율리우스 폰 라이폴트 〈폭풍 속의 방랑자〉 1835년 · 메트로폴리탄 미술관",f:[0.62, 0.58],w:1280,h:961,m:[["sway", 0.4, 0.3, 0.25, 0.3, 0.004, 1.1], ["drift", 0.5, 0.12, 0.5, 0.15, 0.005, 0.9]]},
+  {at:8,img:"img/d01d.webp",cap:"카를 필리프 포르 〈네카어강 변의 바인하임 풍경〉 1800–1818년 · 메트로폴리탄 미술관",f:[0.4, 0.45],w:1280,h:877}],
+ th:'indigo',mood:'night',p:[
  '⟦내 이야기를 하려면 아주 앞에서부터 시작해야 한다. 할 수만 있다면 훨씬 더 멀리, 유년의 맨 처음 몇 해까지, 그리고 그 너머 내 근원의 아득한 곳까지 거슬러 올라가야 할 것이다.|Um meine Geschichte zu erzählen, muß ich weit vorn anfangen. Ich müßte, wäre es mir möglich, noch viel weiter zurück gehen, bis in die allerersten Jahre meiner Kindheit und noch über sie hinaus in die Ferne meiner Herkunft zurück.⟧',
  '⟦작가들은 소설을 쓸 때 자신이 신이라도 되는 양 군다. 어떤 인간의 이야기든 송두리째 내려다보고 깨달을 수 있다는 듯이, 신이 스스로에게 들려주듯 아무런 베일 없이, 어디서나 본질만을 짚어 그려 낸다.|Die Dichter, wenn sie Romane schreiben, pflegen so zu tun, als seien sie Gott und könnten irgendeine Menschengeschichte ganz und gar überblicken und begreifen und sie so darstellen, wie wenn Gott sie sich selber erzählte, ohne alle Schleier, überall wesentlich.⟧ 나는 그렇게 하지 못한다. 내가 가진 것은 높은 곳의 시선이 아니라, 지나온 길 위에 남은 발자국뿐이다.',
  '⟦나는 나를 아는 자라 부를 수 없다. 나는 찾는 자였고, 지금도 그렇다. 다만 이제는 별에서도 책에서도 찾지 않는다. 내 안에서 피가 술렁이며 들려주는 가르침에 귀 기울이기 시작했을 뿐이다.|Einen Wissenden darf ich mich nicht nennen. Ich war ein Suchender und bin es noch, aber ich suche nicht mehr auf den Sternen und in den Büchern, ich beginne die Lehren zu hören, die mein Blut in mir rauscht.⟧',
@@ -32,7 +37,11 @@ ch:[
  q:{ko:'우리는 서로를 이해할 수 있다. 그러나 해석할 수 있는 것은 저마다 자기 자신뿐이다.',de:'Wir können einander verstehen; aber deuten kann jeder nur sich selbst.',who:'머리말'},
  note:'우리는 남의 삶을 이해할 수는 있어도 대신 해석해 줄 수는 없다. 비교와 조언이 넘치는 시대일수록, 내 삶의 뜻을 매기는 일만큼은 끝내 나의 몫으로 남는다. 오늘 하루, 남의 기준이 아닌 내 말로 나를 설명해 보자.'},
 
-{t:'두 세계',sub:'제1장 「두 세계」에서',img:'img/c2.webp',cap:'램프가 켜진 거실과 문밖의 골목',th:'slate',mood:'dusk',p:[
+{t:'두 세계',sub:'제1장 「두 세계」에서',img:'img/d02a.webp',cap:"에두아르트 게르트너 〈베를린 파로키알 거리〉 1831년 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d02a.webp",cap:"에두아르트 게르트너 〈베를린 파로키알 거리〉 1831년 · 메트로폴리탄 미술관",f:[0.42, 0.55],w:887,h:1280},
+  {at:1,img:"img/d02b.webp",cap:"에베르트 피터르스 〈가족의 식사〉 1890년대(?) · 시카고 미술관",f:[0.5, 0.4],w:826,h:1103},
+  {at:2,img:"img/d02c.webp",cap:"빈센트 반 고흐 〈난롯가에서 요리하는 농부 여인〉 1885년 · 메트로폴리탄 미술관",f:[0.45, 0.45],w:1111,h:1280,fx:"dust:warm",m:[["light", 0.3, 0.55, 0.2, 0.2, 0, 0.9, 0.35]]}],
+ th:'slate',mood:'dusk',p:[
  '그 시절을 떠올리면 많은 것이 향기가 되어 밀려온다. 어둑한 골목과 환한 집들, 탑과 시계 소리, 따뜻하고 비좁은 방, 토끼와 하녀들의 냄새, 집에서 쓰는 약과 말린 과일의 냄새. ⟦두 세계가 거기서 뒤섞여 흘렀다. 두 개의 극에서 낮과 밤이 왔다.|Zwei Welten liefen dort durcheinander, von zwei Polen her kamen Tag und Nacht.⟧',
  '⟦한 세계는 아버지의 집이었다. 아니, 그보다 더 좁아서, 사실은 내 부모님만을 품고 있었다. 그 세계는 대부분 내게 낯익었다. 그 이름은 어머니와 아버지였고, 사랑과 엄격함, 본보기와 학교였다.|Die eine Welt war das Vaterhaus, aber sie war sogar noch enger, sie umfaßte eigentlich nur meine Eltern. Diese Welt war mir großenteils wohlbekannt, sie hieß Mutter und Vater, sie hieß Liebe und Strenge, Vorbild und Schule.⟧ ⟦그 세계에는 은은한 광채와 맑음과 정갈함이 있었다. 부드럽고 다정한 말, 씻은 손, 깨끗한 옷, 단정한 예절이 거기 있었다. 그곳에서는 아침 찬송을 불렀고, 성탄절을 지켰다.|Zu dieser Welt gehörte milder Glanz, Klarheit und Sauberkeit, hier waren sanfte freundliche Reden, gewaschene Hände, reine Kleider, gute Sitten daheim. Hier wurde der Morgenchoral gesungen, hier wurde Weihnacht gefeiert.⟧',
  '⟦그런데 다른 세계는 바로 우리 집 한가운데서 벌써 시작되었고, 완전히 달랐다. 냄새가 달랐고, 말이 달랐고, 다른 것을 약속하고 다른 것을 요구했다.|Die andere Welt indessen begann schon mitten in unsrem eigenen Hause und war völlig anders, roch anders, sprach anders, versprach und forderte andres.⟧ 하녀들과 떠돌이 직공들, 유령 이야기와 추문. 도살장과 감옥, 술주정뱅이와 악다구니 쓰는 아낙들, 새끼 낳는 암소와 쓰러진 말, 강도와 살인과 자살 이야기. 무시무시하고, 유혹적이고, 섬뜩하고, 수수께끼 같은 것들이 알록달록한 홍수처럼 밀려들었다.',
@@ -43,8 +52,10 @@ ch:[
  q:{ko:'가장 기묘한 것은 두 세계가 얼마나 서로 맞닿아 있었는가, 얼마나 가까이 붙어 있었는가 하는 것이었다.',de:'Und das Seltsamste war, wie die beiden Welten aneinander grenzten, wie nah sie beisammen waren!',who:'제1장 「두 세계」'},
  note:'밝고 옳은 세계와 어둡고 끌리는 세계는 바깥이 아니라 내 안에서 맞닿아 있다. 어느 한쪽만 나라고 우기면 다른 쪽은 그림자가 된다. 내 안의 두 얼굴을 모두 알아보는 데서 어른의 정직함이 시작된다.'},
 
-{t:'맹세',sub:'제1장 「두 세계」에서',img:'img/c3.webp',cap:'다리 밑 첫 번째 아치, 해 질 녘',th:'mist',mood:'umber',
- spots:[[2,'img/s_apples.webp','레네트와 골드파르메네'],[13,'img/s_watch.webp','할머니에게서 물려받은 낡은 은시계']],p:[
+{t:'맹세',sub:'제1장 「두 세계」에서',img:'img/d03a.webp',cap:"요한 크리스토프 에르하르트 〈소년들이 있는 숲〉 1817년 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d03a.webp",cap:"요한 크리스토프 에르하르트 〈소년들이 있는 숲〉 1817년 · 메트로폴리탄 미술관",f:[0.45, 0.6],w:1280,h:1021},
+  {at:1,img:"img/d03b.webp",cap:"외젠 들라크루아 〈망트의 옛 다리〉 1827년경 · 시카고 미술관",f:[0.35, 0.55],w:806,h:542,m:[["ripple", 0.5, 0.7, 0.5, 0.2, 0.0016, 1]]}],
+ th:'mist',mood:'umber',p:[
  '어느 한가한 오후, 열 살을 갓 넘긴 나는 이웃 아이 둘과 쏘다니고 있었다. 거기에 덩치 큰 아이 하나가 끼어들었다. ⟦열세 살쯤 된, 억세고 거친 아이. 국민학교에 다니는, 재단사의 아들이었다. 그 아이의 아버지는 술꾼이었고 온 집안이 평판이 나빴다.|ein kräftiger und roher Junge von etwa dreizehn Jahren, ein Volksschüler, der Sohn eines Schneiders. Sein Vater war ein Trinker und die ganze Familie stand in schlechtem Ruf.⟧ 프란츠 크로머. 나는 그 아이가 무서웠다.',
  '우리는 그의 지휘 아래 다리 옆 둑으로 내려가 첫 번째 아치 밑에 숨었다. 녹슨 철사 뭉치와 깨진 사금파리 사이로 물이 느릿느릿 흘렀다. 크로머가 앞니 빠진 틈으로 침을 뱉었다. 겨눈 곳에 정확히. 아이들은 저마다 무용담과 못된 장난을 늘어놓았다. 나만 입을 다물고 있었다. 그런데 바로 그 침묵 때문에 눈에 띌까 봐, 크로머의 분노가 내게 쏠릴까 봐 두려웠다.',
  '⟦마침내 나는, 순전히 두려움 때문에, 나도 이야기를 하기 시작했다. 나는 내가 주인공인 커다란 도둑 이야기를 지어냈다.|Endlich begann ich, aus lauter Angst, auch zu erzählen. Ich erfand eine große Räubergeschichte, zu deren Helden ich mich machte.⟧ 에크 방앗간 옆 과수원에서 밤에 친구 하나와 사과를 한 자루 가득 훔쳤노라고. ⟦그것도 흔한 사과가 아니라 순전히 최상품 레네트와 골드파르메네, 제일 좋은 품종만으로.|und nicht etwa gewöhnliche, sondern lauter feinste Reinetten und Goldparmänen, die besten Sorten.⟧ 말하는 사이 나는 달아올랐고, 지어내는 일에 취해 버렸다.',
@@ -64,8 +75,12 @@ ch:[
  q:{ko:'우리 집 복도에서는 더 이상 평화와 안전의 냄새가 나지 않았다. 세상이 내 주위에서 무너져 내렸다.',de:'Unsre Hausflur roch nicht mehr nach Frieden und Sicherheit, die Welt brach um mich zusammen.',who:'제1장 「두 세계」'},
  note:'거짓말은 대개 악의가 아니라 소속되고 싶은 마음, 무시당하기 싫은 두려움에서 나온다. 단톡방에서, 회식 자리에서 나를 부풀린 적이 있다면 기억하자. 작은 허세가 남의 손에 나를 쥐고 흔들 손잡이를 쥐여 준다.'},
 
-{t:'휘파람',sub:'제1장 · 제2장에서',img:'img/c4.webp',cap:'밤의 집 앞, 가로등 아래',th:'paper',mood:'night',
- spots:[[8,'img/s_coins.webp','65페니히']],p:[
+{t:'휘파람',sub:'제1장 · 제2장에서',img:'img/d04a.webp',cap:"오딜롱 르동 〈낮(Le Jour)〉, 『꿈(Songes)』 연작 6번 1891년 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d04a.webp",cap:"오딜롱 르동 〈낮(Le Jour)〉, 『꿈(Songes)』 연작 6번 1891년 · 메트로폴리탄 미술관",f:[0.5, 0.4],w:941,h:1280},
+  {at:3,img:"img/d04b.webp",cap:"아돌프 멘첼 〈리터슈트라세 화가의 거실〉 1851년 · 메트로폴리탄 미술관",f:[0.45, 0.55],w:1111,h:1280},
+  {at:5,img:"img/d04c.webp",cap:"에드바르 뭉크 〈달빛. 생클루의 밤〉 1895년 · 시카고 미술관",f:[0.5, 0.45],w:578,h:696},
+  {at:10,img:"img/d04d.webp",cap:"막스 클링거 〈가로수 길(Die Chaussee)〉, 『네 개의 풍경』 연작 1883년 · 메트로폴리탄 미술관",f:[0.5, 0.5],w:904,h:1280}],
+ th:'paper',mood:'night',p:[
  '위층으로 올라갈 수가 없었다. 어둠 속 계단 맨 아랫단에 웅크리고 앉아 불행에 나를 내맡겼다. 장작을 가지러 내려온 리나가 울고 있는 나를 찾아냈다.',
  '현관 옷걸이에는 아버지의 모자와 어머니의 양산이 걸려 있었다. 고향과 다정함이 그 모든 것에서 흘러나와 나를 맞았다. ⟦그러나 그 모든 것은 이제 더 이상 내 것이 아니었다.|Aber das alles gehörte mir jetzt nicht mehr,⟧ ⟦내 발에는 문 앞 매트에 닦아 낼 수 없는 오물이 묻어 있었고, 나는 고향의 세계가 알지 못하는 그림자를 데리고 들어왔다.|Ich trug Schmutz an meinen Füßen, den ich nicht an der Matte abstreifen konnte, ich brachte Schatten mit mir, von denen die Heimatwelt nicht wußte.⟧',
  '⟦내 죄는 이것이나 저것이 아니었다. 내 죄는 내가 악마에게 손을 내밀었다는 것이었다.|Meine Sünde war nicht dies oder das, meine Sünde war, daß ich dem Teufel die Hand gegeben hatte.⟧ 왜 따라갔던가? 왜 아버지에게보다 크로머에게 더 고분고분했던가? 왜 도둑질을 꾸며 내고, 죄를 무용담처럼 뽐냈던가? ⟦이제 악마가 내 손을 쥐고 있었다. 이제 적이 내 뒤를 쫓고 있었다.|Nun hielt der Teufel meine Hand, nun war der Feind hinter mir her.⟧',
@@ -80,8 +95,12 @@ ch:[
  q:{ko:'사람은 누구나 자기 자신이 되기 전에, 유년이 기대어 있던 기둥들을 부수어야만 한다.',de:'…die jeder Mensch, ehe er er selbst werden kann, zerstört haben muß.',who:'제1장 「두 세계」'},
  note:'부모의 완벽함에 처음 금이 가는 순간은 아프지만 필요하다. 그 균열은 배신이 아니라, 내가 내 눈으로 세상을 보기 시작했다는 표시다. 다만 비밀은 혼자 쥘수록 무거워지고, 그 무게는 결국 꿈으로 새어 나온다.'},
 
-{t:'표식',sub:'제2장 「카인」에서',img:'img/c5.webp',cap:'막스 데미안',th:'mist',mood:'deep',
- spots:[[1,'img/s_crest.webp','홍예문 이맛돌의 오래된 문장']],p:[
+{t:'표식',sub:'제2장 「카인」에서',img:'img/d05a.webp',cap:"크리스텐 쾨브케 〈화가의 동생 발데마르 히아르트바르 쾨브케(1813–1893)〉 1838년경 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d05a.webp",cap:"크리스텐 쾨브케 〈화가의 동생 발데마르 히아르트바르 쾨브케(1813–1893)〉 1838년경 · 메트로폴리탄 미술관",f:[0.5, 0.35],w:1101,h:1280},
+  {at:1,img:"img/d05b.webp",cap:"카를 블레헨 〈문 앞의 순례자〉 1827년 · 메트로폴리탄 미술관",f:[0.5, 0.5],w:1039,h:1280},
+  {at:2,img:"img/d05c.webp",cap:"오딜롱 르동 〈카인과 아벨〉 1886년 · 시카고 미술관",f:[0.5, 0.4],w:814,h:1212},
+  {at:7,img:"img/d05d.webp",cap:"카미유 코로 〈숲 사이로 난 길〉 1870–73년경 · 메트로폴리탄 미술관",f:[0.3, 0.7],w:980,h:1280}],
+ th:'mist',mood:'deep',p:[
  '그 무렵 우리 라틴어 학교에 새 학생이 들어왔다. ⟦그는 우리 도시로 이사 온 부유한 과부의 아들이었고, 소매에 검은 상장을 두르고 있었다.|Er war der Sohn einer wohlhabenden Witwe, die in unsere Stadt gezogen war, und er trug einen Trauerflor um den Ärmel.⟧ 나보다 몇 해 위였다. ⟦우리 철없는 아이들 사이에서 그는 낯설고 이미 다 자란 사람처럼, 아니 한 사람의 신사처럼 움직였다.|Zwischen uns kindischen Jungen bewegte er sich fremd und fertig wie ein Mann, vielmehr wie ein Herr.⟧ 그의 이름은 막스 데미안이었다.',
  '어느 하굣길, 그가 내 곁으로 왔다. 우리 집을 안다고, 대문 위에 붙은 이상한 것에 눈길이 갔다고 했다. 홍예문 이맛돌에 새겨진, 세월에 닳고 몇 번이나 덧칠된 오래된 문장. 새 같은 무엇. 그리고 그는 그날 성경 시간에 들은 카인 이야기를 꺼냈다.',
  '⟦“아주 간단해! 처음부터 있었던 것, 이야기가 시작된 바로 그것은 표식이었어. 한 사내가 있었는데, 그는 얼굴에 남들을 두렵게 하는 무언가를 지니고 있었던 거야.”|Ganz einfach! Das, was vorhanden war und womit die Geschichte ihren Anfang genommen hat, war das Zeichen. Es war da ein Mann, der hatte etwas im Gesicht, was den andern Angst machte.⟧',
@@ -90,12 +109,16 @@ ch:[
  '⟦“용기와 개성을 지닌 사람은 다른 사람들에게 언제나 몹시 섬뜩한 법이야.”|Leute mit Mut und Charakter sind den anderen Leuten immer sehr unheimlich.⟧',
  '⟦“왜 너희도 그를 쳐 죽이지 않느냐고 물으면, 그들은 ‘우리는 겁쟁이니까’라고 하지 않았어. 이렇게 말했지. ‘그럴 수 없어. 그에게는 표식이 있어. 하느님이 그에게 표를 하셨어!’”|dann sagten sie nicht: >Weil wir Feiglinge sind,< sondern sie sagten: >Man kann nicht. Er hat ein Zeichen. Gott hat ihn gezeichnet!<⟧',
  '그는 골목으로 꺾어 들어갔고, 나는 그 어느 때보다 어리둥절한 채 홀로 남았다. 카인이 고귀한 사람이고 아벨이 겁쟁이라니! 카인의 표식이 훈장이라니! ⟦그것은 터무니없었고, 신을 모독하는 일이었고, 사악했다.|Es war absurd, es war gotteslästerlich und ruchlos.⟧ 그런데도 그 말은 오래된 문장처럼 내 이마 어딘가에 새겨져 지워지지 않았다.',
- '며칠 뒤 그가 다시 나란히 걸었다. 그는 생각을 읽는 법을 안다고 했다. 그리고 내 얼굴을 보지도 않고 말했다. ⟦“누군가를 두려워한다면, 그건 그 누군가에게 나를 지배할 힘을 내주었기 때문이야. 이를테면 네가 무언가 나쁜 짓을 했고, 다른 사람이 그걸 안다면, 그 사람이 너를 지배할 힘을 갖게 되는 거지.”|Wenn man jemand fürchtet, dann kommt es daher, daß man diesem Jemand Macht über sich eingeräumt hat. Man hat zum Beispiel etwas Böses getan, und der andre weiß das -- dann hat er Macht über dich.⟧ 나는 속수무책으로 그의 얼굴만 바라보았다.'],
+ '그 무렵 크로머는 전과 다른 것을 요구했다. 돈도, 심부름도 아니었다. ⟦“못 알아듣겠어? 네 누이를 데려오라고.”|Kapierst du nicht? Deine Schwester sollst du mitbringen.⟧ 나는 그럴 수 없다고 했다. 그는 화를 내지도 않고, 내일 휘파람을 불 테니 그때 다시 이야기하자고만 했다. 그가 가고 나서야 나는 그 요구가 무슨 뜻인지 어렴풋이 알아차렸다. ⟦새로운 고통, 새로운 노예살이!|Neue Qualen, neue Sklaverei!⟧',
+ '텅 빈 광장을 힘없이 걷는데 누가 뒤에서 나를 불렀다. 데미안이었다. 오랫동안 말을 나누지 않은 사이였다. 그는 생각을 읽는 기술을 한번 시험해 보자고 하더니, 내가 무언가를 두려워하고 있다는 것부터 짚어 냈다. ⟦“누군가를 두려워한다면, 그건 그 누군가에게 나를 지배할 힘을 내주었기 때문이야. 이를테면 네가 무언가 나쁜 짓을 했고, 다른 사람이 그걸 안다면, 그 사람이 너를 지배할 힘을 갖게 되는 거지.”|Wenn man jemand fürchtet, dann kommt es daher, daß man diesem Jemand Macht über sich eingeräumt hat. Man hat zum Beispiel etwas Böses getan, und der andre weiß das -- dann hat er Macht über dich.⟧ 나는 속수무책으로 그의 얼굴만 바라보았다.'],
  q:{ko:'누군가를 두려워한다면, 그건 그 누군가에게 나를 지배할 힘을 내주었기 때문이다.',de:'Wenn man jemand fürchtet, dann kommt es daher, daß man diesem Jemand Macht über sich eingeräumt hat.',who:'데미안의 말, 제2장 「카인」'},
  note:'남들과 조금 다르게 생각한다는 이유로 불편한 시선을 받은 적이 있는가. 데미안은 그것을 낙인이 아니라 표식이라 불렀다. 그리고 두려움의 정체도 알려 준다. 누군가 나를 쥐고 흔든다면, 그 힘은 대개 내가 내준 것이다.'},
 
-{t:'탕자의 귀향',sub:'제2장 「카인」에서',img:'img/c6.webp',cap:'불 켜진 문, 울타리 밖의 그림자',th:'slate',mood:'dusk',p:[
- '그 무렵 크로머는 전과 다른 것을 요구했다. 돈도, 심부름도 아니었다. ⟦“못 알아듣겠어? 네 누이를 데려오라고.”|Kapierst du nicht? Deine Schwester sollst du mitbringen.⟧ 나는 그럴 수 없다고 했다. 그는 화를 내지도 않고, 내일 다시 휘파람을 불겠다고만 했다. 나는 열에 들떠 앓아누웠다. 벽 너머의 세상이 통째로 크로머의 것이 된 것만 같았다.',
+{t:'탕자의 귀향',sub:'제2장 「카인」에서',img:'img/d06a.webp',cap:"요한 빌헬름 게르트너 〈코펜하겐 근교 베른스토르프 궁전의 침실〉 1845년경 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d06a.webp",cap:"요한 빌헬름 게르트너 〈코펜하겐 근교 베른스토르프 궁전의 침실〉 1845년경 · 메트로폴리탄 미술관",f:[0.5, 0.5],w:1056,h:1280},
+  {at:1,img:"img/d06b.webp",cap:"카를 구스타프 카루스 〈되벤성 안뜰 풍경〉 1800–1869년 · 메트로폴리탄 미술관",f:[0.5, 0.5],w:1280,h:938},
+  {at:4,img:"img/d06c.webp",cap:"에두아르트 게르트너 〈온실 속 베스트팔 씨 가족〉 1836년 · 메트로폴리탄 미술관",f:[0.6, 0.65],w:1077,h:1280}],
+ th:'slate',mood:'dusk',p:[
  '⟦크로머의 휘파람이 우리 집 앞에서 들리지 않았다. 하루, 이틀, 사흘, 일주일 내내.|Kromers Pfiff vor unsrem Hause blieb aus, einen Tag, zwei Tage, drei Tage, eine Woche lang.⟧ 믿을 수가 없었다. 그러던 어느 날 밧줄장이 골목에서 크로머와 마주쳤다. ⟦그는 나를 보자 움찔하더니 얼굴을 흉측하게 일그러뜨리고는, 나와 마주치지 않으려고 그대로 돌아서 버렸다.|Als er mich sah, zuckte er zusammen, verzog das Gesicht zu einer wüsten Grimasse und kehrte ohne weiteres um, um mir nicht begegnen zu müssen.⟧',
  '⟦나의 적이 내 앞에서 달아났다! 나의 사탄이 나를 두려워했다!|Mein Feind lief vor mir davon! Mein Satan hatte Angst vor mir!⟧',
  '데미안이 학교 앞에서 기다리고 있었다. 어떻게 한 거냐고, 그 애를 때렸느냐고 나는 다그쳤다. ⟦“아니, 그런 건 별로 좋아하지 않아. 그냥 지금 너하고 하듯이 그 애하고 얘기를 좀 했을 뿐이야.”|Nein, das tue ich nicht so gern. Ich habe bloß mit ihm gesprochen, so wie mit dir auch,⟧ 혹시 돈을 준 건 아니냐고 묻자 그가 웃었다. ⟦“아니, 이 녀석아. 그 길은 네가 이미 가 봤잖아.”|Nein, mein Junge. Diesen Weg hattest ja du schon probiert.⟧',
@@ -106,9 +129,14 @@ ch:[
  q:{ko:'그것은 내게 정당한 불신으로 보였다. 실은 두려움일 뿐이었다.',de:'…das erschien mir damals als berechtigtes Mißtrauen gegen seine befremdlichen Gedanken; in Wahrheit war es nichts als Angst.',who:'제2장 「카인」'},
  note:'편안한 곳으로 돌아오는 것은 잘못이 아니다. 다만 그 편안함이 나를 깨운 사람과 생각을 외면하는 핑계가 될 때, 우리는 성장 대신 안심을 고른다. ‘신중함’이라는 이름으로 미뤄 둔 선택 가운데 실은 두려움이었던 것은 없을까.'},
 
-{t:'도둑',sub:'제3장 「도둑」에서',art:'crosses',cap:'골고다 언덕, 세 개의 십자가',th:'mist',mood:'deep',p:[
+{t:'도둑',sub:'제3장 「도둑」에서',img:'img/d07a.webp',cap:"아돌프 멘첼 〈마인츠 대성당의 성가대석〉 1869년 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d07a.webp",cap:"아돌프 멘첼 〈마인츠 대성당의 성가대석〉 1869년 · 메트로폴리탄 미술관",f:[0.55, 0.5],w:1280,h:999},
+  {at:3,img:"img/d07b.webp",cap:"카미유 코로 〈옹플뢰르: 칼베르(십자가상)〉 1830년경 · 메트로폴리탄 미술관",f:[0.65, 0.45],w:1280,h:932},
+  {at:6,img:"img/d07c.webp",cap:"아담 아우구스트 뮐러 〈코펜하겐 샤를로텐보르 궁전의 고대 조각실〉 1830년 · 메트로폴리탄 미술관",f:[0.45, 0.6],w:978,h:1280},
+  {at:10,img:"img/d07d.webp",cap:"아돌프 멘첼 〈기차 객실에서(밤 여행을 마치고)〉 1851년 · 시카고 미술관",f:[0.45, 0.5],w:802,h:660}],
+ th:'mist',mood:'deep',p:[
  '⟦내 유년에 대해서라면 아름답고 다정하고 사랑스러운 이야기를 얼마든지 할 수 있을 것이다.|Es wäre Schönes, Zartes und Liebenswertes zu erzählen von meiner Kindheit,⟧ 그런 이야기는 다른 이들이 충분히 했다. ⟦나의 관심은 오직 나 자신에게 이르기 위해 내 삶에서 내디딘 걸음들뿐이다.|Mich interessieren nur die Schritte, die ich in meinem Leben tat, um zu mir selbst zu gelangen.⟧',
- '크로머의 일이 지나가고 몇 해가 흘렀다. 견진성사를 앞둔 교리 수업에서 나는 데미안을 다시 가까이 보게 되었다. 처음에 그는 한 줄 앞자리에 앉아 있었다. 그리고 어느 날부터는 내 바로 옆에 앉아 있었다.',
+ '크로머의 일이 지나가고 몇 해가 흘렀다. 견신례를 앞둔 교리 수업에서 나는 데미안을 다시 가까이 보게 되었다. 처음에 그는 한 줄 앞자리에 앉아 있었다. 그리고 어느 날부터는 내 바로 옆에 앉아 있었다.',
  '어떻게 된 일이냐고 묻자 그는 의지에 대해 말했다. 아무 소원이나 이루어지는 것은 아니라고. ⟦“네가 안에서부터 명령받은 무언가를 해 보려 할 때, 그때는 돼. 그때는 네 의지를 좋은 말처럼 팽팽히 부릴 수 있어.”|sobald du etwas probierst, was dir von innen heraus befohlen wird, dann geht es auch, dann kannst du deinen Willen anspannen wie einen guten Gaul.⟧',
  '수난 이야기를 배우던 날이었다. 바흐의 마태 수난곡에서 그 어둡고 장엄한 고난의 빛에 압도된 적이 있던 나는, 골고다 이야기 앞에서 늘 경건해지곤 했다. 수업이 끝나자 데미안이 생각에 잠겨 말했다. 두 강도의 이야기는 혀끝에서 맛이 밍밍하다고. 언덕 위에 나란히 선 세 개의 십자가는 웅장하지만, 무덤 두 걸음 앞에서 눈물로 뉘우치는 강도 이야기는 달착지근한 설교 같다고.',
  '“둘 중 하나를 친구로 골라야 한다면, 그 울보 개종자는 아닐 거야. ⟦아니, 다른 쪽이야. 그쪽이 사내고, 개성이 있어.|Nein, der andere ist’s, der ist ein Kerl und hat Charakter.⟧ 그는 마지막 순간에 비겁하게 악마와 손을 끊지 않고 끝까지 제 길을 가. ⟦그는 개성을 지닌 사람이고, 개성 있는 사람들은 성경 이야기에서 곧잘 손해를 보지. 어쩌면 그도 카인의 후손인지 몰라. 그렇게 생각하지 않아?”|Er ist ein Charakter, und die Leute von Charakter kommen in der biblischen Geschichte gern zu kurz. Vielleicht ist er auch ein Abkömmling von Kain. Meinst du nicht?⟧',
@@ -121,7 +149,12 @@ ch:[
  q:{ko:'나의 관심은 오직 나 자신에게 이르기 위해 내 삶에서 내디딘 걸음들뿐이다.',de:'Mich interessieren nur die Schritte, die ich in meinem Leben tat, um zu mir selbst zu gelangen.',who:'제3장 「도둑」'},
  note:'마지막 순간의 눈물 어린 회개보다, 끝까지 자기 길을 책임지는 태도. 데미안이 말한 ‘개성’은 고집이 아니라 일관성이다. 남들이 듣기 좋아하는 이야기를 고르기 전에, 그것이 정말 내 생각인지 먼저 물어보자.'},
 
-{t:'베아트리체',sub:'제4장 「베아트리체」에서',img:'img/c7.webp',cap:'창살에 꽂아 둔 얼굴, 저녁 해',th:'paper',mood:'umber',p:[
+{t:'베아트리체',sub:'제4장 「베아트리체」에서',img:'img/d08a.webp',cap:"아돌프 멘첼 〈카드 놀이〉 1899년 · 시카고 미술관",pics:[
+  {at:0,img:"img/d08a.webp",cap:"아돌프 멘첼 〈카드 놀이〉 1899년 · 시카고 미술관",f:[0.5, 0.5],w:814,h:616},
+  {at:3,img:"img/d08b.webp",cap:"단테 게이브리얼 로세티 〈베아타 베아트릭스〉 1871–72년 · 시카고 미술관",f:[0.5, 0.3],w:506,h:616},
+  {at:4,img:"img/d08c.webp",cap:"장 알로 〈로마 메디치 빌라의 자기 방에 있는 레옹 팔리에르(1787–1820)〉 1817년 · 메트로폴리탄 미술관",f:[0.6, 0.55],w:1003,h:1280},
+  {at:7,img:"img/d08d.webp",cap:"아르히프 쿠인지 〈붉은 노을〉 1905–8년 · 메트로폴리탄 미술관",f:[0.5, 0.5],w:1280,h:916}],
+ th:'paper',mood:'umber',p:[
  'St.의 하숙에서 나는 누구와도 어울리지 못했다. 어느 저녁 홀로 거닐던 나를 하숙의 최고참 알폰스 베크가 불러 세웠다. 나이 어린 아이들을 늘 삼촌처럼 놀리던 그가 말했다. ⟦“내기할까? 너 시 쓰고 있었지?”|Na, wollen wir wetten, du machst Gedichte?⟧',
  '그를 따라 들어선 술집에서 나는 처음으로 술잔 앞에 목소리를 키웠다. 선생들과 교회를 비웃는 내 말에 다들 웃었고, 나는 금세 이름이 났다. 더는 외톨이가 아니라 ⟦우두머리이자 별, 이름난 무모한 술꾼|ein Anführer und Stern, ein berühmter wagehalsiger Kneipenbesucher⟧이었다. 그러나 혼자가 되면 나 자신이 견딜 수 없이 역겨웠다.',
  '⟦어느 일요일 오전 술집을 나서다가, 머리를 단정히 빗고 나들이옷을 입은 아이들이 길에서 밝고 즐겁게 노는 것을 보고 눈물이 났던 일이 지금도 기억난다.|Ich weiß noch, daß mir einmal die Tränen kamen, als ich beim Verlassen einer Kneipe am Sonntagvormittag auf der Straße Kinder spielen sah, hell und vergnügt mit frischgekämmtem Haar und in Sonntagskleidern.⟧ 지저분한 탁자 위 맥주 얼룩 사이에서 냉소로 친구들을 웃기는 동안에도, ⟦나는 숨겨진 가슴속에서 내가 조롱하던 모든 것을 경외했고, 속으로는 울면서 내 영혼 앞에, 내 과거 앞에, 내 어머니 앞에, 신 앞에 무릎 꿇고 있었다.|hatte ich im verborgenen Herzen Ehrfurcht vor allem, was ich verhöhnte, und lag innerlich weinend auf den Knien vor meiner Seele, vor meiner Vergangenheit, vor meiner Mutter, vor Gott.⟧ ⟦무엇보다 내게 없던 것은 하나, 친구였다.|Eines fehlte mir am meisten -- ein Freund.⟧ 돌이켜 보면 그 시절의 방탕은 즐거움이 아니었다. ⟦모든 것이 강박 같았다. 나는 해야만 하는 일을 했다. 그러지 않으면 나 자신을 어찌해야 할지 전혀 몰랐기 때문이다. 나는 긴 고독이 두려웠다.|Es war alles wie ein Zwang. Ich tat, was ich mußte, weil ich sonst durchaus nicht wußte, was mit mir beginnen. Ich hatte Furcht vor langem Alleinsein,⟧',
@@ -133,19 +166,27 @@ ch:[
  q:{ko:'나는 그녀와 단 한마디도 나누지 않았다. 그런데도 그녀는 그 무렵 내게 가장 깊은 영향을 끼쳤다.',de:'Ich habe mit Beatrice nicht ein einziges Wort gesprochen. Dennoch hat sie damals den tiefsten Einfluß auf mich geübt.',who:'제4장 「베아트리체」'},
  note:'말 한마디 나누지 않은 사람이 삶을 바꾸기도 한다. 동경은 상대를 가지려는 마음이 아니라, 내가 되고 싶은 모습을 비춰 주는 거울이기 때문이다. 요즘 자꾸 눈길이 머무는 사람이나 장면이 있다면, 그 안에 비친 나의 얼굴을 찾아보자.'},
 
-{t:'새는 알에서 나오려고 싸운다',sub:'제4장 · 제5장에서',img:'img/c8.webp',cap:'푸른 하늘, 검은 지구, 새매',th:'mist',mood:'deep',qAt:4,
- spots:[[0,'img/s_egg.webp','알을 깨고 나오는 새매']],p:[
+{t:'새는 알에서 나오려고 싸운다',sub:'제4장 · 제5장에서',img:'img/d09a.webp',cap:"오딜롱 르동 〈사로잡힌 페가수스〉 1889년 · 시카고 미술관",pics:[
+  {at:0,img:"img/d09a.webp",cap:"오딜롱 르동 〈사로잡힌 페가수스〉 1889년 · 시카고 미술관",f:[0.55, 0.4],w:546,h:566,fx:""},
+  {at:2,img:"img/d09b.webp",cap:"오딜롱 르동 〈감은 눈〉 1890년 · 메트로폴리탄 미술관",f:[0.5, 0.55],w:1121,h:1280,fx:""},
+  {at:3,img:"img/d09c.webp",cap:"오딜롱 르동 〈환영〉, 『꿈속에서』 연작 8번 1879년 · 시카고 미술관",f:[0.55, 0.35],w:425,h:588,fx:""},
+  {at:6,img:"img/d09d.webp",cap:"오딜롱 르동 〈알〉 1885년 · 시카고 미술관",f:[0.5, 0.4],w:581,h:707,fx:""}],
+ th:'mist',mood:'deep',qAt:3,p:[
  '꿈에 대문 위의 그 문장이 자꾸 나타났다. 나는 그것을 그렸다. 머리는 금빛 도는 노랑으로 칠했다. ⟦이제 그것은 한 마리 맹금이었다. 날카롭고 대담한 새매의 머리를 한. 새는 몸의 반을 어두운 지구 속에 박은 채, 거대한 알에서 나오듯 그 속에서 몸을 밀어 올리고 있었다. 푸른 하늘을 배경으로.|Nun war es ein Raubvogel, mit einem scharfen kühnen Sperberkopf. Er stak mit halbem Leibe in einer dunkeln Weltkugel, aus der er sich wie aus einem riesigen Ei heraufarbeitete, auf einem blauen Himmelsgrunde.⟧',
  '편지는 쓰지 않았다. 이름도 적지 않았다. 가장자리를 정성껏 잘라 큰 봉투에 넣고, 친구의 옛 주소를 적어 부쳤다. 그것이 그에게 닿든 말든.',
- '그 무렵 한 가지 꿈이 되풀이되었다. ⟦그것은 내 삶에서 가장 중요하고 가장 오래 남은 꿈이었다.|der wichtigste und nachhaltigste meines Lebens,⟧ 나는 아버지의 집으로 돌아간다. 대문 위에는 파란 바탕에 노란 문장의 새가 빛나고 있다. 어머니가 마중 나오지만, 안으로 들어서 끌어안으려 하면 그것은 어머니가 아니라 한 번도 본 적 없는 크고 힘센 형상이다. 데미안을 닮고, 내가 그린 얼굴을 닮은. ⟦그 포옹은 예배였고, 똑같이 범죄였다.|die Umarmung war Gottesdienst, und war ebenso Verbrechen.⟧ 나는 깊은 행복감 속에서, 때로는 죽을 듯한 두려움 속에서 깨어났다.',
  '얼마 뒤, 쉬는 시간이 끝나고 교실 내 자리로 돌아오니 책 사이에 쪽지 하나가 꽂혀 있었다. 무심코 펼쳤다. ⟦나는 한 낱말에 걸려 멈칫했고, 소스라쳤다. 그리고 읽었다. 운명 앞에서, 큰 추위를 만난 듯 심장이 오그라드는 것을 느끼며.|blieb an einem Wort hängen, erschrak und las, während mein Herz sich vor Schicksal wie in großer Kälte zusammenzog⟧',
  '데미안의 답이었다. 그 새를 아는 사람은 나와 그밖에 없었다. 그런데 아브락사스는 무엇인가? ⟦“그 신의 이름은 아브락사스!”|»Der Gott heißt Abraxas!«⟧',
  '그날 마지막 시간, 대학에서 갓 온 젊은 보조 교사가 고대의 주문 이야기를 하다가 지나가듯 그 이름을 말했다. ⟦우리는 이 이름을, 신적인 것과 악마적인 것을 하나로 묶는 상징적 과제를 지닌 신성의 이름으로 생각해 볼 수 있습니다.|Wir können uns den Namen etwa denken als den einer Gottheit, welche die symbolische Aufgabe hatte, das Göttliche und das Teuflische zu vereinigen.⟧',
+ '그 무렵 한 가지 꿈이 되풀이되었다. ⟦그것은 내 삶에서 가장 중요하고 가장 오래 남은 꿈이었다.|der wichtigste und nachhaltigste meines Lebens,⟧ 나는 아버지의 집으로 돌아간다. 대문 위에는 파란 바탕에 노란 문장의 새가 빛나고 있다. 어머니가 마중 나오지만, 안으로 들어서 끌어안으려 하면 그것은 어머니가 아니라 한 번도 본 적 없는 크고 힘센 형상이다. 데미안을 닮고, 내가 그린 얼굴을 닮은. ⟦그 포옹은 예배였고, 똑같이 범죄였다.|die Umarmung war Gottesdienst, und war ebenso Verbrechen.⟧ 나는 깊은 행복감 속에서, 때로는 죽을 듯한 두려움 속에서 깨어났다.',
  '열 살의 나를 갈라놓았던 두 세계. 밝은 아버지의 집과 부엌 뒤의 어둠. 그 둘을 굳이 쪼개지 않아도 되는 신이 있었다. 나는 처음으로, 내가 깨고 나와야 할 알이 무엇인지 어렴풋이 보았다.'],
  q:{ko:'새는 알에서 나오려고 싸운다. 알은 세계다. 태어나려는 자는 하나의 세계를 깨뜨려야 한다. 새는 신에게로 날아간다. 그 신의 이름은 아브락사스.',de:'Der Vogel kämpft sich aus dem Ei. Das Ei ist die Welt. Wer geboren werden will, muß eine Welt zerstören. Der Vogel fliegt zu Gott. Der Gott heißt Abraxas.',who:'데미안의 쪽지, 제5장 「새는 알에서 나오려고 싸운다」'},
  note:'새로운 내가 되려면 익숙한 세계 하나를 깨야 한다. 그 세계는 부모의 기대일 수도, 오래된 관계나 안정된 자리일 수도 있다. 깨뜨림은 파괴가 아니라 탄생의 다른 이름이다. 지금 나를 감싸고 있는 알은 무엇일까.'},
 
-{t:'불',sub:'제5장 · 제6장에서',img:'img/c9.webp',cap:'피스토리우스의 방, 벽난로 앞',th:'slate',mood:'umber',qAt:5,p:[
+{t:'불',sub:'제5장 · 제6장에서',img:'img/d10a.webp',cap:"에른스트 페르디난트 외메 〈어느 교회의 정문〉 1820년대 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d10a.webp",cap:"에른스트 페르디난트 외메 〈어느 교회의 정문〉 1820년대 · 메트로폴리탄 미술관",f:[0.5, 0.6],w:1076,h:1280},
+  {at:1,img:"img/d10b.webp",cap:"마르티누스 뢰르뷔에 〈책 읽는 젊은 성직자〉 1836년 · 시카고 미술관",f:[0.45, 0.45],w:822,h:1188},
+  {at:3,img:"img/d10c.webp",cap:"킬리안 크리스토페르 솔 〈밤 숲에서 쉬는 사냥꾼들〉 1830–60년 · 메트로폴리탄 미술관",f:[0.4, 0.55],w:1280,h:890,fx:"dust:warm",m:[["light", 0.5, 0.6, 0.3, 0.25, 0, 0.9, 0.35]]}],
+ th:'slate',mood:'umber',qAt:5,p:[
  '저녁 산책길, 교외의 작은 교회 앞을 지나다 오르간 소리를 들었다. 바흐였다. 문은 잠겨 있었고 골목엔 인적이 드물어, 나는 교회 옆 돌기둥에 걸터앉아 외투 깃을 세우고 귀를 기울였다. 크지는 않아도 좋은 오르간이었고, 기도처럼 들리는 고집스러운 의지가 소리마다 배어 있었다. ⟦연주하는 그 사람은 이 음악 속에 보물 하나가 잠겨 있다는 것을 알고, 그 보물을 얻으려고 제 목숨을 걸듯 구애하고 문을 두드리고 애쓰고 있었다.|der Mann, der da spielt, weiß in dieser Musik einen Schatz verschlossen, und er wirbt und pocht und müht sich um diesen Schatz wie um sein Leben.⟧',
  '연주하던 사람은 피스토리우스, 목사의 아들로 신학을 하다 그만둔 음악가였다. 그의 방에는 그리스어와 라틴어와 히브리어 책들이 벽을 따라 늘어서 있었다.',
  '⟦“이리 오세요.” 잠시 뒤 그가 불렀다. “이제 철학을 좀 해 봅시다. 그러니까, 입 다물고, 배를 깔고 엎드려서, 생각하는 겁니다.”|wir wollen jetzt ein wenig Philosophie üben, das heißt das Maul halten, auf dem Bauche liegen und denken.⟧',
@@ -157,7 +198,12 @@ ch:[
  q:{ko:'우리가 어떤 사람을 미워한다면, 우리는 그의 모습 속에서 우리 안에 들어앉아 있는 무언가를 미워하는 것이다. 우리 안에 없는 것은 우리를 흔들지 못한다.',de:'Wenn wir einen Menschen hassen, so hassen wir in seinem Bild etwas, was in uns selber sitzt. Was nicht in uns selber ist, das regt uns nicht auf.',who:'피스토리우스의 말, 제6장 「야곱의 싸움」'},
  note:'누군가를 유난히 미워하는 날, 그 미움이 가리키는 곳은 그가 아니라 내 안일 때가 많다. 질투, 열등감, 인정하기 싫은 욕망. 내 안에 없는 것은 나를 흔들지 못한다. 미움은 나를 알아 가는 가장 정직한 단서다.'},
 
-{t:'야곱의 싸움',sub:'제6장 「야곱의 싸움」에서',art:'dawn',cap:'새벽의 첫 빛줄기, 공사장 너머',th:'indigo',mood:'night',p:[
+{t:'야곱의 싸움',sub:'제6장 「야곱의 싸움」에서',img:'img/d11a.webp',cap:"마르티누스 뢰르뷔에 〈달밤, 코펜하겐 성채 성벽에서 바라본 풍경〉 1839년 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d11a.webp",cap:"마르티누스 뢰르뷔에 〈달밤, 코펜하겐 성채 성벽에서 바라본 풍경〉 1839년 · 메트로폴리탄 미술관",f:[0.5, 0.55],w:1066,h:1280},
+  {at:3,img:"img/d11b.webp",cap:"외젠 들라크루아 〈천사와 씨름하는 야곱〉 1850년 · 메트로폴리탄 미술관",f:[0.5, 0.75],w:895,h:1280},
+  {at:4,img:"img/d11c.webp",cap:"카를 게오르크 안톤 그레프 〈달빛 속 나폴리만이 보이는 베르길리우스의 무덤〉 1860–84년 · 메트로폴리탄 미술관",f:[0.4, 0.35],w:865,h:1280},
+  {at:6,img:"img/d11d.webp",cap:"카를 로트만 〈풍경〉 1835–45년경 · 메트로폴리탄 미술관",f:[0.5, 0.75],w:1280,h:1070}],
+ th:'indigo',mood:'night',p:[
  '⟦그 무렵, 열여덟 살쯤의 나는 별난 젊은이였다. 백 가지 일에는 조숙했고, 다른 백 가지 일에는 몹시 뒤처지고 무력했다.|Ich war damals, mit meinen etwa achtzehn Jahren, ein ungewöhnlicher junger Mensch, in hundert Dingen frühreif, in hundert andern Dingen sehr zurück und hilflos.⟧ 스스로를 천재라 여기다가도, 반쯤 미친 사람이라 여기곤 했다.',
  '쉬는 시간마다 내 곁을 맴도는 동급생이 있었다. 작고 여리고 붉은 금발의 크나우어. 어느 저녁 그가 우리 집 앞에서 나를 기다렸다가, 혹시 영(靈)을 믿느냐고 물었다. 그는 자기 안의 충동과 싸우느라 지쳐 있었다. 찬물과 눈과 체조와 달리기, 해 볼 수 있는 건 다 해 보았다고 했다.',
  '나는 아무것도 해 줄 수 없었다. ⟦“크나우어, 나는 아무 말도 해 줄 수 없어. 그런 일에서는 서로 도울 수가 없어. 나도 아무도 도와주지 않았어. 너는 너 자신을 돌아보고, 그런 다음 정말로 네 본성에서 나오는 일을 해야 해.”|Ich kann dir nichts sagen, Knauer. Man kann einander da nicht helfen. Mir hat auch niemand geholfen. Du mußt dich auf dich selber besinnen, und dann mußt du das tun, was wirklich aus deinem Wesen kommt.⟧ 실망한 그의 눈이 미움으로 번득였다.',
@@ -170,7 +216,13 @@ ch:[
  q:{ko:'우리는 인간이야. 우리는 신들을 만들고, 그 신들과 싸우고, 그러면 그들이 우리를 축복해.',de:'Wir sind Menschen. Wir machen Götter, und kämpfen mit ihnen, und sie segnen uns.',who:'제6장 「야곱의 싸움」'},
  note:'좋은 스승은 결국 넘어서게 되는 사람이다. 고마운 사람을 떠나는 일은 배은망덕이 아니라 그가 가르쳐 준 길의 다음 걸음이다. 그리고 다른 사람의 고통 앞에서 정답을 주지 못해도, 곁에 있어 주는 것만으로 누군가는 새벽을 건넌다.'},
 
-{t:'에바 부인',sub:'제7장 「에바 부인」에서',art:'star',cap:'바다 위의 별, 높은 절벽',th:'slate',mood:'dusk',p:[
+{t:'에바 부인',sub:'제7장 「에바 부인」에서',img:'img/d12a.webp',cap:"빌헬름 함메르쇠이 〈실내. 음악실, 스트란가데 30번지〉 1907년 · 시카고 미술관",pics:[
+  {at:0,img:"img/d12a.webp",cap:"빌헬름 함메르쇠이 〈실내. 음악실, 스트란가데 30번지〉 1907년 · 시카고 미술관",f:[0.45, 0.6],w:822,h:978},
+  {at:1,img:"img/d12b.webp",cap:"요한 크리스티안 달 〈달빛 비치는 코펜하겐 항구〉 1846년 · 메트로폴리탄 미술관",f:[0.45, 0.45],w:1280,h:828,m:[["ripple", 0.5, 0.85, 0.5, 0.15, 0.0015, 1], ["drift", 0.5, 0.15, 0.5, 0.15, 0.003, 0.6]]},
+  {at:3,img:"img/d12c.webp",cap:"막스 클링거 〈문 앞에서〉, 『사랑』 연작 1887–1903년 · 메트로폴리탄 미술관",f:[0.45, 0.65],w:887,h:1280},
+  {at:5,img:"img/d12d.webp",cap:"요한 크리스티안 달 〈해 질 녘 폭포 앞의 두 남자〉 1823년 · 메트로폴리탄 미술관",f:[0.5, 0.5],w:1150,h:1280},
+  {at:8,img:"img/d12e.webp",cap:"페데르 발케 〈달빛 속의 노르카프〉 1848년 · 메트로폴리탄 미술관",f:[0.5, 0.45],w:1280,h:924,fx:"stars",m:[["ripple", 0.5, 0.85, 0.5, 0.15, 0.0015, 1], ["drift", 0.5, 0.15, 0.5, 0.15, 0.003, 0.6]]}],
+ th:'slate',mood:'dusk',p:[
  '방학에 데미안이 살던 옛집을 찾아갔다. 정원을 거닐던 노부인이 가죽 앨범에서 데미안 어머니의 사진을 꺼내 보여 주었다. 그 순간 심장이 멎었다. ⟦그것은 나의 꿈속 그림이었다!|Das war mein Traumbild!⟧ 크고, 거의 남자 같은 여인, 아들을 닮은, ⟦악마이자 어머니, 운명이자 연인.|Dämon und Mutter, Schicksal und Geliebte.⟧',
  '대학 도시 H.에서의 어느 바람 부는 밤, 나는 거리에서 낯익은 목소리를 들었다. 갈색 외투를 입은 그가 걸음을 늦추지 않고 다가와 모자를 벗었다. 넓은 이마에 깃든 그 특유의 밝음. ⟦“그래, 너로구나, 싱클레어! 기다리고 있었어.”|Also da bist du, Sinclair! Ich habe dich erwartet.⟧ ⟦“너는 변했어. 하지만 너에게는 표식이 있잖아.”|Du hast dich zwar verändert. Aber du hast ja das Zeichen.⟧',
  '우리는 오래 걸으며 시대에 대해 이야기했다. 학생 단체에서 국가에 이르기까지, 사람들은 두려움 때문에 무리를 짓는다고 그는 말했다. ⟦“사람은 자기 자신과 하나가 되지 못했을 때만 두려워해.”|Man hat nur Angst, wenn man mit sich selber nicht einig ist.⟧',
@@ -184,8 +236,14 @@ ch:[
  q:{ko:'집에는 결코 닿지 못해요. 하지만 다정한 길들이 한데 모이는 곳에서는, 온 세상이 한 시간 동안 고향처럼 보이지요.',de:'Heim kommt man nie … Aber wo befreundete Wege zusammenlaufen, da sieht die ganze Welt für eine Stunde wie Heimat aus.',who:'에바 부인의 말, 제7장 「에바 부인」'},
  note:'사랑을 구걸하는 마음은 상대에게 끌려가고, 스스로 확신에 이른 마음은 상대를 끌어당긴다. 연애에서도, 일에서도, 꿈에서도 마찬가지다. 그리고 우리에게 완성된 ‘집’은 없을지 몰라도, 같은 방향으로 걷는 사람들과 겹치는 한 시간은 분명히 있다.'},
 
-{t:'검은 거울',sub:'제6장 · 제8장에서',img:'img/c10.webp',cap:'어느 홀의 밤, 벽에 걸린 등불',th:'indigo',mood:'night',
- spots:[[8,'img/s_key.webp','열쇠, 그리고 검은 거울']],p:[
+{t:'검은 거울',sub:'제6장 · 제8장에서',img:'img/d13a.webp',cap:"요한 토마스 룬비 〈아레스 호숫가의 저녁〉 1837년경 · 메트로폴리탄 미술관",pics:[
+  {at:0,img:"img/d13a.webp",cap:"요한 토마스 룬비 〈아레스 호숫가의 저녁〉 1837년경 · 메트로폴리탄 미술관",f:[0.6, 0.7],w:1280,h:957,m:[["ripple", 0.5, 0.8, 0.5, 0.2, 0.0015, 1]]},
+  {at:2,img:"img/d13b.webp",cap:"카를 구스타프 카루스 〈달빛 속의 밀켈 성〉 1833–35년경 · 메트로폴리탄 미술관",f:[0.6, 0.4],w:996,h:1280},
+  {at:3,img:"img/d13c.webp",cap:"아르놀트 뵈클린 〈죽음의 섬〉 1880년 · 메트로폴리탄 미술관",f:[0.45, 0.5],w:1280,h:762,fx:"",m:[["ripple", 0.5, 0.88, 0.5, 0.12, 0.0014, 0.9], ["sway", 0.5, 0.35, 0.12, 0.25, 0.003, 0.7]]},
+  {at:4,img:"img/d13d.webp",cap:"앙리조제프 아르피니 〈월출〉 1885년 · 메트로폴리탄 미술관",f:[0.55, 0.55],w:1280,h:686,fx:"stars",m:[["ripple", 0.5, 0.85, 0.5, 0.15, 0.0015, 1]]},
+  {at:5,img:"img/d13e.webp",cap:"외젠 들라크루아 〈군 병원 내부〉 1828년 이전 · 메트로폴리탄 미술관",f:[0.55, 0.5],w:1280,h:1069,fx:""},
+  {at:8,img:"img/d13f.webp",cap:"막스 클링거 〈밤〉, 『죽음에 대하여』 제1부 1888–89년 · 시카고 미술관",f:[0.4, 0.6],w:620,h:624,fx:""}],
+ th:'indigo',mood:'night',p:[
  '⟦깨어난 인간에게는 단 하나 말고는 아무런, 아무런, 아무런 의무도 없었다. 자기 자신을 찾고, 자기 안에서 굳건해지고, 그 길이 어디로 이끌든 자기 자신의 길을 앞으로 더듬어 나아가는 것.|Es gab keine, keine, keine Pflicht für erwachte Menschen als die eine: sich selber zu suchen, in sich fest zu werden, den eigenen Weg vorwärts zu tasten, einerlei wohin er führte.⟧',
  '어느 여름날 데미안이 낮은 목소리로 말했다. 아직 선포되지는 않았지만 전쟁이 올 거라고. ⟦“아마 큰 전쟁이 될 거야, 아주 큰 전쟁. 하지만 그것도 시작일 뿐이야.|Es wird vielleicht ein großer Krieg werden, ein sehr großer Krieg. Aber auch das ist bloß der Anfang.⟧ ⟦새로운 것이 시작되고 있어. 낡은 것에 매달려 있는 사람들에게 새것은 끔찍할 거야.”|Das Neue beginnt, und das Neue wird für die, die am Alten hängen, entsetzlich sein.⟧',
  '그날 저녁 에바 부인의 정원 정자에서 우리는 전쟁에 대해 한마디도 하지 않았다. 내가 돌아갈 무렵에야 그녀가 말했다. ⟦“이제 당신은 부르는 법을 알아요. 표식을 지닌 누군가가 필요할 때면 언제든, 다시 부르세요!”|Sie kennen jetzt den Ruf, und wann immer Sie jemand brauchen, der das Zeichen trägt, dann rufen Sie wieder!⟧ 그녀는 정원의 어스름 속을 앞서 걸었다. ⟦그녀의 머리 위로 수많은 별이 작고 여리게 반짝였다.|über ihrem Haupt glommen klein und zart die vielen Sterne.⟧',
@@ -196,7 +254,7 @@ ch:[
  '⟦“그리고 하나 더! 에바 부인이 말했어. 네가 언젠가 힘들어지면, 그녀가 내게 들려 보낸 입맞춤을 너에게 전해 주라고. 눈을 감아, 싱클레어!”|Frau Eva hat gesagt, wenn es dir einmal schlecht gehe, dann solle ich dir den Kuß von ihr geben, den sie mir mitgegeben hat⟧ ⟦늘 조금씩 피가 맺혀 있던, 그 피가 결코 줄어들려 하지 않던 내 입술 위로 가벼운 입맞춤이 느껴졌다.|ich spürte einen leichten Kuß auf meinen Lippen, auf denen ich immer ein wenig Blut stehen hatte, das nie weniger werden wollte.⟧ 아침에 눈을 떴을 때, ⟦그 자리에는 한 번도 본 적 없는 낯선 사람이 누워 있었다.|Es lag ein fremder Mensch darauf, den ich nie gesehen hatte.⟧',
  '⟦붕대를 감는 것은 아팠다. 그 뒤로 내게 일어난 모든 일이 아팠다. 그러나 이따금 열쇠를 찾아 내 안으로 깊이 내려가면, 어두운 거울 속에 운명의 형상들이 잠들어 있는 그곳에서, 나는 그저 검은 거울 위로 몸을 숙이기만 하면 된다. 그러면 내 모습이 보인다. 이제 완전히 그를 닮은, 그를, 나의 친구이자 인도자를.|Das Verbinden tat weh. Alles, was seither mit mir geschah, tat weh. Aber wenn ich manchmal den Schlüssel finde und ganz in mich selbst hinuntersteige, da wo im dunkeln Spiegel die Schicksalsbilder schlummern, dann brauche ich mich nur über den schwarzen Spiegel zu neigen, und sehe mein eigenes Bild, das nun ganz Ihm gleicht, Ihm, meinem Freund und Führer.⟧'],
  q:{ko:'깨어난 인간에게 의무는 단 하나뿐이었다. 자기 자신을 찾고, 자기 안에서 굳건해지고, 그 길이 어디로 이끌든 자기 자신의 길을 더듬어 나아가는 것.',de:'Es gab keine, keine, keine Pflicht für erwachte Menschen als die eine: sich selber zu suchen, in sich fest zu werden, den eigenen Weg vorwärts zu tasten, einerlei wohin er führte.',who:'제6장 「야곱의 싸움」'},
- note:'평생 곁에 있어 줄 스승은 없다. 데미안이 마지막에 남긴 말처럼, 길잡이는 결국 내 안으로 옮겨 와야 한다. 흔들릴 때 바깥의 정답을 찾기 전에, 잠시 눈을 감고 내 안의 목소리에 귀 기울여 보자. 그 얼굴이 이제는 나를 닮아 있을 것이다.'}
+ note:'평생 곁에 있어 줄 스승은 없다. 데미안이 마지막에 남긴 말처럼, 길잡이는 결국 내 안으로 옮겨 와야 한다. 흔들릴 때 바깥의 정답을 찾기 전에, 잠시 눈을 감고 내 안의 목소리에 귀 기울여 보자. 싱클레어가 마지막에 거울 속에서 본 것도 그 길잡이를 꼭 닮은 자기 얼굴이었다.'}
 ]};
 
 /* 등장인물 — ch: 이 앱에서 이름이 처음 나오는 장(1부터). 리더에서는 지금 읽는 장까지 나온 인물만 보여 준다(줄거리 미리 알려 주지 않기).
@@ -215,7 +273,7 @@ window.BOOK.cast=[
 /* 책을 덮으며 — 마지막 장 뒤에 이어지는 면. 줄거리는 원작 전체 기준(결말 포함).
    says·lessons·readings는 편집부의 읽기다(작가의 말이 아님). facts는 출처를 적은 사실만. ask는 후기 쓰기 전 생각해 볼 질문. */
 window.BOOK.after={
- plot:['열 살 남짓한 에밀 싱클레어는 사과를 훔쳤다는 거짓말 하나로 프란츠 크로머에게 붙잡힌다. 밝고 단정한 부모의 집과 그 바깥의 어두운 세계 사이에서 떨던 그를 꺼내 준 것은 새로 온 학생 막스 데미안이다. 데미안은 카인의 표식을 ‘남다른 사람의 표지’로 거꾸로 읽어 주고, 크로머는 그 뒤로 싱클레어 앞에 나타나지 않는다.',
+ plot:['열 살 남짓한 에밀 싱클레어는 사과를 훔쳤다는 거짓말 하나로 프란츠 크로머에게 붙잡힌다. 밝고 단정한 부모의 집과 그 바깥의 어두운 세계 사이에서 떨던 그를 꺼내 준 것은 새로 온 학생 막스 데미안이다. 데미안은 카인의 표식을 ‘남다른 사람의 표지’로 거꾸로 읽어 주고, 크로머는 그 뒤로 더는 그를 괴롭히지 않고, 길에서 마주치면 오히려 돌아서 피한다.',
   '다른 도시의 학교로 떠난 싱클레어는 알폰스 베크와 술집을 드나들며 무너지다가, 공원에서 본 소녀에게 베아트리체라는 이름을 붙이고 다시 일어선다. 꿈에서 본 새를 그려 보내자 데미안에게서 쪽지가 온다. “새는 알에서 나오려고 싸운다. 알은 세계다. … 그 신의 이름은 아브락사스.” 오르간 연주자 피스토리우스는 그에게 아브락사스와 자기 안의 목소리를 가르치지만, 싱클레어는 결국 그에게서도 떠난다.',
   '대학에 간 싱클레어는 데미안을 다시 만나고, 꿈속의 얼굴과 같은 그의 어머니 에바 부인에게 이른다. 그러나 곧 전쟁이 시작되고, 소위인 데미안도 싱클레어도 전선으로 간다. 부상을 입고 누운 싱클레어 곁에 데미안이 있다. 그는 에바 부인의 입맞춤을 전하고, 이튿날 아침 그 자리에는 낯선 사람이 누워 있다. 싱클레어는 어두운 거울 속에서 데미안을 닮은 자기 얼굴을 본다.'],
  says:[{h:'남이 정해 준 길이 아니라 자기 안에서 들리는 길을',p:'“나는 내 안에서 저절로 솟아 나오려는 것, 그것대로 살아 보려 했을 뿐이다.” 이 소설은 그렇게 살아 보려 한 한 사람의 기록이다. 착한 아이의 세계도, 반항하는 아이의 세계도 결국 남이 만든 틀이었다. 싱클레어가 끝까지 찾는 것은 어느 편에 설지가 아니라, 누구의 목소리로 살지다.'},
@@ -237,81 +295,110 @@ window.BOOK.after={
    scene[i] : i=0 표지, 1~13 장.  t : 책 둘레 배경색.  fx : 그림 위 입자(stars·shoot·dust·rain·petals·fireflies·embers·flecks·glint).
    m : 그림 속 움직임 [종류, 중심x, 중심y, 반경x, 반경y, 세기, 빠르기, 빛] — 좌표는 그림 크기에 대한 비율(0~1).
        종류: fire 불꽃 일렁임 · sway 머리카락·나뭇잎 흔들림 · breathe 숨 쉬듯 부풂 · ripple 물결 · drift 구름·김 흐름 · light 불빛 깜빡임
-   bgm : 장면 따라 듣기에서 이 장의 곡.  그림이 없는 장(art)은 장 제목 면으로 대신한다. */
+   bgm : 장면 따라 듣기에서 이 장의 곡.  m이 비면 기본 움직임(하늘이 흐르고 빛이 숨 쉼). */
 window.BOOK.scene=[
- {t:'#141a2a',fx:'dust:warm',bgm:'arch',m:[['light',.89,.18,.04,.06,0,2.2,1.2],['light',.59,.6,.08,.18,0,.7,.5],['sway',.22,.45,.12,.4,.004,1.1],['sway',.75,.06,.2,.08,.003,.9],['drift',.12,.2,.14,.22,.006,1],['breathe',.575,.66,.035,.09,.004,1.6]]},
- {t:'#121a30',fx:'stars shoot',bgm:'road',m:[['drift',.5,.18,.55,.2,.006,1],['sway',.1,.35,.12,.32,.003,.8],['sway',.86,.62,.12,.15,.003,.9],['light',.65,.385,.03,.05,0,2.6,1],['light',.72,.44,.08,.05,0,1.8,.6],['breathe',.355,.74,.03,.09,.004,1.5]]},
- {t:'#1b1a1f',fx:'dust:warm',bgm:'lamp',m:[['fire',.168,.375,.018,.03,.006,1.2,.9],['light',.168,.38,.06,.08,0,1.5,.6],['light',.67,.18,.03,.05,0,2.4,1],['drift',.98,.37,.04,.08,.008,1.6],['breathe',.09,.52,.07,.12,.003,1.4],['breathe',.24,.44,.06,.1,.003,1.2],['breathe',.5,.5,.06,.14,.0035,1.6],['ripple',.72,.82,.12,.12,.0018,1.5]]},
- {t:'#1d1812',fx:'glint:85,62',bgm:'bridge',m:[['ripple',.86,.6,.14,.2,.0022,1.3],['light',.77,.33,.04,.05,0,1.2,.8],['drift',.8,.18,.17,.12,.006,1],['breathe',.37,.48,.12,.16,.003,1.2],['breathe',.56,.58,.08,.14,.0035,1.9],['sway',.74,.64,.08,.1,.004,1.3]]},
- {t:'#11182a',fx:'rain',bgm:'rain',m:[['light',.164,.2,.035,.05,0,2.8,1.1],['light',.66,.1,.05,.07,0,1.7,.7],['ripple',.25,.86,.25,.14,.0018,2],['breathe',.2,.65,.05,.14,.0032,1.5],['drift',.15,.12,.15,.15,.005,1.2]]},
- {t:'#182131',fx:'petals',bgm:'mark',m:[['sway',.44,.2,.16,.18,.004,1],['breathe',.42,.85,.25,.15,.0025,1.1],['sway',.12,.35,.12,.3,.004,.8],['sway',.9,.4,.1,.3,.004,.9],['light',.44,.31,.2,.28,0,.5,.25]]},
- {t:'#151b29',fx:'fireflies',bgm:'home',m:[['light',.83,.42,.07,.18,0,1.4,.7],['light',.85,.25,.02,.03,0,2.5,1],['sway',.25,.12,.25,.14,.004,.9],['sway',.55,.58,.07,.08,.004,1.2],['breathe',.27,.5,.05,.12,.003,1.1],['breathe',.81,.55,.06,.15,.003,1.3]]},
- {t:'#16192a',fx:'',bgm:'cross',m:[]},
- {t:'#22170f',fx:'dust:warm',bgm:'beatrice',m:[['light',.756,.427,.05,.06,0,1,.8],['drift',.65,.3,.16,.2,.005,.8],['breathe',.3,.5,.12,.2,.003,1.1],['sway',.3,.29,.06,.07,.0035,1]]},
- {t:'#0f1a36',fx:'flecks',bgm:'egg',m:[['sway',.25,.2,.2,.18,.005,1.3],['sway',.75,.3,.13,.2,.005,1.3],['drift',.1,.45,.12,.4,.007,1],['drift',.92,.55,.1,.4,.007,1],['light',.9,.08,.12,.12,0,.8,.5],['breathe',.55,.4,.08,.12,.003,1.6]]},
- {t:'#1c120b',fx:'embers:87,58',bgm:'fire',m:[['fire',.9,.45,.07,.18,.01,1.4,1.2],['light',.85,.62,.15,.15,0,3,.6],['light',.7,.75,.2,.2,0,2.4,.35],['breathe',.33,.55,.12,.12,.0025,1],['breathe',.52,.55,.08,.1,.003,1.3]]},
- {t:'#181d2e',fx:'',bgm:'dawn',m:[]},
- {t:'#131830',fx:'',bgm:'star',m:[]},
- {t:'#10131c',fx:'dust:cool',bgm:'mirror',m:[['fire',.313,.185,.012,.02,.005,1.6,1],['light',.313,.19,.05,.07,0,2.2,.9],['drift',.82,.3,.12,.3,.004,.5],['breathe',.28,.72,.14,.14,.0025,1],['breathe',.72,.68,.16,.16,.0025,1.2],['sway',.55,.52,.05,.06,.003,.8]]}
+ {t:'#141a2a',fx:'dust:warm',bgm:'k465a',m:[]},
+ {t:'#121a30',fx:'dust:cool',bgm:'k465a',m:[]},
+ {t:'#1b1a1f',fx:'dust:warm',bgm:'k465b',m:[]},
+ {t:'#1d1812',fx:'dust:warm',bgm:'k421a',amb:'wind',m:[]},
+ {t:'#11182a',fx:'dust:cool',bgm:'men2',amb:'rain',m:[]},
+ {t:'#182131',fx:'dust:warm',bgm:'k421b',m:[]},
+ {t:'#151b29',fx:'dust:warm',bgm:'k465b',m:[]},
+ {t:'#16192a',fx:'dust:cool',bgm:'k421b',m:[]},
+ {t:'#22170f',fx:'dust:warm',bgm:'lv18b',m:[]},
+ {t:'#0f1a36',fx:'dust:cool',bgm:'lv18d',m:[]},
+ {t:'#1c120b',fx:'dust:warm',bgm:'men3',amb:'fire',m:[]},
+ {t:'#181d2e',fx:'dust:cool',bgm:'men4',m:[]},
+ {t:'#131830',fx:'dust:cool',bgm:'lark',m:[]},
+ {t:'#10131c',fx:'dust:cool',bgm:'suk',amb:'wind',m:[]}
 ];
 
-/* ---- 플레이리스트(웹툰 BGM처럼): 기기에서 그 자리에서 연주하는 창작곡. 원곡·녹음 파일 없음 ----
-   곡은 장면의 큐(cue)처럼 흐른다: 도입 → 주제 → 다른 악기가 받는 주제 → 절정 → 숨 고르기 → 다시 주제 → 맺음.
-   절정 앞에서는 소리가 차오르고(라이저·심벌 스웰·북 필인) 첫 박에 임팩트가 들어간다. peak가 절정의 세기(2 잔잔·3 크게).
-   st 양식(nocturne 녹턴·lied 가곡풍·waltz 왈츠·quartet 현악 사중주·pulse 낮은 현의 반복 음형·chorale 코랄·passacaglia 파사칼리아·requiem 엘레지),
-   key 으뜸음(0=다 … 11=나), mode 장조·단조, bpm 빠르기, m 박자(기본 4), rub 마디 끝 늦추기,
-   prog A 화성 진행 / progB 절정의 화성 진행('도수:화음', b·#은 반음 내림·올림),
-   lead [주제 악기, 주제를 받는 악기, 절정의 악기], color 반짝이는 분산화음(harp·celesta·mbox),
-   pad 배경 화음(str 현악·choir 합창·organ·synth), bass 저음(sub 낮은 울림·cello), pulse 반복 음형(str·pizz·piano),
-   drums 타악(cine 영화식 북·soft 팀파니·march 행진 북), brass 절정의 호른, choir 합창, trem 떨림활, ped 오르간 페달,
-   rv 잔향(room·hall·church), wet 잔향 양, amb 환경음(rain·fire·wind). 녹음 파일이 생기면 src:'audio/xxx.mp3'.
-   데미안은 독일 낭만주의의 소리로: 싱클레어가 사랑한 바흐와 오르간, 피스토리우스가 저녁 교회에서 들려준 북스테후데의 파사칼리아(원작 5장)에서 형식만 빌렸다. */
+/* ---- 음악: 저작권이 끝난 실제 연주 녹음(현악 사중주) ----
+   Musopen이 2012년 후원 모금으로 녹음해 퍼블릭 도메인으로 내놓은 곡들(archive.org 'MusopenCollectionAsFlac', Public Domain Mark 1.0;
+   위키미디어 공용에도 같은 파일이 'Public domain'으로 올라 있음). 앞뒤 무음을 다듬고 통합 음량 -20 LUFS로 맞춰 AAC 128k로 옮겼다
+   (출처·파일 대조: sources/music.json). 장면(BOOK.scene[i].bgm)이 곡을, BOOK.scene[i].amb이 그 아래 환경음(rain·wind·fire)을 고른다.
+   데미안은 원작의 땅과 시대에 가까운 독일·오스트리아·체코의 현악 사중주로: 빛과 어둠이 맞서는 장면에는 모차르트의 단조와 「불협화음」,
+   크로머의 휘파람에는 멘델스존의 바단조, 마지막 장(전쟁)에는 수크의 코랄 명상. */
 window.BOOK.tracks={
- arch:{t:'홍예문 아래서',st:'nocturne',key:2,mode:'minor',bpm:66,rub:.1,lead:['piano','cello','strings'],color:'harp',bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.4,
-  prog:['I:m','bVI:maj','IV:m','V:7','I:m','bIII:maj','IV:m6','V:7'],progB:['bVI:maj','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7','I:m','V:7']},
- road:{t:'밤길',st:'pulse',key:9,mode:'minor',bpm:84,rub:.05,lead:['piano','violin','strings'],pulse:'pizz',bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.35,
-  prog:['I:m','IV:m','V:7','I:m','bVI:maj','II:m7b5','V:7','I:m'],progB:['bIII:maj','bVII:7','bIII:maj','V:7','bVI:maj','IV:m','V:sus4','V:7']},
- lamp:{t:'등불 켜진 거실',st:'waltz',key:5,mode:'major',m:3,bpm:92,lead:['mbox','piano','violin'],color:'celesta',drums:'none',peak:2,rv:'room',wet:.35,
-  prog:['I:maj','VI:m','II:m7','V:7','I:maj','IV:maj','V:7','I:maj'],progB:['IV:maj','III:m','VI:m','II:7','IV:maj','I:maj','II:m7','V:7']},
- bridge:{t:'다리 밑 첫 번째 아치',st:'pulse',key:0,mode:'minor',bpm:76,trem:8,lead:['cello','violin','strings'],pulse:'str',bass:'sub',drums:'cine',brass:true,peak:3,rv:'hall',wet:.35,amb:'wind',
-  prog:['I:m','II:m7b5','V:7b9','I:m','bVI:maj','IV:m','VII:dim7','V:7'],progB:['IV:m','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7b9','I:m','V:7']},
- rain:{t:'가로등과 빗소리',st:'nocturne',key:4,mode:'minor',bpm:60,rub:.12,lead:['piano','cello','violin'],pulse:'pizz',bass:'cello',drums:'soft',peak:2,rv:'room',wet:.45,amb:'rain',
-  prog:['I:m','IV:m','bVII:7','bIII:maj','bVI:maj','II:m7b5','V:7','I:m'],progB:['bVI:maj','V:7','I:m','IV:m','bII:maj','V:7','I:m','V:7']},
- mark:{t:'이마의 표식',st:'nocturne',key:11,mode:'minor',m:3,bpm:58,rub:.1,lead:['piano','cello','choir'],pad:'choir',color:'celesta',choir:true,bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.45,
-  prog:['I:m','I:m','bVI:maj','bVI:maj','IV:m','bVII:7','bIII:maj','V:7'],progB:['bVI:maj','bII:maj','I:m','V:7','IV:m6','bVI:maj','II:m7b5','V:7b9']},
- home:{t:'돌아온 집',st:'lied',key:3,mode:'major',bpm:72,rub:.08,lead:['piano','cello','strings'],color:'harp',bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.35,
-  prog:['I:maj','VI:m7','II:m7','V:7','I:maj','IV:maj','IV:m6','V:7'],progB:['VI:m','III:m','IV:maj','I:maj','bVI:maj','IV:m','V:7sus4','V:7']},
- cross:{t:'세 개의 십자가',st:'chorale',key:7,mode:'minor',bpm:54,rub:.15,lead:['organ','choir','choir'],choir:true,ped:true,drums:'soft',peak:3,rv:'church',wet:.55,
-  prog:['I:m','bIII:maj','IV:m','V:maj','I:m','bVI:maj','IV:m','V:maj'],progB:['bIII:maj','bVII:maj','I:m','V:maj','bVI:maj','bIII:maj','IV:m','V:maj']},
- beatrice:{t:'창가의 초상',st:'nocturne',key:8,mode:'major',m:3,bpm:63,rub:.1,lead:['piano','violin','strings'],color:'harp',bass:'cello',drums:'soft',peak:3,rv:'hall',wet:.4,
-  prog:['I:maj','VI:m','II:m','V:7','III:m','VI:7','II:m','V:7'],progB:['IV:maj','IV:m6','I:maj','VI:7','II:m','V:7','I:maj','V:7']},
- egg:{t:'알은 세계다',st:'pulse',key:4,mode:'minor',bpm:80,lead:['horn','strings','choir'],pad:'choir',choir:true,brass:true,bass:'sub',drums:'cine',peak:3,rv:'church',wet:.4,
-  prog:['I:m','bVI:maj','bIII:maj','bVII:maj','I:m','bVI:maj','IV:m','V:sus4'],progB:['bVI:maj','bVII:maj','I:m','I:m','bVI:maj','bVII:maj','IV:maj','V:maj']},
- fire:{t:'벽난로와 오르간',st:'passacaglia',key:2,mode:'minor',bpm:63,lead:['organ','organ','organ'],ped:true,choir:true,drums:'none',peak:3,rv:'church',wet:.5,amb:'fire',
-  prog:['I:m','bVII:maj','bVI:maj','V:maj','I:m','bVII:maj','bVI:maj','V:7'],progB:['I:m','bVII:7','bVI:maj','V:7','I:m','bVII:maj','bVI:maj','V:7b9']},
- dawn:{t:'새벽의 첫 빛',st:'pulse',key:7,mode:'major',bpm:72,lead:['violin','cello','strings'],pulse:'str',color:'harp',brass:true,bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.4,
-  prog:['I:maj','III:m7','IV:maj','I:maj','VI:m7','II:7','V:sus4','V:7'],progB:['VI:m','IV:maj','I:maj','V:maj','bVII:maj','IV:maj','II:m7','V:7']},
- star:{t:'바다 위의 별',st:'nocturne',key:1,mode:'major',bpm:58,rub:.12,lead:['piano','violin','choir'],pad:'choir',color:'celesta',choir:true,bass:'sub',drums:'soft',peak:3,rv:'hall',wet:.5,
-  prog:['I:maj','IV:maj','VI:m','III:m','IV:maj','I:maj','II:m7','V:7'],progB:['bVI:maj','bVII:7','I:maj','VI:m','IV:maj','IV:m6','II:m7','V:7']},
- mirror:{t:'검은 거울',st:'requiem',key:10,mode:'minor',bpm:56,lead:['cello','violin','strings'],brass:true,choir:true,bass:'sub',drums:'march',peak:3,rv:'church',wet:.45,amb:'wind',
-  prog:['I:m','bVI:maj','IV:m','V:maj','I:m','bII:maj','V:7','I:m'],progB:['bIII:maj','bVII:maj','bVI:maj','V:maj','IV:m','bVI:maj','II:m7b5','V:7']}
+ k465a:{t:"현악 사중주 19번 「불협화음」 1악장 아다지오–알레그로",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ k465b:{t:"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ k421a:{t:"현악 사중주 15번 라단조 1악장 알레그로 모데라토",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ k421b:{t:"현악 사중주 15번 라단조 2악장 안단테",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ men2:{t:"현악 사중주 6번 바단조 2악장 알레그로 아사이",by:'멘델스존',perf:'Musopen String Quartet',src:'music/men2.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ men3:{t:"현악 사중주 6번 바단조 3악장 아다지오",by:'멘델스존',perf:'Musopen String Quartet',src:'music/men3.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ men4:{t:"현악 사중주 6번 바단조 4악장 피날레: 알레그로 몰토",by:'멘델스존',perf:'Musopen String Quartet',src:'music/men4.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ lv18b:{t:"현악 사중주 6번 내림나장조 2악장 아다지오 마 논 트로포",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ lv18d:{t:"현악 사중주 6번 4악장 「라 말린코니아(우울)」",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18d.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ lark:{t:"현악 사중주 「종달새」 2악장 아다지오 칸타빌레",by:'하이든',perf:'Musopen String Quartet',src:'music/lark.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ suk:{t:"옛 체코 코랄 「성 바츨라프」에 의한 명상",by:'수크',perf:'Musopen String Quartet',src:'music/suk.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
 };
 window.BOOK.playlists=[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 음악도 바뀌어요. 장면마다 양식과 조성을 달리해 지은 열네 곡.',cover:'img/c1.webp'},
- {id:'piano',t:'밤의 피아노',d:'피아노가 주제를 열고 첼로와 바이올린이 받아 부르다, 절정에서 현악이 차오르는 녹턴과 가곡.',cover:'img/c0.webp',tracks:['arch','road','rain','home','beatrice','star']},
- {id:'epic',t:'알을 깨고',d:'낮은 현이 걸음을 재촉하고, 북과 호른과 합창이 차오르는 장면들. 다리 밑의 위협, 알을 깨는 새, 전쟁.',cover:'img/c8.webp',tracks:['egg','bridge','mirror','dawn']},
- {id:'organ',t:'저녁 교회의 오르간',d:'피스토리우스가 저녁 교회에서 들려주던 북스테후데의 파사칼리아처럼 같은 저음 위에 변주를 쌓은 곡, 그리고 코랄과 합창.',cover:'img/c9.webp',tracks:['fire','cross','mark']},
- {id:'dawn',t:'새벽 현악',d:'빗소리 속 첼로, 천천히 밝아 오는 현악과 하프, 오르골 왈츠. 마지막 장을 덮은 뒤에.',cover:'img/c4.webp',tracks:['dawn','rain','lamp','beatrice']}
+ {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 모차르트·하이든·베토벤·멘델스존·수크의 현악 사중주 열한 곡.',cover:'@1'},
+ {id:'dark',t:'어둠 쪽의 현악',d:'단조의 현이 걸음을 재촉하는 곡들. 거짓 맹세, 크로머의 휘파람, 알을 깨려는 싸움.',cover:'@3',tracks:['k421a','men2','k465a','lv18d','men4']},
+ {id:'slow',t:'느린 악장들',d:'노래하듯 느린 악장만 모았어요. 베아트리체, 에바 부인, 마지막 장을 덮은 뒤에.',cover:'@8',tracks:['k465b','lark','lv18b','k421b','men3','suk']},
+ {id:'mendel',t:'멘델스존의 마지막 사중주',d:'1847년, 누나 파니가 세상을 떠난 해에 멘델스존이 쓴 바단조 사중주. 그도 같은 해 11월에 세상을 떠났다.',cover:'@10',tracks:['men2','men3','men4']}
 ];
 /* 책 소개·출처 — 앱 화면이 책마다 읽어 쓰는 정보 */
 Object.assign(window.BOOK,{
  authorShort:'헤세',authorEn:'Hermann Hesse',titleEn:'Demian',tag:'고전 소설 · 독일 · 1919',
- banner:'img/c1.webp',feature:9,
+ banner:'img/d01b.webp',feature:9,
  source:'Hermann Hesse, 『Demian』(1919), Project Gutenberg #41907',sourceUrl:'https://gutenberg.pglaf.org/cache/epub/41907/pg41907.txt',
- art:'삽화: 오래된 문장 편집부',
+ art:'그림: 메트로폴리탄 미술관·시카고 미술관 소장 퍼블릭 도메인 작품',
  intro:[
   '“새는 알에서 나오려고 싸운다. 알은 세계다.” 이 한 문장으로 기억되는 소설. 밝고 반듯한 부모님의 집과 그 문밖의 어둡고 수상한 골목, 두 세계 사이에서 흔들리던 소년 에밀 싱클레어가 이마에 ‘표식’을 지닌 친구 막스 데미안을 만나 자기 자신에게로 가는 길을 걷기 시작합니다.',
   '『데미안』은 1919년 ‘에밀 싱클레어’라는 이름으로 처음 나왔습니다. 헤세는 이야기 속 주인공의 이름 뒤에 숨어 이 책을 세상에 내보냈고, 제1차 세계대전을 막 지나온 젊은 독자들은 이 책을 자기 이야기처럼 읽었습니다.',
   '이 판은 원작의 줄거리와 결정적인 문장을 따라가며 분량을 줄였습니다. 원문을 옮긴 문장에는 점선 밑줄을 그어 두었고, 장마다 오늘을 사는 우리에게 건네는 짧은 글을 붙였습니다.']
 });
+/* 풀이: 본문에서 처음 나오는 곳을 누르면 뜻·시대 배경·건너뛴 이야기가 나온다. 편집부 풀이, 근거(원문 줄 번호 등)는 sources/demian-gloss.json */
+window.BOOK.gloss=[
+ {"w": "라틴어 학교", "ch": 1, "k": "시대", "d": "원문 Lateinschule. 라틴어를 중심으로 가르치며 상급 학교와 대학 진학을 준비시키던 학교다. 헤세 자신도 어린 시절 라틴어 학교에 다녔다."},
+ {"w": "아침 찬송", "ch": 2, "k": "종교", "d": "원문 Morgenchoral. 코랄은 루터 이후 독일 개신교 신자들이 함께 부르던 찬송가다. 싱클레어의 집에서는 아침마다 코랄을 불렀다."},
+ {"w": "떠돌이 직공", "ch": 2, "k": "시대", "d": "원문 Handwerksburschen. 도제 수업을 마친 젊은 장인들은 이 도시 저 도시를 떠돌며 일을 배우는 것이 독일의 오랜 관습이었다. 원문은 이들을 하녀, 유령 이야기와 함께 ‘다른 세계’ 쪽에 놓는다."},
+ {"w": "저녁 예배", "ch": 2, "k": "종교", "d": "교회 예배가 아니라 집에서 드리는 가정 예배(원문 Andacht)다. 저녁마다 거실에 식구와 하녀가 모여 찬송을 부르고 기도했으며, 아버지가 축복의 말로 마쳤다."},
+ {"w": "국민학교", "ch": 3, "k": "시대", "d": "원문 Volksschule. 대다수 서민 아이들이 의무 교육을 마치던 학교로, 상급 학교로 이어지는 라틴어 학교와는 길이 달랐다. 원문은 라틴어 학교 아이들이 이웃의 국민학교 아이들을 얕보았다고 적는다."},
+ {"w": "사금파리", "ch": 3, "k": "말뜻", "d": "사기그릇이 깨져서 생긴 작은 조각."},
+ {"w": "레네트와 골드파르메네", "ch": 3, "k": "말뜻", "d": "둘 다 예부터 유럽에서 좋은 사과로 치던 품종 이름(Reinette, Goldparmäne)이다. 아무 사과가 아니라 최고급만 훔쳤다고 허풍을 부풀리는 대목이다."},
+ {"w": "하느님과 내 영혼의 구원을 걸고", "ch": 3, "k": "종교", "d": "원문 ‘Bei Gott und Seligkeit’. Seligkeit는 죽은 뒤 하늘에서 누리는 영원한 복, 곧 구원을 뜻한다. 뒤에 싱클레어는 자신이 이것을 걸고 거짓 맹세를 했다며 괴로워한다."},
+ {"w": "2마르크", "ch": 3, "k": "흐름", "d": "원작에서 크로머는 이 돈을 미끼로 삼는다. 일러바치면 2마르크를 받을 수 있으니, 입을 다무는 대신 그 돈을 내놓으라는 것이다. 싱클레어에게는 천 마르크만큼 아득한 돈이었다. 1마르크는 100페니히."},
+ {"w": "미늘", "ch": 4, "k": "말뜻", "d": "낚싯바늘이나 화살촉 끝에 거꾸로 돋친 작은 갈고리. 한번 박히면 잘 빠지지 않는다."},
+ {"w": "65페니히", "ch": 4, "k": "흐름", "d": "저금통을 털어 나온 돈 전부다. 2마르크(200페니히)에 한참 모자라, 크로머는 아직 1마르크 35페니히를 더 받아야 한다고 다그친다."},
+ {"w": "상장", "ch": 5, "k": "말뜻", "d": "喪章. 가족을 잃고 상중임을 나타내려고 옷소매나 가슴에 다는 검은 천 띠다(원문 Trauerflor). 상을 받을 때의 상장이 아니다."},
+ {"w": "홍예문 이맛돌", "ch": 5, "k": "말뜻", "d": "홍예문은 무지개처럼 둥글게 돌을 쌓은 아치형 문이다. 원문에서 문장이 새겨진 자리는 아치 맨 꼭대기를 잠그는 쐐기돌(Schlußstein)이다."},
+ {"w": "오래된 문장", "ch": 5, "k": "말뜻", "d": "여기서 ‘문장’은 글월이 아니라 紋章, 곧 집안이나 단체를 나타내는 그림 표지(원문 Wappen)다. 원작의 싱클레어는 이 집이 옛날 수도원에 딸려 있었다고 들었다고 말한다."},
+ {"w": "새 같은 무엇", "ch": 5, "k": "흐름", "d": "원작에서 데미안은 그 새를 새매(Sperber)라고 짐작하고, 이런 것은 흥미로울 때가 많으니 잘 보아 두라고 권한다."},
+ {"w": "카인", "ch": 5, "k": "종교", "d": "창세기 4장. 아담과 하와의 맏아들 카인은 하느님이 아우 아벨의 제물만 받아들이자, 들에서 아벨을 죽였다. 성경에 나오는 첫 살인이다."},
+ {"w": "카인의 표식", "ch": 5, "k": "종교", "d": "하느님은 떠돌이가 된 카인을 아무도 죽이지 못하게 그에게 표를 주었다(창세기 4장 15절). 보통 저주받은 죄인의 낙인으로 읽혀 왔는데, 데미안은 이것을 거꾸로 풀이한다."},
+ {"w": "하루, 이틀, 사흘", "ch": 6, "k": "흐름", "d": "원작에서는 그사이 데미안이 겁에 질린 싱클레어를 따라와 ‘생각 읽기’로 크로머의 이름을 알아내고, “우리가 해결할게”라고 말한다. 크로머를 어떻게 달랬는지는 끝내 자세히 밝히지 않는다."},
+ {"w": "탕자의 귀향", "ch": 6, "k": "종교", "d": "누가복음 15장의 비유. 유산을 미리 받아 먼 곳에서 탕진한 작은아들이 뉘우치고 돌아오자, 아버지가 달려 나가 끌어안고 잔치를 벌인다."},
+ {"w": "몇 해가 흘렀다", "ch": 7, "k": "흐름", "d": "원작에서 데미안은 또래와 함께 견신례를 받지 않아 갖가지 소문에 휩싸였다. 결국 어머니의 뜻으로 두 해 늦게 교리 수업에 들어와, 몇 달 동안 싱클레어와 한 반이 된다."},
+ {"w": "견신례", "ch": 7, "k": "종교", "d": "원문 Konfirmation. 개신교에서 교리 수업을 마친 아이를 교회의 정식 일원으로 받아들이는 예식이다. 가톨릭의 견진성사와 달리 성사(聖事)로 치지 않으며, 입교라고도 한다."},
+ {"w": "마태 수난곡", "ch": 7, "k": "시대", "d": "바흐가 라이프치히에서 성금요일 예배를 위해 쓴 대작이다. 마태복음 26~27장, 곧 예수가 붙잡혀 십자가에 달리기까지의 수난 이야기를 노래한다."},
+ {"w": "골고다", "ch": 7, "k": "종교", "d": "예수가 십자가에 못 박힌 예루살렘 성 밖의 언덕. ‘해골의 곳’이라는 뜻이다(마태복음 27장 33절)."},
+ {"w": "두 강도", "ch": 7, "k": "종교", "d": "예수 양옆에 함께 매달린 두 죄수. 누가복음 23장에서 한 사람은 예수를 조롱하고, 다른 사람은 뉘우치며 기억해 달라고 청해 ‘오늘 네가 나와 함께 낙원에 있으리라’는 약속을 받는다."},
+ {"w": "친구를 다시 만나지 못한 채", "ch": 7, "k": "흐름", "d": "원작에서 견신례가 끝난 뒤, 싱클레어는 방학이 끝나면 처음으로 집을 떠나 다른 학교로 가기로 정해져 있었다. 그 방학 동안 데미안은 여행을 떠나 있었다."},
+ {"w": "St.", "ch": 7, "k": "시대", "d": "원문도 도시 이름을 ‘St.’로만 줄여 쓴다. 싱클레어는 이곳 김나지움(대학 진학을 준비하는 인문계 중등학교)에 다니며, 그 학교 교사가 운영하는 남학생 하숙에서 지낸다."},
+ {"w": "그해 봄날", "ch": 8, "k": "흐름", "d": "원작에서는 그사이 한 겨울이 지난다. 하숙 주인의 편지를 받은 아버지가 두 번 찾아왔고, 교사회는 퇴학을 경고했다. 데미안에게 두 번 편지했지만 답은 없었다."},
+ {"w": "베아트리체", "ch": 8, "k": "인물", "d": "단테가 젊은 날 사랑한 여인. 단테는 『새로운 삶』에서 그녀를 노래했고, 『신곡』에서는 자신을 천국으로 이끄는 안내자로 그렸다. 싱클레어가 간직한 ‘영국 그림’이 어떤 작품인지는 원문에 나오지 않는다."},
+ {"w": "다이몬", "ch": 8, "k": "말뜻", "d": "원문 Dämon. 그리스어 다이몬(daimōn)은 본래 신과 인간 사이의 영적 존재, 또는 한 사람의 운명을 이끄는 수호령을 뜻했다. 독일어 Dämon은 ‘악마’로도 읽혀, 두 뜻이 겹친다."},
+ {"w": "새매", "ch": 9, "k": "말뜻", "d": "원문 Sperber. 작은 새를 사냥하는 몸집 작은 매의 한 종류다. 데미안이 처음 대문 위 문장을 보고 짐작한 새가 바로 이 새매였다."},
+ {"w": "아브락사스", "ch": 9, "k": "종교", "d": "고대 그리스어 주문과 부적 돌에 새겨진 이름이다. 2세기 영지주의자 바실리데스의 가르침에서는 365개 하늘을 다스리는 이의 이름으로 전해지며, 그리스 문자의 숫자 값을 더하면 365가 된다."},
+ {"w": "저녁 산책길", "ch": 10, "k": "흐름", "d": "원작에서 싱클레어는 아브락사스를 찾아 도서관을 뒤졌지만 헛수고였고, 꿈속 형상에 시달리며 내면의 폭풍 같은 겨울을 보냈다. 교외의 작은 교회에서 나는 오르간 소리를 두어 번 그냥 지나친 뒤의 일이다."},
+ {"w": "오르간 소리", "ch": 10, "k": "시대", "d": "원작에서 피스토리우스는 다음 만남에 북스테후데의 파사칼리아를 들려주겠다고 약속한다. 북스테후데(1707년 사망)는 뤼베크의 오르가니스트로, 젊은 바흐가 그의 연주를 들으러 뤼베크까지 찾아간 일로 유명하다."},
+ {"w": "피스토리우스", "ch": 10, "k": "인물", "d": "원작에서 그의 아버지는 이 도시의 이름난 목사이자 설교자다. 그는 국가시험을 앞두고 신학부를 떠났고, 곧 작은 교회의 오르가니스트 자리를 얻을 듯했다. 스스로를 ‘탕자’라고 부른다."},
+ {"w": "영(靈)", "ch": 11, "k": "시대", "d": "죽은 이의 영과 교류한다는 강신술이 19세기 말~20세기 초 유럽에서 크게 유행했다. 원작에서 크나우어는 싱클레어에게 강신술사(Spiritist)냐, 신지학자(Theosoph)냐고 묻는다."},
+ {"w": "자기 안의 충동과 싸우느라", "ch": 11, "k": "흐름", "d": "원작에서 크나우어가 싸우던 것은 성적 충동이다. 그는 완전히 금욕해야 내면의 힘을 기를 수 있다고 믿고, 두 해 넘게 버텨 왔다고 털어놓는다."},
+ {"w": "천사와 씨름하던 야곱", "ch": 11, "k": "종교", "d": "창세기 32장. 야곱은 밤새 한 사람과 씨름하다 날이 밝자 ‘축복하지 않으면 놓지 않겠다’고 버텨, 축복과 함께 ‘이스라엘’이라는 새 이름을 받는다. 그 상대는 흔히 천사로 풀이된다."},
+ {"w": "짓다 만 건물", "ch": 11, "k": "흐름", "d": "원작에서 싱클레어는 이 건물 앞에서, 어린 시절 크로머가 처음 돈을 받으려고 자신을 끌고 갔던 고향의 짓다 만 건물을 떠올린다."},
+ {"w": "방학에 데미안이 살던 옛집을", "ch": 12, "k": "흐름", "d": "원작에서 싱클레어는 학교를 마치고 대학에 가기 전이었다. 사진을 본 뒤 그는 그 여인을 찾아 이 도시 저 도시를 헤매다가, 헛수고임을 깨닫고 집으로 돌아온다."},
+ {"w": "악마이자 어머니", "ch": 12, "k": "말뜻", "d": "원문은 ‘Dämon und Mutter’. 8장에서 ‘다이몬’으로 옮긴 바로 그 낱말 Dämon이다. 악마라는 뜻과, 운명을 이끄는 영적 존재라는 뜻이 함께 겹쳐 있다."},
+ {"w": "대학 도시 H.", "ch": 12, "k": "흐름", "d": "원문도 도시 이름을 ‘H.’로만 적는다. 싱클레어는 철학을 한 학기 공부하기로 하고 이곳 대학에 등록하지만 강의에 실망했고, 책상에 니체(1844~1900)의 책 몇 권을 두고 지냈다."},
+ {"w": "싱클레어", "ch": 12, "k": "인물", "d": "이 책의 화자, 에밀 싱클레어. 원작의 부제는 ‘에밀 싱클레어의 젊은 날 이야기’이고, 1919년 처음 나올 때는 작가 이름도 헤세가 아닌 ‘에밀 싱클레어’였다."},
+ {"w": "학생 단체", "ch": 12, "k": "시대", "d": "원문은 Studentenverbindung. 독일 대학의 전통적인 학생 결사로, 술집에 모여 함께 노래하며 술을 마시는 모임으로 유명했다. 원작에서 싱클레어는 데미안과 마주치기 직전에도 술집에서 이들의 노래를 듣는다."},
+ {"w": "큰 전쟁", "ch": 13, "k": "시대", "d": "소설은 연도를 밝히지 않지만, 1914년 여름에 시작된 제1차 세계대전을 가리킨다. 헤세는 전쟁 중이던 1917년에 이 소설을 썼고 1919년에 펴냈다."},
+ {"w": "에바 부인", "ch": 13, "k": "인물", "d": "데미안의 어머니. 가까운 친구들만 그녀를 이렇게 불렀다. 에바는 하와의 독일어 이름으로, 창세기는 하와를 ‘모든 산 자의 어머니’라 부른다. 싱클레어도 그녀가 ‘모든 존재의 어머니’ 같다고 말한다."},
+ {"w": "거칠게 말을 타고", "ch": 13, "k": "흐름", "d": "원작에서 데미안은 H.에서 말을 기르며 날마다 탔다. 싱클레어가 온 마음을 모아 에바 부인을 ‘부르던’ 날, 데미안은 말을 달려 와 전쟁이 다가온다는 소식을 전했다."},
+ {"w": "은회색 외투의 군복", "ch": 13, "k": "시대", "d": "원작에서 데미안은 동원령이 내리면 곧 입대한다며 자신이 Leutnant라고 밝힌다. 우리 군의 소위에 해당하는, 장교 가운데 가장 낮은 계급이다."},
+ {"w": "플랑드르", "ch": 13, "k": "시대", "d": "벨기에 북부에서 프랑스 북쪽 끝에 걸친 지방. 제1차 세계대전 서부 전선의 격전지로, 이프르 일대에서 큰 전투가 되풀이되었다."},
+ {"w": "어느 홀의 바닥", "ch": 13, "k": "흐름", "d": "원작에서 그는 포플러 곁에서 발견된 뒤 지하실, 덜컹이는 수레, 짚을 깐 마구간, 들것을 거쳐 이곳까지 옮겨졌다. 거의 정신을 잃은 채였지만, 무언가에 이끌려 간다고 느꼈다."}
+];
 (window.BOOKS=window.BOOKS||{})[window.BOOK.id]=window.BOOK;
