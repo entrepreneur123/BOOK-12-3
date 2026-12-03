@@ -1,5 +1,5 @@
 {
- "_note": "데미안 그림: 메트로폴리탄 미술관(isPublicDomain)·시카고 미술관(is_public_domain)이 퍼블릭 도메인으로 표시한 작품만, API로 다시 확인함. 작가는 모두 1944년 이전 사망. 액자·종이 여백은 잘라 냄. 예전 AI 삽화(c0~c10, s_*)는 쓰지 않는다.",
+ "_note": "데미안 그림: 메트로폴리탄 미술관(isPublicDomain)·시카고 미술관(is_public_domain)이 퍼블릭 도메인으로 표시한 작품만, API로 다시 확인함. 작가는 모두 1955년 이전 사망(가장 늦은 이는 1948년 피에스타드). 액자·종이 여백은 잘라 냄. 예전 AI 삽화(c0~c10, s_*)는 쓰지 않는다.",
  "d00a": {
   "museum": "The Metropolitan Museum of Art",
   "id": 438947,
@@ -917,5 +917,653 @@
   "use": "13장 8번 문단",
   "cap": "막스 클링거 〈밤〉, 『죽음에 대하여』 제1부 1888–89년 · 시카고 미술관",
   "why": "A figure bent over dark water at night: looking into the black mirror and finding Demian."
+ },
+ "d01e": {
+  "museum": "The Art Institute of Chicago",
+  "id": 148401,
+  "title": "Church and Graveyard in the Snow by Moonlight",
+  "artist": "Carl Blechen",
+  "life": "1798–1840",
+  "date": "1827",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/148401",
+  "image": "https://www.artic.edu/iiif/2/bc640578-8047-defb-844b-0531929425fe/full/1686,/0/default.jpg",
+  "file": [
+   1110,
+   1280
+  ],
+  "crop": [
+   0.0456,
+   0.0446,
+   0.9582,
+   0.9621
+  ],
+  "use": "1장 4문단",
+  "cap": "카를 블레헨 〈달빛 아래 눈 덮인 교회와 묘지〉 1827년 · 시카고 미술관",
+  "why": "Moonlit graveyard beside a ruined church for p4's reflection that many people sense what a human is and so \"더 편히 죽는다\"."
+ },
+ "d02d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 438954,
+  "title": "Mother and Child by the Sea",
+  "artist": "Johan Christian Dahl",
+  "life": "1788–1857",
+  "date": "1830",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/438954",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-34304-001.jpg",
+  "file": [
+   1280,
+   958
+  ],
+  "crop": [
+   0.05,
+   0.06,
+   0.95,
+   0.93
+  ],
+  "use": "2장 3문단",
+  "cap": "요한 크리스티안 달 〈바닷가의 어머니와 아이〉 1830년 · 메트로폴리탄 미술관",
+  "why": "A mother and child huddled together on a dark shore at night matches p3's refuge: \"어머니에게로 한달음에 뛰어들기만 하면 벗어날 수 있었다\"."
+ },
+ "d02e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 436725,
+  "title": "Grandmother's Treasure",
+  "artist": "Jozef Israëls",
+  "life": "1824–1911",
+  "date": "n.d. (Met gives no date; artist active 1844–1911)",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/436725",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-47650-001.jpg",
+  "file": [
+   1280,
+   964
+  ],
+  "crop": [
+   0.03,
+   0.04,
+   0.965,
+   0.94
+  ],
+  "use": "2장 4문단",
+  "cap": "요제프 이스라엘스 〈할머니의 보물〉 연대 미상 · 메트로폴리탄 미술관",
+  "why": "A dim tiled hearth corner with an old woman and a girl evokes the servant world of p4, where Lina in \"부엌이나 장작 헛간에서\" tells her strange stories (mood match, not literal)."
+ },
+ "d02f": {
+  "museum": "The Art Institute of Chicago",
+  "id": 265481,
+  "title": "Moonlight, Örebro",
+  "artist": "Gustav Edolf Fjaestad",
+  "life": "1868–1948",
+  "date": "1897",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/265481",
+  "image": "https://www.artic.edu/iiif/2/8e788d22-3bb2-65d5-9699-2dff5b9133f1/full/1686,/0/default.jpg",
+  "file": [
+   960,
+   1280
+  ],
+  "crop": [
+   0.0206,
+   0.0185,
+   0.9794,
+   0.9815
+  ],
+  "use": "2장 6문단",
+  "cap": "구스타프 피에스타드 〈달빛, 외레브로〉 1897년 · 시카고 미술관",
+  "why": "A dark figure at a moonlit river railing gives p6 its allure of the forbidden side: \"금지된 세계에서 사는 것이 가장 좋기까지 했다\"."
+ },
+ "d03c": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 366220,
+  "title": "Watermill",
+  "artist": "Ernst Erwin Oehme",
+  "life": "1831–1907",
+  "date": "ca. 1870",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/366220",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP803866.jpg",
+  "file": [
+   1278,
+   1280
+  ],
+  "crop": [
+   0.0189,
+   0.0548,
+   0.9881,
+   0.9869
+  ],
+  "use": "3장 2문단",
+  "cap": "에른스트 에르빈 외메 〈물방앗간〉 1870년경 · 메트로폴리탄 미술관",
+  "why": "An old German watermill for the lie Sinclair invents in p2 about the orchard \"에크 방앗간 옆\"."
+ },
+ "d03d": {
+  "museum": "The Art Institute of Chicago",
+  "id": 160081,
+  "title": "The Apple Tree",
+  "artist": "Willem Witsen",
+  "life": "1860–1923",
+  "date": "c. 1885",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/160081",
+  "image": "https://www.artic.edu/iiif/2/7496d859-8c3d-0c3b-350d-1564adbd507b/full/1686,/0/default.jpg",
+  "file": [
+   1016,
+   1280
+  ],
+  "crop": [
+   0.0181,
+   0.0267,
+   0.9777,
+   0.9816
+  ],
+  "use": "3장 4문단",
+  "cap": "빌럼 빗선 〈사과나무〉 1885년경 · 시카고 미술관",
+  "why": "A dusky apple tree with someone reaching into its branches stands for the apple theft Kromer interrogates at p4: \"그거 정말이야?\"."
+ },
+ "d03f": {
+  "museum": "The Art Institute of Chicago",
+  "id": 129373,
+  "title": "Pilgrim in the Woods",
+  "artist": "Carl Blechen",
+  "life": "1798–1840",
+  "date": "1825",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/129373",
+  "image": "https://www.artic.edu/iiif/2/aff9eb0d-329e-aefa-56a5-e520c3466f4e/full/1686,/0/default.jpg",
+  "file": [
+   1064,
+   785
+  ],
+  "crop": [
+   0.1861,
+   0.1564,
+   0.8172,
+   0.7851
+  ],
+  "use": "3장 10문단",
+  "cap": "카를 블레헨 〈숲속의 순례자〉 1825년 · 시카고 미술관",
+  "why": "A wayside Gothic shrine in a dark wood for the oath at p10: \"하느님과 내 영혼의 구원을 걸고!\"."
+ },
+ "d03g": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 440888,
+  "title": "Window",
+  "artist": "Anton Dieffenbach",
+  "life": "1831–1904",
+  "date": "1856",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/440888",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP231820.jpg",
+  "file": [
+   939,
+   1280
+  ],
+  "crop": [
+   0.065,
+   0.035,
+   0.925,
+   0.915
+  ],
+  "use": "3장 12문단",
+  "cap": "안톤 디펜바흐 〈창〉 1856년 · 메트로폴리탄 미술관",
+  "why": "A sunlit window with green leaves for the homecoming at p12: \"햇빛이 비치는 창, 어머니 방의 커튼\"."
+ },
+ "d04e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 384457,
+  "title": "Verfolgung, from the series Radierte Skizzen",
+  "artist": "Max Klinger",
+  "life": "1857–1920",
+  "date": "n.d.",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/384457",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP822931.jpg",
+  "file": [
+   831,
+   1280
+  ],
+  "crop": [
+   0.1965,
+   0.2211,
+   0.8059,
+   0.8506
+  ],
+  "use": "4장 2문단",
+  "cap": "막스 클링거 〈추적〉, 『에칭 스케치』 연작 연대 미상 · 메트로폴리탄 미술관",
+  "why": "A lone walker on a bare road between thin trees, titled 'Pursuit', for the end of p2: \"이제 적이 내 뒤를 쫓고 있었다\"."
+ },
+ "d04f": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 365099,
+  "title": "Woman with a Spiderweb",
+  "artist": "Christian Friedrich (cut), after a design by Caspar David Friedrich (1774–1840)",
+  "life": "1779–1843",
+  "date": "1803",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/365099",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP-33649-001.jpg",
+  "file": [
+   914,
+   1280
+  ],
+  "crop": [
+   0.1991,
+   0.1712,
+   0.7756,
+   0.8088
+  ],
+  "use": "4장 7문단",
+  "cap": "카스파르 다비트 프리드리히 원화·크리스티안 프리드리히 판각 〈거미줄 앞의 여인〉 1803년 · 메트로폴리탄 미술관",
+  "why": "A woman sitting caught among thorns and bare trees under a spider's web, for p7's endless whistle that traps the boy: \"언제나, 끊임없이 들리는 것만 같았다\"."
+ },
+ "d04g": {
+  "museum": "The Art Institute of Chicago",
+  "id": 229007,
+  "title": "Bourgeois Interior",
+  "artist": "Georges Lemmen",
+  "life": "1865–1916",
+  "date": "1890/91",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/229007",
+  "image": "https://www.artic.edu/iiif/2/6b17c5b9-edd9-3d74-0459-17b7a01abde9/full/1686,/0/default.jpg",
+  "file": [
+   1280,
+   1017
+  ],
+  "crop": [
+   0.0217,
+   0.0203,
+   0.9733,
+   0.9797
+  ],
+  "use": "4장 9문단",
+  "cap": "조르주 레멘 〈부르주아의 실내〉 1890–91년 · 시카고 미술관",
+  "why": "Women bent over needlework at a lamp-lit table, for p9's household where \"두 누이는 나를 조심스레 대했고\"."
+ },
+ "d05e": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 365101,
+  "title": "Woman with a Raven at a Precipice",
+  "artist": "Christian Friedrich (cut), after a design by Caspar David Friedrich (1774–1840)",
+  "life": "1779–1843",
+  "date": "1803",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/365101",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP-33650-001.jpg",
+  "file": [
+   914,
+   1280
+  ],
+  "crop": [
+   0.2022,
+   0.153,
+   0.7874,
+   0.8037
+  ],
+  "use": "5장 5문단",
+  "cap": "카스파르 다비트 프리드리히 원화·크리스티안 프리드리히 판각 〈벼랑 위의 여인과 까마귀〉 1803년 · 메트로폴리탄 미술관",
+  "why": "A lone figure on a crag with a raven, an uncanny but steady presence, for p5: \"용기와 개성을 지닌 사람은 다른 사람들에게 언제나 몹시 섬뜩한 법이야\"."
+ },
+ "d06d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 366221,
+  "title": "Return of the Prodigal Son",
+  "artist": "Friedrich Olivier",
+  "life": "1791–1859",
+  "date": "1830–35",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/366221",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP803863.jpg",
+  "file": [
+   1000,
+   1280
+  ],
+  "crop": [
+   0.09,
+   0.055,
+   0.91,
+   0.765
+  ],
+  "use": "6장 3문단",
+  "cap": "프리드리히 올리비에 〈탕자의 귀향〉 1830–35년 · 메트로폴리탄 미술관",
+  "why": "The father embracing the returning son, for p3 where the mother sees that Sinclair \"당신에게 돌아왔다는 것을\" (the chapter's 탕자의 귀향)."
+ },
+ "d06e": {
+  "museum": "The Art Institute of Chicago",
+  "id": 111369,
+  "title": "Melancholy III",
+  "artist": "Edvard Munch",
+  "life": "1863–1944",
+  "date": "1902",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/111369",
+  "image": "https://www.artic.edu/iiif/2/4d5ed6f2-13f0-4e23-0860-2476964a0fa6/full/1686,/0/default.jpg",
+  "file": [
+   1280,
+   943
+  ],
+  "crop": [
+   0.035,
+   0.045,
+   0.962,
+   0.955
+  ],
+  "use": "6장 5문단",
+  "cap": "에드바르 뭉크 〈멜랑콜리 III〉 1902년 · 시카고 미술관",
+  "why": "A brooding figure on a dark shore for p5's doubt after the happy return: \"그런데도 그것은 전혀 옳지 않았다!\"."
+ },
+ "d07e": {
+  "museum": "The Art Institute of Chicago",
+  "id": 17313,
+  "title": "Galloping Horse",
+  "artist": "Edvard Munch",
+  "life": "1863–1944",
+  "date": "1915",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/17313",
+  "image": "https://www.artic.edu/iiif/2/7ed5baf6-ab36-9069-9742-980b53677bf6/full/1686,/0/default.jpg",
+  "file": [
+   929,
+   1080
+  ],
+  "crop": [
+   0.2222,
+   0.2124,
+   0.7733,
+   0.6826
+  ],
+  "use": "7장 2문단",
+  "cap": "에드바르 뭉크 〈질주하는 말〉 1915년 · 시카고 미술관",
+  "why": "A horse charging straight at the viewer for Demian's image at p2: \"네 의지를 좋은 말처럼 팽팽히 부릴 수 있어\"."
+ },
+ "d07f": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 372646,
+  "title": "Church Interior",
+  "artist": "Johann Ludwig Ernst Morgenstern",
+  "life": "1738–1819",
+  "date": "1791",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/372646",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP819774.jpg",
+  "file": [
+   1280,
+   960
+  ],
+  "crop": [
+   0.0218,
+   0.0226,
+   0.9815,
+   0.9708
+  ],
+  "use": "7장 8문단",
+  "cap": "요한 루트비히 에른스트 모르겐슈테른 〈교회 내부〉 1791년 · 메트로폴리탄 미술관",
+  "why": "A church nave split between bright altar light and deep shadow, for p8's God who leaves \"세계의 나머지 절반은 모두 악마의 몫\" (mood match)."
+ },
+ "d08e": {
+  "museum": "The Art Institute of Chicago",
+  "id": 151512,
+  "title": "Beer Garden in Rosenheim",
+  "artist": "Max Liebermann",
+  "life": "1847–1935",
+  "date": "1895",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/151512",
+  "image": "https://www.artic.edu/iiif/2/ff1f84a4-fa89-0782-0b2b-e1e1d6b0aeb4/full/1686,/0/default.jpg",
+  "file": [
+   1280,
+   1013
+  ],
+  "crop": [
+   0.0365,
+   0.0346,
+   0.9685,
+   0.9654
+  ],
+  "use": "8장 1문단",
+  "cap": "막스 리버만 〈로젠하임의 비어가르텐〉 1895년 · 시카고 미술관",
+  "why": "A crowded beer garden under trees for p1's first drinking bout: \"그를 따라 들어선 술집에서 나는 처음으로 술잔 앞에 목소리를 키웠다\"."
+ },
+ "d08f": {
+  "museum": "The Art Institute of Chicago",
+  "id": 145167,
+  "title": "Sunday: Going to Church Near Berchtesgaden",
+  "artist": "Ferdinand Olivier",
+  "life": "1785–1841",
+  "date": "1823",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/145167",
+  "image": "https://www.artic.edu/iiif/2/48c693b3-a341-5be4-4482-01581d5abb54/full/1686,/0/default.jpg",
+  "file": [
+   1280,
+   913
+  ],
+  "crop": [
+   0.0153,
+   0.014,
+   0.9847,
+   0.8305
+  ],
+  "use": "8장 2문단",
+  "cap": "페르디난트 올리비에 〈일요일: 베르히테스가덴 근처, 교회 가는 길〉 1823년 · 시카고 미술관",
+  "why": "Townsfolk and children in Sunday clothes outside a church, for p2: \"어느 일요일 오전 ... 나들이옷을 입은 아이들이 길에서 밝고 즐겁게 노는 것\"."
+ },
+ "d08g": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 405477,
+  "title": "Portrait of a Young Man",
+  "artist": "Wilhelm von Kügelgen",
+  "life": "1802–1867",
+  "date": "mid-19th century",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/405477",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP827290.jpg",
+  "file": [
+   1042,
+   1280
+  ],
+  "crop": [
+   0.014,
+   0.0168,
+   0.984,
+   0.9798
+  ],
+  "use": "8장 5문단",
+  "cap": "빌헬름 폰 퀴겔겐 〈젊은 남자의 초상〉 19세기 중엽 · 메트로폴리탄 미술관",
+  "why": "A soft, curly-haired youth whose face reads as neither clearly male nor female, for p5's painted face: \"반은 남자 같고 반은 여자 같은, 나이가 없는\"."
+ },
+ "d10d": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 406969,
+  "title": "Figure Reading at a Table in an Interior at Night",
+  "artist": "Vilhelm Hammershøi",
+  "life": "1864–1916",
+  "date": "ca. 1891",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/406969",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP827280.jpg",
+  "file": [
+   959,
+   1280
+  ],
+  "crop": [
+   0.0247,
+   0.0186,
+   0.9731,
+   0.9881
+  ],
+  "use": "10장 6문단",
+  "cap": "빌헬름 함메르쇠이 〈밤, 탁자에서 책 읽는 사람〉 1891년경 · 메트로폴리탄 미술관",
+  "why": "A figure at a table in a dark room, a single warm glow below the lamp, for p6–7: \"나는 대답할 수 없었다\" ... \"불씨가 사그라드는 동안\"."
+ },
+ "d11e": {
+  "museum": "The Art Institute of Chicago",
+  "id": 93403,
+  "title": "The House",
+  "artist": "Edvard Munch",
+  "life": "1863–1944",
+  "date": "1902",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/93403",
+  "image": "https://www.artic.edu/iiif/2/8be5502f-4dac-ec79-a6f8-241cf36d62e5/full/1686,/0/default.jpg",
+  "file": [
+   1280,
+   975
+  ],
+  "crop": [
+   0.121,
+   0.0972,
+   0.8807,
+   0.878
+  ],
+  "use": "11장 1문단",
+  "cap": "에드바르 뭉크 〈집〉 1902년 · 시카고 미술관",
+  "why": "A house front with a curving drive for p1, when Knauer \"어느 저녁 그가 우리 집 앞에서 나를 기다렸다가\" (daylight etching; mood match for the setting only)."
+ },
+ "d11f": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 439122,
+  "title": "Gothic Windows in the Ruins of the Monastery at Oybin",
+  "artist": "Carl Gustav Carus",
+  "life": "1789–1869",
+  "date": "ca. 1828",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/439122",
+  "image": "https://images.metmuseum.org/CRDImages/ep/original/DP-34306-001.jpg",
+  "file": [
+   998,
+   1280
+  ],
+  "crop": [
+   0.0387,
+   0.0298,
+   0.9592,
+   0.9635
+  ],
+  "use": "11장 7문단",
+  "cap": "카를 구스타프 카루스 〈오이빈 수도원 폐허의 고딕 창〉 1828년경 · 메트로폴리탄 미술관",
+  "why": "A Gothic window in a ruined monastery, old faith opening onto fresh sky, for p7's rebuke of Pistorius's old myths: \"너무, 너무 지독하게 골동품 같아요!\"."
+ },
+ "d12f": {
+  "museum": "The Art Institute of Chicago",
+  "id": 79346,
+  "title": "Anxiety",
+  "artist": "Edvard Munch",
+  "life": "1863–1944",
+  "date": "1896",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/79346",
+  "image": "https://www.artic.edu/iiif/2/790a35a3-ccf8-fd35-b78b-beb2957a1ebd/full/1686,/0/default.jpg",
+  "file": [
+   775,
+   949
+  ],
+  "crop": [
+   0.0404,
+   0.0561,
+   0.9596,
+   0.9589
+  ],
+  "use": "12장 2문단",
+  "cap": "에드바르 뭉크 〈불안〉 1896년 · 시카고 미술관",
+  "why": "A crowd of pale, fearful faces under a swirling sky for p2's thought that people \"두려움 때문에 무리를 짓는다\"."
+ },
+ "d12g": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 733890,
+  "title": "Migratory Birds on a Moonlit Night",
+  "artist": "Theodorus van Hoytema",
+  "life": "1863–1917",
+  "date": "1907",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/733890",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP867284.jpg",
+  "file": [
+   931,
+   1280
+  ],
+  "crop": [
+   0.31,
+   0.255,
+   0.695,
+   0.65
+  ],
+  "use": "12장 6문단",
+  "cap": "테오도뤼스 판 호이테마 〈달밤의 철새〉 1907년 · 메트로폴리탄 미술관",
+  "why": "Birds crossing a moonlit night sky for Eva's words at p6: \"새는 알에서 나오느라 애를 써요\" (birds are small in the sky; mood match)."
+ },
+ "d12h": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 384467,
+  "title": "First Encounter (from the series A Love)",
+  "artist": "Max Klinger",
+  "life": "1857–1920",
+  "date": "1887–1903",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/384467",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824019.jpg",
+  "file": [
+   748,
+   1280
+  ],
+  "crop": [
+   0.0846,
+   0.0689,
+   0.9154,
+   0.9278
+  ],
+  "use": "12장 9문단",
+  "cap": "막스 클링거 〈첫 만남〉, 『사랑』 연작 1887–1903년 · 메트로폴리탄 미술관",
+  "why": "A woman in a carriage and a man's glance in a flowering garden, love that draws rather than begs, for p9: \"사랑은 ... 끌려가지 않고, 끌어당기지요\"."
+ },
+ "d13g": {
+  "museum": "The Metropolitan Museum of Art",
+  "id": 384485,
+  "title": "Krieg, from the series Vom Tode Zweiter Teil",
+  "artist": "Max Klinger",
+  "life": "1857–1920",
+  "date": "n.d.",
+  "pd": true,
+  "page": "https://www.metmuseum.org/art/collection/search/384485",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP824018.jpg",
+  "file": [
+   901,
+   1280
+  ],
+  "crop": [
+   0.0617,
+   0.0605,
+   0.9335,
+   0.9112
+  ],
+  "use": "13장 1문단",
+  "cap": "막스 클링거 〈전쟁〉, 『죽음에 대하여』 제2부 연대 미상 · 메트로폴리탄 미술관",
+  "why": "A giant armed figure looming over burning land and marching troops, for Demian's prophecy at p1: \"아마 큰 전쟁이 될 거야, 아주 큰 전쟁\"."
+ },
+ "d13h": {
+  "museum": "The Art Institute of Chicago",
+  "id": 17255,
+  "title": "The Kiss IV",
+  "artist": "Edvard Munch",
+  "life": "1863–1944",
+  "date": "1902",
+  "pd": true,
+  "page": "https://www.artic.edu/artworks/17255",
+  "image": "https://www.artic.edu/iiif/2/d2332e66-4d51-fa3b-570d-bd53d012853c/full/1200,/0/default.jpg",
+  "file": [
+   912,
+   894
+  ],
+  "crop": [
+   0.11,
+   0.065,
+   0.87,
+   0.895
+  ],
+  "use": "13장 7문단",
+  "cap": "에드바르 뭉크 〈입맞춤 IV〉 1902년 · 시카고 미술관",
+  "why": "Two figures merged in a kiss for p7: \"내 입술 위로 가벼운 입맞춤이 느껴졌다\"."
  }
 }

@@ -734,7 +734,7 @@ const lumOf=(r,g,b)=>{const c=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;
 function paint(img){if(!img)return;const f=()=>{try{const g=tintCv.getContext('2d',{willReadFrequently:true});g.drawImage(img,0,0,16,16);const d=g.getImageData(0,0,16,16).data,L=[];let r=0,gg=0,b=0;
   for(let i=0;i<d.length;i+=4){r+=d[i];gg+=d[i+1];b+=d[i+2];L.push(lumOf(d[i],d[i+1],d[i+2]))}const n=L.length;L.sort((a,b)=>a-b);let a;
   if(S.th==='scene'){const [h,sat]=hsl(r/n,gg/n,b/n);reader.style.setProperty('--tint',`hsl(${h.toFixed(0)} ${Math.min(34,sat*100*.8).toFixed(0)}% 10%)`);
-   const Lp=L[Math.floor(n*.75)];a=Math.min(.9,Math.max(.55,(Lp-.085)/(Lp-.012)))}
+   const Lp=L[Math.floor(n*.98)];a=Math.min(.93,Math.max(.55,(Lp-.12)/(Lp-.012)))}
   else{const Lq=L[Math.floor(n*.25)],Lt=S.th==='white'?1:.85;a=Math.min(.95,Math.max(.72,(.36-Lq)/(Lt-Lq)))}
   reader.style.setProperty('--sa',Math.round(a*100)+'%');reader.style.setProperty('--sb',Math.round(a*72)+'%')}catch(_){}};
  if(img.complete&&img.naturalWidth)f();else img.addEventListener('load',f,{once:true})}
