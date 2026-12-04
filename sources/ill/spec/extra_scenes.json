@@ -1,0 +1,100 @@
+[
+ {
+  "id": "dm0000",
+  "cover": true,
+  "at": 0,
+  "to": 0,
+  "alt": "푸른 하늘 바탕에, 금빛 머리의 새매가 어두운 지구에서 커다란 알을 깨듯 몸을 빼내고 있다.",
+  "tr": "fade",
+  "scene": "Upright picture. On a ground of plain blue sky, a bird of prey with a sharp, bold sparrow-hawk head painted golden yellow has half of its body still stuck inside a dark globe of the world and is working its way upward out of it as out of a giant egg; the dark globe is cracked open around the bird's breast, its wings beginning to free themselves. Strong colours: golden yellow head, dark globe, blue sky. Nothing else in the picture: no people, no landscape."
+ },
+ {
+  "id": "gb0000",
+  "cover": true,
+  "at": 0,
+  "to": 0,
+  "alt": "밤의 만 건너편, 선착장 끝에 켜진 작은 초록 불빛. 이쪽 어두운 잔디밭에서 한 남자가 그 불빛을 향해 두 팔을 뻗고 있다.",
+  "tr": "fade",
+  "scene": "Upright picture. Summer night on Long Island in 1922. In the lower foreground, seen from behind and small, a man stands alone as a small dark figure on a dark lawn at the edge of the water and stretches both arms out toward the dark bay. Far across the water, minute and far away, a single small green light burns at the end of a dock. Above, a large night sky with stars. Dark blue water, the tiny green light the only bright colour. No other people."
+ },
+ {
+  "id": "dm0100",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 등잔 아래 책상에서 자기 이야기를 쓰기 시작하는 사람의 뒷모습",
+  "tr": "fade",
+  "scene": "Night in a plain room about 1915. Seen from behind, a man in a dark jacket sits at a wooden writing desk under the small circle of light of an oil lamp and begins to write with a pen on a sheet of paper; his face is not visible. A few closed books on the desk, a dark window beyond. Quiet, solitary mood."
+ },
+ {
+  "id": "dm0101",
+  "at": 1,
+  "to": 1,
+  "alt": "안개 낀 새벽 진창길 위에 남은 발자국",
+  "tr": "fade",
+  "scene": "A muddy country road at a misty dawn, seen from low down and looking along the road: a single line of footprints pressed into the wet mud leads away from the viewer and fades into the fog. Bare roadside grass, puddles, pale grey light. No people, no animals."
+ },
+ {
+  "id": "dm0102",
+  "at": 2,
+  "to": 3,
+  "alt": "별이 뜬 창가에서 눈을 감고 가슴에 손을 얹은 사람, 뒤에는 덮어 둔 책들",
+  "tr": "fade",
+  "scene": "Night. A man in a dark jacket stands at an open window with a starry sky outside; he has turned away from the stars, his eyes are closed and one hand lies on his chest, as if listening inward. Behind him on a table lie several closed books pushed aside. Dim room, cool starlight. Only this one person."
+ },
+ {
+  "id": "dm0104",
+  "at": 4,
+  "to": 5,
+  "alt": "해 질 녘 광장을 저마다의 방향으로 건너는 사람들, 한가운데 멈춰 선 한 사람",
+  "tr": "fade",
+  "scene": "Wide view from slightly above of a cobbled town square in a small German town about 1910 at dusk: many townspeople, men and women in coats and hats, cross the square each in a different direction, none looking at another, casting long shadows. In the very centre one man in a dark coat has stopped and stands still, alone among the crossing paths. Old house fronts around the square, the last evening light."
+ },
+ {
+  "id": "dm0106",
+  "at": 6,
+  "to": 6,
+  "alt": "어두운 골짜기에서 빛 쪽으로 오르는 오솔길, 앞쪽 고사리 사이에 깨진 알껍데기",
+  "tr": "dark",
+  "scene": "A dark wooded ravine: a narrow footpath climbs from the shadowed foreground up toward a bright opening of light at the top of the picture. In the foreground beside the path, among ferns, lies a broken, empty eggshell. Damp earth, roots, mist in the depth. No people, no animals."
+ },
+ {
+  "id": "dm0107",
+  "at": 7,
+  "to": 7,
+  "alt": "돌 성문 안을 지나 빛 쪽으로 혼자 걸어가는 소년의 뒷모습",
+  "tr": "fade",
+  "scene": "Seen from behind: a small boy of about ten in a dark jacket, short trousers and knee stockings walks alone through the deep shadow of an old stone town gate toward the bright daylight beyond the arch. Rough stone walls on both sides, cobbles underfoot. Nobody else."
+ },
+ {
+  "id": "dm0108",
+  "at": 8,
+  "to": 8,
+  "alt": "아침, 작은 도시의 라틴어 학교로 걸어가는 열 살 소년",
+  "tr": "fade",
+  "scene": "Morning in a small southern German town about 1890. On a cobbled street a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots walks toward an old stone school building with tall windows, a leather satchel on his back. Half-timbered houses, morning light, a few other schoolboys small in the distance."
+ },
+ {
+  "id": "dm0301",
+  "at": 1,
+  "to": 1,
+  "alt": "다리 첫 번째 아치 밑, 앞니 틈으로 침을 뱉는 크로머와 그를 둘러싼 세 아이",
+  "tr": "slide",
+  "scene": "Under the first stone arch of an old bridge on a muddy riverbank, around 1895: rusty wire tangles, broken pots and shards in the mud, slow dark water, autumn light, a half-timbered town with a church spire beyond the river. In the centre a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots stands with his hands in his pockets and spits through the gap in his teeth. Three smaller boys stand around him at the left and watch him: two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers, and, smallest, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots."
+ },
+ {
+  "id": "dm0200",
+  "at": 0,
+  "to": 0,
+  "alt": "어둑한 골목과 환한 집들이 맞닿은 해 질 녘 길 한가운데 선 소년, 토끼장과 하녀",
+  "tr": "dark",
+  "scene": "Dusk in a narrow cobbled alley of a small southern German town about 1890. The left side of the alley lies in deep shadow: a lit window, a wooden rabbit hutch with two rabbits, and at a doorway a young housemaid in a dark dress with a white apron and her hair pinned up. Ahead, at the end of the alley, bright sunlit half-timbered houses and a clock tower. In the middle of the alley, between the dark side and the bright houses, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from a little behind, looking toward the light."
+ },
+ {
+  "id": "dm0201",
+  "at": 1,
+  "to": 1,
+  "alt": "밝고 정갈한 거실에서 아침 찬송을 부르는 아버지와 어머니, 두 누이와 소년",
+  "tr": "fade",
+  "scene": "Morning in the bright spotless living room of a prosperous old burgher house about 1890: white curtains, polished wood, a wall clock, a small harmonium, a table with a white cloth. Standing together and singing the morning hymn from open hymn books: a dignified father with a short beard in a dark suit, a gentle mother in a high-collared pale dress, two neatly dressed young girls with braids, in white pinafores, and a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots. Clear, calm morning light from the window."
+ }
+]

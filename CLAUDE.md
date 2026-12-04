@@ -18,6 +18,7 @@
   - 『데미안』 독일어 원문: Project Gutenberg #41907, 『위대한 개츠비』 영어 원문: #64317 (`scripts/verify_quotes.py`가 책 데이터의 `sourceUrl`에서 받아 대조. gutenberg.org가 막히면 gutenberg.pglaf.org 미러).
   - 본문 데이터의 `⟦한국어|원문⟧` 표기 = 원문을 옮긴 문장. 원문 부분은 원전에 글자 그대로 있어야 한다(문장부호 차이만 허용).
   - 밑줄 없는 문장 = 원작 장면을 줄여 다시 쓴 부분. 원작에 없는 사건·대사를 지어내지 않는다.
+  - `⟪…⟫` = 핵심 문장, `⟪!…⟫` = 반전 문장(글에 색조: 그림의 평균 색에서 뽑은 빛깔, 반전은 보색 쪽). ⟦⟧ 단위를 통째로 감싼다. 장마다 2~4곳만. 짝이 안 맞으면 `verify_quotes.py`가 잡는다.
   - 「지금, 나에게」(현대인을 위한 해설)는 편집자의 글로 표시하고, 작가의 말처럼 쓰지 않는다.
 - **번역은 직접 한다.** 원작이 퍼블릭 도메인이어도 기존 한국어 번역본(출판사 번역)은 별도 저작물이다. 베끼지 않는다.
 - **저작권은 나라마다 다르다.** 출시 국가 기준으로 확인한다(한국저작권위원회 ‘공유마당’ 등).
@@ -32,7 +33,7 @@
 - 작업 중에는 영어 등 편한 언어로 해도 되지만, **사용자에게 하는 최종 보고는 반드시 한국어로** 한다.
 - 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 데스크톱·폰 화면과 콘솔 오류 확인.
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
-- 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만.
+- 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만. 그림 생성은 추가 결제 없는 방법만 쓴다(5절 ‘그림’ 참고).
 - 배포 아티팩트: 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b (예전 AI 삽화가 있던 cc2304ca-e941-42a8-a498-1619cc356989는 더 쓰지 않음).
 - 웹사이트: **지금은 없음**(2026-12-04 사용자 결정: 당분간 아티팩트로만 배포. 사이트는 사용자가 다시 요청할 때 호스팅부터 함께 정한다). Cloudflare 계정(gridclash)은 다른 프로젝트 전용이라 이 앱에 절대 쓰지 않는다(2026-12-04 사용자 지시로 이 앱의 Worker·KV·D1을 모두 지움). 호스팅·DB 계정은 반드시 사용자에게 먼저 묻고, 다른 프로젝트 전용 계정을 쓰지 않는다. 사이트가 생기면 `app/index.html`의 `SITE`에 주소를 넣는다(비어 있으면 후기 링크를 감춤). 예전 Cloudflare용 후기 API·배포 코드(`scripts/site_worker.js`·`scripts/deploy_site.py`)는 git 기록(커밋 70450d2까지)에만 남아 있다: 새 호스팅으로 옮길 때 참고. 배포 뒤에는 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
 - 음악 점검: 새 녹음은 ffmpeg `ebur128=peak=true`로 통합 음량(-20 LUFS 안팎)·피크(0 dBFS 미만)를 재고, 원본 md5를 출처의 값과 대조한다.
@@ -46,7 +47,11 @@
   - 문단마다 전환: 각 문단은 그림 안의 ‘컷’(`shotsOf`: 처음은 전체, 다음부터 관심점 `s`를 번갈아 1.2·1.12배로 당겨 봄)에 대응하고, 글을 내려 문단이 화면 42% 선에 닿으면 카메라가 천천히 옮겨 간다. 장 끝(해설)은 다시 전체. 그림이 바뀌면 1.07배 밀어 들어가며 겹쳐 바뀐다. 문단은 화면에 들어올 때 살짝 떠오르며 나타난다(움직임 끄기·`prefers-reduced-motion`이면 모두 멈춤).
   - 장마다 그림 여러 장: `ch.pics=[{at 문단 번호, img, cap, f:[x,y], w, h, s:[[x,y],…] 관심점, m 움직임, fx 입자}]`. 그림 비율은 w·h대로, 자를 때 남길 곳은 f(0~1). `s`와 `img/b/` 흐린 사본은 `python3 scripts/scene_points.py <img 폴더> sal.json`(돌출 지점 계산 + 대칭 패딩 뒤 가우스 흐림, `<img 폴더>/b/`에 저장) → `python3 scripts/apply_points.py sal.json app/book-*.js`로 넣는다. pics[0]에 m이 없으면 `scene[i].m`을 쓴다.
   - 원문 표시: 본문에 점선 밑줄을 긋지 않는다(스크롤하다 잘못 눌리는 문제). ⟦⟧ 문장의 원문은 설정(Aa) 「○○어 원문 함께 보기」로 문장 아래에 펼친다. 형광펜 풀이는 스크롤 직후 350ms 안의 누름을 무시한다.
-  - 그림은 미술관이 퍼블릭 도메인으로 표시한 실제 작품만(작가 1955년 이전 사망 + 미술관 PD/CC0 표시). AI 생성 그림을 쓰지 않는다. 캡션: 작가 〈원제〉 연도 · 소장처. 출처는 `sources/*-art.json`.
+  - 그림(2026-12-04 사용자 결정으로 바뀜): 명화만 쓰니 장면과 어긋나 어색하다 → **문단 장면에 맞춘 AI 생성 삽화**를 쓴다. 아직 삽화가 없는 문단에만 예전 미술관 퍼블릭 도메인 작품(캡션: 작가 〈원제〉 연도 · 소장처, 출처 `sources/*-art.json`)이 남는다. AI 삽화임은 책 소개와 표지 안내(`BOOK.art`·`artNote`)에 밝힌다.
+    - 화풍: **옛 삽화 작화**. 요즘 AI 그림 티(매끈하고 고운 얼굴, 영화 같은 빛, 과한 세부)가 나면 안 된다. 얼굴은 투박하고 못생겨도 된다(사용자 요청). 화풍 문단은 `sources/ill/styles-v2.json`, 장면 프롬프트 220장은 `sources/ill/prompts-v2.json`(`sources/ill/tools/make_prompts.py`로 생성).
+    - 장면: 그 문단에 있는 것만 그린다(없는 인물·사물·동물·사건 금지). 인물은 고정 묘사를 글자 그대로 되풀이해 장마다 같은 사람으로 보이게 한다. 그린 뒤 문단과 대조해 검수한다.
+    - 생성기: **추가 결제가 드는 것은 쓰지 않는다**(Vercel AI Gateway 등 종량 과금 금지). 지금은 Figma 이미지 생성(요금제 안의 일일 한도, 하루 약 76장, 매일 00:00 UTC 재설정). 다른 프로젝트 전용 계정·프로젝트(예: Magic Patterns의 GRID CLASH)는 건드리지 않는다. ElevenLabs는 배경음악·성우 전용.
+    - 명세: 장별 `sources/ill/spec/<dm|gb>NN.json`(id=`<책><장2자리><첫 문단2자리>`, at·to·alt·tr 전환(fade·dark·push·slide)·fx·f·s·live·scene) → `sources/ill/tools/build_ill.py` → `sources/<책>-ill.json` → `python3 scripts/apply_ill.py`로 책 데이터에 적용.
   - 3판(펼친 책·쪽 넘김)은 `backup/v3-book/`에 보관.
 - 음악: 저작권이 끝난 실제 연주 녹음만(Musopen String Quartet, archive.org `MusopenCollectionAsFlac` = Public Domain Mark 1.0). 신시사이저·AI 생성 음악은 쓰지 않는다.
   - `BOOK.tracks={id:{t 곡 이름, by 작곡가, perf 연주, src 'music/<id>.mp4', url 출처, lic}}`, `BOOK.playlists`(scene = 장면 따라 듣기, cover '@3' = 3장 첫 그림), 장면 `scene[i].bgm` 곡·`amb` 환경음(rain·wind·fire, 녹음 아래 작게).
@@ -64,4 +69,5 @@
 - `app/img/`·`app/music/` — 그림·음악(용량 때문에 저장소에 없음: 아티팩트와 배포 폴더에만). 개츠비 그림은 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`.
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
+- `scripts/apply_ill.py` — 삽화 명세(`sources/<책>-ill.json`)를 책 데이터의 `pics`·표지에 적용. `sources/ill/` — 삽화 지침·화풍·장면 프롬프트·장별 명세·도구.
 - `scripts/scene_points.py`·`scripts/apply_points.py` — 그림마다 카메라 관심점 `s`와 흐린 배경 사본(`img/b/`)을 만들고 책 데이터에 넣는다.
