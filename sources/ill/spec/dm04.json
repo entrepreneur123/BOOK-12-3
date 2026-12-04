@@ -8,7 +8,7 @@
   "fx": "",
   "f": [
    0.52,
-   0.45
+   0.37
   ],
   "s": [],
   "live": [
@@ -29,7 +29,7 @@
   ],
   "scene": "Medium shot at the foot of a dark wooden staircase at the back of the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, dusk. On the lowest step, huddled against the newel post, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots crouches with his knees drawn up, crying, one fist at his eyes. Beside him at centre-right, having just come down the stairs, a young housemaid in a dark dress with a white apron and her hair pinned up, an empty wicker firewood basket on her arm, bends toward him with a surprised, concerned face. Deep indigo darkness, a faint warm light from above the stairs.",
   "uuid": "bd4d3b06-3afa-4005-8fa1-5294de0ad02a",
-  "check": "Matches 4.0: dark hallway (checkered tiles, dark panelling), the boy huddled on the lowest stair step crying with a fist at his eyes; Lina (dark dress, white apron, hair pinned up) has come down with an empty wicker firewood basket and bends to him. A lamp glows at the top of the stairs and a lantern beyond the glazed door (neutral light sources). Her apron has shoulder frills, unlike dm0204 (plain bib)."
+  "check": "Matches 4.0: dark hallway (checkered tiles, dark panelling), the boy huddled on the lowest stair step crying with a fist at his eyes; Lina (dark dress, white apron, hair pinned up) has come down with an empty wicker firewood basket and bends to him. A lamp glows at the top of the stairs and a lantern beyond the glazed door (neutral light sources). Her apron has shoulder frills, unlike dm0204 (plain bib). · 2026-12-04: 계단 기둥 옆 스위치처럼 보이는 벽 판을 지움"
  },
  {
   "id": "dm0401",

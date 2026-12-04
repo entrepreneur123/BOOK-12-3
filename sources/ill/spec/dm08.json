@@ -42,7 +42,7 @@
   "id": "dm0801",
   "at": 1,
   "to": 1,
-  "alt": "술집에서 처음으로 술잔 앞에 목소리를 키우는 싱클레어와 웃는 무리",
+  "alt": "변두리 술집에서 포도주 잔을 앞에 두고 말이 많아진 싱클레어와 웃는 무리",
   "tr": "slide",
   "fx": "",
   "f": [
@@ -210,7 +210,7 @@
   ],
   "scene": "Night interior, medium-wide shot of a small plain boarding-house room with faded blue-grey striped wallpaper, a narrow iron bed, a plain wooden table and chair, a washstand and a brass oil lamp. In the left-centre foreground a lanky pale youth of seventeen with dark-blond hair parted at the side, in a white nightshirt under the blanket, lies in the narrow iron bed, propped on one elbow, gazing quietly across the room. On the opposite wall at centre-right, fastened to the wallpaper with a single pin, hangs a watercolour portrait painted on a sheet of paper about the size of a book page: the head and shoulders of an ageless face that is half a man's and half a woman's, dreamy yet full of will, with dark brown hair, a bright forehead, wide-open greenish eyes and a strong red mouth. The small brass oil lamp lights the picture warmly; deep indigo shadows fill the room.",
   "uuid": "7cf34ac1-2569-482e-b98a-298de5b6441d",
-  "check": "Night, his room, he lies in bed looking at the painted face pinned to the wallpaper of the opposite wall; androgynous face, dark brown hair, red mouth. NOT SATISFIED (criterion 5): the portrait sits at x 0.78-0.91 and the oil lamp at x 0.95, Sinclair's head at x 0.25-0.37, so a 62% wide crop cannot hold both comfortably; f=0.62 is a compromise. The sheet is poster-sized rather than book-page-sized and is pinned at its top corners. One regeneration (over-the-shoulder composition with the portrait in the centre) was attempted and refused: 'Insufficient Figma AI credits'; not retried."
+  "check": "Night, his room, he lies in bed looking at the painted face pinned to the wallpaper of the opposite wall; androgynous face, dark brown hair, red mouth. NOT SATISFIED (criterion 5): the portrait sits at x 0.78-0.91 and the oil lamp at x 0.95, Sinclair's head at x 0.25-0.37, so a 62% wide crop cannot hold both comfortably; f=0.62 is a compromise. The sheet is poster-sized rather than book-page-sized and is pinned at its top corners. One regeneration (over-the-shoulder composition with the portrait in the centre) was attempted and refused: 'Insufficient Figma AI credits'; not retried. · 2026-12-04: 문 옆 스위치처럼 보이는 벽 판을 지움"
  },
  {
   "id": "dm0806",
@@ -227,7 +227,8 @@
   "live": [],
   "scene": "Extreme close-up in clear early morning light. Filling the centre of the frame, fastened with a single pin to faded blue-grey striped wallpaper, a watercolour portrait painted on a sheet of paper: the head and shoulders of an ageless face that is half a man's and half a woman's, dreamy yet full of will, with dark brown hair, a bright forehead, wide-open greenish eyes of which the right eye sits very slightly higher than the left, and a strong red mouth. At centre-left, very close to the sheet and seen in profile, the face of a lanky pale youth of seventeen with dark-blond hair parted at the side and grey eyes, wearing a white collar and dark grey student's jacket, staring into the painted eyes with a shock of sudden recognition, lips slightly parted. Cool morning light from the right, soft slate shadows.",
   "uuid": "b2752f66-78eb-4d99-8ce3-54e1d55978f7",
-  "check": "Morning, Sinclair's face very close to the pinned portrait; wide-open greenish eyes, red mouth, androgynous ageless face; his startled look of recognition. IMPERFECTIONS: the 'right eye slightly higher than the left' is only barely visible (the eye at the viewer's left, i.e. the face's own right eye, sits a few pixels higher); the painted hair is longer and curlier than in dm0805, so the two renderings of the same sheet differ somewhat; the twitch of the eye cannot be shown in a still. Sinclair's profile occupies x 0.0-0.37 (eye at 0.30), portrait x 0.42-0.90."
+  "check": "Morning, Sinclair's face very close to the pinned portrait; wide-open greenish eyes, red mouth, androgynous ageless face; his startled look of recognition. IMPERFECTIONS: the 'right eye slightly higher than the left' is only barely visible (the eye at the viewer's left, i.e. the face's own right eye, sits a few pixels higher); the painted hair is longer and curlier than in dm0805, so the two renderings of the same sheet differ somewhat; the twitch of the eye cannot be shown in a still. Sinclair's profile occupies x 0.0-0.37 (eye at 0.30), portrait x 0.42-0.90.",
+  "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
  },
  {
   "id": "dm0807",

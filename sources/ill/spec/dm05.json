@@ -58,7 +58,7 @@
   "fx": "",
   "f": [
    0.47,
-   0.4
+   0.35
   ],
   "s": [],
   "live": [
@@ -133,12 +133,12 @@
   "fx": "",
   "f": [
    0.48,
-   0.66
+   0.52
   ],
   "s": [
    [
-    0.455,
-    0.62
+    0.49,
+    0.45
    ]
   ],
   "live": [
@@ -209,7 +209,7 @@
   ],
   "scene": "Medium two-shot from a low angle in a deserted back lane of a small southern German town about 1900, beside an old stone garden wall, under a grey overcast sky. On the left, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, hands in his trouser pockets, leans down over the smaller boy with a lazy, sly grin, not angry at all, speaking in a low voice. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, backed against the wall, shakes his head, pale and frightened, his hands clenched at his sides. No one else in sight. Oppressive, chilly mood, slate-blue shadows.",
   "uuid": "cdec8b7b-6704-4ec6-83f0-6b7ccadba1b8",
-  "check": "Checked vs 5.8: Kromer (flat cap, patched brown jacket, waistcoat, muddy trousers, heavy boots, grin, hands in pockets: 'not even angry') leans over Sinclair, who is backed against a wall, frightened; only the two of them; the sister is not shown. The place (back lane by a garden wall, overcast, puddles) is a neutral choice: the text names no place. Imperfection: Sinclair's hair reads lighter/ash blond and his jacket dark grey; the gap in Kromer's teeth is not clearly visible."
+  "check": "Checked vs 5.8: Kromer (flat cap, patched brown jacket, waistcoat, muddy trousers, heavy boots, grin, hands in pockets: 'not even angry') leans over Sinclair, who is backed against a wall, frightened; only the two of them; the sister is not shown. The place (back lane by a garden wall, overcast, puddles) is a neutral choice: the text names no place. Imperfection: Sinclair's hair reads lighter/ash blond and his jacket dark grey; the gap in Kromer's teeth is not clearly visible. · 2026-12-04: 오른쪽 아래 서명 같은 낙서를 지움"
  },
  {
   "id": "dm0509",

@@ -1,0 +1,47 @@
+{
+ "_note": "‘책을 덮으며’의 바깥 사실(after.facts·readings)을 확인한 출처. 2026-12-04 확인.",
+ "demian": [
+  {
+   "fact": "1919년 에밀 싱클레어라는 이름으로 출간, 폰타네 상 수상과 반납, 1920년부터 헤세 이름",
+   "src": [
+    "https://www.derstandard.at/story/2000107229275/als-sich-hermann-hesse-hinter-einem-pseudonym-versteckte",
+    "https://hesse.projects.gss.ucsb.edu/works/demian-erstausg.html"
+   ],
+   "note": "상을 돌려준 때가 작가 공개 앞인지 뒤인지는 자료마다 달라 순서를 단정하지 않게 썼다."
+  },
+  {
+   "fact": "토마스 만의 서문(1947년 집필, 1948년 Henry Holt 미국판): 'The electrifying influence exercised on a whole generation just after the First World War by Demian ... is unforgettable.'",
+   "src": [
+    "https://www.bu.edu/partisanreview/books/PR1948V15N2/HTML/files/assets/basic-html/page2.html",
+    "https://readinggroupguides.com/reviews/demian/praise"
+   ]
+  },
+  {
+   "fact": "1916~1917년 J. B. 랑(융의 제자)과의 분석",
+   "src": [],
+   "note": "이번 점검에서 웹 출처를 다시 찾지 않음. 다음 점검 때 출처를 붙일 것."
+  }
+ ],
+ "gatsby": [
+  {
+   "fact": "초판 약 2만 부, 2쇄 3천 부, 생전에는 크게 팔리지 않음",
+   "src": [
+    "https://blogs.loc.gov/bibliomania/2025/04/10/the-not-so-great-gatsby/"
+   ]
+  },
+  {
+   "fact": "군인용 문고판(Armed Services Edition) 약 15만 5천 부",
+   "src": [
+    "https://blogs.loc.gov/bibliomania/2025/04/10/the-not-so-great-gatsby/",
+    "https://www.carleton.edu/voice/stories/object-lessons-the-great-gatsby-armed-services-edition/"
+   ]
+  },
+  {
+   "fact": "T. S. 엘리엇이 1925년 12월 31일 피츠제럴드에게 보낸 편지",
+   "src": [
+    "https://biblioklept.org/2013/02/12/t-s-eliot-writes-to-f-scott-fitzgerald/",
+    "https://www.openculture.com/2015/04/t-s-eliot-edith-wharton-gertrude-stein-tell-f-scott-fitzgerald-that-gatsby-is-great.html"
+   ]
+  }
+ ]
+}

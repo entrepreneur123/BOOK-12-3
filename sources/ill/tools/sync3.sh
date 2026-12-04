@@ -5,7 +5,7 @@ mkdir -p $A/img/b
 [ -d $A/music ] || cp -r $S/artv/music $A/music
 rm -rf $A/fonts; cp -r /home/user/BOOK-12-3/app/fonts $A/fonts
 cp /home/user/BOOK-12-3/app/index.html /home/user/BOOK-12-3/app/book-*.js $A/
-cp -u $S/ill/web/*.webp $A/img/
+for f in $S/ill/web_oil/*.webp; do grep -q "img/$(basename $f)" $A/book-*.js && cp -u $f $A/img/; done
 # old paintings still referenced by the book files
 for f in $(grep -oh 'img/[dg][0-9][0-9a-z]*\.webp' $A/book-*.js | sort -u); do cp -u $S/artv/$f $A/$f; cp -u $S/artv/img/b/$(basename $f) $A/img/b/ 2>/dev/null; done
 python3 - <<'PY'

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """장면 삽화 명세(sources/<책>-ill.json)를 책 데이터의 pics에 넣는다.
    python3 scripts/apply_ill.py app/book-demian.js sources/demian-ill.json
-명세 한 장: {id, ch 장 번호, at 첫 문단, to 끝 문단, alt 설명, tr 전환, fx 입자, f 초점, s 문단별 볼 곳, live 움직일 곳, w, h}
+명세 한 장: {id, ch 장 번호, at 첫 문단, to 끝 문단, alt 설명, tr 전환, fx 입자, f 초점, s 문단별 볼 곳, live 움직일 곳, w, h, off 쉬는 까닭(있으면 넣지 않음)}
 live 종류 → 그림 속 움직임(m): fire 불꽃 · light 불빛 · ripple 물결 · sway 흔들림 · drift 구름·안개
 각 장의 `pics:[ … ],` 블록을 통째로 바꾸고, 장의 대표 그림(img)·cap도 맞춘다.
 명세의 partial({장: 삽화가 있는 마지막 문단})에 든 장은 그 뒤 문단에 예전 그림(삽화가 아닌 줄)을 그대로 남긴다."""
@@ -27,7 +27,11 @@ def pic(x):
 def main(book, spec):
     J = json.load(open(spec, encoding="utf-8")); S = J["pics"]; part = J.get("partial", {})
     by = {}
-    for x in S: by.setdefault(x["ch"], []).append(x)
+    for x in sorted(S, key=lambda x: (x["ch"], x["at"])):
+        if x.get("off"):      # 쉬는 그림: 앞 그림이 그 문단까지 맡고, 그 문단에서는 앞 그림의 초점으로 다가선다
+            pv = by[x["ch"]][-1]; pv["s"] = list(pv.get("s") or []) + [pv["f"]] * (x["to"] - x["at"] + 1); pv["to"] = x["to"]
+            continue
+        by.setdefault(x["ch"], []).append(dict(x))
     L = open(book, encoding="utf-8").read().split("\n")
     heads = [i for i, l in enumerate(L) if re.match(r"^\{t:['\"]", l)]
     out, k, i = [], 0, 0
@@ -57,5 +61,5 @@ def main(book, spec):
             i += 1; continue
         out.append(L[i]); i += 1
     open(book, "w", encoding="utf-8").write("\n".join(out))
-    print(f"{book}: {len(S)}장을 {len(by)}개 장에 넣음")
+    print(f"{book}: {sum(len(v) for v in by.values())}장을 {len(by)}개 장에 넣음(쉬는 그림 {sum(1 for x in S if x.get('off'))}장)")
 if __name__ == "__main__": main(*sys.argv[1:3])

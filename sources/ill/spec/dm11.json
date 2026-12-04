@@ -85,7 +85,8 @@
   ],
   "scene": "Close over-the-shoulder shot, the same narrow cobbled lane at dusk under the same gas street lamp, a cold winter evening about 1911. In the left foreground, seen from behind and out of focus, the shoulder and the back of the head of a lanky youth with dark-blond hair in a dark overcoat. In the centre, facing us, the face and shoulders of a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat: he has just been refused help; his face is bitterly disappointed, his mouth pressed tight, and his eyes glint with sudden hatred as he stares up at the taller youth. Warm gaslight from above on his thin reddish-blond hair, the dark house wall and door behind him. Only these two people.",
   "uuid": "4fb6a1ad-2981-42ac-b866-e7c2be21d75a",
-  "check": "OK. Over Sinclair's shoulder (back of head, dark overcoat, left half of frame) onto Knauer's face: disappointed, hostile glare, mouth pressed. Same lane, same lamp and door. Knauer's hair is fuller and more golden-red than 'thin reddish-blond'. Knauer's face sits at x~0.62."
+  "check": "OK. Over Sinclair's shoulder (back of head, dark overcoat, left half of frame) onto Knauer's face: disappointed, hostile glare, mouth pressed. Same lane, same lamp and door. Knauer's hair is fuller and more golden-red than 'thin reddish-blond'. Knauer's face sits at x~0.62.",
+  "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
  },
  {
   "id": "dm1103",
@@ -167,7 +168,7 @@
   "fx": "",
   "f": [
    0.47,
-   0.45
+   0.37
   ],
   "s": [],
   "live": [],

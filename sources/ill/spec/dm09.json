@@ -3,7 +3,7 @@
   "id": "dm0900",
   "at": 0,
   "to": 0,
-  "alt": "꿈에 나타난 문장의 새를 그리는 장면: 금빛 노란 새매 머리의 맹금이 어두운 지구에서 알을 깨듯 몸을 밀어 올린다, 푸른 하늘을 배경으로",
+  "alt": "꿈에 나온 문장(紋章)의 새를 그리는 장면: 금빛 노란 새매 머리의 맹금이 어두운 지구에서 알을 깨듯 몸을 밀어 올린다, 푸른 하늘을 배경으로",
   "tr": "fade",
   "fx": "",
   "f": [
@@ -118,7 +118,8 @@
   ],
   "scene": "Close-up at a dark wooden bench-desk in a classroom of a boys' grammar school about 1910, tall windows on the left. A lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar and dark tie, sits bent over a small unfolded slip of paper that he holds up in both hands, its blank back turned to the viewer so that no writing can be seen. His eyes are wide, his face has gone pale and rigid with shock, his shoulders drawn in as if struck by a great cold; he is reading. Closed schoolbooks lie on the desk before him. Blurred in the background, rows of bench-desks and the backs of other boys. Cool slate-blue shadow on his face, a thin edge of warm window light.",
   "uuid": "693b8dca-4f93-449f-98a4-611651e49ae2",
-  "check": "Same classroom, close-up; he reads the unfolded note with a shocked, pale face; the writing is not visible (back of the paper). The content of the note (the bird, Abraxas) is deliberately not drawn. Covers 9.3 as the same moment seen closer (9.2 = finding it, 9.3 = what it was). A plaster bust and a teacher-like figure at the far right background are neutral classroom detail. Compared with dm0902 the blackboard is on the right wall instead of the front (small continuity difference)."
+  "check": "Same classroom, close-up; he reads the unfolded note with a shocked, pale face; the writing is not visible (back of the paper). The content of the note (the bird, Abraxas) is deliberately not drawn. Covers 9.3 as the same moment seen closer (9.2 = finding it, 9.3 = what it was). A plaster bust and a teacher-like figure at the far right background are neutral classroom detail. Compared with dm0902 the blackboard is on the right wall instead of the front (small continuity difference).",
+  "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
  },
  {
   "id": "dm0904",
@@ -154,7 +155,7 @@
   "fx": "",
   "f": [
    0.5,
-   0.4
+   0.33
   ],
   "s": [],
   "live": [
@@ -195,7 +196,7 @@
   "id": "dm0906",
   "at": 6,
   "to": 6,
-  "alt": "열 살의 나를 갈라놓았던 두 세계: 밝은 아버지의 집 거실과 부엌 뒤의 어둠 사이에 선 아이",
+  "alt": "밝은 아버지의 집 거실과 부엌 뒤의 어둠 사이에 선 아이: 떼어 낸 절반의 세계와 나머지 절반",
   "tr": "fade",
   "fx": "dust:warm",
   "f": [

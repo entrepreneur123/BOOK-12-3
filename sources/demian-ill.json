@@ -87,12 +87,12 @@
    "fx": "dust:cool",
    "f": [
     0.42,
-    0.45
+    0.36
    ],
    "s": [
     [
-     0.2,
-     0.4
+     0.36,
+     0.3
     ]
    ],
    "live": [
@@ -295,7 +295,7 @@
    "h": 853,
    "uuid": "63fb4811-001e-4c3a-8b18-35ffd9768f5c",
    "scene": "Scene: a wide morning view over a small southern German town around 1900: steep red-tiled roofs, half-timbered houses, a church tower with a clock, an old stone bridge over a slow river, chestnut trees. In the foreground street, a slight ten-year-old schoolboy with neat dark-blond hair, a dark navy jacket with a white collar, short trousers, grey knee stockings and a leather satchel on his back walks toward a stern old stone Latin-school building where other schoolboys in caps are gathering at the door. Clear early light, long shadows, swallows over the roofs.",
-   "check": ""
+   "check": "2026-12-04: 왼쪽 아래 서명 같은 낙서를 지움"
   },
   {
    "id": "dm0200",
@@ -355,24 +355,24 @@
    "tr": "dark",
    "fx": "dust:warm",
    "f": [
-    0.45,
+    0.36,
     0.42
    ],
    "s": [],
    "live": [
     {
      "k": "sway",
-     "x": 0.13,
+     "x": 0,
      "y": 0.22,
-     "rx": 0.12,
+     "rx": 0.14,
      "ry": 0.22
     }
    ],
-   "w": 1280,
+   "w": 1100,
    "h": 853,
    "uuid": "614b5f6f-404a-41cb-bd28-2004d7f1509d",
    "scene": "(Existing picture supplied by the art director; original prompt not available to this illustrator. Content:) Morning in the bright spotless living room of the burgher house, white curtains, wall clock, small harmonium, white-clothed table: the father, the mother, the two sisters and the ten-year-old boy stand together singing the morning hymn from hymn books.",
-   "check": "Existing picture, not regenerated; f/live measured on the contact sheet. Matches 2.1: bright spotless living room, white curtains, wall clock, harmonium; father with short beard in dark suit, mother in pale high-collared dress, two girls with braids, the boy in navy, all singing from hymn books. Extra neutral detail: a cat on a chair at lower left, flowers. Open book pages show no readable writing at this size."
+   "check": "Existing picture, not regenerated; f/live measured on the contact sheet. Matches 2.1: bright spotless living room, white curtains, wall clock, harmonium; father with short beard in dark suit, mother in pale high-collared dress, two girls with braids, the boy in navy, all singing from hymn books. Extra neutral detail: a cat on a chair at lower left, flowers. Open book pages show no readable writing at this size. · 2026-12-04: 본문에 없는 고양이가 있던 왼쪽 180px을 잘라 냄"
   },
   {
    "id": "dm0202",
@@ -383,38 +383,38 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.5,
+    0.552,
     0.4
    ],
    "s": [],
    "live": [
     {
      "k": "fire",
-     "x": 0.6,
+     "x": 0.662,
      "y": 0.35,
-     "rx": 0.02,
+     "rx": 0.022,
      "ry": 0.04
     },
     {
      "k": "light",
-     "x": 0.6,
+     "x": 0.662,
      "y": 0.36,
-     "rx": 0.14,
+     "rx": 0.154,
      "ry": 0.16
     },
     {
      "k": "light",
-     "x": 0.94,
+     "x": 1,
      "y": 0.5,
-     "rx": 0.05,
+     "rx": 0.055,
      "ry": 0.07
     }
    ],
-   "w": 1280,
+   "w": 1160,
    "h": 853,
    "uuid": "d5a4c89a-072c-47b0-b83a-a24981f78aa8",
    "scene": "Wide interior shot of the dim kitchen of a prosperous old German burgher house around 1895, in the evening. At a scrubbed wooden table in the centre, lit by a single oil lamp, two housemaids in dark dresses with white aprons and a travelling journeyman in a dusty coat, his bundle and walking stick beside him, put their heads together over a hushed, thrilling ghost story. In the half-open doorway at centre-left, half hidden, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, listening wide-eyed, fascinated and afraid. Copper pans, a black iron stove with a glowing grate, deep indigo shadows.",
-   "check": "Shows only items named in 2.2 (maids, a travelling journeyman, ghost stories) in the house kitchen (‘begins in the middle of our own house’): two maids in dark dresses and white aprons, one with her hand at her mouth, a journeyman with bundle and stick, one oil lamp, iron stove. The listening boy stands in the doorway at x≈0.21, i.e. at the very edge of the desktop crop (f kept at 0.50 so he is not cut off entirely; fully visible on phones). A cat sleeps at lower right (neutral). No text, no anachronism."
+   "check": "Shows only items named in 2.2 (maids, a travelling journeyman, ghost stories) in the house kitchen (‘begins in the middle of our own house’): two maids in dark dresses and white aprons, one with her hand at her mouth, a journeyman with bundle and stick, one oil lamp, iron stove. The listening boy stands in the doorway at x≈0.21, i.e. at the very edge of the desktop crop (f kept at 0.50 so he is not cut off entirely; fully visible on phones). A cat sleeps at lower right (neutral). No text, no anachronism. · 2026-12-04: 본문에 없는 고양이가 있던 오른쪽 120px을 잘라 냄"
   },
   {
    "id": "dm0203",
@@ -426,7 +426,7 @@
    "fx": "dust:warm",
    "f": [
     0.48,
-    0.42
+    0.34
    ],
    "s": [],
    "live": [
@@ -449,7 +449,7 @@
    "h": 853,
    "uuid": "425e479a-9443-481e-977a-6429fce63d1a",
    "scene": "Medium shot inside the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium, soft daylight. In the centre a gentle mother in a high-collared pale dress has risen from her chair and bends down with open arms as a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots runs to her from the open door at the left and presses himself against her, clinging to her dress. Behind him the open doorway shows a dim, blue-shadowed hallway. Her face is calm and tender; warm golden light; mood of refuge.",
-   "check": "Matches 2.3: the boy runs to his mother in the parents' bright room (wall clock, harmonium, white curtains); dim blue hallway behind the open door. Mother in pale high-collared dress, boy in navy jacket, short trousers, grey stockings, black boots. Imperfections: a tiny pale rectangle on the wall beside the door (x≈0.34,y≈0.33) could be read as a wall plate/switch (about 1% of the width, not noticeable in the app); the mother stands rather than bends down."
+   "check": "Matches 2.3: the boy runs to his mother in the parents' bright room (wall clock, harmonium, white curtains); dim blue hallway behind the open door. Mother in pale high-collared dress, boy in navy jacket, short trousers, grey stockings, black boots. Imperfections: a tiny pale rectangle on the wall beside the door (x≈0.34,y≈0.33) could be read as a wall plate/switch (about 1% of the width, not noticeable in the app); the mother stands rather than bends down. · 2026-12-04: 문 옆 스위치처럼 보이는 벽 판을 지움"
   },
   {
    "id": "dm0204",
@@ -622,7 +622,7 @@
    "fx": "glint:75,58",
    "f": [
     0.42,
-    0.42
+    0.34
    ],
    "s": [],
    "live": [
@@ -707,16 +707,16 @@
      0.32
     ],
     [
-     0.74,
-     0.5
+     0.72,
+     0.36
     ],
     [
      0.42,
      0.32
     ],
     [
-     0.74,
-     0.5
+     0.72,
+     0.36
     ]
    ],
    "live": [
@@ -748,16 +748,16 @@
    ],
    "s": [
     [
-     0.6,
-     0.33
+     0.56,
+     0.25
     ],
     [
      0.45,
      0.21
     ],
     [
-     0.6,
-     0.33
+     0.56,
+     0.25
     ]
    ],
    "live": [
@@ -895,7 +895,7 @@
    "fx": "",
    "f": [
     0.52,
-    0.45
+    0.37
    ],
    "s": [],
    "live": [
@@ -918,7 +918,7 @@
    "h": 853,
    "uuid": "bd4d3b06-3afa-4005-8fa1-5294de0ad02a",
    "scene": "Medium shot at the foot of a dark wooden staircase at the back of the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, dusk. On the lowest step, huddled against the newel post, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots crouches with his knees drawn up, crying, one fist at his eyes. Beside him at centre-right, having just come down the stairs, a young housemaid in a dark dress with a white apron and her hair pinned up, an empty wicker firewood basket on her arm, bends toward him with a surprised, concerned face. Deep indigo darkness, a faint warm light from above the stairs.",
-   "check": "Matches 4.0: dark hallway (checkered tiles, dark panelling), the boy huddled on the lowest stair step crying with a fist at his eyes; Lina (dark dress, white apron, hair pinned up) has come down with an empty wicker firewood basket and bends to him. A lamp glows at the top of the stairs and a lantern beyond the glazed door (neutral light sources). Her apron has shoulder frills, unlike dm0204 (plain bib)."
+   "check": "Matches 4.0: dark hallway (checkered tiles, dark panelling), the boy huddled on the lowest stair step crying with a fist at his eyes; Lina (dark dress, white apron, hair pinned up) has come down with an empty wicker firewood basket and bends to him. A lamp glows at the top of the stairs and a lantern beyond the glazed door (neutral light sources). Her apron has shoulder frills, unlike dm0204 (plain bib). · 2026-12-04: 계단 기둥 옆 스위치처럼 보이는 벽 판을 지움"
   },
   {
    "id": "dm0401",
@@ -1014,7 +1014,7 @@
    "fx": "",
    "f": [
     0.47,
-    0.4
+    0.35
    ],
    "s": [],
    "live": [
@@ -1098,12 +1098,12 @@
    "fx": "",
    "f": [
     0.48,
-    0.66
+    0.52
    ],
    "s": [
     [
-     0.455,
-     0.62
+     0.49,
+     0.45
     ]
    ],
    "live": [
@@ -1182,7 +1182,7 @@
    "h": 853,
    "uuid": "cdec8b7b-6704-4ec6-83f0-6b7ccadba1b8",
    "scene": "Medium two-shot from a low angle in a deserted back lane of a small southern German town about 1900, beside an old stone garden wall, under a grey overcast sky. On the left, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, hands in his trouser pockets, leans down over the smaller boy with a lazy, sly grin, not angry at all, speaking in a low voice. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, backed against the wall, shakes his head, pale and frightened, his hands clenched at his sides. No one else in sight. Oppressive, chilly mood, slate-blue shadows.",
-   "check": "Checked vs 5.8: Kromer (flat cap, patched brown jacket, waistcoat, muddy trousers, heavy boots, grin, hands in pockets: 'not even angry') leans over Sinclair, who is backed against a wall, frightened; only the two of them; the sister is not shown. The place (back lane by a garden wall, overcast, puddles) is a neutral choice: the text names no place. Imperfection: Sinclair's hair reads lighter/ash blond and his jacket dark grey; the gap in Kromer's teeth is not clearly visible."
+   "check": "Checked vs 5.8: Kromer (flat cap, patched brown jacket, waistcoat, muddy trousers, heavy boots, grin, hands in pockets: 'not even angry') leans over Sinclair, who is backed against a wall, frightened; only the two of them; the sister is not shown. The place (back lane by a garden wall, overcast, puddles) is a neutral choice: the text names no place. Imperfection: Sinclair's hair reads lighter/ash blond and his jacket dark grey; the gap in Kromer's teeth is not clearly visible. · 2026-12-04: 오른쪽 아래 서명 같은 낙서를 지움"
   },
   {
    "id": "dm0509",
@@ -1280,7 +1280,8 @@
    "h": 853,
    "uuid": "a634acdd-bfcb-49c8-b6ea-fa44b89885fd",
    "scene": "Close-up from the side in the same narrow cobbled rope-makers' lane with coils of hemp rope hanging by a workshop door, plain daylight. A little right of centre, head and shoulders in three-quarter profile, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, gazes down the lane to the left, his eyes wide with astonishment and dawning, incredulous joy, lips parted. Far down the lane on the left, small and out of focus, the back view of a big boy in a patched brown jacket and a worn brown flat cap hurries away from him. Mood of amazed relief.",
-   "check": "Checked vs 6.1: Sinclair's astonished face in close-up, Kromer's back hurrying away down the same rope-makers' lane. NOT fully satisfied: the fleeing Kromer stands at x~0.15, outside the central 60% (may be cut on the desktop crop; Sinclair's face is at x~0.66), and Sinclair's head is turned toward the viewer rather than toward Kromer. A boat mast and water show in the far background at the left edge (small). Not regenerated: image credits ran out."
+   "check": "Checked vs 6.1: Sinclair's astonished face in close-up, Kromer's back hurrying away down the same rope-makers' lane. NOT fully satisfied: the fleeing Kromer stands at x~0.15, outside the central 60% (may be cut on the desktop crop; Sinclair's face is at x~0.66), and Sinclair's head is turned toward the viewer rather than toward Kromer. A boat mast and water show in the far background at the left edge (small). Not regenerated: image credits ran out.",
+   "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
   },
   {
    "id": "dm0602",
@@ -1292,7 +1293,7 @@
    "fx": "",
    "f": [
     0.47,
-    0.4
+    0.33
    ],
    "s": [],
    "live": [
@@ -1357,7 +1358,7 @@
    "ch": 8,
    "at": 1,
    "to": 1,
-   "alt": "술집에서 처음으로 술잔 앞에 목소리를 키우는 싱클레어와 웃는 무리",
+   "alt": "변두리 술집에서 포도주 잔을 앞에 두고 말이 많아진 싱클레어와 웃는 무리",
    "tr": "slide",
    "fx": "",
    "f": [
@@ -1539,7 +1540,7 @@
    "h": 853,
    "uuid": "7cf34ac1-2569-482e-b98a-298de5b6441d",
    "scene": "Night interior, medium-wide shot of a small plain boarding-house room with faded blue-grey striped wallpaper, a narrow iron bed, a plain wooden table and chair, a washstand and a brass oil lamp. In the left-centre foreground a lanky pale youth of seventeen with dark-blond hair parted at the side, in a white nightshirt under the blanket, lies in the narrow iron bed, propped on one elbow, gazing quietly across the room. On the opposite wall at centre-right, fastened to the wallpaper with a single pin, hangs a watercolour portrait painted on a sheet of paper about the size of a book page: the head and shoulders of an ageless face that is half a man's and half a woman's, dreamy yet full of will, with dark brown hair, a bright forehead, wide-open greenish eyes and a strong red mouth. The small brass oil lamp lights the picture warmly; deep indigo shadows fill the room.",
-   "check": "Night, his room, he lies in bed looking at the painted face pinned to the wallpaper of the opposite wall; androgynous face, dark brown hair, red mouth. NOT SATISFIED (criterion 5): the portrait sits at x 0.78-0.91 and the oil lamp at x 0.95, Sinclair's head at x 0.25-0.37, so a 62% wide crop cannot hold both comfortably; f=0.62 is a compromise. The sheet is poster-sized rather than book-page-sized and is pinned at its top corners. One regeneration (over-the-shoulder composition with the portrait in the centre) was attempted and refused: 'Insufficient Figma AI credits'; not retried."
+   "check": "Night, his room, he lies in bed looking at the painted face pinned to the wallpaper of the opposite wall; androgynous face, dark brown hair, red mouth. NOT SATISFIED (criterion 5): the portrait sits at x 0.78-0.91 and the oil lamp at x 0.95, Sinclair's head at x 0.25-0.37, so a 62% wide crop cannot hold both comfortably; f=0.62 is a compromise. The sheet is poster-sized rather than book-page-sized and is pinned at its top corners. One regeneration (over-the-shoulder composition with the portrait in the centre) was attempted and refused: 'Insufficient Figma AI credits'; not retried. · 2026-12-04: 문 옆 스위치처럼 보이는 벽 판을 지움"
   },
   {
    "id": "dm0806",
@@ -1559,7 +1560,8 @@
    "h": 853,
    "uuid": "b2752f66-78eb-4d99-8ce3-54e1d55978f7",
    "scene": "Extreme close-up in clear early morning light. Filling the centre of the frame, fastened with a single pin to faded blue-grey striped wallpaper, a watercolour portrait painted on a sheet of paper: the head and shoulders of an ageless face that is half a man's and half a woman's, dreamy yet full of will, with dark brown hair, a bright forehead, wide-open greenish eyes of which the right eye sits very slightly higher than the left, and a strong red mouth. At centre-left, very close to the sheet and seen in profile, the face of a lanky pale youth of seventeen with dark-blond hair parted at the side and grey eyes, wearing a white collar and dark grey student's jacket, staring into the painted eyes with a shock of sudden recognition, lips slightly parted. Cool morning light from the right, soft slate shadows.",
-   "check": "Morning, Sinclair's face very close to the pinned portrait; wide-open greenish eyes, red mouth, androgynous ageless face; his startled look of recognition. IMPERFECTIONS: the 'right eye slightly higher than the left' is only barely visible (the eye at the viewer's left, i.e. the face's own right eye, sits a few pixels higher); the painted hair is longer and curlier than in dm0805, so the two renderings of the same sheet differ somewhat; the twitch of the eye cannot be shown in a still. Sinclair's profile occupies x 0.0-0.37 (eye at 0.30), portrait x 0.42-0.90."
+   "check": "Morning, Sinclair's face very close to the pinned portrait; wide-open greenish eyes, red mouth, androgynous ageless face; his startled look of recognition. IMPERFECTIONS: the 'right eye slightly higher than the left' is only barely visible (the eye at the viewer's left, i.e. the face's own right eye, sits a few pixels higher); the painted hair is longer and curlier than in dm0805, so the two renderings of the same sheet differ somewhat; the twitch of the eye cannot be shown in a still. Sinclair's profile occupies x 0.0-0.37 (eye at 0.30), portrait x 0.42-0.90.",
+   "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
   },
   {
    "id": "dm0807",
@@ -1608,7 +1610,7 @@
    "ch": 9,
    "at": 0,
    "to": 0,
-   "alt": "꿈에 나타난 문장의 새를 그리는 장면: 금빛 노란 새매 머리의 맹금이 어두운 지구에서 알을 깨듯 몸을 밀어 올린다, 푸른 하늘을 배경으로",
+   "alt": "꿈에 나온 문장(紋章)의 새를 그리는 장면: 금빛 노란 새매 머리의 맹금이 어두운 지구에서 알을 깨듯 몸을 밀어 올린다, 푸른 하늘을 배경으로",
    "tr": "fade",
    "fx": "",
    "f": [
@@ -1734,7 +1736,8 @@
    "h": 853,
    "uuid": "693b8dca-4f93-449f-98a4-611651e49ae2",
    "scene": "Close-up at a dark wooden bench-desk in a classroom of a boys' grammar school about 1910, tall windows on the left. A lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar and dark tie, sits bent over a small unfolded slip of paper that he holds up in both hands, its blank back turned to the viewer so that no writing can be seen. His eyes are wide, his face has gone pale and rigid with shock, his shoulders drawn in as if struck by a great cold; he is reading. Closed schoolbooks lie on the desk before him. Blurred in the background, rows of bench-desks and the backs of other boys. Cool slate-blue shadow on his face, a thin edge of warm window light.",
-   "check": "Same classroom, close-up; he reads the unfolded note with a shocked, pale face; the writing is not visible (back of the paper). The content of the note (the bird, Abraxas) is deliberately not drawn. Covers 9.3 as the same moment seen closer (9.2 = finding it, 9.3 = what it was). A plaster bust and a teacher-like figure at the far right background are neutral classroom detail. Compared with dm0902 the blackboard is on the right wall instead of the front (small continuity difference)."
+   "check": "Same classroom, close-up; he reads the unfolded note with a shocked, pale face; the writing is not visible (back of the paper). The content of the note (the bird, Abraxas) is deliberately not drawn. Covers 9.3 as the same moment seen closer (9.2 = finding it, 9.3 = what it was). A plaster bust and a teacher-like figure at the far right background are neutral classroom detail. Compared with dm0902 the blackboard is on the right wall instead of the front (small continuity difference).",
+   "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
   },
   {
    "id": "dm0904",
@@ -1774,7 +1777,7 @@
    "fx": "",
    "f": [
     0.5,
-    0.4
+    0.33
    ],
    "s": [],
    "live": [
@@ -1818,7 +1821,7 @@
    "ch": 9,
    "at": 6,
    "to": 6,
-   "alt": "열 살의 나를 갈라놓았던 두 세계: 밝은 아버지의 집 거실과 부엌 뒤의 어둠 사이에 선 아이",
+   "alt": "밝은 아버지의 집 거실과 부엌 뒤의 어둠 사이에 선 아이: 떼어 낸 절반의 세계와 나머지 절반",
    "tr": "fade",
    "fx": "dust:warm",
    "f": [
@@ -1942,7 +1945,7 @@
    "fx": "dust:warm",
    "f": [
     0.5,
-    0.55
+    0.36
    ],
    "s": [],
    "live": [
@@ -2007,7 +2010,7 @@
    "ch": 10,
    "at": 4,
    "to": 5,
-   "alt": "불 앞에 마주 앉아 겁에 질려 반박하는 싱클레어와 차분히 답하는 피스토리우스",
+   "alt": "불 앞에 마주 앉아 놀라서 반박하는 싱클레어와 차분히 답하는 피스토리우스",
    "tr": "dark",
    "fx": "embers:47,38",
    "f": [
@@ -2016,8 +2019,8 @@
    ],
    "s": [
     [
-     0.7,
-     0.3
+     0.68,
+     0.21
     ]
    ],
    "live": [
@@ -2075,7 +2078,8 @@
    "h": 853,
    "uuid": "03d57184-a24d-4143-a351-4fc219f56189",
    "scene": "Close-up portrait, night, firelight: the head and shoulders of a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie, in the centre of the frame. One side of his face is lit warm gold by an unseen wood fire, the other side lies in deep indigo shadow. He has fallen silent: lips closed, eyes wide and lowered, the look of someone struck in his most secret place and unable to answer. Behind him, out of focus, tall shelves of old leather-bound books in darkness. No other person in the picture. Still, shaken, inward mood.",
-   "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible."
+   "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible.",
+   "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
   },
   {
    "id": "dm1007",
@@ -2200,7 +2204,8 @@
    "h": 853,
    "uuid": "4fb6a1ad-2981-42ac-b866-e7c2be21d75a",
    "scene": "Close over-the-shoulder shot, the same narrow cobbled lane at dusk under the same gas street lamp, a cold winter evening about 1911. In the left foreground, seen from behind and out of focus, the shoulder and the back of the head of a lanky youth with dark-blond hair in a dark overcoat. In the centre, facing us, the face and shoulders of a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat: he has just been refused help; his face is bitterly disappointed, his mouth pressed tight, and his eyes glint with sudden hatred as he stares up at the taller youth. Warm gaslight from above on his thin reddish-blond hair, the dark house wall and door behind him. Only these two people.",
-   "check": "OK. Over Sinclair's shoulder (back of head, dark overcoat, left half of frame) onto Knauer's face: disappointed, hostile glare, mouth pressed. Same lane, same lamp and door. Knauer's hair is fuller and more golden-red than 'thin reddish-blond'. Knauer's face sits at x~0.62."
+   "check": "OK. Over Sinclair's shoulder (back of head, dark overcoat, left half of frame) onto Knauer's face: disappointed, hostile glare, mouth pressed. Same lane, same lamp and door. Knauer's hair is fuller and more golden-red than 'thin reddish-blond'. Knauer's face sits at x~0.62.",
+   "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
   },
   {
    "id": "dm1103",
@@ -2289,7 +2294,7 @@
    "fx": "",
    "f": [
     0.47,
-    0.45
+    0.37
    ],
    "s": [],
    "live": [],
@@ -2521,7 +2526,8 @@
    "h": 853,
    "uuid": "9fc8c707-744e-4b35-82ae-080ac5cd14e1",
    "scene": "Close-up portrait from the visitor's point of view, at the same open front door of the small villa on the same rainy autumn afternoon. Head and shoulders of a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, fill the centre of the frame; she smiles like a mother, lips slightly parted as she speaks gently, her eyes looking straight at the viewer with warmth and calm certainty. Behind her the warm golden light of the wood-panelled hall; at the left and right edges the wet dark doorframe, fine lines of soft falling rain, a few yellow leaves. She is alone in the picture.",
-   "check": "12.4: close-up of Frau Eva alone in the same doorway: dark hair pinned up, dark eyes, plain dark high-collared dress, motherly smile with lips parted as she speaks; warm hall with staircase, candles and a framed picture behind (neutral); wet doorframe with raindrops and yellow leaves at the edges (falling rain itself is hardly visible, so no rain fx). Imperfections: the face is rendered more realistically than the other pictures and shows fine lines of a woman of about forty-five rather than a fully 'ageless' face; the hall looks grander than in dm1203."
+   "check": "12.4: close-up of Frau Eva alone in the same doorway: dark hair pinned up, dark eyes, plain dark high-collared dress, motherly smile with lips parted as she speaks; warm hall with staircase, candles and a framed picture behind (neutral); wet doorframe with raindrops and yellow leaves at the edges (falling rain itself is hardly visible, so no rain fx). Imperfections: the face is rendered more realistically than the other pictures and shows fine lines of a woman of about forty-five rather than a fully 'ageless' face; the hall looks grander than in dm1203.",
+   "off": "얼굴 근접 샷(얼굴이 화면을 채움): 붓질 후처리로는 뭉개져 보여 뺌. 허리 위 구도로 다시 그릴 때까지 앞 그림이 이어진다(2026-12-04 검수)"
   },
   {
    "id": "dm1205",
