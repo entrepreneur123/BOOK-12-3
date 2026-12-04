@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""사이트 배포: app/을 https://oraedoen-munjang.pages.dev 에 올린다(Cloudflare 계정 'book').
+
+  python3 scripts/deploy_site.py            # 바뀐 파일만 올리고 새 서버(_worker.js)를 배포
+  python3 scripts/deploy_site.py --dry      # 무엇을 올릴지만 보기
+  python3 scripts/deploy_site.py --qa       # 점검용 미리보기 주소에만 배포(운영 주소는 그대로)
+  python3 scripts/deploy_site.py --prune    # 배포 뒤, 지금 쓰지 않는 옛 파일 조각을 D1에서 지움
+
+왜 이렇게 하나: 이 작업 환경의 프록시가 api.cloudflare.com으로 가는 Authorization 머리를 계정 토큰으로 바꿔 끼워,
+Pages 정적 파일 올리기(업로드용 JWT)가 막힌다(오류 8000013). 그래서
+- app/의 파일은 내용 해시(sha256 앞 32자)를 열쇠로 D1에 base64 조각(원본 1,000,000바이트씩)으로 담고
+  (FILES = oraedoen-munjang-files: 화면·책·그림·글꼴, MUSIC = oraedoen-munjang-music: 음악),
+- site/server.js + site/api.js + 파일 목록을 이어 붙인 _worker.js 하나만 Pages에 올린다(이건 계정 토큰으로 된다).
+같은 내용의 파일은 다시 올리지 않으므로 여러 세션이 차례로 돌려도 된다. 푸시 전 점검(SESSIONS.md 3절)을 먼저 통과시킨다.
+"""
+import base64, hashlib, json, os, re, secrets, ssl, subprocess, sys, time, urllib.error, urllib.request
+
+ACC = 'd31556842f78f0422063faba9d97d3cd'  # 'book' 계정
+API = f'https://api.cloudflare.com/client/v4/accounts/{ACC}'
+PROJECT = 'oraedoen-munjang'
+REVIEWS_DB = 'a0c47e31-2fb6-4eb7-9b24-e1caf7afebd9'  # oraedoen-munjang-db(후기, schema.sql)
+DBS = {'FILES': 'oraedoen-munjang-files', 'MUSIC': 'oraedoen-munjang-music'}
+CHUNK = 1_000_000
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+A = f'{R}/app'
+SKIP = {'_headers', '_routes.json', '_redirects'}  # 옛 Pages 정적 배포용 설정(이제 server.js가 맡음)
+DRY = '--dry' in sys.argv
+BRANCH = 'qa' if '--qa' in sys.argv else 'main'  # --qa: 미리보기 배포(점검용, 운영 주소는 그대로)
+
+ctx = ssl.create_default_context(cafile=next((p for p in [os.environ.get('SSL_CERT_FILE'), os.environ.get('REQUESTS_CA_BUNDLE'), '/root/.ccr/ca-bundle.crt'] if p and os.path.exists(p)), None))
+
+
+def call(method, path, body=None, ctype='application/json', tries=8):
+    data = json.dumps(body).encode() if ctype == 'application/json' and body is not None else body
+    for t in range(tries):
+        req = urllib.request.Request(API + path, data=data, method=method, headers={'Content-Type': ctype, 'Authorization': 'Bearer proxy-injected'})
+        try:
+            with urllib.request.urlopen(req, context=ctx, timeout=120) as r:
+                d = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            try:
+                d = json.loads(e.read())
+            except Exception:
+                d = {'success': False, 'errors': [{'code': e.code, 'message': str(e)}]}
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            d = {'success': False, 'errors': [{'code': 0, 'message': str(e)}]}
+        if d.get('success'):
+            return d.get('result')
+        codes = {x.get('code') for x in d.get('errors') or []}
+        if codes & {971, 429, 0, 7500, 500, 502, 503} and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
+            time.sleep(min(60, 5 * 2 ** t))
+            continue
+        raise SystemExit(f'Cloudflare API 오류 {method} {path}: {d.get("errors")}')
+
+
+def guard():
+    req = urllib.request.Request('https://api.cloudflare.com/client/v4/accounts', headers={'Authorization': 'Bearer proxy-injected'})
+    with urllib.request.urlopen(req, context=ctx, timeout=60) as r:
+        names = [(a['name'], a['id']) for a in json.loads(r.read()).get('result') or []]
+    if names != [('book', ACC)]:
+        raise SystemExit(f'계정이 book 하나가 아닙니다: {names} → 멈춤(CLAUDE.md 4절)')
+
+
+def database(name):
+    for d in call('GET', '/d1/database?per_page=100') or []:
+        if d['name'] == name:
+            return d['uuid']
+    if DRY:
+        return None
+    uid = call('POST', '/d1/database', {'name': name})['uuid']
+    q(uid, 'CREATE TABLE IF NOT EXISTS f(k TEXT NOT NULL, i INTEGER NOT NULL, d TEXT NOT NULL, PRIMARY KEY(k, i)) WITHOUT ROWID')
+    return uid
+
+
+def q(uid, sql, params=None):
+    return call('POST', f'/d1/database/{uid}/query', {'sql': sql, 'params': params or []})
+
+
+def in_sync():
+    # 운영 배포는 '푸시한 그대로'만: 남의 세션이 먼저 올린 것을 덮어 되돌리지 않게
+    br = 'claude/intelligent-curie-pu0twe'
+    run = lambda *a: subprocess.run(['git', '-C', R, *a], capture_output=True, text=True)
+    run('fetch', '-q', 'origin', br)
+    head, remote = run('rev-parse', 'HEAD').stdout.strip(), run('rev-parse', 'FETCH_HEAD').stdout.strip()
+    dirty = run('status', '--porcelain', 'app', 'site').stdout.strip()
+    if head != remote or dirty:
+        raise SystemExit('운영 배포는 커밋·푸시를 끝낸 뒤에만: '
+                         + ('app/·site/에 커밋하지 않은 변경이 있음. ' if dirty else '')
+                         + ('' if head == remote else f'HEAD {head[:7]} ≠ origin {remote[:7]} → git fetch origin {br} && git merge --no-edit FETCH_HEAD 후 푸시하고 다시. ')
+                         + '(점검만 하려면 --qa)')
+
+
+def main():
+    guard()
+    if BRANCH == 'main' and not DRY:
+        in_sync()
+    files = {}
+    for d, _, fs in os.walk(A):
+        for f in fs:
+            p = os.path.relpath(os.path.join(d, f), A).replace(os.sep, '/')
+            if p in SKIP or f.startswith('.'):
+                continue
+            b = open(os.path.join(d, f), 'rb').read()
+            files[p] = (hashlib.sha256(b).hexdigest()[:32], len(b), max(1, -(-len(b) // CHUNK)))
+    uids = {k: database(v) for k, v in DBS.items()}
+    which = lambda p: 'MUSIC' if p.startswith('music/') else 'FILES'
+    todo = {}
+    for k, uid in uids.items():
+        have = set()
+        if uid:
+            for row in q(uid, 'SELECT k, COUNT(*) n FROM f GROUP BY k')[0]['results']:
+                have.add((row['k'], row['n']))
+        for p, (h, size, n) in files.items():
+            if which(p) == k and (h, n) not in have:
+                todo.setdefault(k, {})[h] = p
+    total = sum(files[p][1] for k in todo for p in todo[k].values())
+    print(f'파일 {len(files)}개 · 새로 올릴 것 {sum(map(len, todo.values()))}개({total / 1e6:.1f}MB)')
+    if DRY:
+        for k in todo:
+            print(k, sorted(todo[k].values())[:20])
+        return
+    for k, hs in todo.items():
+        uid, rows, size = uids[k], [], 0
+        def flush():
+            nonlocal rows, size
+            if rows:
+                q(uid, 'INSERT OR REPLACE INTO f(k,i,d) VALUES ' + ','.join(['(?,?,?)'] * len(rows)), [x for r in rows for x in r])
+            rows, size = [], 0
+        for n_done, (h, p) in enumerate(sorted(hs.items(), key=lambda x: x[1])):
+            b = open(f'{A}/{p}', 'rb').read()
+            for i in range(0, max(1, len(b)), CHUNK):
+                s = base64.b64encode(b[i:i + CHUNK]).decode()
+                if size + len(s) > 1_400_000 or len(rows) >= 33:
+                    flush()
+                rows.append((h, i // CHUNK, s))
+                size += len(s)
+            if (n_done + 1) % 25 == 0:
+                print(f'  {k}: {n_done + 1}/{len(hs)}')
+        flush()
+    # 서버 한 파일로 묶기
+    manifest = {'chunk': CHUNK, 'files': {p: list(v) for p, v in sorted(files.items())}}
+    worker = (open(f'{R}/site/server.js', encoding='utf-8').read() + '\n' + open(f'{R}/site/api.js', encoding='utf-8').read()
+              + f'\nconst MANIFEST = {json.dumps(manifest, separators=(",", ":"))};\n')
+    # 프로젝트 설정: D1 묶기, nodejs_compat(Buffer), 소금(SALT)은 처음 한 번만 만든다(바꾸면 '내 글' 표시가 끊김)
+    proj = call('GET', f'/pages/projects/{PROJECT}')
+    cfg = {}
+    for env in ('production', 'preview'):
+        cur = (proj.get('deployment_configs') or {}).get(env) or {}
+        ev = {} if (cur.get('env_vars') or {}).get('SALT') else {'SALT': {'type': 'secret_text', 'value': secrets.token_hex(24)}}
+        cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
+                    'd1_databases': {'DB': {'id': REVIEWS_DB}, 'FILES': {'id': uids['FILES']}, 'MUSIC': {'id': uids['MUSIC']}}}
+        if ev:
+            cfg[env]['env_vars'] = ev
+    call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
+    commit = subprocess.run(['git', '-C', R, 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+    dirty = subprocess.run(['git', '-C', R, 'status', '--porcelain', 'app', 'site'], capture_output=True, text=True).stdout.strip()
+    bnd = 'b' + secrets.token_hex(12)
+    parts = [('manifest', None, b'{}'), ('branch', None, BRANCH.encode()), ('commit_hash', None, commit.encode()),
+             ('commit_message', None, ('수정 중인 파일 포함' if dirty else '푸시한 그대로').encode()), ('commit_dirty', None, b'true' if dirty else b'false'),
+             ('_worker.js', '_worker.js', worker.encode())]
+    body = b''
+    for name, fn, val in parts:
+        body += f'--{bnd}\r\nContent-Disposition: form-data; name="{name}"'.encode()
+        body += (f'; filename="{fn}"\r\nContent-Type: application/javascript+module\r\n\r\n' if fn else '\r\n\r\n').encode() + val + b'\r\n'
+    body += f'--{bnd}--\r\n'.encode()
+    dep = call('POST', f'/pages/projects/{PROJECT}/deployments', body, f'multipart/form-data; boundary={bnd}')
+    for _ in range(60):
+        st = call('GET', f'/pages/projects/{PROJECT}/deployments/{dep["id"]}')['latest_stage']
+        if st['name'] == 'deploy' and st['status'] == 'success':
+            break
+        if st['status'] == 'failure':
+            raise SystemExit(f'배포 실패: {st}')
+        time.sleep(4)
+    print(f'배포 완료: {"점검용 미리보기만" if BRANCH != "main" else f"https://{PROJECT}.pages.dev"} (이번 배포 {dep["url"]}, 커밋 {commit[:7]}{" + 수정 중" if dirty else ""})')
+    if '--prune' in sys.argv:
+        for k, uid in uids.items():
+            keep = {files[p][0] for p in files if which(p) == k}
+            old = [r['k'] for r in q(uid, 'SELECT DISTINCT k FROM f')[0]['results'] if r['k'] not in keep]
+            for i in range(0, len(old), 90):
+                q(uid, f'DELETE FROM f WHERE k IN ({",".join("?" * len(old[i:i + 90]))})', old[i:i + 90])
+            print(f'{k}: 옛 파일 {len(old)}개 지움')
+
+
+if __name__ == '__main__':
+    main()

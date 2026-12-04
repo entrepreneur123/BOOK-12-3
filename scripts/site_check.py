@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""사이트 배포 전 점검(이 가지에 푸시하면 Cloudflare Pages가 app/을 그대로 배포한다).
+"""사이트 배포 전 점검(배포는 푸시한 뒤 scripts/deploy_site.py).
 
   python3 scripts/site_check.py [--prune]
 
 - 화면·책 데이터가 쓰는 그림(img/)·흐린 사본(img/b/)·초상(img/cast/)·음악(music/)이 app/에 모두 있는지
-- 파일 하나가 25MiB(Pages 한도)를 넘지 않는지
-- app/_routes.json을 지금의 책 목록으로 다시 쓴다(나라 제한 미들웨어가 화면·책 데이터·/api에서만 돌게)
+- 파일 하나가 25MiB를 넘지 않는지
 - --prune: 아무 데서도 쓰지 않는 그림·음악을 지운다(저장소를 가볍게)
 """
 import json, os, re, sys
@@ -20,8 +19,6 @@ have = {os.path.relpath(os.path.join(d, f), A) for d, _, fs in os.walk(A) for f 
 missing = sorted(p for p in refs if p not in have)
 unused = sorted(p for p in have if re.match(r'(img|music)/', p) and p not in refs)
 big = sorted(p for p in have if os.path.getsize(f'{A}/{p}') > 25 * 1024 * 1024)
-json.dump({'version': 1, 'include': ['/', '/index.html', '/index', '/api/*', *[f'/{b}' for b in books]], 'exclude': []},
-          open(f'{A}/_routes.json', 'w'))
 if '--prune' in sys.argv:
     for p in unused:
         os.remove(f'{A}/{p}')
