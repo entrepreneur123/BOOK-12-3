@@ -46,7 +46,7 @@
 ## 4. 그림 생성(Figma)
 
 - 사용자가 Figma를 결제했다(12-04). 그래도 네 세션이 같은 계정의 한도를 나눠 쓴다: 한도·속도 오류가 나면 반복 재시도하지 말고 몇 분 쉬었다가 이어 간다. 하루 한도가 다 차면 그날 것을 배포하고, 다음 날(00:00 UTC 재설정 뒤) 이어 간다(`send_later`로 자기 세션에 알림).
-- 생성: `python3 sources/ill/tools/make_prompts.py <id>`가 완성 프롬프트 → `mcp__Figma__generate_image`(파일 `ZoajsXagGZSWyjl1vJJJrj`, 모델 `gpt-image-2.5-sunburst`, 1536x1024. Figma 도구를 처음 쓸 때 `create_session`부터) → 1280 너비 webp → `python3 scripts/oil_paint.py <in> <out>` → `python3 scripts/face_planes.py <yunet.onnx> <원본> <유화> <out>`. 화풍·생성기 실험 금지(확정 견본은 처리한 dm0601).
+- 생성: `python3 sources/ill/tools/make_prompts.py <id>`가 완성 프롬프트 → `mcp__Figma__generate_image`(파일 `ZoajsXagGZSWyjl1vJJJrj`, 모델 `gpt-image-2.5-sunburst`, 1536x1024. Figma 도구를 처음 쓸 때 `create_session`부터) → 1280 너비 webp → `python3 scripts/oil_paint.py <in> <out>` → `python3 scripts/face_planes.py <yunet.onnx> <원본> <유화> <out>`. **화풍은 책마다 다르다(12-04 밤 바뀜, `CLAUDE.md` 5절 책별 컨셉)**: 책마다 견본 한 번 → 사용자 선택 → 고정. 그 뒤 실험 금지.
 - 얼굴 모델: yunet `https://huggingface.co/opencv/face_detection_yunet/resolve/main/face_detection_yunet_2023mar.onnx`, 사람 자세 `https://huggingface.co/Xenova/yolov8s-pose/resolve/main/onnx/model.onnx`(스크래치패드에 받는다).
 - 문단마다 그 문단에 있는 것만 그린다(없는 인물·사물·사건 금지). 그린 뒤 문단과 대조해 검수, 어긋나면 다시 그리거나 쓰지 않는다. 인물 고정 묘사는 글자 그대로 되풀이한다.
 - 자살·약물 장면(인간 실격, 싯다르타 8장)은 방법이 보이지 않게 간접 장면으로.
