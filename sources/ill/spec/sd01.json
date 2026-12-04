@@ -1,0 +1,114 @@
+[
+ {
+  "id": "sd0100",
+  "at": 0,
+  "to": 0,
+  "alt": "강가 나룻배 곁 무화과나무 그늘에 나란히 앉은 젊은 싯다르타와 고빈다, 뒤로 살나무 숲",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Wide view of a sunny river bank beside a few moored wooden boats at the edge of a small town of mud-brick houses; behind, a grove of tall sal trees. In the deep shade of a large fig tree on the bank sit two young men side by side: a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, sitting upright with eyes closed and lips still, in silent meditation, and beside him, turned towards him admiringly, a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest. Bright warm morning light on the water, calm mood.",
+  "check": ""
+ },
+ {
+  "id": "sd0101",
+  "at": 1,
+  "to": 1,
+  "alt": "집 안뜰에서 아버지의 가르침을 듣는 싯다르타, 그 뒤에 그림자처럼 앉은 고빈다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Medium-wide view of the shaded inner courtyard of a plain Brahmin house with whitewashed walls and a wooden veranda. an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest sits on a mat teaching, a bundle of palm-leaf manuscripts before him. Facing him sits a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, attentive but with a distant, unsatisfied gaze. Just behind Siddhartha, like his shadow, sits a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, looking at Siddhartha with love. Dappled light, quiet mood.",
+  "check": ""
+ },
+ {
+  "id": "sd0102",
+  "at": 2,
+  "to": 2,
+  "alt": "새벽 강물에 허리까지 들어가 두 손으로 물을 끼얹으며 목욕재계하는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Wide view of the river at dawn, mist on the far bank. Alone, standing waist-deep in the water, a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest performs the morning ablution, pouring water from his cupped hands over his head, his face thoughtful and troubled. Seen from the side, small in the wide frame. Pale gold light, ripples around him.",
+  "check": ""
+ },
+ {
+  "id": "sd0103",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 반얀나무 아래 명상을 마치고 고빈다에게 결심을 말하는 싯다르타, 먼 길 위에 세 사마나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening under a huge banyan tree with hanging aerial roots at the edge of town. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest sits cross-legged, having just finished meditating, and speaks with a calm, immovable face to a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, who sits facing him and has gone pale with alarm. Far away on a dusty road in the background, small, three gaunt wandering ascetics, thin as sticks, with long matted hair and dry scraggly beards, wearing only loincloths walk away from the town. Low golden evening light.",
+  "check": ""
+ },
+ {
+  "id": "sd0104",
+  "at": 4,
+  "to": 4,
+  "alt": "밤, 별이 걸린 작은 창 너머로 아버지가 들여다보는 방에 팔짱을 끼고 서 있는 싯다르타",
+  "tr": "dark",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night inside a plain room of a Brahmin house; a small window in the back wall shows the starry sky. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest stands motionless in the middle of the room with his arms folded, moonlight shining on his bare shins. From outside, through that small window, the face of an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest looks in silently, worried and hurt. Dark blue moonlit night.",
+  "check": ""
+ },
+ {
+  "id": "sd0105",
+  "at": 5,
+  "to": 5,
+  "alt": "새벽 첫 햇살이 드는 방, 마주 선 아버지와 꼼짝 않고 서 있는 아들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same plain room at the first light of dawn; a ray of early sunlight falls through the small window onto the floor. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest still stands with his arms folded, tired, his knees slightly trembling, his face calm and resolved. Facing him a few steps away stands an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest, seen in three-quarter view from behind, realising his son has already left him. Cool grey-blue room, warm first ray.",
+  "check": ""
+ },
+ {
+  "id": "sd0106",
+  "at": 6,
+  "to": 6,
+  "alt": "첫 햇살 속 고요한 마을을 떠나는 싯다르타와 마지막 오두막 곁에서 일어나 따라나서는 고빈다",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Early sunrise at the edge of a still, quiet small town of mud-brick houses and thatched huts; a dusty road leads out towards a distant forest. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest walks slowly away along the road, seen from behind, stiff-legged. Beside the last thatched hut, a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest rises from where he was crouching and starts to follow him. Long shadows, pale gold sky.",
+  "check": ""
+ }
+]
