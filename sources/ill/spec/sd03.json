@@ -7,13 +7,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.395,
+   0.261
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a street on the edge of the city of Savatthi, near the entrance of a shady grove (the Jetavana). Walking slowly and humbly along the street, lost in thought, comes a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile, his free hand hanging still. At the side of the street, watching him in reverence, stand a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak. Soft morning light, peaceful mood.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "7ca2e98b-1679-4aee-813b-3697c08eabe7"
  },
  {
   "id": "sd0301",
@@ -23,13 +25,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.513,
+   0.462
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in the Jetavana grove under great trees. In the background, small, a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, his face calm with a faint inward smile, sits teaching before a crowd of monks with shaven heads in simple saffron-yellow robes and listeners. In the foreground, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak rests his hand on the shoulder of a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, who has just given himself to the teaching and has begun to weep. Warm dusk light through leaves.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "bc04d675-f0a6-407c-8391-8c33e010b782"
  },
  {
   "id": "sd0302",
@@ -39,13 +43,27 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.461,
+   0.323
   ],
-  "s": [],
+  "s": [
+   [
+    0.3,
+    0.32
+   ]
+  ],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on a path in the Jetavana grove under mango trees. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands with his palms joined respectfully, speaking. Facing him, listening calmly, stands a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile. Nobody else near. Green shade with shafts of sunlight.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "3": [
+    0.109,
+    0.125,
+    0.529,
+    0.525
+   ]
+  },
+  "uuid": "61546cae-9436-4850-b460-29978e5138e1"
  },
  {
   "id": "sd0304",
@@ -55,13 +73,15 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.466,
+   0.25
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same grove path under mango trees. a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile, half-smiling, looks back over his shoulder into the eyes of a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak for a last moment while already walking away down the path between the trees. The young ascetic stands still, watching him go. Soft green light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "3bd975cf-04cc-4c1b-9c86-d9554a4ea631"
  },
  {
   "id": "sd0305",
@@ -71,12 +91,14 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.245,
+   0.25
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The edge of the Jetavana grove. In the foreground, seen from behind, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands alone, looking back into the grove. Far inside the grove, small among a group of monks with shaven heads in simple saffron-yellow robes, stands a young monk with a shaven head and no beard in a simple saffron-yellow robe, his back turned. Late morning light, a feeling of farewell.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "bf941941-03f0-4636-b876-26e94c7cd0ca"
  }
 ]

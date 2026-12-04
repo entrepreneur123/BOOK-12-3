@@ -7,13 +7,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.311,
+   0.352
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Close to the edge of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border kneels on the bank looking down lovingly into the clear, transparent green water, where the river bed and pebbles shine through. Gentle light on the ripples.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Close to the edge of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a man in his forties with a man's broad build, clean-shaven, his black hair half turned grey and tied up under a small rich man's turban, wearing a rich man's robe of dark red silk with a gold-embroidered border kneels on the bank looking down lovingly into the clear, transparent green water, where the river bed and pebbles shine through. Gentle light on the ripples.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "7e003cc3-8824-4e31-a067-344fdd38271c"
  },
  {
   "id": "sd0901",
@@ -28,8 +30,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The ferry landing: a small straw-thatched ferryman's hut beside a plain wooden landing with a small wooden rowing boat and a bamboo raft on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands in the wooden boat at the landing. On the landing stands a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border, holding out his folded rich robe to the ferryman as payment. Late morning light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The ferry landing: a small straw-thatched ferryman's hut beside a plain wooden landing with a small wooden rowing boat and a bamboo raft on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands in the wooden boat at the landing. On the landing stands a man in his forties with a man's broad build, clean-shaven, his black hair half turned grey and tied up under a small rich man's turban, wearing a rich man's robe of dark red silk with a gold-embroidered border, holding out his folded rich robe to the ferryman as payment. Late morning light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "8593bbec-8698-404f-bcff-675676dfdc9c"
  },
  {
   "id": "sd0902",
@@ -39,13 +43,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.373,
+   0.52
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Sunset on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, near the ferryman's straw-thatched hut. On a fallen tree trunk by the water sit a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, telling his story with his hands open, and a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder, listening with deep stillness, eyes half closed. The river glows orange and violet.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "1db5b033-787f-42df-b600-2b09e6420a3e"
  },
  {
   "id": "sd0903",
@@ -55,13 +61,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.297,
+   0.567
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. In front of the ferryman's straw-thatched hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms; a small rice field and banana plants beside it. a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits carving a wooden oar with a knife. Next to him a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder weaves a basket, smiling. Calm afternoon light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "ef93b6e7-9a40-489f-bd11-8cd314eecb80"
  },
  {
   "id": "sd0904",
@@ -71,13 +79,16 @@
   "tr": "dark",
   "fx": "rain",
   "f": [
-   0.5,
-   0.5
+   0.335,
+   0.387
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The rainy season: a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms is swollen, brown-green and roaring under grey skies, rain falling. Under the eaves of the straw-thatched hut, a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder leans towards a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder and whispers into his ear. Grey, misty, loud water.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "amb": "rain",
+  "uuid": "6f696d72-8dfd-40c9-a5da-b1b59e8d8e21"
  },
  {
   "id": "sd0905",
@@ -87,13 +98,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.549,
+   0.338
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Late afternoon at the ferry landing by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder carries in his arms a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress, who has fainted, towards the straw-thatched hut. Beside him runs a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child, crying. No snake visible. Urgent, sorrowful mood.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "344a0a4b-9271-4a54-813d-4d395355bcb5"
  },
  {
   "id": "sd0906",
@@ -103,13 +116,31 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.495,
+   0.374
   ],
   "s": [],
-  "live": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.32,
+    "y": 0.476,
+    "rx": 0.022,
+    "ry": 0.035
+   },
+   {
+    "k": "light",
+    "x": 0.32,
+    "y": 0.5,
+    "rx": 0.12,
+    "ry": 0.14
+   }
+  ],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside the ferryman's hut at evening, lit by a small fire on the hearth. a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress lies on a simple bed of mats, eyes closed. Beside her sits a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, holding a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child on his lap; the boy has cried himself to sleep. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands in the doorway. Warm, dim, quiet light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "amb": "fire",
+  "uuid": "77c0d93d-2ed0-4107-a7f7-8ca8548745eb"
  },
  {
   "id": "sd0907",
@@ -119,13 +150,30 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.485,
+   0.401
   ],
   "s": [],
-  "live": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.12,
+    "y": 0.72,
+    "rx": 0.008,
+    "ry": 0.02
+   },
+   {
+    "k": "light",
+    "x": 0.12,
+    "y": 0.72,
+    "rx": 0.08,
+    "ry": 0.1
+   }
+  ],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside the hut by the light of a small oil lamp. a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress lies on the mat bed, looking up at a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who sits beside her, smiling gently, his hand laid on hers. Intimate, peaceful, solemn.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "0ec08d48-eac9-428a-9ac9-e0a0dd44dd19"
  },
  {
   "id": "sd0908",
@@ -135,12 +183,14 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.258,
+   0.406
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Early morning on a small hill above a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, mist on the water. a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder and a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stack firewood for a funeral pyre. Grey-pink dawn, solemn quiet.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "5bcb3a30-1886-46b3-b5ab-b8fe205dd82d"
  }
 ]
