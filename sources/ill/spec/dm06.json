@@ -50,6 +50,20 @@
     "y": 0.47,
     "rx": 0.05,
     "ry": 0.3
+   },
+   {
+    "k": "sway",
+    "x": 0.93,
+    "y": 0.2,
+    "rx": 0.06,
+    "ry": 0.2
+   },
+   {
+    "k": "ripple",
+    "x": 0.12,
+    "y": 0.25,
+    "rx": 0.08,
+    "ry": 0.04
    }
   ],
   "scene": "Close-up from the side in the same narrow cobbled rope-makers' lane with coils of hemp rope hanging by a workshop door, plain daylight. A little right of centre, head and shoulders in three-quarter profile, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, gazes down the lane to the left, his eyes wide with astonishment and dawning, incredulous joy, lips parted. Far down the lane on the left, small and out of focus, the back view of a big boy in a patched brown jacket and a worn brown flat cap hurries away from him. Mood of amazed relief.",
@@ -80,5 +94,59 @@
   "scene": "Medium two-shot at the foot of the stone steps in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, daylight. On the left, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, leans relaxed against the stone balustrade of the steps where he has been waiting, laughing kindly and a little amused. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, stands close in front of him, looking up urgently and pressing him with questions, one hand raised in a questioning gesture. Other pupils only as tiny distant figures in the background. Warm, relieved mood.",
   "uuid": "10f5d996-26f6-4c6c-9d5a-979e1526b5a0",
   "check": "Checked vs 6.2: in front of the Latin school (same portal, steps, lantern, autumn chestnut as dm0500/dm0108); Demian leans on the balustrade, smiling; Sinclair with satchel questions him urgently, hand raised; other pupils only small in the far background. Imperfection: the mourning band is on Demian's RIGHT sleeve (as in dm0509; left in dm0500/dm0502) (The text only says 'a black mourning band on the sleeve'; which arm is not stated.) Sinclair wears a small dark tie."
+ },
+ {
+  "id": "dm0603",
+  "at": 3,
+  "to": 6,
+  "alt": "어스름 저녁, 불 켜진 현관으로 달려오는 소년을 두 팔로 맞는 어머니, 울타리 너머로 등을 돌린 모자 쓴 그림자",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.72,
+   0.6
+  ],
+  "s": [
+   [
+    0.78,
+    0.5
+   ],
+   [
+    0.26,
+    0.62
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.84,
+    "y": 0.3,
+    "rx": 0.08,
+    "ry": 0.2
+   },
+   {
+    "k": "sway",
+    "x": 0.3,
+    "y": 0.2,
+    "rx": 0.28,
+    "ry": 0.2
+   },
+   {
+    "k": "sway",
+    "x": 0.58,
+    "y": 0.62,
+    "rx": 0.08,
+    "ry": 0.15,
+    "g": 0.8
+   }
+  ],
+  "w": 1280,
+  "h": 960,
+  "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c6)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
+  "check": "6.3 ‘다음 날 나는 어머니에게 갔다’ · 6.4 탕자의 귀향: 불 켜진 문 앞에서 소년을 안아 맞는 어머니. 6.4의 아버지는 그리지 않았다. 울타리 밖의 모자 쓴 그림자는 쫓겨난 크로머(6.0~6.2)로, 6.5 ‘두 번째 세계’ 대목에서 그쪽을 본다 → 새 그림(dm0603~dm0605)을 그리면 바꾼다."
  }
 ]

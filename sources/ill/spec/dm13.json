@@ -83,5 +83,134 @@
   "scene": "Medium two-shot on a hot, still summer day in an empty suburban street lined with garden fences and old trees, 1914. Left of centre, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a brown suit with a white collar, pale and grave, holds his friend by the arm as they walk slowly towards the viewer and speaks to him in a low voice. Right of centre, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, listens, struck and serious, his eyes on his friend's face. Dappled gold sunlight on the road, high white summer clouds; far behind them a saddled horse stands tied to a garden fence. Heavy, foreboding stillness. No other people.",
   "uuid": "0212990e-e4c1-42bb-aa23-69871d9bf3f1",
   "check": "13.1: bright summer day; exactly two people: Demian (dark brown hair, brown suit, white collar) holds Sinclair by the arm and speaks gravely to him; Sinclair (dark-blond, dark three-piece suit) looks at him, struck. Place and the horse are from the original, not from the condensed paragraph: Demian rides up, ties his horse to the garden fence, takes Sinclair's arm and walks down the empty street speaking low (the horse is taken up again by 13.6 'riding on a horse'). The horse stands small in the background at x 0.82. Demian's raised hand seems to hold a small dark object (unclear, minor). No lettering."
+ },
+ {
+  "id": "dm1302",
+  "img": "dm1209",
+  "at": 2,
+  "to": 2,
+  "alt": "등불 곁에 마주 앉은 싱클레어와 에바 부인",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.62,
+   0.3
+  ],
+  "s": [],
+  "check": "13.2 에바 부인과의 저녁: 12장의 dm1209(등불 곁의 두 사람)를 다시 쓴다. 본문은 정원 정자이고 그림은 실내다 → 새 그림(dm1302)을 그리면 바꾼다."
+ },
+ {
+  "id": "dm1303",
+  "at": 3,
+  "to": 4,
+  "alt": "구름 사이에서 세계라는 알을 깨고 나오는 거대한 새",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.8,
+    0.2
+   ]
+  ],
+  "live": [
+   {
+    "k": "drift",
+    "x": 0.15,
+    "y": 0.2,
+    "rx": 0.15,
+    "ry": 0.2
+   },
+   {
+    "k": "drift",
+    "x": 0.85,
+    "y": 0.65,
+    "rx": 0.15,
+    "ry": 0.3
+   },
+   {
+    "k": "light",
+    "x": 0.85,
+    "y": 0.1,
+    "rx": 0.15,
+    "ry": 0.12
+   },
+   {
+    "k": "sway",
+    "x": 0.22,
+    "y": 0.28,
+    "rx": 0.16,
+    "ry": 0.12,
+    "g": 0.5
+   },
+   {
+    "k": "sway",
+    "x": 0.72,
+    "y": 0.4,
+    "rx": 0.1,
+    "ry": 0.1,
+    "g": 0.5
+   }
+  ],
+  "w": 1280,
+  "h": 960,
+  "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c8)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
+  "check": "13.3 ‘거대한 새 한 마리가 알에서 나오려고 싸우고 있었다. 그 알은 세계였고, 세계는 산산조각 나야 했다’. 13.4(전선의 밤하늘, 구름 속 형상)는 구름과 빛 쪽으로. 군복의 데미안·기차·포플러는 그리지 않았다 → 새 그림(dm1303·dm1304)을 그리면 나눈다."
+ },
+ {
+  "id": "dm1305",
+  "at": 5,
+  "to": 8,
+  "alt": "밤의 야전 병원, 머리에 붕대를 감고 누운 싱클레어와 곁의 매트리스에서 그를 바라보는 데미안",
+  "tr": "dark",
+  "fx": "dust:cool",
+  "f": [
+   0.5,
+   0.75
+  ],
+  "s": [
+   [
+    0.63,
+    0.75
+   ],
+   [
+    0.44,
+    0.8
+   ],
+   [
+    0.8,
+    0.3
+   ]
+  ],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.655,
+    "y": 0.14,
+    "rx": 0.012,
+    "ry": 0.02
+   },
+   {
+    "k": "light",
+    "x": 0.655,
+    "y": 0.15,
+    "rx": 0.08,
+    "ry": 0.12
+   },
+   {
+    "k": "light",
+    "x": 0.92,
+    "y": 0.22,
+    "rx": 0.05,
+    "ry": 0.12
+   }
+  ],
+  "w": 1280,
+  "h": 960,
+  "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c10)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
+  "check": "13.5 ‘밤, 어느 홀의 바닥. 내 매트리스 바로 곁에 다른 매트리스가 있었고…막스 데미안이었다. 벽에 걸린 등불’: 등불이 걸린 둥근 천장의 홀, 나란한 두 매트리스. 13.6은 데미안, 13.7은 싱클레어, 13.8은 창으로 드는 빛 쪽."
  }
 ]

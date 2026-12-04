@@ -71,11 +71,28 @@
     "y": 0.25,
     "rx": 0.05,
     "ry": 0.2
+   },
+   {
+    "k": "sway",
+    "x": 0.1,
+    "y": 0.74,
+    "rx": 0.1,
+    "ry": 0.14,
+    "g": 1.2
+   },
+   {
+    "k": "sway",
+    "x": 0.76,
+    "y": 0.74,
+    "rx": 0.07,
+    "ry": 0.13,
+    "g": 1.2
    }
   ],
   "scene": "Medium two-shot in the middle of a cobbled suburban street of an old German university town on a windy autumn night, about 1913. Gas street lamps flicker, dry leaves whirl, coat tails blow. Left of centre, seen at a three-quarter angle from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, stands waiting, startled and glad. Right of centre, striding up to him without slowing, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit, a thin walking stick hooked over his arm, has just taken off his soft dark felt hat and holds it lifted in greeting; lamplight falls on his broad, bright forehead. Gabled houses, a few lit windows, ragged racing clouds. No other people.",
   "uuid": "377cd081-1dd9-434a-b8b6-e2dfdda38cdd",
-  "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine."
+  "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine.",
+  "wind": 1.6
  },
  {
   "id": "dm1202",
@@ -117,11 +134,20 @@
     "y": 0.15,
     "rx": 0.2,
     "ry": 0.14
+   },
+   {
+    "k": "sway",
+    "x": 0.27,
+    "y": 0.58,
+    "rx": 0.05,
+    "ry": 0.1,
+    "g": 1.2
    }
   ],
   "scene": "Wide shot from behind, the same windy autumn night. Two young men walk side by side away from the viewer down a long tree-lined avenue at the edge of the old German university town, deep in talk. On the left, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit and a soft dark felt hat, a thin walking stick hooked over his arm, gestures calmly with one hand as he speaks. On the right, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bareheaded, turns his head towards him, listening. Gas lamps recede into the distance, pools of gold light on the cobbles; branches bend in the wind, leaves fly, ragged clouds race across a deep indigo sky. No other people.",
   "uuid": "4b580553-52df-4be1-9f8e-54ac6eaee1ba",
-  "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet."
+  "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet.",
+  "wind": 1.5
  },
  {
   "id": "dm1203",

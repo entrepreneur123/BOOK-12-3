@@ -47,12 +47,15 @@
   - 문단마다 전환: 각 문단은 그림 안의 ‘컷’(`shotsOf`: 처음은 전체, 다음부터 관심점 `s`를 번갈아 1.42·1.3배로 당겨 봄)에 대응하고, 글을 내려 문단이 화면 42% 선에 닿으면 카메라가 천천히 옮겨 간다. 장 끝(해설)은 다시 전체. 그림이 바뀌면 1.07배 밀어 들어가며 겹쳐 바뀐다. 반전 문장(`⟪!…⟫`)이 화면 가운데에 오면 카메라가 1.13배 더 밀고 들어간다. 장을 넘길 때는 그림·글이 0.24초 동안 사라진 뒤 새 장이 열린다(`turn()`). 문단은 화면에 들어올 때 살짝 떠오르며 나타난다(움직임 끄기·`prefers-reduced-motion`이면 모두 멈춤).
   - 장마다 그림 여러 장: `ch.pics=[{at 문단 번호, img, cap, f:[x,y], w, h, s:[[x,y],…] 관심점, m 움직임, fx 입자}]`. 그림 비율은 w·h대로, 자를 때 남길 곳은 f(0~1). `s`와 `img/b/` 흐린 사본은 `python3 scripts/scene_points.py <img 폴더> sal.json`(돌출 지점 계산 + 대칭 패딩 뒤 가우스 흐림, `<img 폴더>/b/`에 저장) → `python3 scripts/apply_points.py sal.json app/book-*.js`로 넣는다. pics[0]에 m이 없으면 `scene[i].m`을 쓴다.
   - 원문 표시: 본문에 점선 밑줄을 긋지 않는다(스크롤하다 잘못 눌리는 문제). ⟦⟧ 문장의 원문은 설정(Aa) 「○○어 원문 함께 보기」로 문장 아래에 펼친다. 형광펜 풀이는 스크롤 직후 350ms 안의 누름을 무시한다.
-  - 그림(2026-12-04 사용자 결정으로 바뀜): 명화만 쓰니 장면과 어긋나 어색하다 → **문단 장면에 맞춘 AI 생성 삽화**를 쓴다. 아직 삽화가 없는 문단에만 예전 미술관 퍼블릭 도메인 작품(캡션: 작가 〈원제〉 연도 · 소장처, 출처 `sources/*-art.json`)이 남는다. AI 삽화임은 책 소개와 표지 안내(`BOOK.art`·`artNote`)에 밝힌다.
+  - 그림 속 움직임(시네마그래프, `pics[].m`, 한 그림에 12곳까지): 불꽃 fire · 불빛 light(불꽃 곁이면 빠르게 일렁임) · 나뭇잎·옷자락·커튼 sway · 물결 ripple · 구름·안개 drift · 머리카락 hair · 숨 breathe. 바람은 그림 전체가 같은 돌풍 박자로 세졌다 잦아든다(명세의 `wind` 배수, 한 곳의 `g` 배수). 모닥불·바람·배경을 빠뜨리지 않는다(2026-12-04 사용자 지시).
+    - 사람 자리: `python3 scripts/people_points.py <yolov8-pose.onnx> <그림 폴더> <out.json> --faces <yunet.onnx> --sheet <폴더>` → 확인 그림을 눈으로 보고 틀린 것(벽의 초상화·사진·모자·잘못 본 사람)을 빼거나 고쳐 `sources/<책>-people.json`에 둔다. 얼굴은 절대 덮지 않는다(머리카락은 이마 위, 가슴은 턱 아래). 본문이 ‘숨조차 쉬지 않는 듯’ 같은 때는 명세의 `people`로 끈다.
+    - 점검: 앱의 셰이더로 정해진 시각의 프레임을 뽑아 차이를 본다(얼굴이 움직이지 않는지). 리더를 처음 열 때도 움직임이 켜져야 한다(`liven()`이 `motion()`을 부른다).
+  - 그림(2026-12-04 사용자 결정으로 바뀜): 명화만 쓰니 장면과 어긋나 어색하다 → **문단 장면에 맞춘 AI 생성 삽화**를 쓰고, 한 책 안의 그림은 모두 같은 화풍으로 통일한다(명화를 억지로 섞지 않는다). 데미안은 명화가 하나도 없다: 새 그림을 못 그린 문단은 1판 프로토 삽화 6장(dm0404·dm0407·dm0603·dm0700·dm1303·dm1305, 같은 화풍으로 처리)과 앞 장 그림 다시 쓰기(명세의 `img`)로 메웠고, 명세 `check`에 적은 대로 새 그림이 오면 바꾼다. 개츠비는 아직 미술관 퍼블릭 도메인 작품(캡션: 작가 〈원제〉 연도 · 소장처, 출처 `sources/gatsby-art.json`)이고 삽화를 그리는 대로 바꾼다. AI 삽화임은 책 소개와 표지 안내(`BOOK.art`·`artNote`)에 밝힌다.
     - 화풍(2026-12-04 사용자 최종 확정, 앞으로의 모든 고전 공통): **차분한 사실주의 유화 느낌 + 묘사를 줄인 얼굴**. 사용자 예시는 레핀 〈아무도 기다리지 않았다〉·예임스·푸키레프의 서사 유화와 르누아르·페르메이르의 얼굴, 확정 견본은 처리한 dm0601. 문제는 늘 얼굴이었다: 또렷하고 매끈한 ‘AI 얼굴’은 거부감을 주고, 흐리게 뭉갠 얼굴도 싫어한다(‘너무 흐려’). 얼굴은 **흐리지 않고 묘사만 줄인다**(속눈썹·눈동자 반짝임·잔주름·주근깨를 지우고 살갗을 몇 개의 붓 면으로).
     - 만드는 순서: ① F 화풍(1판의 선명한 펜·수채 삽화, `sources/ill/styles-v2.json`의 `F`, 프롬프트는 `sources/ill/tools/make_prompts.py <id>`)으로 생성 → ② `python3 scripts/oil_paint.py <in> <out>`(그림 전체를 유화 붓질로 다시 칠하고 채도를 조금 빼 따뜻한 바니시 색조. 얼굴 흐림 옵션 `--faces`는 쓰지 않는다) → ③ `python3 scripts/face_planes.py <yunet.onnx> <원본> <②의 결과> <out>`(원본 얼굴에서 가는 선과 반짝임만 지우고 면으로 뭉쳐 ②의 색조로 얹음). 그림 한 장에 20초쯤 걸린다. `scripts/simplify_faces.py`(붓질로 얼굴 다시 칠하기)는 예전 방식이고 지금은 붓질 함수와 얼굴 검출만 빌려 쓴다.
     - 장면: 그 문단에 있는 것만 그린다(없는 인물·사물·동물·사건 금지). 인물은 고정 묘사를 글자 그대로 되풀이해 장마다 같은 사람으로 보이게 한다. 그린 뒤 문단과 대조해 검수한다.
     - 생성기: **추가 결제가 드는 것은 쓰지 않는다**(Vercel AI Gateway 등 종량 과금 금지). 지금은 Figma 이미지 생성(요금제 안의 일일 한도, 하루 약 76장, 매일 00:00 UTC 재설정). 다른 프로젝트 전용 계정·프로젝트(예: Magic Patterns의 GRID CLASH)는 건드리지 않는다. ElevenLabs는 배경음악·성우 전용.
-    - 명세: 장별 `sources/ill/spec/<dm|gb>NN.json`(id=`<책><장2자리><첫 문단2자리>`, at·to·alt·tr 전환(fade·dark·push·slide)·fx·f·s·live·scene·off 쉬는 그림) → `sources/ill/tools/build_ill.py` → `sources/<책>-ill.json` → `python3 scripts/apply_ill.py`로 책 데이터에 적용.
+    - 명세: 장별 `sources/ill/spec/<dm|gb>NN.json`(id=`<책><장2자리><첫 문단2자리>`, at·to·alt·tr 전환(fade·dark·push·slide)·fx·f·s·live·scene·check·img 다른 그림 다시 쓰기·wind·people·off 쉬는 그림) → `python3 sources/ill/tools/build_ill.py dm demian <그림 폴더>`(문제가 있으면 쓰지 않음) → `sources/<책>-ill.json` → `python3 scripts/apply_ill.py app/book-<id>.js sources/<책>-ill.json`으로 책 데이터에 적용(사람 자리 `sources/<책>-people.json`을 함께 읽는다).
   - 3판(펼친 책·쪽 넘김)은 `backup/v3-book/`에 보관.
 - 음악: 저작권이 끝난 실제 연주 녹음만(Musopen String Quartet, archive.org `MusopenCollectionAsFlac` = Public Domain Mark 1.0). 신시사이저·AI 생성 음악은 쓰지 않는다.
   - `BOOK.tracks={id:{t 곡 이름, by 작곡가, perf 연주, src 'music/<id>.mp4', url 출처, lic}}`, `BOOK.playlists`(scene = 장면 따라 듣기, cover '@3' = 3장 첫 그림), 장면 `scene[i].bgm` 곡·`amb` 환경음(rain·wind·fire, 녹음 아래 작게).
@@ -72,4 +75,5 @@
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
 - `scripts/apply_ill.py` — 삽화 명세(`sources/<책>-ill.json`)를 책 데이터의 `pics`·표지에 적용. `sources/ill/` — 삽화 지침·화풍·장면 프롬프트·장별 명세·도구.
 - `scripts/oil_paint.py`·`scripts/face_planes.py`·`scripts/simplify_faces.py` — 삽화 전체를 사실주의 유화 느낌으로 다시 칠하기, 얼굴 묘사 줄이기(흐리지 않음), 얼굴 검출·붓질 함수.
+- `scripts/people_points.py` — 삽화 속 사람을 찾아 머리카락·숨 쉴 자리를 잰다(확인용 그림 포함). 결과는 검수해 `sources/<책>-people.json`에.
 - `scripts/scene_points.py`·`scripts/apply_points.py` — 그림마다 카메라 관심점 `s`와 흐린 배경 사본(`img/b/`)을 만들고 책 데이터에 넣는다.

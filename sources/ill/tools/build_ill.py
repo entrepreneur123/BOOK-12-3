@@ -1,44 +1,46 @@
 #!/usr/bin/env python3
-"""build_ill.py dm demian  -> merges spec/dm*.json + man sizes + prompts(from transcript by uuid) into /home/user/BOOK-12-3/sources/demian-ill.json"""
-import json,glob,os,sys,re
-D=os.path.dirname(os.path.abspath(__file__)); pre,book=sys.argv[1],sys.argv[2]
-# prompts from the main transcript (for specs without "scene")
-T='/root/.claude/projects/-home-user-BOOK-12-3/42d5bb85-f10d-50f3-a565-d89b4ce22df4.jsonl'
-calls={}; byuuid={}
-for line in open(T):
-    if 'generate_image' not in line and 'figma.com/api/mcp/asset' not in line: continue
-    try: d=json.loads(line)
-    except: continue
-    c=(d.get('message') or {}).get('content')
-    if not isinstance(c,list): continue
-    for x in c:
-        if x.get('type')=='tool_use' and x.get('name')=='mcp__Figma__generate_image': calls[x['id']]=x['input'].get('prompt','')
-        if x.get('type')=='tool_result' and x.get('tool_use_id') in calls:
-            m=re.search(r'asset/([0-9a-f-]{36})\.png',json.dumps(x.get('content')))
-            if m: byuuid[m.group(1)]=calls[x['tool_use_id']]
-import subprocess
-N=json.loads(subprocess.run(['node','-e',f"global.window={{}};require('/home/user/BOOK-12-3/app/book-{book}.js');console.log(JSON.stringify(window.BOOK.ch.map(c=>c.p.length)))"],capture_output=True,text=True).stdout)
-pics=[];probs=[];partial={}
-for f in sorted(glob.glob(f'{D}/spec/{pre}[0-9][0-9].json')):
-    ch=int(os.path.basename(f)[len(pre):len(pre)+2]); S=json.load(open(f))
-    S.sort(key=lambda x:x['at'])
+"""장별 명세(sources/ill/spec/<책>NN.json)를 모아 sources/<책>-ill.json을 만든다.
+   python3 sources/ill/tools/build_ill.py dm demian [그림 폴더]
+이미 있는 그림의 w·h·uuid·scene은 지금의 <책>-ill.json에서 이어 쓰고, 새 그림은 명세의 w·h나 그림 폴더의 파일 크기를 쓴다.
+명세 한 장: id, at·to(문단), alt, tr(fade·dark·push·slide), fx, f, s(뒤 문단마다 볼 곳: to-at개), live(움직일 곳), scene, check,
+  img(다른 그림 파일을 다시 쓸 때 그 id: w·h·live를 그 그림에서 잇는다), wind(바람 세기 배수, 기본 1), src(그림의 출처가 생성기가 아닐 때 적어 둠)
+문제가 하나라도 있으면 파일을 쓰지 않는다."""
+import json, glob, os, sys, subprocess
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+pre, book = sys.argv[1], sys.argv[2]; imgdir = sys.argv[3] if len(sys.argv) > 3 else ''
+out_path = f'{R}/sources/{book}-ill.json'
+old = json.load(open(out_path, encoding='utf-8')) if os.path.exists(out_path) else {'pics': []}
+OLD = {x['id']: x for x in old['pics']}
+N = json.loads(subprocess.run(['node', '-e', f"global.window={{}};require('{R}/app/book-{book}.js');const B=Object.values(window.BOOKS||{{}}).find(b=>b.id==='{book}')||window.BOOK;console.log(JSON.stringify(B.ch.map(c=>c.p.length)))"], capture_output=True, text=True).stdout)
+def size(i):
+    if imgdir and os.path.exists(f'{imgdir}/{i}.webp'):
+        import cv2; h, w = cv2.imread(f'{imgdir}/{i}.webp').shape[:2]; return w, h
+pics, probs, partial, specs = [], [], {}, {}
+for f in sorted(glob.glob(f'{R}/sources/ill/spec/{pre}[0-9][0-9].json')):
+    specs[int(os.path.basename(f)[len(pre):len(pre) + 2])] = sorted(json.load(open(f, encoding='utf-8')), key=lambda x: x['at'])
+ALL = {x['id']: x for S in specs.values() for x in S}
+for ch, S in specs.items():
     if not S: continue
-    last=max(x.get('to',x['at']) for x in S)
-    if last<N[ch-1]-1: partial[str(ch)]=last
-    for i,x in enumerate(S):
-        mp=f'{D}/man/{x["id"]}.json'
-        if not os.path.exists(mp): probs.append((x['id'],'no image')); continue
-        man=json.load(open(mp)); u=re.search(r'asset/([0-9a-f-]{36})',man['url']).group(1)
-        if x.get('uuid') and x['uuid']!=u: probs.append((x['id'],'uuid differs from downloaded: spec '+x['uuid'][:8]+' man '+u[:8]))
-        sc=x.get('scene') or byuuid.get(u,'')
-        sc=sc.split('\n\n',1)[1] if sc.startswith('Hand-drawn') and '\n\n' in sc else sc
-        to=x.get('to',x['at']); nxt=S[i+1]['at'] if i+1<len(S) else None
-        if nxt is not None and to!=nxt-1: probs.append((x['id'],f'to={to} but next at={nxt}'))
-        s=x.get('s') or []
-        if len(s)!=to-x['at']: probs.append((x['id'],f's has {len(s)} points for {to-x["at"]} following paragraphs'))
-        pics.append({'id':x['id'],'ch':ch,'at':x['at'],'to':to,'alt':x['alt'],'tr':x.get('tr','fade'),'fx':x.get('fx',''),
-          'f':x.get('f',[.5,.5]),'s':s,'live':x.get('live',[]),'w':man['w'],'h':man['h'],'uuid':u,'scene':sc,'check':x.get('check','')})
-        if to>N[ch-1]-1: probs.append((x['id'],f'to={to} beyond chapter end {N[ch-1]-1}'))
-out={'_note':'본문 장면에 맞춰 AI 이미지 생성기(Figma 이미지 생성, 모델 gpt-image-2.5-sunburst)로 그린 삽화. scene = 생성에 쓴 장면 설명(영어), alt = 화면 낭독기용 설명, check = 본문과 대조한 기록. 화풍 문구와 인물 설정은 sources/ill-brief.md. partial = 아직 삽화가 끝까지 없는 장(장 번호: 삽화가 있는 마지막 문단). 그 뒤 문단은 삽화가 생길 때까지 예전 그림을 그대로 둔다(scripts/apply_ill.py). 남은 장면 설명은 sources/ill-pending/.','partial':partial,'pics':pics}
-json.dump(out,open(f'/home/user/BOOK-12-3/sources/{book}-ill.json','w'),ensure_ascii=False,indent=1)
-print('partial',partial); print(len(pics),'pics;',len(probs),'problems'); [print(' ',p) for p in probs]
+    last = max(x.get('to', x['at']) for x in S)
+    if last < N[ch - 1] - 1: partial[str(ch)] = last
+    if S[0]['at'] != 0: probs.append((S[0]['id'], '장의 첫 그림은 문단 0부터'))
+    for i, x in enumerate(S):
+        src = x.get('img'); base = ALL.get(src) if src else x; o = OLD.get(src or x['id'], {})
+        if src and not base: probs.append((x['id'], f'img={src} 없음')); continue
+        wh = size(src or x['id']) or ((base['w'], base['h']) if base.get('w') else (o.get('w'), o.get('h')))
+        if not wh[0]: probs.append((x['id'], '그림 크기를 모름(w·h)')); continue
+        to = x.get('to', x['at']); nxt = S[i + 1]['at'] if i + 1 < len(S) else None
+        if nxt is not None and to != nxt - 1: probs.append((x['id'], f'to={to}인데 다음 그림 at={nxt}'))
+        s = x.get('s') or []
+        if len(s) != to - x['at']: probs.append((x['id'], f's가 {len(s)}개(뒤 문단 {to - x["at"]}개)'))
+        if to > N[ch - 1] - 1: probs.append((x['id'], f'to={to}: 장의 끝({N[ch - 1] - 1})을 넘음'))
+        p = {'id': x['id'], 'ch': ch, 'at': x['at'], 'to': to, 'alt': x['alt'], 'tr': x.get('tr', 'fade'), 'fx': x.get('fx', base.get('fx', '') if src else ''),
+             'f': x.get('f', [.5, .5]), 's': s, 'live': x.get('live', base.get('live', [])), 'w': wh[0], 'h': wh[1],
+             'uuid': x.get('uuid') or o.get('uuid', ''), 'scene': x.get('scene') or o.get('scene', ''), 'check': x.get('check', '')}
+        for k in ('img', 'wind', 'people', 'src', 'off'):
+            if x.get(k) is not None: p[k] = x[k]
+        pics.append(p)
+note = old.get('_note') or '본문 장면에 맞춰 그린 삽화의 명세.'
+print('partial', partial); print(len(pics), '장;', len(probs), '문제'); [print(' ', p) for p in probs]
+if probs: sys.exit(1)
+json.dump({'_note': note, 'partial': partial, 'pics': pics}, open(out_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

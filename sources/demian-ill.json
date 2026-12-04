@@ -1,11 +1,6 @@
 {
  "_note": "본문 장면에 맞춰 AI 이미지 생성기(Figma 이미지 생성, 모델 gpt-image-2.5-sunburst)로 그린 삽화. scene = 생성에 쓴 장면 설명(영어), alt = 화면 낭독기용 설명, check = 본문과 대조한 기록. 화풍 문구와 인물 설정은 sources/ill-brief.md. partial = 아직 삽화가 끝까지 없는 장(장 번호: 삽화가 있는 마지막 문단). 그 뒤 문단은 삽화가 생길 때까지 예전 그림을 그대로 둔다(scripts/apply_ill.py). 남은 장면 설명은 sources/ill-pending/.",
- "partial": {
-  "4": 1,
-  "6": 2,
-  "11": 5,
-  "13": 1
- },
+ "partial": {},
  "pics": [
   {
    "id": "dm0100",
@@ -69,6 +64,14 @@
      "y": 0.62,
      "rx": 0.4,
      "ry": 0.14
+    },
+    {
+     "k": "sway",
+     "x": 0.83,
+     "y": 0.15,
+     "rx": 0.1,
+     "ry": 0.18,
+     "g": 0.7
     }
    ],
    "w": 1280,
@@ -247,6 +250,21 @@
      "y": 0.6,
      "rx": 0.08,
      "ry": 0.2
+    },
+    {
+     "k": "sway",
+     "x": 0.25,
+     "y": 0.5,
+     "rx": 0.05,
+     "ry": 0.25,
+     "g": 0.7
+    },
+    {
+     "k": "ripple",
+     "x": 0.05,
+     "y": 0.63,
+     "rx": 0.06,
+     "ry": 0.04
     }
    ],
    "w": 1280,
@@ -338,6 +356,14 @@
      "y": 0.1,
      "rx": 0.14,
      "ry": 0.1
+    },
+    {
+     "k": "sway",
+     "x": 0.8,
+     "y": 0.45,
+     "rx": 0.05,
+     "ry": 0.25,
+     "g": 0.7
     }
    ],
    "w": 1280,
@@ -576,6 +602,14 @@
      "y": 0.09,
      "rx": 0.11,
      "ry": 0.08
+    },
+    {
+     "k": "sway",
+     "x": 0.93,
+     "y": 0.2,
+     "rx": 0.06,
+     "ry": 0.2,
+     "g": 0.7
     }
    ],
    "w": 1280,
@@ -681,6 +715,13 @@
      "y": 0.06,
      "rx": 0.22,
      "ry": 0.06
+    },
+    {
+     "k": "ripple",
+     "x": 0.86,
+     "y": 0.42,
+     "rx": 0.12,
+     "ry": 0.07
     }
    ],
    "w": 1280,
@@ -924,7 +965,7 @@
    "id": "dm0401",
    "ch": 4,
    "at": 1,
-   "to": 1,
+   "to": 3,
    "alt": "현관 옷걸이에 걸린 아버지의 모자와 어머니의 양산을 올려다보는 소년, 매트에 묻은 진흙과 발밑의 그림자",
    "tr": "fade",
    "fx": "dust:warm",
@@ -932,7 +973,16 @@
     0.62,
     0.4
    ],
-   "s": [],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.78
+    ]
+   ],
    "live": [
     {
      "k": "light",
@@ -947,6 +997,121 @@
    "uuid": "57328b6a-dfbf-4e41-b30e-b726110274fe",
    "scene": "Low-angle shot inside the entrance hallway of a prosperous old burgher house around 1895, by the glazed inner door: on a carved wooden coat rack in warm, gentle light hang a father's black hat and a mother's pale parasol, tidy and familiar. In the centre foreground, on the doormat on the checkered tile floor, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind and slightly from the side, looking up at the hat and parasol with a sad, shut-out expression; his boots are caked with mud that has smeared the mat, and a long dark shadow stretches from his feet across the tiles. Gold light on the rack, slate-blue shadow around the boy.",
    "check": "Matches 4.1: coat rack with the father's black hat and the mother's pale parasol in warm light; the boy seen from behind on the doormat, mud from his boots smeared on the mat and tiles, his shadow on the floor. Hat (x≈0.73) and parasol (x≈0.82) are right of centre, so f is set to 0.62 to keep boy and rack in the desktop crop. Daylight is still seen through the glazed door, brighter than the dusk of dm0400."
+  },
+  {
+   "id": "dm0404",
+   "ch": 4,
+   "at": 4,
+   "to": 6,
+   "alt": "저녁, 등불 아래 모여 앉은 가족의 방과 문턱에 홀로 서서 어두운 골목을 내다보는 소년",
+   "tr": "dark",
+   "fx": "dust:warm",
+   "f": [
+    0.36,
+    0.45
+   ],
+   "s": [
+    [
+     0.12,
+     0.42
+    ],
+    [
+     0.25,
+     0.4
+    ]
+   ],
+   "live": [
+    {
+     "k": "light",
+     "x": 0.175,
+     "y": 0.4,
+     "rx": 0.07,
+     "ry": 0.09
+    },
+    {
+     "k": "fire",
+     "x": 0.675,
+     "y": 0.17,
+     "rx": 0.018,
+     "ry": 0.03
+    },
+    {
+     "k": "light",
+     "x": 0.675,
+     "y": 0.19,
+     "rx": 0.08,
+     "ry": 0.12
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "4.4 저녁 기도에서 ‘그 둥근 원에서 떨어져 나왔다’: 불빛 속 가족(어머니·아버지·두 누이)과 문턱의 소년. 본래 1장 ‘두 세계’ 그림이라 문단에 없는 골목의 하녀들·모자 쓴 남자가 오른쪽에 보인다 → 새 그림(dm0402~dm0406)을 그리면 바꾼다. 4.5·4.6은 어머니(.12,.42)·아버지(.25,.4) 쪽으로 다가간다.",
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c2)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+  },
+  {
+   "id": "dm0407",
+   "ch": 4,
+   "at": 7,
+   "to": 10,
+   "alt": "비에 젖은 밤거리, 가로등에 기대어 휘파람을 부는 크로머와 불 켜진 창에서 내려다보는 소년",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.35,
+    0.42
+   ],
+   "s": [
+    [
+     0.66,
+     0.14
+    ],
+    [
+     0.6,
+     0.3
+    ],
+    [
+     0.19,
+     0.55
+    ]
+   ],
+   "live": [
+    {
+     "k": "fire",
+     "x": 0.16,
+     "y": 0.15,
+     "rx": 0.02,
+     "ry": 0.035
+    },
+    {
+     "k": "light",
+     "x": 0.16,
+     "y": 0.17,
+     "rx": 0.1,
+     "ry": 0.14
+    },
+    {
+     "k": "light",
+     "x": 0.66,
+     "y": 0.09,
+     "rx": 0.06,
+     "ry": 0.09
+    },
+    {
+     "k": "ripple",
+     "x": 0.2,
+     "y": 0.88,
+     "rx": 0.2,
+     "ry": 0.07
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "4.7 ‘크로머는 우리 집 앞에서 휘파람을 불어 나를 불러냈다’: 가로등 아래 모자 쓴 크로머가 휘파람을 불고, 위층 불 켜진 창에 소년. 4.8~4.9는 창가의 소년 쪽, 4.10(크로머가 나오는 꿈)은 크로머에게 다가간다. 저금통·누이·꿈속의 칼은 그리지 않았다 → 새 그림(dm0408~dm0410)을 그리면 나눈다.",
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c4)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
   },
   {
    "id": "dm0500",
@@ -996,6 +1161,14 @@
      "y": 0.17,
      "rx": 0.13,
      "ry": 0.17
+    },
+    {
+     "k": "sway",
+     "x": 0.8,
+     "y": 0.1,
+     "rx": 0.1,
+     "ry": 0.07,
+     "g": 0.6
     }
    ],
    "w": 1280,
@@ -1024,6 +1197,14 @@
      "y": 0.04,
      "rx": 0.13,
      "ry": 0.05
+    },
+    {
+     "k": "sway",
+     "x": 0.07,
+     "y": 0.6,
+     "rx": 0.05,
+     "ry": 0.2,
+     "g": 0.7
     }
    ],
    "w": 1280,
@@ -1113,6 +1294,13 @@
      "y": 0.14,
      "rx": 0.15,
      "ry": 0.14
+    },
+    {
+     "k": "drift",
+     "x": 0.5,
+     "y": 0.1,
+     "rx": 0.2,
+     "ry": 0.08
     }
    ],
    "w": 1280,
@@ -1140,6 +1328,20 @@
      "x": 0.81,
      "y": 0.55,
      "rx": 0.05,
+     "ry": 0.15
+    },
+    {
+     "k": "sway",
+     "x": 0.1,
+     "y": 0.12,
+     "rx": 0.1,
+     "ry": 0.12
+    },
+    {
+     "k": "sway",
+     "x": 0.9,
+     "y": 0.3,
+     "rx": 0.07,
      "ry": 0.15
     }
    ],
@@ -1176,6 +1378,14 @@
      "y": 0.92,
      "rx": 0.12,
      "ry": 0.06
+    },
+    {
+     "k": "sway",
+     "x": 0.87,
+     "y": 0.45,
+     "rx": 0.1,
+     "ry": 0.3,
+     "g": 0.6
     }
    ],
    "w": 1280,
@@ -1274,6 +1484,20 @@
      "y": 0.47,
      "rx": 0.05,
      "ry": 0.3
+    },
+    {
+     "k": "sway",
+     "x": 0.93,
+     "y": 0.2,
+     "rx": 0.06,
+     "ry": 0.2
+    },
+    {
+     "k": "ripple",
+     "x": 0.12,
+     "y": 0.25,
+     "rx": 0.08,
+     "ry": 0.04
     }
    ],
    "w": 1280,
@@ -1311,6 +1535,260 @@
    "check": "Checked vs 6.2: in front of the Latin school (same portal, steps, lantern, autumn chestnut as dm0500/dm0108); Demian leans on the balustrade, smiling; Sinclair with satchel questions him urgently, hand raised; other pupils only small in the far background. Imperfection: the mourning band is on Demian's RIGHT sleeve (as in dm0509; left in dm0500/dm0502) (The text only says 'a black mourning band on the sleeve'; which arm is not stated.) Sinclair wears a small dark tie."
   },
   {
+   "id": "dm0603",
+   "ch": 6,
+   "at": 3,
+   "to": 6,
+   "alt": "어스름 저녁, 불 켜진 현관으로 달려오는 소년을 두 팔로 맞는 어머니, 울타리 너머로 등을 돌린 모자 쓴 그림자",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.72,
+    0.6
+   ],
+   "s": [
+    [
+     0.78,
+     0.5
+    ],
+    [
+     0.26,
+     0.62
+    ],
+    [
+     0.8,
+     0.3
+    ]
+   ],
+   "live": [
+    {
+     "k": "light",
+     "x": 0.84,
+     "y": 0.3,
+     "rx": 0.08,
+     "ry": 0.2
+    },
+    {
+     "k": "sway",
+     "x": 0.3,
+     "y": 0.2,
+     "rx": 0.28,
+     "ry": 0.2
+    },
+    {
+     "k": "sway",
+     "x": 0.58,
+     "y": 0.62,
+     "rx": 0.08,
+     "ry": 0.15,
+     "g": 0.8
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "6.3 ‘다음 날 나는 어머니에게 갔다’ · 6.4 탕자의 귀향: 불 켜진 문 앞에서 소년을 안아 맞는 어머니. 6.4의 아버지는 그리지 않았다. 울타리 밖의 모자 쓴 그림자는 쫓겨난 크로머(6.0~6.2)로, 6.5 ‘두 번째 세계’ 대목에서 그쪽을 본다 → 새 그림(dm0603~dm0605)을 그리면 바꾼다.",
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c6)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+  },
+  {
+   "id": "dm0700",
+   "ch": 7,
+   "at": 0,
+   "to": 2,
+   "alt": "흰 달 같은 둥근 빛을 등진 데미안의 옆얼굴, 뒤로 나무와 학교 건물",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.48,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.4
+    ],
+    [
+     0.55,
+     0.44
+    ]
+   ],
+   "live": [
+    {
+     "k": "sway",
+     "x": 0.1,
+     "y": 0.5,
+     "rx": 0.12,
+     "ry": 0.3,
+     "g": 0.8
+    },
+    {
+     "k": "sway",
+     "x": 0.9,
+     "y": 0.55,
+     "rx": 0.1,
+     "ry": 0.25,
+     "g": 0.8
+    },
+    {
+     "k": "drift",
+     "x": 0.8,
+     "y": 0.15,
+     "rx": 0.15,
+     "ry": 0.1
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "7.1 교리 수업에서 ‘데미안을 다시 가까이 보게 되었다’: 옆자리에서 본 데미안의 옆얼굴. 배경은 교실이 아니라 바깥(나무·건물)이다 → 새 그림(dm0700~)을 그리면 바꾼다.",
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c5)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+  },
+  {
+   "id": "dm0703",
+   "ch": 7,
+   "at": 3,
+   "to": 5,
+   "alt": "가을 햇빛이 드는 골목을 나란히 걸어 내려가는 두 소년의 뒷모습",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.48,
+    0.52
+   ],
+   "s": [
+    [
+     0.45,
+     0.6
+    ],
+    [
+     0.66,
+     0.2
+    ]
+   ],
+   "live": [
+    {
+     "k": "sway",
+     "x": 0.17,
+     "y": 0.14,
+     "rx": 0.15,
+     "ry": 0.14
+    },
+    {
+     "k": "drift",
+     "x": 0.5,
+     "y": 0.1,
+     "rx": 0.2,
+     "ry": 0.08
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "7778516f-0bba-4d08-9e70-553ba1580a80",
+   "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
+   "check": "7.3 ‘수업이 끝나자 데미안이 생각에 잠겨 말했다’: 수업 뒤 함께 걸으며 나누는 이야기. 5장의 그림 dm0505(두 소년이 골목을 걸어 내려가는 뒷모습)를 다시 쓴다. 7.5는 교회 탑 쪽.",
+   "img": "dm0505"
+  },
+  {
+   "id": "dm0706",
+   "ch": 7,
+   "at": 6,
+   "to": 7,
+   "alt": "돌처럼 굳은 데미안의 옆얼굴",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.55,
+    0.42
+   ],
+   "s": [
+    [
+     0.38,
+     0.3
+    ]
+   ],
+   "live": [
+    {
+     "k": "sway",
+     "x": 0.1,
+     "y": 0.5,
+     "rx": 0.12,
+     "ry": 0.3,
+     "g": 0.8
+    },
+    {
+     "k": "sway",
+     "x": 0.9,
+     "y": 0.55,
+     "rx": 0.1,
+     "ry": 0.25,
+     "g": 0.8
+    },
+    {
+     "k": "drift",
+     "x": 0.8,
+     "y": 0.15,
+     "rx": 0.15,
+     "ry": 0.1
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "7.6 ‘얼굴은 돌처럼 고르게 창백했고, 갈색 머리카락만이 그에게서 살아 있는 것이었다’: 같은 옆얼굴(dm0700)로 밀고 들어간다. ‘숨조차 쉬지 않는 듯’이라 가슴은 움직이지 않고 머리카락만 움직인다. 7.7은 머리카락 쪽.",
+   "img": "dm0700",
+   "people": [
+    "hair"
+   ]
+  },
+  {
+   "id": "dm0708",
+   "ch": 7,
+   "at": 8,
+   "to": 10,
+   "alt": "가을 햇빛이 드는 골목을 나란히 걸어 내려가는 두 소년의 뒷모습",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.45,
+    0.58
+   ],
+   "s": [
+    [
+     0.3,
+     0.25
+    ],
+    [
+     0.55,
+     0.3
+    ]
+   ],
+   "live": [
+    {
+     "k": "sway",
+     "x": 0.17,
+     "y": 0.14,
+     "rx": 0.15,
+     "ry": 0.14
+    },
+    {
+     "k": "drift",
+     "x": 0.5,
+     "y": 0.1,
+     "rx": 0.2,
+     "ry": 0.08
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "7778516f-0bba-4d08-9e70-553ba1580a80",
+   "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
+   "check": "7.8 ‘두 강도 이야기를 하던 그날’로 돌아가는 대목: 7.3과 같은 그림(dm0505). 7.10(다른 도시의 학교로 떠남)은 길이 멀어지는 쪽.",
+   "img": "dm0505"
+  },
+  {
    "id": "dm0800",
    "ch": 8,
    "at": 0,
@@ -1343,6 +1821,13 @@
      "x": 0.18,
      "y": 0.14,
      "rx": 0.03,
+     "ry": 0.07
+    },
+    {
+     "k": "drift",
+     "x": 0.5,
+     "y": 0.1,
+     "rx": 0.14,
      "ry": 0.07
     }
    ],
@@ -1801,10 +2286,10 @@
     },
     {
      "k": "ripple",
-     "x": 0.06,
-     "y": 0.52,
-     "rx": 0.06,
-     "ry": 0.08
+     "x": 0.04,
+     "y": 0.41,
+     "rx": 0.05,
+     "ry": 0.04
     }
    ],
    "w": 1280,
@@ -2118,7 +2603,16 @@
     0.4
    ],
    "s": [],
-   "live": [],
+   "live": [
+    {
+     "k": "drift",
+     "x": 0.81,
+     "y": 0.25,
+     "rx": 0.07,
+     "ry": 0.1,
+     "g": 0.8
+    }
+   ],
    "w": 1280,
    "h": 853,
    "uuid": "e1f26c2e-bdc9-46c0-9e19-6a6d7dcd6fab",
@@ -2277,13 +2771,14 @@
    "h": 853,
    "uuid": "1acfbb46-558f-4005-a0a6-d48888810fb1",
    "scene": "Wide establishing shot, deep winter night with a strong wind, about 1911. In the centre stands a half-built brick house at the edge of town with bare walls, empty window openings and a gaping black door opening without a door, heaps of bricks partly covered with grey snow, sand and rubble around it. In the centre foreground, seen from behind, a lanky youth with dark-blond hair in a dark overcoat and long dark trousers, his coat and hair blown by the wind, walks as if driven toward the black door opening, only a few steps away from it. No other person is visible. Heavy grey night sky, a single faint street lamp far away in the background, cold slate-blue and grey tones, the snow on the brick heaps a dull grey. Uneasy, sleepwalking mood.",
-   "check": "OK. Night, windy; half-built brick house with a black door opening and empty windows; brick heaps under snow; Sinclair alone from behind, coat blown, a few steps from the door. The moment 'someone rose in the dark: Knauer' is shown in dm1105. Extras: scaffolding, ladder, wheelbarrow, a far street lamp and church spire. Imperfections: the snow is whiter than 'grey', and faint wind-driven flakes are visible near the building (the text mentions lying snow and wind, not snowfall) - no 'snow' fx given."
+   "check": "OK. Night, windy; half-built brick house with a black door opening and empty windows; brick heaps under snow; Sinclair alone from behind, coat blown, a few steps from the door. The moment 'someone rose in the dark: Knauer' is shown in dm1105. Extras: scaffolding, ladder, wheelbarrow, a far street lamp and church spire. Imperfections: the snow is whiter than 'grey', and faint wind-driven flakes are visible near the building (the text mentions lying snow and wind, not snowfall) - no 'snow' fx given.",
+   "wind": 1.3
   },
   {
    "id": "dm1105",
    "ch": 11,
    "at": 5,
-   "to": 5,
+   "to": 6,
    "alt": "짓다 만 건물 안 어둠 속에서 몸을 일으킨 크나우어와 마주 선 싱클레어",
    "tr": "fade",
    "fx": "",
@@ -2291,13 +2786,91 @@
     0.47,
     0.37
    ],
-   "s": [],
-   "live": [],
+   "s": [
+    [
+     0.85,
+     0.3
+    ]
+   ],
+   "live": [
+    {
+     "k": "drift",
+     "x": 0.87,
+     "y": 0.27,
+     "rx": 0.1,
+     "ry": 0.12
+    }
+   ],
    "w": 1280,
    "h": 853,
    "uuid": "66c42d16-45c3-4ee1-baf5-3a1caec65a91",
    "scene": "Medium two-shot, deep winter night, inside the bare shell of a half-built brick house: rough brick walls, an empty door opening and empty window openings through which dim grey night light falls, boards and broken bricks on the ground, a pale heap of sand. Right of centre, a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat has just risen from the ground out of the darkness; he stands unsteadily, shivering, staring in shock, his hands empty. Left of centre, facing him, stands a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers and a dark overcoat, dazed like a sleepwalker, speaking quietly. Only these two people, nothing in their hands. Cold slate-blue darkness, a faint pale light on the two faces.",
    "check": "OK. Inside the bare brick shell at night: Sinclair (left, overcoat) speaking, Knauer (right, small, reddish-blond, overcoat) standing, shocked; hands empty, no object that hints at a method. Pale sand heap, boards, broken bricks, snow, as in the German original. Imperfection: Knauer is already fully upright (not shown in the act of rising); the scene is lighter than 'darkness' so the figures can be read; Sinclair stands at x~0.17-0.36 (left edge of the desktop crop)."
+  },
+  {
+   "id": "dm1107",
+   "ch": 11,
+   "at": 7,
+   "to": 7,
+   "alt": "벽난로 앞에 마주 앉은 싱클레어와 피스토리우스",
+   "tr": "dark",
+   "fx": "embers:47,38",
+   "f": [
+    0.48,
+    0.4
+   ],
+   "s": [],
+   "live": [
+    {
+     "k": "fire",
+     "x": 0.47,
+     "y": 0.44,
+     "rx": 0.08,
+     "ry": 0.12
+    },
+    {
+     "k": "light",
+     "x": 0.47,
+     "y": 0.45,
+     "rx": 0.25,
+     "ry": 0.25
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "9b307aba-fc93-4355-af3e-662add72b857",
+   "scene": "Medium two-shot from the side, another evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. The two sit on the threadbare carpet facing each other, the burning fireplace in the centre between and behind them. On the left, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, sitting bolt upright, frightened, eyes wide, one hand half raised in protest, speaking. On the right, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, sitting calmly with one arm resting on his raised knee, looking straight at the youth with a steady, earnest gaze. Only these two people. Flickering gold firelight on their faces, bookshelves in indigo shadow.",
+   "check": "11.7 ‘어느 일요일 그의 서재에서’: 10장의 서재 그림 dm1004(벽난로 앞의 두 사람)를 다시 쓴다.",
+   "img": "dm1004"
+  },
+  {
+   "id": "dm1108",
+   "ch": 11,
+   "at": 8,
+   "to": 8,
+   "alt": "사그라드는 벽난로 불 앞에 앉은 두 사람을 위에서 내려다본 서재",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [
+    {
+     "k": "light",
+     "x": 0.59,
+     "y": 0.33,
+     "rx": 0.09,
+     "ry": 0.09
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "ae127ea3-92c3-43a5-8c2c-3ca5d970eb31",
+   "scene": "Wide high-angle shot from behind and above, late at night, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace where the wood fire has burned down to a low bed of dull red embers in the middle of the far wall and a threadbare carpet in front of the hearth; the room is almost dark. On the carpet before the hearth sit two figures: left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, turned toward his companion, speaking softly, his face half lit by the embers; right of centre, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, chin resting on his hand, gazing into the dying embers, lost in thought. Only these two people. Bookshelves sinking into indigo darkness. Quiet, meditative mood.",
+   "check": "11.8 ‘그는 장작을 한 개비 더 넣고 조용히 말했다’: 10장의 dm1007(잦아든 불 앞의 두 사람)을 다시 쓴다.",
+   "img": "dm1007"
   },
   {
    "id": "dm1200",
@@ -2375,13 +2948,30 @@
      "y": 0.25,
      "rx": 0.05,
      "ry": 0.2
+    },
+    {
+     "k": "sway",
+     "x": 0.1,
+     "y": 0.74,
+     "rx": 0.1,
+     "ry": 0.14,
+     "g": 1.2
+    },
+    {
+     "k": "sway",
+     "x": 0.76,
+     "y": 0.74,
+     "rx": 0.07,
+     "ry": 0.13,
+     "g": 1.2
     }
    ],
    "w": 1280,
    "h": 853,
    "uuid": "377cd081-1dd9-434a-b8b6-e2dfdda38cdd",
    "scene": "Medium two-shot in the middle of a cobbled suburban street of an old German university town on a windy autumn night, about 1913. Gas street lamps flicker, dry leaves whirl, coat tails blow. Left of centre, seen at a three-quarter angle from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, stands waiting, startled and glad. Right of centre, striding up to him without slowing, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit, a thin walking stick hooked over his arm, has just taken off his soft dark felt hat and holds it lifted in greeting; lamplight falls on his broad, bright forehead. Gabled houses, a few lit windows, ragged racing clouds. No other people.",
-   "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine."
+   "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine.",
+   "wind": 1.6
   },
   {
    "id": "dm1202",
@@ -2424,13 +3014,22 @@
      "y": 0.15,
      "rx": 0.2,
      "ry": 0.14
+    },
+    {
+     "k": "sway",
+     "x": 0.27,
+     "y": 0.58,
+     "rx": 0.05,
+     "ry": 0.1,
+     "g": 1.2
     }
    ],
    "w": 1280,
    "h": 853,
    "uuid": "4b580553-52df-4be1-9f8e-54ac6eaee1ba",
    "scene": "Wide shot from behind, the same windy autumn night. Two young men walk side by side away from the viewer down a long tree-lined avenue at the edge of the old German university town, deep in talk. On the left, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit and a soft dark felt hat, a thin walking stick hooked over his arm, gestures calmly with one hand as he speaks. On the right, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bareheaded, turns his head towards him, listening. Gas lamps recede into the distance, pools of gold light on the cobbles; branches bend in the wind, leaves fly, ragged clouds race across a deep indigo sky. No other people.",
-   "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet."
+   "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet.",
+   "wind": 1.5
   },
   {
    "id": "dm1203",
@@ -2765,6 +3364,162 @@
    "uuid": "0212990e-e4c1-42bb-aa23-69871d9bf3f1",
    "scene": "Medium two-shot on a hot, still summer day in an empty suburban street lined with garden fences and old trees, 1914. Left of centre, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a brown suit with a white collar, pale and grave, holds his friend by the arm as they walk slowly towards the viewer and speaks to him in a low voice. Right of centre, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, listens, struck and serious, his eyes on his friend's face. Dappled gold sunlight on the road, high white summer clouds; far behind them a saddled horse stands tied to a garden fence. Heavy, foreboding stillness. No other people.",
    "check": "13.1: bright summer day; exactly two people: Demian (dark brown hair, brown suit, white collar) holds Sinclair by the arm and speaks gravely to him; Sinclair (dark-blond, dark three-piece suit) looks at him, struck. Place and the horse are from the original, not from the condensed paragraph: Demian rides up, ties his horse to the garden fence, takes Sinclair's arm and walks down the empty street speaking low (the horse is taken up again by 13.6 'riding on a horse'). The horse stands small in the background at x 0.82. Demian's raised hand seems to hold a small dark object (unclear, minor). No lettering."
+  },
+  {
+   "id": "dm1302",
+   "ch": 13,
+   "at": 2,
+   "to": 2,
+   "alt": "등불 곁에 마주 앉은 싱클레어와 에바 부인",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.62,
+    0.3
+   ],
+   "s": [],
+   "live": [
+    {
+     "k": "fire",
+     "x": 0.905,
+     "y": 0.6,
+     "rx": 0.02,
+     "ry": 0.04
+    },
+    {
+     "k": "light",
+     "x": 0.905,
+     "y": 0.55,
+     "rx": 0.12,
+     "ry": 0.2
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "7085bce3-fe57-4299-8235-cc766e313954",
+   "scene": "Close over-the-shoulder shot in the evening in the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains; the lit lamp is the only light. In the left foreground, dark and seen from behind, the head and shoulder of a young man with dark-blond hair parted at the side, in a dark suit. Facing him at centre right in warm gold lamplight, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, leans slightly forward and speaks with quiet conviction, one hand resting open on the table, her eyes steady on his, her expression serious and kind. Mood of calm strength. No other people.",
+   "check": "13.2 에바 부인과의 저녁: 12장의 dm1209(등불 곁의 두 사람)를 다시 쓴다. 본문은 정원 정자이고 그림은 실내다 → 새 그림(dm1302)을 그리면 바꾼다.",
+   "img": "dm1209"
+  },
+  {
+   "id": "dm1303",
+   "ch": 13,
+   "at": 3,
+   "to": 4,
+   "alt": "구름 사이에서 세계라는 알을 깨고 나오는 거대한 새",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.8,
+     0.2
+    ]
+   ],
+   "live": [
+    {
+     "k": "drift",
+     "x": 0.15,
+     "y": 0.2,
+     "rx": 0.15,
+     "ry": 0.2
+    },
+    {
+     "k": "drift",
+     "x": 0.85,
+     "y": 0.65,
+     "rx": 0.15,
+     "ry": 0.3
+    },
+    {
+     "k": "light",
+     "x": 0.85,
+     "y": 0.1,
+     "rx": 0.15,
+     "ry": 0.12
+    },
+    {
+     "k": "sway",
+     "x": 0.22,
+     "y": 0.28,
+     "rx": 0.16,
+     "ry": 0.12,
+     "g": 0.5
+    },
+    {
+     "k": "sway",
+     "x": 0.72,
+     "y": 0.4,
+     "rx": 0.1,
+     "ry": 0.1,
+     "g": 0.5
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "13.3 ‘거대한 새 한 마리가 알에서 나오려고 싸우고 있었다. 그 알은 세계였고, 세계는 산산조각 나야 했다’. 13.4(전선의 밤하늘, 구름 속 형상)는 구름과 빛 쪽으로. 군복의 데미안·기차·포플러는 그리지 않았다 → 새 그림(dm1303·dm1304)을 그리면 나눈다.",
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c8)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+  },
+  {
+   "id": "dm1305",
+   "ch": 13,
+   "at": 5,
+   "to": 8,
+   "alt": "밤의 야전 병원, 머리에 붕대를 감고 누운 싱클레어와 곁의 매트리스에서 그를 바라보는 데미안",
+   "tr": "dark",
+   "fx": "dust:cool",
+   "f": [
+    0.5,
+    0.75
+   ],
+   "s": [
+    [
+     0.63,
+     0.75
+    ],
+    [
+     0.44,
+     0.8
+    ],
+    [
+     0.8,
+     0.3
+    ]
+   ],
+   "live": [
+    {
+     "k": "fire",
+     "x": 0.655,
+     "y": 0.14,
+     "rx": 0.012,
+     "ry": 0.02
+    },
+    {
+     "k": "light",
+     "x": 0.655,
+     "y": 0.15,
+     "rx": 0.08,
+     "ry": 0.12
+    },
+    {
+     "k": "light",
+     "x": 0.92,
+     "y": 0.22,
+     "rx": 0.05,
+     "ry": 0.12
+    }
+   ],
+   "w": 1280,
+   "h": 960,
+   "uuid": "",
+   "scene": "",
+   "check": "13.5 ‘밤, 어느 홀의 바닥. 내 매트리스 바로 곁에 다른 매트리스가 있었고…막스 데미안이었다. 벽에 걸린 등불’: 등불이 걸린 둥근 천장의 홀, 나란한 두 매트리스. 13.6은 데미안, 13.7은 싱클레어, 13.8은 창으로 드는 빛 쪽.",
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c10)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
   }
  ]
 }

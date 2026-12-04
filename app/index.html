@@ -26,7 +26,6 @@
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.32.woff2) format('woff2-variations');unicode-range:U+c1bc-c1c3, U+c1c5-c1df, U+c1e1-c1fb, U+c1fd-c203, U+c205-c20c, U+c20e, U+c210-c217, U+c21a-c21b, U+c21d-c21e, U+c221-c227, U+c229-c22a, U+c22c, U+c22e, U+c230, U+c233-c24f, U+c251-c257, U+c259-c269}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.33.woff2) format('woff2-variations');unicode-range:U+c101-c11b, U+c11f, U+c121-c123, U+c125-c12b, U+c12e, U+c132-c137, U+c13a-c13b, U+c13d-c13f, U+c141-c147, U+c14a, U+c14c-c153, U+c155-c157, U+c159-c15b, U+c15d-c166, U+c169-c16f, U+c171-c177, U+c179-c18b, U+c18e-c18f, U+c191-c193, U+c195-c19b, U+c19d-c19e, U+c1a0, U+c1a2-c1a4, U+c1a6-c1bb}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.37.woff2) format('woff2-variations');unicode-range:U+be56, U+be58, U+be5c-be5f, U+be62-be63, U+be65-be67, U+be69-be74, U+be76-be7b, U+be7e-be7f, U+be81-be8e, U+be90, U+be92-bea7, U+bea9-becf, U+bed2-bed3, U+bed5-bed6, U+bed9-bee3, U+bee6-bf06}
-@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.41.woff2) format('woff2-variations');unicode-range:U+bb90-bba3, U+bba5-bbab, U+bbad-bbbf, U+bbc1-bbf7, U+bbfa-bbfb, U+bbfd-bbfe, U+bc01-bc07, U+bc09-bc0a, U+bc0e, U+bc10, U+bc12-bc13, U+bc17, U+bc19-bc1a, U+bc1e, U+bc20-bc23, U+bc26, U+bc28, U+bc2a-bc2c, U+bc2e-bc2f, U+bc32-bc33, U+bc35-bc37, U+bc39-bc3f, U+bc41-bc42, U+bc44, U+bc46-bc48, U+bc4a-bc4d}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.43.woff2) format('woff2-variations');unicode-range:U+ba30-ba37, U+ba3a-ba3b, U+ba3d-ba3f, U+ba41-ba47, U+ba49-ba4a, U+ba4c, U+ba4e-ba53, U+ba56-ba57, U+ba59-ba5b, U+ba5d-ba63, U+ba65-ba66, U+ba68-ba6f, U+ba71-ba73, U+ba75-ba77, U+ba79-ba84, U+ba86, U+ba88-baa7, U+baaa, U+baad-baaf, U+bab1-bab7, U+baba, U+babc, U+babe-bae5}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.48.woff2) format('woff2-variations');unicode-range:U+b6a7-b6aa, U+b6ac-b6b0, U+b6b2-b6ef, U+b6f1-b727, U+b72a-b72b, U+b72d-b72e, U+b731-b737, U+b739-b73a, U+b73c-b743, U+b745-b74c}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.50.woff2) format('woff2-variations');unicode-range:U+b55f, U+b562-b583, U+b585-b59f, U+b5a2-b5a3, U+b5a5-b5a7, U+b5a9-b5b2, U+b5b5-b5ba, U+b5bd-b604}
@@ -735,7 +734,7 @@ const pre=new Set();function preload(x){if(!x||pre.has(x.img))return;pre.add(x.i
 let capT=0;function caption(t){pcap.textContent=t||'';pcap.classList.toggle('off',!t);clearTimeout(capT);if(t&&!wide)capT=setTimeout(()=>pcap.classList.add('off'),4200)}
 stage.addEventListener('click',()=>{const x=PK>=0&&PAGES[cur].pics[PK];if(x)caption(x.cap)});
 function liven(k){const c=PAGES[cur],x=c.pics[k],pic=stage.querySelector('.scene:last-of-type .pic');if(!pic)return;
- const sm=SC[cur].m;Live.attach(pic,pic.querySelector('img'),x.m||(k===0&&sm&&sm.length?sm:null)||MDEF);FX.set(x.fx??SC[cur].fx??'',pic)}
+ const sm=SC[cur].m;Live.attach(pic,pic.querySelector('img'),x.m||(k===0&&sm&&sm.length?sm:null)||MDEF);FX.set(x.fx??SC[cur].fx??'',pic);motion()}
 /* 그림이 바뀔 때: 새 그림을 조금 다가선 자리에서 겹쳐 드러내며 제자리로 물러나게(밀려 들어오는 전환), 다 드러나면 옛 그림을 치운다 */
 function showPic(j,sh){
  const c=PAGES[cur],x=c.pics[j];PK=j;
@@ -825,24 +824,28 @@ function tocHTML(){
  if(tocTab==='cast'){const n=seenUpTo(),l=(B.cast||[]).filter(c=>c.ch<=n),more=(B.cast||[]).length-l.length;
   return head+(l.length?castHTML(l):'<p class="cnote">첫 장부터 읽으면 인물이 하나씩 나타나요.</p>')+(more?`<p class="cnote">읽어 나가면 ${more}명이 더 나와요. 줄거리를 미리 알려 드리지 않으려고, 읽은 장까지 나온 인물만 보여 드려요.</p>`:'')}
  return head+PAGES.map((c,i)=>`<button type="button" data-i="${i}" aria-current="${i===cur}"><span class="n">${i?ROM[i]:'·'}</span><b>${i?esc(c.t):'표지'}</b><em>${i?(visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'):''}</em><small>${i?esc(c.sub):B.author+', '+B.year}</small></button>`).join('')}
-/* ---- 그림 속 움직임: 원본 그림의 정해 둔 곳(불꽃·머리카락·물결·가슴·나뭇잎·등불)만 일렁이게 하는 시네마그래프(WebGL) ----
-   BOOK.scene[n].m = [종류, 중심x, 중심y, 반지름x, 반지름y, 세기, 빠르기, 빛] (그림 크기 기준 0~1) */
+/* ---- 그림 속 움직임: 원본 그림의 정해 둔 곳(불꽃·등불·나뭇잎과 옷자락·물결·구름·머리카락·가슴)만 일렁이게 하는 시네마그래프(WebGL) ----
+   pics[n].m = [종류, 중심x, 중심y, 반지름x, 반지름y, 세기, 빠르기, 빛] (그림 크기 기준 0~1). 한 그림에 12곳까지.
+   바람(wind)은 그림 전체가 함께 타는 돌풍: 나뭇잎·옷자락(sway)과 머리카락(hair)이 같은 박자로 세졌다 잦아든다. */
 const Live=(()=>{
  const cv=document.createElement('canvas');cv.className='live';cv.setAttribute('aria-hidden','true');
  let gl=null,ok=true,raf=0,on=false,loc={},ready=false,host=null;const t0=performance.now();
- const TY={fire:0,sway:1,breathe:2,ripple:3,drift:4,light:5};
+ const TY={fire:0,sway:1,breathe:2,ripple:3,drift:4,light:5,hair:6},MAXR=12;
  const VS='attribute vec2 p;varying vec2 uv;void main(){uv=vec2(p.x*.5+.5,.5-p.y*.5);gl_Position=vec4(p,0.,1.);}';
- const FSH=`precision mediump float;varying vec2 uv;uniform sampler2D T;uniform float t;uniform int N;uniform vec4 R[10];uniform vec4 K[10];uniform float G;
+ const FSH=`precision mediump float;varying vec2 uv;uniform sampler2D T;uniform float t;uniform int N;uniform vec4 R[12];uniform vec4 K[12];uniform float G;
 float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+vec2(1.,1.)),f.x),f.y);}
 void main(){vec2 d=vec2(0.);float glow=0.;
- for(int i=0;i<10;i++){if(i>=N)break;vec4 r=R[i];vec4 k=K[i];vec2 q=(uv-r.xy)/r.zw;float w=1.-smoothstep(.3,1.,length(q));if(w<=0.)continue;float a=k.y;float sp=k.z;
-  if(k.x<.5){float up=clamp(.5-q.y*.5,0.,1.);d+=vec2(n(uv*vec2(30.,12.)+vec2(0.,t*sp*3.))-.5,(n(uv*vec2(16.,26.)+vec2(5.,t*sp*4.))-.5)*1.7)*a*w*(.5+up);glow+=w*(n(vec2(t*sp*5.,float(i)*7.))*.6+.25)*k.w;}
-  else if(k.x<1.5){float gu=.55+.9*n(vec2(t*.21,float(i)*4.7));d.x+=sin(t*sp+uv.y*16.+uv.x*6.)*a*w*gu*(.65+.35*n(uv*5.+t*.15));d.y+=cos(t*sp*.7+uv.x*11.)*a*.3*w;}
-  else if(k.x<2.5){float b=sin(t*sp)*.5+.5;b=b*(.8+.2*sin(t*sp*.31+float(i)));d-=(uv-r.xy)*vec2(.35,1.)*b*a*w*9.;d.y+=b*a*w*1.6;}
+ float wind=.35+.9*n(vec2(t*.19,3.1))+.25*sin(t*.47);
+ for(int i=0;i<12;i++){if(i>=N)break;vec4 r=R[i];vec4 k=K[i];vec2 q=(uv-r.xy)/r.zw;float l=length(q);float w=1.-smoothstep(.3,1.,l);float a=k.y;float sp=k.z;float fi=float(i);
+  if(k.x<.5){float fl=n(vec2(t*sp*5.,fi*7.))*.6+.25;glow+=(1.-smoothstep(.9,3.4,l))*fl*k.w*.16;if(w<=0.)continue;float up=clamp(.5-q.y*.5,0.,1.);d+=vec2(n(uv*vec2(30.,12.)+vec2(0.,t*sp*3.))-.5,(n(uv*vec2(16.,26.)+vec2(5.,t*sp*4.))-.5)*1.7)*a*w*(.5+up);glow+=w*fl*k.w;continue;}
+  if(w<=0.)continue;
+  if(k.x<1.5){float gu=wind*(.55+.6*n(vec2(t*.31,fi*4.7)));d.x+=sin(t*sp+uv.y*16.+uv.x*6.)*a*w*gu*(.65+.35*n(uv*5.+t*.15));d.x+=(n(uv*vec2(9.,14.)+vec2(t*sp*.5,0.))-.5)*a*w*gu*.9;d.y+=cos(t*sp*.7+uv.x*11.)*a*.3*w*gu;}
+  else if(k.x<2.5){float b=sin(t*sp+fi*1.7)*.5+.5;b=b*b*(3.-2.*b);d-=(uv-r.xy)*vec2(.35,1.)*b*a*w*9.;d.y+=b*a*w*1.6;}
   else if(k.x<3.5){d.y+=sin(uv.x*95.+t*sp*2.2+n(uv*18.)*6.)*a*w;d.x+=sin(uv.y*150.+t*sp*1.3)*a*.35*w;}
-  else if(k.x<4.5){d.x+=(n(uv*vec2(3.,5.)+vec2(t*sp*.07,0.))-.5)*a*w*2.;d.y+=(n(uv*4.+vec2(0.,t*sp*.05))-.5)*a*w;}
-  else{glow+=w*(.5+.5*sin(t*sp+n(vec2(t*sp*.6,float(i)*3.))*3.))*k.w;}
+  else if(k.x<4.5){d.x+=(n(uv*vec2(3.,5.)+vec2(t*sp*.16,0.))-.5)*a*w*2.6+sin(t*sp*.33+uv.y*5.+fi)*a*w*.7;d.y+=(n(uv*4.+vec2(0.,t*sp*.11))-.5)*a*w*1.2;}
+  else if(k.x<5.5){glow+=w*(.42+.33*sin(t*sp+n(vec2(t*sp*.6,fi*3.))*3.)+.25*n(vec2(t*sp*2.3,fi*5.)))*k.w;}
+  else{float gu=wind*(.5+.7*n(vec2(t*.37,fi*5.3)));d.x+=((n(uv*vec2(52.,24.)+vec2(t*sp*.8,0.))-.5)*1.6+sin(t*sp*1.3+uv.y*38.+uv.x*12.)*.5)*a*w*gu;d.y+=(n(uv*vec2(28.,44.)+vec2(3.,t*sp*.6))-.5)*a*.7*w*gu;}
  }
  vec4 c=texture2D(T,clamp(uv+d*G,.001,.999));
  c.rgb+=glow*G*(c.rgb*vec3(.42,.3,.14)+vec3(.06,.035,.01));
@@ -863,8 +866,8 @@ void main(){vec2 d=vec2(0.);float glow=0.;
   ready=false;cv.classList.remove('on');host=null;if(!ok||!m||!m.length){cv.remove();return}
   try{if(!gl)init()}catch(e){ok=false;return}
   host=pic;pic.insertBefore(cv,img.nextSibling);
-  const R=new Float32Array(40),K=new Float32Array(40);m.slice(0,10).forEach((x,i)=>{R.set([x[1],x[2],x[3],x[4]],i*4);K.set([TY[x[0]],x[5],x[6],x[7]||0],i*4)});
-  const up=()=>{if(host!==pic)return;try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img)}catch(e){ok=false;return}gl.uniform1i(loc.T,0);gl.uniform1f(loc.G,1.45);gl.uniform1i(loc.N,Math.min(10,m.length));gl.uniform4fv(loc.R,R);gl.uniform4fv(loc.K,K);ready=true;size();draw(performance.now());if(on)cv.classList.add('on')};
+  const R=new Float32Array(MAXR*4),K=new Float32Array(MAXR*4);m.slice(0,MAXR).forEach((x,i)=>{R.set([x[1],x[2],x[3],x[4]],i*4);K.set([TY[x[0]]||0,x[5],x[6],x[7]||0],i*4)});
+  const up=()=>{if(host!==pic)return;try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img)}catch(e){ok=false;return}gl.uniform1i(loc.T,0);gl.uniform1f(loc.G,1.45);gl.uniform1i(loc.N,Math.min(MAXR,m.length));gl.uniform4fv(loc.R,R);gl.uniform4fv(loc.K,K);ready=true;size();draw(performance.now());if(on)cv.classList.add('on')};
   if(img.complete&&img.naturalWidth)up();else img.addEventListener('load',up,{once:true});
  }
  function draw(now){if(!ready||!ok)return;gl.uniform1f(loc.t,(now-t0)/1000);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}

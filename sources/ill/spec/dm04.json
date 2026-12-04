@@ -34,7 +34,7 @@
  {
   "id": "dm0401",
   "at": 1,
-  "to": 1,
+  "to": 3,
   "alt": "현관 옷걸이에 걸린 아버지의 모자와 어머니의 양산을 올려다보는 소년, 매트에 묻은 진흙과 발밑의 그림자",
   "tr": "fade",
   "fx": "dust:warm",
@@ -42,7 +42,16 @@
    0.62,
    0.4
   ],
-  "s": [],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.78
+   ]
+  ],
   "live": [
    {
     "k": "light",
@@ -55,5 +64,114 @@
   "scene": "Low-angle shot inside the entrance hallway of a prosperous old burgher house around 1895, by the glazed inner door: on a carved wooden coat rack in warm, gentle light hang a father's black hat and a mother's pale parasol, tidy and familiar. In the centre foreground, on the doormat on the checkered tile floor, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind and slightly from the side, looking up at the hat and parasol with a sad, shut-out expression; his boots are caked with mud that has smeared the mat, and a long dark shadow stretches from his feet across the tiles. Gold light on the rack, slate-blue shadow around the boy.",
   "uuid": "57328b6a-dfbf-4e41-b30e-b726110274fe",
   "check": "Matches 4.1: coat rack with the father's black hat and the mother's pale parasol in warm light; the boy seen from behind on the doormat, mud from his boots smeared on the mat and tiles, his shadow on the floor. Hat (x≈0.73) and parasol (x≈0.82) are right of centre, so f is set to 0.62 to keep boy and rack in the desktop crop. Daylight is still seen through the glazed door, brighter than the dusk of dm0400."
+ },
+ {
+  "id": "dm0404",
+  "at": 4,
+  "to": 6,
+  "alt": "저녁, 등불 아래 모여 앉은 가족의 방과 문턱에 홀로 서서 어두운 골목을 내다보는 소년",
+  "tr": "dark",
+  "fx": "dust:warm",
+  "f": [
+   0.36,
+   0.45
+  ],
+  "s": [
+   [
+    0.12,
+    0.42
+   ],
+   [
+    0.25,
+    0.4
+   ]
+  ],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.175,
+    "y": 0.4,
+    "rx": 0.07,
+    "ry": 0.09
+   },
+   {
+    "k": "fire",
+    "x": 0.675,
+    "y": 0.17,
+    "rx": 0.018,
+    "ry": 0.03
+   },
+   {
+    "k": "light",
+    "x": 0.675,
+    "y": 0.19,
+    "rx": 0.08,
+    "ry": 0.12
+   }
+  ],
+  "w": 1280,
+  "h": 960,
+  "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c2)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
+  "check": "4.4 저녁 기도에서 ‘그 둥근 원에서 떨어져 나왔다’: 불빛 속 가족(어머니·아버지·두 누이)과 문턱의 소년. 본래 1장 ‘두 세계’ 그림이라 문단에 없는 골목의 하녀들·모자 쓴 남자가 오른쪽에 보인다 → 새 그림(dm0402~dm0406)을 그리면 바꾼다. 4.5·4.6은 어머니(.12,.42)·아버지(.25,.4) 쪽으로 다가간다."
+ },
+ {
+  "id": "dm0407",
+  "at": 7,
+  "to": 10,
+  "alt": "비에 젖은 밤거리, 가로등에 기대어 휘파람을 부는 크로머와 불 켜진 창에서 내려다보는 소년",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.35,
+   0.42
+  ],
+  "s": [
+   [
+    0.66,
+    0.14
+   ],
+   [
+    0.6,
+    0.3
+   ],
+   [
+    0.19,
+    0.55
+   ]
+  ],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.16,
+    "y": 0.15,
+    "rx": 0.02,
+    "ry": 0.035
+   },
+   {
+    "k": "light",
+    "x": 0.16,
+    "y": 0.17,
+    "rx": 0.1,
+    "ry": 0.14
+   },
+   {
+    "k": "light",
+    "x": 0.66,
+    "y": 0.09,
+    "rx": 0.06,
+    "ry": 0.09
+   },
+   {
+    "k": "ripple",
+    "x": 0.2,
+    "y": 0.88,
+    "rx": 0.2,
+    "ry": 0.07
+   }
+  ],
+  "w": 1280,
+  "h": 960,
+  "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c4)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
+  "check": "4.7 ‘크로머는 우리 집 앞에서 휘파람을 불어 나를 불러냈다’: 가로등 아래 모자 쓴 크로머가 휘파람을 불고, 위층 불 켜진 창에 소년. 4.8~4.9는 창가의 소년 쪽, 4.10(크로머가 나오는 꿈)은 크로머에게 다가간다. 저금통·누이·꿈속의 칼은 그리지 않았다 → 새 그림(dm0408~dm0410)을 그리면 나눈다."
  }
 ]

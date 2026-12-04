@@ -43,6 +43,14 @@
     "y": 0.17,
     "rx": 0.13,
     "ry": 0.17
+   },
+   {
+    "k": "sway",
+    "x": 0.8,
+    "y": 0.1,
+    "rx": 0.1,
+    "ry": 0.07,
+    "g": 0.6
    }
   ],
   "scene": "Low-angle close view, looking up from the street at the top of the round-arched stone doorway of a prosperous old burgher house in a small southern German town about 1900. At the lower edge of the frame the top of a heavy dark wooden front door; above it, in the centre of the picture, the keystone of the arch carries an old stone coat of arms: a small shield with a weathered, barely recognisable bird-like shape, worn smooth by time and covered with several flaking layers of old paint. Plastered wall around it, the corner of a window with a white curtain at the upper side. No people. Late afternoon, warm ochre sunlight raking across the stone so that the worn relief casts soft slate-blue shadows. Quiet, enigmatic mood.",
@@ -68,6 +76,14 @@
     "y": 0.04,
     "rx": 0.13,
     "ry": 0.05
+   },
+   {
+    "k": "sway",
+    "x": 0.07,
+    "y": 0.6,
+    "rx": 0.05,
+    "ry": 0.2,
+    "g": 0.7
    }
   ],
   "scene": "Medium two-shot from the front on a cobbled street of a small southern German town about 1900, half-timbered gabled houses on both sides, an onion-domed church tower in the hazy distance, early afternoon after school, soft autumn sunlight. Two schoolboys walk side by side towards the viewer. On the left, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, carrying two books under his arm, speaks calmly and easily, his head slightly turned towards the smaller boy. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, with a leather school satchel on his back, looks up at him sideways, surprised and attentive. No other people near them. Quiet, thoughtful mood.",
@@ -148,6 +164,13 @@
     "y": 0.14,
     "rx": 0.15,
     "ry": 0.14
+   },
+   {
+    "k": "drift",
+    "x": 0.5,
+    "y": 0.1,
+    "rx": 0.2,
+    "ry": 0.08
    }
   ],
   "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
@@ -172,6 +195,20 @@
     "x": 0.81,
     "y": 0.55,
     "rx": 0.05,
+    "ry": 0.15
+   },
+   {
+    "k": "sway",
+    "x": 0.1,
+    "y": 0.12,
+    "rx": 0.1,
+    "ry": 0.12
+   },
+   {
+    "k": "sway",
+    "x": 0.9,
+    "y": 0.3,
+    "rx": 0.07,
     "ry": 0.15
    }
   ],
@@ -205,6 +242,14 @@
     "y": 0.92,
     "rx": 0.12,
     "ry": 0.06
+   },
+   {
+    "k": "sway",
+    "x": 0.87,
+    "y": 0.45,
+    "rx": 0.1,
+    "ry": 0.3,
+    "g": 0.6
    }
   ],
   "scene": "Medium two-shot from a low angle in a deserted back lane of a small southern German town about 1900, beside an old stone garden wall, under a grey overcast sky. On the left, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, hands in his trouser pockets, leans down over the smaller boy with a lazy, sly grin, not angry at all, speaking in a low voice. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, backed against the wall, shakes his head, pale and frightened, his hands clenched at his sides. No one else in sight. Oppressive, chilly mood, slate-blue shadows.",

@@ -39,6 +39,14 @@
     "y": 0.1,
     "rx": 0.14,
     "ry": 0.1
+   },
+   {
+    "k": "sway",
+    "x": 0.8,
+    "y": 0.45,
+    "rx": 0.05,
+    "ry": 0.25,
+    "g": 0.7
    }
   ],
   "scene": "(Existing picture supplied by the art director; original prompt not available to this illustrator. Content:) Dusk in a narrow cobbled alley of a small southern German town: the left side in deep blue shadow with a lit window, a rabbit hutch with two rabbits and a housemaid in a dark dress and white apron at a door; ahead the gold-lit half-timbered houses and a clock tower; the ten-year-old boy in a navy jacket, short trousers, grey stockings and black boots walks in the middle, where shadow meets light.",
@@ -259,6 +267,14 @@
     "y": 0.09,
     "rx": 0.11,
     "ry": 0.08
+   },
+   {
+    "k": "sway",
+    "x": 0.93,
+    "y": 0.2,
+    "rx": 0.06,
+    "ry": 0.2,
+    "g": 0.7
    }
   ],
   "scene": "Medium shot at dusk in a narrow cobbled alley of a small southern German town around 1895. In the centre, on the worn stone steps of a prosperous old burgher house, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots stands with one hand on the large brass handle of the heavy dark oak front door, which is half open and shows a plain, pale, orderly hallway inside. He does not go in: he has turned his head and looks back over his shoulder into the alley with longing, where lantern light, lit windows, deep blue shadows and distant passers-by make the dusk rich and mysterious.",

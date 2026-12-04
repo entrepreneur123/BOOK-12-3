@@ -32,6 +32,13 @@
     "y": 0.14,
     "rx": 0.03,
     "ry": 0.07
+   },
+   {
+    "k": "drift",
+    "x": 0.5,
+    "y": 0.1,
+    "rx": 0.14,
+    "ry": 0.07
    }
   ],
   "scene": "Medium two-shot on a quiet street of a larger German town about 1908 at dusk: old houses, one lit gas street lamp, damp cobblestones. Centre-left, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie, long trousers and a dark overcoat, has stopped in his solitary walk and half turns, surprised and guarded, hands in his coat pockets. Centre-right, a tall, sturdy youth of eighteen with short brown hair and an easy, teasing, uncle-like smile, wearing a dark student's jacket, white collar and a dark overcoat, steps towards him with one hand raised, calling to him. No one else on the street. Blue evening shadows, warm lamp glow.",
