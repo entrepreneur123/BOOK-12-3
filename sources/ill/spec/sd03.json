@@ -1,0 +1,82 @@
+[
+ {
+  "id": "sd0300",
+  "at": 0,
+  "to": 0,
+  "alt": "아침, 탁발하며 고요히 걷는 붓다 고타마와 길가에서 그를 알아보는 두 고행자",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a street on the edge of the city of Savatthi, near the entrance of a shady grove (the Jetavana). Walking slowly and humbly along the street, lost in thought, comes a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile, his free hand hanging still. At the side of the street, watching him in reverence, stand a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak. Soft morning light, peaceful mood.",
+  "check": ""
+ },
+ {
+  "id": "sd0301",
+  "at": 1,
+  "to": 1,
+  "alt": "저녁 숲에서 가르침을 들은 뒤 울기 시작하는 고빈다의 어깨에 손을 얹은 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in the Jetavana grove under great trees. In the background, small, a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, his face calm with a faint inward smile, sits teaching before a crowd of monks with shaven heads in simple saffron-yellow robes and listeners. In the foreground, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak rests his hand on the shoulder of a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, who has just given himself to the teaching and has begun to weep. Warm dusk light through leaves.",
+  "check": ""
+ },
+ {
+  "id": "sd0302",
+  "at": 2,
+  "to": 3,
+  "alt": "아침 숲길에서 붓다에게 말을 건네는 젊은 사마나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on a path in the Jetavana grove under mango trees. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands with his palms joined respectfully, speaking. Facing him, listening calmly, stands a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile. Nobody else near. Green shade with shafts of sunlight.",
+  "check": ""
+ },
+ {
+  "id": "sd0304",
+  "at": 4,
+  "to": 4,
+  "alt": "반쯤 미소 지으며 사마나를 바라보다 걸어서 멀어지는 붓다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same grove path under mango trees. a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile, half-smiling, looks back over his shoulder into the eyes of a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak for a last moment while already walking away down the path between the trees. The young ascetic stands still, watching him go. Soft green light.",
+  "check": ""
+ },
+ {
+  "id": "sd0305",
+  "at": 5,
+  "to": 5,
+  "alt": "숲 어귀에 혼자 선 싯다르타, 멀리 누런 옷의 승려들 사이에 선 고빈다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The edge of the Jetavana grove. In the foreground, seen from behind, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands alone, looking back into the grove. Far inside the grove, small among a group of monks with shaven heads in simple saffron-yellow robes, stands a young monk with a shaven head and no beard in a simple saffron-yellow robe, his back turned. Late morning light, a feeling of farewell.",
+  "check": ""
+ }
+]

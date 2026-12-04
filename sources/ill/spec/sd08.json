@@ -1,0 +1,82 @@
+[
+ {
+  "id": "sd0800",
+  "at": 0,
+  "to": 0,
+  "alt": "강 위로 굽은 야자나무 곁, 고개를 떨군 채 홀로 선 지친 사람(먼 풍경)",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. A tall coconut palm grows bent out over the bank. Small and far away at the foot of the palm stands a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, worn out, his head bowed and his eyes closed, one hand resting on the trunk. Wide, quiet view; the water flows calmly; nothing dramatic happens. Muted grey-green light.",
+  "check": ""
+ },
+ {
+  "id": "sd0801",
+  "at": 1,
+  "to": 1,
+  "alt": "야자나무 밑동에 쓰러져 깊이 잠든 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on the river bank under the bent coconut palm. At the foot of the palm, a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border lies curled on the grass in deep, peaceful sleep. Dusk light on the calm green river. Serene mood.",
+  "check": ""
+ },
+ {
+  "id": "sd0802",
+  "at": 2,
+  "to": 2,
+  "alt": "잠에서 깬 싯다르타와 맞은편에 앉아 곁을 지킨 누런 옷의 승려 고빈다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning under the bent coconut palm by the river. a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border, just awake, sits up on the grass, refreshed. Opposite him sits a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe, who has watched over his sleep, about to rise and take leave. Fresh morning light on the water.",
+  "check": ""
+ },
+ {
+  "id": "sd0803",
+  "at": 3,
+  "to": 3,
+  "alt": "길을 떠나는 고빈다의 뒷모습을 웃는 얼굴로 바라보는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The river bank in the morning. a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe walks away along the bank path, seen from behind. Sitting under the bent coconut palm, a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border watches him go with a smiling face. Bright, clear light.",
+  "check": ""
+ },
+ {
+  "id": "sd0804",
+  "at": 4,
+  "to": 5,
+  "alt": "아래로 흐르는 강물을 바라보며 웃는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, sparkling in the sun. On the bank, a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border sits looking down at the flowing water and laughs softly to himself, a feeling of love for the river on his face. Wide, gentle, luminous scene.",
+  "check": ""
+ }
+]

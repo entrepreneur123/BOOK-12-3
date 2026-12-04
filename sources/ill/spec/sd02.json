@@ -1,0 +1,82 @@
+[
+ {
+  "id": "sd0200",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁 길 위에서 흰옷을 가난한 브라만에게 건네는 싯다르타, 앞에서 기다리는 깡마른 사마나들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening on a dusty country road through scrubland. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak hands his folded white garment to a poor, thin old Brahmin in a ragged dhoti who receives it gratefully. A few steps ahead on the road wait a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak and three gaunt wandering ascetics, thin as sticks, with long matted hair and dry scraggly beards, wearing only loincloths. Low red evening sun, long shadows.",
+  "check": ""
+ },
+ {
+  "id": "sd0201",
+  "at": 1,
+  "to": 1,
+  "alt": "뙤약볕 아래 꼼짝 않고 선 고행자 싯다르타, 대숲 위를 나는 왜가리 한 마리",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Blazing midday sun over a dry clearing at the edge of a tall bamboo forest. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands utterly still in the full sun, eyes closed. A grey heron flies over the bamboo forest above him, wings spread. In the shade at the edge of the clearing sits a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, also motionless in meditation. Harsh white light, heat haze.",
+  "check": ""
+ },
+ {
+  "id": "sd0202",
+  "at": 2,
+  "to": 2,
+  "alt": "탁발 그릇을 들고 마을 길을 걸으며 이야기하는 두 고행자",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village lane of mud huts with thatched roofs in the morning. Walking side by side with empty wooden begging bowls in their hands: a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak, speaking earnestly, and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, listening. Soft morning light.",
+  "check": ""
+ },
+ {
+  "id": "sd0203",
+  "at": 3,
+  "to": 4,
+  "alt": "숲길에 멈춰 서서 놀란 고빈다와 담담히 말하는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A forest path among tall trees in late afternoon. a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak has stopped on the path, raising one hand in protest, his face frightened. Facing him, calm and serious, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak speaks. Slanting gold light through the leaves.",
+  "check": ""
+ },
+ {
+  "id": "sd0205",
+  "at": 5,
+  "to": 5,
+  "alt": "화를 내던 늙은 사마나 앞에 바짝 다가서 눈길을 붙잡는 싯다르타, 팔을 늘어뜨린 노인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A camp of ascetics in a forest clearing with a few rough leaf shelters. a gaunt, very old ascetic of about sixty with long matted white hair and a white beard, wearing only a loincloth has been shouting but now stands with his arms hanging limp, spellbound, beginning to bow. Very close in front of him, holding his gaze with full concentration, stands a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak. A little behind, astonished, stands a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak. Dusky green light.",
+  "check": ""
+ }
+]

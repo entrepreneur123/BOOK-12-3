@@ -224,6 +224,42 @@
    "md5": "58a0a89c25182ef74214b0c8eb6b76c1",
    "bytes": 83356507,
    "length_s": 517.83
+  },
+  "larka": {
+   "book": "siddhartha",
+   "file": "app/music/larka.mp4",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-01-AllegroModerato.flac",
+   "md5": "72a09d0670c4c949692874f9c743f7d3",
+   "md5_checked": "2026-12-04 내려받은 파일 md5가 archive.org 메타데이터 값과 같음",
+   "length_s": 371.67,
+   "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
+  },
+  "larkc": {
+   "book": "siddhartha",
+   "file": "app/music/larkc.mp4",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-03-MenuettoAllegretto.flac",
+   "md5": "3b66ce47e4ce71edd6f893927c827644",
+   "md5_checked": "2026-12-04 내려받은 파일 md5가 archive.org 메타데이터 값과 같음",
+   "length_s": 226.62,
+   "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
+  },
+  "lv18a": {
+   "book": "siddhartha",
+   "file": "app/music/lv18a.mp4",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-01-AllegroConBrio.flac",
+   "md5": "cc91efc27463ae473bfa47e8f783bf74",
+   "md5_checked": "2026-12-04 내려받은 파일 md5가 archive.org 메타데이터 값과 같음",
+   "length_s": 281.11,
+   "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
+  },
+  "k465c": {
+   "book": "siddhartha",
+   "file": "app/music/k465c.mp4",
+   "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-03-MinuettoAllegretto.flac",
+   "md5": "037ffbed662f9b3398daa7f022fb4e48",
+   "md5_checked": "2026-12-04 내려받은 파일 md5가 archive.org 메타데이터 값과 같음",
+   "length_s": 323.81,
+   "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
   }
  }
 }
