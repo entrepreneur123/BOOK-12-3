@@ -62,9 +62,13 @@ for _ in range(3):
 pal = cv2.cvtColor(cen[None].astype(np.uint8), cv2.COLOR_LAB2BGR)[0].astype(np.float32)
 hsv = cv2.cvtColor(pal[None].astype(np.uint8), cv2.COLOR_BGR2HSV)[0].astype(np.float32); hsv[:, 1] = np.minimum(255, hsv[:, 1] * 1.08)   # 안료 색을 살린다(회색으로 죽이지 않음)
 pal = cv2.cvtColor(hsv[None].clip(0, 255).astype(np.uint8), cv2.COLOR_HSV2BGR)[0].astype(np.float32) / 255
-paper = np.array([.80, .89, .93], np.float32)                  # BGR 크림색 화지
+paper = np.array([.72, .85, .94], np.float32)                  # BGR 따뜻한 크림색 화지(12-04: 참고 판화보다 차다는 지적으로 더 따뜻하게)
 L = pal.mean(1)
 pal = pal * (1 - .12 * L[:, None] ** 2) + paper * .12 * L[:, None] ** 2   # 아주 밝은 판만 종이 빛이 비침
+# 밝고 푸른 판(쌓인 눈의 그림자 면)은 종이 쪽으로 당긴다: 실제 판화는 흰 종이를 남기고 가장자리만 얕게 찍음
+ys = np.array([np.where(lbl == k)[0].mean() / h if (lbl == k).any() else 0 for k in range(a.plates)])   # 판이 놓인 높이
+blu = (L > .48) & (pal[:, 0] > pal[:, 2] + .03) & (ys > .55)            # 화면 아래쪽(땅)의 엷은 푸른 판 = 쌓인 눈의 그림자
+pal[blu] = pal[blu] * .5 + paper * .5
 order = np.argsort(-L)                                         # 밝은 판부터 찍는다
 
 # ③ 보카시 띠(하늘): 위쪽 가장자리에 닿고 넓은 판만, 세로 한 방향 그러데이션
@@ -81,9 +85,9 @@ def grain(seed):
     r = np.random.default_rng(seed)
     g = cv2.GaussianBlur(r.normal(0, 1, (h, w)).astype(np.float32), (0, 0), sigmaX=38, sigmaY=1.2)   # 가로 나뭇결
     g /= np.abs(g).max() + 1e-6
-    b = cv2.GaussianBlur(r.normal(0, 1, (h, w)).astype(np.float32), (0, 0), 30); b /= np.abs(b).max() + 1e-6  # 바렌 얼룩
+    b = cv2.GaussianBlur(r.normal(0, 1, (h, w)).astype(np.float32), (0, 0), 11); b /= np.abs(b).max() + 1e-6  # 바렌 얼룩(작게)
     f = cv2.GaussianBlur(r.normal(0, 1, (h, w)).astype(np.float32), (0, 0), .9)                      # 안료 알갱이
-    return 1 + .045 * g + .05 * b + .02 * f
+    return 1 + .045 * g + .035 * b + .025 * f
 out = np.ones((h, w, 3), np.float32) * paper
 for i, k in enumerate(order):
     m = (lbl == k).astype(np.float32)
@@ -122,10 +126,12 @@ if a.snow > 0:
 
 # ⑧ 화지 섬유 -------------------------------------------------------------------------
 fib = np.zeros((h, w), np.float32)
-for _ in range(N // 700):
+for _ in range(N // 420):
     x, y = rng.integers(0, w), rng.integers(0, h); Ln = rng.integers(5, 22); t = rng.random() * np.pi
     cv2.line(fib, (int(x), int(y)), (int(x + Ln * np.cos(t)), int(y + Ln * np.sin(t))), float(rng.uniform(.3, 1)), 1, cv2.LINE_AA)
 fib = cv2.GaussianBlur(fib, (0, 0), .6)
-out = out * (1 - .05 * fib[..., None]) + .035 * fib[..., None] * paper
+out = out * (1 - .07 * fib[..., None]) + .045 * fib[..., None] * paper
+rough = cv2.GaussianBlur(np.random.default_rng(a.seed + 5).normal(0, 1, (h, w)).astype(np.float32), (0, 0), 1.4)
+out = out * (1 + .03 * rough[..., None])                         # 거친 화지 결
 cv2.imwrite(a.dst, np.clip(out * 255, 0, 255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 90])
 print(a.dst, w, h, 'plates', a.plates)
