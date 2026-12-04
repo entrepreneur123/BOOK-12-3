@@ -5,15 +5,17 @@
   "to": 0,
   "alt": "학교를 빼먹고 서양화가의 화실에서 석고상을 데생하는 요조",
   "tr": "fade",
-  "fx": "dust:warm",
+  "fx": "",
   "f": [
    0.5,
    0.45
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of a Western-style painter's private studio in Tokyo about 1929, with a high north window, wooden easels, plaster casts of classical busts on stands and canvases leaning against the wall. Several art students in kimono and in suits draw at easels. In the centre a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono draws a plaster bust in charcoal on paper. Soft north light, floating dust. Quiet, absorbed mood.",
-  "check": ""
+  "scene": "A Western-style painter's studio in Tokyo with a high north window, easels and plaster busts on stands: several art students draw at easels, and in the middle a slender young man in a dark-blue kasuri kimono draws a plaster bust in charcoal. Quiet north light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0501",
@@ -26,10 +28,25 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.36,
+    0.41
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot inside a small Tokyo café of about 1929 near an art studio: bentwood chairs, marble-topped tables, a counter with bottles, electric lamps. At a table a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie raises a glass in a toast, talking loudly and grinning, while a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits opposite, arms folded and unfolded nervously, uneasy in the strange place. A waitress in kimono with a white apron in the background. Evening lamplight. Rakish mood.",
-  "check": ""
+  "scene": "A small Tokyo café with bentwood chairs, marble tables and a counter with bottles, evening lamps: at a table a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit raises a glass and talks loudly, while a slender young man in a dark-blue kasuri kimono sits opposite, uneasy, arms folded. A waitress in kimono and white apron in the background.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "shots": {
+   "2": [
+    0.18,
+    0.22,
+    0.56,
+    0.68
+   ]
+  }
  },
  {
   "id": "nn0503",
@@ -44,8 +61,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot inside a crowded Tokyo streetcar of about 1929, wooden interior with leather hand straps and a uniformed conductor with a ticket punch in the background. a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie stands holding a strap and chatting incessantly, holding a wallet, and a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono stands close beside him, relieved, letting him do the talking. City buildings passing in the windows. Busy daylight.",
-  "check": ""
+  "scene": "Inside a crowded wooden Tokyo streetcar with hanging leather straps, a uniformed conductor at the back: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit holds a strap and a wallet, chatting, and a slender young man in a dark-blue kasuri kimono stands close beside him, relieved. City buildings in the windows.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0504",
@@ -58,10 +77,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.5,
+    0.66
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of a secret study circle in a small, shabby Tokyo rented room at night about 1930: a dozen young men in kimono and student clothes sit cross-legged around a low table with pamphlets and books, earnest and serious; a lecturer explains from a book. Curtains are drawn, a single bare light bulb. At the side a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono makes a joke and two of the young men are laughing. Secret, conspiratorial mood.",
-  "check": ""
+  "scene": "A small shabby rented room at night with curtains drawn and a single bare light bulb: a dozen young men in kimono and student clothes sit around a low table with pamphlets while one explains from a book; at the side a slender young man in a dark-blue kasuri kimono makes a joke and two of them laugh.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0506",
@@ -74,9 +100,16 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.41,
+    0.56
+   ]
+  ],
   "live": [],
-  "scene": "Wide shot of a dim, bare room in an old Tokyo boarding house about 1930: faded tatami, a single student uniform hanging on the wall, a folded futon in the corner and almost nothing else. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape kneels wrapping a few belongings in a cloth bundle (furoshiki) to take to the pawnshop, alone. Weak light through a dirty paper window. Bleak, lonely mood.",
-  "check": ""
+  "scene": "A dim bare room in an old Tokyo boarding house: faded tatami, one student uniform hanging on the wall, a folded futon in the corner, almost nothing else. a slender young man in a dark-blue kasuri kimono and a dark student cape kneels alone, wrapping a few belongings in a cloth bundle. Weak light from a dirty paper window.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

@@ -1,0 +1,1553 @@
+{
+ "_note": "본문 장면에 맞춰 그린 삽화의 명세.",
+ "partial": {},
+ "pics": [
+  {
+   "id": "nn0100",
+   "ch": 1,
+   "at": 0,
+   "to": 1,
+   "alt": "연못가에서 여자들에게 둘러싸여 고개를 갸웃하고 웃는, 굵은 줄무늬 하카마를 입은 아이(첫 번째 사진)",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.57,
+     0.34
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "a small boy with cropped black hair in a coarse-striped hakama stands by a garden pond with stones and a pine, among many girls and young women in kimono posed stiffly as for a photograph; his head is tilted to one side and his small hands are clenched into fists. Overcast day, a large country house behind.",
+   "check": ""
+  },
+  {
+   "id": "nn0102",
+   "ch": 1,
+   "at": 2,
+   "to": 2,
+   "alt": "가슴 주머니에 흰 손수건을 꽂고 등나무 의자에 다리를 꼬고 앉아 웃는 잘생긴 학생(두 번째 사진)",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A handsome young student in a black stand-collar uniform with a white handkerchief in the breast pocket sits in a rattan chair with his legs crossed, smiling lightly, against a plain grey photographer's backdrop. Nothing else.",
+   "check": ""
+  },
+  {
+   "id": "nn0103",
+   "ch": 1,
+   "at": 3,
+   "to": 5,
+   "alt": "벽이 세 군데 허물어진 더러운 방 한구석에서 작은 화로에 두 손을 쬐는, 머리가 센 남자(세 번째 사진)",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.62,
+     0.5
+    ],
+    [
+     0.12,
+     0.48
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A very dirty bare room with old tatami; the clay wall has crumbled away in three places showing the bamboo lath. In the corner a thin man with greying hair in a shabby dark kimono sits holding both hands over a small round charcoal brazier, expressionless. Dim grey light from a paper window.",
+   "check": ""
+  },
+  {
+   "id": "nn0200",
+   "ch": 2,
+   "at": 0,
+   "to": 0,
+   "alt": "시골 정거장의 육교를 신이 나서 오르내리는 아이",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small country railway station in snowy northern mountains: a wooden station building, two tracks, a small black steam locomotive, and a roofed wooden footbridge over the tracks. On the footbridge stairs a small boy with cropped black hair in a dark kimono climbs happily. A few travellers on the platform. Clear winter day.",
+   "check": ""
+  },
+  {
+   "id": "nn0201",
+   "ch": 2,
+   "at": 1,
+   "to": 1,
+   "alt": "학교에서 돌아온 아이에게 배고프지 않으냐며 콩과자와 카스텔라를 내미는 집안 사람들",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside a large old country house, a wide tatami room by the entrance: a small boy with cropped black hair in a dark kimono home from school with a cloth satchel, surrounded by grown-up women of the household in kimono who offer him a lacquer tray of sweet beans and a plate of castella cake. Afternoon light through shoji.",
+   "check": ""
+  },
+  {
+   "id": "nn0202",
+   "ch": 2,
+   "at": 2,
+   "to": 2,
+   "alt": "어둑한 방에서 열 명쯤 되는 식구가 저마다의 밥상을 두 줄로 놓고 묵묵히 밥을 먹는 장면, 맨 끝자리의 막내",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A long dim tatami room in an old country house: about ten family members in dark kimono sit in two facing rows, each before a small black lacquer meal tray, eating in silence. At the far end of one row sits a small boy with cropped black hair in a dark kimono, small and stiff. One window at the side.",
+   "check": ""
+  },
+  {
+   "id": "nn0203",
+   "ch": 2,
+   "at": 3,
+   "to": 4,
+   "alt": "밤마다 이불 속에서 뒤척이며 불안에 떠는 아이",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.73,
+     0.78
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dark tatami bedroom at night: a small boy with cropped black hair in a white sleeping kimono lies awake curled up in a futon on the floor. A shoji window pale blue with moonlight, a folding screen. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0205",
+   "ch": 2,
+   "at": 5,
+   "to": 5,
+   "alt": "겉으로는 웃는 얼굴로 식구들 앞에서 익살을 부리는 아이",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A tatami living room in a country house on a lamplit evening: a small boy with cropped black hair in a dark kimono clowns with arms flung out in a funny pose, while several family members in kimono sitting on the tatami laugh.",
+   "check": ""
+  },
+  {
+   "id": "nn0206",
+   "ch": 2,
+   "at": 6,
+   "to": 6,
+   "alt": "다들 진지한 가족사진 속에서 혼자만 얼굴을 일그러뜨리고 웃는 아이",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A large family posing for a formal group photograph in front of the veranda of a big country house: parents and many brothers and sisters in formal kimono and hakama in stiff rows, all serious. In the front row a small boy with cropped black hair in a dark kimono alone twists his face into a crooked grin. Plain daylight.",
+   "check": ""
+  },
+  {
+   "id": "nn0207",
+   "ch": 2,
+   "at": 7,
+   "to": 7,
+   "alt": "부엌 앞 마루에서 하인과 하녀들에게까지 필사적으로 익살을 부리는 아이",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The big earthen-floored kitchen of an old country house with a clay cooking stove, wooden tubs and hanging pots: on the raised wooden floor a small boy with cropped black hair in a dark kimono dances comically, and several maids in work kimono with tied-back sleeves and a manservant laugh at him.",
+   "check": ""
+  },
+  {
+   "id": "nn0300",
+   "ch": 3,
+   "at": 0,
+   "to": 1,
+   "alt": "상경 전날 밤 객실에 아이들을 모아 놓고 선물을 물어 수첩에 적는 아버지, 대답을 못 하는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.21,
+     0.44
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The formal guest room of a country house at night, a lamp and a tokonoma alcove with a hanging scroll: a dignified father in dark kimono and haori sits holding a small notebook; his children in kimono kneel in a row before him, and at the end a small boy with cropped black hair in a dark kimono looks down, silent.",
+   "check": ""
+  },
+  {
+   "id": "nn0302",
+   "ch": 3,
+   "at": 2,
+   "to": 2,
+   "alt": "한밤중에 살그머니 객실로 가 서랍 속 아버지의 수첩에 연필로 ‘사자춤’이라고 적는 아이",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The dark guest room at night: a small boy with cropped black hair in a white sleeping kimono kneels secretly by a low writing desk with its drawer open, writing in a small notebook with a pencil, glancing at the sliding door. Faint moonlight through the shoji. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0303",
+   "ch": 3,
+   "at": 3,
+   "to": 3,
+   "alt": "수업 시간에 만화를 그려 아이들을 웃기는 요조",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A wooden elementary school classroom with rows of desks and a blackboard; the teacher at the front has his back turned. In the middle a small boy with cropped black hair in a dark kimono secretly holds up a funny drawing from his notebook and the boys around him hold back laughter. Daylight through tall windows.",
+   "check": ""
+  },
+  {
+   "id": "nn0304",
+   "ch": 3,
+   "at": 4,
+   "to": 4,
+   "alt": "아무에게도 말하지 못하고 해 질 녘 빈 툇마루에 홀로 앉은 아이",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The long wooden veranda of an old country house at dusk, seen from the darkening garden with a bare tree: far along the veranda a small boy with cropped black hair in a dark kimono sits alone hugging his knees, the shoji behind him shut. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0305",
+   "ch": 3,
+   "at": 5,
+   "to": 5,
+   "alt": "연설회가 끝난 밤, 연설회를 헐뜯으며 눈길을 걸어 돌아가는 사람들",
+   "tr": "slide",
+   "fx": "snow",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A snowy country road at night, the lamps of a small town behind: groups of men in dark coats, hats and capes walk home through the snow from a meeting, talking among themselves; among them, beside two servants, walks a small boy with cropped black hair in a dark kimono in a small cape. Falling snow as evenly sized round white gofun dots; settled snow as plain flat white shapes.",
+   "check": ""
+  },
+  {
+   "id": "nn0400",
+   "ch": 4,
+   "at": 0,
+   "to": 0,
+   "alt": "푸른 바다를 등지고 산벚나무가 늘어선 벚꽃 모래밭 교정의 중학교",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A seaside middle school in the north in spring: a long wooden two-storey school building and a sandy schoolyard lined with more than twenty large mountain cherry trees in blossom, the deep blue sea behind. Tiny figures of students in black uniforms.",
+   "check": ""
+  },
+  {
+   "id": "nn0401",
+   "ch": 4,
+   "at": 1,
+   "to": 1,
+   "alt": "익살로 반을 웃기는 요조와 입을 가리고 웃는 선생님",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A wooden middle-school classroom: a slender schoolboy in a black stand-collar school uniform stands by his desk making a comic gesture, the class of boys in black uniforms laughs, and the teacher in a dark suit at the front covers his mouth to hide his laughter.",
+   "check": ""
+  },
+  {
+   "id": "nn0402",
+   "ch": 4,
+   "at": 2,
+   "to": 3,
+   "alt": "철봉을 향해 뛰었다가 일부러 모래밭에 엉덩방아를 찧은 요조의 등을 다케이치가 쿡쿡 찌르며 속삭이는 장면",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.58,
+     0.73
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The sandy schoolyard of a seaside middle school, an iron horizontal bar, cherry trees and the sea beyond: a slender schoolboy in a white shirt and dark trousers gets up from the sand brushing his trousers while boys laugh; just behind him a thin, puny, pale schoolboy in the same black uniform pokes him in the back and whispers.",
+   "check": ""
+  },
+  {
+   "id": "nn0404",
+   "ch": 4,
+   "at": 4,
+   "to": 5,
+   "alt": "비 오는 날 이층 방에서 다케이치를 무릎에 눕히고 솜으로 귀를 닦아 주는 요조",
+   "tr": "dark",
+   "fx": "rain",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.66,
+     0.43
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small upstairs tatami room in a seaside town, early-summer rain on the window: a slender schoolboy in a black stand-collar school uniform sits on the tatami and a thin, puny, pale schoolboy in the same black uniform lies with his head on the first boy's lap while he cleans the other's ear with a wad of cotton, a small bottle beside them.",
+   "check": "",
+   "amb": "rain"
+  },
+  {
+   "id": "nn0406",
+   "ch": 4,
+   "at": 6,
+   "to": 7,
+   "alt": "이층 방에서 원색판 그림을 내보이는 다케이치와 책꽂이의 화집을 펼쳐 보이는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.66,
+     0.53
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same small upstairs tatami room with a low desk and a bookshelf: a thin, puny, pale schoolboy in the same black uniform proudly holds up a colour picture of a painted self-portrait of a bearded man with swirling brushstrokes, and a slender schoolboy in a black stand-collar school uniform sits beside him with a large art book open on his knees. Both lean in, excited.",
+   "check": "",
+   "shots": {
+    "7": [
+     0.02,
+     0.02,
+     0.98,
+     0.98
+    ]
+   }
+  },
+  {
+   "id": "nn0408",
+   "ch": 4,
+   "at": 8,
+   "to": 8,
+   "alt": "남몰래 그린 음산한 자화상을 벽장 깊숙이 넣는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small upstairs tatami room in the evening, a lamp on the low desk: a slender schoolboy in a black stand-collar school uniform kneels at an open closet with stacked futons and pushes a small dark painted self-portrait deep inside. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0500",
+   "ch": 5,
+   "at": 0,
+   "to": 0,
+   "alt": "학교를 빼먹고 서양화가의 화실에서 석고상을 데생하는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A Western-style painter's studio in Tokyo with a high north window, easels and plaster busts on stands: several art students draw at easels, and in the middle a slender young man in a dark-blue kasuri kimono draws a plaster bust in charcoal. Quiet north light.",
+   "check": ""
+  },
+  {
+   "id": "nn0501",
+   "ch": 5,
+   "at": 1,
+   "to": 2,
+   "alt": "화실 근처 카페에서 5엔으로 술을 마시자며 요조를 끌고 간 호리키",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.36,
+     0.41
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small Tokyo café with bentwood chairs, marble tables and a counter with bottles, evening lamps: at a table a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit raises a glass and talks loudly, while a slender young man in a dark-blue kasuri kimono sits opposite, uneasy, arms folded. A waitress in kimono and white apron in the background.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.18,
+     0.22,
+     0.56,
+     0.68
+    ]
+   }
+  },
+  {
+   "id": "nn0503",
+   "ch": 5,
+   "at": 3,
+   "to": 3,
+   "alt": "전차 안에서 호리키에게 지갑을 맡기고 함께 가는 요조",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside a crowded wooden Tokyo streetcar with hanging leather straps, a uniformed conductor at the back: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit holds a strap and a wallet, chatting, and a slender young man in a dark-blue kasuri kimono stands close beside him, relieved. City buildings in the windows.",
+   "check": ""
+  },
+  {
+   "id": "nn0504",
+   "ch": 5,
+   "at": 4,
+   "to": 5,
+   "alt": "좁은 방에서 몰래 열리는 공산주의 독서회, 익살로 분위기를 누그러뜨리는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.66
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small shabby rented room at night with curtains drawn and a single bare light bulb: a dozen young men in kimono and student clothes sit around a low table with pamphlets while one explains from a book; at the side a slender young man in a dark-blue kasuri kimono makes a joke and two of them laugh.",
+   "check": ""
+  },
+  {
+   "id": "nn0506",
+   "ch": 5,
+   "at": 6,
+   "to": 7,
+   "alt": "낡은 하숙의 어둑한 방에서 전당포로 가져갈 짐을 꾸리는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.41,
+     0.56
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dim bare room in an old Tokyo boarding house: faded tatami, one student uniform hanging on the wall, a folded futon in the corner, almost nothing else. a slender young man in a dark-blue kasuri kimono and a dark student cape kneels alone, wrapping a few belongings in a cloth bundle. Weak light from a dirty paper window.",
+   "check": ""
+  },
+  {
+   "id": "nn0600",
+   "ch": 6,
+   "at": 0,
+   "to": 0,
+   "alt": "모든 것에서 도망쳐 밤거리를 홀로 걷는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dark narrow Tokyo back street at night with wooden houses and closed shutters and one street lamp: a slender young man in a dark-blue kasuri kimono and a dark student cape walks away alone, seen from behind, small in the frame. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0601",
+   "ch": 6,
+   "at": 1,
+   "to": 1,
+   "alt": "긴자의 큰 카페, 취객과 여급들 틈에서 “걱정할 것 없어요” 하고 말하는 여급",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A large glittering Ginza café about 1930 with chandeliers, many tables of men in suits and waitresses in kimono with white aprons: at a table in front a slender young man in a dark-blue kasuri kimono and a dark student cape sits alone, and a thin young café waitress in a plain worn kimono with a white apron bends to speak to him kindly.",
+   "check": ""
+  },
+  {
+   "id": "nn0602",
+   "ch": 6,
+   "at": 2,
+   "to": 2,
+   "alt": "혼조의 목수 집 이층 쓰네코의 방, 말 없는 쓸쓸함을 두른 여자 곁에서 처음으로 마음을 놓는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small poor upstairs tatami room in a carpenter's house at night, one dim electric bulb with a paper shade, a mirror stand, a kettle on a tiny brazier: a thin young café waitress in a plain worn kimono sits quietly by the brazier, and a slender young man in a dark-blue kasuri kimono sits near her, at ease. Deep quiet shadows.",
+   "check": ""
+  },
+  {
+   "id": "nn0603",
+   "ch": 6,
+   "at": 3,
+   "to": 3,
+   "alt": "아침, 다시 익살꾼으로 돌아가 쓰네코를 웃기고 서둘러 방을 나서는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same small upstairs room in pale morning light: a slender young man in a dark-blue kasuri kimono and a dark student cape stands at the top of the narrow stairs about to hurry down, turning back with a joking grin, while a thin young café waitress in a plain worn kimono sits by the window laughing a little.",
+   "check": ""
+  },
+  {
+   "id": "nn0604",
+   "ch": 6,
+   "at": 4,
+   "to": 4,
+   "alt": "카페에서 쓰네코를 두고 ‘궁상맞은 여자’라며 입을 비죽이는 호리키, 벼락을 맞은 듯한 요조",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A booth in the big Ginza café at night: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit pulls a sour face and turns away from a thin young café waitress in a plain worn kimono with a white apron who sits beside him with her eyes lowered; across the table, another waitress beside him, a slender young man in a dark-blue kasuri kimono and a dark student cape stares at her, stunned.",
+   "check": ""
+  },
+  {
+   "id": "nn0605",
+   "ch": 6,
+   "at": 5,
+   "to": 5,
+   "alt": "찻집에서 지갑을 열자 동전 세 닢, “겨우 그것뿐?” 하고 들여다보는 쓰네코",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small table in a modest coffee shop in the morning, two empty milk glasses: a slender young man in a dark-blue kasuri kimono and a dark student cape holds open a small worn purse with only three copper coins in it, and a thin young café waitress in a plain worn kimono leans over to look into it.",
+   "check": ""
+  },
+  {
+   "id": "nn0606",
+   "ch": 6,
+   "at": 6,
+   "to": 6,
+   "alt": "밤의 가마쿠라 바다, 아무도 없는 바위 기슭",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The empty sea shore at Kamakura at night: dark rocks in front, black waves with white foam, the distant line of the bay and hills, a pale moon behind thin cloud. No people anywhere.",
+   "check": ""
+  },
+  {
+   "id": "nn0607",
+   "ch": 6,
+   "at": 7,
+   "to": 7,
+   "alt": "요코하마 검사국에서 손수건으로 입을 가리고 가짜 기침을 하는 요조와 조용히 미소 짓는 검사",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A plain prosecutor's office in Yokohama with a wooden desk, papers and a tall window: a calm prosecutor in a dark suit sits behind the desk, smiling faintly; on a chair before him a slender young man in a dark-blue kasuri kimono and a dark student cape covers his mouth with a white handkerchief, coughing, glancing sideways.",
+   "check": ""
+  },
+  {
+   "id": "nn0608",
+   "ch": 6,
+   "at": 8,
+   "to": 8,
+   "alt": "검사국 대기실 긴 의자에서 넙치를 기다리는 요조, 높은 창 너머 저녁놀과 갈매기",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A bare waiting room in a public prosecutor's office with a long wooden bench along a plaster wall: a slender young man in a dark-blue kasuri kimono and a dark student cape sits alone on the bench, hunched. Above and behind him a high window shows an orange and violet evening sky with seagulls.",
+   "check": ""
+  },
+  {
+   "id": "nn0700",
+   "ch": 7,
+   "at": 0,
+   "to": 1,
+   "alt": "넙치 집 이층 다다미 석 장짜리 방, 고타쓰에 파묻혀 헌 잡지를 읽는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.41,
+     0.5
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A tiny three-mat upstairs room in a cramped house in winter: a low kotatsu table with a quilt, a pile of old magazines, a small window. a slender young man in a dark-blue kasuri kimono sits buried in the kotatsu, listlessly reading an old magazine. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0702",
+   "ch": 7,
+   "at": 2,
+   "to": 3,
+   "alt": "드물게 술병이 놓인 밥상에서 “어쩔 셈입니까, 앞으로” 하고 묻는 넙치",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.38,
+     0.42
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A low dining table downstairs in a small house in the evening, a sake flask and a plate of sliced raw tuna, a hanging lamp: a stocky middle-aged man in a dark kimono leans forward, asking something with a sly look, and a slender young man in a dark-blue kasuri kimono sits stiffly across from him.",
+   "check": "",
+   "shots": {
+    "3": [
+     0.36,
+     0.3,
+     0.9,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "nn0704",
+   "ch": 7,
+   "at": 4,
+   "to": 4,
+   "alt": "새벽녘, 편지를 남기고 넙치의 집에서 몰래 빠져나가는 요조",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A narrow Tokyo lane of low wooden houses at dawn: a slender young man in a dark-blue kasuri kimono and a dark student cape slips out of a small dusty antique shop through its sliding lattice door, closing it softly behind him. Cold blue dawn. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn0705",
+   "ch": 7,
+   "at": 5,
+   "to": 5,
+   "alt": "아사쿠사 호리키의 집, 노모가 내온 단팥죽을 먹는 호리키 곁에서 버림받은 듯 앉은 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The plain upstairs room of a small house in Asakusa: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit eats a bowl of sweet red-bean soup with relish while his old mother in a grey kimono kneels by with a tray; a slender young man in a dark-blue kasuri kimono and a dark student cape sits a little apart holding his own bowl, looking left out.",
+   "check": ""
+  },
+  {
+   "id": "nn0706",
+   "ch": 7,
+   "at": 6,
+   "to": 6,
+   "alt": "호리키의 방을 찾아온 키 크고 마른 잡지사 여자 시즈코, 입구 가까운 구석에 앉은 모습",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same plain upstairs room: a tall, thin woman in a striped kimono sits politely in the corner near the entrance, a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit reads a telegram with a scowl, and a slender young man in a dark-blue kasuri kimono and a dark student cape sits nearby looking toward the woman. Late afternoon.",
+   "check": ""
+  },
+  {
+   "id": "nn0800",
+   "ch": 8,
+   "at": 0,
+   "to": 0,
+   "alt": "고엔지의 아파트에서 다섯 살 난 시게코에게 만화를 그려 주는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small tidy tatami room in a modest Koenji apartment, afternoon light from a window, a small cupboard: a slender young man in a dark-blue kasuri kimono draws a funny cartoon at a low table and a little girl with a bobbed haircut in a small kimono leans on the table beside him, delighted. No animals.",
+   "check": ""
+  },
+  {
+   "id": "nn0801",
+   "ch": 8,
+   "at": 1,
+   "to": 2,
+   "alt": "“아빠, 기도를 하면 하느님이 뭐든지 주신다는 게 정말이야?” 하고 묻는 시게코",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.65,
+     0.39
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same small apartment room at dusk, a paper lamp just lit: a little girl with a bobbed haircut in a small kimono kneels on the tatami looking up and asking something earnestly, and a slender young man in a dark-blue kasuri kimono sits facing her, troubled.",
+   "check": ""
+  },
+  {
+   "id": "nn0803",
+   "ch": 8,
+   "at": 3,
+   "to": 4,
+   "alt": "다시 찾아와 설교하듯 말하는 호리키, 식은땀을 닦으며 웃는 요조",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.31,
+     0.43
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small Koenji apartment room in the afternoon: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit sits cross-legged with a self-important air, wagging a finger, lecturing; across from him a slender young man in a dark-blue kasuri kimono wipes his face with a handkerchief, smiling awkwardly.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.02,
+     0.02,
+     0.98,
+     0.98
+    ]
+   }
+  },
+  {
+   "id": "nn0805",
+   "ch": 8,
+   "at": 5,
+   "to": 5,
+   "alt": "싸고 독한 술을 파는 허름한 선술집에서 혼자 마시는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A shabby cheap drinking stall at night with a counter, small cups and a hanging lantern, a few rough labourers at the far end: a slender young man in a dark-blue kasuri kimono sits hunched alone at the counter holding a cup.",
+   "check": ""
+  },
+  {
+   "id": "nn0806",
+   "ch": 8,
+   "at": 6,
+   "to": 6,
+   "alt": "가늘게 연 문틈으로 보이는, 흰 토끼 새끼를 쫓는 시즈코와 시게코",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Seen through the narrow gap of a slightly opened door into a small lamplit apartment room at night: a tall, thin woman in a striped kimono and a little girl with a bobbed haircut in a small kimono laugh as they chase a little white rabbit across the tatami. In the dark foreground only the shoulder and hand of a man in a dark-blue kasuri kimono holding the door.",
+   "check": ""
+  },
+  {
+   "id": "nn0900",
+   "ch": 9,
+   "at": 0,
+   "to": 1,
+   "alt": "교바시 근처 스탠드바, 카운터 안의 마담과 단골들 틈에서 술을 받는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.27,
+     0.54
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small stand bar near Kyobashi at night with a narrow wooden counter, stools, shelves of bottles and a hanging lamp: behind the counter stands a small woman with her hair pinned up in a dark kimono; two customers in suits laugh at the counter and one pours a drink for a slender young man in a dark-blue kasuri kimono on a stool.",
+   "check": ""
+  },
+  {
+   "id": "nn0902",
+   "ch": 9,
+   "at": 2,
+   "to": 2,
+   "alt": "바 이층의 다다미방에서 싸구려 잡지에 실을 만화를 그리는 요조",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small upstairs tatami room above the bar: a slender young man in a dark-blue kasuri kimono lies on his stomach drawing cartoons on sheets of paper, sheets scattered around, a glass and a bottle beside him. A small window with the night street outside.",
+   "check": ""
+  },
+  {
+   "id": "nn0903",
+   "ch": 9,
+   "at": 3,
+   "to": 3,
+   "alt": "몹시 추운 밤, 담배 가게 앞 맨홀에 빠진 요조를 끌어 올리는 요시코",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A cold Tokyo street on a freezing winter night in front of a tiny tobacco shop with a lit window: a slender young man in a dark-blue kasuri kimono is being pulled up out of an open manhole in the road by a slender young woman with very fair skin in a plain light kimono, who holds his arm with both hands.",
+   "check": ""
+  },
+  {
+   "id": "nn0904",
+   "ch": 9,
+   "at": 4,
+   "to": 5,
+   "alt": "저녁 해가 비치는 담배 가게 앞, “마셨다니, 거짓말” 하며 웃는 요시코",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.36,
+     0.55
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A narrow Tokyo street of low wooden houses at sunset: on the left a tiny tobacco shop with its front open and a small glass counter; behind the counter sits a slender young woman with very fair skin in a plain light kimono, smiling; in front of the counter stands a slender young man in a dark-blue kasuri kimono, leaning on it, his face reddened by the low evening sun. No other people.",
+   "check": ""
+  },
+  {
+   "id": "nn1000",
+   "ch": 10,
+   "at": 0,
+   "to": 1,
+   "alt": "쓰키지의 작은 목조 아파트 아래층 방, 만화를 그리는 요조와 곁의 어린 신부 요시코",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.6,
+     0.51
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small ground-floor room in a little wooden apartment house in Tsukiji, soft daylight: a slender young man in a dark-blue kasuri kimono draws a cartoon at a low desk and a slender young woman with very fair skin in a plain light kimono sits close beside him, watching him trustingly.",
+   "check": "",
+   "shots": {
+    "1": [
+     0.02,
+     0.02,
+     0.98,
+     0.98
+    ]
+   }
+  },
+  {
+   "id": "nn1002",
+   "ch": 10,
+   "at": 2,
+   "to": 4,
+   "alt": "무더운 여름밤 아파트 옥상에서 소주를 마시며 낱말 놀이를 하는 호리키와 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.68,
+     0.55
+    ],
+    [
+     0.36,
+     0.53
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The flat rooftop of a small wooden apartment house on a hot hazy summer night, city roofs and distant lights below: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a crumpled cotton yukata and a slender young man in a dark-blue kasuri kimono sit facing each other with a big bottle of cheap shochu and two cups, talking tensely.",
+   "check": ""
+  },
+  {
+   "id": "nn1005",
+   "ch": 10,
+   "at": 5,
+   "to": 5,
+   "alt": "계단 중간에 우뚝 멈춰 선 요조와 아래를 가리키는 호리키(창 안은 보이지 않음)",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dark narrow wooden staircase inside a small apartment house at night: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a crumpled cotton yukata stands halfway down pointing silently downward, and a slender young man in a dark-blue kasuri kimono stands frozen behind him gripping the handrail. Only a faint light from below; what they see is out of the picture.",
+   "check": ""
+  },
+  {
+   "id": "nn1006",
+   "ch": 10,
+   "at": 6,
+   "to": 6,
+   "alt": "옥상에 홀로 드러누운 요조와 누에콩 접시를 들고 멍하니 서 있는 요시코",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The dark rooftop of the small apartment house late on a summer night, distant city lights: a thin young man with grey-streaked hair in a dark-blue kasuri kimono sits alone on the boards with a cup, head bowed, and behind him a slender young woman with very fair skin in a plain light kimono stands motionless holding a plate heaped with boiled broad beans.",
+   "check": ""
+  },
+  {
+   "id": "nn1100",
+   "ch": 11,
+   "at": 0,
+   "to": 1,
+   "alt": "아침부터 소주를 마시는 요조와 부르면 움찔하는 요시코",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.62,
+     0.56
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small ground-floor apartment room on a grey morning: a thin young man with grey-streaked hair in a dark-blue kasuri kimono sits slumped at a low table drinking from a cup, papers scattered face down; in the doorway a slender young woman with very fair skin in a plain light kimono stands timidly, looking at him anxiously.",
+   "check": ""
+  },
+  {
+   "id": "nn1102",
+   "ch": 11,
+   "at": 2,
+   "to": 2,
+   "alt": "세밑 밤, 불이 꺼진 어두운 방",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small dark Japanese room at night at the end of the year, the lamp off, a futon on the tatami, cold moonlight through the window making a pale square on the floor. Nothing else.",
+   "check": ""
+  },
+  {
+   "id": "nn1103",
+   "ch": 11,
+   "at": 3,
+   "to": 3,
+   "alt": "사흘 만에 깨어난 요조의 머리맡에 몹시 언짢은 얼굴로 앉은 넙치와 교바시의 마담",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small apartment room in pale daylight: a thin young man with grey-streaked hair in a white sleeping kimono lies in a futon, just waking; at his pillow sits a stocky middle-aged man in a dark kimono with a sour face, talking, and beside him a small woman with her hair pinned up in a dark kimono listens.",
+   "check": ""
+  },
+  {
+   "id": "nn1104",
+   "ch": 11,
+   "at": 4,
+   "to": 4,
+   "alt": "큰 눈이 내린 밤 긴자 뒷골목에서 쪼그려 앉아 눈으로 얼굴을 씻으며 우는 요조",
+   "tr": "slide",
+   "fx": "snow",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A narrow back alley in Ginza on a night of heavy snow, low dark wooden buildings with snow on the eaves, one street lamp: in the middle of the alley a thin young man with grey-streaked hair in a dark-blue kasuri kimono crouches alone in the snow, seen from behind, his hands raised to his face. No other people. Falling snow as evenly sized round white gofun dots; settled snow as plain flat white shapes.",
+   "check": ""
+  },
+  {
+   "id": "nn1105",
+   "ch": 11,
+   "at": 5,
+   "to": 6,
+   "alt": "약국에서 목발을 짚고 선 부인과 눈이 마주쳐 함께 눈물을 흘리는 요조",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.3,
+     0.37
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small old pharmacy at night with wooden shelves of medicine bottles: a woman in a plain kimono stands in front of the glass counter, her weight on a long wooden crutch under one arm, the crutch clearly visible from her armpit to the floor; facing her stands a thin young man with grey-streaked hair in a dark-blue kasuri kimono with snow on his shoulders. A lamp; the cold night beyond the open door.",
+   "check": ""
+  },
+  {
+   "id": "nn1200",
+   "ch": 12,
+   "at": 0,
+   "to": 0,
+   "alt": "밤늦게 들뜬 얼굴로 만화를 그리는 요조와 쭈뼛쭈뼛 바라보는 요시코",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small apartment room late at night: a thin young man with grey-streaked hair in a dark-blue kasuri kimono works feverishly at a low desk under a lamp, drawing, and a slender young woman with very fair skin in a plain light kimono kneels in the doorway watching him timidly.",
+   "check": ""
+  },
+  {
+   "id": "nn1201",
+   "ch": 12,
+   "at": 1,
+   "to": 1,
+   "alt": "고향의 아버지에게 사정을 모두 고백하는 긴 편지를 쓰는 요조",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The dark apartment room at night: a thin young man with grey-streaked hair in a dark-blue kasuri kimono, haggard, sits hunched at a low desk writing a long letter on many sheets of paper, a lamp beside him. No one else.",
+   "check": ""
+  },
+  {
+   "id": "nn1202",
+   "ch": 12,
+   "at": 2,
+   "to": 2,
+   "alt": "넙치와 함께 찾아와 여태 없던 다정한 미소를 짓는 호리키, 얼굴을 돌리고 우는 요조",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small apartment room in the afternoon: a stocky middle-aged man in a dark kimono stands in the doorway, and a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit kneels close to a thin young man with grey-streaked hair in a dark-blue kasuri kimono, smiling at him gently; the grey-haired young man turns his face away, head bowed.",
+   "check": ""
+  },
+  {
+   "id": "nn1203",
+   "ch": 12,
+   "at": 3,
+   "to": 4,
+   "alt": "어둑해질 무렵 숲속 큰 병원 현관, 보따리를 건네는 요시코",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.54,
+     0.6
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The entrance porch of a large Western-style hospital building among dark woods at dusk, an old black automobile parked: under the porch lamp a slender young woman with very fair skin in a plain light kimono hands a cloth bundle to a thin young man with grey-streaked hair in a dark-blue kasuri kimono; a stocky middle-aged man in a dark kimono and a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit stand behind them, and a young doctor in a white coat waits at the door.",
+   "check": ""
+  },
+  {
+   "id": "nn1205",
+   "ch": 12,
+   "at": 5,
+   "to": 5,
+   "alt": "자물쇠가 철컥 채워진 정신 병원 병동의 쇠창살 문",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A bare hospital ward corridor in cold grey light: a heavy door with an iron-barred window, a male attendant in a white jacket walking away down the corridor. Through the bars a thin young man with grey-streaked hair in a plain hospital kimono looks out.",
+   "check": ""
+  },
+  {
+   "id": "nn1206",
+   "ch": 12,
+   "at": 6,
+   "to": 6,
+   "alt": "코스모스가 피기 시작한 병원 뜰, 요조를 데리러 온 큰형과 넙치",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The garden of a large hospital in early autumn with pink and white cosmos flowers along a path, trees behind: a serious man in a dark suit and a stocky middle-aged man in a dark kimono stand facing a thin young man with grey-streaked hair in a plain kimono, who stands with his head bowed.",
+   "check": ""
+  },
+  {
+   "id": "nn1207",
+   "ch": 12,
+   "at": 7,
+   "to": 7,
+   "alt": "따뜻한 바닷가 온천 마을 변두리의 낡은 집, 흰머리가 는 요조와 늙은 하녀 데쓰",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An old run-down small wooden house on the edge of a warm seaside hot-spring village, the calm sea and steam from bath houses in the distance: on the veranda sits a gaunt man whose hair is heavily streaked with grey, in a faded kasuri kimono, looking out; in the yard an old maid in a plain work kimono walks back carrying a small paper packet.",
+   "check": ""
+  },
+  {
+   "id": "nn1300",
+   "ch": 13,
+   "at": 0,
+   "to": 0,
+   "alt": "몇 해 전 교바시 스탠드바, 카운터 안에 선 마담",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The small stand bar near Kyobashi at night, a narrow counter, bottles and a hanging lamp: behind the counter stands a small woman with her hair pinned up in a dark kimono; at the counter sit two men in suits and hats.",
+   "check": ""
+  },
+  {
+   "id": "nn1301",
+   "ch": 13,
+   "at": 1,
+   "to": 1,
+   "alt": "바이올린 레코드가 흐르는 후나바시의 찻집, 공책 세 권과 사진 석 장을 건네는 마담",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small coffee shop in Funabashi in winter after the war, plain wooden tables, a gramophone, a window onto a bare winter street: a small woman with her hair pinned up in a dark kimono hands three old notebooks and three photographs to a man in a worn wool overcoat with a rucksack.",
+   "check": ""
+  },
+  {
+   "id": "nn1302",
+   "ch": 13,
+   "at": 2,
+   "to": 2,
+   "alt": "친구 집에서 밤새 한숨도 자지 않고 공책을 읽는 ‘나’",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small tatami room in a friend's house at night: a man in a worn wool jacket sits at a low table under a dim lamp, absorbed in reading an old notebook, two more notebooks and three old photographs on the table. Pale dawn at the window.",
+   "check": ""
+  },
+  {
+   "id": "nn1303",
+   "ch": 13,
+   "at": 3,
+   "to": 4,
+   "alt": "다시 들른 찻집, “하느님같이 착한 아이였어요” 하고 말하는 마담",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.7,
+     0.52
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A table by the window of the small coffee shop the next day, pale winter light: a small woman with her hair pinned up in a dark kimono sits speaking quietly, looking down, and across from her a man in a worn wool overcoat listens, the notebooks under his hand.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.02,
+     0.02,
+     0.98,
+     0.98
+    ]
+   }
+  }
+ ]
+}

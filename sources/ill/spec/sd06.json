@@ -7,13 +7,15 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.637,
+   0.277
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich merchant's reception room with carved wooden pillars, bales of cloth and sacks stacked at the side. a quick, supple merchant of about fifty with strongly greying hair, very clever, cautious eyes and a greedy mouth, in a rich merchant's robe of dark green cotton stands at a low table watching with sharp eyes, while a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits writing on a sheet of paper with a stylus. Light through a latticed window.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich merchant's reception room with carved wooden pillars, bales of cloth and sacks stacked at the side. Two men, no women. the merchant Kamaswami, a man of about fifty, quick and supple, with short, strongly greying hair under a small plain turban, very clever, cautious eyes and a greedy mouth, wearing a man's dhoti and a dark green cotton upper cloth over one shoulder stands at a low table watching with sharp eyes, while a lean, broad-shouldered, sun-tanned young man, clean-shaven, with long black hair combed smooth, oiled and tied back, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits writing on a sheet of paper with a stylus. Light through a latticed window.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "154f2b27-bd1d-4d13-921e-86cce44f7155"
  },
  {
   "id": "sd0601",
@@ -23,13 +25,30 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.534,
+   0.377
   ],
   "s": [],
-  "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening at the gate of Kamala's pleasure grove; lamps glow among the trees. a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, walks in through the gate. Waiting under the trees, a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists greets him with a smile. Warm lamplight and blue dusk.",
-  "check": ""
+  "live": [
+   {
+    "k": "light",
+    "x": 0.086,
+    "y": 0.34,
+    "rx": 0.03,
+    "ry": 0.05
+   },
+   {
+    "k": "light",
+    "x": 0.432,
+    "y": 0.376,
+    "rx": 0.025,
+    "ry": 0.045
+   }
+  ],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening at the gate of Kamala's pleasure grove; lamps glow among the trees. a lean, broad-shouldered, sun-tanned young man, clean-shaven, with long black hair combed smooth, oiled and tied back, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, walks in through the gate. Waiting under the trees, a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists greets him with a smile. Warm lamplight and blue dusk.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "d6aae672-9359-44f0-a7c4-92aebe0d7e78"
  },
  {
   "id": "sd0602",
@@ -39,13 +58,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.498,
+   0.65
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village wedding feast in the open air beside rice fields: farmers sitting on mats with leaf plates of food, a bride and groom garlanded, children running. Among the farmers sits a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, laughing and talking, a child on his knee. Warm afternoon light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village wedding feast in the open air beside rice fields: farmers sitting on mats with leaf plates of food, a bride and groom garlanded, children running. Among the farmers sits a lean, broad-shouldered, sun-tanned young man, clean-shaven, with long black hair combed smooth, oiled and tied back, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, laughing and talking, a child on his knee. Warm afternoon light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "24f9acc9-a442-4d05-81d0-5f9199f4d924"
  },
  {
   "id": "sd0603",
@@ -55,13 +76,15 @@
   "tr": "fade",
   "fx": "dust:warm",
   "f": [
-   0.5,
-   0.5
+   0.545,
+   0.398
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A busy bazaar street of an ancient Indian city: merchants haggling over sacks of rice and bales of cloth, porters with loads, a man counting coins, a crowd. From the shade of a shop's veranda, a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, watches the people with a faint, distant smile. Bright dusty light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A busy bazaar street of an ancient Indian city: merchants haggling over sacks of rice and bales of cloth, porters with loads, a man counting coins, a crowd. From the shade of a shop's veranda, a lean, broad-shouldered, sun-tanned young man, clean-shaven, with long black hair combed smooth, oiled and tied back, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, watches the people with a faint, distant smile. Bright dusty light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "fb960204-045d-4233-8751-fb41dbcf3133"
  },
  {
   "id": "sd0604",
@@ -71,13 +94,30 @@
   "tr": "fade",
   "fx": "stars",
   "f": [
-   0.5,
-   0.5
+   0.423,
+   0.471
   ],
   "s": [],
-  "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night on a garden terrace in Kamala's grove; a few dry leaves drift down from a tree, and above, the sky is full of stars. a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits beside a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists; he raises his hand towards the stars as he speaks, and she listens. A small oil lamp between them.",
-  "check": ""
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.443,
+    "y": 0.782,
+    "rx": 0.007,
+    "ry": 0.02
+   },
+   {
+    "k": "light",
+    "x": 0.443,
+    "y": 0.78,
+    "rx": 0.07,
+    "ry": 0.08
+   }
+  ],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night on a garden terrace in Kamala's grove; a few dry leaves drift down from a tree, and above, the sky is full of stars. a lean, broad-shouldered, sun-tanned young man, clean-shaven, with long black hair combed smooth, oiled and tied back, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits beside a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists; he raises his hand towards the stars as he speaks, and she listens. A small oil lamp between them.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "6943c08f-fbef-4249-814f-8c3538e0f235"
  },
  {
   "id": "sd0605",
@@ -87,12 +127,29 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.526,
+   0.37
   ],
   "s": [],
-  "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside Kamala's pavilion at night, lit by a single oil lamp; light curtains. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sitting close, looks long and thoughtfully into the face of a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, who sits with a tired expression, looking away. Warm lamplight, intimate and melancholy mood, both fully clothed.",
-  "check": ""
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.111,
+    "y": 0.695,
+    "rx": 0.008,
+    "ry": 0.022
+   },
+   {
+    "k": "light",
+    "x": 0.111,
+    "y": 0.7,
+    "rx": 0.08,
+    "ry": 0.1
+   }
+  ],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside Kamala's pavilion at night, lit by a single oil lamp; light curtains. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sitting close, looks long and thoughtfully into the face of a lean, broad-shouldered, sun-tanned young man, clean-shaven, with long black hair combed smooth, oiled and tied back, who sits with a tired expression, looking away. Warm lamplight, intimate and melancholy mood, both fully clothed.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "cb2b38af-b47d-46a8-8567-a80fd2b89edb"
  }
 ]

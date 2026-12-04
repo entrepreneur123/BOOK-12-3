@@ -12,8 +12,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of a small, tidy tatami room in a modest Koenji apartment, Tokyo about 1932: a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono sits at a low table drawing a funny cartoon on paper with a pen, and a five-year-old Japanese girl with a bobbed okappa haircut, in a small kimono leans on the table beside him, watching delightedly. A window with afternoon light, a small cupboard. No animals, no pets. Gentle, fragile domestic mood.",
-  "check": ""
+  "scene": "A small tidy tatami room in a modest Koenji apartment, afternoon light from a window, a small cupboard: a slender young man in a dark-blue kasuri kimono draws a funny cartoon at a low table and a little girl with a bobbed haircut in a small kimono leans on the table beside him, delighted. No animals.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0801",
@@ -26,10 +28,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.65,
+    0.39
+   ]
+  ],
   "live": [],
-  "scene": "Medium shot in the same small Koenji apartment room at dusk about 1932: a five-year-old Japanese girl with a bobbed okappa haircut, in a small kimono kneels on the tatami looking up and asking something earnestly, and a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono sits facing her, smiling weakly but troubled. A paper lamp just lit. Tender, uneasy mood.",
-  "check": ""
+  "scene": "The same small apartment room at dusk, a paper lamp just lit: a little girl with a bobbed haircut in a small kimono kneels on the tatami looking up and asking something earnestly, and a slender young man in a dark-blue kasuri kimono sits facing her, troubled.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0803",
@@ -42,10 +51,25 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.31,
+    0.43
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot in the small Koenji apartment room about 1932: a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie sits cross-legged with a self-important air, wagging a finger and lecturing. Across from him a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono wipes sweat from his face with a handkerchief, smiling awkwardly, swallowing his words. Afternoon light. Tense, ironic mood.",
-  "check": ""
+  "scene": "The small Koenji apartment room in the afternoon: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit sits cross-legged with a self-important air, wagging a finger, lecturing; across from him a slender young man in a dark-blue kasuri kimono wipes his face with a handkerchief, smiling awkwardly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "shots": {
+   "4": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  }
  },
  {
   "id": "nn0805",
@@ -60,8 +84,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of a shabby cheap Tokyo drinking stall at night about 1932, a counter with small cups of cheap strong liquor, a hanging lantern, a few rough labourers drinking at the far end. a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono sits hunched alone at the counter, holding a cup, his face hot with shame. Dim smoky lantern light. Self-loathing mood.",
-  "check": ""
+  "scene": "A shabby cheap drinking stall at night with a counter, small cups and a hanging lantern, a few rough labourers at the far end: a slender young man in a dark-blue kasuri kimono sits hunched alone at the counter holding a cup.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0806",
@@ -76,7 +102,9 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot looking through the narrow gap of a slightly opened door into a small lamplit apartment room in Koenji at night about 1932: inside, a thin, tall Japanese woman of twenty-eight with her dark hair pinned up neatly, in a plain striped kimono and a five-year-old Japanese girl with a bobbed okappa haircut, in a small kimono laugh as they chase a little white baby rabbit hopping across the tatami. In the dark foreground at the edge, only the shoulder and hand of a man in a dark-blue kasuri kimono holding the door. Warm light inside, dark outside. Wistful, heartbreaking mood.",
-  "check": ""
+  "scene": "Seen through the narrow gap of a slightly opened door into a small lamplit apartment room at night: a tall, thin woman in a striped kimono and a little girl with a bobbed haircut in a small kimono laugh as they chase a little white rabbit across the tatami. In the dark foreground only the shoulder and hand of a man in a dark-blue kasuri kimono holding the door.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

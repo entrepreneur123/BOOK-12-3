@@ -5,15 +5,33 @@
   "to": 0,
   "alt": "강가 언덕의 장작불 앞에서 겁먹은 채 우는 아이와 곁의 싯다르타",
   "tr": "dark",
-  "fx": "embers:50,40",
+  "fx": "embers:86,45",
   "f": [
-   0.5,
-   0.5
+   0.2,
+   0.304
   ],
   "s": [],
-  "live": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.858,
+    "y": 0.45,
+    "rx": 0.025,
+    "ry": 0.05
+   },
+   {
+    "k": "light",
+    "x": 0.858,
+    "y": 0.47,
+    "rx": 0.08,
+    "ry": 0.08
+   }
+  ],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on the hill above a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. At some distance a funeral pyre burns with tall flames and smoke (no body visible). In the foreground a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child stands crying, frightened; a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder stands beside him, his hand near the boy's shoulder; a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands a little behind. Smoke drifting over the water.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "amb": "fire",
+  "uuid": "505565ad-b894-4036-b7bc-23905fe7536b"
  },
  {
   "id": "sd1001",
@@ -23,13 +41,27 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.342,
+   0.459
   ],
-  "s": [],
+  "s": [
+   [
+    0.31,
+    0.16
+   ]
+  ],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, near the straw-thatched hut; on the ground by the hut door lie two broken clay bowls. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands speaking gently and seriously to a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who listens with a sad face. Blue dusk, the river quiet.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "2": [
+    0.057,
+    0.269,
+    0.477,
+    0.669
+   ]
+  },
+  "uuid": "33811fbe-af75-4fda-a53c-4a89a971f5bb"
  },
  {
   "id": "sd1003",
@@ -39,13 +71,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.312,
+   0.352
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Beside the ferryman's straw-thatched hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, under fruit trees. a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child sits sulking with his back turned, arms crossed. A few steps away a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder watches him with tender, worried love. Soft afternoon light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "fe7d2937-d799-4cd6-9327-7b3fabd9c8a0"
  },
  {
   "id": "sd1004",
@@ -55,13 +89,15 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.487,
+   0.322
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. In front of the straw-thatched hut. a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child stamps his foot, his fists clenched, shouting furiously at a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who stands calmly before him; a few dry twigs lie on the ground. Harsh midday light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "e75e25e7-93c8-43b9-b99a-90ec14d9c5a2"
  },
  {
   "id": "sd1005",
@@ -71,13 +107,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.444,
+   0.439
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The far bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms: the small wooden rowing boat lies pulled up on the bank, empty, with no oars. A bamboo raft has just landed beside it. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder points into the bottom of the boat, smiling at a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder. Morning light, bamboo thickets.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "5dd771d0-cd21-4b71-8652-ce06b51d39f0"
  },
  {
   "id": "sd1006",
@@ -87,13 +125,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.233,
+   0.605
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The entrance of a walled garden outside a city; the gate stands open and inside, among trees, monks with shaven heads in simple saffron-yellow robes walk slowly. On the dusty road before the gate, a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits on the ground, his head lowered, listening inwardly. Dusty golden late light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "ce44bbc4-3d1a-4584-9f20-bff6feabf7fa"
  },
  {
   "id": "sd1007",
@@ -103,12 +143,14 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.471,
+   0.441
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A forest path at dusk leading back towards the river. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder and a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder walk side by side in silence, seen from behind. Blue-green twilight, quiet.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "ae2530a2-edd7-45b9-a7aa-af3ec8b356de"
  }
 ]

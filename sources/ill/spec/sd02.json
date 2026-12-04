@@ -7,13 +7,15 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.416,
+   0.315
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening on a dusty country road through scrubland. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak hands his folded white garment to a poor, thin old Brahmin in a ragged dhoti who receives it gratefully. A few steps ahead on the road wait a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak and three gaunt wandering ascetics, thin as sticks, with long matted hair and dry scraggly beards, wearing only loincloths. Low red evening sun, long shadows.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "8b2b09ff-8116-4192-8b7c-311629f30ed5"
  },
  {
   "id": "sd0201",
@@ -23,13 +25,15 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.353,
+   0.449
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Blazing midday sun over a dry clearing at the edge of a tall bamboo forest. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands utterly still in the full sun, eyes closed. A grey heron flies over the bamboo forest above him, wings spread. In the shade at the edge of the clearing sits a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, also motionless in meditation. Harsh white light, heat haze.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Blazing midday over a dry clearing at the edge of a tall bamboo forest. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands utterly still in the full sun, eyes closed. A grey heron flies over the bamboo forest above him, wings spread. In the shade at the edge of the clearing sits a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, also motionless in meditation. Pale, hot, hazy light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "22fbc386-3db7-4ed7-8181-05b7152fee3d"
  },
  {
   "id": "sd0202",
@@ -39,13 +43,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.452,
+   0.324
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village lane of mud huts with thatched roofs in the morning. Walking side by side with empty wooden begging bowls in their hands: a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak, speaking earnestly, and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, listening. Soft morning light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village lane of mud huts with thatched roofs in the morning; no animals, nobody else. Walking side by side with empty wooden begging bowls in their hands: a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak, speaking earnestly, and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, listening. Soft morning light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "9e67ac53-8556-42d2-8dea-4c04d31ff4bc"
  },
  {
   "id": "sd0203",
@@ -55,13 +61,27 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.499,
+   0.293
   ],
-  "s": [],
+  "s": [
+   [
+    0.33,
+    0.29
+   ]
+  ],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A forest path among tall trees in late afternoon. a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak has stopped on the path, raising one hand in protest, his face frightened. Facing him, calm and serious, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak speaks. Slanting gold light through the leaves.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "4": [
+    0.426,
+    0.06,
+    0.846,
+    0.47
+   ]
+  },
+  "uuid": "e3a46076-9a16-4d22-96a1-de7d2acfaab8"
  },
  {
   "id": "sd0205",
@@ -71,12 +91,14 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.641,
+   0.292
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A camp of ascetics in a forest clearing with a few rough leaf shelters. a gaunt, very old ascetic of about sixty with long matted white hair and a white beard, wearing only a loincloth has been shouting but now stands with his arms hanging limp, spellbound, beginning to bow. Very close in front of him, holding his gaze with full concentration, stands a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak. A little behind, astonished, stands a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak. Dusky green light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "544dab26-95a6-45e1-ba91-493a191033c1"
  }
 ]

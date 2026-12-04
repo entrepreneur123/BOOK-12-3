@@ -12,8 +12,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of the small Tsukiji apartment room late at night about 1934: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono works feverishly at a low desk under a lamp, drawing cartoons with unnatural brightness, and a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono kneels in the doorway watching him timidly and anxiously. Harsh lamplight, deep shadows. Feverish, uneasy mood.",
-  "check": ""
+  "scene": "The small apartment room late at night: a thin young man with grey-streaked hair in a dark-blue kasuri kimono works feverishly at a low desk under a lamp, drawing, and a slender young woman with very fair skin in a plain light kimono kneels in the doorway watching him timidly.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1201",
@@ -28,8 +30,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium shot in the dark apartment room at night about 1934: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono, thin and haggard, sits hunched at a low desk writing a long letter with a brush or pen on many sheets of letter paper, a lamp beside him, his face desperate. Nobody else. Lonely, despairing mood.",
-  "check": ""
+  "scene": "The dark apartment room at night: a thin young man with grey-streaked hair in a dark-blue kasuri kimono, haggard, sits hunched at a low desk writing a long letter on many sheets of paper, a lamp beside him. No one else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1202",
@@ -44,8 +48,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of the small Tsukiji apartment room in the afternoon about 1934: a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono stands in the doorway, and a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie kneels close to a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono, smiling at him more gently than ever before. The grey-streaked young man turns his face away and weeps. Pale afternoon light. Crushing, defeated mood.",
-  "check": ""
+  "scene": "The small apartment room in the afternoon: a stocky middle-aged man in a dark kimono stands in the doorway, and a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit kneels close to a thin young man with grey-streaked hair in a dark-blue kasuri kimono, smiling at him gently; the grey-haired young man turns his face away, head bowed.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1203",
@@ -58,10 +64,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.54,
+    0.6
+   ]
+  ],
   "live": [],
-  "scene": "Wide shot of the entrance porch of a large Western-style hospital building surrounded by dark woods at dusk about 1934, a parked black automobile of the period. Under the porch light a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono hands a cloth bundle of clothes (furoshiki) to a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono, who takes it; a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono and a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie stand behind them, and a young shy doctor in a white coat waits at the door. Blue dusk, warm porch light. Quiet, fateful mood.",
-  "check": ""
+  "scene": "The entrance porch of a large Western-style hospital building among dark woods at dusk, an old black automobile parked: under the porch lamp a slender young woman with very fair skin in a plain light kimono hands a cloth bundle to a thin young man with grey-streaked hair in a dark-blue kasuri kimono; a stocky middle-aged man in a dark kimono and a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit stand behind them, and a young doctor in a white coat waits at the door.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1205",
@@ -76,8 +89,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of a bare hospital ward corridor about 1934: a heavy door with an iron-barred window, a key in the lock, a male attendant in a white jacket seen from behind walking away down the corridor. Through the bars, a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a plain hospital kimono stands inside, looking out. Cold grey light. Confined, desolate mood.",
-  "check": ""
+  "scene": "A bare hospital ward corridor in cold grey light: a heavy door with an iron-barred window, a male attendant in a white jacket walking away down the corridor. Through the bars a thin young man with grey-streaked hair in a plain hospital kimono looks out.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1206",
@@ -92,8 +107,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of the garden of a large hospital in early autumn about 1934, with clumps of pink and white cosmos flowers beginning to bloom along a path and trees behind. On the path stand a serious Japanese man in a dark suit, the eldest brother, and a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono, facing a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a plain kimono, who stands with his head bowed. Soft autumn light. Empty, hollow mood.",
-  "check": ""
+  "scene": "The garden of a large hospital in early autumn with pink and white cosmos flowers along a path, trees behind: a serious man in a dark suit and a stocky middle-aged man in a dark kimono stand facing a thin young man with grey-streaked hair in a plain kimono, who stands with his head bowed.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1207",
@@ -108,7 +125,9 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of an old, run-down small wooden house on the edge of a warm seaside hot-spring village in Japan about 1937, the calm sea and steam rising from bath houses in the distance. On the veranda sits a gaunt Japanese man of twenty-seven whose black hair is heavily streaked with grey, so that he looks over forty, in a faded kasuri-patterned kimono, looking out vacantly, and in the yard an old Japanese maid of nearly sixty in a plain work kimono walks back carrying a small paper packet from the village pharmacy. Mild hazy light. Still, emptied, all-things-pass mood.",
-  "check": ""
+  "scene": "An old run-down small wooden house on the edge of a warm seaside hot-spring village, the calm sea and steam from bath houses in the distance: on the veranda sits a gaunt man whose hair is heavily streaked with grey, in a faded kasuri kimono, looking out; in the yard an old maid in a plain work kimono walks back carrying a small paper packet.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

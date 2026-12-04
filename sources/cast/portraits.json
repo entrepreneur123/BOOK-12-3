@@ -1,1 +1,177 @@
-{"_note": "등장인물 초상: 책 삽화에서 그 인물이 나온 장면의 얼굴을 잘라 쓴다(새 그림 아님). from=원본 그림, crop=[x,y,변] 원본 픽셀", "demian": [{"n": "에밀 싱클레어", "img": "img/cast/dm00.webp", "from": "dm0903", "crop": [446, 122, 270]}, {"n": "막스 데미안", "img": "img/cast/dm01.webp", "from": "dm0503", "crop": [362, 75, 320]}, {"n": "프란츠 크로머", "img": "img/cast/dm02.webp", "from": "dm0303", "crop": [290, 110, 340]}, {"n": "리나", "img": "img/cast/dm03.webp", "from": "dm0204", "crop": [252, 180, 220]}, {"n": "알폰스 베크", "img": "img/cast/dm04.webp", "from": "dm0800", "crop": [823, 55, 170]}, {"n": "베아트리체", "img": "img/cast/dm05.webp", "from": "dm0803", "crop": [746, 120, 125]}, {"n": "피스토리우스", "img": "img/cast/dm06.webp", "from": "dm1004", "crop": [780, 225, 200]}, {"n": "크나우어", "img": "img/cast/dm07.webp", "from": "dm1102", "crop": [655, 200, 270]}, {"n": "에바 부인", "img": "img/cast/dm08.webp", "from": "dm1206", "crop": [640, 0, 230]}]}
+{
+ "_note": "등장인물 초상: 책 삽화에서 그 인물이 나온 장면의 얼굴을 잘라 쓴다(새 그림 아님). from=원본 그림, crop=[x,y,변] 원본 픽셀",
+ "demian": [
+  {
+   "n": "에밀 싱클레어",
+   "img": "img/cast/dm00.webp",
+   "from": "dm0903",
+   "crop": [
+    446,
+    122,
+    270
+   ]
+  },
+  {
+   "n": "막스 데미안",
+   "img": "img/cast/dm01.webp",
+   "from": "dm0503",
+   "crop": [
+    362,
+    75,
+    320
+   ]
+  },
+  {
+   "n": "프란츠 크로머",
+   "img": "img/cast/dm02.webp",
+   "from": "dm0303",
+   "crop": [
+    290,
+    110,
+    340
+   ]
+  },
+  {
+   "n": "리나",
+   "img": "img/cast/dm03.webp",
+   "from": "dm0204",
+   "crop": [
+    252,
+    180,
+    220
+   ]
+  },
+  {
+   "n": "알폰스 베크",
+   "img": "img/cast/dm04.webp",
+   "from": "dm0800",
+   "crop": [
+    823,
+    55,
+    170
+   ]
+  },
+  {
+   "n": "베아트리체",
+   "img": "img/cast/dm05.webp",
+   "from": "dm0803",
+   "crop": [
+    746,
+    120,
+    125
+   ]
+  },
+  {
+   "n": "피스토리우스",
+   "img": "img/cast/dm06.webp",
+   "from": "dm1004",
+   "crop": [
+    780,
+    225,
+    200
+   ]
+  },
+  {
+   "n": "크나우어",
+   "img": "img/cast/dm07.webp",
+   "from": "dm1102",
+   "crop": [
+    655,
+    200,
+    270
+   ]
+  },
+  {
+   "n": "에바 부인",
+   "img": "img/cast/dm08.webp",
+   "from": "dm1206",
+   "crop": [
+    640,
+    0,
+    230
+   ]
+  }
+ ],
+ "siddhartha": [
+  {
+   "n": "싯다르타",
+   "img": "img/cast/sd00.webp",
+   "from": "sd0100",
+   "crop": [
+    342,
+    278,
+    213
+   ]
+  },
+  {
+   "n": "고빈다",
+   "img": "img/cast/sd01.webp",
+   "from": "sd0100",
+   "crop": [
+    186,
+    321,
+    182
+   ]
+  },
+  {
+   "n": "아버지",
+   "img": "img/cast/sd02.webp",
+   "from": "sd0101",
+   "crop": [
+    178,
+    210,
+    247
+   ]
+  },
+  {
+   "n": "고타마",
+   "img": "img/cast/sd03.webp",
+   "from": "sd0302",
+   "crop": [
+    684,
+    168,
+    182
+   ]
+  },
+  {
+   "n": "바수데바",
+   "img": "img/cast/sd04.webp",
+   "from": "sd0902",
+   "crop": [
+    531,
+    364,
+    160
+   ]
+  },
+  {
+   "n": "카말라",
+   "img": "img/cast/sd05.webp",
+   "from": "sd0505",
+   "crop": [
+    325,
+    122,
+    244
+   ]
+  },
+  {
+   "n": "카마스와미",
+   "img": "img/cast/sd06.webp",
+   "from": "sd0600",
+   "crop": [
+    713,
+    45,
+    276
+   ]
+  },
+  {
+   "n": "어린 싯다르타",
+   "img": "img/cast/sd07.webp",
+   "from": "sd1004",
+   "crop": [
+    357,
+    273,
+    151
+   ]
+  }
+ ]
+}

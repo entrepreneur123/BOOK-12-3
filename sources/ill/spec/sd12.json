@@ -7,13 +7,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.475,
+   0.543
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in the morning. In the small wooden boat crossing the river, a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder rows, laughing gently with old eyes, while a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe sits facing him, asking a question. Soft light on the water.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "ed674af5-c1b1-48f3-abd2-5b70405759f5"
  },
  {
   "id": "sd1201",
@@ -23,13 +25,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.347,
+   0.439
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in front of the straw-thatched ferryman's hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe looks spellbound into the eyes of a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who stands before him smiling. Warm dusk light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "4123ad05-1791-446c-8017-5aecc406f3a6"
  },
  {
   "id": "sd1202",
@@ -39,13 +43,27 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.448,
+   0.482
   ],
-  "s": [],
+  "s": [
+   [
+    0.31,
+    0.26
+   ]
+  ],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits on a stone, speaking calmly with an open hand, and a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe sits facing him, listening doubtfully. Clear morning light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "3": [
+    0.416,
+    0.315,
+    0.836,
+    0.716
+   ]
+  },
+  "uuid": "7a549a96-97c5-43fc-b86a-9ba4e0864966"
  },
  {
   "id": "sd1204",
@@ -55,13 +73,15 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.376,
+   0.356
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder holds a small river stone in his open palm, looking at it with love, smiling. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe watches, puzzled. Morning light on the stone and the water.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "45d7e417-ff21-41fc-aa4d-21da6d70fe76"
  },
  {
   "id": "sd1205",
@@ -71,13 +91,27 @@
   "tr": "push",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.406,
+   0.379
   ],
-  "s": [],
+  "s": [
+   [
+    0.2,
+    0.18
+   ]
+  ],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in soft light. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits still with a quiet smile. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe bends down towards him, about to kiss his forehead. Around them the river glimmers like glass. Hushed, sacred mood.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "6": [
+    0.196,
+    0.189,
+    0.616,
+    0.589
+   ]
+  },
+  "uuid": "15e6db92-a860-4914-90d3-a1711695ce17"
  },
  {
   "id": "sd1207",
@@ -87,12 +121,14 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.468,
+   0.501
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits motionless with a serene smile. Before him, a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe bows down to the ground, tears on his old face. Golden morning light over the river.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "975adf8f-3e7a-4618-be82-8ec398176ea3"
  }
 ]
