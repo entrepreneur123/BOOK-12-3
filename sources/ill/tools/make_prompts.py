@@ -51,16 +51,17 @@ def clean(sc):
     for a, b in STRIP: sc = re.sub(a, b, sc)
     return re.sub(r'  +', ' ', sc).strip()
 
-def prompt(row, variant='F'):
+def prompt(row, variant=None):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
     book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen'}[row['id'][:2]]
+    variant = variant or st[book].get('_use', 'F')   # 책마다 고른 화풍(styles-v2.json의 _use), 없으면 F
     return st[book][variant] + '\n\nScene: ' + row['scene']
 
 if __name__ == '__main__':
     rows = scenes()
     if len(sys.argv) > 1:
         r = next(x for x in rows if x['id'] == sys.argv[1])
-        print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else 'F'))
+        print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else None))
     else:
         out = os.path.join(ROOT, 'prompts-v2.json')
         json.dump(rows, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
