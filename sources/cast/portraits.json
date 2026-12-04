@@ -91,5 +91,87 @@
     580
    ]
   }
+ ],
+ "siddhartha": [
+  {
+   "n": "싯다르타",
+   "img": "img/cast/sd00.webp",
+   "from": "sd0100",
+   "crop": [
+    342,
+    278,
+    213
+   ]
+  },
+  {
+   "n": "고빈다",
+   "img": "img/cast/sd01.webp",
+   "from": "sd0100",
+   "crop": [
+    186,
+    321,
+    182
+   ]
+  },
+  {
+   "n": "아버지",
+   "img": "img/cast/sd02.webp",
+   "from": "sd0101",
+   "crop": [
+    178,
+    210,
+    247
+   ]
+  },
+  {
+   "n": "고타마",
+   "img": "img/cast/sd03.webp",
+   "from": "sd0302",
+   "crop": [
+    684,
+    168,
+    182
+   ]
+  },
+  {
+   "n": "바수데바",
+   "img": "img/cast/sd04.webp",
+   "from": "sd0902",
+   "crop": [
+    531,
+    364,
+    160
+   ]
+  },
+  {
+   "n": "카말라",
+   "img": "img/cast/sd05.webp",
+   "from": "sd0505",
+   "crop": [
+    325,
+    122,
+    244
+   ]
+  },
+  {
+   "n": "카마스와미",
+   "img": "img/cast/sd06.webp",
+   "from": "sd0600",
+   "crop": [
+    713,
+    45,
+    276
+   ]
+  },
+  {
+   "n": "어린 싯다르타",
+   "img": "img/cast/sd07.webp",
+   "from": "sd1004",
+   "crop": [
+    357,
+    273,
+    151
+   ]
+  }
  ]
 }

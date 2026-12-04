@@ -12,8 +12,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. A tall coconut palm grows bent out over the bank. Small and far away at the foot of the palm stands a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, worn out, his head bowed and his eyes closed, one hand resting on the trunk. Wide, quiet view; the water flows calmly; nothing dramatic happens. Muted grey-green light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. A tall coconut palm grows bent out over the bank. Small and far away at the foot of the palm stands a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, worn out, his head bowed and his eyes closed, one hand resting on the trunk. Wide, quiet view; the water flows calmly; nothing dramatic happens. Muted grey-green light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "cec597f8-d039-4093-9cd7-5fe136be9025"
  },
  {
   "id": "sd0801",
@@ -23,13 +25,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.2,
+   0.683
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on the river bank under the bent coconut palm. At the foot of the palm, a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border lies curled on the grass in deep, peaceful sleep. Dusk light on the calm green river. Serene mood.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on the river bank under the bent coconut palm. At the foot of the palm, a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border lies curled on the grass in deep, peaceful sleep. Dusk light on the calm green river. Serene mood.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "0da56650-1077-46bb-b7aa-9cb40cc844bf"
  },
  {
   "id": "sd0802",
@@ -39,13 +43,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.513,
+   0.51
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning under the bent coconut palm by the river. a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border, just awake, sits up on the grass, refreshed. Opposite him sits a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe, who has watched over his sleep, about to rise and take leave. Fresh morning light on the water.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning under the bent coconut palm by the river. a man in his forties with a man's broad build, clean-shaven, his black hair half turned grey and tied up under a small rich man's turban, wearing a rich man's robe of dark red silk with a gold-embroidered border, just awake, sits up on the grass, refreshed. Opposite him sits a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe, who has watched over his sleep, about to rise and take leave. Fresh morning light on the water.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "d847a9b5-76ef-43d8-9135-be609b91c752"
  },
  {
   "id": "sd0803",
@@ -55,13 +61,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.2,
+   0.516
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The river bank in the morning. a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe walks away along the bank path, seen from behind. Sitting under the bent coconut palm, a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border watches him go with a smiling face. Bright, clear light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The river bank in the morning. a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe walks away along the bank path, seen from behind. Sitting under the bent coconut palm, a man in his forties with a man's broad build, clean-shaven, his black hair half turned grey and tied up under a small rich man's turban, wearing a rich man's robe of dark red silk with a gold-embroidered border watches him go with a smiling face. Bright, clear light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "c15d2e2b-e1f4-4fdb-9cc6-44a63b4cdfa4"
  },
  {
   "id": "sd0804",
@@ -71,12 +79,26 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.266,
+   0.423
   ],
-  "s": [],
+  "s": [
+   [
+    0.86,
+    0.12
+   ]
+  ],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, sparkling in the sun. On the bank, a man in his forties, clean-shaven, with long black hair half turned grey, wearing a rich man's robe of dark red silk with a gold-embroidered border sits looking down at the flowing water and laughs softly to himself, a feeling of love for the river on his face. Wide, gentle, luminous scene.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, sparkling in the sun. On the bank, a man in his forties with a man's broad build, clean-shaven, his black hair half turned grey and tied up under a small rich man's turban, wearing a rich man's robe of dark red silk with a gold-embroidered border sits looking down at the flowing water and laughs softly to himself, a feeling of love for the river on his face. Wide, gentle, luminous scene.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "5": [
+    0.056,
+    0.233,
+    0.476,
+    0.633
+   ]
+  },
+  "uuid": "b1a02435-2265-47b4-8cb6-b35e36afa6f2"
  }
 ]

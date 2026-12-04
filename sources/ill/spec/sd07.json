@@ -7,13 +7,27 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.44,
+   0.394
   ],
-  "s": [],
+  "s": [
+   [
+    0.74,
+    0.26
+   ]
+  ],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich man's dining hall in the evening with carved pillars and lamps. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border reclines on cushions before a low table laden with roast meat, sweets and a jug of wine, a cup in his hand. Servants bring dishes. Heavy, warm, slightly stale light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich man's dining hall in the evening with carved pillars and lamps. a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border reclines on cushions before a low table laden with roast meat, sweets and a jug of wine, a cup in his hand. Male servants bring dishes. Heavy, warm, slightly stale light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "1": [
+    0.166,
+    0.168,
+    0.586,
+    0.647
+   ]
+  },
+  "uuid": "e6a4e154-7a16-4826-8d8d-b9dbf2fbaf66"
  },
  {
   "id": "sd0702",
@@ -23,13 +37,30 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.489,
+   0.479
   ],
   "s": [],
-  "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night, a gambling room lit by oil lamps. Around a low board, several men in fine clothes sit playing dice, coins heaped on the board. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border leans forward tensely over the board, a pair of dice in his raised hand, his face anxious and feverish. Smoky amber light.",
-  "check": ""
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.292,
+    "y": 0.085,
+    "rx": 0.006,
+    "ry": 0.015
+   },
+   {
+    "k": "fire",
+    "x": 0.83,
+    "y": 0.215,
+    "rx": 0.006,
+    "ry": 0.015
+   }
+  ],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night, a gambling room lit by oil lamps. Around a low board, several men in fine clothes sit throwing dice, coins heaped on the board; only dice, no chess pieces. a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border leans forward tensely over the board, a pair of dice in his raised hand, his face anxious and feverish. Smoky amber light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "f7b83e6e-53c0-4610-b783-4a4cba669426"
  },
  {
   "id": "sd0703",
@@ -39,13 +70,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.425,
+   0.37
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in Kamala's garden under a flowering tree. a woman of nearly forty with black hair piled high on her head, a very fair, delicate, clever face, fine lines under her eyes and at her mouth, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sits sighing, gazing into the distance. Beside her sits a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border. Soft autumnal evening light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in Kamala's garden under a flowering tree. a woman of nearly forty with black hair piled high on her head, a very fair, delicate, clever face, fine lines under her eyes and at her mouth, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sits sighing, gazing into the distance. Beside her sits a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border. Soft autumnal evening light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "cd424471-d6db-4a1e-bd89-303ab0162102"
  },
  {
   "id": "sd0704",
@@ -55,13 +88,15 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.401,
+   0.335
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A dim dawn, dream-like. In a richly furnished room, a small golden birdcage hangs by a window, its door open. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border stands before it holding in his open palm a small dead songbird, lying stiff, looking at it with shock and grief. Hazy grey-blue light.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A dim dawn, dream-like. In a richly furnished room, a small golden birdcage hangs by a window, its door open. a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border stands before it holding in his open palm a small dead songbird, lying stiff, looking at it with shock and grief. Hazy grey-blue light.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "46b7f485-efcd-4a36-b04b-9caf60642018"
  },
  {
   "id": "sd0705",
@@ -71,13 +106,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.264,
+   0.454
   ],
   "s": [],
   "live": [],
-  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a walled pleasure garden. Under a large mango tree sits a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, alone, his hands resting loosely, staring ahead, weary and lost in remembering. The gate of the garden is closed. Pale morning light, stillness.",
-  "check": ""
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a walled pleasure garden. Under a large mango tree sits a heavy-set man in his forties with a man's broad build, clean-shaven, his black hair streaked with grey and tied up under a small rich man's turban, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, alone, his hands resting loosely, staring ahead, weary and lost in remembering. The gate of the garden is closed. Pale morning light, stillness.",
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "546bc17e-8fb6-4ba2-9a56-90ec1765f386"
  },
  {
   "id": "sd0706",
@@ -87,12 +124,14 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.221,
+   0.435
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A window of Kamala's house opening onto her garden. a woman of nearly forty with black hair piled high on her head, a very fair, delicate, clever face, fine lines under her eyes and at her mouth, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, has opened the door of a small golden birdcage and holds out her hand: a small songbird flies out through the window into the sky. She watches it go. Clear morning light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "1c185edf-591f-48b1-8f7d-6038a815adb1"
  }
 ]

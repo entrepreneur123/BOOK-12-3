@@ -7,13 +7,27 @@
   "tr": "dark",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.465,
+   0.302
   ],
-  "s": [],
+  "s": [
+   [
+    0.41,
+    0.43
+   ]
+  ],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A dirt road leading out of a dense, dark forest grove into open sunlit country. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak walks alone out of the grove towards the viewer, deep in thought, the shadowed grove behind him. Midday light.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {
+   "1": [
+    0.255,
+    0.112,
+    0.675,
+    0.512
+   ]
+  },
+  "uuid": "99387f37-414e-4979-9693-bdec790b002f"
  },
  {
   "id": "sd0402",
@@ -29,7 +43,9 @@
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Wide landscape from a low hill: a winding blue river, fields of yellow flowers, green forests, blue sky with white clouds, birds in the air. On the hill path in the foreground, small, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands looking around at the world with wonder, as if seeing it for the first time. Clear, vivid, joyful colours.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "632339f8-106a-459c-ae6c-84246679be36"
  },
  {
   "id": "sd0403",
@@ -39,13 +55,15 @@
   "tr": "fade",
   "fx": "",
   "f": [
-   0.5,
-   0.5
+   0.392,
+   0.251
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A lonely dirt road across open country in the afternoon, the road stretching far towards distant hills. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak has stopped suddenly in the middle of the road, standing rigid, looking down at the road ahead of him, his face struck by a thought. No animals. Still air, long shadows.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "bc691b4f-fb43-4e6e-9149-09fa0ae420f5"
  },
  {
   "id": "sd0404",
@@ -55,12 +73,14 @@
   "tr": "dark",
   "fx": "stars",
   "f": [
-   0.5,
-   0.5
+   0.336,
+   0.464
   ],
   "s": [],
   "live": [],
   "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night on a wide, empty plain under an enormous starry sky. Small in the middle of the plain, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands alone, upright, his face turned up to the stars. Cold blue night, silver starlight.",
-  "check": ""
+  "check": "Checked against the paragraph (2026-12-04, style A Bengal wash): scene, people and props match; nothing added beyond the text except neutral setting.",
+  "shots": {},
+  "uuid": "09009495-62c6-490b-bffc-c91a9fbd6fc4"
  }
 ]
