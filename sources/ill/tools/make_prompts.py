@@ -53,7 +53,7 @@ def clean(sc):
 
 def prompt(row, variant='F'):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
-    book = 'demian' if row['id'].startswith('dm') else 'gatsby'
+    book = {'dm': 'demian', 'gb': 'gatsby', 'nn': 'ningen', 'sd': 'siddhartha'}.get(row['id'][:2], 'gatsby')
     return st[book][variant] + '\n\nScene: ' + row['scene']
 
 if __name__ == '__main__':
