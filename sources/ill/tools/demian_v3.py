@@ -27,7 +27,7 @@ STYLE = {
        "blended, brushwork only on the nearest forms; matte old varnish. " + COMMON_FACE),
 }
 STRIP = [(r'\b(out of focus|blurred|blurry|soft-focus)\b,?\s*', ''), (r'\bTight close two-shot\b', 'Close two-shot'),
-         (r'\bClose-up portrait\b', 'Half-length view'), (r'\bclose-up\b', 'half-length view'), (r'\bcinematic\b\s*', '')]
+         (r'\bClose-up portrait\b', 'Half-length view'), (r'\bclose-up\b', 'half-length view'), (r'\bcinematic\b\s*', ''), (r'\bdeep indigo\b', 'deep blue-grey'), (r'\bindigo\b', 'blue-grey')]
 
 def v2():
     return {r['id']: r for r in json.load(open(os.path.join(ILL, 'prompts-v2.json'), encoding='utf-8'))}

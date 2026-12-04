@@ -250,49 +250,12 @@
     0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.1,
-     "y": 0.22,
-     "rx": 0.07,
-     "ry": 0.17
-    },
-    {
-     "k": "fire",
-     "x": 0.775,
-     "y": 0.1,
-     "rx": 0.025,
-     "ry": 0.05
-    },
-    {
-     "k": "light",
-     "x": 0.64,
-     "y": 0.48,
-     "rx": 0.13,
-     "ry": 0.13
-    },
-    {
-     "k": "drift",
-     "x": 0.63,
-     "y": 0.1,
-     "rx": 0.14,
-     "ry": 0.1
-    },
-    {
-     "k": "sway",
-     "x": 0.8,
-     "y": 0.45,
-     "rx": 0.05,
-     "ry": 0.25,
-     "g": 0.7
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "0a723813-483f-4f29-9af9-099dfed488a2",
-   "scene": "(Existing picture supplied by the art director; original prompt not available to this illustrator. Content:) Dusk in a narrow cobbled alley of a small southern German town: the left side in deep blue shadow with a lit window, a rabbit hutch with two rabbits and a housemaid in a dark dress and white apron at a door; ahead the gold-lit half-timbered houses and a clock tower; the ten-year-old boy in a navy jacket, short trousers, grey stockings and black boots walks in the middle, where shadow meets light.",
-   "check": "Existing picture, not regenerated; f/live measured on the contact sheet. Matches 2.0: dusky alley in blue shadow against lit houses, clock tower, rabbit hutch with two rabbits, a maid at a house door, the boy in the middle. No lettering. The clock face on the tower is small and has no readable numerals."
+   "uuid": "",
+   "scene": "Dusk in a narrow cobbled alley of a small southern German town about 1890. The left side of the alley lies in deep shadow: a lit window, a wooden rabbit hutch with two rabbits, and at a doorway a young housemaid in a dark dress with a white apron and her hair pinned up. Ahead, at the end of the alley, bright sunlit half-timbered houses and a clock tower. In the middle of the alley, between the dark side and the bright houses, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from a little behind, looking toward the light.",
+   "check": ""
   },
   {
    "id": "dm0201",
@@ -300,27 +263,27 @@
    "at": 1,
    "to": 1,
    "alt": "밝고 정갈한 거실에서 아침 찬송을 부르는 아버지와 어머니, 두 누이와 소년",
-   "tr": "dark",
-   "fx": "dust:warm",
+   "tr": "fade",
+   "fx": "",
    "f": [
-    0.36,
-    0.42
+    0.49,
+    0.525
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0,
-     "y": 0.22,
-     "rx": 0.14,
-     "ry": 0.22
-    }
-   ],
-   "w": 1100,
+   "live": [],
+   "w": 1280,
    "h": 853,
-   "uuid": "614b5f6f-404a-41cb-bd28-2004d7f1509d",
-   "scene": "(Existing picture supplied by the art director; original prompt not available to this illustrator. Content:) Morning in the bright spotless living room of the burgher house, white curtains, wall clock, small harmonium, white-clothed table: the father, the mother, the two sisters and the ten-year-old boy stand together singing the morning hymn from hymn books.",
-   "check": "Existing picture, not regenerated; f/live measured on the contact sheet. Matches 2.1: bright spotless living room, white curtains, wall clock, harmonium; father with short beard in dark suit, mother in pale high-collared dress, two girls with braids, the boy in navy, all singing from hymn books. Extra neutral detail: a cat on a chair at lower left, flowers. Open book pages show no readable writing at this size. · 2026-12-04: 본문에 없는 고양이가 있던 왼쪽 180px을 잘라 냄"
+   "uuid": "",
+   "scene": "Morning in the bright spotless living room of a prosperous old burgher house about 1890: white curtains, polished wood, a wall clock, a small harmonium, a table with a white cloth. Standing together and singing the morning hymn from open hymn books: a dignified father with a short beard in a dark suit, a gentle mother in a high-collared pale dress, two neatly dressed young girls with braids, in white pinafores, and a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots. Clear, calm morning light from the window.",
+   "check": "",
+   "shots": {
+    "1": [
+     0.18,
+     0.05,
+     0.8,
+     1.0
+    ]
+   }
   },
   {
    "id": "dm0202",
@@ -331,38 +294,39 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.552,
-    0.4
+    0.515,
+    0.54
    ],
    "s": [],
    "live": [
     {
      "k": "fire",
-     "x": 0.662,
-     "y": 0.35,
-     "rx": 0.022,
-     "ry": 0.04
+     "x": 0.455,
+     "y": 0.39,
+     "rx": 0.012,
+     "ry": 0.03
     },
     {
-     "k": "light",
-     "x": 0.662,
-     "y": 0.36,
-     "rx": 0.154,
-     "ry": 0.16
-    },
-    {
-     "k": "light",
-     "x": 1,
-     "y": 0.5,
-     "rx": 0.055,
-     "ry": 0.07
+     "k": "fire",
+     "x": 0.91,
+     "y": 0.3,
+     "rx": 0.02,
+     "ry": 0.025
     }
    ],
-   "w": 1160,
+   "w": 1280,
    "h": 853,
-   "uuid": "d5a4c89a-072c-47b0-b83a-a24981f78aa8",
-   "scene": "Wide interior shot of the dim kitchen of a prosperous old German burgher house around 1895, in the evening. At a scrubbed wooden table in the centre, lit by a single oil lamp, two housemaids in dark dresses with white aprons and a travelling journeyman in a dusty coat, his bundle and walking stick beside him, put their heads together over a hushed, thrilling ghost story. In the half-open doorway at centre-left, half hidden, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, listening wide-eyed, fascinated and afraid. Copper pans, a black iron stove with a glowing grate, deep indigo shadows.",
-   "check": "Shows only items named in 2.2 (maids, a travelling journeyman, ghost stories) in the house kitchen (‘begins in the middle of our own house’): two maids in dark dresses and white aprons, one with her hand at her mouth, a journeyman with bundle and stick, one oil lamp, iron stove. The listening boy stands in the doorway at x≈0.21, i.e. at the very edge of the desktop crop (f kept at 0.50 so he is not cut off entirely; fully visible on phones). A cat sleeps at lower right (neutral). No text, no anachronism. · 2026-12-04: 본문에 없는 고양이가 있던 오른쪽 120px을 잘라 냄"
+   "uuid": "",
+   "scene": "Wide interior shot of the dim kitchen of a prosperous old German burgher house around 1895, in the evening. At a scrubbed wooden table in the centre, lit by a single oil lamp, two housemaids in dark dresses with white aprons and a travelling journeyman in a dusty coat, his bundle and walking stick beside him, put their heads together over a hushed, thrilling ghost story. In the half-open doorway at centre-left, half hidden, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, listening wide-eyed, fascinated and afraid. Copper pans, a black iron stove with a glowing grate, deep blue-grey shadows.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.1,
+     0.18,
+     0.93,
+     0.9
+    ]
+   }
   },
   {
    "id": "dm0203",
@@ -371,33 +335,26 @@
    "to": 3,
    "alt": "밝은 방에서 어머니에게 한달음에 뛰어들어 안기는 소년",
    "tr": "fade",
-   "fx": "dust:warm",
+   "fx": "",
    "f": [
-    0.48,
-    0.34
+    0.47,
+    0.525
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.93,
-     "y": 0.25,
-     "rx": 0.07,
-     "ry": 0.25
-    },
-    {
-     "k": "sway",
-     "x": 0.62,
-     "y": 0.14,
-     "rx": 0.04,
-     "ry": 0.14
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "425e479a-9443-481e-977a-6429fce63d1a",
-   "scene": "Medium shot inside the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium, soft daylight. In the centre a gentle mother in a high-collared pale dress has risen from her chair and bends down with open arms as a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots runs to her from the open door at the left and presses himself against her, clinging to her dress. Behind him the open doorway shows a dim, blue-shadowed hallway. Her face is calm and tender; warm golden light; mood of refuge.",
-   "check": "Matches 2.3: the boy runs to his mother in the parents' bright room (wall clock, harmonium, white curtains); dim blue hallway behind the open door. Mother in pale high-collared dress, boy in navy jacket, short trousers, grey stockings, black boots. Imperfections: a tiny pale rectangle on the wall beside the door (x≈0.34,y≈0.33) could be read as a wall plate/switch (about 1% of the width, not noticeable in the app); the mother stands rather than bends down. · 2026-12-04: 문 옆 스위치처럼 보이는 벽 판을 지움"
+   "uuid": "",
+   "scene": "Medium shot inside the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium, soft daylight. In the centre a gentle mother in a high-collared pale dress has risen from her chair and bends down with open arms as a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots runs to her from the open door at the left and presses himself against her, clinging to her dress. Behind him the open doorway shows a dim, blue-shadowed hallway. Her face is calm and tender; warm golden light; mood of refuge.",
+   "check": "",
+   "shots": {
+    "3": [
+     0.22,
+     0.05,
+     0.72,
+     1.0
+    ]
+   }
   },
   {
    "id": "dm0204",
@@ -408,31 +365,32 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.42,
-    0.4
+    0.29,
+    0.56
    ],
    "s": [],
    "live": [
     {
      "k": "fire",
-     "x": 0.69,
-     "y": 0.37,
-     "rx": 0.02,
-     "ry": 0.04
-    },
-    {
-     "k": "light",
-     "x": 0.69,
-     "y": 0.38,
-     "rx": 0.12,
-     "ry": 0.14
+     "x": 0.675,
+     "y": 0.365,
+     "rx": 0.012,
+     "ry": 0.03
     }
    ],
    "w": 1280,
    "h": 853,
-   "uuid": "8fb2ed0f-3b11-4d83-bff5-9650f5240cec",
-   "scene": "Evening devotion in the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium, lit by an oil lamp, medium shot. In the centre foreground, on a plain chair just inside the open living-room door, sits a young housemaid in a dark dress with a white apron and her hair pinned up, her clean hands laid flat on her smoothed apron, singing with a clear, devout face. Beyond her, softer in the background, the family stands at the lamp-lit table singing from hymn books: a dignified father with a short beard in a dark suit, a gentle mother in a high-collared pale dress, two neatly dressed young girls with braids, in white pinafores, and a slight ten-year-old boy in a dark navy jacket. Directly behind the maid the doorway opens into a dark indigo hallway.",
-   "check": "Matches the first half of 2.4: Lina sits on a chair by the living-room door, hands on her smoothed white apron, singing; behind her the dark hallway, beyond her the family (father, mother, two girls, the boy) singing by the oil lamp; wall clock, harmonium. The second half (the headless-dwarf story in kitchen/woodshed) is not shown. Sheet music on the harmonium shows note-like marks only, not readable. Her hands rest on her lap, fingers slightly curled rather than perfectly flat."
+   "uuid": "",
+   "scene": "Evening devotion in the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium, lit by an oil lamp, medium shot. In the centre foreground, on a plain chair just inside the open living-room door, sits a young housemaid in a dark dress with a white apron and her hair pinned up, her clean hands laid flat on her smoothed apron, singing with a clear, devout face. Beyond her, softer in the background, the family stands at the lamp-lit table singing from hymn books: a dignified father with a short beard in a dark suit, a gentle mother in a high-collared pale dress, two neatly dressed young girls with braids, in white pinafores, and a slight ten-year-old boy in a dark navy jacket. Directly behind the maid the doorway opens into a dark blue-grey hallway.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.06,
+     0.12,
+     0.52,
+     1.0
+    ]
+   }
   },
   {
    "id": "dm0205",
@@ -441,47 +399,26 @@
    "to": 5,
    "alt": "밝은 방 창가에서 어둑한 골목 쪽으로 눈과 귀를 돌리는 소년",
    "tr": "fade",
-   "fx": "dust:warm",
+   "fx": "",
    "f": [
-    0.47,
-    0.4
+    0.615,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.39,
-     "y": 0.39,
-     "rx": 0.06,
-     "ry": 0.38
-    },
-    {
-     "k": "sway",
-     "x": 0.93,
-     "y": 0.33,
-     "rx": 0.05,
-     "ry": 0.3
-    },
-    {
-     "k": "drift",
-     "x": 0.77,
-     "y": 0.07,
-     "rx": 0.1,
-     "ry": 0.06
-    },
-    {
-     "k": "light",
-     "x": 0.8,
-     "y": 0.47,
-     "rx": 0.03,
-     "ry": 0.04
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "973e8da8-b08b-4ee8-bbbc-74bec24bcc9a",
-   "scene": "Over-the-shoulder shot from inside a bright, orderly upstairs room of a prosperous old German burgher house around 1895, late afternoon. In the centre a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind in three-quarter profile, stands at an open window with white curtains, one hand on the sill, leaning out a little, looking and listening down into the narrow shadowy alley below: dim figures of rough townsfolk, a cart, chimney smoke, deep indigo and slate-blue shadows between crooked old houses. The room around him glows with warm gold light on polished wood; his face shows curiosity mixed with a guilty, anxious look.",
-   "check": "Matches 2.5: the boy belongs to the bright orderly room but turns toward the other world outside; the dim alley shows only vague dark figures, a cart and chimney smoke. He glances back over his shoulder with an uneasy look (bad conscience). A globe and an armillary sphere stand in the room (neutral period objects). No text."
+   "uuid": "",
+   "scene": "Over-the-shoulder shot from inside a bright, orderly upstairs room of a prosperous old German burgher house around 1895, late afternoon. In the centre a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind in three-quarter profile, stands at an open window with white curtains, one hand on the sill, leaning out a little, looking and listening down into the narrow shadowy alley below: dim figures of rough townsfolk, a cart, chimney smoke, deep blue-grey and slate-blue shadows between crooked old houses. The room around him glows with warm gold light on polished wood; his face shows curiosity mixed with a guilty, anxious look.",
+   "check": "",
+   "shots": {
+    "5": [
+     0.35,
+     0,
+     0.88,
+     1.0
+    ]
+   }
   },
   {
    "id": "dm0206",
@@ -492,53 +429,24 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.58,
-    0.42
+    0.66,
+    0.56
    ],
    "s": [],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.1,
-     "y": 0.17,
-     "rx": 0.02,
-     "ry": 0.04
-    },
-    {
-     "k": "light",
-     "x": 0.25,
-     "y": 0.46,
-     "rx": 0.09,
-     "ry": 0.1
-    },
-    {
-     "k": "light",
-     "x": 0.43,
-     "y": 0.13,
-     "rx": 0.04,
-     "ry": 0.1
-    },
-    {
-     "k": "drift",
-     "x": 0.25,
-     "y": 0.09,
-     "rx": 0.11,
-     "ry": 0.08
-    },
-    {
-     "k": "sway",
-     "x": 0.93,
-     "y": 0.2,
-     "rx": 0.06,
-     "ry": 0.2,
-     "g": 0.7
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "4281a9df-bfbd-44c9-86ce-bff235f99a29",
-   "scene": "Medium shot at dusk in a narrow cobbled alley of a small southern German town around 1895. In the centre, on the worn stone steps of a prosperous old burgher house, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots stands with one hand on the large brass handle of the heavy dark oak front door, which is half open and shows a plain, pale, orderly hallway inside. He does not go in: he has turned his head and looks back over his shoulder into the alley with longing, where lantern light, lit windows, deep blue shadows and distant passers-by make the dusk rich and mysterious.",
-   "check": "Matches 2.6: returning to the bright side feels duller; the boy at the half-open front door (brass handle, plain pale hallway inside) looks back into the richly lit dusk alley with distant passers-by. No coat of arms shown above the door (text does not mention it here). The door here is drawn as a double door with a smaller handle than in dm0312; house front differs slightly from dm0312 (different angle)."
+   "uuid": "",
+   "scene": "Medium shot at dusk in a narrow cobbled alley of a small southern German town around 1895. In the centre, on the worn stone steps of a prosperous old burgher house, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots stands with one hand on the large brass handle of the heavy dark oak front door, which is half open and shows a plain, pale, orderly hallway inside. He does not go in: he has turned his head and looks back over his shoulder into the alley with longing, where lantern light, lit windows, deep blue shadows and distant passers-by make the dusk rich and mysterious.",
+   "check": "",
+   "shots": {
+    "6": [
+     0.4,
+     0.12,
+     0.92,
+     1.0
+    ]
+   }
   },
   {
    "id": "dm0300",
