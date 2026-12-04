@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""삽화 2판(옛 삽화 화풍) 프롬프트 묶음을 만든다.
+"""삽화 2판(1판 화풍 + 붓질로 부드럽게 그린 얼굴) 프롬프트 묶음을 만든다.
 
   python3 sources/ill/tools/make_prompts.py            → sources/ill/prompts-v2.json
-  python3 sources/ill/tools/make_prompts.py dm0300 A   → 그 장면의 완성 프롬프트(화풍 A)를 출력
+  python3 sources/ill/tools/make_prompts.py dm0300     → 그 장면의 완성 프롬프트(화풍 F)를 출력
 
 장면 설명은 1판 때 문단과 대조해 쓴 것(sources/ill/spec/*.json 의 scene)을 그대로 쓰고,
 인물 고정 묘사만 '예쁘지 않은 얼굴'로 바꾼다. 화풍 문단은 sources/ill/styles-v2.json.
@@ -27,8 +27,7 @@ SUBS = [
   "a sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair and a reassuring smile"),
 ]
 # 요즘 영화·게임 그림 쪽으로 끌고 가는 낱말
-STRIP = [(r"\bcinematic\b,? ?", ""), (r"\bdramatic lighting\b,? ?", ""), (r"\bgolden light\b", "afternoon light"),
-         (r"\bgolden-hour\b", "late-afternoon"), (r"\bglowing\b", "lit"), (r"\bshining eyes\b", "eager eyes")]
+STRIP = []   # 1판의 빛·구도 표현은 사용자가 만족한 부분이라 그대로 둔다
 
 def scenes():
     rows = {}
@@ -52,7 +51,7 @@ def clean(sc):
     for a, b in STRIP: sc = re.sub(a, b, sc)
     return re.sub(r'  +', ' ', sc).strip()
 
-def prompt(row, variant='A'):
+def prompt(row, variant='F'):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
     book = 'demian' if row['id'].startswith('dm') else 'gatsby'
     return st[book][variant] + '\n\nScene: ' + row['scene']
@@ -61,11 +60,13 @@ if __name__ == '__main__':
     rows = scenes()
     if len(sys.argv) > 1:
         r = next(x for x in rows if x['id'] == sys.argv[1])
-        print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else 'A'))
+        print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else 'F'))
     else:
         out = os.path.join(ROOT, 'prompts-v2.json')
         json.dump(rows, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         dm = [r for r in rows if r['id'].startswith('dm')]; gb = [r for r in rows if r['id'].startswith('gb')]
         print(f'{out}: 데미안 {len(dm)}장(표지 포함), 개츠비 {len(gb)}장(표지 포함)')
-        left = [w for r in rows for w in ('large grey eyes', 'lovely woman', 'cinematic') if w in r['scene']]
+        left = [w for r in rows for w in ('large grey eyes', 'lovely woman') if w in r['scene']]
         print('남은 옛 낱말:', left)
+        cu = [r['id'] for r in rows if 'lose-up' in r['scene']]
+        print('얼굴 근접 여부를 손으로 확인할 장면(close-up):', len(cu), ' '.join(cu))
