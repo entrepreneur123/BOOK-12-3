@@ -1040,24 +1040,24 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.48,
-    0.45
+    0.42,
+    0.525
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.2,
-     "y": 0.1,
-     "rx": 0.2,
-     "ry": 0.1
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7fa3cae4-556d-4ed0-b3fe-b62fa3c85f02",
-   "scene": "Wide shot of the cobbled yard in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, in clear autumn daylight. In the centre stands a new pupil, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers; he stands upright and composed like a young gentleman, a book under his arm, quietly looking around. Around him, at a little distance, a handful of small ten-year-old schoolboys in short trousers and caps chase one another and play noisily; none of them is near him. He seems older and apart from them all. Calm, slightly mysterious mood.",
-   "check": "Checked vs 5.0: one older boy with a black mourning band on his left sleeve, upright and apart, among small boys playing in front of the Latin school (same sandstone portal/steps/lanterns as dm0108; autumn chestnut). No text visible. Imperfection: Demian looks nearer 16-17 than 14 (text: 'a few years older, like a grown man'), wears a waistcoat and tie not in the bible. Season (autumn) is a neutral choice following dm0301; the text gives none."
+   "uuid": "",
+   "scene": "Wide shot of the cobbled yard in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, in clear autumn daylight. In the centre stands a new pupil, a tall slender boy of about fourteen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers; he stands upright and composed like a young gentleman, a book under his arm, quietly looking around. Around him, at a little distance, a handful of small ten-year-old schoolboys in short trousers and caps chase one another and play noisily; none of them is near him. He seems older and apart from them all. Calm, slightly mysterious mood.",
+   "check": "",
+   "shots": {
+    "0": [
+     0.28,
+     0.1,
+     0.56,
+     0.95
+    ]
+   }
   },
   {
    "id": "dm0501",
@@ -1065,35 +1065,27 @@
    "at": 1,
    "to": 1,
    "alt": "집 대문 홍예문 이맛돌에 새겨진, 닳고 덧칠된 오래된 문장. 새 같은 형상",
-   "tr": "dark",
+   "tr": "fade",
    "fx": "",
    "f": [
-    0.52,
-    0.4
+    0.5,
+    0.39
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.12,
-     "y": 0.17,
-     "rx": 0.13,
-     "ry": 0.17
-    },
-    {
-     "k": "sway",
-     "x": 0.8,
-     "y": 0.1,
-     "rx": 0.1,
-     "ry": 0.07,
-     "g": 0.6
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "044fcb86-55a2-4078-9b06-db8f0cb732b2",
+   "uuid": "",
    "scene": "Low-angle close view, looking up from the street at the top of the round-arched stone doorway of a prosperous old burgher house in a small southern German town about 1900. At the lower edge of the frame the top of a heavy dark wooden front door; above it, in the centre of the picture, the keystone of the arch carries an old stone coat of arms: a small shield with a weathered, barely recognisable bird-like shape, worn smooth by time and covered with several flaking layers of old paint. Plastered wall around it, the corner of a window with a white curtain at the upper side. No people. Late afternoon, warm ochre sunlight raking across the stone so that the worn relief casts soft slate-blue shadows. Quiet, enigmatic mood.",
-   "check": "Checked vs 5.1: insert shot of the thing Demian mentions: keystone of the round-arched house door with a weathered shield, bird shape, flaking old paint; no people; no lettering. Choice to note: the paragraph also says Demian joins Sinclair on the way home from school; that walk is shown in the next pictures (dm0502-dm0507), not here. Imperfection: the bird is more legible (hawk/eagle-like, wings spread) than 'something like a bird'; traces of red paint are the model's choice (text gives no colour; the ch.9 dream version is yellow on blue)."
+   "check": "",
+   "shots": {
+    "1": [
+     0.28,
+     0.12,
+     0.72,
+     0.66
+    ]
+   }
   },
   {
    "id": "dm0502",
@@ -1104,60 +1096,52 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.47,
-    0.35
+    0.43,
+    0.575
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.38,
-     "y": 0.04,
-     "rx": 0.13,
-     "ry": 0.05
-    },
-    {
-     "k": "sway",
-     "x": 0.07,
-     "y": 0.6,
-     "rx": 0.05,
-     "ry": 0.2,
-     "g": 0.7
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "676ec59b-0fa3-4c4e-a316-d01a2601a7e7",
-   "scene": "Medium two-shot from the front on a cobbled street of a small southern German town about 1900, half-timbered gabled houses on both sides, an onion-domed church tower in the hazy distance, early afternoon after school, soft autumn sunlight. Two schoolboys walk side by side towards the viewer. On the left, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, carrying two books under his arm, speaks calmly and easily, his head slightly turned towards the smaller boy. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, with a leather school satchel on his back, looks up at him sideways, surprised and attentive. No other people near them. Quiet, thoughtful mood.",
-   "check": "Checked vs 5.1-5.2: two boys only, walking home side by side through the old town; Demian (left, books, mourning band on left sleeve) speaks, Sinclair (right, satchel, short trousers, knee stockings) looks up. Same town as dm0108 (half-timbered houses, onion-domed tower). No text. Imperfection: Sinclair has both hands in his pockets; Demian wears a tie."
+   "uuid": "",
+   "scene": "Medium two-shot from the front on a cobbled street of a small southern German town about 1900, half-timbered gabled houses on both sides, an onion-domed church tower in the hazy distance, early afternoon after school, soft autumn sunlight. Two schoolboys walk side by side towards the viewer. On the left, a tall slender boy of about fourteen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, carrying two books under his arm, speaks calmly and easily, his head slightly turned towards the smaller boy. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, with a leather school satchel on his back, looks up at him sideways, surprised and attentive. No other people near them. Quiet, thoughtful mood.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.2,
+     0.15,
+     0.66,
+     1
+    ]
+   }
   },
   {
    "id": "dm0503",
    "ch": 5,
    "at": 3,
    "to": 3,
-   "alt": "데미안의 얼굴 클로즈업. 대담하고 또렷한 눈빛으로 말하는 모습",
+   "alt": "대담하고 또렷한 눈빛으로 말하는 데미안",
    "tr": "push",
    "fx": "",
    "f": [
-    0.42,
-    0.27
+    0.465,
+    0.45
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.85,
-     "y": 0.15,
-     "rx": 0.09,
-     "ry": 0.14
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "5d88c2f9-7d8c-4422-affe-a1f8ce5abb02",
-   "scene": "Close-up portrait, three-quarter view from slightly below, of a tall slender boy of about fourteen with dark brown hair and a calm, strikingly mature and still face, wearing a well-cut dark grey jacket with a white collar, as he walks along a street and speaks: his eyes are the centre of the picture, clear, steady, alert and fearless, with a little more intelligence and boldness in them than one is used to, and a faint knowing smile on his lips. Behind him, out of focus, the half-timbered gabled houses of a cobbled street in a small southern German town about 1900, in warm autumn afternoon light. At the lower right edge, blurred, the dark-blond head of a smaller boy looking up at him. Uncanny, quiet intensity.",
-   "check": "Checked vs 5.3: close-up of Demian speaking; no mark on the forehead (text: not a real mark, but something in the gaze); Sinclair's blond head blurred at the right edge; same street. Imperfection: Demian's hair is curlier and he looks older (about 17) than in dm0502; the mourning band is out of frame; a fountain is visible in the background."
+   "uuid": "",
+   "scene": "Half-length view, three-quarter view from slightly below, of a tall slender boy of about fourteen with dark brown hair and a calm, strikingly mature and still face, wearing a well-cut dark grey jacket with a white collar, as he walks along a street and speaks: his eyes are the centre of the picture, clear, steady, alert and fearless, with a little more intelligence and boldness in them than one is used to, and a faint knowing smile on his lips. Behind him, the half-timbered gabled houses of a cobbled street in a small southern German town about 1900, in warm autumn afternoon light. At the lower right edge, the dark-blond head of a smaller boy looking up at him. Uncanny, quiet intensity.",
+   "check": "",
+   "shots": {
+    "3": [
+     0.18,
+     0,
+     0.75,
+     0.9
+    ]
+   }
   },
   {
    "id": "dm0504",
@@ -1169,23 +1153,23 @@
    "fx": "",
    "f": [
     0.6,
-    0.4
+    0.575
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.41,
-     "y": 0.12,
-     "rx": 0.11,
-     "ry": 0.12
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "a76923fd-5f4a-4af3-abcb-90c93450ac48",
-   "scene": "Over-the-shoulder shot on a cobbled street of a small southern German town about 1900, half-timbered gabled houses on both sides, an onion-domed church tower in the hazy distance, autumn afternoon sunlight from the side, long soft shadows. In the left foreground, seen from behind and out of focus, the shoulder and dark brown hair of a tall boy in a well-cut dark grey jacket. Facing him in the centre of the picture, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather school satchel on his back, has stopped on the cobbles and looks up at him with wide, doubtful, questioning eyes, brows knitted, his mouth slightly open as he asks something. No other people. Mood of uneasy astonishment.",
-   "check": "Checked vs 5.4: over Demian's shoulder (back view, dark grey jacket, brown hair) onto Sinclair, who looks up doubtful and questioning; same street and tower; nobody else. Imperfection: Sinclair's jacket reads charcoal rather than navy; mourning band not visible from this angle."
+   "uuid": "",
+   "scene": "Over-the-shoulder shot on a cobbled street of a small southern German town about 1900, half-timbered gabled houses on both sides, an onion-domed church tower in the hazy distance, autumn afternoon sunlight from the side, long soft shadows. In the left foreground, seen from behind and the shoulder and dark brown hair of a tall boy in a well-cut dark grey jacket. Facing him in the centre of the picture, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather school satchel on his back, has stopped on the cobbles and looks up at him with wide, doubtful, questioning eyes, brows knitted, his mouth slightly open as he asks something. No other people. Mood of uneasy astonishment.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.38,
+     0.15,
+     0.82,
+     1
+    ]
+   }
   },
   {
    "id": "dm0505",
@@ -1196,36 +1180,35 @@
    "tr": "slide",
    "fx": "",
    "f": [
-    0.48,
-    0.52
+    0.45,
+    0.64
    ],
    "s": [
     [
-     0.49,
-     0.45
+     0.5,
+     0.5
     ]
    ],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.17,
-     "y": 0.14,
-     "rx": 0.15,
-     "ry": 0.14
-    },
-    {
-     "k": "drift",
-     "x": 0.5,
-     "y": 0.1,
-     "rx": 0.2,
-     "ry": 0.08
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7778516f-0bba-4d08-9e70-553ba1580a80",
+   "uuid": "",
    "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
-   "check": "Checked vs 5.5-5.6 (Demian keeps talking on the same walk): two boys from behind, taller on the left turned to the smaller with satchel; nobody else; same town, late afternoon. s point = the taller boy (speaker). Imperfection: figures are small; a strip of water (river) shows in the far distance."
+   "check": "",
+   "shots": {
+    "5": [
+     0.28,
+     0.4,
+     0.62,
+     0.88
+    ],
+    "6": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   },
   {
    "id": "dm0507",
@@ -1236,38 +1219,24 @@
    "tr": "slide",
    "fx": "",
    "f": [
-    0.5,
-    0.48
+    0.45,
+    0.65
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.81,
-     "y": 0.55,
-     "rx": 0.05,
-     "ry": 0.15
-    },
-    {
-     "k": "sway",
-     "x": 0.1,
-     "y": 0.12,
-     "rx": 0.1,
-     "ry": 0.12
-    },
-    {
-     "k": "sway",
-     "x": 0.9,
-     "y": 0.3,
-     "rx": 0.07,
-     "ry": 0.15
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "27e3d726-f8fe-483a-8890-b7bacdf5d25c",
-   "scene": "Wide shot at a street corner in a small southern German town about 1900, half-timbered gabled houses, cobbles, late autumn afternoon with long shadows. In the foreground, a little right of centre, seen from behind in three-quarter view, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, stands still and alone on the cobbles, bewildered, looking after the other boy. In the middle distance, a little left of centre, a tall slender boy with dark brown hair in a well-cut dark grey jacket and long dark trousers walks away with his back to us into a narrow, shadowed side alley between tall houses, not looking back. Nobody else. Mood of confusion and solitude.",
-   "check": "Checked vs 5.7: Demian (back view, x~0.29) walks into a narrow side alley; Sinclair (x~0.61, from behind, satchel) stands alone looking after him; nobody else. f is set between the two so both stay inside the desktop crop. Imperfection: none of note; a fountain stands in the background square."
+   "uuid": "",
+   "scene": "Wide shot at a street corner in a small southern German town about 1900, half-timbered gabled houses, cobbles, late autumn afternoon with long shadows. In the foreground, a little right of centre, seen from behind in three-quarter view, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, stands still and alone on the cobbles, bewildered, looking after the other boy. In the middle distance, a little left of centre, a tall slender boy with dark brown hair in a well-cut dark grey jacket and long dark trousers walks away with his back to us into a narrow, shadowed side alley between tall houses, not looking back. Nobody else. Mood of confusion and solitude.",
+   "check": "",
+   "shots": {
+    "7": [
+     0.14,
+     0.3,
+     0.76,
+     1
+    ]
+   }
   },
   {
    "id": "dm0508",
@@ -1278,39 +1247,24 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.6,
-    0.35
+    0.52,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "drift",
-     "x": 0.25,
-     "y": 0.1,
-     "rx": 0.22,
-     "ry": 0.1
-    },
-    {
-     "k": "ripple",
-     "x": 0.17,
-     "y": 0.92,
-     "rx": 0.12,
-     "ry": 0.06
-    },
-    {
-     "k": "sway",
-     "x": 0.87,
-     "y": 0.45,
-     "rx": 0.1,
-     "ry": 0.3,
-     "g": 0.6
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "cdec8b7b-6704-4ec6-83f0-6b7ccadba1b8",
-   "scene": "Medium two-shot from a low angle in a deserted back lane of a small southern German town about 1900, beside an old stone garden wall, under a grey overcast sky. On the left, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, hands in his trouser pockets, leans down over the smaller boy with a lazy, sly grin, not angry at all, speaking in a low voice. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, backed against the wall, shakes his head, pale and frightened, his hands clenched at his sides. No one else in sight. Oppressive, chilly mood, slate-blue shadows.",
-   "check": "Checked vs 5.8: Kromer (flat cap, patched brown jacket, waistcoat, muddy trousers, heavy boots, grin, hands in pockets: 'not even angry') leans over Sinclair, who is backed against a wall, frightened; only the two of them; the sister is not shown. The place (back lane by a garden wall, overcast, puddles) is a neutral choice: the text names no place. Imperfection: Sinclair's hair reads lighter/ash blond and his jacket dark grey; the gap in Kromer's teeth is not clearly visible. · 2026-12-04: 오른쪽 아래 서명 같은 낙서를 지움"
+   "uuid": "",
+   "scene": "Medium two-shot from a low angle in a deserted back lane of a small southern German town about 1900, beside an old stone garden wall, under a grey overcast sky. On the left, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, hands in his trouser pockets, leans down over the smaller boy with a lazy, sly grin, not angry at all, speaking in a low voice. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, backed against the wall, shakes his head, pale and frightened, his hands clenched at his sides. No one else in sight. Oppressive, chilly mood, slate-blue shadows.",
+   "check": "",
+   "shots": {
+    "8": [
+     0.28,
+     0,
+     0.76,
+     1
+    ]
+   }
   },
   {
    "id": "dm0509",
@@ -1321,31 +1275,24 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.47,
-    0.5
+    0.48,
+    0.65
    ],
    "s": [],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.83,
-     "y": 0.16,
-     "rx": 0.08,
-     "ry": 0.1
-    },
-    {
-     "k": "drift",
-     "x": 0.55,
-     "y": 0.07,
-     "rx": 0.3,
-     "ry": 0.07
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "b3993c27-dad3-4987-8a60-91137de2cc80",
-   "scene": "Wide shot of a wide, completely empty cobbled town square in a small southern German town about 1900, gabled houses with closed shutters around it, a stone fountain at one side, late afternoon with long shadows, not a single other person. In the centre the two boys stand facing each other. On the left, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, stands relaxed and calm, looking quietly and attentively into the smaller boy's face as he speaks. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, looks up into his face helplessly, shoulders slumped, lips parted. Still, expectant mood.",
-   "check": "Checked vs 5.9: empty square, no other person; Demian (left) calm, Sinclair (right) looking up at his face; long late-afternoon shadows. Fountain and low sun are neutral setting detail. Imperfection: the mourning band sits on Demian's RIGHT sleeve here (left sleeve in dm0500/dm0502) (The text only says 'a black mourning band on the sleeve'; which arm is not stated.)"
+   "uuid": "",
+   "scene": "Wide shot of a wide, completely empty cobbled town square in a small southern German town about 1900, gabled houses with closed shutters around it, a stone fountain at one side, late afternoon with long shadows, not a single other person. In the centre the two boys stand facing each other. On the left, a tall slender boy of about fourteen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, stands relaxed and calm, looking quietly and attentively into the smaller boy's face as he speaks. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, looks up into his face helplessly, shoulders slumped, lips parted. Still, expectant mood.",
+   "check": "",
+   "shots": {
+    "9": [
+     0.3,
+     0.3,
+     0.66,
+     1
+    ]
+   }
   },
   {
    "id": "dm0600",
