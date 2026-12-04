@@ -66,7 +66,7 @@
          폰·세로 화면은 화면 위쪽 10분의 4에 그림이 고정되어 계속 움직이고, 글은 그 아래에서만 스크롤된다(경계를 넘으면 흐려지며 사라짐).
          그림 속 불꽃·머리카락·물결·숨결이 스스로 움직이고(WebGL), 그 위로 별·비·불티가 난다. 3판(펼친 책)은 backup/v3-book에 있다.
    글꼴: 화면 글씨 Pretendard, 책 본문 마루 부리(서브셋 'Munjang Buri'), 원문 시스템 세리프 이탤릭. */
-:root{--ui:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;--serif:'Munjang Buri','MaruBuri','Noto Serif KR','AppleMyungjo','Batang',serif;--latin:Georgia,'Times New Roman',serif;
+:root{--ui:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;--serif:'Munjang Buri','MaruBuri','Noto Serif KR','AppleMyungjo','Batang',serif;--latin:Georgia,'Times New Roman',serif;--ja:'Hiragino Mincho ProN','Yu Mincho','YuMincho','Noto Serif JP','Noto Serif CJK JP','Source Han Serif JP',serif;
  --bg:#fff;--ink:#141414;--ink2:#3d3d3d;--mute:#868686;--line:#ededed;--soft:#f6f5f3;--hl:#fff0a6;--on:#fff;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -215,6 +215,9 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .cover.plain::before{display:none}
 .cover.plain b{font-size:clamp(16px,1.8vw,21px)}
 .cover.plain .mk{width:38%;align-self:flex-start;opacity:.9}
+.cover.type i{font:italic 400 clamp(11px,1.1vw,14px)/1.35 var(--latin);opacity:.78;letter-spacing:.01em}
+.cover.type i:lang(ja){font-style:normal;font-family:var(--ja);letter-spacing:.12em}
+.cover.type>span{padding-top:10%;border-top:1px solid #ffffff3d}
 /* ---------- 홈 ---------- */
 .banner{position:relative;display:grid;align-items:end;min-height:min(560px,72vh);border-radius:20px;overflow:hidden;background:#101932;color:#fff;isolation:isolate}
 .banner>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 40%;transform-origin:62% 40%}
@@ -235,6 +238,10 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .bar{display:block;height:3px;margin-top:10px;border-radius:3px;background:#e3e1dd;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--ink)}
 .scard{width:clamp(150px,19vw,210px)}
+.qcard{display:flex;flex-direction:column;gap:12px;box-sizing:border-box;width:clamp(210px,24vw,270px);min-height:216px;padding:20px 20px 18px;border-radius:14px;background:var(--soft);color:var(--ink)}
+.qcard i{font:italic 400 15px/1 var(--latin);color:var(--mute)}
+.qcard p{flex:1;font:500 15.5px/1.75 var(--serif);letter-spacing:-.01em;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.qcard b{font-size:13px;font-weight:600;color:var(--ink2)}
 .scard .pic{display:block;position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#1b2236}
 .scard .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .scard:hover .pic img{transform:scale(1.05)}
@@ -373,9 +380,21 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 그림이 없는 장: 장 번호와 제목만 */
 .typo2{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;padding:0 14%;text-align:center;color:#ece8e1}
 .typo2 .rn{font:italic 400 clamp(48px,7vw,88px)/1 var(--latin);opacity:.75}
+.typo2 .rn.sm{font-size:clamp(17px,2vw,24px);opacity:.7}
+.typo2 .rn.sm:lang(ja){font-style:normal;font-family:var(--ja);letter-spacing:.14em}
 .typo2 .ru{width:36px;height:1px;background:#ece8e155}
 .typo2 h3{font:600 clamp(24px,2.6vw,34px)/1.3 var(--serif);letter-spacing:-.03em}
 .typo2 p{font:400 13px/1.6 var(--ui);opacity:.7}
+.typo2 blockquote{margin:0;max-width:17em;font:500 clamp(19px,2vw,27px)/1.7 var(--serif);letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
+.typo2:has(blockquote) .rn{font-size:clamp(28px,3.2vw,42px)}
+.t-paper .typo2,.t-white .typo2{color:#2b2723}.t-paper .typo2 .ru,.t-white .typo2 .ru{background:#2b272355}
+/* 그림이 아직 없는 장: 넓은 화면은 왼쪽 그림 자리에 그 장의 문장, 폰은 그림 띠 없이 글부터 */
+.wide .typo2{right:auto;width:calc(var(--fw)*.8);padding:0 5%}
+.narrow .typo2{display:none}
+.reader.nopic.narrow .scroller{top:calc(50px + env(safe-area-inset-top))}
+.reader.nopic .rtop{color:var(--rink);background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 88%,transparent) 55%,transparent)}
+.reader.nopic .rtop .ttl{text-shadow:none}.reader.nopic #rback{filter:none}
+.reader.nopic .bd{background:radial-gradient(90% 70% at 22% 42%,color-mix(in srgb,var(--tint) 86%,#fff) 0,var(--tint) 70%)}
 /* 글 */
 .scroller{position:absolute;inset:0;z-index:2;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--rink) 25%,transparent) transparent}
 .txt{position:relative;box-sizing:border-box;width:50%;max-width:calc(36em + 11vw);margin-left:50%;padding:max(108px,14vh) clamp(24px,7vw,120px) 150px clamp(20px,4vw,64px);font:var(--fs,18px)/var(--lh,1.95) var(--serif);color:var(--rink)}
@@ -390,6 +409,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .txt p{margin:0 0 1.1em;text-wrap:pretty}
 .de{display:none;margin:.45em 0 .7em;padding:.1em 0 .1em .9em;border-left:2px solid var(--rline);font:italic .9em/1.6 var(--latin);color:var(--rmute)}
 .de-all .de{display:block}
+.de:lang(ja),.q .qd:lang(ja){font-style:normal;font-family:var(--ja);font-size:.84em;line-height:1.8}
 /* 핵심 문장: 화면에 들어오면 그림의 빛깔이 천천히 스민다. 반전 문장은 맞은편 빛깔 */
 .key{font-style:normal;color:hsl(var(--kh,36) 58% 79%);text-shadow:0 0 22px hsl(var(--kh,36) 70% 60%/.28)}
 .key.turn{color:hsl(calc(var(--kh,36) + 150) 62% 82%);text-shadow:0 0 22px hsl(calc(var(--kh,36) + 150) 70% 62%/.3)}
@@ -421,6 +441,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .nx b{display:block;margin-top:2px;font:600 18px/1.35 var(--serif)}
 .cv h2{font-size:clamp(52px,6.4vw,84px);margin-bottom:10px}
 .cv .sub{color:var(--rmute);font-family:var(--ui);font-size:15px}
+.warn{margin-top:1.4em;padding-left:.9em;border-left:2px solid currentColor;font:13.5px/1.75 var(--ui);color:var(--ink2)}
+.txt .warn{color:var(--rmute)}
 .howto{margin-top:2em;padding:18px 20px;border-radius:14px;background:var(--rcard);border:1px solid var(--rline);font:14px/1.8 var(--ui);color:var(--rmute)}
 .howto u{color:var(--rink);text-decoration:underline dotted;text-underline-offset:.3em}
 .cvacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
@@ -596,10 +618,10 @@ const stats=b=>{const t=pagesOf(b).reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,
 /* 책마다 따로 저장(데미안은 1판과 같은 이름을 그대로 써서 읽던 위치가 이어진다) */
 const kk=(k,b=B)=>b.id==='demian'?k:k+':'+b.id;
 const readHref=(n,b=B)=>`#read-${b.id}-${n}`;
-const orig=q=>q.de||q.en||'';
+const orig=q=>q.de||q.en||q.ja||'';
 let B,PAGES,SC,TR,PL;
 /* 장마다 그림 여러 장: pics=[{at:문단 번호, img, cap, f:[x,y], m:움직임, fx:입자}]. 글을 내리다 그 문단에 닿으면 위 그림이 바뀐다 */
-function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||[{at:0,img:b.cover.img,cap:b.cover.cap,alt:b.cover.alt,fx:b.cover.fx,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}];
+function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||(!b.cover.img?[]:[{at:0,img:b.cover.img,cap:b.cover.cap,alt:b.cover.alt,fx:b.cover.fx,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}]);
  b.ch.forEach((c,k)=>{if(!c.pics)c.pics=c.img?[{at:0,img:c.img,cap:c.cap,m:(b.scene[k+1]||{}).m,f:(b.scene[k+1]||{}).f}]:[];if(c.pics.length){c.img=c.pics[0].img;c.cap=c.cap||c.pics[0].cap}});
  /* 플레이리스트 표지 '@3' = 3장의 첫 그림 */
  (b.playlists||[]).forEach(p=>{if(/^@\d+$/.test(p.cover||''))p.cover=(b.ch[+p.cover.slice(1)-1]||b.ch[0]).img})}
@@ -609,7 +631,9 @@ function setBook(id){if(B&&B.id===id)return;B=BOOKS[id]||BOOKS[IDS[0]];picsOf(B)
  $('#rback').href='#book-'+B.id;store.set('last',B.id);$('#oDe').firstChild.textContent=B.langName+' 원문 함께 보기'}
 /* 목록용 작은 그림. 그림이 없는 장은 장 번호와 제목만 */
 const thumb=(c,i)=>c.img?`<img src="${c.img}" width="1280" height="960" alt="" loading="lazy" decoding="async">`:`<span class="typo"><i>${ROM[i]}</i><b>${esc(c.t)}</b></span>`;
-const COVER=(b=B)=>`<span class="cover"><img src="${b.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${b.title}</b><small>${b.author}</small></span></span>`;
+/* 표지 그림이 아직 없는 책(글 먼저 낸 책)은 글자 표지: 책 빛깔(cover.c) 위에 원제와 제목 */
+const COVER=(b=B)=>b.cover.img?`<span class="cover"><img src="${b.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${b.title}</b><small>${b.author}</small></span></span>`
+ :`<span class="cover plain type" style="--c:${b.cover.c||'#3b3f46'}"><i lang="${b.lang}">${esc(b.cover.o||b.titleEn)}</i><span><b>${b.title}</b><small>${b.author}</small></span></span>`;
 /* ---- 본문 조판 ---- */
 /* 풀이(BOOK.gloss: w 낱말·ch 장·k 종류·d 설명): 장마다 처음 나오는 곳 하나에만 형광펜을 칠하고, 누르면 풀이 카드가 열린다 */
 let glSeen=new Set();
@@ -640,7 +664,8 @@ const sceneHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k
 const BDT=[[0,0],[-1,0],[1,0],[2,0],[0,-1],[-1,-1],[1,-1],[2,-1],[0,1],[-1,1],[1,1],[2,1],[0,2],[0,3]];
 const blurHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k%4]}">${BDT.map(([c,r])=>`<img${c||r?` style="left:calc(${c*100}% - ${c*2}px);top:calc(${r*100}% - ${r*2}px);transform:scale(${c%2?-1:1},${r%2?-1:1})"`:''} src="${blurOf(x.img)}" alt="" decoding="async">`).join('')}</div></div>`;
 function stageHTML(c,i){
- if(!(c.pics||[]).length)return `<div class="typo2"><span class="rn">${ROM[i]}</span><span class="ru"></span><h3>${esc(c.t)}</h3><p>${esc(c.sub)}</p></div>`;
+ if(!(c.pics||[]).length)return c.cover?`<div class="typo2"><span class="rn sm" lang="${B.lang}">${esc(B.cover.o||B.titleEn)}</span><span class="ru"></span><h3>${esc(B.title)}</h3><p>${esc(B.author)} · ${B.year}</p></div>`
+  :`<div class="typo2"><span class="rn">${ROM[i]}</span><span class="ru"></span><blockquote>“${esc(c.q.ko)}”</blockquote><p>${esc(c.t)} · ${esc(c.sub)}</p></div>`;
  return '';
 }
 /* 그림 속 움직임: 그림마다 정해 둔 곳(m)이 없으면 하늘 쪽이 아주 느리게 흐르고 가운데 빛이 숨 쉬듯 */
@@ -648,7 +673,7 @@ const MDEF=[['drift',.5,.14,.7,.2,.0022,1],['light',.5,.45,.35,.3,0,.5,.18]];
 function pageHTML(c,i){glSeen=new Set();
  if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2>${B.title}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
   <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요.</p>
-  <div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button><button class="btn line" type="button" data-open-pl>플레이리스트 고르기</button></div>`;
+  ${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}<div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button>${PL.length?'<button class="btn line" type="button" data-open-pl>플레이리스트 고르기</button>':''}</div>`;
  const at=c.qAt??c.p.length,sp=c.spots||[];
  return `<p class="chn"><b>${ROM[i]}</b><span>${esc(c.sub)}</span></p><h2>${esc(c.t)}</h2>`+
   c.p.map((t,k)=>(k===at?quote(c.q,i):'')+`<p data-k="${k}">${mark(t,i)}</p>`+
@@ -689,7 +714,7 @@ function openAt(i,f){
  PARA=[...txt.querySelectorAll('p[data-k]')];NOTE=txt.querySelector('.note');TURN=PARA.map(p=>p.querySelector('em.turn'));
  reader.classList.toggle('mv',moving()&&!!seenIO);if(seenIO){seenIO.disconnect();PARA.forEach(p=>seenIO.observe(p))}
  tint();
- PK=-1;SHK='';if(!(c.pics&&c.pics.length)){Live.detach();FX.set('',null);caption('')}
+ PK=-1;SHK='';reader.classList.toggle('nopic',!(c.pics&&c.pics.length));if(!(c.pics&&c.pics.length)){Live.detach();FX.set('',null);caption('')}
  clearTimeout(enterT);stage.classList.remove('enter');txt.classList.remove('enter');
  if(moving()){void stage.offsetWidth;stage.classList.add('enter');txt.classList.add('enter');enterT=setTimeout(()=>{stage.classList.remove('enter');txt.classList.remove('enter')},2000)}
  loadedCh=cur;visited.add(cur);store.set(kk('visited'),[...visited]);store.set(kk('pos'),cur);
@@ -993,9 +1018,12 @@ if(/[?&]debug\b/.test(location.search))window.__M=Music;   /* 점검용(주소�
 const Player=(()=>{
  let ti=0,manual=null,lastCh=-1;
  const pl=()=>PL.find(p=>p.id===S.pl)||PL[0];
+ /* 음악이 아직 없는 책: 재생기를 감추고, 다른 책에서 켠 음악은 멈춘다 */
+ const none=()=>!PL.length;
  const list=p=>p.tracks?p.tracks:[...new Set(SC.map(s=>s.bgm))];
  function trackId(){const p=pl();if(!p.tracks)return manual||SC[Math.min(cur,SC.length-1)].bgm;return p.tracks[ti%p.tracks.length]}
  async function start(){
+  if(none())return;
   Music.setAmb((SC[Math.min(cur,SC.length-1)]||{}).amb);
   try{await Music.play(TR[trackId()])}
   catch(e){console.warn('music',e);toast('음악을 재생하지 못했어요. 한 번 더 눌러 주세요')}
@@ -1006,9 +1034,11 @@ const Player=(()=>{
  Music.onEnded=()=>{if(!pl().tracks)return false;ti++;start();return true};
  if('mediaSession' in navigator)try{
   navigator.mediaSession.setActionHandler('play',()=>start());navigator.mediaSession.setActionHandler('pause',()=>stop());
-  navigator.mediaSession.setActionHandler('nexttrack',()=>{const p=pl();if(p.tracks)ti++;else{const l=list(p),k=l.indexOf(trackId());manual=l[(k+1)%l.length]}start()});
+  navigator.mediaSession.setActionHandler('nexttrack',()=>{if(none())return;const p=pl();if(p.tracks)ti++;else{const l=list(p),k=l.indexOf(trackId());manual=l[(k+1)%l.length]}start()});
  }catch(_){}
  function ui(){
+  $('#bPl').hidden=none();
+  if(none()){if(Music.on)Music.pause();for(const el of[$('#mpr'),$('#mpf')]){el.innerHTML='';el.classList.remove('playing')}$('#mpf').hidden=true;return}
   const p=pl(),id=trackId(),t=TR[id],on=Music.on;
   const mini=`<button class="mt" type="button" data-open-pl aria-label="플레이리스트 열기">${EQ}<span>${esc(t.t)}<small> · ${esc(p.t)}</small></span></button><button class="ib" type="button" data-mtoggle aria-label="${on?'음악 일시정지':'음악 재생'}">${on?IC.pause:IC.play}</button>`;
   for(const el of[$('#mpr'),$('#mpf')]){el.innerHTML=mini;el.classList.toggle('playing',on)}
@@ -1018,14 +1048,15 @@ const Player=(()=>{
   $$('[data-pl-play]').forEach(b=>{const me=b.dataset.plPlay===S.pl&&on;b.innerHTML=me?IC.pause:IC.play;b.setAttribute('aria-label',me?'일시정지':'재생')});
  }
  function choose(id,track){
+  if(none())return;
   if(S.pl!==id){S.pl=id;ti=0;manual=null;store.set('set',S)}
   if(track!=null){const p=pl();if(p.tracks)ti=p.tracks.indexOf(track);else manual=track}
   start();
  }
  return{start,stop,ui,choose,trackId,pl,list,
   toggle(){Music.on?stop():start()},
-  nextTrack(){const p=pl();if(p.tracks)ti++;else{const l=list(p),k=l.indexOf(trackId());manual=l[(k+1)%l.length]}start()},
-  follow(){if(cur!==lastCh){lastCh=cur;manual=null}Music.setAmb((SC[Math.min(cur,SC.length-1)]||{}).amb);if(Music.on&&!pl().tracks)Music.play(TR[trackId()]).then(ui,()=>{});else ui()}};
+  nextTrack(){if(none())return;const p=pl();if(p.tracks)ti++;else{const l=list(p),k=l.indexOf(trackId());manual=l[(k+1)%l.length]}start()},
+  follow(){if(none())return ui();if(cur!==lastCh){lastCh=cur;manual=null}Music.setAmb((SC[Math.min(cur,SC.length-1)]||{}).amb);if(Music.on&&!pl().tracks)Music.play(TR[trackId()]).then(ui,()=>{});else ui()}};
 })();
 /* 장면 따라 듣기에서 이 곡이 흐르는 장(표지·I·II…) */
 function scenesOf(k){const n=SC.map((s,i)=>s.bgm===k?(i?ROM[i]:'표지'):null).filter(Boolean);return n.length>3?n.slice(0,3).join('·')+' 외':n.join('·')}
@@ -1044,13 +1075,13 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-mtoggle],[data-mnext],[data-open-pl],[data-pl],[data-tr],[data-pl-play],#oAmb');if(!b)return;
  if(b.matches('[data-mtoggle]'))Player.toggle();
  else if(b.matches('[data-mnext]'))Player.nextTrack();
- else if(b.matches('[data-open-pl]')){if(b.dataset.book&&reader.hidden)setBook(b.dataset.book);renderPl();sheet($('#sPl'),true)}
+ else if(b.matches('[data-open-pl]')){if(b.dataset.book&&reader.hidden)setBook(b.dataset.book);if(!PL.length)return;renderPl();sheet($('#sPl'),true)}
  else if(b.matches('[data-pl-play]')){if(b.dataset.book&&reader.hidden&&b.dataset.book!==B.id){Player.stop();setBook(b.dataset.book)}const id=b.dataset.plPlay;if(Music.on&&S.pl===id)Player.stop();else Player.choose(id)}
  else if(b.matches('[data-pl]'))Player.choose(b.dataset.pl);
  else if(b.matches('[data-tr]'))Player.choose(S.pl,b.dataset.tr);
  else if(b.id==='oAmb'){S.amb=!S.amb;store.set('set',S);Music.amb();renderPl()}
 });
-$('#bPl').addEventListener('click',()=>{renderPl();sheet($('#sPl'),true)});
+$('#bPl').addEventListener('click',()=>{if(!PL.length)return;renderPl();sheet($('#sPl'),true)});
 /* ---- 보기 설정 ---- */
 function applySet(){
  reader.style.setProperty('--fs',FS[S.fs]+'px');reader.style.setProperty('--lh',LH[S.lh]);
@@ -1112,9 +1143,9 @@ let wish=new Set(store.get('wish',[]));
 const progOf=b=>{const n=b.ch.length,pos=Math.min(store.get(kk('pos',b),0),n),seen=store.get(kk('visited',b),[]);return{pos,started:pos>0||seen.length>1,pct:Math.round(pos/n*100),done:seen.length}};
 const plRows=b=>`<div class="pls">${b.playlists.map(p=>`<div class="pl"><span class="pc"><img src="${p.cover}" alt="" loading="lazy" decoding="async"></span><span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><button class="pp" type="button" data-pl-play="${p.id}" data-book="${b.id}" aria-label="재생">${IC.play}</button></div>`).join('')}</div>`;
 const takeList=b=>`<ol class="take">${b.take.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol>`;
-const sceneRail=b=>`<div class="rail">${b.ch.map((c,k)=>`<a class="scard" href="${readHref(k+1,b)}"><span class="pic">${thumb(c,k+1)}${c.img?`<span class="n">${ROM[k+1]}</span>`:''}</span><b>${esc(c.t)}</b><p>${esc(c.q.ko)}</p></a>`).join('')}</div>`;
+const sceneRail=b=>!b.cover.img?`<div class="rail">${b.ch.map((c,k)=>`<a class="qcard" href="${readHref(k+1,b)}"><i>${ROM[k+1]}</i><p>“${esc(c.q.ko)}”</p><b>${esc(c.t)}</b></a>`).join('')}</div>`:`<div class="rail">${b.ch.map((c,k)=>`<a class="scard" href="${readHref(k+1,b)}"><span class="pic">${thumb(c,k+1)}${c.img?`<span class="n">${ROM[k+1]}</span>`:''}</span><b>${esc(c.t)}</b><p>${esc(c.q.ko)}</p></a>`).join('')}</div>`;
 function renderHome(){
- const F=BOOKS[IDS[IDS.length-1]],fq=F.ch[F.feature-1],fp=progOf(F);
+ const F=BOOKS[IDS.filter(id=>BOOKS[id].banner).pop()||IDS[0]],fq=F.ch[F.feature-1],fp=progOf(F);
  const lastB=BOOKS[store.get('last','')],lp=lastB&&progOf(lastB);
  $('#v-home').innerHTML=`
  <section class="banner" aria-label="새로 나온 고전"><img class="kb" src="${F.banner}" width="1280" height="960" alt="" fetchpriority="high" decoding="async">
@@ -1125,12 +1156,12 @@ function renderHome(){
  ${lp&&lp.started?`<section class="sec" aria-label="이어 읽기"><a class="cont" href="${readHref(lp.pos,lastB)}">${COVER(lastB)}<span><small>읽고 있는 책</small><b>${lastB.title}</b><small>${lp.pos?ROM[lp.pos]+'. '+esc(lastB.ch[lp.pos-1].t):'표지'} · ${lp.pct}%</small><span class="bar"><i style="width:${lp.pct}%"></i></span></span>${IC.arrow}</a></section>`:''}
  <section class="sec"><div class="hd"><h2>오래된 문장의 책</h2><a href="#shelf">서재 전체</a></div>
   <div class="rail shelf">${IDS.slice().reverse().map(id=>{const b=BOOKS[id],s=stats(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${b.title}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div></a>`}).join('')}</div></section>
- ${IDS.slice().reverse().map(id=>{const b=BOOKS[id];return`<section class="sec"><div class="hd"><h2>장면으로 읽는 ${b.title}</h2><a href="#book-${id}">전체 목차</a></div>${sceneRail(b)}</section>`}).join('')}
+ ${IDS.slice().reverse().map(id=>{const b=BOOKS[id];return`<section class="sec"><div class="hd"><h2>${b.cover.img?'장면':'문장'}으로 읽는 ${b.title}</h2><a href="#book-${id}">전체 목차</a></div>${sceneRail(b)}</section>`}).join('')}
  <section class="sec"><div class="hd"><h2>${F.title} 플레이리스트</h2><small>읽는 동안 켜 두세요</small></div>${plRows(F)}</section>
  <section class="sec"><div class="hd"><h2>『${F.title}』이 남기는 세 가지</h2></div>${takeList(F)}</section>
  <section class="sec"><div class="hd"><h2>곧 만나요</h2><small>저작권이 끝난 고전부터 차례로</small></div>
   <div class="rail shelf">${SOON.map((b,k)=>`<article class="bk"><div class="cover plain" style="--c:${b.c}"><span class="mk">${b.mk}</span><span><b>${b.t}</b><small>${b.a}</small></span></div><div class="meta"><span><b>${b.t}</b><small>${b.a} · ${b.y}</small></span><button class="ib" type="button" data-wish="${k}" aria-pressed="${wish.has(k)}" aria-label="${b.t} 찜하기">${IC.heart}</button></div></article>`).join('')}</div></section>
- <footer class="foot">${IDS.map(id=>{const b=BOOKS[id];return`원문: ${esc(b.source)}. ${esc(b.art)}.`}).join('<br>')}<br>번역·축약·「지금, 나에게」: 오래된 문장 편집부. 음악: Musopen String Quartet의 퍼블릭 도메인 녹음. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
+ <footer class="foot">${IDS.map(id=>{const b=BOOKS[id];return`원문: ${esc(b.source)}. ${b.art?esc(b.art)+'.':'그림은 준비 중.'}`}).join('<br>')}<br>번역·축약·「지금, 나에게」: 오래된 문장 편집부. 음악: Musopen String Quartet의 퍼블릭 도메인 녹음. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
  Player.ui();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const k=+b.dataset.wish;wish.has(k)?wish.delete(k):wish.add(k);store.set('wish',[...wish]);b.setAttribute('aria-pressed',wish.has(k));toast(wish.has(k)?`『${SOON[k].t}』을 찜했어요. 나오면 가장 먼저 보여 드릴게요`:'찜을 해제했어요')});
@@ -1147,16 +1178,16 @@ function renderBook(){
  $('#v-book').innerHTML=`
  <section class="bi">${COVER()}
   <div><span class="tag">${esc(B.tag)}</span><h1>${B.title}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>
-   <div class="facts"><div><b>${B.ch.length}장</b><span>장마다 그림</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
-   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a><button class="btn sub" type="button" data-open-pl data-book="${B.id}">플레이리스트</button></div></div>
+   <div class="facts"><div><b>${B.ch.length}장</b><span>${B.cover.img?'장마다 그림':'그림은 준비 중'}</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
+   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a>${B.playlists.length?`<button class="btn sub" type="button" data-open-pl data-book="${B.id}">플레이리스트</button>`:`<a class="btn sub" href="#end-${B.id}-cast">등장인물</a>`}</div></div>
  </section>
- <section class="sec"><div class="hd"><h2>책 소개</h2></div><div class="prose">${B.intro.map(x=>`<p>${esc(x)}</p>`).join('')}</div></section>
+ <section class="sec"><div class="hd"><h2>책 소개</h2></div><div class="prose">${B.intro.map(x=>`<p>${esc(x)}</p>`).join('')}${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}</div></section>
  <section class="sec"><div class="hd"><h2>이 책이 남기는 세 가지</h2></div>${takeList(B)}</section>
  ${B.cast?`<section class="sec"><div class="hd"><h2>등장인물</h2><a href="#end-${B.id}-cast">${progOf(B).started?'읽은 데까지 모두':'더 보기'}</a></div>${castHTML(B.cast.filter(c=>c.main),'rail')}</section>`:''}
  <section class="sec" id="bkRv" hidden></section>
  <section class="sec"><div class="hd"><h2>목차</h2><small>${B.ch.length}개의 장 · 약 ${st.min}분</small></div>
   <ol class="toc">${B.ch.map((c,k)=>{const i=k+1;return`<li class="${visited.has(i)?'done':''}"><a href="${readHref(i)}"><span class="th">${thumb(c,i)}</span><span><small>${ROM[i]} · ${esc(c.sub)}</small><b>${esc(c.t)}</b></span><em>${visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'}</em></a></li>`}).join('')}</ol></section>
- <section class="sec"><div class="hd"><h2>플레이리스트</h2><small>실제 현악 사중주 녹음, 장면에 맞춰</small></div>${plRows(B)}</section>
+ ${B.playlists.length?`<section class="sec"><div class="hd"><h2>플레이리스트</h2><small>실제 현악 사중주 녹음, 장면에 맞춰</small></div>${plRows(B)}</section>`:''}
  <section class="sec"><p class="about">원문을 직접 옮긴 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 ${esc(B.source.replace(/^.*\), /,''))}과 한 글자씩 대조했습니다. 읽는 중에 <b>Aa</b> → 「${B.langName} 원문 함께 보기」를 켜면 그 문장 아래에 원문이 나와요. 나머지 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 ${B.authorShort}의 말이 아니라 편집자의 글입니다.${B.artNote?' '+esc(B.artNote):''}</p></section>`;
  document.title=`${B.title} · 오래된 문장`;
  Player.ui();bookReviews();
