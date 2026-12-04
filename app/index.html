@@ -1232,7 +1232,7 @@ function renderBook(){
 /* ---- 책을 덮으며 · 독자 후기 (#end-ID, #end-ID-aft, #end-ID-cast) ----
    후기는 사이트의 /api(Cloudflare D1)에 저장된다. 로그인 대신 이 기기에서 만든 임의의 번호로 '내 글'을 알아본다.
    아티팩트처럼 서버가 없는 곳에서는 사이트 주소를 알려 준다. 지어낸 후기는 넣지 않는다(빈 상태에서 시작). */
-const SITE=''; /* 웹사이트 주소(정해지면 넣는다). 비어 있으면 후기 링크를 감춘다 */
+const SITE='https://oraedoen-munjang.pages.dev'; /* 웹사이트 주소. 비어 있으면 후기 링크를 감춘다 */
 const DEV=(()=>{let d=store.get('dev','');if(!/^[A-Za-z0-9-]{16,64}$/.test(d)){d=crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');store.set('dev',d)}return d})();
 async function api(p,body){
  /* 후기 서버는 웹사이트(SITE)에만 있다. 아티팩트처럼 서버가 없는 곳에서는 헛요청을 보내지 않는다 */
