@@ -748,184 +748,288 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.52,
-    0.37
+    0.45,
+    0.515
    ],
    "s": [],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.54,
-     "y": 0.05,
-     "rx": 0.05,
-     "ry": 0.05
-    },
-    {
-     "k": "light",
-     "x": 0.945,
-     "y": 0.14,
-     "rx": 0.03,
-     "ry": 0.05
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "bd4d3b06-3afa-4005-8fa1-5294de0ad02a",
-   "scene": "Medium shot at the foot of a dark wooden staircase at the back of the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, dusk. On the lowest step, huddled against the newel post, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots crouches with his knees drawn up, crying, one fist at his eyes. Beside him at centre-right, having just come down the stairs, a young housemaid in a dark dress with a white apron and her hair pinned up, an empty wicker firewood basket on her arm, bends toward him with a surprised, concerned face. Deep indigo darkness, a faint warm light from above the stairs.",
-   "check": "Matches 4.0: dark hallway (checkered tiles, dark panelling), the boy huddled on the lowest stair step crying with a fist at his eyes; Lina (dark dress, white apron, hair pinned up) has come down with an empty wicker firewood basket and bends to him. A lamp glows at the top of the stairs and a lantern beyond the glazed door (neutral light sources). Her apron has shoulder frills, unlike dm0204 (plain bib). · 2026-12-04: 계단 기둥 옆 스위치처럼 보이는 벽 판을 지움"
+   "uuid": "",
+   "scene": "Medium shot at the foot of a dark wooden staircase at the back of the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, dusk. On the lowest step, huddled against the newel post, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots crouches with his knees drawn up, crying, one fist at his eyes. Beside him at centre-right, having just come down the stairs, a young housemaid in a dark dress with a white apron and her hair pinned up, an empty wicker firewood basket on her arm, bends toward him with a surprised, concerned face. Deep blue-grey darkness, a faint warm light from above the stairs.",
+   "check": "",
+   "shots": {
+    "0": [
+     0.18,
+     0.08,
+     0.72,
+     0.95
+    ]
+   }
   },
   {
    "id": "dm0401",
    "ch": 4,
    "at": 1,
-   "to": 3,
+   "to": 1,
    "alt": "현관 옷걸이에 걸린 아버지의 모자와 어머니의 양산을 올려다보는 소년, 매트에 묻은 진흙과 발밑의 그림자",
    "tr": "fade",
-   "fx": "dust:warm",
+   "fx": "",
    "f": [
-    0.62,
-    0.4
+    0.6,
+    0.5
    ],
-   "s": [
-    [
-     0.5,
-     0.45
-    ],
-    [
-     0.5,
-     0.78
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Low-angle shot inside the entrance hallway of a prosperous old burgher house around 1895, by the glazed inner door: on a carved wooden coat rack in warm, gentle light hang a father's black hat and a mother's pale parasol, tidy and familiar. In the centre foreground, on the doormat on the checkered tile floor, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind and slightly from the side, looking up at the hat and parasol with a sad, shut-out expression; his boots are caked with mud that has smeared the mat, and a long dark shadow stretches from his feet across the tiles. Gold light on the rack, slate-blue shadow around the boy.",
+   "check": "",
+   "shots": {
+    "1": [
+     0.25,
+     0.05,
+     0.95,
+     0.95
     ]
+   }
+  },
+  {
+   "id": "dm0402",
+   "ch": 4,
+   "at": 2,
+   "to": 2,
+   "alt": "해 질 녘 제 방에서, 악마에게 내밀었던 제 손을 내려다보는 소년",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.59,
+    0.56
    ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close-up, slightly from above, in a small plain boy's bedroom of an old burgher house around 1895, grey dusk at the window. a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar sits on the edge of his bed and stares down at his own open right hand held before him, as if it no longer belonged to him, his face full of guilt and dread. The last pale light from the window falls on the hand and one cheek; the rest of the room, iron bedstead, washstand, bare wall, sinks into deep blue-grey shadow, and behind him his own shadow lies large and dark on the wall.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.33,
+     0.15,
+     0.85,
+     0.97
+    ]
+   }
+  },
+  {
+   "id": "dm0403",
+   "ch": 4,
+   "at": 3,
+   "to": 3,
+   "alt": "그날 저녁 젖은 신발 때문에 꾸짖는 아버지와, 고개를 숙인 채 차가운 눈빛을 띤 소년",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
    "live": [
     {
-     "k": "light",
-     "x": 0.33,
-     "y": 0.31,
-     "rx": 0.08,
-     "ry": 0.27
+     "k": "fire",
+     "x": 0.42,
+     "y": 0.26,
+     "rx": 0.012,
+     "ry": 0.03
     }
    ],
    "w": 1280,
    "h": 853,
-   "uuid": "57328b6a-dfbf-4e41-b30e-b726110274fe",
-   "scene": "Low-angle shot inside the entrance hallway of a prosperous old burgher house around 1895, by the glazed inner door: on a carved wooden coat rack in warm, gentle light hang a father's black hat and a mother's pale parasol, tidy and familiar. In the centre foreground, on the doormat on the checkered tile floor, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind and slightly from the side, looking up at the hat and parasol with a sad, shut-out expression; his boots are caked with mud that has smeared the mat, and a long dark shadow stretches from his feet across the tiles. Gold light on the rack, slate-blue shadow around the boy.",
-   "check": "Matches 4.1: coat rack with the father's black hat and the mother's pale parasol in warm light; the boy seen from behind on the doormat, mud from his boots smeared on the mat and tiles, his shadow on the floor. Hat (x≈0.73) and parasol (x≈0.82) are right of centre, so f is set to 0.62 to keep boy and rack in the desktop crop. Daylight is still seen through the glazed door, brighter than the dusk of dm0400."
+   "uuid": "",
+   "scene": "Low-angle medium two-shot in the living room of a prosperous old burgher house around 1895, evening, an oil lamp burning on the table, white curtains, polished wood, a wall clock. At centre-left stands a dignified father with a short beard in a dark suit, frowning, pointing down with a stern finger at the boy's wet boots and the wet footprints on the floorboards. Facing him at centre-right stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, his head slightly lowered as if obedient, but looking up from under his brows with a cold, hard, secretly superior glance, lips tight. Warm lamplight on the father, a sharp dark shadow across half the boy's face.",
+   "check": ""
   },
   {
    "id": "dm0404",
    "ch": 4,
    "at": 4,
-   "to": 6,
-   "alt": "저녁, 등불 아래 모여 앉은 가족의 방과 문턱에 홀로 서서 어두운 골목을 내다보는 소년",
-   "tr": "dark",
-   "fx": "dust:warm",
+   "to": 4,
+   "alt": "저녁 기도 시간, 축복을 받는 가족의 둥근 원 밖에 홀로 선 소년",
+   "tr": "fade",
+   "fx": "",
    "f": [
-    0.36,
-    0.45
+    0.5,
+    0.5
    ],
-   "s": [
-    [
-     0.12,
-     0.42
-    ],
-    [
-     0.25,
-     0.4
-    ]
-   ],
+   "s": [],
    "live": [
     {
-     "k": "light",
-     "x": 0.175,
-     "y": 0.4,
-     "rx": 0.07,
-     "ry": 0.09
-    },
-    {
      "k": "fire",
-     "x": 0.675,
-     "y": 0.17,
-     "rx": 0.018,
+     "x": 0.31,
+     "y": 0.25,
+     "rx": 0.012,
      "ry": 0.03
-    },
-    {
-     "k": "light",
-     "x": 0.675,
-     "y": 0.19,
-     "rx": 0.08,
-     "ry": 0.12
     }
    ],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "4.4 저녁 기도에서 ‘그 둥근 원에서 떨어져 나왔다’: 불빛 속 가족(어머니·아버지·두 누이)과 문턱의 소년. 본래 1장 ‘두 세계’ 그림이라 문단에 없는 골목의 하녀들·모자 쓴 남자가 오른쪽에 보인다 → 새 그림(dm0402~dm0406)을 그리면 바꾼다. 4.5·4.6은 어머니(.12,.42)·아버지(.25,.4) 쪽으로 다가간다.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c2)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+   "scene": "Wide shot of evening prayers in the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium. In the golden circle of an oil lamp at the centre stand close together a dignified father with a short beard in a dark suit, speaking a blessing with bowed head and folded hands, a gentle mother in a high-collared pale dress, and two neatly dressed young girls with braids, in white pinafores, holding hymn books, their faces peaceful. Apart from them at centre-right, nearer to us, in cold blue shadow outside the circle of light, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, in three-quarter back view, his hymn book closed in his hand, mouth shut, eyes lowered.",
+   "check": ""
+  },
+  {
+   "id": "dm0405",
+   "ch": 4,
+   "at": 5,
+   "to": 5,
+   "alt": "잠자리에 누워 촛불 빛이 새어 드는 문틈을 지켜보는 소년",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.6,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close shot in a dark child's bedroom at night, around 1895. In the centre foreground a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, in a white nightshirt, lies in a narrow iron bed under a blanket, head on the pillow, wide awake, turned toward the door, listening and waiting with desperate hope. At centre-right the bedroom door stands ajar by a finger's breadth, and through the narrow gap burns a thin vertical line of golden candlelight from the next room, laying one stripe of light across the floorboards and the blanket. Everything else is deep blue-grey darkness.",
+   "check": "",
+   "shots": {
+    "5": [
+     0.2,
+     0.12,
+     1,
+     0.88
+    ]
+   }
+  },
+  {
+   "id": "dm0406",
+   "ch": 4,
+   "at": 6,
+   "to": 6,
+   "alt": "유년이 기대어 있던 기둥에 처음 난 칼자국을 올려다보는 소년",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.53,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Symbolic wide shot from a low angle: a row of tall, ancient, weathered stone pillars carrying the vaulted roof of an old arcade, morning light slanting between them. On the nearest great pillar in the centre a single fresh, thin crack runs down the stone from a small sharp notch like a knife cut, catching the light. At its foot, very small, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind, looking up at the crack. Warm ochre light on the stone, deep slate-blue shadows in the vault; still, solemn mood, no other people.",
+   "check": "",
+   "shots": {
+    "6": [
+     0.3,
+     0,
+     0.76,
+     1
+    ]
+   }
   },
   {
    "id": "dm0407",
    "ch": 4,
    "at": 7,
-   "to": 10,
-   "alt": "비에 젖은 밤거리, 가로등에 기대어 휘파람을 부는 크로머와 불 켜진 창에서 내려다보는 소년",
+   "to": 7,
+   "alt": "집 앞 골목에서 휘파람을 부는 크로머와 창가에서 얼어붙은 소년",
    "tr": "dark",
    "fx": "",
    "f": [
-    0.35,
-    0.42
+    0.5,
+    0.5
    ],
-   "s": [
-    [
-     0.66,
-     0.14
-    ],
-    [
-     0.6,
-     0.3
-    ],
-    [
-     0.19,
-     0.55
-    ]
-   ],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.16,
-     "y": 0.15,
-     "rx": 0.02,
-     "ry": 0.035
-    },
-    {
-     "k": "light",
-     "x": 0.16,
-     "y": 0.17,
-     "rx": 0.1,
-     "ry": 0.14
-    },
-    {
-     "k": "light",
-     "x": 0.66,
-     "y": 0.09,
-     "rx": 0.06,
-     "ry": 0.09
-    },
-    {
-     "k": "ripple",
-     "x": 0.2,
-     "y": 0.88,
-     "rx": 0.2,
-     "ry": 0.07
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "4.7 ‘크로머는 우리 집 앞에서 휘파람을 불어 나를 불러냈다’: 가로등 아래 모자 쓴 크로머가 휘파람을 불고, 위층 불 켜진 창에 소년. 4.8~4.9는 창가의 소년 쪽, 4.10(크로머가 나오는 꿈)은 크로머에게 다가간다. 저금통·누이·꿈속의 칼은 그리지 않았다 → 새 그림(dm0408~dm0410)을 그리면 나눈다.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c4)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
-   "amb": "rain"
+   "scene": "Medium shot in a cobbled lane of a small southern German town around 1895, grey autumn daylight. In the centre foreground a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots leans against the corner of a wall, hands in his pockets, lips pursed in a sharp whistle, his eyes turned up toward the house opposite. Behind him at centre-right the stone front of a prosperous old burgher house; at one of its upper windows, beside the white curtain, the small pale face of a ten-year-old boy with dark-blond hair looks down, frozen with dread. Fallen leaves on the cobbles, cool slate-blue shadows; mood of menace and helplessness.",
+   "check": ""
+  },
+  {
+   "id": "dm0408",
+   "ch": 4,
+   "at": 8,
+   "to": 8,
+   "alt": "저금통에서 꺼낸 동전을 크로머의 손바닥에 쏟아 주는 소년",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.47,
+    0.58
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close-up at a shadowy lane corner by an old wall, autumn afternoon around 1895. At centre-right a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, his face lowered and anxious, tips a handful of small copper and silver coins from his two cupped hands into the big, grimy open palm of the older boy facing him at centre-left: a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, who looks down and counts the falling coins with a cold, greedy, contemptuous glance. The hands and coins are in the very centre of the picture, warm glints on the coins, slate-blue shadow around.",
+   "check": "",
+   "shots": {
+    "8": [
+     0.18,
+     0.28,
+     0.76,
+     0.88
+    ]
+   }
+  },
+  {
+   "id": "dm0409",
+   "ch": 4,
+   "at": 9,
+   "to": 9,
+   "alt": "식탁에서 소년을 조심스레 살피는 두 누이와 걱정스러운 부모",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.51,
+    0.64
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Medium shot across a white-clothed dining table in the bright spotless living room of an old burgher house around 1895: white curtains, polished wood, a wall clock, a small harmonium, midday light. In the centre sits a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, withdrawn and pale, eyes lowered to his plate, shoulders drawn in. Seated at his left and right, two neatly dressed young girls with braids, in white pinafores glance at him sideways, careful, gentle and uncertain. Behind them at the far side of the room a dignified father with a short beard in a dark suit and a gentle mother in a high-collared pale dress exchange a quiet, worried look. Strained, hushed mood; warm light on the tablecloth, cool shadows.",
+   "check": "",
+   "shots": {
+    "9": [
+     0.06,
+     0.28,
+     0.96,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm0410",
+   "ch": 4,
+   "at": 10,
+   "to": 10,
+   "alt": "꿈속 가로수 뒤, 크로머에게 팔을 눌린 채 칼을 쥔 소년과 다가오는 아버지",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dreamlike nightmare scene, wide shot from behind: a long avenue of tall dark trees in drifting blue mist under a pale moon. In the left-centre foreground, hiding behind a thick tree trunk and seen from behind: a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, squeezing the arm of the smaller boy beside him, his head thrust toward the road; and a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, holding a small knife low at his side, shrinking back in horror. Far down the middle of the avenue, walking calmly toward them, a small distant figure in soft warm light: a dignified father with a short beard in a dark suit and a hat. Dread; no violence shown.",
+   "check": ""
   },
   {
    "id": "dm0500",
