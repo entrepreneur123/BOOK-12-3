@@ -38,7 +38,15 @@
   "scene": "A small Tokyo café with bentwood chairs, marble tables and a counter with bottles, evening lamps: at a table a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit raises a glass and talks loudly, while a slender young man in a dark-blue kasuri kimono sits opposite, uneasy, arms folded. A waitress in kimono and white apron in the background.",
   "check": "",
   "w": 1280,
-  "h": 853
+  "h": 853,
+  "shots": {
+   "2": [
+    0.18,
+    0.22,
+    0.56,
+    0.68
+   ]
+  }
  },
  {
   "id": "nn0503",

@@ -103,7 +103,15 @@
   "scene": "The same small upstairs tatami room with a low desk and a bookshelf: a thin, puny, pale schoolboy in the same black uniform proudly holds up a colour picture of a painted self-portrait of a bearded man with swirling brushstrokes, and a slender schoolboy in a black stand-collar school uniform sits beside him with a large art book open on his knees. Both lean in, excited.",
   "check": "",
   "w": 1280,
-  "h": 853
+  "h": 853,
+  "shots": {
+   "7": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  }
  },
  {
   "id": "nn0408",

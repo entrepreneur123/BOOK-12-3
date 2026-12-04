@@ -74,6 +74,14 @@
   "scene": "A table by the window of the small coffee shop the next day, pale winter light: a small woman with her hair pinned up in a dark kimono sits speaking quietly, looking down, and across from her a man in a worn wool overcoat listens, the notebooks under his hand.",
   "check": "",
   "w": 1280,
-  "h": 853
+  "h": 853,
+  "shots": {
+   "4": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  }
  }
 ]

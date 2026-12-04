@@ -43,7 +43,15 @@
   "scene": "A low dining table downstairs in a small house in the evening, a sake flask and a plate of sliced raw tuna, a hanging lamp: a stocky middle-aged man in a dark kimono leans forward, asking something with a sly look, and a slender young man in a dark-blue kasuri kimono sits stiffly across from him.",
   "check": "",
   "w": 1280,
-  "h": 853
+  "h": 853,
+  "shots": {
+   "3": [
+    0.36,
+    0.3,
+    0.9,
+    0.75
+   ]
+  }
  },
  {
   "id": "nn0704",

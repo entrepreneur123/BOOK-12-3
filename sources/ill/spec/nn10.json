@@ -20,7 +20,15 @@
   "scene": "A small ground-floor room in a little wooden apartment house in Tsukiji, soft daylight: a slender young man in a dark-blue kasuri kimono draws a cartoon at a low desk and a slender young woman with very fair skin in a plain light kimono sits close beside him, watching him trustingly.",
   "check": "",
   "w": 1280,
-  "h": 853
+  "h": 853,
+  "shots": {
+   "1": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  }
  },
  {
   "id": "nn1002",
