@@ -2,7 +2,7 @@
 """장면 삽화 명세(sources/<책>-ill.json)를 책 데이터의 pics에 넣는다.
    python3 scripts/apply_ill.py app/book-demian.js sources/demian-ill.json [sources/demian-people.json]
 명세 한 장: {id, ch 장 번호, at 첫 문단, to 끝 문단, alt 설명, tr 전환, fx 입자, f 초점, s 문단별 볼 곳, live 움직일 곳, w, h,
-  img 다른 그림 파일을 다시 쓸 때 그 id, wind 바람 세기 배수, people 사람 움직임(false = 없음, ["hair"] = 머리카락만), off 쉬는 까닭(있으면 넣지 않음)}
+  img 다른 그림 파일을 다시 쓸 때 그 id, amb 그 그림에서 들릴 환경음(rain·wind·fire, ''=없음. 없으면 리더가 fx의 rain→빗소리·embers→장작 소리만 추정), wind 바람 세기 배수, people 사람 움직임(false = 없음, ["hair"] = 머리카락만), off 쉬는 까닭(있으면 넣지 않음)}
 live 종류 → 그림 속 움직임(m): fire 불꽃 · light 불빛(불꽃 곁이면 불빛처럼 빠르게 일렁임) · ripple 물결 · sway 나뭇잎·옷자락·커튼 · drift 구름·안개
   live 한 곳의 g = 세기 배수. 사람 자리(sources/<책>-people.json: hair 머리카락 · breathe 숨)는 live 뒤에 붙인다. 한 그림에 12곳까지(live 8곳 + 사람).
   머리카락은 바깥 장면(나뭇잎·구름·물결·비·눈이 있는 그림)에서만 바람만큼 흔들리고, 실내에서는 절반쯤만 움직인다.
@@ -23,6 +23,8 @@ def pic(x):
     if x.get("s"): o.append("s:[" + ",".join(f"[{r2(a)},{r2(b)}]" for a, b in x["s"]) + "]")
     if x.get("tr", "fade") != "fade": o.append(f'tr:"{x["tr"]}"')
     if x.get("fx"): o.append(f'fx:"{x["fx"]}"')
+    assert x.get("amb", "") in ("", "rain", "wind", "fire"), (x["id"], x.get("amb"))
+    if "amb" in x: o.append(f'amb:"{x["amb"]}"')
     live = (x.get("live") or [])[:8]; wind = float(x.get("wind", 1))
     outdoor = any(l["k"] in ("sway", "drift", "ripple") for l in live) or x.get("fx", "").split(":")[0] in ("rain", "snow", "petals")
     fires = [l for l in live if l["k"] == "fire"]

@@ -1111,7 +1111,8 @@
    "uuid": "",
    "scene": "",
    "check": "4.7 ‘크로머는 우리 집 앞에서 휘파람을 불어 나를 불러냈다’: 가로등 아래 모자 쓴 크로머가 휘파람을 불고, 위층 불 켜진 창에 소년. 4.8~4.9는 창가의 소년 쪽, 4.10(크로머가 나오는 꿈)은 크로머에게 다가간다. 저금통·누이·꿈속의 칼은 그리지 않았다 → 새 그림(dm0408~dm0410)을 그리면 나눈다.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c4)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c4)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것",
+   "amb": "rain"
   },
   {
    "id": "dm0500",
@@ -2476,7 +2477,8 @@
    "h": 853,
    "uuid": "01eaf023-ac99-4206-9a9d-b402f34d8e87",
    "scene": "Medium shot, evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. Left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth kneels on the threadbare carpet in front of the fireplace, where a wood fire has just begun to burn; he turns his head over his shoulder and beckons with one raised hand, calling him over. Right of centre, a few steps away, stands a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, hesitant and curious, looking at him. Only these two people. Warm flickering firelight, bookshelves in indigo shadow.",
-   "check": "OK. Pistorius kneels at the freshly lit fire and beckons; Sinclair stands at right looking at him; two people only; same book-lined room. Imperfection: Pistorius smiles broadly (text gives no expression); Sinclair stands at x~0.69-0.86, so the desktop crop cuts part of his back (face stays visible with f=0.5). Mantel clock without readable numerals."
+   "check": "OK. Pistorius kneels at the freshly lit fire and beckons; Sinclair stands at right looking at him; two people only; same book-lined room. Imperfection: Pistorius smiles broadly (text gives no expression); Sinclair stands at x~0.69-0.86, so the desktop crop cuts part of his back (face stays visible with f=0.5). Mantel clock without readable numerals.",
+   "amb": "fire"
   },
   {
    "id": "dm1003",
@@ -2511,7 +2513,8 @@
    "h": 853,
    "uuid": "a76f9932-2387-4bd5-89be-73c8657c611e",
    "scene": "Low shot from floor level, night, in a dark book-lined room: seen from behind, two figures lie on their stomachs side by side on a threadbare carpet, propped on their elbows, silently facing an open stone fireplace in the centre of the picture. On the left a stocky, broad-shouldered young man with tousled dark hair in a worn dark jacket; on the right a lanky youth with dark-blond hair in a dark grey student's jacket. In the hearth, above a bed of glowing embers, one thin, slender flame shoots straight up, and inside this flame the fire itself faintly forms the shape of a bird with the yellow head of a sparrow-hawk. The fire is the only light; shelves of old books vanish into indigo darkness. Still, dreamlike mood.",
-   "check": "OK for the text: two figures lying on their stomachs from behind (dark-haired stocky one left, dark-blond youth right); one slender flame above embers shaped as a bird with a yellow hawk head. IMPERFECTION (invented detail): a dog sleeping in the dark at the far right edge (x~0.93, y~0.72), not in the text; barely visible and outside the desktop crop. Not regenerated (credits ran out); regenerate with 'no animals' if strictness requires. 오른쪽 끝(본문에 없는 동물)을 10% 잘라 냄."
+   "check": "OK for the text: two figures lying on their stomachs from behind (dark-haired stocky one left, dark-blond youth right); one slender flame above embers shaped as a bird with a yellow hawk head. IMPERFECTION (invented detail): a dog sleeping in the dark at the far right edge (x~0.93, y~0.72), not in the text; barely visible and outside the desktop crop. Not regenerated (credits ran out); regenerate with 'no animals' if strictness requires. 오른쪽 끝(본문에 없는 동물)을 10% 잘라 냄.",
+   "amb": "fire"
   },
   {
    "id": "dm1004",
@@ -2551,7 +2554,8 @@
    "h": 853,
    "uuid": "9b307aba-fc93-4355-af3e-662add72b857",
    "scene": "Medium two-shot from the side, another evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. The two sit on the threadbare carpet facing each other, the burning fireplace in the centre between and behind them. On the left, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, sitting bolt upright, frightened, eyes wide, one hand half raised in protest, speaking. On the right, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, sitting calmly with one arm resting on his raised knee, looking straight at the youth with a steady, earnest gaze. Only these two people. Flickering gold firelight on their faces, bookshelves in indigo shadow.",
-   "check": "OK. Two-shot at the burning fire: Sinclair left, alarmed, hand raised, speaking (10.4); Pistorius right, calm, steady gaze (10.5, camera point s). Two people only, hands well formed. Imperfection: Sinclair looks a little younger (about 15-16) than in dm1006; Pistorius wears a dark tie instead of a loose neckcloth. Sitting on the carpet is a neutral choice (the text does not give their posture on this day)."
+   "check": "OK. Two-shot at the burning fire: Sinclair left, alarmed, hand raised, speaking (10.4); Pistorius right, calm, steady gaze (10.5, camera point s). Two people only, hands well formed. Imperfection: Sinclair looks a little younger (about 15-16) than in dm1006; Pistorius wears a dark tie instead of a loose neckcloth. Sitting on the carpet is a neutral choice (the text does not give their posture on this day).",
+   "amb": "fire"
   },
   {
    "id": "dm1006",
@@ -2586,7 +2590,8 @@
    "h": 853,
    "uuid": "03d57184-a24d-4143-a351-4fc219f56189",
    "scene": "Close-up portrait, night, firelight: the head and shoulders of a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie, in the centre of the frame. One side of his face is lit warm gold by an unseen wood fire, the other side lies in deep indigo shadow. He has fallen silent: lips closed, eyes wide and lowered, the look of someone struck in his most secret place and unable to answer. Behind him, out of focus, tall shelves of old leather-bound books in darkness. No other person in the picture. Still, shaken, inward mood.",
-   "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible."
+   "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible.",
+   "amb": "fire"
   },
   {
    "id": "dm1007",
@@ -2614,7 +2619,8 @@
    "h": 853,
    "uuid": "ae127ea3-92c3-43a5-8c2c-3ca5d970eb31",
    "scene": "Wide high-angle shot from behind and above, late at night, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace where the wood fire has burned down to a low bed of dull red embers in the middle of the far wall and a threadbare carpet in front of the hearth; the room is almost dark. On the carpet before the hearth sit two figures: left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, turned toward his companion, speaking softly, his face half lit by the embers; right of centre, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, chin resting on his hand, gazing into the dying embers, lost in thought. Only these two people. Bookshelves sinking into indigo darkness. Quiet, meditative mood.",
-   "check": "OK. High-angle wide shot from behind, room almost dark, fire sunk to red embers; Pistorius (left) turned to Sinclair (right), who sits with his hand at his chin. Two people only. Picture is very dark overall; faces are not readable (seen from behind/above)."
+   "check": "OK. High-angle wide shot from behind, room almost dark, fire sunk to red embers; Pistorius (left) turned to Sinclair (right), who sits with his hand at his chin. Two people only. Picture is very dark overall; faces are not readable (seen from behind/above).",
+   "amb": "fire"
   },
   {
    "id": "dm1100",
@@ -2798,7 +2804,8 @@
    "uuid": "1acfbb46-558f-4005-a0a6-d48888810fb1",
    "scene": "Wide establishing shot, deep winter night with a strong wind, about 1911. In the centre stands a half-built brick house at the edge of town with bare walls, empty window openings and a gaping black door opening without a door, heaps of bricks partly covered with grey snow, sand and rubble around it. In the centre foreground, seen from behind, a lanky youth with dark-blond hair in a dark overcoat and long dark trousers, his coat and hair blown by the wind, walks as if driven toward the black door opening, only a few steps away from it. No other person is visible. Heavy grey night sky, a single faint street lamp far away in the background, cold slate-blue and grey tones, the snow on the brick heaps a dull grey. Uneasy, sleepwalking mood.",
    "check": "OK. Night, windy; half-built brick house with a black door opening and empty windows; brick heaps under snow; Sinclair alone from behind, coat blown, a few steps from the door. The moment 'someone rose in the dark: Knauer' is shown in dm1105. Extras: scaffolding, ladder, wheelbarrow, a far street lamp and church spire. Imperfections: the snow is whiter than 'grey', and faint wind-driven flakes are visible near the building (the text mentions lying snow and wind, not snowfall) - no 'snow' fx given.",
-   "wind": 1.3
+   "wind": 1.3,
+   "amb": "wind"
   },
   {
    "id": "dm1105",
@@ -2867,7 +2874,8 @@
    "uuid": "9b307aba-fc93-4355-af3e-662add72b857",
    "scene": "Medium two-shot from the side, another evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. The two sit on the threadbare carpet facing each other, the burning fireplace in the centre between and behind them. On the left, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, sitting bolt upright, frightened, eyes wide, one hand half raised in protest, speaking. On the right, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, sitting calmly with one arm resting on his raised knee, looking straight at the youth with a steady, earnest gaze. Only these two people. Flickering gold firelight on their faces, bookshelves in indigo shadow.",
    "check": "11.7 ‘어느 일요일 그의 서재에서’: 10장의 서재 그림 dm1004(벽난로 앞의 두 사람)를 다시 쓴다.",
-   "img": "dm1004"
+   "img": "dm1004",
+   "amb": "fire"
   },
   {
    "id": "dm1108",
@@ -2896,7 +2904,8 @@
    "uuid": "ae127ea3-92c3-43a5-8c2c-3ca5d970eb31",
    "scene": "Wide high-angle shot from behind and above, late at night, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace where the wood fire has burned down to a low bed of dull red embers in the middle of the far wall and a threadbare carpet in front of the hearth; the room is almost dark. On the carpet before the hearth sit two figures: left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, turned toward his companion, speaking softly, his face half lit by the embers; right of centre, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, chin resting on his hand, gazing into the dying embers, lost in thought. Only these two people. Bookshelves sinking into indigo darkness. Quiet, meditative mood.",
    "check": "11.8 ‘그는 장작을 한 개비 더 넣고 조용히 말했다’: 10장의 dm1007(잦아든 불 앞의 두 사람)을 다시 쓴다.",
-   "img": "dm1007"
+   "img": "dm1007",
+   "amb": "fire"
   },
   {
    "id": "dm1200",
@@ -2997,7 +3006,8 @@
    "uuid": "377cd081-1dd9-434a-b8b6-e2dfdda38cdd",
    "scene": "Medium two-shot in the middle of a cobbled suburban street of an old German university town on a windy autumn night, about 1913. Gas street lamps flicker, dry leaves whirl, coat tails blow. Left of centre, seen at a three-quarter angle from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, stands waiting, startled and glad. Right of centre, striding up to him without slowing, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit, a thin walking stick hooked over his arm, has just taken off his soft dark felt hat and holds it lifted in greeting; lamplight falls on his broad, bright forehead. Gabled houses, a few lit windows, ragged racing clouds. No other people.",
    "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine.",
-   "wind": 1.6
+   "wind": 1.6,
+   "amb": "wind"
   },
   {
    "id": "dm1202",
@@ -3055,7 +3065,8 @@
    "uuid": "4b580553-52df-4be1-9f8e-54ac6eaee1ba",
    "scene": "Wide shot from behind, the same windy autumn night. Two young men walk side by side away from the viewer down a long tree-lined avenue at the edge of the old German university town, deep in talk. On the left, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit and a soft dark felt hat, a thin walking stick hooked over his arm, gestures calmly with one hand as he speaks. On the right, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bareheaded, turns his head towards him, listening. Gas lamps recede into the distance, pools of gold light on the cobbles; branches bend in the wind, leaves fly, ragged clouds race across a deep indigo sky. No other people.",
    "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet.",
-   "wind": 1.5
+   "wind": 1.5,
+   "amb": "wind"
   },
   {
    "id": "dm1203",
@@ -3104,7 +3115,8 @@
    "h": 853,
    "uuid": "7b7d4b2d-5b0e-4262-9b8a-f71babe877e5",
    "scene": "Medium-wide shot at the open front door of a small, bright villa hidden among tall rain-grey trees, on an autumn afternoon of soft, steady rain. In the doorway at centre right stands a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, looking down at her visitor, her gaze full and welcoming. At centre left, on the wet stone step, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bows low over her hand, which he holds in both of his, and kisses it reverently. Warm golden light glows from the wood-panelled hall behind her; fine rain falls on the garden path, dripping shrubs and yellow leaves at the left. Mood of homecoming. No other people.",
-   "check": "12.3: soft autumn rain over the garden (left half), yellow leaves; open front door; Frau Eva tall in a plain dark high-collared dress, dark hair pinned up, smiling down like a mother; Sinclair in a wet dark overcoat bows and kisses her hand, holding it in both of his. Exactly two people. Warm hall behind her (orig.: door opens into a small warm wood-panelled hall). Water and hills behind the garden (orig.: the garden lies by the river; neutral here). The bird painting of the original hall is not in the condensed text and is not shown. Eva's face is at x 0.67, the kiss at 0.50."
+   "check": "12.3: soft autumn rain over the garden (left half), yellow leaves; open front door; Frau Eva tall in a plain dark high-collared dress, dark hair pinned up, smiling down like a mother; Sinclair in a wet dark overcoat bows and kisses her hand, holding it in both of his. Exactly two people. Warm hall behind her (orig.: door opens into a small warm wood-panelled hall). Water and hills behind the garden (orig.: the garden lies by the river; neutral here). The bird painting of the original hall is not in the condensed text and is not shown. Eva's face is at x 0.67, the kiss at 0.50.",
+   "amb": "rain"
   },
   {
    "id": "dm1204",
