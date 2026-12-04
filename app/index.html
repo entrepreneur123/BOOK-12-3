@@ -112,11 +112,12 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .cast.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -20px;padding:0 20px}
 .cast.rail::-webkit-scrollbar{display:none}
 .cast.rail .who{flex:0 0 min(78vw,290px);scroll-snap-align:start}
-.who{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;align-content:start;padding:16px;border-radius:16px;background:var(--soft)}
-.who .av{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--on);font:600 17px/1 var(--serif)}
-.who b{font-size:15.5px;font-weight:700}
+.who{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;align-content:start;padding:16px;border-radius:16px;background:var(--soft)}
+.who .av{grid-row:span 2;display:grid;place-items:center;width:52px;height:52px;overflow:hidden;border-radius:50%;background:var(--ink);color:var(--on);font:600 17px/1 var(--serif)}
+.who .av.pic{background:var(--soft2,#e7e3dc)}.who .av img{width:100%;height:100%;object-fit:cover;display:block}
+.who b{font-size:15.5px;font-weight:700;align-self:end}
 .who b small{margin-left:6px;font:italic 400 12.5px var(--latin);color:var(--mute)}
-.who .r{font-size:12.5px;font-weight:600;color:var(--mute)}
+.who .r{font-size:12.5px;font-weight:600;color:var(--mute);align-self:start}
 .who p{grid-column:1/-1;margin-top:8px;font:14.5px/1.75 var(--serif);color:var(--ink2)}
 .panel .who{padding:14px 12px}
 .panel .cast{grid-template-columns:minmax(0,1fr);gap:8px}
@@ -752,12 +753,30 @@ function openAt(i,f){
    샷 = {p:[x,y] 볼 곳(그림 기준 0~1), z:확대} */
 let scRaf=0,pfT=0,PK=-1,SHK='',swapT=0,PARA=[],TURN=[],NOTE=null,lastScrollT=0;
 const bd=$('#bd'),pcap=$('#pcap');
-function shotsOf(x,n){const f=focal(x),s=x.s&&x.s.length?x.s:[f],o=[{p:f,z:1}];
- for(let i=1;i<n;i++){const q=s[(i-1)%s.length];o.push({p:q,z:i%2?1.42:1.3})}
+/* 컷 정하기 — 기기마다 그림 자리의 모양이 다르다(폰·세로 패드는 납작한 띠, 가로 패드·PC는 세로로 긴 왼쪽 자리).
+   그래서 확대 배율을 고정하지 않고, 지금 자리에서 그림이 얼마나 보이는지(vw0·vh0)를 재어 한도를 정한다:
+   어떤 컷이든 그림 가로의 38%, 세로의 34%보다 좁게 당기지 않는다(뭉개지고 맥락을 잃지 않게).
+   문단 맥락: 첫 문단은 전체(사람이 있으면 얼굴이 자리 안에 오도록), 대사가 있는 문단은 그림 속 사람의 얼굴로(머리·가슴 자리 m의 hair·breathe로 잼),
+   나머지는 관심점 s로 가볍게. 얼굴 컷은 머리와 어깨가 다 들어오게만 당긴다. */
+function heads(x){if(x._hd)return x._hd;const m=x.m||[],H=m.filter(e=>e[0]==='hair'),Bt=m.filter(e=>e[0]==='breathe');
+ return x._hd=H.map(h=>{let b=null,d=9;for(const e of Bt){const t=Math.abs(e[1]-h[1])+Math.abs(e[2]-h[2])*.5;if(e[2]>h[2]&&t<d){d=t;b=e}}
+  const sp=b?Math.max(.06,b[2]-h[2]):Math.max(.06,(h[4]||.03)*6);return{p:[h[1],Math.min(.95,h[2]+sp*.18)],sp}})}
+function view(x){const{W0,H0}=fit(x),fh=FR.ch||FR.fh;return{vw:Math.min(1,FR.fw/W0),vh:Math.min(1,fh/H0)}}
+const zMax=x=>{const v=view(x);return Math.max(1,Math.min(1.5,v.vw/.38,v.vh/.34))};
+const talk=t=>/[“"「]/.test(t||'');
+function shotsOf(x,n,T){const f=focal(x),hs=heads(x),v=view(x),zm=zMax(x),s=x.s&&x.s.length?x.s:[f];
+ /* 전체 컷: 사람이 있으면 얼굴들의 가운데를 볼 곳으로(띠가 납작해 위아래가 잘려도 얼굴은 남게) */
+ const p0=hs.length?[(f[0]+hs.reduce((a,h)=>a+h.p[0],0)/hs.length)/2,hs.reduce((a,h)=>a+h.p[1],0)/hs.length]:f;
+ const o=[{p:p0,z:1}];let fi=0,si=0;
+ for(let i=1;i<n;i++){let sh;
+  if(hs.length&&talk(T&&T[i])){const h=hs[fi++%hs.length];sh={p:h.p,z:Math.min(zm,Math.max(1.08,v.vh/Math.max(.34,h.sp*2.4)))}}
+  else{sh={p:s[si%s.length],z:Math.min(zm,si%2?1.12:1.24)};si++}
+  const q=o[o.length-1];if(Math.abs(q.p[0]-sh.p[0])+Math.abs(q.p[1]-sh.p[1])<.04&&Math.abs(q.z-sh.z)<.05)sh={p:sh.p,z:sh.z>1.1?1:Math.min(zm,1.18)};
+  o.push(sh)}
  return o}
 function picFor(c,k){const P=c.pics||[];let j=0;for(let i=1;i<P.length;i++)if(P[i].at<=k)j=i;return j}
 function shotFor(c,j,k){const P=c.pics,x=P[j],np=(c.p||[]).length;if(k>=np)return{p:focal(x),z:1,e:1};
- const end=j+1<P.length?P[j+1].at:np,L=shotsOf(x,Math.max(1,end-x.at));return L[Math.min(L.length-1,Math.max(0,k-x.at))]}
+ const end=j+1<P.length?P[j+1].at:np,L=shotsOf(x,Math.max(1,end-x.at),c.p.slice(x.at,end));return L[Math.min(L.length-1,Math.max(0,k-x.at))]}
 /* 샷을 화면에 맞춘다: 그림을 그림 자리(FR)에 꽉 차게 놓고(z배 확대), 볼 곳이 tx·ty에 오도록 옮기되 그림 자리를 벗어나지 않게 */
 /* 넓은 화면은 그림 전체가 그림 자리 안에 들어오게(가로·세로 중 빠듯한 쪽에 맞춰 6% 넘치게), 폰은 위쪽 띠를 꽉 채우게.
    그림이 자리보다 작은 쪽은 볼 곳(tx·ty) 높이에 가운데로 놓고, 큰 쪽은 볼 곳이 tx·ty에 오도록 옮기되 자리를 벗어나지 않게 */
@@ -784,7 +803,7 @@ function showPic(j,sh){
  const c=PAGES[cur],x=c.pics[j];PK=j;
  const oldS=[...stage.querySelectorAll('.scene')],oldB=[...bd.querySelectorAll('.scene')],first=!oldS.length,mv=moving(),tr=first||!mv?'':(x.tr||'fade');
  /* 전환: fade 겹쳐 밀려 들어옴 · push 같은 장면으로 바싹 다가섬 · slide 옆에서 따라 들어옴 · dark 어둠을 한 번 거쳐(시간·장소가 건너뛸 때) */
- const from=tr==='push'?{p:sh.p,z:sh.z*1.22}:tr==='slide'?{p:[Math.min(1,sh.p[0]+.18),sh.p[1]],z:sh.z*1.05}:{p:sh.p,z:sh.z*1.07};
+ const zl=zMax(x)*1.1,from=tr==='push'?{p:sh.p,z:Math.min(sh.z*1.22,zl)}:tr==='slide'?{p:[Math.min(1,sh.p[0]+(wide?.18:.12)),sh.p[1]],z:Math.min(sh.z*1.05,zl)}:{p:sh.p,z:Math.min(sh.z*1.07,zl)};
  const w1=document.createElement('div');w1.innerHTML=sceneHTML(x,cur*5+j);const sc=w1.firstChild;
  const w2=document.createElement('div');w2.innerHTML=blurHTML(x,cur*5+j);const bc=w2.firstChild;
  bc.querySelectorAll('img').forEach(b=>b.addEventListener('error',()=>{b.src=x.img;b.classList.add('fb')},{once:true}));
@@ -822,7 +841,7 @@ function paraAt(){const line=scroller.getBoundingClientRect().top+scroller.clien
 /* 반전 문장(⟪!⟫)이 읽는 자리에 올라오면 카메라가 한 걸음 천천히 다가서고, 문장이 화면 위로 지나가면 물러난다 */
 function syncPic(){const c=PAGES[cur];if(!(c.pics&&c.pics.length))return;const k=paraAt(),j=picFor(c,k);let sh=shotFor(c,j,k);
  if(moving()){const top=scroller.getBoundingClientRect().top,lim=top+scroller.clientHeight*(wide?.52:.46);
-  for(const i of[k,k-1]){const t=TURN[i];if(!t||(i<k&&picFor(c,i)!==j))continue;const r=t.getBoundingClientRect();if(r.top<lim&&r.bottom>top+24){sh={p:sh.p,z:sh.z*1.13};break}}}
+  for(const i of[k,k-1]){const t=TURN[i];if(!t||(i<k&&picFor(c,i)!==j))continue;const r=t.getBoundingClientRect();if(r.top<lim&&r.bottom>top+24){sh={p:sh.p,z:Math.min(sh.z*1.13,zMax(c.pics[j])*1.08)};break}}}
  const key=j+'|'+sh.p+'|'+sh.z;
  if(j!==PK)showPic(j,sh);else if(key!==SHK)moveCam(sh);SHK=key}
 /* 문단이 처음 화면에 들어오면 떠오른다 */
@@ -860,7 +879,7 @@ function hidePop(){$$('.o.open').forEach(x=>{x.classList.remove('open');x.setAtt
 let rsT;addEventListener('resize',()=>{if(reader.hidden)return;clearTimeout(rsT);rsT=setTimeout(()=>{const f=frac();if(layout())scroller.scrollTop=f*(scroller.scrollHeight-scroller.clientHeight);reaim();Live.resize();FX.resize();onScroll()},150)});
 /* 등장인물: 이름 첫 글자 동그라미 + 이름·원어·역할·소개. 리더에서는 지금까지 읽은 장에 나온 인물만 */
 const avOf=n=>{const w=n.split(' ');return(w[w.length-1]==='부인'?w[0]:w[w.length-1])[0]};
-const castHTML=(l,cls='')=>`<div class="cast ${cls}">${l.map(c=>`<article class="who"><span class="av" aria-hidden="true">${esc(avOf(c.n))}</span><b>${esc(c.n)}<small lang="${B.lang}">${esc(c.o)}</small></b><span class="r">${esc(c.r)}</span><p>${esc(c.d)}</p></article>`).join('')}</div>`;
+const castHTML=(l,cls='')=>`<div class="cast ${cls}">${l.map(c=>`<article class="who"><span class="av${c.img?' pic':''}" aria-hidden="true">${c.img?`<img src="${c.img}" alt="" loading="lazy" decoding="async" width="56" height="56">`:esc(avOf(c.n))}</span><b>${esc(c.n)}<small lang="${B.lang}">${esc(c.o)}</small></b><span class="r">${esc(c.r)}</span><p>${esc(c.d)}</p></article>`).join('')}</div>`;
 const seenUpTo=()=>Math.max(cur,...visited);
 let tocTab='toc';
 function tocHTML(){
