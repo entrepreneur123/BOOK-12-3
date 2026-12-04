@@ -855,6 +855,7 @@ function startPic(j,x,sc,bc,mv){
  aim([sc,bc],x,from,true);
  if(!tr){sc.classList.add('on');bc.classList.add('on')}
  stage.appendChild(sc);bd.appendChild(bc);
+ if(!tr){old.forEach(o=>o.remove());oldB.forEach(o=>o.remove());old.length=oldB.length=0}   /* 움직임 끄기: 디코드 끝난 새 그림으로 한 번에 */
  caption(x.cap);paint(sc.querySelector('img'));edges(x,sh);
  if(tr)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!sc.isConnected)return;if(tr==='dark')old.concat(oldB).forEach(o=>o.classList.add('dim'));sc.classList.add('on');bc.classList.add('on');aim([sc,bc],x,shotFor(c,j,paraAt()),false)}));
  /* 전환마다 제 옛 층을 치운다(다음 전환이 와도 취소하지 않음: 이 그림이 다 드러난 뒤라 아래 층은 가려져 있다) */
