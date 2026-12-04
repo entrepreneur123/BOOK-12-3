@@ -120,5 +120,10 @@ vx = (xx / W - .5) * 2; vy = (yy / H - .5) * 2
 vig = 1 - np.clip((vx ** 2 * .8 + vy ** 2) - .35, 0, 1) * .22
 o *= vig[..., None]
 
+# 7. 아주 어두운 밤 그림은 폰의 작은 그림 띠에서 형체가 보이게 어둠만 조금 들어 올린다(평균 밝기 40/255 미만일 때)
+mL = float(o.mean())
+if mL < 40 / 255:
+    gma = np.log(42 / 255) / np.log(max(mL, 1e-3))
+    o = np.clip(o, 1e-4, 1) ** gma
 cv2.imwrite(a.dst, np.clip(o * 255, 0, 255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 88])
 print(os.path.basename(a.dst), W, H)

@@ -12,8 +12,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of the small stand bar near Kyobashi, Tokyo, at night about 1935, a narrow counter, bottles, a hanging lamp. Behind the counter stands a small, sallow Japanese woman with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono. At the counter sit two men in suits and hats, one of them a writer in his thirties, visiting with a friend. Warm amber light. Reminiscent mood.",
-  "check": ""
+  "scene": "The small stand bar near Kyobashi at night, a narrow counter, bottles and a hanging lamp: behind the counter stands a small woman with her hair pinned up in a dark kimono; at the counter sit two men in suits and hats.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1301",
@@ -28,8 +30,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of a small coffee shop in Funabashi, Chiba, in February 1948 after the war: plain wooden tables, a gramophone playing a violin record, a window onto a bare winter street. a small, sallow Japanese woman, ten years older now, with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono hands three old notebooks and three photographs to a Japanese writer of about forty in a worn wool overcoat with a rucksack. Cold winter light. Quiet, momentous mood.",
-  "check": ""
+  "scene": "A small coffee shop in Funabashi in winter after the war, plain wooden tables, a gramophone, a window onto a bare winter street: a small woman with her hair pinned up in a dark kimono hands three old notebooks and three photographs to a man in a worn wool overcoat with a rucksack.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1302",
@@ -44,8 +48,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium shot in a small tatami room of a friend's house in Funabashi at night, February 1948: a Japanese writer of about forty in a worn wool jacket sits at a low table under a dim lamp, absorbed in reading an old notebook, two others lying beside it, three old photographs on the table. Through the window, the first pale light of dawn. Absorbed, sleepless mood.",
-  "check": ""
+  "scene": "A small tatami room in a friend's house at night: a man in a worn wool jacket sits at a low table under a dim lamp, absorbed in reading an old notebook, two more notebooks and three old photographs on the table. Pale dawn at the window.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1303",
@@ -58,9 +64,16 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.7,
+    0.52
+   ]
+  ],
   "live": [],
-  "scene": "Medium shot at a table by the window of the small Funabashi coffee shop the next day, February 1948: a small, sallow Japanese woman, ten years older now, with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono sits speaking quietly, looking down, and across from her a Japanese writer of about forty in a worn wool overcoat with a rucksack listens, the notebooks under his hand. Pale winter light. Elegiac, gentle mood.",
-  "check": ""
+  "scene": "A table by the window of the small coffee shop the next day, pale winter light: a small woman with her hair pinned up in a dark kimono sits speaking quietly, looking down, and across from her a man in a worn wool overcoat listens, the notebooks under his hand.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

@@ -10,10 +10,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.57,
+    0.34
+   ]
+  ],
   "live": [],
-  "scene": "Wide shot like an old family photograph come to life, in the garden of a large rural Japanese house in Tohoku about 1915, beside a garden pond with stones and pine. In the centre stands a small ten-year-old Japanese boy with short-cropped black hair in a coarse-striped hakama over a dark kimono, his head tilted about thirty degrees to the left, an odd forced grin on his face, and both his small hands clenched tight into fists at his sides. Around him stand many girls and young women in kimono, his sisters and cousins, of different ages, posed stiffly as for a photograph. Plain overcast daylight. Uneasy, strange mood.",
-  "check": ""
+  "scene": "a small boy with cropped black hair in a coarse-striped hakama stands by a garden pond with stones and a pine, among many girls and young women in kimono posed stiffly as for a photograph; his head is tilted to one side and his small hands are clenched into fists. Overcast day, a large country house behind.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0102",
@@ -28,8 +35,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium shot like an old studio photograph come to life: a strikingly handsome Japanese student of about eighteen with neat black hair, in a black stand-collar student uniform with a white handkerchief showing from the breast pocket, sits in a rattan chair with his legs crossed, smiling a skilful, weightless, empty smile. Plain photographer's studio backdrop of painted grey cloth, a small side table. Soft even light. Unreal, hollow mood.",
-  "check": ""
+  "scene": "A handsome young student in a black stand-collar uniform with a white handkerchief in the breast pocket sits in a rattan chair with his legs crossed, smiling lightly, against a plain grey photographer's backdrop. Nothing else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0103",
@@ -37,14 +46,25 @@
   "to": 5,
   "alt": "벽이 세 군데 허물어진 더러운 방 한구석에서 작은 화로에 두 손을 쬐는, 머리가 센 남자(세 번째 사진)",
   "tr": "dark",
-  "fx": "dust:cool",
+  "fx": "",
   "f": [
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.62,
+    0.5
+   ],
+   [
+    0.12,
+    0.48
+   ]
+  ],
   "live": [],
-  "scene": "Wide shot of a very dirty, bare Japanese room with old tatami, the clay walls crumbled and fallen away in three places showing the bamboo lath underneath. In the corner sits a thin man of uncertain age whose hair is partly grey, in a shabby dark kimono, holding both hands over a small round charcoal brazier (hibachi), his face blank and expressionless, not smiling. Grey, dim light from a paper window. Desolate, ominous, deathly still mood.",
-  "check": ""
+  "scene": "A very dirty bare room with old tatami; the clay wall has crumbled away in three places showing the bamboo lath. In the corner a thin man with greying hair in a shabby dark kimono sits holding both hands over a small round charcoal brazier, expressionless. Dim grey light from a paper window.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

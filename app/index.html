@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="고전을 30~40쪽으로. 『데미안』 『위대한 개츠비』를 원문 문장과 그림, 음악과 함께 읽는 책.">
+<meta name="description" content="고전을 30~40쪽으로. 『데미안』 『위대한 개츠비』 『싯다르타』 『인간 실격』을 원문 문장과 그림, 음악과 함께 읽는 책.">
 <title>오래된 문장</title>
 <style>
 /*FONTS*/
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.0.woff2) format('woff2-variations');unicode-range:U+f9ca-fa0b, U+ff03-ff05, U+ff07, U+ff0a-ff0b, U+ff0d-ff19, U+ff1b, U+ff1d, U+ff20-ff5b, U+ff5d, U+ffe0-ffe3, U+ffe5-ffe6}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.5.woff2) format('woff2-variations');unicode-range:U+d464-d477, U+d47a-d47b, U+d47d-d47f, U+d481-d487, U+d489-d48a, U+d48c, U+d48e-d4e7, U+d4e9-d503, U+d505-d506}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.8.woff2) format('woff2-variations');unicode-range:U+d257-d27f, U+d281-d29b, U+d29d-d29f, U+d2a1-d2ab, U+d2ad-d2b7, U+d2ba-d2bb, U+d2bd-d2bf, U+d2c1-d2c7, U+d2c9-d2ef, U+d2f2-d2f3, U+d2f5-d2f7, U+d2f9-d2fe}
+@font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.9.woff2) format('woff2-variations');unicode-range:U+d1b4, U+d1b6-d1f3, U+d1f5-d22b, U+d22e-d22f, U+d231-d233, U+d235-d23b, U+d23d-d240, U+d242-d256}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.10.woff2) format('woff2-variations');unicode-range:U+d105-d12f, U+d132-d133, U+d135-d137, U+d139-d13f, U+d141-d142, U+d144, U+d146-d14b, U+d14e-d14f, U+d151-d153, U+d155-d15b, U+d15e-d187, U+d189-d19f, U+d1a2-d1a3, U+d1a5-d1a7, U+d1a9-d1af, U+d1b2-d1b3}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.11.woff2) format('woff2-variations');unicode-range:U+d04b-d04f, U+d051-d057, U+d059-d06b, U+d06d-d06f, U+d071-d073, U+d075-d07b, U+d07e-d0a3, U+d0a6-d0a7, U+d0a9-d0ab, U+d0ad-d0b3, U+d0b6, U+d0b8, U+d0ba-d0bf, U+d0c2-d0c3, U+d0c5-d0c7, U+d0c9-d0cf, U+d0d2, U+d0d6-d0db, U+d0de-d0df, U+d0e1-d0e3, U+d0e5-d0eb, U+d0ee-d0f0, U+d0f2-d104}
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.13.woff2) format('woff2-variations');unicode-range:U+cef0-cef3, U+cef6, U+cef9-ceff, U+cf01-cf03, U+cf05-cf07, U+cf09-cf0f, U+cf11-cf12, U+cf14-cf1b, U+cf1d-cf1f, U+cf21-cf2f, U+cf31-cf53, U+cf56-cf57, U+cf59-cf5b, U+cf5d-cf63, U+cf66, U+cf68, U+cf6a-cf6f, U+cf71-cf84, U+cf86-cf8b, U+cf8d-cfa1}
@@ -270,6 +271,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .pl:hover{background:var(--soft)}
 .pl .pc{display:block;position:relative;width:64px;height:64px;border-radius:10px;overflow:hidden;background:#ebe7e0}
 .pl .pc img{width:100%;height:100%;object-fit:cover}
+.pl .pc.ty{display:grid;place-items:center;padding:6px;color:#f4f1ec;font:500 11px/1.25 var(--serif);text-align:center;word-break:keep-all;overflow:hidden}
+.pl .pc.ty:lang(ja){font-family:var(--ja)}
 .pl b{display:block;font-size:15px;font-weight:700}
 .pl small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.5;color:var(--mute)}
 .pl .pp{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--on)}
@@ -642,6 +645,8 @@ const EQ='<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>';
 /* ---- 분량(종이책 환산): 본문 + 해설 + 인용 카드, 1쪽 650자, 분당 500자 ---- */
 const chars=c=>(c.p||[]).reduce((n,p)=>n+plain(p).length,0)+(c.note||'').length+(c.q&&!c.cover?c.q.ko.length:0);
 const pagesOf=b=>[{...b.cover,t:b.title,cover:1},...b.ch];
+/* 플레이리스트 표지: 그림이 있으면 그림, 없는 책(글 먼저 낸 책)은 책 빛깔 바탕에 원어 제목 */
+const pcHTML=(p,b)=>p.cover?`<span class="pc"><img src="${p.cover}" alt="" loading="lazy" decoding="async"></span>`:`<span class="pc ty" style="background:${b.cover.c||'#3b3a36'}" lang="${b.lang}">${esc(b.cover.o||b.titleEn||b.title)}</span>`;
 const stats=b=>{const t=pagesOf(b).reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,x)=>n+x.join('').length,0);return{pages:Math.round(t/650),min:Math.round(t/500)}};
 /* 책마다 따로 저장(데미안은 1판과 같은 이름을 그대로 써서 읽던 위치가 이어진다) */
 const kk=(k,b=B)=>b.id==='demian'?k:k+':'+b.id;
@@ -652,7 +657,7 @@ let B,PAGES,SC,TR,PL;
 function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||(!b.cover.img?[]:[{at:0,img:b.cover.img,cap:b.cover.cap,alt:b.cover.alt,fx:b.cover.fx,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}]);
  b.ch.forEach((c,k)=>{if(!c.pics)c.pics=c.img?[{at:0,img:c.img,cap:c.cap,m:(b.scene[k+1]||{}).m,f:(b.scene[k+1]||{}).f}]:[];if(c.pics.length){c.img=c.pics[0].img;c.cap=c.cap||c.pics[0].cap}});
  /* 플레이리스트 표지 '@3' = 3장의 첫 그림 */
- (b.playlists||[]).forEach(p=>{if(/^@\d+$/.test(p.cover||''))p.cover=(b.ch[+p.cover.slice(1)-1]||b.ch[0]).img})}
+ (b.playlists||[]).forEach(p=>{if(/^@\d+$/.test(p.cover||''))p.cover=(b.ch[+p.cover.slice(1)-1]||b.ch[0]).img||null})}
 IDS.forEach(id=>picsOf(BOOKS[id]));
 function setBook(id){if(B&&B.id===id)return;B=BOOKS[id]||BOOKS[IDS[0]];picsOf(B);PAGES=pagesOf(B);SC=B.scene;TR=B.tracks;PL=B.playlists;loadedCh=-1;
  cur=Math.min(store.get(kk('pos'),0),PAGES.length-1);visited=new Set(store.get(kk('visited'),[]));if(!PL.some(p=>p.id===S.pl))S.pl='scene';
@@ -989,7 +994,8 @@ void main(){vec2 uv=BB.xy+vv*BB.zw;vec2 d=vec2(0.);float glow=0.;
     캔버스는 그림 전체가 아니라 불과 불빛을 감싼 작은 상자만 덮는다(그리는 화소 수를 줄여 발열을 줄임) */
  function attach(pic,img,m){
   ready=false;cv.classList.remove('on');host=null;
-  const fire=(m||[]).filter(x=>x[0]==='fire');m=fire.length?(m||[]).filter(x=>x[0]==='fire'||x[0]==='light'):[];
+  /* 불빛(light)은 불꽃 곁(거리 0.25 안)의 것만: 멀리 떨어진 창문·등 빛까지 넣으면 상자가 그림 절반으로 커져 발열 */
+  const fire=(m||[]).filter(x=>x[0]==='fire');m=fire.length?(m||[]).filter(x=>x[0]==='fire'||(x[0]==='light'&&fire.some(f=>Math.hypot(f[1]-x[1],f[2]-x[2])<.25))):[];
   if(!ok||!m.length){cv.remove();toggle(false);return}
   try{if(!gl)init()}catch(e){ok=false;return}
   let x0=1,y0=1,x1=0,y1=0;for(const e of m){const k=e[0]==='fire'?2.2:1.05;x0=Math.min(x0,e[1]-e[3]*k);x1=Math.max(x1,e[1]+e[3]*k);y0=Math.min(y0,e[2]-e[4]*k);y1=Math.max(y1,e[2]+e[4]*k)}
@@ -1095,7 +1101,7 @@ const Music=(()=>{
  function rise(x,t){const now=ac.currentTime;x.g.gain.cancelScheduledValues(now);x.g.gain.setValueAtTime(x.g.gain.value,now);x.g.gain.linearRampToValueAtTime(1,now+t)}
  function meta(track){
   if(!('mediaSession' in navigator)||!window.MediaMetadata)return;
-  try{navigator.mediaSession.metadata=new MediaMetadata({title:track.t,artist:track.by||'',album:B?B.title+' · 오래된 문장':'오래된 문장',artwork:B&&B.cover?[{src:B.cover.img,sizes:'1280x960',type:'image/webp'}]:[]})}catch(_){}
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:track.t,artist:track.by||'',album:B?B.title+' · 오래된 문장':'오래된 문장',artwork:B&&B.cover&&B.cover.img?[{src:B.cover.img,sizes:'1280x960',type:'image/webp'}]:[]})}catch(_){}
  }
  function stopAmb(){if(!amb)return;const a=amb;amb=null;const t=ac.currentTime;a.g.gain.cancelScheduledValues(t);a.g.gain.setValueAtTime(a.g.gain.value,t);a.g.gain.linearRampToValueAtTime(0,t+1.6);setTimeout(()=>a.src.forEach(s=>{try{s.stop()}catch(_){}}),1800)}
  /* 환경음은 녹음 아래 아주 작게 깐다(빗소리·바람·장작) */
@@ -1140,7 +1146,7 @@ const Player=(()=>{
  /* 음악이 아직 없는 책: 재생기를 감추고, 다른 책에서 켠 음악은 멈춘다 */
  const none=()=>!PL.length;
  const list=p=>p.tracks?p.tracks:[...new Set(SC.map(s=>s.bgm))];
- function trackId(){const p=pl();if(!p.tracks)return manual||SC[Math.min(cur,SC.length-1)].bgm;return p.tracks[ti%p.tracks.length]}
+ function trackId(){const p=pl();if(!p.tracks){const k=manual||SC[Math.min(cur,SC.length-1)].bgm;return TR[k]?k:Object.keys(TR)[0]}return p.tracks[ti%p.tracks.length]}
  async function start(){
   if(none())return;
   Music.setAmb(ambOf(cur,PK),true);
@@ -1158,7 +1164,7 @@ const Player=(()=>{
  function ui(){
   $('#bPl').hidden=none();
   if(none()){if(Music.on)Music.pause();for(const el of[$('#mpr'),$('#mpf')]){el.innerHTML='';el.classList.remove('playing')}$('#mpf').hidden=true;return}
-  const p=pl(),id=trackId(),t=TR[id],on=Music.on;
+  const p=pl(),id=trackId(),t=TR[id]||Object.values(TR)[0],on=Music.on;
   const mini=`<button class="mt" type="button" data-open-pl aria-label="플레이리스트 열기">${EQ}<span>${esc(t.t)}<small> · ${esc(p.t)}</small></span></button><button class="ib" type="button" data-mtoggle aria-label="${on?'음악 일시정지':'음악 재생'}">${on?IC.pause:IC.play}</button>`;
   for(const el of[$('#mpr'),$('#mpf')]){el.innerHTML=mini;el.classList.toggle('playing',on)}
   $('#mpf').hidden=!on||!reader.hidden;
@@ -1183,7 +1189,7 @@ function renderPl(){
  const cp=Player.pl(),on=Music.on,tid=Player.trackId(),t=TR[tid];
  $('#plPanel').innerHTML=`<h3>플레이리스트<button class="ib" type="button" data-close aria-label="닫기">${IC.close}</button></h3>
   <div class="ctl"><button class="ib big" type="button" data-mtoggle aria-label="${on?'일시정지':'재생'}">${on?IC.pause:IC.play}</button><div class="tt"><b>${esc(t.t)}</b><small>${esc(trackLabel(t)||cp.t)}</small></div><button class="ib" type="button" data-mnext aria-label="다음 곡">${IC.next}</button></div>
-  <div class="plx">${PL.map(p=>{const me=p.id===cp.id,l=Player.list(p);return`<button class="pl" type="button" data-pl="${p.id}" aria-current="${me}"><span class="pc"><img src="${p.cover}" alt="" loading="lazy"></span><span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><span class="now">${me&&on?EQ:l.length+'곡'}</span></button>${me?`<ol class="tracks">${l.map((k,j)=>`<li><button type="button" data-tr="${k}" aria-current="${k===tid}"><span class="k">${String(j+1).padStart(2,'0')}</span><span>${esc(TR[k].t)}<small class="sl">${esc(TR[k].by||'')}</small></span><small>${p.tracks?'':scenesOf(k)}</small></button></li>`).join('')}</ol>`:''}`}).join('')}</div>
+  <div class="plx">${PL.map(p=>{const me=p.id===cp.id,l=Player.list(p);return`<button class="pl" type="button" data-pl="${p.id}" aria-current="${me}">${pcHTML(p,B)}<span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><span class="now">${me&&on?EQ:l.length+'곡'}</span></button>${me?`<ol class="tracks">${l.map((k,j)=>`<li><button type="button" data-tr="${k}" aria-current="${k===tid}"><span class="k">${String(j+1).padStart(2,'0')}</span><span>${esc(TR[k].t)}<small class="sl">${esc(TR[k].by||'')}</small></span><small>${p.tracks?'':scenesOf(k)}</small></button></li>`).join('')}</ol>`:''}`}).join('')}</div>
   <div class="set" style="margin-top:14px"><div><span>음량</span><input type="range" id="oVol" min="0" max="100" value="${S.vol}" aria-label="음량"></div>
   <button class="tg" type="button" role="switch" id="oAmb" aria-checked="${S.amb}">음악 아래 빗소리·바람·장작 소리<i></i></button></div>
   <p class="fine">모든 곡은 저작권 보호 기간이 끝난 실제 연주 녹음이에요. 장면 따라 듣기는 장이 바뀔 때마다 그 장의 곡으로 넘어갑니다. 이어폰으로 들으면 더 좋아요.${t.url?`<br>지금 곡: ${esc(trackLabel(t))} · ${esc(t.lic||'')} · <a href="${t.url}" target="_blank" rel="noopener">출처</a>`:''}</p>`;
@@ -1260,7 +1266,7 @@ const SOON=[
  {t:'노인과 바다',a:'어니스트 헤밍웨이',y:'1952',c:'#2d5269',mk:'<svg viewBox="0 0 60 40" fill="none" stroke="#fff" stroke-width="1.3"><path d="M30 2v24M30 4l14 20H30M10 28h40l-6 6H16zM2 38c6-3 10 3 16 0s10 3 16 0 10 3 16 0"/></svg>'}];
 let wish=new Set(store.get('wish',[]));
 const progOf=b=>{const n=b.ch.length,pos=Math.min(store.get(kk('pos',b),0),n),seen=store.get(kk('visited',b),[]);return{pos,started:pos>0||seen.length>1,pct:Math.round(pos/n*100),done:seen.length}};
-const plRows=b=>`<div class="pls">${b.playlists.map(p=>`<div class="pl"><span class="pc"><img src="${p.cover}" alt="" loading="lazy" decoding="async"></span><span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><button class="pp" type="button" data-pl-play="${p.id}" data-book="${b.id}" aria-label="재생">${IC.play}</button></div>`).join('')}</div>`;
+const plRows=b=>`<div class="pls">${b.playlists.map(p=>`<div class="pl">${pcHTML(p,b)}<span><b>${esc(p.t)}</b><small>${esc(p.d)}</small></span><button class="pp" type="button" data-pl-play="${p.id}" data-book="${b.id}" aria-label="재생">${IC.play}</button></div>`).join('')}</div>`;
 const takeList=b=>`<ol class="take">${b.take.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol>`;
 const sceneRail=b=>!b.cover.img?`<div class="rail">${b.ch.map((c,k)=>`<a class="qcard" href="${readHref(k+1,b)}"><i>${ROM[k+1]}</i><p>“${esc(c.q.ko)}”</p><b>${esc(c.t)}</b></a>`).join('')}</div>`:`<div class="rail">${b.ch.map((c,k)=>`<a class="scard" href="${readHref(k+1,b)}"><span class="pic">${thumb(c,k+1)}${c.img?`<span class="n">${ROM[k+1]}</span>`:''}</span><b>${esc(c.t)}</b><p>${esc(c.q.ko)}</p></a>`).join('')}</div>`;
 function renderHome(){
@@ -1306,7 +1312,7 @@ function renderBook(){
  <section class="sec" id="bkRv" hidden></section>
  <section class="sec"><div class="hd"><h2>목차</h2><small>${B.ch.length}개의 장 · 약 ${st.min}분</small></div>
   <ol class="toc">${B.ch.map((c,k)=>{const i=k+1;return`<li class="${visited.has(i)?'done':''}"><a href="${readHref(i)}"><span class="th">${thumb(c,i)}</span><span><small>${ROM[i]} · ${esc(c.sub)}</small><b>${esc(c.t)}</b></span><em>${visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'}</em></a></li>`}).join('')}</ol></section>
- ${B.playlists.length?`<section class="sec"><div class="hd"><h2>플레이리스트</h2><small>실제 현악 사중주 녹음, 장면에 맞춰</small></div>${plRows(B)}</section>`:''}
+ ${B.playlists.length?`<section class="sec"><div class="hd"><h2>플레이리스트</h2><small>${esc(B.plSub||'실제 현악 사중주 녹음, 장면에 맞춰')}</small></div>${plRows(B)}</section>`:''}
  <section class="sec"><p class="about">원문을 직접 옮긴 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 ${esc(B.source.replace(/^.*\), /,''))}과 한 글자씩 대조했습니다. 읽는 중에 <b>Aa</b> → 「${B.langName} 원문 함께 보기」를 켜면 그 문장 아래에 원문이 나와요. 나머지 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 ${B.authorShort}의 말이 아니라 편집자의 글입니다.${B.artNote?' '+esc(B.artNote):''}</p></section>`;
  document.title=`${B.title} · 오래된 문장`;
  Player.ui();bookReviews();

@@ -10,10 +10,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.41,
+    0.5
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of a tiny three-mat upstairs tatami room in a cramped house in Okubo, Tokyo, in winter about 1931: a low kotatsu table with a quilt, a pile of old magazines, a small window. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits buried in the kotatsu up to his chest, listlessly reading an old magazine. No sake, no cigarettes. Grey winter light. Stagnant, confined mood.",
-  "check": ""
+  "scene": "A tiny three-mat upstairs room in a cramped house in winter: a low kotatsu table with a quilt, a pile of old magazines, a small window. a slender young man in a dark-blue kasuri kimono sits buried in the kotatsu, listlessly reading an old magazine. No one else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0702",
@@ -26,10 +33,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.38,
+    0.42
+   ]
+  ],
   "live": [],
-  "scene": "Medium shot at a low dining table downstairs in a small Tokyo house in the evening about 1931, with a sake flask and a plate of sliced raw tuna (sashimi) on it. a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono sits on one side, leaning forward and asking something in a roundabout, cautious way, with a sly, shrewd shadow on his face as he smiles with his neck drawn in. Across from him a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits stiffly. A dim hanging electric lamp. Uneasy, evasive mood.",
-  "check": ""
+  "scene": "A low dining table downstairs in a small house in the evening, a sake flask and a plate of sliced raw tuna, a hanging lamp: a stocky middle-aged man in a dark kimono leans forward, asking something with a sly look, and a slender young man in a dark-blue kasuri kimono sits stiffly across from him.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0704",
@@ -44,8 +58,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of a narrow Tokyo residential lane at dawn about 1931, low wooden houses with lattice doors. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape slips out of a small, dusty antique shop through its sliding glass-and-lattice door, closing it softly behind him, about to steal away. Cold blue dawn light. Furtive, aimless mood.",
-  "check": ""
+  "scene": "A narrow Tokyo lane of low wooden houses at dawn: a slender young man in a dark-blue kasuri kimono and a dark student cape slips out of a small dusty antique shop through its sliding lattice door, closing it softly behind him. Cold blue dawn. No one else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0705",
@@ -60,8 +76,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of the plain upstairs room of a small house in Asakusa, Tokyo, about 1931. a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie eats a bowl of sweet red-bean soup (shiruko) with great relish, and his old mother in a plain grey kimono kneels by with a tray. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape sits a little apart on a cushion holding his own bowl and worn lacquered chopsticks, looking forlorn and left out. Afternoon light. Cold, excluded mood.",
-  "check": ""
+  "scene": "The plain upstairs room of a small house in Asakusa: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit eats a bowl of sweet red-bean soup with relish while his old mother in a grey kimono kneels by with a tray; a slender young man in a dark-blue kasuri kimono and a dark student cape sits a little apart holding his own bowl, looking left out.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0706",
@@ -76,7 +94,9 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of the same plain upstairs room in Asakusa about 1931: a thin, tall Japanese woman of twenty-eight with her dark hair pinned up neatly, in a plain striped kimono sits politely in the corner near the entrance, having set the offered cushion aside. a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie reads a telegram with a scowl. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape sits nearby, looking toward the woman. Late afternoon light. Fateful, quiet mood.",
-  "check": ""
+  "scene": "The same plain upstairs room: a tall, thin woman in a striped kimono sits politely in the corner near the entrance, a Japanese young man with a lightly tanned face and black hair parted in the middle, in a Western suit reads a telegram with a scowl, and a slender young man in a dark-blue kasuri kimono and a dark student cape sits nearby looking toward the woman. Late afternoon.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]
