@@ -1747,7 +1747,7 @@
    "id": "dm0708",
    "ch": 7,
    "at": 8,
-   "to": 10,
+   "to": 9,
    "alt": "가을 햇빛이 드는 골목을 나란히 걸어 내려가는 두 소년의 뒷모습",
    "tr": "fade",
    "fx": "",
@@ -1759,10 +1759,6 @@
     [
      0.3,
      0.25
-    ],
-    [
-     0.55,
-     0.3
     ]
    ],
    "live": [
@@ -1785,8 +1781,38 @@
    "h": 853,
    "uuid": "7778516f-0bba-4d08-9e70-553ba1580a80",
    "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
-   "check": "7.8 ‘두 강도 이야기를 하던 그날’로 돌아가는 대목: 7.3과 같은 그림(dm0505). 7.10(다른 도시의 학교로 떠남)은 길이 멀어지는 쪽.",
+   "check": "7.8~7.9 ‘두 강도 이야기를 하던 그날’로 돌아가는 대목: 7.3과 같은 그림(dm0505). 원문은 수업이 끝날 무렵의 대화라 걷는 장면은 아님 → 새 그림이 오면 바꿈.",
    "img": "dm0505"
+  },
+  {
+   "id": "dm0710",
+   "ch": 7,
+   "at": 10,
+   "to": 10,
+   "alt": "하숙방 책상에 홀로 턱을 괴고 앉아 생각에 잠긴 열여덟 살 무렵의 싱클레어",
+   "tr": "fade",
+   "fx": "dust:cool",
+   "f": [
+    0.5,
+    0.4
+   ],
+   "s": [],
+   "live": [
+    {
+     "k": "drift",
+     "x": 0.81,
+     "y": 0.25,
+     "rx": 0.07,
+     "ry": 0.1,
+     "g": 0.8
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "e1f26c2e-bdc9-46c0-9e19-6a6d7dcd6fab",
+   "scene": "Medium shot, interior, a grey winter afternoon about 1911: a small plain boarding-house room with faded blue-grey striped wallpaper, a narrow iron bed along the left wall, a plain wooden table and chair under a tall west-facing window with a wooden cross-bar, a washstand and a brass oil lamp. At the table in the centre sits alone a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, turned three-quarters toward the viewer, his chin propped on one fist, the other hand lying on a closed schoolbook, staring past the viewer with a brooding, restless, self-doubting look. The lamp is unlit; pale cold daylight from the window falls on one side of his face and on the table. Nobody else in the room. Solitary, inward mood.",
+   "check": "7.10(가을 나무처럼 무너지는 유년, 데미안 없이 St.의 하숙으로 떠남): 데미안이 없는 그림이 필요해 우선 11장 하숙방 그림(dm1100)을 다시 씀. 새 그림: 낙엽 지는 가을 나무 아래 홀로 선 열여섯 살 무렵의 싱클레어.",
+   "img": "dm1100"
   },
   {
    "id": "dm0800",
@@ -3279,49 +3305,21 @@
    "ch": 13,
    "at": 0,
    "to": 0,
-   "alt": "해 질 녘, 들판의 좁은 길을 홀로 걸어 나아가는 싱클레어의 뒷모습",
+   "alt": "구름 사이에서 세계라는 알을 깨고 나오는 거대한 새",
    "tr": "dark",
    "fx": "",
    "f": [
-    0.45,
+    0.5,
     0.45
    ],
    "s": [],
-   "live": [
-    {
-     "k": "drift",
-     "x": 0.6,
-     "y": 0.12,
-     "rx": 0.4,
-     "ry": 0.12
-    },
-    {
-     "k": "light",
-     "x": 0.685,
-     "y": 0.35,
-     "rx": 0.08,
-     "ry": 0.06
-    },
-    {
-     "k": "sway",
-     "x": 0.14,
-     "y": 0.2,
-     "rx": 0.12,
-     "ry": 0.2
-    },
-    {
-     "k": "sway",
-     "x": 0.78,
-     "y": 0.8,
-     "rx": 0.22,
-     "ry": 0.15
-    }
-   ],
+   "live": [],
    "w": 1280,
-   "h": 853,
+   "h": 960,
    "uuid": "23bcf584-dc63-4722-9aa6-bbf01bf3519e",
    "scene": "Wide shot from behind at dusk. At the centre, small in a wide landscape and seen from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, walks alone along a narrow winding footpath across open, gently rolling country, the path ahead of him fading into dim blue distance. Tall grass on both sides, a few solitary trees, no houses, no other people. A last band of warm gold light lies on the horizon under a deep indigo evening sky with drifting clouds. Mood of solitude, resolve and inner certainty: one man feeling his own way forward.",
-   "check": "13.0 (reflective paragraph: the one duty of finding oneself and feeling one's own way forward): an image made of what the sentence names - one man alone on his own path. Sinclair small, from behind, dark suit, on a narrow winding footpath through open country at sunset; no other people, no houses. The landscape itself is a neutral choice; the text names no place."
+   "check": "13.0이 원작 7장 끝 ‘히아신스의 날’(아침, 비 오는 산길, 구름 속 노랑·파랑 거대한 새)로 바뀌어 해 질 녘 들판 그림(dm1300)이 맞지 않음 → 우선 구름 새 그림(dm1303)을 다시 씀. 새 그림: 비 오는 산길에서 구름 속 노랑·파랑 거대한 새를 올려다보는 싱클레어.",
+   "img": "dm1303"
   },
   {
    "id": "dm1301",

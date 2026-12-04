@@ -3,47 +3,19 @@
   "id": "dm1300",
   "at": 0,
   "to": 0,
-  "alt": "해 질 녘, 들판의 좁은 길을 홀로 걸어 나아가는 싱클레어의 뒷모습",
+  "alt": "구름 사이에서 세계라는 알을 깨고 나오는 거대한 새",
   "tr": "dark",
   "fx": "",
   "f": [
-   0.45,
+   0.5,
    0.45
   ],
   "s": [],
-  "live": [
-   {
-    "k": "drift",
-    "x": 0.6,
-    "y": 0.12,
-    "rx": 0.4,
-    "ry": 0.12
-   },
-   {
-    "k": "light",
-    "x": 0.685,
-    "y": 0.35,
-    "rx": 0.08,
-    "ry": 0.06
-   },
-   {
-    "k": "sway",
-    "x": 0.14,
-    "y": 0.2,
-    "rx": 0.12,
-    "ry": 0.2
-   },
-   {
-    "k": "sway",
-    "x": 0.78,
-    "y": 0.8,
-    "rx": 0.22,
-    "ry": 0.15
-   }
-  ],
+  "live": [],
   "scene": "Wide shot from behind at dusk. At the centre, small in a wide landscape and seen from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, walks alone along a narrow winding footpath across open, gently rolling country, the path ahead of him fading into dim blue distance. Tall grass on both sides, a few solitary trees, no houses, no other people. A last band of warm gold light lies on the horizon under a deep indigo evening sky with drifting clouds. Mood of solitude, resolve and inner certainty: one man feeling his own way forward.",
   "uuid": "23bcf584-dc63-4722-9aa6-bbf01bf3519e",
-  "check": "13.0 (reflective paragraph: the one duty of finding oneself and feeling one's own way forward): an image made of what the sentence names - one man alone on his own path. Sinclair small, from behind, dark suit, on a narrow winding footpath through open country at sunset; no other people, no houses. The landscape itself is a neutral choice; the text names no place."
+  "check": "13.0이 원작 7장 끝 ‘히아신스의 날’(아침, 비 오는 산길, 구름 속 노랑·파랑 거대한 새)로 바뀌어 해 질 녘 들판 그림(dm1300)이 맞지 않음 → 우선 구름 새 그림(dm1303)을 다시 씀. 새 그림: 비 오는 산길에서 구름 속 노랑·파랑 거대한 새를 올려다보는 싱클레어.",
+  "img": "dm1303"
  },
  {
   "id": "dm1301",
