@@ -33,13 +33,13 @@
 - 코딩 후 매번 점검: 최적화·효율, 오류, 대형 앱(밀리의 서재·리디 등) 대비 부족한 점/감점 요소, 그리고 사실 오류.
 
 ## 4. 작업 방식
-- 사용자 요청: 만들고 → 검증하고 → 아티팩트로 배포까지 이어서 한다. 다른 고전 작업도 같다.
+- 사용자 요청: 만들고 → 검증하고 → 사이트로 배포(푸시)까지 이어서 한다. 다른 고전 작업도 같다.
 - 작업 중에는 영어 등 편한 언어로 해도 되지만, **사용자에게 하는 최종 보고는 반드시 한국어로** 한다.
 - 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 데스크톱·폰 화면과 콘솔 오류 확인.
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만. 그림 생성은 추가 결제 없는 방법만 쓴다(5절 ‘그림’ 참고).
-- 배포 아티팩트: 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b (한 번의 올리기는 올릴 파일과 지울 파일을 합쳐 256개까지, 한 판은 파일 512개까지: 그림마다 `img/b/` 흐린 사본이 하나씩 더 드니 안 쓰는 그림은 지운다) (예전 AI 삽화가 있던 cc2304ca-e941-42a8-a498-1619cc356989는 더 쓰지 않음).
-- 웹사이트: **만드는 중**(2026-12-04 저녁 사용자 결정: 아티팩트의 파일 수 제한 때문에 사용자가 만든 **이 앱 전용 새 Cloudflare 계정**의 무료 Pages로 옮김, 도메인은 나중. 처음엔 한국에서만 열리게). 작업 전 `GET /accounts`로 계정 이름을 확인해 gridclash가 아닌지 본다. 이전 결정(아티팩트만)과 그 뒤 경위는 아래에 남긴다.(이전: 2026-12-04 낮 사용자 결정으로 아티팩트로만 배포했었다. 사이트는 사용자가 다시 요청할 때 호스팅부터 함께 정한다). Cloudflare 계정(gridclash)은 다른 프로젝트 전용이라 이 앱에 절대 쓰지 않는다(2026-12-04 사용자 지시로 이 앱의 Worker·KV·D1을 모두 지움). 호스팅·DB 계정은 반드시 사용자에게 먼저 묻고, 다른 프로젝트 전용 계정을 쓰지 않는다. 사이트가 생기면 `app/index.html`의 `SITE`에 주소를 넣는다(비어 있으면 후기 링크를 감춤). 예전 Cloudflare용 후기 API·배포 코드(`scripts/site_worker.js`·`scripts/deploy_site.py`)는 git 기록(커밋 70450d2까지)에만 남아 있다: 새 호스팅으로 옮길 때 참고. 배포 뒤에는 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
+- 배포(2026-12-04 저녁부터): **사이트** https://oraedoen-munjang.pages.dev = Cloudflare Pages(이 앱 전용 계정 `book`), 이 저장소의 `claude/intelligent-curie-pu0twe` 가지에 푸시하면 Cloudflare가 `app/`을 그대로 배포한다(빌드 없음, `wrangler.toml`·`functions/`). 푸시 전 `python3 scripts/site_check.py`(빠진 그림·음악 0). 무료 요금제는 한 달 빌드 500번이라 작은 커밋마다 푸시하지 말고 묶어서 푸시한다. 예전 아티팩트 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b는 더 고치지 않는다(파일 512개 제한). 여러 세션이 함께 일할 때의 규칙은 `SESSIONS.md`.
+- 사이트 계정·설정: Cloudflare 계정 `book`(이 앱 전용, 사용자가 2026-12-04 만듦, 토큰 이름 book-site, 환경의 네트워크 비밀로 저장). 작업 전 `curl -s https://api.cloudflare.com/client/v4/accounts`로 계정이 `book` 하나뿐인지 확인한다(gridclash가 보이면 멈춤). 나라 제한: `functions/_middleware.js`(기본 한국만, 환경 변수 ALLOW). 후기 API: `functions/api/[[path]].js` + D1 `oraedoen-munjang-db`(표는 `schema.sql`), 소금은 Pages 비밀값 SALT. 이 작업 환경의 프록시가 Authorization 머리를 계정 토큰으로 바꿔 끼워 `wrangler pages deploy`(직접 올리기)는 안 된다 → Git 연결로 배포. 사용자 방향(12-04): 웹사이트로 운영할 생각은 없고 앱 출시가 목표(밀리의 서재처럼 앱은 가볍게, 책은 내려받을 때 받는 방식). 사이트는 미리보기이자 나중에 앱이 책을 받아 갈 서버.
 - 음악 점검: 새 녹음은 ffmpeg `ebur128=peak=true`로 통합 음량(-20 LUFS 안팎)·피크(0 dBFS 미만)를 재고, 원본 md5를 출처의 값과 대조한다.
 - 새 책 추가(순서는 `PLAYBOOK.md` 9절): `app/book-<id>.js`를 만들고 index.html에 `<script>`를 한 줄 더한다(`banner`가 있는 책 가운데 마지막에 넣은 책이 홈의 대표 책).
 - 글 먼저 내는 책(그림·음악이 아직 없는 책: 지금 『싯다르타』·『인간 실격』): 책 데이터에 `img`·`pics`·`banner`·`feature`·`art`·`artNote`를 넣지 않고 `cover:{c 책 빛깔, o 원어 제목, q}`, `tracks:{}`, `playlists:[]`. 표지는 글자 표지, 리더는 넓은 화면 왼쪽에 그 장의 인용문·폰은 그림 띠 없이 글부터, 홈은 ‘문장으로 읽는 ○○’, 재생기는 감춰진다. 자살·약물 같은 대목이 있는 책은 `warn`(책 소개와 표지 쪽에 보이는 안내, 상담 전화 109)을 넣는다.
@@ -70,14 +70,14 @@
 - 풀이(`BOOK.gloss=[{w 낱말, ch 장, k 종류(종교·시대·말뜻·흐름·인물), d 설명}]`): 요즘 독자에게 낯선 말·종교 용어·시대 배경·빠르게 건너뛴 전개를 형광펜으로 표시하고, 누르면 ‘편집부 풀이’ 카드. 장마다 낱말의 첫 등장에만. 설명은 원문·사전으로 확인한 사실만(근거: `sources/*-gloss.json`).
 - 등장인물(`BOOK.cast`: n 이름·o 원어·r 역할·d 설명·ch 첫 등장 장·main 주요 인물): 처음 나오는 장(ch)까지 읽은 사람에게만 보여 준다(스포일러 방지). 설명은 원문으로 확인한 사실만.
 - 책을 덮으며(`BOOK.after`): plot(결말 포함, 가림막)·says·lessons·readings(편집부의 읽기로 표시)·facts(출처 있는 사실만: `sources/after-facts.json`)·ask(후기 질문). 안에 쓰는 인용은 본문의 ⟦⟧ 번역과 글자까지 같게.
-- 독자 후기: 웹사이트 서버 `/api/reviews|replies|like|delete|report` + DB(새 호스팅에서 다시 만듦). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
+- 독자 후기: 웹사이트 서버 `/api/reviews|replies|like|delete|report` + D1(Cloudflare 계정 book, `functions/api/[[path]].js`, 2026-12-04 다시 만듦). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
 - 피할 것: 금박·인디고 조합, 아치 프레임 남발, 장식 칩 등 ‘AI가 만든 티’ 나는 패턴. 「지금, 나에게」도 상투적 문장 금지.
 
 ## 6. 저장소 구조
-- `app/index.html` — 앱 화면(홈·책 소개·리더·밑줄). 아티팩트로 배포.
+- `app/index.html` — 앱 화면(홈·책 소개·리더·밑줄). 사이트로 배포(푸시하면 Cloudflare Pages).
 - `PLAYBOOK.md` — 사용자가 요청한 디테일의 기록(글·그림·움직임·UI·음악·배포)과 새 책 만드는 순서.
 - `app/book-demian.js`, `app/book-gatsby.js`, `app/book-siddhartha.js`, `app/book-ningen.js` — 원고 데이터(책 하나 = 파일 하나, `window.BOOKS`에 등록).
-- `app/img/`·`app/music/` — 그림·음악(용량 때문에 저장소에 없음: 아티팩트와 배포 폴더에만). 개츠비 그림은 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`.
+- `app/img/`·`app/music/` — 그림·음악(2026-12-04 저녁부터 저장소에 있음: 사이트 배포와 여러 세션이 함께 쓰려고). 개츠비 그림은 지금 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`, 삽화로 바뀌는 중), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`. 안 쓰는 파일은 `python3 scripts/site_check.py --prune`.
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
 - `scripts/apply_ill.py` — 삽화 명세(`sources/<책>-ill.json`)를 책 데이터의 `pics`·표지에 적용. `sources/ill/` — 삽화 지침·화풍·장면 프롬프트·장별 명세·도구.
