@@ -20,7 +20,7 @@
 
 ## 2. git
 
-- 모두 같은 가지 `claude/intelligent-curie-pu0twe`에서 일한다(이 가지 = 사이트 배포 가지).
+- 모두 같은 가지 `claude/intelligent-curie-pu0twe`에서 일한다.
 - 푸시 전에 언제나 `git fetch origin claude/intelligent-curie-pu0twe && git merge --no-edit FETCH_HEAD`. 강제 푸시·리베이스 금지.
 - 충돌이 나면:
   - 글꼴(`app/fonts/*`, `app/index.html`의 @font-face 조각): 아무 쪽이나 고른 뒤 `python3 scripts/subset_fonts.py`를 다시 돌려 커밋한다(네 책 글자를 모두 읽어 다시 만들므로 결과가 맞다).
@@ -28,11 +28,13 @@
   - 남의 책 파일: 그쪽(FETCH_HEAD) 것을 그대로 받는다.
 - 커밋 끝 두 줄(작성자 표기)은 그 세션이 받은 안내를 따른다.
 
-## 3. 배포 = 푸시
+## 3. 배포 = 푸시 + `deploy_site.py`
 
-- 이 가지에 푸시하면 Cloudflare Pages가 `app/`을 배포한다: https://oraedoen-munjang.pages.dev (계정 `book`, 한국에서만 열림).
-- 무료 요금제는 한 달 빌드 500번: **장 하나를 끝낼 때마다처럼 묶어서** 푸시한다.
-- 푸시 전 점검(모두 통과해야 푸시):
+- 사이트 https://oraedoen-munjang.pages.dev (Cloudflare 계정 `book`, 한국에서만 열림). **푸시만으로는 배포되지 않는다**(2026-12-04 밤에 바뀜: 저장소의 Cloudflare Git 연결이 설치 오류로 안 돼서 API 직접 배포로).
+- 순서: 점검 통과 → 커밋 → `git fetch origin claude/intelligent-curie-pu0twe && git merge --no-edit FETCH_HEAD` → 푸시 → **`python3 scripts/deploy_site.py`**. 스크립트는 HEAD가 원격과 같고 `app/`·`site/`에 커밋 안 한 변경이 없을 때만 운영에 배포한다(남의 세션이 먼저 올린 것을 덮어 되돌리지 않게). 바뀐 파일만 올라간다.
+- 운영 주소를 건드리지 않고 사이트에서 점검만 하려면 `--qa`(미리보기 주소에 배포; 미리보기도 한국에서만 열리므로 여기서는 451).
+- 구조: `site/server.js`(나라 제한·보안 머리·파일 내주기, 이어받기 Range) + `site/api.js`(후기 API)를 이어 붙인 `_worker.js` 하나만 Pages에 올리고, `app/`의 파일은 D1 `oraedoen-munjang-files`(화면·책·그림·글꼴)·`oraedoen-munjang-music`(음악)에 내용 해시로 담는다. 무료 한도: D1은 하루 10만 행 쓰기·DB 하나 500MB, Pages 배포는 한 달 500번 → **장 하나를 끝낼 때마다처럼 묶어서** 배포한다. 옛 파일 조각은 가끔 `--prune`.
+- 푸시·배포 전 점검(모두 통과해야 푸시):
   1. `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, 40쪽 이하, ⟪⟫ 짝.
   2. 본문·화면 글자를 바꿨으면 `python3 scripts/subset_fonts.py`.
   3. `python3 scripts/site_check.py` → 없는 파일 0(새 그림을 넣으면 `img/b/` 흐린 사본도: `scripts/scene_points.py`).

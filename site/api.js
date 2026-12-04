@@ -1,5 +1,5 @@
-// 오래된 문장 사이트(Cloudflare Pages Functions): /api/* 독자 후기 API. D1 바인딩 env.DB, 소금은 비밀값 env.SALT.
-// 나라 제한은 functions/_middleware.js가 먼저 맡는다.
+// 오래된 문장 사이트: /api/* 독자 후기 API. D1 바인딩 env.DB, 소금은 비밀값 env.SALT.
+// scripts/deploy_site.py가 이 파일과 site/server.js를 이어 붙여 Pages의 _worker.js 하나로 올린다(나라 제한은 server.js가 먼저 맡는다).
 /* ---- 독자 후기 API(D1: env.DB). 로그인 없이: 기기마다 만든 임의 토큰(X-Dev)을 소금과 함께 해시해 '내 글'을 가린다.
    IP는 해시로만 남기고(도배·공감 부풀리기 막기), 글은 평문으로 저장해 화면에서 이스케이프한다. 서로 다른 주소에서 신고 3번이면 숨긴다. ---- */
 const BOOKS = new Set(['demian', 'gatsby', 'siddhartha', 'ningen']);
@@ -96,8 +96,4 @@ async function api(req, env, url) {
     return J({ ok: 1 });
   }
   return J({ error: 'not-found' }, 404);
-}
-
-export async function onRequest({ request, env }) {
-  try { return await api(request, env, new URL(request.url)); } catch (e) { return J({ error: 'server' }, 500); }
 }

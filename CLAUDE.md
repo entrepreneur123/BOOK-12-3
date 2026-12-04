@@ -35,11 +35,11 @@
 ## 4. 작업 방식
 - 사용자 요청: 만들고 → 검증하고 → 사이트로 배포(푸시)까지 이어서 한다. 다른 고전 작업도 같다.
 - 작업 중에는 영어 등 편한 언어로 해도 되지만, **사용자에게 하는 최종 보고는 반드시 한국어로** 한다.
-- 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 데스크톱·폰 화면과 콘솔 오류 확인.
+- 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 네 기기(폰·패드 세로·패드 가로·PC) 화면과 콘솔 오류 확인.
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만. 그림 생성은 추가 결제 없는 방법만 쓴다(5절 ‘그림’ 참고).
-- 배포(2026-12-04 저녁부터): **사이트** https://oraedoen-munjang.pages.dev = Cloudflare Pages(이 앱 전용 계정 `book`), 이 저장소의 `claude/intelligent-curie-pu0twe` 가지에 푸시하면 Cloudflare가 `app/`을 그대로 배포한다(빌드 없음, `wrangler.toml`·`functions/`). 푸시 전 `python3 scripts/site_check.py`(빠진 그림·음악 0). 무료 요금제는 한 달 빌드 500번이라 작은 커밋마다 푸시하지 말고 묶어서 푸시한다. 예전 아티팩트 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b는 더 고치지 않는다(파일 512개 제한). 여러 세션이 함께 일할 때의 규칙은 `SESSIONS.md`.
-- 사이트 계정·설정: Cloudflare 계정 `book`(이 앱 전용, 사용자가 2026-12-04 만듦, 토큰 이름 book-site, 환경의 네트워크 비밀로 저장). 작업 전 `curl -s https://api.cloudflare.com/client/v4/accounts`로 계정이 `book` 하나뿐인지 확인한다(gridclash가 보이면 멈춤). 나라 제한: `functions/_middleware.js`(기본 한국만, 환경 변수 ALLOW). 후기 API: `functions/api/[[path]].js` + D1 `oraedoen-munjang-db`(표는 `schema.sql`), 소금은 Pages 비밀값 SALT. 이 작업 환경의 프록시가 Authorization 머리를 계정 토큰으로 바꿔 끼워 `wrangler pages deploy`(직접 올리기)는 안 된다 → Git 연결로 배포. 사용자 방향(12-04): 웹사이트로 운영할 생각은 없고 앱 출시가 목표(밀리의 서재처럼 앱은 가볍게, 책은 내려받을 때 받는 방식). 사이트는 미리보기이자 나중에 앱이 책을 받아 갈 서버.
+- 배포(2026-12-04 저녁부터): **사이트** https://oraedoen-munjang.pages.dev = Cloudflare Pages(이 앱 전용 계정 `book`), 이 저장소의 `claude/intelligent-curie-pu0twe` 가지에 푸시한 뒤 `python3 scripts/deploy_site.py`로 배포한다(푸시한 그대로만 운영에 올림, 점검용은 `--qa`). 푸시 전 `python3 scripts/site_check.py`(빠진 그림·음악 0). 무료 요금제는 한 달 배포 500번이라 묶어서 배포한다. 예전 아티팩트 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b는 더 고치지 않는다(파일 512개 제한). 여러 세션이 함께 일할 때의 규칙은 `SESSIONS.md`.
+- 사이트 계정·설정: Cloudflare 계정 `book`(이 앱 전용, 사용자가 2026-12-04 만듦, 토큰 이름 book-site, 환경의 네트워크 비밀로 저장). 작업 전 `curl -s https://api.cloudflare.com/client/v4/accounts`로 계정이 `book` 하나뿐인지 확인한다(gridclash가 보이면 멈춤). 나라 제한·파일 내주기: `site/server.js`(기본 한국만, 환경 변수 ALLOW). 후기 API: `site/api.js` + D1 `oraedoen-munjang-db`(표는 `schema.sql`), 소금은 Pages 비밀값 SALT(배포 스크립트가 처음 한 번만 만듦). 이 작업 환경의 프록시가 Authorization 머리를 계정 토큰으로 바꿔 끼워 Pages 정적 파일 올리기(JWT)는 안 되고, Git 연결도 설치 오류(8000011)라 → `_worker.js` 하나만 API로 올리고 `app/` 파일은 D1(`oraedoen-munjang-files`·`-music`)에 담아 내준다. 토큰에 KV 권한은 없다. 사용자 방향(12-04): 웹사이트로 운영할 생각은 없고 앱 출시가 목표(밀리의 서재처럼 앱은 가볍게, 책은 내려받을 때 받는 방식). 사이트는 미리보기이자 나중에 앱이 책을 받아 갈 서버.
 - 음악 점검: 새 녹음은 ffmpeg `ebur128=peak=true`로 통합 음량(-20 LUFS 안팎)·피크(0 dBFS 미만)를 재고, 원본 md5를 출처의 값과 대조한다.
 - 새 책 추가(순서는 `PLAYBOOK.md` 9절): `app/book-<id>.js`를 만들고 index.html에 `<script>`를 한 줄 더한다(`banner`가 있는 책 가운데 마지막에 넣은 책이 홈의 대표 책).
 - 글 먼저 내는 책(그림·음악이 아직 없는 책: 지금 『싯다르타』·『인간 실격』): 책 데이터에 `img`·`pics`·`banner`·`feature`·`art`·`artNote`를 넣지 않고 `cover:{c 책 빛깔, o 원어 제목, q}`, `tracks:{}`, `playlists:[]`. 표지는 글자 표지, 리더는 넓은 화면 왼쪽에 그 장의 인용문·폰은 그림 띠 없이 글부터, 홈은 ‘문장으로 읽는 ○○’, 재생기는 감춰진다. 자살·약물 같은 대목이 있는 책은 `warn`(책 소개와 표지 쪽에 보이는 안내, 상담 전화 109)을 넣는다.
@@ -56,7 +56,7 @@
   - 그림 속 움직임(시네마그래프, `pics[].m`, 한 그림에 12곳까지): 불꽃 fire · 불빛 light(불꽃 곁이면 빠르게 일렁임) · 나뭇잎·옷자락·커튼 sway · 물결 ripple · 구름·안개 drift · 머리카락 hair · 숨 breathe. 바람은 그림 전체가 같은 돌풍 박자로 세졌다 잦아든다(명세의 `wind` 배수, 한 곳의 `g` 배수). 모닥불·바람·배경을 빠뜨리지 않는다(2026-12-04 사용자 지시).
     - 사람 자리: `python3 scripts/people_points.py <yolov8-pose.onnx> <그림 폴더> <out.json> --faces <yunet.onnx> --sheet <폴더>` → 확인 그림을 눈으로 보고 틀린 것(벽의 초상화·사진·모자·잘못 본 사람)을 빼거나 고쳐 `sources/<책>-people.json`에 둔다. 얼굴은 절대 덮지 않는다(머리카락은 이마 위, 가슴은 턱 아래). 본문이 ‘숨조차 쉬지 않는 듯’ 같은 때는 명세의 `people`로 끈다.
     - 점검: 앱의 셰이더로 정해진 시각의 프레임을 뽑아 차이를 본다(얼굴이 움직이지 않는지). 리더를 처음 열 때도 움직임이 켜져야 한다(`liven()`이 `motion()`을 부른다).
-  - 그림(2026-12-04 사용자 결정으로 바뀜): 명화만 쓰니 장면과 어긋나 어색하다 → **문단 장면에 맞춘 AI 생성 삽화**를 쓰고, 한 책 안의 그림은 모두 같은 화풍으로 통일한다(명화를 억지로 섞지 않는다). 데미안은 명화가 하나도 없다: 새 그림을 못 그린 문단은 1판 프로토 삽화 6장(dm0404·dm0407·dm0603·dm0700·dm1303·dm1305, 같은 화풍으로 처리)과 앞 장 그림 다시 쓰기(명세의 `img`)로 메웠고, 명세 `check`에 적은 대로 새 그림이 오면 바꾼다. 개츠비는 아직 미술관 퍼블릭 도메인 작품(캡션: 작가 〈원제〉 연도 · 소장처, 출처 `sources/gatsby-art.json`)이고 삽화를 그리는 대로 바꾼다. AI 삽화임은 책 소개와 표지 안내(`BOOK.art`·`artNote`)에 밝힌다.
+  - 그림(2026-12-04 사용자 결정으로 바뀜): 명화만 쓰니 장면과 어긋나 어색하다 → **문단 장면에 맞춘 AI 생성 삽화**를 쓰고, 한 책 안의 그림은 모두 같은 화풍으로 통일한다(명화를 억지로 섞지 않는다). 데미안은 명화가 하나도 없다: 새 그림을 못 그린 문단은 1판 프로토 삽화 6장(dm0404·dm0407·dm0603·dm0700·dm1303·dm1305, 같은 화풍으로 처리)과 앞 장 그림 다시 쓰기(명세의 `img`)로 메웠고, 명세 `check`에 적은 대로 새 그림이 오면 바꾼다. 개츠비는 아직 미술관 퍼블릭 도메인 작품(캡션: 작가 〈원제〉 연도 · 소장처, 출처 `sources/gatsby-art.json`)이고 삽화를 그리는 대로 바꾼다. **사용자 지시(12-04 밤): “옛날 명화 같은 거 쓰지 말고 너가 다 다시 만들어” → 네 권 모두 명화·옛 프로토 그림·앞 그림 다시 쓰기를 남기지 않고 확정 화풍으로 문단마다 새로 그린다.** AI 삽화임은 책 소개와 표지 안내(`BOOK.art`·`artNote`)에 밝힌다.
     - 화풍(2026-12-04 사용자 최종 확정, 앞으로의 모든 고전 공통): **차분한 사실주의 유화 느낌 + 묘사를 줄인 얼굴**. 사용자 예시는 레핀 〈아무도 기다리지 않았다〉·예임스·푸키레프의 서사 유화와 르누아르·페르메이르의 얼굴, 확정 견본은 처리한 dm0601. 문제는 늘 얼굴이었다: 또렷하고 매끈한 ‘AI 얼굴’은 거부감을 주고, 흐리게 뭉갠 얼굴도 싫어한다(‘너무 흐려’). 얼굴은 **흐리지 않고 묘사만 줄인다**(속눈썹·눈동자 반짝임·잔주름·주근깨를 지우고 살갗을 몇 개의 붓 면으로).
     - 만드는 순서: ① F 화풍(1판의 선명한 펜·수채 삽화, `sources/ill/styles-v2.json`의 `F`, 프롬프트는 `sources/ill/tools/make_prompts.py <id>`)으로 생성 → ② `python3 scripts/oil_paint.py <in> <out>`(그림 전체를 유화 붓질로 다시 칠하고 채도를 조금 빼 따뜻한 바니시 색조. 얼굴 흐림 옵션 `--faces`는 쓰지 않는다) → ③ `python3 scripts/face_planes.py <yunet.onnx> <원본> <②의 결과> <out>`(원본 얼굴에서 가는 선과 반짝임만 지우고 면으로 뭉쳐 ②의 색조로 얹음). 그림 한 장에 20초쯤 걸린다. `scripts/simplify_faces.py`(붓질로 얼굴 다시 칠하기)는 예전 방식이고 지금은 붓질 함수와 얼굴 검출만 빌려 쓴다.
     - 장면: 그 문단에 있는 것만 그린다(없는 인물·사물·동물·사건 금지). 인물은 고정 묘사를 글자 그대로 되풀이해 장마다 같은 사람으로 보이게 한다. 그린 뒤 문단과 대조해 검수한다.
@@ -70,11 +70,12 @@
 - 풀이(`BOOK.gloss=[{w 낱말, ch 장, k 종류(종교·시대·말뜻·흐름·인물), d 설명}]`): 요즘 독자에게 낯선 말·종교 용어·시대 배경·빠르게 건너뛴 전개를 형광펜으로 표시하고, 누르면 ‘편집부 풀이’ 카드. 장마다 낱말의 첫 등장에만. 설명은 원문·사전으로 확인한 사실만(근거: `sources/*-gloss.json`).
 - 등장인물(`BOOK.cast`: n 이름·o 원어·r 역할·d 설명·ch 첫 등장 장·main 주요 인물): 처음 나오는 장(ch)까지 읽은 사람에게만 보여 준다(스포일러 방지). 설명은 원문으로 확인한 사실만.
 - 책을 덮으며(`BOOK.after`): plot(결말 포함, 가림막)·says·lessons·readings(편집부의 읽기로 표시)·facts(출처 있는 사실만: `sources/after-facts.json`)·ask(후기 질문). 안에 쓰는 인용은 본문의 ⟦⟧ 번역과 글자까지 같게.
-- 독자 후기: 웹사이트 서버 `/api/reviews|replies|like|delete|report` + D1(Cloudflare 계정 book, `functions/api/[[path]].js`, 2026-12-04 다시 만듦). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
+- 독자 후기: 웹사이트 서버 `/api/reviews|replies|like|delete|report` + D1(Cloudflare 계정 book, `site/api.js`, 2026-12-04 다시 만듦). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
 - 피할 것: 금박·인디고 조합, 아치 프레임 남발, 장식 칩 등 ‘AI가 만든 티’ 나는 패턴. 「지금, 나에게」도 상투적 문장 금지.
 
 ## 6. 저장소 구조
-- `app/index.html` — 앱 화면(홈·책 소개·리더·밑줄). 사이트로 배포(푸시하면 Cloudflare Pages).
+- `app/index.html` — 앱 화면(홈·책 소개·리더·밑줄). 사이트로 배포(푸시 후 `scripts/deploy_site.py`).
+- `site/server.js`·`site/api.js` — 사이트 서버(나라 제한·파일 내주기)와 후기 API. `scripts/deploy_site.py`가 묶어 올린다.
 - `PLAYBOOK.md` — 사용자가 요청한 디테일의 기록(글·그림·움직임·UI·음악·배포)과 새 책 만드는 순서.
 - `app/book-demian.js`, `app/book-gatsby.js`, `app/book-siddhartha.js`, `app/book-ningen.js` — 원고 데이터(책 하나 = 파일 하나, `window.BOOKS`에 등록).
 - `app/img/`·`app/music/` — 그림·음악(2026-12-04 저녁부터 저장소에 있음: 사이트 배포와 여러 세션이 함께 쓰려고). 개츠비 그림은 지금 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`, 삽화로 바뀌는 중), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`. 안 쓰는 파일은 `python3 scripts/site_check.py --prune`.
