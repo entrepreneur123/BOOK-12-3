@@ -1486,224 +1486,277 @@
    "id": "dm0700",
    "ch": 7,
    "at": 0,
-   "to": 2,
-   "alt": "흰 달 같은 둥근 빛을 등진 데미안의 옆얼굴, 뒤로 나무와 학교 건물",
+   "to": 0,
+   "alt": "자기 자신에게 이르는 길을 홀로 걸어가는 싱클레어의 뒷모습",
    "tr": "dark",
    "fx": "",
    "f": [
-    0.48,
-    0.45
+    0.5,
+    0.5
    ],
-   "s": [
-    [
-     0.5,
-     0.4
-    ],
-    [
-     0.55,
-     0.44
-    ]
-   ],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.1,
-     "y": 0.5,
-     "rx": 0.12,
-     "ry": 0.3,
-     "g": 0.8
-    },
-    {
-     "k": "sway",
-     "x": 0.9,
-     "y": 0.55,
-     "rx": 0.1,
-     "ry": 0.25,
-     "g": 0.8
-    },
-    {
-     "k": "drift",
-     "x": 0.8,
-     "y": 0.15,
-     "rx": 0.15,
-     "ry": 0.1
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "7.1 교리 수업에서 ‘데미안을 다시 가까이 보게 되었다’: 옆자리에서 본 데미안의 옆얼굴. 배경은 교실이 아니라 바깥(나무·건물)이다 → 새 그림(dm0700~)을 그리면 바꾼다.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c5)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+   "scene": "Wide shot from behind and slightly above: a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy school jacket with a white collar and long dark trousers, walks alone, away from the viewer, along a pale dusty footpath that climbs a grassy hill above a small southern German town about 1900. Behind him, in the foreground, his own footprints mark the dust of the path one after another. Below, at the side, lie the red roofs, an onion-domed church tower and a stone bridge over the river in the morning haze. Early morning light, gold on the path, slate-blue shadows in the grass. No other people. Solitary, resolute mood.",
+   "check": "0문단: 자기 자신에게 이르는 걸음 — 언덕길을 홀로 오르는 뒷모습(발자국은 그리지 않음)."
+  },
+  {
+   "id": "dm0701",
+   "ch": 7,
+   "at": 1,
+   "to": 1,
+   "alt": "견신례 교리 수업 교실, 어느새 싱클레어의 바로 옆자리에 앉아 있는 데미안",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.58,
+    0.525
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Wide shot from the front of a plain schoolroom about 1900 with rows of dark wooden bench-desks, tall windows along the left wall and whitewashed walls, morning light falling in, during a confirmation class. About a dozen boys of fourteen in dark jackets sit in the rows of benches, closed books on the desks. In the centre of the picture, side by side on the same bench: on the left, a tall slender youth of seventeen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey suit with a white collar, sits upright and calm, looking ahead; on the right, directly beside him, a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy school jacket with a white collar and long dark trousers, turns his head towards his new neighbour with a surprised look. Quiet, attentive mood.",
+   "check": "",
+   "shots": {
+    "1": [
+     0.24,
+     0.15,
+     0.92,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "dm0702",
+   "ch": 7,
+   "at": 2,
+   "to": 2,
+   "alt": "옆자리에서 낮은 목소리로 의지에 대해 말하는 데미안",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close two-shot from the side at a dark wooden bench-desk in a plain schoolroom about 1900 with rows of dark wooden bench-desks, tall windows along the left wall and whitewashed walls, soft light from the windows on the left. In the foreground on the right, in profile, a slim fourteen-year-old boy with dark-blond hair parted at the side and a pale thoughtful face, in a dark navy school jacket with a white collar, listens intently, his face turned to his neighbour. Beyond him on the left, facing us, a tall slender youth of seventeen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey suit with a white collar, leans a little towards him and speaks in a low voice with a faint smile, his eyes steady and bright. The other benches behind them are . Confidential, concentrated mood.",
+   "check": ""
   },
   {
    "id": "dm0703",
    "ch": 7,
    "at": 3,
-   "to": 5,
-   "alt": "가을 햇빛이 드는 골목을 나란히 걸어 내려가는 두 소년의 뒷모습",
-   "tr": "slide",
+   "to": 3,
+   "alt": "언덕 위에 나란히 선 세 개의 십자가",
+   "tr": "dark",
    "fx": "",
    "f": [
-    0.48,
-    0.52
+    0.5,
+    0.5
    ],
-   "s": [
-    [
-     0.45,
-     0.6
-    ],
-    [
-     0.66,
-     0.2
-    ]
-   ],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.17,
-     "y": 0.14,
-     "rx": 0.15,
-     "ry": 0.14
-    },
-    {
-     "k": "drift",
-     "x": 0.5,
-     "y": 0.1,
-     "rx": 0.2,
-     "ry": 0.08
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7778516f-0bba-4d08-9e70-553ba1580a80",
-   "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
-   "check": "7.3 ‘수업이 끝나자 데미안이 생각에 잠겨 말했다’: 수업 뒤 함께 걸으며 나누는 이야기. 5장의 그림 dm0505(두 소년이 골목을 걸어 내려가는 뒷모습)를 다시 쓴다. 7.5는 교회 탑 쪽.",
-   "img": "dm0505"
+   "uuid": "",
+   "scene": "Wide, solemn landscape: on the crest of a bare dark hill in the middle distance stand three tall plain wooden crosses side by side, seen far off as small bare silhouettes against the sky; no human figures anywhere. Heavy blue-grey and slate-blue storm clouds fill the sky; behind the hill a band of deep gold light breaks through at the horizon, edging the three crosses and the crest of the hill with a dark, majestic glow. An empty stony slope with dry grass in the foreground. Grave, sublime, hushed mood, like the dark splendour of sacred music.",
+   "check": ""
+  },
+  {
+   "id": "dm0704",
+   "ch": 7,
+   "at": 4,
+   "to": 4,
+   "alt": "수업이 끝난 뒤, 두 강도 이야기를 꺼내며 싱클레어에게 묻는 데미안",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.38,
+    0.52
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Medium shot from a low angle, as if seen from a seat in the benches, in a plain schoolroom about 1900 with rows of dark wooden bench-desks, tall windows along the left wall and whitewashed walls, just after the lesson, midday light. In the centre, a tall slender youth of seventeen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey suit with a white collar, stands beside the bench-desk with two books under his arm, half turned, looking down thoughtfully with a slight questioning smile at the boy who still sits there. At the lower right, seen partly from behind, a slim fourteen-year-old boy with dark-blond hair parted at the side, in a dark navy school jacket with a white collar, sits looking up at him. Far in the background two or three boys are leaving through the door. Thoughtful, provoking mood.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.14,
+     0.04,
+     0.62,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm0705",
+   "ch": 7,
+   "at": 5,
+   "to": 5,
+   "alt": "빈 교실에서 덮인 책을 내려다보며 당황한 싱클레어",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.53,
+    0.54
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close-up in a plain schoolroom about 1900 with rows of dark wooden bench-desks, tall windows along the left wall and whitewashed walls, now empty. a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy school jacket with a white collar and long dark trousers, sits alone at a dark wooden bench-desk, both hands resting on a closed black book with a plain blank cover, staring down at it, perplexed and shaken, brows drawn together, lips pressed. Light from the tall windows on the left; the rows of empty benches are behind him. Mood of startled self-doubt.",
+   "check": "",
+   "shots": {
+    "5": [
+     0.2,
+     0.08,
+     0.86,
+     1
+    ]
+   }
   },
   {
    "id": "dm0706",
    "ch": 7,
    "at": 6,
-   "to": 7,
-   "alt": "돌처럼 굳은 데미안의 옆얼굴",
-   "tr": "push",
+   "to": 6,
+   "alt": "눈을 뜬 채 아무것도 보지 않는, 돌처럼 창백하고 굳은 데미안의 얼굴",
+   "tr": "dark",
    "fx": "",
    "f": [
-    0.55,
-    0.42
+    0.33,
+    0.5
    ],
-   "s": [
-    [
-     0.38,
-     0.3
-    ]
-   ],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.1,
-     "y": 0.5,
-     "rx": 0.12,
-     "ry": 0.3,
-     "g": 0.8
-    },
-    {
-     "k": "sway",
-     "x": 0.9,
-     "y": 0.55,
-     "rx": 0.1,
-     "ry": 0.25,
-     "g": 0.8
-    },
-    {
-     "k": "drift",
-     "x": 0.8,
-     "y": 0.15,
-     "rx": 0.15,
-     "ry": 0.1
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "7.6 ‘얼굴은 돌처럼 고르게 창백했고, 갈색 머리카락만이 그에게서 살아 있는 것이었다’: 같은 옆얼굴(dm0700)로 밀고 들어간다. ‘숨조차 쉬지 않는 듯’이라 가슴은 움직이지 않고 머리카락만 움직인다. 7.7은 머리카락 쪽.",
-   "img": "dm0700",
-   "people": [
-    "hair"
-   ]
+   "scene": "Extreme half-length view, three-quarter profile, of the face of a tall slender youth of seventeen with dark brown hair, wearing a well-cut dark grey suit with a white collar, sitting motionless at a school bench. His eyes are open but fixed and unseeing, turned inward; his face is evenly pale like stone, his closed mouth looks as if carved from wood or stone, his features utterly still, ancient, beautiful and cold like a statue's; only his brown hair, touched by the window light, seems alive. At the right edge, in the background, a fourteen-year-old boy with dark-blond hair in a navy school jacket sits beside him and stares at him. Cool slate-blue light, the schoolroom indistinct behind. Uncanny, timeless stillness.",
+   "check": "",
+   "shots": {
+    "6": [
+     0,
+     0,
+     0.66,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm0707",
+   "ch": 7,
+   "at": 7,
+   "to": 7,
+   "alt": "수업 중 돌처럼 굳어 앉은 데미안 옆에서 몸서리치며 외로워하는 싱클레어",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.74,
+    0.62
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Wide frontal shot of a plain schoolroom about 1900 with rows of dark wooden bench-desks, tall windows along the left wall and whitewashed walls, during a lesson, in grey light. In the centre, on the same bench, two pupils sit side by side yet seem worlds apart. On the left, a tall slender youth of seventeen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey suit with a white collar, sits rigidly upright and motionless like a statue, pale, his eyes open and empty, wrapped in cool blue shadow. On the right, a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy school jacket with a white collar and long dark trousers, shrinks slightly away from him with hunched shoulders, looking at him sideways with a shudder, lonely and afraid. The other pupils in the surrounding benches are dim, shapes bent over their books. Cold, desolate mood.",
+   "check": "",
+   "shots": {
+    "7": [
+     0.52,
+     0.24,
+     0.96,
+     1
+    ]
+   }
   },
   {
    "id": "dm0708",
    "ch": 7,
    "at": 8,
-   "to": 9,
-   "alt": "가을 햇빛이 드는 골목을 나란히 걸어 내려가는 두 소년의 뒷모습",
-   "tr": "fade",
+   "to": 8,
+   "alt": "격해진 목소리로 신과 악마에 대해 말하는 데미안과 듣고 있는 싱클레어",
+   "tr": "dark",
    "fx": "",
    "f": [
-    0.45,
-    0.58
+    0.43,
+    0.52
    ],
-   "s": [
-    [
-     0.3,
-     0.25
-    ]
-   ],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.17,
-     "y": 0.14,
-     "rx": 0.15,
-     "ry": 0.14
-    },
-    {
-     "k": "drift",
-     "x": 0.5,
-     "y": 0.1,
-     "rx": 0.2,
-     "ry": 0.08
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7778516f-0bba-4d08-9e70-553ba1580a80",
-   "scene": "Wide shot from a high angle behind, looking down a long cobbled street that curves gently downhill between the half-timbered gabled houses of a small southern German town about 1900, an onion-domed church tower beyond the roofs. In the centre, small in the frame and seen from behind, two schoolboys walk away side by side: on the left the taller one, a slender boy with dark brown hair in a dark grey jacket and long dark trousers, his head turned to his companion as he speaks; on the right the smaller one, a ten-year-old with dark-blond hair in a navy jacket, short dark trousers and grey knee stockings, a leather satchel on his back, head bowed, listening. Late autumn afternoon, long shadows, warm ochre light on the gables, slate-blue shade on the cobbles. Nobody else nearby.",
-   "check": "7.8~7.9 ‘두 강도 이야기를 하던 그날’로 돌아가는 대목: 7.3과 같은 그림(dm0505). 원문은 수업이 끝날 무렵의 대화라 걷는 장면은 아님 → 새 그림이 오면 바꿈.",
-   "img": "dm0505"
+   "uuid": "",
+   "scene": "Medium shot beside a tall window in a plain schoolroom about 1900 with rows of dark wooden bench-desks, tall windows along the left wall and whitewashed walls, after the lesson, the benches behind them empty. On the left, a tall slender youth of seventeen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey suit with a white collar, stands and speaks with unusual heat, almost vehemently, one hand raised in an emphatic open gesture, his brows drawn, his eyes intense. On the right, a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy school jacket with a white collar and long dark trousers, stands facing him with two books pressed to his chest, listening with wide eyes. Daylight through the window divides the room: one half lies in warm gold light, the other half in deep blue-grey shadow. Charged, serious mood.",
+   "check": "",
+   "shots": {
+    "8": [
+     0.04,
+     0.04,
+     0.82,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm0709",
+   "ch": 7,
+   "at": 9,
+   "to": 9,
+   "alt": "싱클레어를 다독이듯 조용히 말하는 데미안, 깊이 흔들린 얼굴로 올려다보는 싱클레어",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close two-shot in profile beside the same tall schoolroom window, whitewashed wall and dark wooden bench-desks behind, bright daylight between the two faces. On the left, a tall slender youth of seventeen with dark brown hair and a calm, strikingly mature face, in a well-cut dark grey suit with a white collar, now looks down at the younger boy gently and reassuringly, speaking quietly with a slight smile. On the right, a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, in a dark navy school jacket with a white collar, looks up at him, deeply struck and thoughtful, as if a long-kept secret had been touched. Intimate, serious mood.",
+   "check": ""
   },
   {
    "id": "dm0710",
    "ch": 7,
    "at": 10,
    "to": 10,
-   "alt": "하숙방 책상에 홀로 턱을 괴고 앉아 생각에 잠긴 열여덟 살 무렵의 싱클레어",
-   "tr": "fade",
-   "fx": "dust:cool",
+   "alt": "낯선 도시 St.의 하숙집 앞, 부모님과 함께 서서 건물을 올려다보는 싱클레어",
+   "tr": "dark",
+   "fx": "",
    "f": [
-    0.5,
-    0.4
+    0.39,
+    0.56
    ],
    "s": [],
-   "live": [
-    {
-     "k": "drift",
-     "x": 0.81,
-     "y": 0.25,
-     "rx": 0.07,
-     "ry": 0.1,
-     "g": 0.8
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "e1f26c2e-bdc9-46c0-9e19-6a6d7dcd6fab",
-   "scene": "Medium shot, interior, a grey winter afternoon about 1911: a small plain boarding-house room with faded blue-grey striped wallpaper, a narrow iron bed along the left wall, a plain wooden table and chair under a tall west-facing window with a wooden cross-bar, a washstand and a brass oil lamp. At the table in the centre sits alone a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, turned three-quarters toward the viewer, his chin propped on one fist, the other hand lying on a closed schoolbook, staring past the viewer with a brooding, restless, self-doubting look. The lamp is unlit; pale cold daylight from the window falls on one side of his face and on the table. Nobody else in the room. Solitary, inward mood.",
-   "check": "7.10(가을 나무처럼 무너지는 유년, 데미안 없이 St.의 하숙으로 떠남): 데미안이 없는 그림이 필요해 우선 11장 하숙방 그림(dm1100)을 다시 씀. 새 그림: 낙엽 지는 가을 나무 아래 홀로 선 열여섯 살 무렵의 싱클레어.",
-   "img": "dm1100"
+   "uuid": "",
+   "scene": "Wide shot of a street in a larger, unfamiliar German town about 1908, with tall stone and plaster town houses and a gas street lamp, on a mild afternoon. In the centre, in front of the door of a tall plain boarding house, stand three travellers: on the left a dignified father with a short beard in a dark suit and a dark hat; on the right a gentle mother in a high-collared pale dress and a travelling hat; between them a slim fourteen-year-old boy with dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy school jacket with a white collar and long dark trousers, holding a small suitcase and looking up at the unfamiliar house with a serious, uncertain face. A travelling trunk stands on the pavement beside them. No one else close by. Mood of parting and a new beginning.",
+   "check": "",
+   "shots": {
+    "10": [
+     0.08,
+     0.12,
+     0.7,
+     1
+    ]
+   }
   },
   {
    "id": "dm0800",
