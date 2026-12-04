@@ -1120,7 +1120,7 @@ function renderBook(){
 /* ---- 책을 덮으며 · 독자 후기 (#end-ID, #end-ID-aft, #end-ID-cast) ----
    후기는 사이트의 /api(Cloudflare D1)에 저장된다. 로그인 대신 이 기기에서 만든 임의의 번호로 '내 글'을 알아본다.
    아티팩트처럼 서버가 없는 곳에서는 사이트 주소를 알려 준다. 지어낸 후기는 넣지 않는다(빈 상태에서 시작). */
-const SITE='https://oraedoen-munjang.gridclash.workers.dev';
+const SITE=''; /* 웹사이트 주소(정해지면 넣는다). 비어 있으면 후기 링크를 감춘다 */
 const DEV=(()=>{let d=store.get('dev','');if(!/^[A-Za-z0-9-]{16,64}$/.test(d)){d=crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');store.set('dev',d)}return d})();
 async function api(p,body){
  const ac=new AbortController(),t=setTimeout(()=>ac.abort(),8000);
@@ -1173,7 +1173,7 @@ function revHTML(r,k){const op=RV.open.has(r.id);return`<li class="rv${RV.anim?'
  ${op?`<ul class="rps">${r.replies.map(p=>`<li><div class="h"><b>${esc(p.nick)}</b>${p.mine?'<span class="me">내 글</span>':''}<span>${ago(p.created)}</span>${p.mine?`<button type="button" data-rdel="${p.id}" data-kind="p" style="margin-left:auto;font-size:12.5px;color:var(--mute)">삭제</button>`:`<button type="button" data-rrpt="${p.id}" data-kind="p" style="margin-left:auto;font-size:12.5px;color:var(--mute)">신고</button>`}</div><p>${esc(p.body)}</p></li>`).join('')}<li><form data-rform="${r.id}"><input maxlength="500" placeholder="답글을 남겨 주세요" aria-label="답글"><button class="btn sub" type="submit">등록</button></form></li></ul>`:''}</li>`}
 function drawReviews(){
  const L=$('#rvList');if(!L)return;
- if(RV.err==='noapi'){L.innerHTML=`<div class="off">${location.origin===SITE?'후기를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.':`다른 독자들의 후기는 오래된 문장 웹사이트에서 함께 나눌 수 있어요.<br><a href="${SITE}/#end-${B.id}" target="_blank" rel="noopener">${SITE.replace('https://','')}</a>`}</div>`;return}
+ if(RV.err==='noapi'){L.innerHTML=`<div class="off">${SITE&&location.origin===SITE?'후기를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.':SITE?`다른 독자들의 후기는 오래된 문장 웹사이트에서 함께 나눌 수 있어요.<br><a href="${SITE}/#end-${B.id}" target="_blank" rel="noopener">${SITE.replace('https://','')}</a>`:'독자 후기는 오래된 문장 웹사이트가 열리면 함께 나눌 수 있어요.'}</div>`;return}
  if(RV.err){L.innerHTML=`<div class="off">후기를 불러오지 못했어요. <button type="button" data-rretry style="text-decoration:underline">다시 시도</button></div>`;return}
  if(!RV.data){L.innerHTML='<p class="cnote" style="margin-top:24px">후기를 불러오는 중…</p>';return}
  const d=RV.data;

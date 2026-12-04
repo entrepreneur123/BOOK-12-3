@@ -34,7 +34,7 @@
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만.
 - 배포 아티팩트: 「오래된 문장」 9dbd2bd1-99a0-41be-b234-66f0bad19f9b (예전 AI 삽화가 있던 cc2304ca-e941-42a8-a498-1619cc356989는 더 쓰지 않음).
-- 배포 사이트(공개): https://oraedoen-munjang.gridclash.workers.dev — Cloudflare Worker + KV. 배포 폴더(index.html·book-*.js·fonts/·img/·music/)를 만들어 `CLOUDFLARE_ACCOUNT_ID=d97dacc05aedb06382f9157ef00d0811 python3 scripts/deploy_site.py <폴더>`. img/·music/은 저장소에 없으니(용량) 아티팩트에서 받아 폴더에 넣는다. 모든 파일은 KV에 내용 해시 키(`blob/<sha256>`)로 한 번만 올라가고 버전마다 경로표 `<버전>/_m` 하나만 쓴다(무료 KV는 계정 전체 하루 쓰기·지우기 각 1,000번, UTC 0시 초기화: 배포 한 번 = 바뀐 파일 수 + 1번). 배포마다 바로 앞 경로표 하나만 남기고, 어느 표도 가리키지 않는 blob은 지운다. 배포 스크립트가 D1 `oraedoen-munjang-db`(후기)와 KV `_salt`도 만들어 묶는다. 같은 계정의 다른 Worker·KV·D1(gridclash-*, play*, tessyvox-build, D1 gridclash)은 건드리지 않는다. 배포 뒤 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
+- 웹사이트: **지금은 없음**(새 호스팅을 사용자와 정하는 중). Cloudflare 계정(gridclash)은 다른 프로젝트 전용이라 이 앱에 절대 쓰지 않는다(2026-12-04 사용자 지시로 이 앱의 Worker·KV·D1을 모두 지움). 호스팅·DB 계정은 반드시 사용자에게 먼저 묻고, 다른 프로젝트 전용 계정을 쓰지 않는다. 사이트가 생기면 `app/index.html`의 `SITE`에 주소를 넣는다(비어 있으면 후기 링크를 감춤). 예전 Cloudflare용 후기 API·배포 코드(`scripts/site_worker.js`·`scripts/deploy_site.py`)는 git 기록(커밋 70450d2까지)에만 남아 있다: 새 호스팅으로 옮길 때 참고. 배포 뒤에는 실제 `/api`에 시험 글을 올렸다가 지워 확인한다(시험 글을 남기지 않는다).
 - 음악 점검: 새 녹음은 ffmpeg `ebur128=peak=true`로 통합 음량(-20 LUFS 안팎)·피크(0 dBFS 미만)를 재고, 원본 md5를 출처의 값과 대조한다.
 - 새 책 추가: `app/book-<id>.js`를 만들고 index.html에 `<script>`를 한 줄 더한다(마지막에 넣은 책이 홈의 대표 책). 원문 인용은 `⟦한국어|원문⟧`, 인용 카드는 `q:{ko, de|en, who}` + `qAt`(카드가 들어갈 문단).
 
@@ -55,7 +55,7 @@
 - 풀이(`BOOK.gloss=[{w 낱말, ch 장, k 종류(종교·시대·말뜻·흐름·인물), d 설명}]`): 요즘 독자에게 낯선 말·종교 용어·시대 배경·빠르게 건너뛴 전개를 형광펜으로 표시하고, 누르면 ‘편집부 풀이’ 카드. 장마다 낱말의 첫 등장에만. 설명은 원문·사전으로 확인한 사실만(근거: `sources/*-gloss.json`).
 - 등장인물(`BOOK.cast`: n 이름·o 원어·r 역할·d 설명·ch 첫 등장 장·main 주요 인물): 처음 나오는 장(ch)까지 읽은 사람에게만 보여 준다(스포일러 방지). 설명은 원문으로 확인한 사실만.
 - 책을 덮으며(`BOOK.after`): plot(결말 포함, 가림막)·says·lessons·readings(편집부의 읽기로 표시)·facts(출처 있는 사실만)·ask(후기 질문). 안에 쓰는 인용은 본문의 ⟦⟧ 번역과 글자까지 같게.
-- 독자 후기: 사이트 Worker `/api/reviews|replies|like|delete|report` + D1(`<이름>-db`). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
+- 독자 후기: 웹사이트 서버 `/api/reviews|replies|like|delete|report` + DB(새 호스팅에서 다시 만듦). 가입 없이 기기 토큰(X-Dev, 서버에서 소금 해시), 10분당 기기 8회·IP 32회 제한, 서로 다른 주소에서 신고 3회면 숨김, 공감도 주소당 10분 64회까지. **가짜 후기를 미리 채워 넣지 않는다**(빈 목록으로 시작). 아티팩트에는 서버가 없어 사이트 링크로 안내한다.
 - 피할 것: 금박·인디고 조합, 아치 프레임 남발, 장식 칩 등 ‘AI가 만든 티’ 나는 패턴. 「지금, 나에게」도 상투적 문장 금지.
 
 ## 6. 저장소 구조
@@ -63,6 +63,5 @@
 - `app/book-demian.js`, `app/book-gatsby.js` — 원고 데이터(책 하나 = 파일 하나, `window.BOOKS`에 등록).
 - `app/img/`·`app/music/` — 그림·음악(용량 때문에 저장소에 없음: 아티팩트와 배포 폴더에만). 개츠비 그림은 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`.
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
-- `scripts/site_worker.js` — 사이트 Worker(정적 파일 KV + 후기 API D1). `scripts/deploy_site.py`가 올리고 D1 스키마를 적용.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
 - `scripts/scene_points.py`·`scripts/apply_points.py` — 그림마다 카메라 관심점 `s`와 흐린 배경 사본(`img/b/`)을 만들고 책 데이터에 넣는다.
