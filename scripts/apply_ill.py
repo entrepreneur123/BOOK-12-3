@@ -65,7 +65,7 @@ def main(book, spec, people=None):
             assert L[i].rstrip().endswith("pics:["), (k, L[i][-40:])
             if not P: out.append(L[i]); i += 1; continue
             assert P[0]["at"] == 0, (k, "첫 그림은 문단 0부터")
-            head = re.sub(r"img:'[^']*'", f"img:'img/{P[0].get('img') or P[0]['id']}.webp'", L[i], count=1)
+            head = re.sub(r"img:(['\"])[^'\"]*\1", lambda m: f"img:{m.group(1)}img/{P[0].get('img') or P[0]['id']}.webp{m.group(1)}", L[i], count=1)  # 작은·큰따옴표 모두
             head = re.sub(r",s:\[\[[^\n]*?\]\](?=,cap:)", "", head, count=1)
             head = re.sub(r"cap:\"[^\"]*\",", "", head, count=1)
             out.append(head); i += 1
