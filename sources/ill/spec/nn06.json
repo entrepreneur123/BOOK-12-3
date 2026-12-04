@@ -1,0 +1,146 @@
+[
+ {
+  "id": "nn0600",
+  "at": 0,
+  "to": 0,
+  "alt": "모든 것에서 도망쳐 밤거리를 홀로 걷는 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a dark narrow Tokyo back street at night about 1930, wet pavement, wooden houses with closed shutters, a single street lamp. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape walks away alone with his head down, seen from behind, small in the frame. Nobody else. Hunted, desolate mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0601",
+  "at": 1,
+  "to": 1,
+  "alt": "긴자의 큰 카페, 취객과 여급들 틈에서 “걱정할 것 없어요” 하고 말하는 여급",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a large, glittering Ginza café of about 1930: electric chandeliers, many tables crowded with drunken men in suits, café waitresses in kimono with white frilled aprons, a gramophone. At a table in the foreground a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape sits alone, smiling uneasily, and a thin, plainly dressed Japanese café waitress of about twenty-two in a worn, modest kimono with a white café apron, her hair in a simple low bun stands beside him, leaning down to say something kindly. Warm noisy lamplight. Lonely within the crowd.",
+  "check": ""
+ },
+ {
+  "id": "nn0602",
+  "at": 2,
+  "to": 2,
+  "alt": "혼조의 목수 집 이층 쓰네코의 방, 말 없는 쓸쓸함을 두른 여자 곁에서 처음으로 마음을 놓는 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a small, poor upstairs tatami room in a carpenter's house in Honjo, Tokyo, at night about 1930: a single dim electric bulb with a paper shade, a small mirror stand, a kettle on a tiny brazier, a shoji window. a thin, plainly dressed Japanese café waitress of about twenty-two in a worn, modest kimono, her hair in a simple low bun sits quietly by the brazier, wrapped in a silent, profound loneliness, and a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits near her, his shoulders at last relaxed. Soft warm lamplight, deep shadows. Tender, quiet, melancholy mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0603",
+  "at": 3,
+  "to": 3,
+  "alt": "아침, 다시 익살꾼으로 돌아가 쓰네코를 웃기고 서둘러 방을 나서는 요조",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the same small upstairs room in a carpenter's house in Honjo in pale morning light: a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape stands at the top of the narrow wooden stairs about to hurry down, turning back with a joking grin, while a thin, plainly dressed Japanese café waitress of about twenty-two in a worn, modest kimono, her hair in a simple low bun sits on the tatami by the window laughing a little. Grey morning. Hasty, evasive mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0604",
+  "at": 4,
+  "to": 4,
+  "alt": "카페에서 쓰네코를 두고 ‘궁상맞은 여자’라며 입을 비죽이는 호리키, 벼락을 맞은 듯한 요조",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot at a table in the big Ginza café at night about 1930: a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie, drunk, pulls a sour face and turns away from a thin, plainly dressed Japanese café waitress of about twenty-two in a worn, modest kimono with a white café apron, her hair in a simple low bun who sits beside him in the booth with her eyes lowered. Across the table, with another waitress sitting beside him, a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape stares, stunned, at her, as if struck by lightning. Glasses and sake bottles on the table, warm café light. Painful, humiliating mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0605",
+  "at": 5,
+  "to": 5,
+  "alt": "찻집에서 지갑을 열자 동전 세 닢, “겨우 그것뿐?” 하고 들여다보는 쓰네코",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium close shot at a small table in a modest Tokyo coffee shop in the morning about 1930, two empty milk glasses on the table. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape holds open a small worn purse in his hands showing only three copper coins inside, and a thin, plainly dressed Japanese café waitress of about twenty-two in a worn, modest kimono, her hair in a simple low bun leans over to peer into it. Pale morning light from the window. Small, crushing humiliation.",
+  "check": ""
+ },
+ {
+  "id": "nn0606",
+  "at": 6,
+  "to": 6,
+  "alt": "밤의 가마쿠라 바다, 아무도 없는 바위 기슭",
+  "tr": "dark",
+  "fx": "glint:60,55",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Very wide shot of the empty sea shore at Kamakura at night about 1930: dark rocks in the foreground, black waves breaking softly with white foam, the distant line of the bay and hills, a few faint lights far away, a cold moon behind thin clouds making a pale path on the water. No people anywhere. Silent, grave, mournful mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0607",
+  "at": 7,
+  "to": 7,
+  "alt": "요코하마 검사국에서 손수건으로 입을 가리고 가짜 기침을 하는 요조와 조용히 미소 짓는 검사",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a plain prosecutor's office in Yokohama about 1930: a wooden desk with papers, a tall window, a filing cabinet. Behind the desk sits a quiet, calm Japanese prosecutor of about forty in a dark suit, smiling faintly. On a chair before him a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape covers his mouth with a white handkerchief, coughing, his eyes glancing sideways at the prosecutor. Afternoon light. Exposed, shameful mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0608",
+  "at": 8,
+  "to": 8,
+  "alt": "검사국 대기실 긴 의자에서 넙치를 기다리는 요조, 높은 창 너머 저녁놀과 갈매기",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a bare waiting room in a Yokohama public prosecutor's office about 1930: a long wooden bench along a plaster wall. A slender young Japanese man with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool cape, sits alone on the bench, small, hunched and dejected. Behind and above him a high window shows a sunset sky, orange and violet, with seagulls flying. Long quiet light. Wistful mood.",
+  "check": ""
+ }
+]

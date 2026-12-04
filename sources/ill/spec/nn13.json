@@ -1,0 +1,66 @@
+[
+ {
+  "id": "nn1300",
+  "at": 0,
+  "to": 0,
+  "alt": "몇 해 전 교바시 스탠드바, 카운터 안에 선 마담",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the small stand bar near Kyobashi, Tokyo, at night about 1935, a narrow counter, bottles, a hanging lamp. Behind the counter stands a small, sallow Japanese woman with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono. At the counter sit two men in suits and hats, one of them a writer in his thirties, visiting with a friend. Warm amber light. Reminiscent mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1301",
+  "at": 1,
+  "to": 1,
+  "alt": "바이올린 레코드가 흐르는 후나바시의 찻집, 공책 세 권과 사진 석 장을 건네는 마담",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a small coffee shop in Funabashi, Chiba, in February 1948 after the war: plain wooden tables, a gramophone playing a violin record, a window onto a bare winter street. a small, sallow Japanese woman, ten years older now, with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono hands three old notebooks and three photographs to a Japanese writer of about forty in a worn wool overcoat with a rucksack. Cold winter light. Quiet, momentous mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1302",
+  "at": 2,
+  "to": 2,
+  "alt": "친구 집에서 밤새 한숨도 자지 않고 공책을 읽는 ‘나’",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot in a small tatami room of a friend's house in Funabashi at night, February 1948: a Japanese writer of about forty in a worn wool jacket sits at a low table under a dim lamp, absorbed in reading an old notebook, two others lying beside it, three old photographs on the table. Through the window, the first pale light of dawn. Absorbed, sleepless mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1303",
+  "at": 3,
+  "to": 4,
+  "alt": "다시 들른 찻집, “하느님같이 착한 아이였어요” 하고 말하는 마담",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot at a table by the window of the small Funabashi coffee shop the next day, February 1948: a small, sallow Japanese woman, ten years older now, with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono sits speaking quietly, looking down, and across from her a Japanese writer of about forty in a worn wool overcoat with a rucksack listens, the notebooks under his hand. Pale winter light. Elegiac, gentle mood.",
+  "check": ""
+ }
+]

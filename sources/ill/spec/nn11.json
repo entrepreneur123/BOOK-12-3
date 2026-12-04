@@ -1,0 +1,82 @@
+[
+ {
+  "id": "nn1100",
+  "at": 0,
+  "to": 1,
+  "alt": "아침부터 소주를 마시는 요조와 부르면 움찔하는 요시코",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the small ground-floor room in the Tsukiji apartment in grey morning about 1933: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono sits slumped at a low table drinking shochu from a cup, half-finished sketches scattered face-down. In the doorway a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono stands timidly, flinching, looking at him anxiously. Grey, cheerless light. Ruined, fearful mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1102",
+  "at": 2,
+  "to": 2,
+  "alt": "세밑 밤, 불이 꺼진 어두운 방",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a small dark Japanese room at night at the end of the year about 1933, the lamp switched off, a futon laid on the tatami with a shape under the quilt, cold moonlight through the window making a pale square on the floor. No objects in focus, nothing else. Silent, ominous mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1103",
+  "at": 3,
+  "to": 3,
+  "alt": "사흘 만에 깨어난 요조의 머리맡에 몹시 언짢은 얼굴로 앉은 넙치와 교바시의 마담",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the small room in the Tsukiji apartment in daylight about 1934: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a white sleeping kimono lies in a futon, just waking, tears running down. At his pillow sits a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono with a very sour face, talking, and beside him a small, sallow Japanese woman with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono listens. Pale light. Dazed, absurd mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1104",
+  "at": 4,
+  "to": 4,
+  "alt": "큰 눈이 내린 밤 긴자 뒷골목에서 쪼그려 앉아 눈으로 얼굴을 씻으며 우는 요조",
+  "tr": "slide",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a narrow back alley in Ginza, Tokyo, on a night of heavy snow about 1934: deep fresh snow, dark wooden buildings, a single street lamp, snow falling. In the middle of the alley a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono crouches in the snow, seen from behind and the side, scooping up clean snow with both hands to wash his face, weeping. No other people. White, cold, lonely mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1105",
+  "at": 5,
+  "to": 6,
+  "alt": "약국에서 목발을 짚고 선 부인과 눈이 마주쳐 함께 눈물을 흘리는 요조",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot inside a small old Tokyo pharmacy at night about 1934: wooden shelves and drawers full of medicine bottles and boxes, a glass counter, a lamp. Behind the counter stands a Japanese woman with large dark eyes standing on a wooden crutch, in a plain kimono, her large eyes wide, looking at a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono who stands at the counter in a snow-dusted kimono; tears run down both their faces. Warm lamplight against the cold night outside. Pained, kindred mood.",
+  "check": ""
+ }
+]

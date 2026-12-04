@@ -1,0 +1,50 @@
+[
+ {
+  "id": "nn0100",
+  "at": 0,
+  "to": 1,
+  "alt": "연못가에서 여자들에게 둘러싸여 고개를 갸웃하고 웃는, 굵은 줄무늬 하카마를 입은 아이(첫 번째 사진)",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot like an old family photograph come to life, in the garden of a large rural Japanese house in Tohoku about 1915, beside a garden pond with stones and pine. In the centre stands a small ten-year-old Japanese boy with short-cropped black hair in a coarse-striped hakama over a dark kimono, his head tilted about thirty degrees to the left, an odd forced grin on his face, and both his small hands clenched tight into fists at his sides. Around him stand many girls and young women in kimono, his sisters and cousins, of different ages, posed stiffly as for a photograph. Plain overcast daylight. Uneasy, strange mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0102",
+  "at": 2,
+  "to": 2,
+  "alt": "가슴 주머니에 흰 손수건을 꽂고 등나무 의자에 다리를 꼬고 앉아 웃는 잘생긴 학생(두 번째 사진)",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot like an old studio photograph come to life: a strikingly handsome Japanese student of about eighteen with neat black hair, in a black stand-collar student uniform with a white handkerchief showing from the breast pocket, sits in a rattan chair with his legs crossed, smiling a skilful, weightless, empty smile. Plain photographer's studio backdrop of painted grey cloth, a small side table. Soft even light. Unreal, hollow mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0103",
+  "at": 3,
+  "to": 5,
+  "alt": "벽이 세 군데 허물어진 더러운 방 한구석에서 작은 화로에 두 손을 쬐는, 머리가 센 남자(세 번째 사진)",
+  "tr": "dark",
+  "fx": "dust:cool",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a very dirty, bare Japanese room with old tatami, the clay walls crumbled and fallen away in three places showing the bamboo lath underneath. In the corner sits a thin man of uncertain age whose hair is partly grey, in a shabby dark kimono, holding both hands over a small round charcoal brazier (hibachi), his face blank and expressionless, not smiling. Grey, dim light from a paper window. Desolate, ominous, deathly still mood.",
+  "check": ""
+ }
+]

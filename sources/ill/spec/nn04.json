@@ -1,0 +1,98 @@
+[
+ {
+  "id": "nn0400",
+  "at": 0,
+  "to": 0,
+  "alt": "푸른 바다를 등지고 산벚나무가 늘어선 벚꽃 모래밭 교정의 중학교",
+  "tr": "fade",
+  "fx": "petals",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Very wide establishing shot of a middle school in Tohoku about 1923 on the seashore: a long wooden two-storey school building, and in front of it a sandy schoolyard lined with more than twenty large mountain cherry trees in full blossom, with the deep blue sea and a pale sky behind them. Small figures of students in black stand-collar uniforms and caps in the yard. Bright spring daylight, petals drifting. Fresh, open mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0401",
+  "at": 1,
+  "to": 1,
+  "alt": "익살로 반을 웃기는 요조와 입을 가리고 웃는 선생님",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a 1920s Japanese middle-school classroom with wooden desks and a blackboard: a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons stands by his desk making a comic gesture, and the whole class of boys in black uniforms roars with laughter, while the teacher in a dark suit at the front covers his mouth with his hand to hide his own laughter. Daylight. Lively mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0402",
+  "at": 2,
+  "to": 3,
+  "alt": "철봉을 향해 뛰었다가 일부러 모래밭에 엉덩방아를 찧은 요조의 등을 다케이치가 쿡쿡 찌르며 속삭이는 장면",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the sandy schoolyard of a 1920s Japanese seaside middle school, a horizontal iron bar in the background, cherry trees and the sea beyond. Boys in white gym shirts and dark trousers laugh in a group. In the centre a slender fourteen-year-old Japanese boy with short-cropped black hair in a white gym shirt and dark trousers stands up from the sand brushing sand off his trousers with a wry smile, and just behind him the puniest boy of the class, a thin fourteen-year-old with a pale, puffy, bluish face, in a black school uniform, standing apart as an onlooker pokes him in the back with a finger and whispers to him. Bright day. Sudden, chilling mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0404",
+  "at": 4,
+  "to": 5,
+  "alt": "비 오는 날 이층 방에서 다케이치를 무릎에 눕히고 솜으로 귀를 닦아 주는 요조",
+  "tr": "dark",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot in a small upstairs tatami room of a Japanese house in a seaside town about 1923, early summer rain streaming down the window glass. a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons sits on the tatami and the puniest boy of the class, a thin fourteen-year-old with a pale, puffy, bluish face, in the same black stand-collar school uniform lies with his head on the first boy's lap while the first boy carefully cleans his ear with a wad of cotton wool, a small bottle of alcohol beside them. Grey rainy light. Quiet, ambiguous mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0406",
+  "at": 6,
+  "to": 7,
+  "alt": "이층 방에서 원색판 그림을 내보이는 다케이치와 책꽂이의 화집을 펼쳐 보이는 요조",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the same small upstairs tatami room in a Japanese seaside town about 1923, with a low desk and a bookshelf. the puniest boy of the class, a thin fourteen-year-old with a pale, puffy, bluish face, in the same black stand-collar school uniform holds up proudly a colour-plate frontispiece, a reproduction of a painted self-portrait of a bearded man done in thick, swirling brushstrokes, and a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons sits beside him with a large art book open on his knees, its pages showing a colour reproduction of an elongated portrait with a long neck (seen only small and indistinct). Both boys lean together, excited, eyes wide. Daylight. Intense, secret mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0408",
+  "at": 8,
+  "to": 8,
+  "alt": "남몰래 그린 음산한 자화상을 벽장 깊숙이 넣는 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot in a small upstairs tatami room in the evening, about 1923: a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons kneels at an open sliding closet (oshiire) with stacked futons, pushing a small, dark, gloomy painted self-portrait on board deep inside, half hidden. A lamp on the low desk, paint tubes and brushes. Nobody else. Secretive, brooding mood.",
+  "check": ""
+ }
+]
