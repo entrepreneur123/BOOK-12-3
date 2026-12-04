@@ -1,0 +1,66 @@
+[
+ {
+  "id": "nn1000",
+  "at": 0,
+  "to": 1,
+  "alt": "쓰키지의 작은 목조 아파트 아래층 방, 만화를 그리는 요조와 곁의 어린 신부 요시코",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a small ground-floor room in a little wooden apartment house in Tsukiji, Tokyo, about 1933: a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono, sober and clean, works at a low desk drawing a cartoon, and a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono sits close beside him, watching him with complete trust. A small window, simple furniture. Soft daylight. Brief, gentle happiness.",
+  "check": ""
+ },
+ {
+  "id": "nn1002",
+  "at": 2,
+  "to": 4,
+  "alt": "무더운 여름밤 아파트 옥상에서 소주를 마시며 낱말 놀이를 하는 호리키와 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of the flat rooftop of a small wooden apartment house in Tsukiji, Tokyo, on a hot, sultry summer night about 1933: city roofs and distant lights below, a hazy night sky. a dark-complexioned Japanese man of about twenty-six with regular features and black hair parted flat down the middle, in a crumpled cotton yukata and a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono sit on the rooftop boards facing each other with a big bottle of cheap shochu and two cups, arguing and laughing tensely. A faint lamp glow from the stairwell door. Sultry, bitter mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1005",
+  "at": 5,
+  "to": 5,
+  "alt": "계단 중간에 우뚝 멈춰 선 요조와 아래를 가리키는 호리키(창 안은 보이지 않음)",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot on a dark, narrow wooden staircase inside a small Tokyo apartment house at night about 1933: a dark-complexioned Japanese man of about twenty-six with regular features and black hair parted flat down the middle, in a crumpled cotton yukata stands halfway down the stairs pointing silently downward, and a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono stands frozen behind him on the steps, gripping the handrail, his face stricken with dizzy horror. A faint electric light spills up from below onto their faces; what they look at is out of the frame. Nothing else shown. Shocking, frozen mood.",
+  "check": ""
+ },
+ {
+  "id": "nn1006",
+  "at": 6,
+  "to": 6,
+  "alt": "옥상에 홀로 드러누운 요조와 누에콩 접시를 들고 멍하니 서 있는 요시코",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of the dark rooftop of the small apartment house in Tsukiji late on a summer night about 1933: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono sits on the rooftop boards with a cup of shochu, weeping, and behind him a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono stands motionless, dazed, holding a plate heaped with boiled broad beans. Hazy night sky, distant city lights. Desolate, broken mood.",
+  "check": ""
+ }
+]

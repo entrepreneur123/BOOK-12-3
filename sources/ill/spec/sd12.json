@@ -1,0 +1,98 @@
+[
+ {
+  "id": "sd1200",
+  "at": 0,
+  "to": 0,
+  "alt": "나룻배 위에서 늙은 뱃사공에게 묻는 늙은 승려 고빈다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in the morning. In the small wooden boat crossing the river, a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder rows, laughing gently with old eyes, while a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe sits facing him, asking a question. Soft light on the water.",
+  "check": ""
+ },
+ {
+  "id": "sd1201",
+  "at": 1,
+  "to": 1,
+  "alt": "오두막 앞에서 뱃사공의 눈을 들여다보는 고빈다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in front of the straw-thatched ferryman's hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe looks spellbound into the eyes of a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who stands before him smiling. Warm dusk light.",
+  "check": ""
+ },
+ {
+  "id": "sd1202",
+  "at": 2,
+  "to": 3,
+  "alt": "이튿날 아침 강가에서 마주 앉아 이야기하는 두 노인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits on a stone, speaking calmly with an open hand, and a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe sits facing him, listening doubtfully. Clear morning light.",
+  "check": ""
+ },
+ {
+  "id": "sd1204",
+  "at": 4,
+  "to": 4,
+  "alt": "허리를 굽혀 집어 든 돌 하나를 손바닥에 올려 보이는 싯다르타",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder holds a small river stone in his open palm, looking at it with love, smiling. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe watches, puzzled. Morning light on the stone and the water.",
+  "check": ""
+ },
+ {
+  "id": "sd1205",
+  "at": 5,
+  "to": 6,
+  "alt": "앉아 있는 늙은 뱃사공의 이마에 입 맞추려 몸을 굽히는 고빈다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in soft light. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits still with a quiet smile. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe bends down towards him, about to kiss his forehead. Around them the river glimmers like glass. Hushed, sacred mood.",
+  "check": ""
+ },
+ {
+  "id": "sd1207",
+  "at": 7,
+  "to": 7,
+  "alt": "고요히 미소 짓는 이 앞에 땅에 닿도록 절하는 고빈다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits motionless with a serene smile. Before him, a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe bows down to the ground, tears on his old face. Golden morning light over the river.",
+  "check": ""
+ }
+]

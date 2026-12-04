@@ -1,0 +1,82 @@
+[
+ {
+  "id": "nn0700",
+  "at": 0,
+  "to": 1,
+  "alt": "넙치 집 이층 다다미 석 장짜리 방, 고타쓰에 파묻혀 헌 잡지를 읽는 요조",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a tiny three-mat upstairs tatami room in a cramped house in Okubo, Tokyo, in winter about 1931: a low kotatsu table with a quilt, a pile of old magazines, a small window. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits buried in the kotatsu up to his chest, listlessly reading an old magazine. No sake, no cigarettes. Grey winter light. Stagnant, confined mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0702",
+  "at": 2,
+  "to": 3,
+  "alt": "드물게 술병이 놓인 밥상에서 “어쩔 셈입니까, 앞으로” 하고 묻는 넙치",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot at a low dining table downstairs in a small Tokyo house in the evening about 1931, with a sake flask and a plate of sliced raw tuna (sashimi) on it. a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono sits on one side, leaning forward and asking something in a roundabout, cautious way, with a sly, shrewd shadow on his face as he smiles with his neck drawn in. Across from him a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits stiffly. A dim hanging electric lamp. Uneasy, evasive mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0704",
+  "at": 4,
+  "to": 4,
+  "alt": "새벽녘, 편지를 남기고 넙치의 집에서 몰래 빠져나가는 요조",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a narrow Tokyo residential lane at dawn about 1931, low wooden houses with lattice doors. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape slips out of a small, dusty antique shop through its sliding glass-and-lattice door, closing it softly behind him, about to steal away. Cold blue dawn light. Furtive, aimless mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0705",
+  "at": 5,
+  "to": 5,
+  "alt": "아사쿠사 호리키의 집, 노모가 내온 단팥죽을 먹는 호리키 곁에서 버림받은 듯 앉은 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the plain upstairs room of a small house in Asakusa, Tokyo, about 1931. a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie eats a bowl of sweet red-bean soup (shiruko) with great relish, and his old mother in a plain grey kimono kneels by with a tray. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape sits a little apart on a cushion holding his own bowl and worn lacquered chopsticks, looking forlorn and left out. Afternoon light. Cold, excluded mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0706",
+  "at": 6,
+  "to": 6,
+  "alt": "호리키의 방을 찾아온 키 크고 마른 잡지사 여자 시즈코, 입구 가까운 구석에 앉은 모습",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the same plain upstairs room in Asakusa about 1931: a thin, tall Japanese woman of twenty-eight with her dark hair pinned up neatly, in a plain striped kimono sits politely in the corner near the entrance, having set the offered cushion aside. a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie reads a telegram with a scowl. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape sits nearby, looking toward the woman. Late afternoon light. Fateful, quiet mood.",
+  "check": ""
+ }
+]

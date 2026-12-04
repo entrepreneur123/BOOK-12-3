@@ -1,0 +1,114 @@
+[
+ {
+  "id": "nn0200",
+  "at": 0,
+  "to": 0,
+  "alt": "시골 정거장의 육교를 신이 나서 오르내리는 아이",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a small country railway station in the snowy-mountained Tohoku region of Japan about 1915, with a wooden station building, two tracks, a small black steam locomotive waiting with a wisp of steam, and a roofed wooden footbridge (overpass) crossing over the tracks. On the footbridge stairs a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono climbs up and down delightedly, as if it were a fancy playground. A few travellers on the platform. Clear daylight. Innocent, curious mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0201",
+  "at": 1,
+  "to": 1,
+  "alt": "학교에서 돌아온 아이에게 배고프지 않으냐며 콩과자와 카스텔라를 내미는 집안 사람들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot inside the large old house of a rich rural family in Tohoku about 1915: a wide tatami room by the entrance hall. a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono, just home from school with a cloth satchel, is surrounded by several grown-ups of the household in kimono, maids and women of the family, who fuss over him, one offering a lacquer tray of sugared sweet beans (amanatto), another a plate with slices of castella sponge cake. The boy has put a handful of sweet beans in his mouth and smiles obligingly. Afternoon light through shoji. Fussy, warm surface but uneasy mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0202",
+  "at": 2,
+  "to": 2,
+  "alt": "어둑한 방에서 열 명쯤 되는 식구가 저마다의 밥상을 두 줄로 놓고 묵묵히 밥을 먹는 장면, 맨 끝자리의 막내",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide, deep shot down a long, dim tatami room of an old rural Japanese house about 1915: about ten members of a large family in dark kimono, men and women of different ages, sit formally in two facing rows, each with an individual small black lacquer meal tray (ozen) with rice bowl and a few dishes before them, eating in grave silence. At the far lower end of one row, in the last place, sits a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono, small and stiff, looking at the others. Little light from a single window at the side; the room is dark and solemn. Eerie, oppressive mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0203",
+  "at": 3,
+  "to": 4,
+  "alt": "밤마다 이불 속에서 뒤척이며 불안에 떠는 아이",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a dark tatami bedroom in an old rural Japanese house at night, about 1915. a slight ten-year-old Japanese boy with short-cropped black hair, in a white sleeping kimono lies awake in a futon on the floor, curled up and turned on his side, eyes open, clutching the quilt, unable to sleep. A shoji window lit faintly blue by the moon, a folding screen in the corner. No one else. Anxious, lonely night mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0205",
+  "at": 5,
+  "to": 5,
+  "alt": "겉으로는 웃는 얼굴로 식구들 앞에서 익살을 부리는 아이",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot in a bright tatami living room of a rich rural Japanese family about 1915: a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono clowns in front of the family, pulling a comic face and making a funny exaggerated pose with his arms, while several family members in kimono, sitting on the tatami, burst out laughing. Behind his grin, the boy's body is tense and he is sweating. Lamplit evening. Forced cheerful mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0206",
+  "at": 6,
+  "to": 6,
+  "alt": "다들 진지한 가족사진 속에서 혼자만 얼굴을 일그러뜨리고 웃는 아이",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a large Japanese family posing for a formal group photograph about 1915 in front of the veranda of their big rural house: parents and many brothers and sisters in formal kimono and hakama, sitting and standing in rows, all with serious, solemn faces. In the front row a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono alone twists his face into an odd, crumpled grin. Plain daylight. Strange, isolated mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0207",
+  "at": 7,
+  "to": 7,
+  "alt": "부엌 앞 마루에서 하인과 하녀들에게까지 필사적으로 익살을 부리는 아이",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of the big earthen-floored kitchen (doma) of an old rural Japanese house about 1915, with a large clay cooking stove, wooden tubs and hanging pots. On the raised wooden floor at the edge a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono performs a comic dance with a desperate grin, and several maids in work kimono with tasuki sleeve-cords and a manservant in a short work coat, standing by the stove, laugh at him. Smoky kitchen light. Forced, hollow merriment.",
+  "check": ""
+ }
+]

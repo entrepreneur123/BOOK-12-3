@@ -1,0 +1,82 @@
+[
+ {
+  "id": "nn0500",
+  "at": 0,
+  "to": 0,
+  "alt": "학교를 빼먹고 서양화가의 화실에서 석고상을 데생하는 요조",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a Western-style painter's private studio in Tokyo about 1929, with a high north window, wooden easels, plaster casts of classical busts on stands and canvases leaning against the wall. Several art students in kimono and in suits draw at easels. In the centre a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono draws a plaster bust in charcoal on paper. Soft north light, floating dust. Quiet, absorbed mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0501",
+  "at": 1,
+  "to": 2,
+  "alt": "화실 근처 카페에서 5엔으로 술을 마시자며 요조를 끌고 간 호리키",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot inside a small Tokyo café of about 1929 near an art studio: bentwood chairs, marble-topped tables, a counter with bottles, electric lamps. At a table a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie raises a glass in a toast, talking loudly and grinning, while a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono sits opposite, arms folded and unfolded nervously, uneasy in the strange place. A waitress in kimono with a white apron in the background. Evening lamplight. Rakish mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0503",
+  "at": 3,
+  "to": 3,
+  "alt": "전차 안에서 호리키에게 지갑을 맡기고 함께 가는 요조",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot inside a crowded Tokyo streetcar of about 1929, wooden interior with leather hand straps and a uniformed conductor with a ticket punch in the background. a dark-complexioned Japanese man of about twenty-six with regular features and black hair pomaded and parted flat down the middle, in a proper Western suit with a sober dark tie stands holding a strap and chatting incessantly, holding a wallet, and a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono stands close beside him, relieved, letting him do the talking. City buildings passing in the windows. Busy daylight.",
+  "check": ""
+ },
+ {
+  "id": "nn0504",
+  "at": 4,
+  "to": 5,
+  "alt": "좁은 방에서 몰래 열리는 공산주의 독서회, 익살로 분위기를 누그러뜨리는 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a secret study circle in a small, shabby Tokyo rented room at night about 1930: a dozen young men in kimono and student clothes sit cross-legged around a low table with pamphlets and books, earnest and serious; a lecturer explains from a book. Curtains are drawn, a single bare light bulb. At the side a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono makes a joke and two of the young men are laughing. Secret, conspiratorial mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0506",
+  "at": 6,
+  "to": 7,
+  "alt": "낡은 하숙의 어둑한 방에서 전당포로 가져갈 짐을 꾸리는 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot of a dim, bare room in an old Tokyo boarding house about 1930: faded tatami, a single student uniform hanging on the wall, a folded futon in the corner and almost nothing else. a slender, handsome Japanese young man of about twenty with neat black hair, in a dark-blue kasuri-patterned kimono and a dark wool student cape kneels wrapping a few belongings in a cloth bundle (furoshiki) to take to the pawnshop, alone. Weak light through a dirty paper window. Bleak, lonely mood.",
+  "check": ""
+ }
+]

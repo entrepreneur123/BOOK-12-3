@@ -1,0 +1,98 @@
+[
+ {
+  "id": "sd0700",
+  "at": 0,
+  "to": 1,
+  "alt": "부자가 된 싯다르타의 잔칫상, 고기와 단것과 술, 시중드는 하인들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich man's dining hall in the evening with carved pillars and lamps. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border reclines on cushions before a low table laden with roast meat, sweets and a jug of wine, a cup in his hand. Servants bring dishes. Heavy, warm, slightly stale light.",
+  "check": ""
+ },
+ {
+  "id": "sd0702",
+  "at": 2,
+  "to": 2,
+  "alt": "등불 아래 주사위 노름판에 큰 돈을 건 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night, a gambling room lit by oil lamps. Around a low board, several men in fine clothes sit playing dice, coins heaped on the board. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border leans forward tensely over the board, a pair of dice in his raised hand, his face anxious and feverish. Smoky amber light.",
+  "check": ""
+ },
+ {
+  "id": "sd0703",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 정원에서 붓다 이야기를 듣고 한숨짓는 카말라와 곁의 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in Kamala's garden under a flowering tree. a woman of nearly forty with black hair piled high on her head, a very fair, delicate, clever face, fine lines under her eyes and at her mouth, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sits sighing, gazing into the distance. Beside her sits a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border. Soft autumnal evening light.",
+  "check": ""
+ },
+ {
+  "id": "sd0704",
+  "at": 4,
+  "to": 4,
+  "alt": "꿈: 금빛 새장 앞에서 죽은 작은 새를 손에 든 싯다르타",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A dim dawn, dream-like. In a richly furnished room, a small golden birdcage hangs by a window, its door open. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border stands before it holding in his open palm a small dead songbird, lying stiff, looking at it with shock and grief. Hazy grey-blue light.",
+  "check": ""
+ },
+ {
+  "id": "sd0705",
+  "at": 5,
+  "to": 5,
+  "alt": "자기 정원의 망고나무 아래 홀로 앉아 지난 삶을 돌아보는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a walled pleasure garden. Under a large mango tree sits a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, alone, his hands resting loosely, staring ahead, weary and lost in remembering. The gate of the garden is closed. Pale morning light, stillness.",
+  "check": ""
+ },
+ {
+  "id": "sd0706",
+  "at": 6,
+  "to": 6,
+  "alt": "창가에서 금빛 새장의 문을 열고 새를 날려 보내는 카말라",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A window of Kamala's house opening onto her garden. a woman of nearly forty with black hair piled high on her head, a very fair, delicate, clever face, fine lines under her eyes and at her mouth, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, has opened the door of a small golden birdcage and holds out her hand: a small songbird flies out through the window into the sky. She watches it go. Clear morning light.",
+  "check": ""
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "nn0900",
+  "at": 0,
+  "to": 1,
+  "alt": "교바시 근처 스탠드바, 카운터 안의 마담과 단골들 틈에서 술을 받는 요조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a small stand bar near Kyobashi, Tokyo, at night about 1932: a narrow wooden counter with stools, shelves of bottles, a hanging electric lamp. Behind the counter stands a small, sallow Japanese woman with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono. Two regular customers in suits laugh at the counter and one pours a drink for a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono, who sits on a stool holding up his glass with a crooked smile. Warm amber light. Cosy but precarious mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0902",
+  "at": 2,
+  "to": 2,
+  "alt": "바 이층의 다다미방에서 싸구려 잡지에 실을 만화를 그리는 요조",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot of the small upstairs tatami room above the stand bar in Kyobashi about 1932: a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono lies on his stomach on the tatami drawing cartoons in pen on sheets of paper, sheets scattered around, a glass and a bottle beside him. A small window with neon glow from the street. Lazy, dissipated mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0903",
+  "at": 3,
+  "to": 3,
+  "alt": "몹시 추운 밤, 담배 가게 앞 맨홀에 빠진 요조를 끌어 올리는 요시코",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot of a cold Tokyo street at night in midwinter about 1933, in front of a tiny tobacco shop with a lit window and a small sign, across from a stand bar. a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono, drunk, is being pulled up out of an open manhole in the road by a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono, who holds his arm firmly with both hands. His right sleeve is torn. Bitter cold, frosty night, small warm light from the shop. Rescuing, tender mood.",
+  "check": ""
+ },
+ {
+  "id": "nn0904",
+  "at": 4,
+  "to": 5,
+  "alt": "저녁 해가 비치는 담배 가게 앞, “마셨다니, 거짓말” 하며 웃는 요시코",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot at the front of a tiny Tokyo tobacco shop at sunset about 1933: a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono sits behind the small shop counter with its glass case of cigarettes, smiling innocently and refusing to believe, her face pale and bright in the dim shop. a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono stands unsteadily at the counter outside, his face lit red by the orange evening sun. Warm golden light. Tender, fateful mood.",
+  "check": ""
+ }
+]
