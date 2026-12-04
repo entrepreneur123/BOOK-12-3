@@ -1303,31 +1303,24 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.52,
-    0.4
+    0.55,
+    0.55
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.07,
-     "y": 0.2,
-     "rx": 0.05,
-     "ry": 0.2
-    },
-    {
-     "k": "sway",
-     "x": 0.91,
-     "y": 0.2,
-     "rx": 0.04,
-     "ry": 0.15
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "b22f4001-7dc7-404d-8358-727b2fc43d4f",
-   "scene": "Medium-wide shot in a narrow cobbled lane of rope-makers' workshops in a small southern German town about 1900, coils of hemp rope hanging beside an open workshop door, plain daylight. In the foreground, a little right of centre and seen from behind, a slight ten-year-old boy with neat dark-blond hair in a dark navy wool jacket, short dark trousers, grey knee stockings and black laced boots stands still. A few steps ahead of him, in the centre, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, has just caught sight of him: he flinches, his face twisted into an ugly grimace instead of his grin, and his body is already turning away to go back the way he came, avoiding the smaller boy. Nobody else in the lane. Tense, astonished mood.",
-   "check": "Checked vs 6.0: rope-makers' lane (hemp coils, workshop); Kromer flinches, grimaces and turns away; Sinclair seen from behind, standing still; nobody else. Imperfection: Kromer's grimace is strong (bared teeth); Sinclair's jacket shows worn/patched spots on the sleeves; wet cobbles (weather not given in the text)."
+   "uuid": "",
+   "scene": "Medium-wide shot in a narrow cobbled lane of rope-makers' workshops in a small southern German town about 1900, coils of hemp rope hanging beside an open workshop door, plain daylight. In the foreground, a little right of centre and seen from behind, a slight ten-year-old boy with neat dark-blond hair in a dark navy wool jacket, short dark trousers, grey knee stockings and black laced boots stands still. A few steps ahead of him, in the centre, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, has just caught sight of him: he flinches, his face twisted into an ugly grimace instead of his grin, and his body is already turning away to go back the way he came, avoiding the smaller boy. Nobody else in the lane. Tense, astonished mood.",
+   "check": "",
+   "shots": {
+    "0": [
+     0.3,
+     0.1,
+     0.8,
+     1
+    ]
+   }
   },
   {
    "id": "dm0601",
@@ -1338,38 +1331,16 @@
    "tr": "push",
    "fx": "",
    "f": [
-    0.58,
-    0.4
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.34,
-     "y": 0.47,
-     "rx": 0.05,
-     "ry": 0.3
-    },
-    {
-     "k": "sway",
-     "x": 0.93,
-     "y": 0.2,
-     "rx": 0.06,
-     "ry": 0.2
-    },
-    {
-     "k": "ripple",
-     "x": 0.12,
-     "y": 0.25,
-     "rx": 0.08,
-     "ry": 0.04
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "a634acdd-bfcb-49c8-b6ea-fa44b89885fd",
-   "scene": "Close-up from the side in the same narrow cobbled rope-makers' lane with coils of hemp rope hanging by a workshop door, plain daylight. A little right of centre, head and shoulders in three-quarter profile, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, gazes down the lane to the left, his eyes wide with astonishment and dawning, incredulous joy, lips parted. Far down the lane on the left, small and out of focus, the back view of a big boy in a patched brown jacket and a worn brown flat cap hurries away from him. Mood of amazed relief.",
-   "check": "Checked vs 6.1: Sinclair's astonished face in close-up, Kromer's back hurrying away down the same rope-makers' lane. NOT fully satisfied: the fleeing Kromer stands at x~0.15, outside the central 60% (may be cut on the desktop crop; Sinclair's face is at x~0.66), and Sinclair's head is turned toward the viewer rather than toward Kromer. A boat mast and water show in the far background at the left edge (small). Not regenerated: image credits ran out."
+   "uuid": "",
+   "scene": "Close-up from the side in the same narrow cobbled rope-makers' lane with coils of hemp rope hanging by a workshop door, plain daylight. A little right of centre, head and shoulders in three-quarter profile, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, gazes down the lane to the left, his eyes wide with astonishment and dawning, incredulous joy, lips parted. Far down the lane on the left, small and the back view of a big boy in a patched brown jacket and a worn brown flat cap hurries away from him. Mood of amazed relief.",
+   "check": ""
   },
   {
    "id": "dm0602",
@@ -1380,81 +1351,136 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.47,
-    0.33
+    0.43,
+    0.52
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.2,
-     "y": 0.08,
-     "rx": 0.17,
-     "ry": 0.08
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "10f5d996-26f6-4c6c-9d5a-979e1526b5a0",
-   "scene": "Medium two-shot at the foot of the stone steps in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, daylight. On the left, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, leans relaxed against the stone balustrade of the steps where he has been waiting, laughing kindly and a little amused. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, stands close in front of him, looking up urgently and pressing him with questions, one hand raised in a questioning gesture. Other pupils only as tiny distant figures in the background. Warm, relieved mood.",
-   "check": "Checked vs 6.2: in front of the Latin school (same portal, steps, lantern, autumn chestnut as dm0500/dm0108); Demian leans on the balustrade, smiling; Sinclair with satchel questions him urgently, hand raised; other pupils only small in the far background. Imperfection: the mourning band is on Demian's RIGHT sleeve (as in dm0509; left in dm0500/dm0502) (The text only says 'a black mourning band on the sleeve'; which arm is not stated.) Sinclair wears a small dark tie."
+   "uuid": "",
+   "scene": "Medium two-shot at the foot of the stone steps in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, daylight. On the left, a tall slender boy of about fourteen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, leans relaxed against the stone balustrade of the steps where he has been waiting, laughing kindly and a little amused. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, stands close in front of him, looking up urgently and pressing him with questions, one hand raised in a questioning gesture. Other pupils only as tiny distant figures in the background. Warm, relieved mood.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.1,
+     0.04,
+     0.76,
+     1
+    ]
+   }
   },
   {
    "id": "dm0603",
    "ch": 6,
    "at": 3,
-   "to": 6,
-   "alt": "어스름 저녁, 불 켜진 현관으로 달려오는 소년을 두 팔로 맞는 어머니, 울타리 너머로 등을 돌린 모자 쓴 그림자",
+   "to": 3,
+   "alt": "어머니에게 자물쇠가 망가지고 놀이용 칩이 든 저금통을 보여 주며 털어놓는 싱클레어",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.52,
+    0.525
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Medium shot in the bright spotless living room of a prosperous old burgher house about 1900, with white curtains at tall windows, polished wood furniture, a wall clock and a small harmonium against the wall, soft morning light. On the left, seated on a chair, a gentle mother in a high-collared pale dress leans forward, listening closely with a tender, moved, slightly puzzled face. In front of her, a little right of centre, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots; with both hands he holds out to her a small money box with a broken lock and an open lid, filled with coloured round game counters instead of coins; his eyes are moist but clear and relieved as he speaks to her. No one else in the room. Warm, forgiving mood.",
+   "check": "",
+   "shots": {
+    "3": [
+     0.14,
+     0.05,
+     0.9,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm0604",
+   "ch": 6,
+   "at": 4,
+   "to": 4,
+   "alt": "아버지와 어머니가 싱클레어의 머리를 쓰다듬으며 안도하는 장면",
    "tr": "fade",
    "fx": "",
    "f": [
-    0.72,
-    0.6
+    0.425,
+    0.5
    ],
-   "s": [
-    [
-     0.78,
-     0.5
-    ],
-    [
-     0.26,
-     0.62
-    ],
-    [
-     0.8,
-     0.3
-    ]
-   ],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.84,
-     "y": 0.3,
-     "rx": 0.08,
-     "ry": 0.2
-    },
-    {
-     "k": "sway",
-     "x": 0.3,
-     "y": 0.2,
-     "rx": 0.28,
-     "ry": 0.2
-    },
-    {
-     "k": "sway",
-     "x": 0.58,
-     "y": 0.62,
-     "rx": 0.08,
-     "ry": 0.15,
-     "g": 0.8
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "6.3 ‘다음 날 나는 어머니에게 갔다’ · 6.4 탕자의 귀향: 불 켜진 문 앞에서 소년을 안아 맞는 어머니. 6.4의 아버지는 그리지 않았다. 울타리 밖의 모자 쓴 그림자는 쫓겨난 크로머(6.0~6.2)로, 6.5 ‘두 번째 세계’ 대목에서 그쪽을 본다 → 새 그림(dm0603~dm0605)을 그리면 바꾼다.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c6)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+   "scene": "Medium group shot, glowing like a picture in a storybook, in the father's room of a prosperous old burgher house about 1900: a bookcase, a leather armchair, a window with white curtains, golden afternoon light. In the centre stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, his face lowered, relieved and moved. On the left, a dignified father with a short beard in a dark suit, seated in the armchair and leaning forward, strokes the boy's hair with one hand. On the right, a gentle mother in a high-collared pale dress, standing, lays her hand on the boy's head too. Both parents smile softly and breathe out as if freed from a long worry. No one else in the room. Tender, festive mood of homecoming.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.05,
+     0,
+     0.8,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm0605",
+   "ch": 6,
+   "at": 5,
+   "to": 5,
+   "alt": "밝은 거실 창가에 홀로 앉아 생각에 잠긴 싱클레어",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.73,
+    0.59
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Medium shot from the side in the bright spotless living room of a prosperous old burgher house about 1900, with white curtains at tall windows, polished wood furniture, a wall clock and a small harmonium against the wall, early evening. By the tall window, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, sits alone on a chair, half turned away from the warm room, looking out through the parted white curtain, his face thoughtful and uneasy, his hands still in his lap. Warm golden evening light fills the orderly room behind him; cool blue dusk from the street beyond the glass falls on his face. Nobody else in the room. Quiet, divided mood.",
+   "check": "",
+   "shots": {
+    "5": [
+     0.5,
+     0.22,
+     0.96,
+     0.96
+    ]
+   }
+  },
+  {
+   "id": "dm0606",
+   "ch": 6,
+   "at": 6,
+   "to": 6,
+   "alt": "학교 앞에서 데미안을 멀리하며 고개를 숙이고 지나가는 싱클레어",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.45,
+    0.55
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Wide shot of the cobbled yard in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, cool daylight. In the foreground, a little right of centre, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, walks away towards the viewer with his head lowered and his shoulders drawn in, his eyes glancing sideways, keeping his distance. In the middle distance, a little left of centre, by the stone steps, a tall slender boy of about fourteen with dark brown hair, a long, calm, strangely grown-up, still face with a steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, stands alone and looks calmly after him. A wide stretch of empty cobbles lies between them. No one else close by. Mood of avoidance and unspoken fear.",
+   "check": "",
+   "shots": {
+    "6": [
+     0.14,
+     0.1,
+     0.76,
+     1
+    ]
+   }
   },
   {
    "id": "dm0700",
