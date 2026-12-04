@@ -64,7 +64,7 @@
     - 명세: 장별 `sources/ill/spec/<dm|gb>NN.json`(id=`<책><장2자리><첫 문단2자리>`, at·to·alt·tr 전환(fade·dark·push·slide)·fx·f·s·live·scene·check·img 다른 그림 다시 쓰기·wind·people·off 쉬는 그림) → `python3 sources/ill/tools/build_ill.py dm demian <그림 폴더>`(문제가 있으면 쓰지 않음) → `sources/<책>-ill.json` → `python3 scripts/apply_ill.py app/book-<id>.js sources/<책>-ill.json`으로 책 데이터에 적용(사람 자리 `sources/<책>-people.json`을 함께 읽는다).
   - 3판(펼친 책·쪽 넘김)은 `backup/v3-book/`에 보관.
 - 음악: 저작권이 끝난 실제 연주 녹음만(Musopen String Quartet, archive.org `MusopenCollectionAsFlac` = Public Domain Mark 1.0). 신시사이저·AI 생성 음악은 쓰지 않는다.
-  - `BOOK.tracks={id:{t 곡 이름, by 작곡가, perf 연주, src 'music/<id>.mp4', url 출처, lic}}`, `BOOK.playlists`(scene = 장면 따라 듣기, cover '@3' = 3장 첫 그림), 장면 `scene[i].bgm` 곡·`amb` 환경음(rain·wind·fire, 녹음 아래 작게).
+  - `BOOK.tracks={id:{t 곡 이름, by 작곡가, perf 연주, src 'music/<id>.mp4', url 출처, lic}}`, `BOOK.playlists`(scene = 장면 따라 듣기, cover '@3' = 3장 첫 그림), 장면 `scene[i].bgm` 곡. 환경음(rain·wind·fire, 녹음 아래 작게)은 **그림마다** `pics[].amb`(명세의 `amb`)로 정한다: 그 그림에 비·바람·불이 실제로 보일 때만. 없으면 리더가 fx `rain`→빗소리, `embers`→장작 소리만 추정하고 나머지는 조용하다(2026-12-04 사용자: ‘배경이 비도 아닌데 빗소리’). 장 전체에 거는 `scene[i].amb`는 그림 없는 장에서만 쓴다.
   - 처리: 앞뒤 무음 다듬기 → 통합 음량 -20 LUFS(실피크 -1 dBTP 이하) → AAC 128k, MP4 그릇(.mp4, faststart: 아티팩트가 .m4a를 받지 않음). 출처·md5·처리는 `sources/music.json`.
   - 책의 시대와 원작에 근거해 고른다: 데미안은 독일·오스트리아·체코 현악 사중주(모차르트·하이든·베토벤·멘델스존·수크), 개츠비는 드보르자크가 미국에서 쓴 「아메리카」(1893)와 보로딘. 플레이리스트 설명의 사실(작곡 연도·헌정 등)은 출처로 확인한 것만.
 - 풀이(`BOOK.gloss=[{w 낱말, ch 장, k 종류(종교·시대·말뜻·흐름·인물), d 설명}]`): 요즘 독자에게 낯선 말·종교 용어·시대 배경·빠르게 건너뛴 전개를 형광펜으로 표시하고, 누르면 ‘편집부 풀이’ 카드. 장마다 낱말의 첫 등장에만. 설명은 원문·사전으로 확인한 사실만(근거: `sources/*-gloss.json`).

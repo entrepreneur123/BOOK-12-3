@@ -100,7 +100,8 @@
   ],
   "scene": "Medium shot, evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. Left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth kneels on the threadbare carpet in front of the fireplace, where a wood fire has just begun to burn; he turns his head over his shoulder and beckons with one raised hand, calling him over. Right of centre, a few steps away, stands a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, hesitant and curious, looking at him. Only these two people. Warm flickering firelight, bookshelves in indigo shadow.",
   "uuid": "01eaf023-ac99-4206-9a9d-b402f34d8e87",
-  "check": "OK. Pistorius kneels at the freshly lit fire and beckons; Sinclair stands at right looking at him; two people only; same book-lined room. Imperfection: Pistorius smiles broadly (text gives no expression); Sinclair stands at x~0.69-0.86, so the desktop crop cuts part of his back (face stays visible with f=0.5). Mantel clock without readable numerals."
+  "check": "OK. Pistorius kneels at the freshly lit fire and beckons; Sinclair stands at right looking at him; two people only; same book-lined room. Imperfection: Pistorius smiles broadly (text gives no expression); Sinclair stands at x~0.69-0.86, so the desktop crop cuts part of his back (face stays visible with f=0.5). Mantel clock without readable numerals.",
+  "amb": "fire"
  },
  {
   "id": "dm1003",
@@ -133,7 +134,8 @@
   "scene": "Low shot from floor level, night, in a dark book-lined room: seen from behind, two figures lie on their stomachs side by side on a threadbare carpet, propped on their elbows, silently facing an open stone fireplace in the centre of the picture. On the left a stocky, broad-shouldered young man with tousled dark hair in a worn dark jacket; on the right a lanky youth with dark-blond hair in a dark grey student's jacket. In the hearth, above a bed of glowing embers, one thin, slender flame shoots straight up, and inside this flame the fire itself faintly forms the shape of a bird with the yellow head of a sparrow-hawk. The fire is the only light; shelves of old books vanish into indigo darkness. Still, dreamlike mood.",
   "uuid": "a76f9932-2387-4bd5-89be-73c8657c611e",
   "check": "OK for the text: two figures lying on their stomachs from behind (dark-haired stocky one left, dark-blond youth right); one slender flame above embers shaped as a bird with a yellow hawk head. IMPERFECTION (invented detail): a dog sleeping in the dark at the far right edge (x~0.93, y~0.72), not in the text; barely visible and outside the desktop crop. Not regenerated (credits ran out); regenerate with 'no animals' if strictness requires. 오른쪽 끝(본문에 없는 동물)을 10% 잘라 냄.",
-  "_cropped": 1
+  "_cropped": 1,
+  "amb": "fire"
  },
  {
   "id": "dm1004",
@@ -170,7 +172,8 @@
   ],
   "scene": "Medium two-shot from the side, another evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. The two sit on the threadbare carpet facing each other, the burning fireplace in the centre between and behind them. On the left, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, sitting bolt upright, frightened, eyes wide, one hand half raised in protest, speaking. On the right, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, sitting calmly with one arm resting on his raised knee, looking straight at the youth with a steady, earnest gaze. Only these two people. Flickering gold firelight on their faces, bookshelves in indigo shadow.",
   "uuid": "9b307aba-fc93-4355-af3e-662add72b857",
-  "check": "OK. Two-shot at the burning fire: Sinclair left, alarmed, hand raised, speaking (10.4); Pistorius right, calm, steady gaze (10.5, camera point s). Two people only, hands well formed. Imperfection: Sinclair looks a little younger (about 15-16) than in dm1006; Pistorius wears a dark tie instead of a loose neckcloth. Sitting on the carpet is a neutral choice (the text does not give their posture on this day)."
+  "check": "OK. Two-shot at the burning fire: Sinclair left, alarmed, hand raised, speaking (10.4); Pistorius right, calm, steady gaze (10.5, camera point s). Two people only, hands well formed. Imperfection: Sinclair looks a little younger (about 15-16) than in dm1006; Pistorius wears a dark tie instead of a loose neckcloth. Sitting on the carpet is a neutral choice (the text does not give their posture on this day).",
+  "amb": "fire"
  },
  {
   "id": "dm1006",
@@ -202,7 +205,8 @@
   ],
   "scene": "Close-up portrait, night, firelight: the head and shoulders of a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie, in the centre of the frame. One side of his face is lit warm gold by an unseen wood fire, the other side lies in deep indigo shadow. He has fallen silent: lips closed, eyes wide and lowered, the look of someone struck in his most secret place and unable to answer. Behind him, out of focus, tall shelves of old leather-bound books in darkness. No other person in the picture. Still, shaken, inward mood.",
   "uuid": "03d57184-a24d-4143-a351-4fc219f56189",
-  "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible."
+  "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible.",
+  "amb": "fire"
  },
  {
   "id": "dm1007",
@@ -227,6 +231,7 @@
   ],
   "scene": "Wide high-angle shot from behind and above, late at night, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace where the wood fire has burned down to a low bed of dull red embers in the middle of the far wall and a threadbare carpet in front of the hearth; the room is almost dark. On the carpet before the hearth sit two figures: left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, turned toward his companion, speaking softly, his face half lit by the embers; right of centre, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, chin resting on his hand, gazing into the dying embers, lost in thought. Only these two people. Bookshelves sinking into indigo darkness. Quiet, meditative mood.",
   "uuid": "ae127ea3-92c3-43a5-8c2c-3ca5d970eb31",
-  "check": "OK. High-angle wide shot from behind, room almost dark, fire sunk to red embers; Pistorius (left) turned to Sinclair (right), who sits with his hand at his chin. Two people only. Picture is very dark overall; faces are not readable (seen from behind/above)."
+  "check": "OK. High-angle wide shot from behind, room almost dark, fire sunk to red embers; Pistorius (left) turned to Sinclair (right), who sits with his hand at his chin. Two people only. Picture is very dark overall; faces are not readable (seen from behind/above).",
+  "amb": "fire"
  }
 ]

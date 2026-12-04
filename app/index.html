@@ -799,7 +799,7 @@ function liven(k){const c=PAGES[cur],x=c.pics[k],pic=stage.querySelector('.scene
  const sm=SC[cur].m;Live.attach(pic,pic.querySelector('img'),x.m||(k===0&&sm&&sm.length?sm:null)||MDEF);FX.set(x.fx??SC[cur].fx??'',pic);motion()}
 /* 그림이 바뀔 때: 새 그림을 조금 다가선 자리에서 겹쳐 드러내며 제자리로 물러나게(밀려 들어오는 전환), 다 드러나면 옛 그림을 치운다 */
 function showPic(j,sh){
- const c=PAGES[cur],x=c.pics[j];PK=j;
+ const c=PAGES[cur],x=c.pics[j];PK=j;Music.setAmb(ambOf(cur,j));
  const oldS=[...stage.querySelectorAll('.scene')],oldB=[...bd.querySelectorAll('.scene')],first=!oldS.length,mv=moving(),tr=first||!mv?'':(x.tr||'fade');
  /* 전환: fade 겹쳐 밀려 들어옴 · push 같은 장면으로 바싹 다가섬 · slide 옆에서 따라 들어옴 · dark 어둠을 한 번 거쳐(시간·장소가 건너뛸 때) */
  const zl=zMax(x)*1.1,from=tr==='push'?{p:sh.p,z:Math.min(sh.z*1.22,zl)}:tr==='slide'?{p:[Math.min(1,sh.p[0]+(wide?.18:.12)),sh.p[1]],z:Math.min(sh.z*1.05,zl)}:{p:sh.p,z:Math.min(sh.z*1.07,zl)};
@@ -989,8 +989,12 @@ const FX=(()=>{
    <audio>로 받아 바로 재생을 시작하고(스트리밍), 소리는 WebAudio로 이어 음량·교차 페이드를 맡긴다(아이폰은 audio.volume이 듣지 않는다).
    곡 정보: t 곡 이름, by 작곡가, perf 연주, src 파일, url 출처, lic 이용 조건. 환경음(rain·wind·fire)은 장면(BOOK.scene[i].amb)이 정한다 */
 const trackLabel=t=>[t.by,t.perf].filter(Boolean).join(' · ');
+/* 환경음은 지금 보이는 그림이 정한다: 그림의 amb(rain·wind·fire, ''=없음)가 있으면 그대로, 없으면 그림에 비(fx rain)나 불티(fx embers)가 있을 때만.
+   장 전체에 깔던 예전 방식은 비 없는 장면에서도 빗소리가 나서 버렸다. 그림이 없는 장만 장면(scene)의 amb를 쓴다 */
+function ambOf(i,j){const c=PAGES[i],P=c&&c.pics;if(!(P&&P.length))return(SC[Math.min(i,SC.length-1)]||{}).amb||null;const x=P[Math.max(0,j)]||P[0];
+ if(x.amb!==undefined)return x.amb||null;const f=(x.fx||'').split(':')[0];return f==='rain'?'rain':f==='embers'?'fire':null}
 const Music=(()=>{
- let ac,master,v=null,tr=null,on=false,offT=0,level=.5,amb=null,want=null,NB=null,errs=0;
+ let ac,master,v=null,tr=null,on=false,offT=0,level=.5,amb=null,want=null,NB=null,errs=0,ambT=0;
  const R=Math.random,FADE=2.2;
  let onEnded=null;
  function init(){
@@ -1033,7 +1037,7 @@ const Music=(()=>{
  function crackle(){if(!on||!amb||amb.type!=='fire')return;const t=ac.currentTime+.05,s=ac.createBufferSource(),f=ac.createBiquadFilter(),gn=ac.createGain(),d=.008+R()*.025;s.buffer=NB;f.type='highpass';f.frequency.value=1600+R()*2000;gn.gain.setValueAtTime(0,t);gn.gain.linearRampToValueAtTime(.02+R()*.06,t+.002);gn.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(f).connect(gn).connect(master);s.start(t,R()*1.9,d+.01)}
  return{
   get on(){return on},
-  get stat(){return v?{src:v.track.src,t:+v.a.currentTime.toFixed(1),dur:+(v.a.duration||0).toFixed(1),paused:v.a.paused,ready:v.a.readyState,errs}:{errs}},
+  get stat(){return v?{src:v.track.src,t:+v.a.currentTime.toFixed(1),dur:+(v.a.duration||0).toFixed(1),paused:v.a.paused,ready:v.a.readyState,errs,amb:amb&&amb.type}:{errs,amb:amb&&amb.type}},
   set onEnded(f){onEnded=f},
   async play(track){
    if(!ac)init();const res=ac.resume();clearTimeout(offT);
@@ -1048,7 +1052,8 @@ const Music=(()=>{
    offT=setTimeout(()=>{if(!on){if(v)v.a.pause();ac.suspend().catch(()=>{})}},800);if('mediaSession' in navigator)navigator.mediaSession.playbackState='paused'},
   vol(x){level=x*.9;if(ac&&on)master.gain.setTargetAtTime(level,ac.currentTime,.25)},
   amb(){if(ac&&on){if(S.amb)startAmb(want);else stopAmb()}},
-  setAmb(t){want=t||null;this.amb()}
+  /* 그림이 바뀔 때마다 부르므로, 빠르게 스크롤해 지나가는 그림에서는 소리를 켰다 껐다 하지 않게 잠깐 머문 뒤에 바꾼다 */
+  setAmb(t,now){t=t||null;clearTimeout(ambT);if(t===want&&(!ac||!on||(amb?amb.type:null)===(S.amb?t:null)))return;const go=()=>{want=t;this.amb()};if(now)go();else ambT=setTimeout(go,1200)}
  };
 })();
 if(/[?&]debug\b/.test(location.search))window.__M=Music;   /* 점검용(주소에 ?debug) */
@@ -1061,7 +1066,7 @@ const Player=(()=>{
  function trackId(){const p=pl();if(!p.tracks)return manual||SC[Math.min(cur,SC.length-1)].bgm;return p.tracks[ti%p.tracks.length]}
  async function start(){
   if(none())return;
-  Music.setAmb((SC[Math.min(cur,SC.length-1)]||{}).amb);
+  Music.setAmb(ambOf(cur,PK),true);
   try{await Music.play(TR[trackId()])}
   catch(e){console.warn('music',e);toast('음악을 재생하지 못했어요. 한 번 더 눌러 주세요')}
   ui();
@@ -1093,7 +1098,7 @@ const Player=(()=>{
  return{start,stop,ui,choose,trackId,pl,list,
   toggle(){Music.on?stop():start()},
   nextTrack(){if(none())return;const p=pl();if(p.tracks)ti++;else{const l=list(p),k=l.indexOf(trackId());manual=l[(k+1)%l.length]}start()},
-  follow(){if(none())return ui();if(cur!==lastCh){lastCh=cur;manual=null}Music.setAmb((SC[Math.min(cur,SC.length-1)]||{}).amb);if(Music.on&&!pl().tracks)Music.play(TR[trackId()]).then(ui,()=>{});else ui()}};
+  follow(){if(none())return ui();if(cur!==lastCh){lastCh=cur;manual=null}Music.setAmb(ambOf(cur,PK));if(Music.on&&!pl().tracks)Music.play(TR[trackId()]).then(ui,()=>{});else ui()}};
 })();
 /* 장면 따라 듣기에서 이 곡이 흐르는 장(표지·I·II…) */
 function scenesOf(k){const n=SC.map((s,i)=>s.bgm===k?(i?ROM[i]:'표지'):null).filter(Boolean);return n.length>3?n.slice(0,3).join('·')+' 외':n.join('·')}

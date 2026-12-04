@@ -92,7 +92,8 @@
   "scene": "Medium two-shot in the middle of a cobbled suburban street of an old German university town on a windy autumn night, about 1913. Gas street lamps flicker, dry leaves whirl, coat tails blow. Left of centre, seen at a three-quarter angle from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, stands waiting, startled and glad. Right of centre, striding up to him without slowing, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit, a thin walking stick hooked over his arm, has just taken off his soft dark felt hat and holds it lifted in greeting; lamplight falls on his broad, bright forehead. Gabled houses, a few lit windows, ragged racing clouds. No other people.",
   "uuid": "377cd081-1dd9-434a-b8b6-e2dfdda38cdd",
   "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine.",
-  "wind": 1.6
+  "wind": 1.6,
+  "amb": "wind"
  },
  {
   "id": "dm1202",
@@ -147,7 +148,8 @@
   "scene": "Wide shot from behind, the same windy autumn night. Two young men walk side by side away from the viewer down a long tree-lined avenue at the edge of the old German university town, deep in talk. On the left, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit and a soft dark felt hat, a thin walking stick hooked over his arm, gestures calmly with one hand as he speaks. On the right, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bareheaded, turns his head towards him, listening. Gas lamps recede into the distance, pools of gold light on the cobbles; branches bend in the wind, leaves fly, ragged clouds race across a deep indigo sky. No other people.",
   "uuid": "4b580553-52df-4be1-9f8e-54ac6eaee1ba",
   "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet.",
-  "wind": 1.5
+  "wind": 1.5,
+  "amb": "wind"
  },
  {
   "id": "dm1203",
@@ -193,7 +195,8 @@
   ],
   "scene": "Medium-wide shot at the open front door of a small, bright villa hidden among tall rain-grey trees, on an autumn afternoon of soft, steady rain. In the doorway at centre right stands a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, looking down at her visitor, her gaze full and welcoming. At centre left, on the wet stone step, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bows low over her hand, which he holds in both of his, and kisses it reverently. Warm golden light glows from the wood-panelled hall behind her; fine rain falls on the garden path, dripping shrubs and yellow leaves at the left. Mood of homecoming. No other people.",
   "uuid": "7b7d4b2d-5b0e-4262-9b8a-f71babe877e5",
-  "check": "12.3: soft autumn rain over the garden (left half), yellow leaves; open front door; Frau Eva tall in a plain dark high-collared dress, dark hair pinned up, smiling down like a mother; Sinclair in a wet dark overcoat bows and kisses her hand, holding it in both of his. Exactly two people. Warm hall behind her (orig.: door opens into a small warm wood-panelled hall). Water and hills behind the garden (orig.: the garden lies by the river; neutral here). The bird painting of the original hall is not in the condensed text and is not shown. Eva's face is at x 0.67, the kiss at 0.50."
+  "check": "12.3: soft autumn rain over the garden (left half), yellow leaves; open front door; Frau Eva tall in a plain dark high-collared dress, dark hair pinned up, smiling down like a mother; Sinclair in a wet dark overcoat bows and kisses her hand, holding it in both of his. Exactly two people. Warm hall behind her (orig.: door opens into a small warm wood-panelled hall). Water and hills behind the garden (orig.: the garden lies by the river; neutral here). The bird painting of the original hall is not in the condensed text and is not shown. Eva's face is at x 0.67, the kiss at 0.50.",
+  "amb": "rain"
  },
  {
   "id": "dm1204",
