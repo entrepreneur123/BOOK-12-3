@@ -15,7 +15,7 @@ from simplify_faces import strokes, detect
 ap = argparse.ArgumentParser(); ap.add_argument('src'); ap.add_argument('dst')
 ap.add_argument('--radii', default='7,3.5,1.8,1.1'); ap.add_argument('--mix', type=float, default=.38)   # 붓질 위에 매끈한 밑그림을 얼마나 되살릴지
 ap.add_argument('--sat', type=float, default=.88); ap.add_argument('--warm', type=float, default=.06); ap.add_argument('--dark', type=float, default=.10)
-ap.add_argument('--faces', default=''); ap.add_argument('--detect', default=''); ap.add_argument('--face', type=float, default=.02); ap.add_argument('--min', type=int, default=14)
+ap.add_argument('--faces', default=''); ap.add_argument('--detect', default=''); ap.add_argument('--face', type=float, default=.02)  # 얼굴 흐림은 쓰지 않는 쪽으로 정함: 얼굴은 face_planes.py; ap.add_argument('--min', type=int, default=14)
 a = ap.parse_args()
 im = cv2.imread(a.src, cv2.IMREAD_COLOR); h, w = im.shape[:2]
 rng = np.random.default_rng(7)

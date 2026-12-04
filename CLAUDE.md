@@ -48,8 +48,8 @@
   - 장마다 그림 여러 장: `ch.pics=[{at 문단 번호, img, cap, f:[x,y], w, h, s:[[x,y],…] 관심점, m 움직임, fx 입자}]`. 그림 비율은 w·h대로, 자를 때 남길 곳은 f(0~1). `s`와 `img/b/` 흐린 사본은 `python3 scripts/scene_points.py <img 폴더> sal.json`(돌출 지점 계산 + 대칭 패딩 뒤 가우스 흐림, `<img 폴더>/b/`에 저장) → `python3 scripts/apply_points.py sal.json app/book-*.js`로 넣는다. pics[0]에 m이 없으면 `scene[i].m`을 쓴다.
   - 원문 표시: 본문에 점선 밑줄을 긋지 않는다(스크롤하다 잘못 눌리는 문제). ⟦⟧ 문장의 원문은 설정(Aa) 「○○어 원문 함께 보기」로 문장 아래에 펼친다. 형광펜 풀이는 스크롤 직후 350ms 안의 누름을 무시한다.
   - 그림(2026-12-04 사용자 결정으로 바뀜): 명화만 쓰니 장면과 어긋나 어색하다 → **문단 장면에 맞춘 AI 생성 삽화**를 쓴다. 아직 삽화가 없는 문단에만 예전 미술관 퍼블릭 도메인 작품(캡션: 작가 〈원제〉 연도 · 소장처, 출처 `sources/*-art.json`)이 남는다. AI 삽화임은 책 소개와 표지 안내(`BOOK.art`·`artNote`)에 밝힌다.
-    - 화풍(2026-12-04 사용자 최종 결정, 앞으로의 모든 고전 공통): **19세기 사실주의 서사 유화** 느낌(사용자 예시: 레핀 〈아무도 기다리지 않았다〉, 예임스, 푸키레프). 방·거리를 중간 거리에서 보고 인물은 전신, 차분하고 따뜻한 색조, 붓 면으로 뭉친 묘사. **얼굴이 핵심 문제**: 또렷하고 매끈한 ‘AI 얼굴’은 거부감을 준다 → 얼굴은 화면에서 작게, 부드럽게 흐리게(이목구비는 명암 덩어리로만. 눈동자 반짝임·속눈썹·홍조·주근깨 금지, 얼굴 근접 샷 금지). 화풍 문단은 `sources/ill/styles-v2.json`의 `G`(기본값), 장면 프롬프트 220장은 `sources/ill/prompts-v2.json`(`sources/ill/tools/make_prompts.py`). F(펜·수채 + 부드러운 얼굴)는 그 직전 결정.
-    - 이미 그린 펜·수채 삽화의 처리: `scripts/simplify_faces.py`(YuNet으로 얼굴을 찾아 살갗 안만 붓질로 다시 칠함) → `scripts/oil_paint.py <in> <out> --faces yunet.onnx --detect <원본>`(그림 전체를 유화 붓질로 다시 칠하고 차분한 바니시 색조, 얼굴은 `--face .02`만큼 부드럽게 흐림. .03을 넘기면 얼굴을 지운 것처럼 보인다). 후처리는 밑그림을 못 바꾸므로 얼굴이 화면을 채우는 근접 장면은 명세에 `off`(이유)를 달아 쉬게 하고 다시 그린다(쉬는 그림의 문단은 앞 그림이 이어받음).
+    - 화풍(2026-12-04 사용자 최종 확정, 앞으로의 모든 고전 공통): **차분한 사실주의 유화 느낌 + 묘사를 줄인 얼굴**. 사용자 예시는 레핀 〈아무도 기다리지 않았다〉·예임스·푸키레프의 서사 유화와 르누아르·페르메이르의 얼굴, 확정 견본은 처리한 dm0601. 문제는 늘 얼굴이었다: 또렷하고 매끈한 ‘AI 얼굴’은 거부감을 주고, 흐리게 뭉갠 얼굴도 싫어한다(‘너무 흐려’). 얼굴은 **흐리지 않고 묘사만 줄인다**(속눈썹·눈동자 반짝임·잔주름·주근깨를 지우고 살갗을 몇 개의 붓 면으로).
+    - 만드는 순서: ① F 화풍(1판의 선명한 펜·수채 삽화, `sources/ill/styles-v2.json`의 `F`, 프롬프트는 `sources/ill/tools/make_prompts.py <id>`)으로 생성 → ② `python3 scripts/oil_paint.py <in> <out>`(그림 전체를 유화 붓질로 다시 칠하고 채도를 조금 빼 따뜻한 바니시 색조. 얼굴 흐림 옵션 `--faces`는 쓰지 않는다) → ③ `python3 scripts/face_planes.py <yunet.onnx> <원본> <②의 결과> <out>`(원본 얼굴에서 가는 선과 반짝임만 지우고 면으로 뭉쳐 ②의 색조로 얹음). 그림 한 장에 20초쯤 걸린다. `scripts/simplify_faces.py`(붓질로 얼굴 다시 칠하기)는 예전 방식이고 지금은 붓질 함수와 얼굴 검출만 빌려 쓴다.
     - 장면: 그 문단에 있는 것만 그린다(없는 인물·사물·동물·사건 금지). 인물은 고정 묘사를 글자 그대로 되풀이해 장마다 같은 사람으로 보이게 한다. 그린 뒤 문단과 대조해 검수한다.
     - 생성기: **추가 결제가 드는 것은 쓰지 않는다**(Vercel AI Gateway 등 종량 과금 금지). 지금은 Figma 이미지 생성(요금제 안의 일일 한도, 하루 약 76장, 매일 00:00 UTC 재설정). 다른 프로젝트 전용 계정·프로젝트(예: Magic Patterns의 GRID CLASH)는 건드리지 않는다. ElevenLabs는 배경음악·성우 전용.
     - 명세: 장별 `sources/ill/spec/<dm|gb>NN.json`(id=`<책><장2자리><첫 문단2자리>`, at·to·alt·tr 전환(fade·dark·push·slide)·fx·f·s·live·scene·off 쉬는 그림) → `sources/ill/tools/build_ill.py` → `sources/<책>-ill.json` → `python3 scripts/apply_ill.py`로 책 데이터에 적용.
@@ -71,5 +71,5 @@
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
 - `scripts/apply_ill.py` — 삽화 명세(`sources/<책>-ill.json`)를 책 데이터의 `pics`·표지에 적용. `sources/ill/` — 삽화 지침·화풍·장면 프롬프트·장별 명세·도구.
-- `scripts/simplify_faces.py`·`scripts/oil_paint.py` — 삽화 얼굴 다시 칠하기, 그림 전체를 사실주의 유화 느낌으로 다시 칠하기(얼굴 흐림 포함).
+- `scripts/oil_paint.py`·`scripts/face_planes.py`·`scripts/simplify_faces.py` — 삽화 전체를 사실주의 유화 느낌으로 다시 칠하기, 얼굴 묘사 줄이기(흐리지 않음), 얼굴 검출·붓질 함수.
 - `scripts/scene_points.py`·`scripts/apply_points.py` — 그림마다 카메라 관심점 `s`와 흐린 배경 사본(`img/b/`)을 만들고 책 데이터에 넣는다.

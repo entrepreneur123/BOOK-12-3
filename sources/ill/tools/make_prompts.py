@@ -51,7 +51,7 @@ def clean(sc):
     for a, b in STRIP: sc = re.sub(a, b, sc)
     return re.sub(r'  +', ' ', sc).strip()
 
-def prompt(row, variant='G'):
+def prompt(row, variant='F'):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
     book = 'demian' if row['id'].startswith('dm') else 'gatsby'
     return st[book][variant] + '\n\nScene: ' + row['scene']
@@ -60,7 +60,7 @@ if __name__ == '__main__':
     rows = scenes()
     if len(sys.argv) > 1:
         r = next(x for x in rows if x['id'] == sys.argv[1])
-        print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else 'G'))
+        print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else 'F'))
     else:
         out = os.path.join(ROOT, 'prompts-v2.json')
         json.dump(rows, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
