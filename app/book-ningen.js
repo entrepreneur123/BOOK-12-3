@@ -4,7 +4,8 @@
    ⟪…⟫ 핵심 문장, ⟪!…⟫ 반전 문장.
    note : 「지금, 나에게」 — 편집자가 쓴 현대인을 위한 해설(다자이의 말이 아님).
    머리말·후기의 ‘나’는 평서체, 요조의 수기 세 편은 원문의 です·ます체를 따라 경어체로 옮겼다.
-   qAt : 인용 카드가 들어갈 문단 위치. 그림·음악은 아직 없음(글 먼저 내는 책: scene.t = 장의 바탕색). */
+   qAt : 인용 카드가 들어갈 문단 위치. 그림은 아직 없음(글 먼저 내는 책: scene.t = 장의 바탕색). 음악은 아래 tracks(플레이리스트는 리더가
+   그림 없는 책의 표지를 그릴 수 있게 된 뒤에 연다). */
 window.BOOK = {
 id:'ningen',
 title:'인간 실격',
@@ -242,10 +243,35 @@ after:{
  ]
 },
 scene:[
- {t:'#16181c',fx:''},{t:'#1a1a1c',fx:''},{t:'#1c1a17',fx:''},{t:'#1d1712',fx:''},{t:'#13202a',fx:''},{t:'#1a1820',fx:''},{t:'#0f1b26',fx:''},
- {t:'#1b1916',fx:''},{t:'#1a1d1a',fx:''},{t:'#201913',fx:''},{t:'#16161f',fx:''},{t:'#1a1d22',fx:''},{t:'#141a18',fx:''},{t:'#1b1a17',fx:''}
+ {t:'#16181c',fx:'',bgm:'d958b'},
+ {t:'#1a1a1c',fx:'',bgm:'d958b'},
+ {t:'#1c1a17',fx:'',bgm:'d784b'},
+ {t:'#1d1712',fx:'',bgm:'lv18d'},
+ {t:'#13202a',fx:'',bgm:'k421a'},
+ {t:'#1a1820',fx:'',bgm:'lv18d'},
+ {t:'#0f1b26',fx:'',bgm:'d959b'},
+ {t:'#1b1916',fx:'',bgm:'d784b'},
+ {t:'#1a1d1a',fx:'',bgm:'d958b'},
+ {t:'#201913',fx:'',bgm:'k465b'},
+ {t:'#16161f',fx:'',bgm:'k421a'},
+ {t:'#1a1d22',fx:'',bgm:'d959b'},
+ {t:'#141a18',fx:'',bgm:'pat4'},
+ {t:'#1b1a17',fx:'',bgm:'d958b'}
 ],
-tracks:{},
+/* 음악: Musopen이 2012년 후원 모금으로 녹음해 퍼블릭 도메인으로 내놓은 실제 연주(archive.org 'MusopenCollectionAsFlac', Public Domain Mark 1.0).
+   원작에는 곡 이름이 나오지 않는다(후기의 ‘레코드의 바이올린 소리’뿐). 그래서 ‘요조가 들은 곡’이 아니라 수기의 결에 맞춰 골랐다:
+   혼자 쓰는 고백에는 피아노 한 대의 느린 악장(슈베르트 D.958·D.959는 1828년 그가 세상을 떠나기 몇 달 전에 쓴 소나타, D.784는 1823년 2월),
+   익살 뒤의 불안에는 단조의 현악(모차르트 K.421, 베토벤 「라 말린코니아」), 마지막 수기에는 차이콥스키 「비창」의 끝 악장.
+   출처·md5·음량 처리는 sources/music.json. 장면(scene[i].bgm)이 장마다 곡을 고른다. */
+tracks:{
+ d958b:{t:"피아노 소나타 다단조 D.958 2악장 아다지오",by:'슈베르트',perf:'Paul Pitman',src:'music/d958b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ d959b:{t:"피아노 소나타 가장조 D.959 2악장 안단티노",by:'슈베르트',perf:'Paul Pitman',src:'music/d959b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ d784b:{t:"피아노 소나타 가단조 D.784 2악장 안단테",by:'슈베르트',perf:'Paul Pitman',src:'music/d784b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ pat4:{t:"교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소",by:'차이콥스키',perf:'Czech National Symphony Orchestra',src:'music/pat4.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ lv18d:{t:"현악 사중주 6번 4악장 「라 말린코니아(우울)」",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18d.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ k421a:{t:"현악 사중주 15번 라단조 1악장 알레그로 모데라토",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ k465b:{t:"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+},
 playlists:[],
 authorShort:'다자이',
 authorEn:'Osamu Dazai',
