@@ -37,7 +37,7 @@ for ch, S in specs.items():
         p = {'id': x['id'], 'ch': ch, 'at': x['at'], 'to': to, 'alt': x['alt'], 'tr': x.get('tr', 'fade'), 'fx': x.get('fx', base.get('fx', '') if src else ''),
              'f': x.get('f', [.5, .5]), 's': s, 'live': x.get('live', base.get('live', [])), 'w': wh[0], 'h': wh[1],
              'uuid': x.get('uuid') or o.get('uuid', ''), 'scene': x.get('scene') or o.get('scene', ''), 'check': x.get('check', '')}
-        for k in ('img', 'wind', 'people', 'src', 'off'):
+        for k in ('img', 'wind', 'people', 'src', 'off', 'amb', 'shots'):
             if x.get(k) is not None: p[k] = x[k]
         pics.append(p)
 note = old.get('_note') or '본문 장면에 맞춰 그린 삽화의 명세.'

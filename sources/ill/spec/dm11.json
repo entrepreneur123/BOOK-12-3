@@ -166,7 +166,8 @@
   "scene": "Wide establishing shot, deep winter night with a strong wind, about 1911. In the centre stands a half-built brick house at the edge of town with bare walls, empty window openings and a gaping black door opening without a door, heaps of bricks partly covered with grey snow, sand and rubble around it. In the centre foreground, seen from behind, a lanky youth with dark-blond hair in a dark overcoat and long dark trousers, his coat and hair blown by the wind, walks as if driven toward the black door opening, only a few steps away from it. No other person is visible. Heavy grey night sky, a single faint street lamp far away in the background, cold slate-blue and grey tones, the snow on the brick heaps a dull grey. Uneasy, sleepwalking mood.",
   "uuid": "1acfbb46-558f-4005-a0a6-d48888810fb1",
   "check": "OK. Night, windy; half-built brick house with a black door opening and empty windows; brick heaps under snow; Sinclair alone from behind, coat blown, a few steps from the door. The moment 'someone rose in the dark: Knauer' is shown in dm1105. Extras: scaffolding, ladder, wheelbarrow, a far street lamp and church spire. Imperfections: the snow is whiter than 'grey', and faint wind-driven flakes are visible near the building (the text mentions lying snow and wind, not snowfall) - no 'snow' fx given.",
-  "wind": 1.3
+  "wind": 1.3,
+  "amb": "wind"
  },
  {
   "id": "dm1105",
@@ -211,7 +212,8 @@
    0.4
   ],
   "s": [],
-  "check": "11.7 ‘어느 일요일 그의 서재에서’: 10장의 서재 그림 dm1004(벽난로 앞의 두 사람)를 다시 쓴다."
+  "check": "11.7 ‘어느 일요일 그의 서재에서’: 10장의 서재 그림 dm1004(벽난로 앞의 두 사람)를 다시 쓴다.",
+  "amb": "fire"
  },
  {
   "id": "dm1108",
@@ -225,6 +227,7 @@
    0.5
   ],
   "s": [],
-  "check": "11.8 ‘그는 장작을 한 개비 더 넣고 조용히 말했다’: 10장의 dm1007(잦아든 불 앞의 두 사람)을 다시 쓴다."
+  "check": "11.8 ‘그는 장작을 한 개비 더 넣고 조용히 말했다’: 10장의 dm1007(잦아든 불 앞의 두 사람)을 다시 쓴다.",
+  "amb": "fire"
  }
 ]
