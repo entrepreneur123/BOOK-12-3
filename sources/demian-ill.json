@@ -2820,219 +2820,205 @@
    "ch": 13,
    "at": 0,
    "to": 0,
-   "alt": "구름 사이에서 세계라는 알을 깨고 나오는 거대한 새",
+   "alt": "비 오는 산 쪽 들판, 바람이 구름으로 빚어낸 거대한 새가 하늘로 날아가는 것을 올려다보는 싱클레어",
    "tr": "dark",
-   "fx": "",
+   "fx": "rain",
    "f": [
     0.5,
-    0.45
+    0.5
    ],
    "s": [],
    "live": [],
    "w": 1280,
-   "h": 960,
-   "uuid": "23bcf584-dc63-4722-9aa6-bbf01bf3519e",
-   "scene": "Wide shot from behind at dusk. At the centre, small in a wide landscape and seen from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, walks alone along a narrow winding footpath across open, gently rolling country, the path ahead of him fading into dim blue distance. Tall grass on both sides, a few solitary trees, no houses, no other people. A last band of warm gold light lies on the horizon under a deep indigo evening sky with drifting clouds. Mood of solitude, resolve and inner certainty: one man feeling his own way forward.",
-   "check": "13.0이 원작 7장 끝 ‘히아신스의 날’(아침, 비 오는 산길, 구름 속 노랑·파랑 거대한 새)로 바뀌어 해 질 녘 들판 그림(dm1300)이 맞지 않음 → 우선 구름 새 그림(dm1303)을 다시 씀. 새 그림: 비 오는 산길에서 구름 속 노랑·파랑 거대한 새를 올려다보는 싱클레어.",
-   "img": "dm1303"
+   "h": 853,
+   "uuid": "",
+   "scene": "비 오는 산 쪽 들판, 바람이 구름으로 빚어낸 거대한 새가 하늘로 날아가는 것을 올려다보는 싱클레어",
+   "check": "",
+   "amb": "rain"
   },
   {
    "id": "dm1301",
    "ch": 13,
    "at": 1,
    "to": 1,
-   "alt": "여름날, 싱클레어의 팔을 잡고 낮은 목소리로 전쟁이 올 거라고 말하는 데미안",
-   "tr": "dark",
+   "alt": "여름 저녁, 창 아래에서 말에서 내린 데미안과 뛰어나온 싱클레어",
+   "tr": "fade",
    "fx": "",
    "f": [
-    0.46,
-    0.3
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.2,
-     "y": 0.1,
-     "rx": 0.2,
-     "ry": 0.1
-    },
-    {
-     "k": "sway",
-     "x": 0.92,
-     "y": 0.3,
-     "rx": 0.08,
-     "ry": 0.15
-    },
-    {
-     "k": "drift",
-     "x": 0.75,
-     "y": 0.1,
-     "rx": 0.12,
-     "ry": 0.08
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "0212990e-e4c1-42bb-aa23-69871d9bf3f1",
-   "scene": "Medium two-shot on a hot, still summer day in an empty suburban street lined with garden fences and old trees, 1914. Left of centre, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a brown suit with a white collar, pale and grave, holds his friend by the arm as they walk slowly towards the viewer and speaks to him in a low voice. Right of centre, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, listens, struck and serious, his eyes on his friend's face. Dappled gold sunlight on the road, high white summer clouds; far behind them a saddled horse stands tied to a garden fence. Heavy, foreboding stillness. No other people.",
-   "check": "13.1: bright summer day; exactly two people: Demian (dark brown hair, brown suit, white collar) holds Sinclair by the arm and speaks gravely to him; Sinclair (dark-blond, dark three-piece suit) looks at him, struck. Place and the horse are from the original, not from the condensed paragraph: Demian rides up, ties his horse to the garden fence, takes Sinclair's arm and walks down the empty street speaking low (the horse is taken up again by 13.6 'riding on a horse'). The horse stands small in the background at x 0.82. Demian's raised hand seems to hold a small dark object (unclear, minor). No lettering."
+   "uuid": "",
+   "scene": "여름 저녁, 창 아래에서 말에서 내린 데미안과 뛰어나온 싱클레어",
+   "check": ""
   },
   {
    "id": "dm1302",
    "ch": 13,
    "at": 2,
    "to": 2,
-   "alt": "등불 곁에 마주 앉은 싱클레어와 에바 부인",
+   "alt": "별이 여리게 반짝이는 밤 정원, 어스름 속을 앞서 걷는 에바 부인과 뒤따르는 싱클레어",
    "tr": "dark",
    "fx": "",
    "f": [
-    0.62,
-    0.3
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.905,
-     "y": 0.6,
-     "rx": 0.02,
-     "ry": 0.04
-    },
-    {
-     "k": "light",
-     "x": 0.905,
-     "y": 0.55,
-     "rx": 0.12,
-     "ry": 0.2
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7085bce3-fe57-4299-8235-cc766e313954",
-   "scene": "Close over-the-shoulder shot in the evening in the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains; the lit lamp is the only light. In the left foreground, dark and seen from behind, the head and shoulder of a young man with dark-blond hair parted at the side, in a dark suit. Facing him at centre right in warm gold lamplight, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, leans slightly forward and speaks with quiet conviction, one hand resting open on the table, her eyes steady on his, her expression serious and kind. Mood of calm strength. No other people.",
-   "check": "13.2 에바 부인과의 저녁: 12장의 dm1209(등불 곁의 두 사람)를 다시 쓴다. 본문은 정원 정자이고 그림은 실내다 → 새 그림(dm1302)을 그리면 바꾼다.",
-   "img": "dm1209"
+   "uuid": "",
+   "scene": "별이 여리게 반짝이는 밤 정원, 어스름 속을 앞서 걷는 에바 부인과 뒤따르는 싱클레어",
+   "check": ""
   },
   {
    "id": "dm1303",
    "ch": 13,
    "at": 3,
+   "to": 3,
+   "alt": "기차에 오르는 젊은이들 사이, 은회색 외투의 군복 차림으로 돌아보는 데미안",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "기차에 오르는 젊은이들 사이, 은회색 외투의 군복 차림으로 돌아보는 데미안",
+   "check": ""
+  },
+  {
+   "id": "dm1304",
+   "ch": 13,
+   "at": 4,
    "to": 4,
-   "alt": "구름 사이에서 세계라는 알을 깨고 나오는 거대한 새",
+   "alt": "플랑드르의 밤, 포플러에 기대어 보초 서는 싱클레어, 구름 속 거대한 형상의 이마에서 튀어나와 날아오는 별",
    "tr": "dark",
    "fx": "",
    "f": [
     0.5,
-    0.45
+    0.5
    ],
-   "s": [
-    [
-     0.8,
-     0.2
-    ]
-   ],
-   "live": [
-    {
-     "k": "drift",
-     "x": 0.15,
-     "y": 0.2,
-     "rx": 0.15,
-     "ry": 0.2
-    },
-    {
-     "k": "drift",
-     "x": 0.85,
-     "y": 0.65,
-     "rx": 0.15,
-     "ry": 0.3
-    },
-    {
-     "k": "light",
-     "x": 0.85,
-     "y": 0.1,
-     "rx": 0.15,
-     "ry": 0.12
-    },
-    {
-     "k": "sway",
-     "x": 0.22,
-     "y": 0.28,
-     "rx": 0.16,
-     "ry": 0.12,
-     "g": 0.5
-    },
-    {
-     "k": "sway",
-     "x": 0.72,
-     "y": 0.4,
-     "rx": 0.1,
-     "ry": 0.1,
-     "g": 0.5
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "13.3 ‘거대한 새 한 마리가 알에서 나오려고 싸우고 있었다. 그 알은 세계였고, 세계는 산산조각 나야 했다’. 13.4(전선의 밤하늘, 구름 속 형상)는 구름과 빛 쪽으로. 군복의 데미안·기차·포플러는 그리지 않았다 → 새 그림(dm1303·dm1304)을 그리면 나눈다.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c8)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+   "scene": "플랑드르의 밤, 포플러에 기대어 보초 서는 싱클레어, 구름 속 거대한 형상의 이마에서 튀어나와 날아오는 별",
+   "check": ""
   },
   {
    "id": "dm1305",
    "ch": 13,
    "at": 5,
-   "to": 8,
+   "to": 5,
    "alt": "밤의 야전 병원, 머리에 붕대를 감고 누운 싱클레어와 곁의 매트리스에서 그를 바라보는 데미안",
    "tr": "dark",
-   "fx": "dust:cool",
+   "fx": "",
    "f": [
-    0.5,
-    0.75
+    0.7,
+    0.435
    ],
-   "s": [
-    [
-     0.63,
-     0.75
-    ],
-    [
-     0.44,
-     0.8
-    ],
-    [
-     0.8,
-     0.3
-    ]
-   ],
+   "s": [],
    "live": [
     {
      "k": "fire",
-     "x": 0.655,
-     "y": 0.14,
-     "rx": 0.012,
+     "x": 0.695,
+     "y": 0.26,
+     "rx": 0.008,
      "ry": 0.02
-    },
-    {
-     "k": "light",
-     "x": 0.655,
-     "y": 0.15,
-     "rx": 0.08,
-     "ry": 0.12
-    },
-    {
-     "k": "light",
-     "x": 0.92,
-     "y": 0.22,
-     "rx": 0.05,
-     "ry": 0.12
     }
    ],
    "w": 1280,
-   "h": 960,
+   "h": 853,
    "uuid": "",
-   "scene": "",
-   "check": "13.5 ‘밤, 어느 홀의 바닥. 내 매트리스 바로 곁에 다른 매트리스가 있었고…막스 데미안이었다. 벽에 걸린 등불’: 등불이 걸린 둥근 천장의 홀, 나란한 두 매트리스. 13.6은 데미안, 13.7은 싱클레어, 13.8은 창으로 드는 빛 쪽.",
-   "src": "1판 프로토타입 삽화(아티팩트 cc2304ca의 c10)를 확정 화풍(유화 다시 칠하기 + 묘사 줄인 얼굴)으로 처리한 것"
+   "scene": "밤의 야전 병원, 머리에 붕대를 감고 누운 싱클레어와 곁의 매트리스에서 그를 바라보는 데미안",
+   "check": "",
+   "shots": {
+    "5": [
+     0.45,
+     0.12,
+     0.95,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "dm1306",
+   "ch": 13,
+   "at": 6,
+   "to": 6,
+   "alt": "등불 아래 싱클레어에게 몸을 숙여 마지막 말을 전하는 데미안",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [
+    {
+     "k": "fire",
+     "x": 0.118,
+     "y": 0.22,
+     "rx": 0.008,
+     "ry": 0.02
+    }
+   ],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "등불 아래 싱클레어에게 몸을 숙여 마지막 말을 전하는 데미안",
+   "check": ""
+  },
+  {
+   "id": "dm1307",
+   "ch": 13,
+   "at": 7,
+   "to": 7,
+   "alt": "아침, 곁의 매트리스에 누운 낯선 사람을 바라보는 싱클레어",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "아침, 곁의 매트리스에 누운 낯선 사람을 바라보는 싱클레어",
+   "check": ""
+  },
+  {
+   "id": "dm1308",
+   "ch": 13,
+   "at": 8,
+   "to": 8,
+   "alt": "검은 거울 위로 몸을 숙여 자기 모습을 들여다보는 싱클레어",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "검은 거울 위로 몸을 숙여 자기 모습을 들여다보는 싱클레어",
+   "check": ""
   }
  ]
 }

@@ -901,6 +901,8 @@ function syncPic(){const c=PAGES[cur];if(!(c.pics&&c.pics.length))return;const k
  if(j!==PK)return;   /* 고른 그림을 아직 불러오는 중 */
  const key=j+'|'+sh.p+'|'+sh.z;if(key!==SHK)moveCam(sh);SHK=key}
 /* 문단이 처음 화면에 들어오면 떠오른다 */
+/* 떠오르는 중(아래로 16px 밀린 채)인 문단으로 그림을 고르면 읽는 선에 걸친 문단을 놓친다: 다 떠오르면 한 번 더 고른다 */
+txt.addEventListener('transitionend',e=>{if(e.propertyName==='transform'&&e.target.matches('p[data-k]')&&!reader.hidden&&!scRaf)scRaf=requestAnimationFrame(onScroll)});
 const seenIO='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');seenIO.unobserve(e.target)}}),{root:scroller,rootMargin:'0px 0px -6% 0px'}):null;
 function onScroll(){
  scRaf=0;const f=frac();syncPic();
