@@ -2594,101 +2594,40 @@
    "ch": 12,
    "at": 0,
    "to": 0,
-   "alt": "옛집 정원 문간에서 노부인이 가죽 앨범 속 데미안 어머니의 사진을 보여 주고, 싱클레어가 놀라 들여다보는 장면",
-   "tr": "dark",
+   "alt": "옛집 정원, 노부인이 펼친 가죽 앨범의 사진을 보고 심장이 멎은 듯 굳어 버린 싱클레어",
+   "tr": "fade",
    "fx": "",
    "f": [
     0.5,
-    0.45
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.6,
-     "y": 0.15,
-     "rx": 0.15,
-     "ry": 0.12
-    },
-    {
-     "k": "sway",
-     "x": 0.86,
-     "y": 0.08,
-     "rx": 0.12,
-     "ry": 0.08
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "27565473-6b1f-4f0d-8687-be8a0ac85e5e",
-   "scene": "Over-the-shoulder medium shot at the open garden door of an old town house on a mild, bright afternoon. In the centre foreground, seen from the side, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, bends over an open leather photograph album, his face frozen in a sudden shock of recognition. At centre right an elderly lady with white hair in a bun, in a dark dress and shawl, holds the album open and points to one small sepia portrait photograph: a tall, stately woman with dark hair pinned up, a broad bright forehead and strong, almost masculine features, in a dark high-collared dress. Behind them the garden: old fruit trees, a gravel path, soft sunlight through leaves. No other people.",
-   "check": "12.0: one young man (dark-blond, dark suit) and one white-haired old lady in dark dress and shawl; leather album; she points at a sepia portrait of a tall dark-haired woman in a high-collared dark dress; his face shows shock; garden with trees and gravel path behind. Set at the open garden door so that it contradicts neither the condensed text (lady walking in the garden) nor the original (album shown inside the house). The album also shows three small landscape photographs (neutral). A church spire far in the background (neutral). No lettering. Old lady's back is at the right edge (cut on desktop crop); Sinclair's face 0.41 and the portrait 0.62 are inside the central area."
+   "uuid": "",
+   "scene": "Over-the-shoulder medium shot at the open garden door of an old town house on a mild, bright afternoon. In the centre foreground, seen from the side, a slender young man of twenty with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark three-piece suit, bends over an open leather photograph album, his face frozen in a sudden shock of recognition. At centre right an elderly lady with white hair in a bun, in a dark dress and shawl, holds the album open and points to one small sepia portrait photograph: a tall, stately woman with dark hair pinned up, a broad bright forehead and strong, almost masculine features, in a dark high-collared dress. Behind them the garden: old fruit trees, a gravel path, soft sunlight through leaves. No other people.",
+   "check": ""
   },
   {
    "id": "dm1201",
    "ch": 12,
    "at": 1,
    "to": 1,
-   "alt": "바람 부는 밤거리, 갈색 외투의 데미안이 걸음을 늦추지 않고 다가와 모자를 벗는 장면",
+   "alt": "바람 부는 밤의 대학 도시, 갈색 외투 차림으로 다가오며 모자를 벗는 데미안",
    "tr": "dark",
    "fx": "",
    "f": [
-    0.52,
-    0.35
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.167,
-     "y": 0.09,
-     "rx": 0.02,
-     "ry": 0.04
-    },
-    {
-     "k": "light",
-     "x": 0.167,
-     "y": 0.1,
-     "rx": 0.1,
-     "ry": 0.14
-    },
-    {
-     "k": "drift",
-     "x": 0.72,
-     "y": 0.12,
-     "rx": 0.22,
-     "ry": 0.12
-    },
-    {
-     "k": "sway",
-     "x": 0.05,
-     "y": 0.25,
-     "rx": 0.05,
-     "ry": 0.2
-    },
-    {
-     "k": "sway",
-     "x": 0.1,
-     "y": 0.74,
-     "rx": 0.1,
-     "ry": 0.14,
-     "g": 1.2
-    },
-    {
-     "k": "sway",
-     "x": 0.76,
-     "y": 0.74,
-     "rx": 0.07,
-     "ry": 0.13,
-     "g": 1.2
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "377cd081-1dd9-434a-b8b6-e2dfdda38cdd",
-   "scene": "Medium two-shot in the middle of a cobbled suburban street of an old German university town on a windy autumn night, about 1913. Gas street lamps flicker, dry leaves whirl, coat tails blow. Left of centre, seen at a three-quarter angle from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, stands waiting, startled and glad. Right of centre, striding up to him without slowing, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit, a thin walking stick hooked over his arm, has just taken off his soft dark felt hat and holds it lifted in greeting; lamplight falls on his broad, bright forehead. Gabled houses, a few lit windows, ragged racing clouds. No other people.",
-   "check": "12.1: night, wind (flying leaves, blown coat tails, racing clouds), street of an old town with gas lamps; exactly two people: Sinclair from behind in a dark overcoat, Demian striding in a long brown coat over a dark suit, hat lifted in his hand, light on his broad forehead, smiling. Thin walking stick hooked over his arm is from the original (brauner Gummimantel, dünner Stock), not in the condensed text. Cobbles look damp/shiny (text says only windy). Spires in the distance (neutral). No lettering, hands and faces fine.",
-   "wind": 1.6,
+   "uuid": "",
+   "scene": "Medium two-shot in the middle of a cobbled suburban street of an old German university town on a windy autumn night, about 1913. Gas street lamps flicker, dry leaves whirl, coat tails blow. Left of centre, seen at a three-quarter angle from behind, a slender young man of twenty with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark three-piece suit and a dark overcoat, stands waiting, startled and glad. Right of centre, striding up to him without slowing, a tall slender man in his early twenties with dark brown hair, a long, calm, ageless, still face with a steady gaze, wearing a long brown raincoat over a dark suit, a thin walking stick hooked over his arm, has just taken off his soft dark felt hat and holds it lifted in greeting; lamplight falls on his broad, bright forehead. Gabled houses, a few lit windows, ragged racing clouds. No other people.",
+   "check": "",
    "amb": "wind"
   },
   {
@@ -2696,58 +2635,20 @@
    "ch": 12,
    "at": 2,
    "to": 2,
-   "alt": "바람 부는 밤, 나란히 오래 걸으며 이야기하는 데미안과 싱클레어의 뒷모습",
+   "alt": "바람 부는 밤, 시내 너머 길을 오래 함께 걸으며 이야기하는 두 사람의 뒷모습",
    "tr": "slide",
    "fx": "",
    "f": [
-    0.44,
+    0.5,
     0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.07,
-     "y": 0.105,
-     "rx": 0.02,
-     "ry": 0.04
-    },
-    {
-     "k": "light",
-     "x": 0.07,
-     "y": 0.11,
-     "rx": 0.09,
-     "ry": 0.13
-    },
-    {
-     "k": "drift",
-     "x": 0.72,
-     "y": 0.12,
-     "rx": 0.28,
-     "ry": 0.12
-    },
-    {
-     "k": "sway",
-     "x": 0.3,
-     "y": 0.15,
-     "rx": 0.2,
-     "ry": 0.14
-    },
-    {
-     "k": "sway",
-     "x": 0.27,
-     "y": 0.58,
-     "rx": 0.05,
-     "ry": 0.1,
-     "g": 1.2
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "4b580553-52df-4be1-9f8e-54ac6eaee1ba",
-   "scene": "Wide shot from behind, the same windy autumn night. Two young men walk side by side away from the viewer down a long tree-lined avenue at the edge of the old German university town, deep in talk. On the left, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a long brown raincoat over a dark suit and a soft dark felt hat, a thin walking stick hooked over his arm, gestures calmly with one hand as he speaks. On the right, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bareheaded, turns his head towards him, listening. Gas lamps recede into the distance, pools of gold light on the cobbles; branches bend in the wind, leaves fly, ragged clouds race across a deep indigo sky. No other people.",
-   "check": "12.2: same night, same clothes (Demian brown coat, hat on, stick; Sinclair dark overcoat, bareheaded); the two walk away side by side along a lamp-lit avenue, Demian gesturing as he speaks, Sinclair's head turned to him; wind, flying leaves, moon behind racing clouds; wide town view with towers, bridge and river (neutral setting). No other people. Imperfection: a tiny scribble like a signature in the bottom-right corner (about x 0.95, y 0.97), outside the desktop crop; cobbles look wet.",
-   "wind": 1.5,
+   "uuid": "",
+   "scene": "Wide shot from behind, the same windy autumn night. Two young men walk side by side away from the viewer down a long tree-lined avenue at the edge of the old German university town, deep in talk. On the left, a tall slender man in his early twenties with dark brown hair, a long, calm, ageless, still face with a steady gaze, wearing a long brown raincoat over a dark suit and a soft dark felt hat, a thin walking stick hooked over his arm, gestures calmly with one hand as he speaks. On the right, a slender young man of twenty with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark three-piece suit and a dark overcoat, bareheaded, turns his head towards him, listening. Gas lamps recede into the distance, pools of gold light on the cobbles; branches bend in the wind, leaves fly, ragged clouds race across a deep blue-grey sky. No other people.",
+   "check": "",
    "amb": "wind"
   },
   {
@@ -2755,244 +2656,164 @@
    "ch": 12,
    "at": 3,
    "to": 3,
-   "alt": "가을비가 조용히 내리는 날, 집 문 앞에서 에바 부인의 손에 입을 맞추는 싱클레어",
-   "tr": "dark",
-   "fx": "rain",
+   "alt": "가을비 오는 날 현관 홀, 문 위 새매 그림 아래 서 있는 에바 부인의 손에 입 맞추는 싱클레어",
+   "tr": "fade",
+   "fx": "",
    "f": [
-    0.57,
-    0.33
+    0.65,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.88,
-     "y": 0.28,
-     "rx": 0.06,
-     "ry": 0.1
-    },
-    {
-     "k": "ripple",
-     "x": 0.09,
-     "y": 0.75,
-     "rx": 0.09,
-     "ry": 0.12
-    },
-    {
-     "k": "sway",
-     "x": 0.08,
-     "y": 0.08,
-     "rx": 0.08,
-     "ry": 0.08
-    },
-    {
-     "k": "sway",
-     "x": 0.39,
-     "y": 0.12,
-     "rx": 0.06,
-     "ry": 0.12
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7b7d4b2d-5b0e-4262-9b8a-f71babe877e5",
-   "scene": "Medium-wide shot at the open front door of a small, bright villa hidden among tall rain-grey trees, on an autumn afternoon of soft, steady rain. In the doorway at centre right stands a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, looking down at her visitor, her gaze full and welcoming. At centre left, on the wet stone step, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit and a dark overcoat, bows low over her hand, which he holds in both of his, and kisses it reverently. Warm golden light glows from the wood-panelled hall behind her; fine rain falls on the garden path, dripping shrubs and yellow leaves at the left. Mood of homecoming. No other people.",
-   "check": "12.3: soft autumn rain over the garden (left half), yellow leaves; open front door; Frau Eva tall in a plain dark high-collared dress, dark hair pinned up, smiling down like a mother; Sinclair in a wet dark overcoat bows and kisses her hand, holding it in both of his. Exactly two people. Warm hall behind her (orig.: door opens into a small warm wood-panelled hall). Water and hills behind the garden (orig.: the garden lies by the river; neutral here). The bird painting of the original hall is not in the condensed text and is not shown. Eva's face is at x 0.67, the kiss at 0.50.",
-   "amb": "rain"
+   "uuid": "",
+   "scene": "Medium-wide shot at the open front door of a small, bright villa hidden among tall rain-grey trees, on an autumn afternoon of soft, steady rain. In the doorway at centre right stands a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, looking down at her visitor, her gaze full and welcoming. At centre left, on the wet stone step, a slender young man of twenty with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark three-piece suit and a dark overcoat, bows low over her hand, which he holds in both of his, and kisses it reverently. Warm golden light glows from the wood-panelled hall behind her; fine rain falls on the garden path, dripping shrubs and yellow leaves at the left. Mood of homecoming. No other people.",
+   "check": "",
+   "shots": {
+    "3": [
+     0.35,
+     0,
+     0.95,
+     1
+    ]
+   }
   },
   {
    "id": "dm1204",
    "ch": 12,
    "at": 4,
    "to": 4,
-   "alt": "문간에서 어머니처럼 웃으며 말하는 에바 부인의 얼굴",
+   "alt": "문 위의 새매 그림을 올려다보며 말하는 에바 부인",
    "tr": "push",
    "fx": "",
    "f": [
-    0.48,
-    0.36
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.76,
-     "y": 0.445,
-     "rx": 0.015,
-     "ry": 0.03
-    },
-    {
-     "k": "light",
-     "x": 0.7,
-     "y": 0.3,
-     "rx": 0.12,
-     "ry": 0.25
-    },
-    {
-     "k": "sway",
-     "x": 0.06,
-     "y": 0.35,
-     "rx": 0.06,
-     "ry": 0.3
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "9fc8c707-744e-4b35-82ae-080ac5cd14e1",
-   "scene": "Close-up portrait from the visitor's point of view, at the same open front door of the small villa on the same rainy autumn afternoon. Head and shoulders of a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, fill the centre of the frame; she smiles like a mother, lips slightly parted as she speaks gently, her eyes looking straight at the viewer with warmth and calm certainty. Behind her the warm golden light of the wood-panelled hall; at the left and right edges the wet dark doorframe, fine lines of soft falling rain, a few yellow leaves. She is alone in the picture.",
-   "check": "12.4: close-up of Frau Eva alone in the same doorway: dark hair pinned up, dark eyes, plain dark high-collared dress, motherly smile with lips parted as she speaks; warm hall with staircase, candles and a framed picture behind (neutral); wet doorframe with raindrops and yellow leaves at the edges (falling rain itself is hardly visible, so no rain fx). Imperfections: the face is rendered more realistically than the other pictures and shows fine lines of a woman of about forty-five rather than a fully 'ageless' face; the hall looks grander than in dm1203."
+   "uuid": "",
+   "scene": "Half-length view from the visitor's point of view, at the same open front door of the small villa on the same rainy autumn afternoon. Head and shoulders of a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, fill the centre of the frame; she smiles like a mother, lips slightly parted as she speaks gently, her eyes looking straight at the viewer with warmth and calm certainty. Behind her the warm golden light of the wood-panelled hall; at the left and right edges the wet dark doorframe, fine lines of soft falling rain, a few yellow leaves. She is alone in the picture.",
+   "check": ""
   },
   {
    "id": "dm1205",
    "ch": 12,
    "at": 5,
    "to": 5,
-   "alt": "에바 부인의 집에 모여 조용히 이야기를 나누는 사람들, 그 사이에 앉은 싱클레어",
+   "alt": "등불 아래 모여 조용히 이야기하는, 저마다 다른 길을 걸어온 사람들",
    "tr": "dark",
-   "fx": "dust:warm",
+   "fx": "",
    "f": [
     0.5,
-    0.407
+    0.5
    ],
    "s": [],
    "live": [
     {
      "k": "fire",
-     "x": 0.68,
-     "y": 0.61,
-     "rx": 0.015,
-     "ry": 0.035
-    },
-    {
-     "k": "light",
-     "x": 0.68,
-     "y": 0.581,
-     "rx": 0.12,
-     "ry": 0.186
-    },
-    {
-     "k": "fire",
-     "x": 0.77,
-     "y": 0.349,
-     "rx": 0.01,
-     "ry": 0.029
+     "x": 0.335,
+     "y": 0.455,
+     "rx": 0.008,
+     "ry": 0.02
     }
    ],
    "w": 1280,
-   "h": 734,
-   "uuid": "1bf910d3-bf53-4987-a174-70610366e10f",
-   "scene": "Wide interior shot on an autumn evening of the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains. A small circle of seven people in quiet, earnest conversation in golden lamplight. At the centre, seated in an armchair, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar. Standing just right of her, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a brown suit with a white collar. Seated just left of her and listening, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit. Around them four other guests, men and women of different ages, each plainly and differently dressed in the fashion of 1913. Deep blue shadows, an atmosphere of trust.",
-   "check": "12.5: evening sitting room with books and pictures, oil lamp on a round table; seven people: Frau Eva seated at the centre speaking, Demian standing right of her in a brown suit, Sinclair seated left of her listening, and four guests of different ages (grey-bearded man, two women, a dark-haired man). Text: people of different paths came and went in the house; Sinclair found community there. NOT SATISFIED: a brown dog lies on the carpet at bottom centre (x 0.42, y 0.9) - not in the text and not asked for; would have been regenerated with 'no animals' but the Figma credits ran out. Also extra: a fireplace glow at the far left edge, a small wine glass and a book on the table. Eva's face is rounder/younger than in dm1204. 아래쪽 14%(본문에 없는 개)를 잘라 냄."
+   "h": 853,
+   "uuid": "",
+   "scene": "Wide interior shot on an autumn evening of the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains. A small circle of seven people in quiet, earnest conversation in golden lamplight. At the centre, seated in an armchair, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar. Standing just right of her, a tall slender man in his early twenties with dark brown hair, a long, calm, ageless, still face with a steady gaze, wearing a brown suit with a white collar. Seated just left of her and listening, a slender young man of twenty with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark three-piece suit. Around them four other guests, men and women of different ages, each plainly and differently dressed in the fashion of 1913. Deep blue shadows, an atmosphere of trust.",
+   "check": ""
   },
   {
    "id": "dm1206",
    "ch": 12,
    "at": 6,
-   "to": 7,
+   "to": 6,
    "alt": "힘들었던 길을 털어놓은 싱클레어의 머리를 바람처럼 가볍게 쓸어 주는 에바 부인",
    "tr": "fade",
    "fx": "",
    "f": [
-    0.47,
-    0.3
+    0.45,
+    0.525
    ],
-   "s": [
-    [
-     0.6,
-     0.17
-    ]
-   ],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.08,
-     "y": 0.2,
-     "rx": 0.07,
-     "ry": 0.15
-    }
-   ],
+   "s": [],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "4e89ca40-02e9-44ed-a5ea-53f2244590d7",
-   "scene": "Medium two-shot on a rainy autumn afternoon in the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains; soft grey-gold daylight from the window on the left, the lamp unlit. Left of centre, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, sits on a low chair leaning forward, head slightly bowed, his face tired but relieved after confiding in her. Right of centre, close beside him in an armchair, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, passes one hand over his hair as lightly as air and looks at him with a knowing, tender smile. Calm, motherly mood. No other people.",
-   "check": "12.6-12.7 (one moment, one place; 12.7 is her continuing speech -> camera point on her face): same sitting room by daylight, lamp unlit; Sinclair seated, head bowed, hands clasped, tired; Frau Eva beside him in the dark high-collared dress passes one hand lightly over his hair and looks at him tenderly. Exactly two people; autumn trees through the window. Orig.: 'Sie fuhr mit ihrer Hand über mein Haar, leicht wie Luft'. No lettering; hands fine."
+   "uuid": "",
+   "scene": "Medium two-shot on a rainy autumn afternoon in the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains; soft grey-gold daylight from the window on the left, the lamp unlit. Left of centre, a slender young man of twenty with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark three-piece suit, sits on a low chair leaning forward, head slightly bowed, his face tired but relieved after confiding in her. Right of centre, close beside him in an armchair, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, passes one hand over his hair as lightly as air and looks at him with a knowing, tender smile. Calm, motherly mood. No other people.",
+   "check": "",
+   "shots": {
+    "6": [
+     0.1,
+     0.05,
+     0.8,
+     1
+    ]
+   }
+  },
+  {
+   "id": "dm1207",
+   "ch": 12,
+   "at": 7,
+   "to": 7,
+   "alt": "열린 창가에서 먼 곳을 바라보며 꿈 이야기를 하는 에바 부인과 귀 기울이는 싱클레어",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk in a quiet room: before a tall open window onto a garden and a pale evening sky over low hills stands Eva, a very tall, broad-shouldered woman in a long plain dark dress, seen from behind, speaking; a little behind her the lanky young Sinclair sits on a plain chair and listens.",
+   "check": ""
   },
   {
    "id": "dm1208",
    "ch": 12,
    "at": 8,
    "to": 8,
-   "alt": "밤바다의 높은 절벽 끝에서 별을 향해 두 팔을 뻗은 젊은이 (에바 부인이 들려준 이야기)",
+   "alt": "에바 부인의 이야기: 바닷가 높은 절벽에서 별을 향해 두 팔을 뻗은 젊은이",
    "tr": "dark",
-   "fx": "stars",
+   "fx": "",
    "f": [
-    0.45,
-    0.2
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "ripple",
-     "x": 0.8,
-     "y": 0.45,
-     "rx": 0.2,
-     "ry": 0.15
-    },
-    {
-     "k": "light",
-     "x": 0.715,
-     "y": 0.11,
-     "rx": 0.05,
-     "ry": 0.07
-    },
-    {
-     "k": "drift",
-     "x": 0.12,
-     "y": 0.16,
-     "rx": 0.12,
-     "ry": 0.08
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "3a875a7e-0d47-4c32-9634-e4de6c2329e5",
+   "uuid": "",
    "scene": "Wide night shot illustrating an old fairy tale: a high sea cliff above a pale beach and a dark, calm sea under an immense starry sky. One great bright star hangs high over the sea at upper centre right, its gold light glittering in a path on the water. At the very edge of the cliff, left of centre, small against the sky and seen from behind, a solitary young man in simple timeless clothes — a loose white shirt and dark trousers — stretches both arms up towards the star in adoration, poised at the brink in the instant before he leaps towards it. Wind in his hair; far below, waves break softly on the beach. Solemn, yearning, dreamlike mood. No other figures.",
-   "check": "12.8: the tale of the youth who loved a star: night, high cliff above a beach and the sea, one great bright star, a single small young man seen from behind at the cliff edge stretching both arms to the star (the moment before the leap). The fall and the shattered body are not shown (restraint). The youth is a figure of the tale, not Sinclair. Figure at x 0.31, star at x 0.715: both inside the central area. The frame story (Sinclair's love, Eva's words before the tale) is not shown in this picture."
+   "check": ""
   },
   {
    "id": "dm1209",
    "ch": 12,
    "at": 9,
    "to": 9,
-   "alt": "등불 곁에서 싱클레어를 마주 보며 사랑에 대해 말하는 에바 부인",
+   "alt": "저녁 정원에서 한 걸음 떨어져 마주 선 에바 부인과 싱클레어",
    "tr": "fade",
-   "fx": "dust:warm",
+   "fx": "",
    "f": [
-    0.62,
-    0.3
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "fire",
-     "x": 0.905,
-     "y": 0.6,
-     "rx": 0.02,
-     "ry": 0.04
-    },
-    {
-     "k": "light",
-     "x": 0.905,
-     "y": 0.55,
-     "rx": 0.12,
-     "ry": 0.2
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "7085bce3-fe57-4299-8235-cc766e313954",
+   "uuid": "",
    "scene": "Close over-the-shoulder shot in the evening in the sitting room of the small villa: dark wood-panelled walls with pictures and rows of books, a round table with an oil lamp under a pale glass shade, tall windows with light curtains; the lit lamp is the only light. In the left foreground, dark and seen from behind, the head and shoulder of a young man with dark-blond hair parted at the side, in a dark suit. Facing him at centre right in warm gold lamplight, a tall, regal woman of ageless appearance who strongly resembles her son, with dark hair pinned up, a broad bright forehead, smooth golden skin, strong, almost masculine yet beautiful features, dark unfathomable eyes and a warm motherly smile, wearing a plain long dark dress with a high collar, leans slightly forward and speaks with quiet conviction, one hand resting open on the table, her eyes steady on his, her expression serious and kind. Mood of calm strength. No other people.",
-   "check": "12.9: over-the-shoulder close shot in the same sitting room at evening, oil lamp lit; Sinclair's dark-blond head and shoulder from behind at left, Frau Eva facing him in the dark high-collared dress, leaning forward, speaking seriously and kindly with one open hand on the table. Exactly two people. Time of day/place are not given by the text for this line (neutral: same room as 12.6). Her face x 0.64; the lamp at x 0.9 falls outside the desktop crop. No lettering."
+   "check": ""
   },
   {
    "id": "dm1300",

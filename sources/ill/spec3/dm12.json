@@ -1,0 +1,110 @@
+[
+ {
+  "id": "dm1200",
+  "at": 0,
+  "to": 0,
+  "alt": "옛집 정원, 노부인이 펼친 가죽 앨범의 사진을 보고 심장이 멎은 듯 굳어 버린 싱클레어",
+  "style": "R",
+  "tr": "fade"
+ },
+ {
+  "id": "dm1201",
+  "at": 1,
+  "to": 1,
+  "alt": "바람 부는 밤의 대학 도시, 갈색 외투 차림으로 다가오며 모자를 벗는 데미안",
+  "style": "R",
+  "tr": "dark",
+  "amb": "wind"
+ },
+ {
+  "id": "dm1202",
+  "at": 2,
+  "to": 2,
+  "alt": "바람 부는 밤, 시내 너머 길을 오래 함께 걸으며 이야기하는 두 사람의 뒷모습",
+  "style": "R",
+  "tr": "slide",
+  "amb": "wind"
+ },
+ {
+  "id": "dm1203",
+  "at": 3,
+  "to": 3,
+  "alt": "가을비 오는 날 현관 홀, 문 위 새매 그림 아래 서 있는 에바 부인의 손에 입 맞추는 싱클레어",
+  "style": "R",
+  "tr": "fade",
+  "shots": {
+   "3": [
+    0.35,
+    0,
+    0.95,
+    1
+   ]
+  }
+ },
+ {
+  "id": "dm1204",
+  "at": 4,
+  "to": 4,
+  "alt": "문 위의 새매 그림을 올려다보며 말하는 에바 부인",
+  "style": "R",
+  "tr": "push"
+ },
+ {
+  "id": "dm1205",
+  "at": 5,
+  "to": 5,
+  "alt": "등불 아래 모여 조용히 이야기하는, 저마다 다른 길을 걸어온 사람들",
+  "style": "R",
+  "tr": "dark",
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.335,
+    "y": 0.455,
+    "rx": 0.008,
+    "ry": 0.02
+   }
+  ]
+ },
+ {
+  "id": "dm1206",
+  "at": 6,
+  "to": 6,
+  "alt": "힘들었던 길을 털어놓은 싱클레어의 머리를 바람처럼 가볍게 쓸어 주는 에바 부인",
+  "style": "R",
+  "tr": "fade",
+  "shots": {
+   "6": [
+    0.1,
+    0.05,
+    0.8,
+    1
+   ]
+  }
+ },
+ {
+  "id": "dm1207",
+  "at": 7,
+  "to": 7,
+  "alt": "열린 창가에서 먼 곳을 바라보며 꿈 이야기를 하는 에바 부인과 귀 기울이는 싱클레어",
+  "style": "R",
+  "tr": "slide",
+  "scene": "Dusk in a quiet room: before a tall open window onto a garden and a pale evening sky over low hills stands Eva, a very tall, broad-shouldered woman in a long plain dark dress, seen from behind, speaking; a little behind her the lanky young Sinclair sits on a plain chair and listens."
+ },
+ {
+  "id": "dm1208",
+  "at": 8,
+  "to": 8,
+  "alt": "에바 부인의 이야기: 바닷가 높은 절벽에서 별을 향해 두 팔을 뻗은 젊은이",
+  "style": "S",
+  "tr": "dark"
+ },
+ {
+  "id": "dm1209",
+  "at": 9,
+  "to": 9,
+  "alt": "저녁 정원에서 한 걸음 떨어져 마주 선 에바 부인과 싱클레어",
+  "style": "R",
+  "tr": "fade"
+ }
+]
