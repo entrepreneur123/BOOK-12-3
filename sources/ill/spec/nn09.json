@@ -10,10 +10,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.27,
+    0.54
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of a small stand bar near Kyobashi, Tokyo, at night about 1932: a narrow wooden counter with stools, shelves of bottles, a hanging electric lamp. Behind the counter stands a small, sallow Japanese woman with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono. Two regular customers in suits laugh at the counter and one pours a drink for a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono, who sits on a stool holding up his glass with a crooked smile. Warm amber light. Cosy but precarious mood.",
-  "check": ""
+  "scene": "A small stand bar near Kyobashi at night with a narrow wooden counter, stools, shelves of bottles and a hanging lamp: behind the counter stands a small woman with her hair pinned up in a dark kimono; two customers in suits laugh at the counter and one pours a drink for a slender young man in a dark-blue kasuri kimono on a stool.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0902",
@@ -28,8 +35,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium shot of the small upstairs tatami room above the stand bar in Kyobashi about 1932: a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono lies on his stomach on the tatami drawing cartoons in pen on sheets of paper, sheets scattered around, a glass and a bottle beside him. A small window with neon glow from the street. Lazy, dissipated mood.",
-  "check": ""
+  "scene": "The small upstairs tatami room above the bar: a slender young man in a dark-blue kasuri kimono lies on his stomach drawing cartoons on sheets of paper, sheets scattered around, a glass and a bottle beside him. A small window with the night street outside.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0903",
@@ -44,8 +53,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of a cold Tokyo street at night in midwinter about 1933, in front of a tiny tobacco shop with a lit window and a small sign, across from a stand bar. a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono, drunk, is being pulled up out of an open manhole in the road by a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono, who holds his arm firmly with both hands. His right sleeve is torn. Bitter cold, frosty night, small warm light from the shop. Rescuing, tender mood.",
-  "check": ""
+  "scene": "A cold Tokyo street on a freezing winter night in front of a tiny tobacco shop with a lit window: a slender young man in a dark-blue kasuri kimono is being pulled up out of an open manhole in the road by a slender young woman with very fair skin in a plain light kimono, who holds his arm with both hands.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0904",
@@ -58,9 +69,16 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.36,
+    0.55
+   ]
+  ],
   "live": [],
-  "scene": "Medium shot at the front of a tiny Tokyo tobacco shop at sunset about 1933: a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono sits behind the small shop counter with its glass case of cigarettes, smiling innocently and refusing to believe, her face pale and bright in the dim shop. a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono stands unsteadily at the counter outside, his face lit red by the orange evening sun. Warm golden light. Tender, fateful mood.",
-  "check": ""
+  "scene": "A narrow Tokyo street of low wooden houses at sunset: on the left a tiny tobacco shop with its front open and a small glass counter; behind the counter sits a slender young woman with very fair skin in a plain light kimono, smiling; in front of the counter stands a slender young man in a dark-blue kasuri kimono, leaning on it, his face reddened by the low evening sun. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

@@ -10,10 +10,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.21,
+    0.44
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of the formal guest room (zashiki) of a rich rural Japanese house at night about 1915, lit by a lamp, with a tokonoma alcove and scroll. a stern, dignified Japanese gentleman in a dark formal kimono and haori sits on a cushion holding a small notebook and a pencil. In a row in front of him kneel his children in kimono, older brothers and sisters, and at the end a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono, who looks down, silent and at a loss for an answer. The father's face is turning displeased. Tense, awkward mood.",
-  "check": ""
+  "scene": "The formal guest room of a country house at night, a lamp and a tokonoma alcove with a hanging scroll: a dignified father in dark kimono and haori sits holding a small notebook; his children in kimono kneel in a row before him, and at the end a small boy with cropped black hair in a dark kimono looks down, silent.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0302",
@@ -28,8 +35,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Close medium shot at night in the dark formal guest room of an old Japanese house about 1915: a slight ten-year-old Japanese boy with short-cropped black hair, in a white sleeping kimono kneels secretly by a low writing desk with its drawer pulled open, holding a small notebook taken from the drawer and writing in it with a pencil, glancing nervously toward the sliding door. Only faint moonlight through the shoji. Nobody else. Secret, fearful mood.",
-  "check": ""
+  "scene": "The dark guest room at night: a small boy with cropped black hair in a white sleeping kimono kneels secretly by a low writing desk with its drawer open, writing in a small notebook with a pencil, glancing at the sliding door. Faint moonlight through the shoji. No one else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0303",
@@ -44,8 +53,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of a Japanese elementary school classroom in the Taisho era (about 1916): rows of wooden desks, a blackboard, a teacher at the front with his back turned writing on the board. In the middle a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono secretly holds up a funny cartoon he has drawn in his notebook, and the boys around him in kimono hold back laughter. Daylight through tall wooden windows. Mischievous mood.",
-  "check": ""
+  "scene": "A wooden elementary school classroom with rows of desks and a blackboard; the teacher at the front has his back turned. In the middle a small boy with cropped black hair in a dark kimono secretly holds up a funny drawing from his notebook and the boys around him hold back laughter. Daylight through tall windows.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0304",
@@ -60,8 +71,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of the long wooden veranda (engawa) of an old rural Japanese house at dusk, seen from the garden. Far along the veranda, small in the frame, a slight ten-year-old Japanese boy with short-cropped black hair, in a plain dark kimono sits alone hugging his knees, looking down. The shoji behind him are shut; the garden is darkening, a bare tree. No one else anywhere. Lonely, silent, heavy mood.",
-  "check": ""
+  "scene": "The long wooden veranda of an old country house at dusk, seen from the darkening garden with a bare tree: far along the veranda a small boy with cropped black hair in a dark kimono sits alone hugging his knees, the shoji behind him shut. No one else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0305",
@@ -76,7 +89,9 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of a snowy country road in Tohoku at night about 1916, lamps of a small town behind. A group of men in dark coats, mufflers and hats, some in kimono with capes, walk home in small groups through the snow from a political speech meeting at the town theatre, talking and sneering among themselves. Among them, beside two menservants of his house, a slight ten-year-old Japanese boy with short-cropped black hair, in a dark kimono and a small cape walks along listening. Snow falling. Cold, cynical mood.",
-  "check": ""
+  "scene": "A snowy country road at night, the lamps of a small town behind: groups of men in dark coats, hats and capes walk home through the snow from a meeting, talking among themselves; among them, beside two servants, walks a small boy with cropped black hair in a dark kimono in a small cape. Falling snow as evenly sized round white gofun dots; settled snow as plain flat white shapes.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

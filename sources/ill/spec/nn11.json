@@ -10,10 +10,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.62,
+    0.56
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of the small ground-floor room in the Tsukiji apartment in grey morning about 1933: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono sits slumped at a low table drinking shochu from a cup, half-finished sketches scattered face-down. In the doorway a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono stands timidly, flinching, looking at him anxiously. Grey, cheerless light. Ruined, fearful mood.",
-  "check": ""
+  "scene": "The small ground-floor apartment room on a grey morning: a thin young man with grey-streaked hair in a dark-blue kasuri kimono sits slumped at a low table drinking from a cup, papers scattered face down; in the doorway a slender young woman with very fair skin in a plain light kimono stands timidly, looking at him anxiously.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1102",
@@ -28,8 +35,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of a small dark Japanese room at night at the end of the year about 1933, the lamp switched off, a futon laid on the tatami with a shape under the quilt, cold moonlight through the window making a pale square on the floor. No objects in focus, nothing else. Silent, ominous mood.",
-  "check": ""
+  "scene": "A small dark Japanese room at night at the end of the year, the lamp off, a futon on the tatami, cold moonlight through the window making a pale square on the floor. Nothing else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1103",
@@ -44,8 +53,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of the small room in the Tsukiji apartment in daylight about 1934: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a white sleeping kimono lies in a futon, just waking, tears running down. At his pillow sits a stocky Japanese bachelor of about forty with a flat, wide face and small, wide-set eyes like a flounder's, in a plain dark kimono with a very sour face, talking, and beside him a small, sallow Japanese woman with narrow up-slanting eyes and a high nose, more like a handsome youth than a beauty, her hair pinned up, in a dark kimono listens. Pale light. Dazed, absurd mood.",
-  "check": ""
+  "scene": "The small apartment room in pale daylight: a thin young man with grey-streaked hair in a white sleeping kimono lies in a futon, just waking; at his pillow sits a stocky middle-aged man in a dark kimono with a sour face, talking, and beside him a small woman with her hair pinned up in a dark kimono listens.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1104",
@@ -60,8 +71,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of a narrow back alley in Ginza, Tokyo, on a night of heavy snow about 1934: deep fresh snow, dark wooden buildings, a single street lamp, snow falling. In the middle of the alley a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono crouches in the snow, seen from behind and the side, scooping up clean snow with both hands to wash his face, weeping. No other people. White, cold, lonely mood.",
-  "check": ""
+  "scene": "A narrow back alley in Ginza on a night of heavy snow, low dark wooden buildings with snow on the eaves, one street lamp: in the middle of the alley a thin young man with grey-streaked hair in a dark-blue kasuri kimono crouches alone in the snow, seen from behind, his hands raised to his face. No other people. Falling snow as evenly sized round white gofun dots; settled snow as plain flat white shapes.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1105",
@@ -74,9 +87,16 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.3,
+    0.37
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot inside a small old Tokyo pharmacy at night about 1934: wooden shelves and drawers full of medicine bottles and boxes, a glass counter, a lamp. Behind the counter stands a Japanese woman with large dark eyes standing on a wooden crutch, in a plain kimono, her large eyes wide, looking at a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono who stands at the counter in a snow-dusted kimono; tears run down both their faces. Warm lamplight against the cold night outside. Pained, kindred mood.",
-  "check": ""
+  "scene": "A small old pharmacy at night with wooden shelves of medicine bottles: a woman in a plain kimono stands in front of the glass counter, her weight on a long wooden crutch under one arm, the crutch clearly visible from her armpit to the floor; facing her stands a thin young man with grey-streaked hair in a dark-blue kasuri kimono with snow on his shoulders. A lamp; the cold night beyond the open door.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

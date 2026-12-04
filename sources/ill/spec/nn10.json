@@ -10,10 +10,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.6,
+    0.51
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of a small ground-floor room in a little wooden apartment house in Tsukiji, Tokyo, about 1933: a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono, sober and clean, works at a low desk drawing a cartoon, and a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono sits close beside him, watching him with complete trust. A small window, simple furniture. Soft daylight. Brief, gentle happiness.",
-  "check": ""
+  "scene": "A small ground-floor room in a little wooden apartment house in Tsukiji, soft daylight: a slender young man in a dark-blue kasuri kimono draws a cartoon at a low desk and a slender young woman with very fair skin in a plain light kimono sits close beside him, watching him trustingly.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1002",
@@ -26,10 +33,21 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.68,
+    0.55
+   ],
+   [
+    0.36,
+    0.53
+   ]
+  ],
   "live": [],
-  "scene": "Wide shot of the flat rooftop of a small wooden apartment house in Tsukiji, Tokyo, on a hot, sultry summer night about 1933: city roofs and distant lights below, a hazy night sky. a dark-complexioned Japanese man of about twenty-six with regular features and black hair parted flat down the middle, in a crumpled cotton yukata and a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono sit on the rooftop boards facing each other with a big bottle of cheap shochu and two cups, arguing and laughing tensely. A faint lamp glow from the stairwell door. Sultry, bitter mood.",
-  "check": ""
+  "scene": "The flat rooftop of a small wooden apartment house on a hot hazy summer night, city roofs and distant lights below: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a crumpled cotton yukata and a slender young man in a dark-blue kasuri kimono sit facing each other with a big bottle of cheap shochu and two cups, talking tensely.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1005",
@@ -44,8 +62,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium shot on a dark, narrow wooden staircase inside a small Tokyo apartment house at night about 1933: a dark-complexioned Japanese man of about twenty-six with regular features and black hair parted flat down the middle, in a crumpled cotton yukata stands halfway down the stairs pointing silently downward, and a slender Japanese man in his early twenties with untidy black hair falling over his forehead, in a dark-blue kasuri-patterned kimono stands frozen behind him on the steps, gripping the handrail, his face stricken with dizzy horror. A faint electric light spills up from below onto their faces; what they look at is out of the frame. Nothing else shown. Shocking, frozen mood.",
-  "check": ""
+  "scene": "A dark narrow wooden staircase inside a small apartment house at night: a Japanese young man with a lightly tanned face and black hair parted in the middle, in a crumpled cotton yukata stands halfway down pointing silently downward, and a slender young man in a dark-blue kasuri kimono stands frozen behind him gripping the handrail. Only a faint light from below; what they see is out of the picture.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn1006",
@@ -60,7 +80,9 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Wide shot of the dark rooftop of the small apartment house in Tsukiji late on a summer night about 1933: a thin Japanese man in his mid-twenties with untidy black hair already streaked with early grey, in a dark-blue kasuri-patterned kimono sits on the rooftop boards with a cup of shochu, weeping, and behind him a slender Japanese girl of seventeen or eighteen with very fair skin and dark hair tied back, in a plain cotton kimono stands motionless, dazed, holding a plate heaped with boiled broad beans. Hazy night sky, distant city lights. Desolate, broken mood.",
-  "check": ""
+  "scene": "The dark rooftop of the small apartment house late on a summer night, distant city lights: a thin young man with grey-streaked hair in a dark-blue kasuri kimono sits alone on the boards with a cup, head bowed, and behind him a slender young woman with very fair skin in a plain light kimono stands motionless holding a plate heaped with boiled broad beans.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]

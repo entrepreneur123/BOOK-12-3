@@ -5,15 +5,17 @@
   "to": 0,
   "alt": "푸른 바다를 등지고 산벚나무가 늘어선 벚꽃 모래밭 교정의 중학교",
   "tr": "fade",
-  "fx": "petals",
+  "fx": "",
   "f": [
    0.5,
    0.45
   ],
   "s": [],
   "live": [],
-  "scene": "Very wide establishing shot of a middle school in Tohoku about 1923 on the seashore: a long wooden two-storey school building, and in front of it a sandy schoolyard lined with more than twenty large mountain cherry trees in full blossom, with the deep blue sea and a pale sky behind them. Small figures of students in black stand-collar uniforms and caps in the yard. Bright spring daylight, petals drifting. Fresh, open mood.",
-  "check": ""
+  "scene": "A seaside middle school in the north in spring: a long wooden two-storey school building and a sandy schoolyard lined with more than twenty large mountain cherry trees in blossom, the deep blue sea behind. Tiny figures of students in black uniforms.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0401",
@@ -28,8 +30,10 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium-wide shot of a 1920s Japanese middle-school classroom with wooden desks and a blackboard: a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons stands by his desk making a comic gesture, and the whole class of boys in black uniforms roars with laughter, while the teacher in a dark suit at the front covers his mouth with his hand to hide his own laughter. Daylight. Lively mood.",
-  "check": ""
+  "scene": "A wooden middle-school classroom: a slender schoolboy in a black stand-collar school uniform stands by his desk making a comic gesture, the class of boys in black uniforms laughs, and the teacher in a dark suit at the front covers his mouth to hide his laughter.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0402",
@@ -42,10 +46,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.58,
+    0.73
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of the sandy schoolyard of a 1920s Japanese seaside middle school, a horizontal iron bar in the background, cherry trees and the sea beyond. Boys in white gym shirts and dark trousers laugh in a group. In the centre a slender fourteen-year-old Japanese boy with short-cropped black hair in a white gym shirt and dark trousers stands up from the sand brushing sand off his trousers with a wry smile, and just behind him the puniest boy of the class, a thin fourteen-year-old with a pale, puffy, bluish face, in a black school uniform, standing apart as an onlooker pokes him in the back with a finger and whispers to him. Bright day. Sudden, chilling mood.",
-  "check": ""
+  "scene": "The sandy schoolyard of a seaside middle school, an iron horizontal bar, cherry trees and the sea beyond: a slender schoolboy in a white shirt and dark trousers gets up from the sand brushing his trousers while boys laugh; just behind him a thin, puny, pale schoolboy in the same black uniform pokes him in the back and whispers.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0404",
@@ -58,10 +69,18 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.66,
+    0.43
+   ]
+  ],
   "live": [],
-  "scene": "Medium shot in a small upstairs tatami room of a Japanese house in a seaside town about 1923, early summer rain streaming down the window glass. a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons sits on the tatami and the puniest boy of the class, a thin fourteen-year-old with a pale, puffy, bluish face, in the same black stand-collar school uniform lies with his head on the first boy's lap while the first boy carefully cleans his ear with a wad of cotton wool, a small bottle of alcohol beside them. Grey rainy light. Quiet, ambiguous mood.",
-  "check": ""
+  "scene": "A small upstairs tatami room in a seaside town, early-summer rain on the window: a slender schoolboy in a black stand-collar school uniform sits on the tatami and a thin, puny, pale schoolboy in the same black uniform lies with his head on the first boy's lap while he cleans the other's ear with a wad of cotton, a small bottle beside them.",
+  "amb": "rain",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0406",
@@ -74,10 +93,17 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.66,
+    0.53
+   ]
+  ],
   "live": [],
-  "scene": "Medium-wide shot of the same small upstairs tatami room in a Japanese seaside town about 1923, with a low desk and a bookshelf. the puniest boy of the class, a thin fourteen-year-old with a pale, puffy, bluish face, in the same black stand-collar school uniform holds up proudly a colour-plate frontispiece, a reproduction of a painted self-portrait of a bearded man done in thick, swirling brushstrokes, and a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons sits beside him with a large art book open on his knees, its pages showing a colour reproduction of an elongated portrait with a long neck (seen only small and indistinct). Both boys lean together, excited, eyes wide. Daylight. Intense, secret mood.",
-  "check": ""
+  "scene": "The same small upstairs tatami room with a low desk and a bookshelf: a thin, puny, pale schoolboy in the same black uniform proudly holds up a colour picture of a painted self-portrait of a bearded man with swirling brushstrokes, and a slender schoolboy in a black stand-collar school uniform sits beside him with a large art book open on his knees. Both lean in, excited.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  },
  {
   "id": "nn0408",
@@ -92,7 +118,9 @@
   ],
   "s": [],
   "live": [],
-  "scene": "Medium shot in a small upstairs tatami room in the evening, about 1923: a slender fourteen-year-old Japanese boy with short-cropped black hair in a black stand-collar middle-school uniform with brass buttons kneels at an open sliding closet (oshiire) with stacked futons, pushing a small, dark, gloomy painted self-portrait on board deep inside, half hidden. A lamp on the low desk, paint tubes and brushes. Nobody else. Secretive, brooding mood.",
-  "check": ""
+  "scene": "A small upstairs tatami room in the evening, a lamp on the low desk: a slender schoolboy in a black stand-collar school uniform kneels at an open closet with stacked futons and pushes a small dark painted self-portrait deep inside. No one else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
  }
 ]
