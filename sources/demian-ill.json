@@ -457,24 +457,24 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.52,
-    0.38
+    0.255,
+    0.515
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.8,
-     "y": 0.13,
-     "rx": 0.08,
-     "ry": 0.12
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "ac9532b7-2881-44c4-9c4e-88a93c284ff1",
-   "scene": "Low-angle medium shot in a quiet cobbled lane of a small southern German town around 1895, an idle autumn afternoon, golden light. In the centre foreground, stepping up with his hands in his pockets and looking down, looms a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots. He has just joined three smaller boys standing a little behind him at centre-right, who look up at him uneasily: two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers, and, smallest, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, shrinking back half a step with fear in his eyes. Half-timbered houses behind; menacing mood.",
-   "check": "Matches 3.0: afternoon, the narrator with two neighbour boys, the big rough thirteen-year-old joins them; low angle makes him loom; Sinclair (navy jacket, bare head, at right, x≈0.78) looks frightened. Kromer as in dm0301 (brown cap, patched brown jacket, waistcoat, muddy trousers, heavy boots, sly grin). A street pump at left (neutral). Sinclair is not visibly smaller than the two neighbour boys; he stands near the right edge of the desktop crop (f set to 0.52 to keep him in)."
+   "uuid": "",
+   "scene": "Low-angle medium shot in a quiet cobbled lane of a small southern German town around 1895, an idle autumn afternoon, golden light. In the centre foreground, stepping up with his hands in his pockets and looking down, looms a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots. He has just joined three smaller boys standing a little behind him at centre-right, who look up at him uneasily: two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers, and, smallest, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, shrinking back half a step with fear in his eyes. Half-timbered houses behind; menacing mood.",
+   "check": "",
+   "shots": {
+    "0": [
+     0.06,
+     0.05,
+     0.45,
+     0.98
+    ]
+   }
   },
   {
    "id": "dm0301",
@@ -483,40 +483,18 @@
    "to": 1,
    "alt": "다리 첫 번째 아치 밑, 앞니 틈으로 침을 뱉는 크로머와 그를 둘러싼 세 아이",
    "tr": "slide",
-   "fx": "glint:75,58",
+   "fx": "",
    "f": [
-    0.42,
-    0.34
+    0.5,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "ripple",
-     "x": 0.78,
-     "y": 0.62,
-     "rx": 0.22,
-     "ry": 0.15
-    },
-    {
-     "k": "sway",
-     "x": 0.62,
-     "y": 0.13,
-     "rx": 0.09,
-     "ry": 0.12
-    },
-    {
-     "k": "drift",
-     "x": 0.84,
-     "y": 0.09,
-     "rx": 0.15,
-     "ry": 0.09
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "3bc8145c-0212-46f8-949a-872017d0531b",
-   "scene": "(Existing picture supplied by the art director; original prompt not available to this illustrator. Content:) Under the first stone arch of the bridge on the muddy riverbank, rusty wire tangles, broken pots and shards, slow dark water, autumn light, the half-timbered town with a church spire beyond a second bridge; Kromer, hands in pockets, spits through the gap in his teeth; three smaller boys stand at the left, Sinclair the smallest, in navy.",
-   "check": "Existing picture, not regenerated; f/live measured on the preview. Matches 3.1: under the first bridge arch on the bank, rusty wire and shards, slow water, Kromer spitting, three smaller boys (Sinclair smallest, in navy). No text."
+   "uuid": "",
+   "scene": "Under the first stone arch of an old bridge on a muddy riverbank, around 1895: rusty wire tangles, broken pots and shards in the mud, slow dark water, autumn light, a half-timbered town with a church spire beyond the river. In the centre a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots stands with his hands in his pockets and spits through the gap in his teeth. Three smaller boys stand around him at the left and watch him: two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers, and, smallest, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots.",
+   "check": ""
   },
   {
    "id": "dm0302",
@@ -527,38 +505,24 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.42,
-    0.36
+    0.44,
+    0.465
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.88,
-     "y": 0.09,
-     "rx": 0.05,
-     "ry": 0.07
-    },
-    {
-     "k": "drift",
-     "x": 0.77,
-     "y": 0.06,
-     "rx": 0.22,
-     "ry": 0.06
-    },
-    {
-     "k": "ripple",
-     "x": 0.86,
-     "y": 0.42,
-     "rx": 0.12,
-     "ry": 0.07
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "25b3ecc0-4ffe-4862-9162-96c6a77a7bf4",
-   "scene": "Medium group shot under the first stone arch of an old bridge on a muddy riverbank, around 1895: rusty wire tangles and broken pottery shards in the mud, slow dark water, autumn leaves, late-afternoon light and a half-timbered town with a church spire beyond the river. In the centre, seated on a stone block, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots tells a boastful tale with hot flushed cheeks and shining eyes, hands spread wide as if showing a full sack, carried away. Three listeners surround him: at the left, seated on a stone, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, watching him sideways; at the right two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers, crouching and listening with open mouths.",
-   "check": "Matches 3.2: same arch location as dm0301 (mud, wire, shard, river, town with spire); Sinclair in the centre, flushed and animated, hands spread, telling his tale; Kromer at left listening with his grin, the two neighbour boys crouching at right. The invented theft itself (apples, sack) is not depicted. Kromer's face is at x≈0.15 and the second neighbour boy at x≈0.81: both near/outside the desktop crop edges; f shifted left to 0.42 to keep Kromer mostly in. No ripple/glint given: the visible water lies directly behind hands and heads. Kromer looks amused rather than suspicious (his suspicion starts in 3.3)."
+   "uuid": "",
+   "scene": "Medium group shot under the first stone arch of an old bridge on a muddy riverbank, around 1895: rusty wire tangles and broken pottery shards in the mud, slow dark water, autumn leaves, late-afternoon light and a half-timbered town with a church spire beyond the river. In the centre, seated on a stone block, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots tells a boastful tale with hot flushed cheeks and shining eyes, hands spread wide as if showing a full sack, carried away. Three listeners surround him: at the left, seated on a stone, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, watching him sideways; at the right two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers, crouching and listening with open mouths.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.22,
+     0.15,
+     0.66,
+     0.78
+    ]
+   }
   },
   {
    "id": "dm0303",
@@ -569,41 +533,65 @@
    "tr": "push",
    "fx": "",
    "f": [
-    0.58,
-    0.4
+    0.45,
+    0.5
    ],
    "s": [
     [
-     0.42,
-     0.32
+     0.25,
+     0.385
     ],
     [
-     0.72,
-     0.36
+     0.675,
+     0.615
     ],
     [
-     0.42,
-     0.32
+     0.275,
+     0.425
     ],
     [
-     0.72,
-     0.36
+     0.685,
+     0.6
     ]
    ],
-   "live": [
-    {
-     "k": "ripple",
-     "x": 0.52,
-     "y": 0.84,
-     "rx": 0.11,
-     "ry": 0.15
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "f87e1074-4a18-4765-9660-8756c62a95c4",
-   "scene": "Tight close two-shot, shoulders up, in the shadow under the stone arch of an old bridge by a river, autumn afternoon around 1895. At left-centre, large in the frame and leaning in, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat; his grin has gone thin and cold, his eyes half closed to piercing slits, fixing the smaller boy with a threatening stare. At right-centre, slightly lower, facing him, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, his chin stubbornly lifted, lips pressed together, cheeks flushed, but his wide eyes betraying choking fear. Tense, breathless mood.",
-   "check": "Matches 3.3–3.7: tight two-shot under the arch; Kromer's eyes narrowed to slits, tooth gap visible, threatening; Sinclair looking up, chin lifted, flushed, frightened. s = speaker per paragraph (3.4 Kromer, 3.5 Sinclair, 3.6 Kromer, 3.7 Sinclair). Imperfections: Kromer looks somewhat older than thirteen; Sinclair's hair is more tousled and lighter than in dm0301; both have freckles; the spire in the background is drawn larger/more cathedral-like than in dm0301."
+   "uuid": "",
+   "scene": "Close two-shot, shoulders up, in the shadow under the stone arch of an old bridge by a river, autumn afternoon around 1895. At left-centre, large in the frame and leaning in, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat; his grin has gone thin and cold, his eyes half closed to piercing slits, fixing the smaller boy with a threatening stare. At right-centre, slightly lower, facing him, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, his chin stubbornly lifted, lips pressed together, cheeks flushed, but his wide eyes betraying choking fear. Tense, breathless mood.",
+   "check": "",
+   "shots": {
+    "3": [
+     0,
+     0,
+     0.9,
+     1
+    ],
+    "4": [
+     0,
+     0.05,
+     0.5,
+     0.72
+    ],
+    "5": [
+     0.45,
+     0.25,
+     0.9,
+     0.98
+    ],
+    "6": [
+     0,
+     0.05,
+     0.55,
+     0.8
+    ],
+    "7": [
+     0.42,
+     0.2,
+     0.95,
+     1
+    ]
+   }
   },
   {
    "id": "dm0308",
@@ -612,53 +600,57 @@
    "to": 11,
    "alt": "“맹세할 수 있어?” 크로머가 다그치고, 싱클레어가 하느님과 영혼의 구원을 걸고 맹세하는 장면",
    "tr": "fade",
-   "fx": "glint:82,48",
+   "fx": "",
    "f": [
-    0.52,
-    0.33
+    0.33,
+    0.475
    ],
    "s": [
     [
-     0.56,
-     0.25
+     0.68,
+     0.6
     ],
     [
-     0.45,
-     0.21
+     0.32,
+     0.465
     ],
     [
-     0.56,
-     0.25
+     0.5,
+     0.5
     ]
    ],
-   "live": [
-    {
-     "k": "ripple",
-     "x": 0.84,
-     "y": 0.5,
-     "rx": 0.16,
-     "ry": 0.18
-    },
-    {
-     "k": "sway",
-     "x": 0.95,
-     "y": 0.13,
-     "rx": 0.05,
-     "ry": 0.13
-    },
-    {
-     "k": "drift",
-     "x": 0.8,
-     "y": 0.07,
-     "rx": 0.14,
-     "ry": 0.07
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "de751cb7-116f-4fe6-8a3e-c0bd0e6d31ec",
-   "scene": "High-angle medium shot under the first stone arch of an old bridge on a muddy riverbank, around 1895: rusty wire tangles and broken pottery shards in the mud, slow dark water, autumn leaves, late-afternoon light and a half-timbered town with a church spire beyond the river. At centre-left a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots sits on a stone block, bending forward over the smaller boy with a hard, demanding stare, forcing an oath from him. Facing him at centre-right, seated lower on a stone, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots looks up at him startled and pale, eyes wide, lips parted as he solemnly speaks the words. In the shadow behind them two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers watch in silence.",
-   "check": "Matches 3.8–3.11: same arch location (mud, wire, shards, river, bridge, spire); Kromer seated, leaning over the boy and demanding the oath; Sinclair seated lower, startled, lips parted as he speaks; the two neighbour boys watch from the shadow. s: 3.9 Sinclair's startled face, 3.10 Kromer, 3.11 Sinclair speaking. Kromer points a finger at the boy (gesture added by the model, not in the text, minor). Kromer's turning away at the end of 3.11 is not shown. No raised oath hand is shown (text gives none)."
+   "uuid": "",
+   "scene": "High-angle medium shot under the first stone arch of an old bridge on a muddy riverbank, around 1895: rusty wire tangles and broken pottery shards in the mud, slow dark water, autumn leaves, late-afternoon light and a half-timbered town with a church spire beyond the river. At centre-left a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots sits on a stone block, bending forward over the smaller boy with a hard, demanding stare, forcing an oath from him. Facing him at centre-right, seated lower on a stone, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots looks up at him startled and pale, eyes wide, lips parted as he solemnly speaks the words. In the shadow behind them two neighbour boys of about eleven in brown flat caps, one in a brown tweed jacket, the other in a grey-green jacket, both in short trousers watch in silence.",
+   "check": "",
+   "shots": {
+    "8": [
+     0.1,
+     0.1,
+     0.56,
+     0.85
+    ],
+    "9": [
+     0.5,
+     0.22,
+     0.86,
+     0.98
+    ],
+    "10": [
+     0.08,
+     0.08,
+     0.56,
+     0.85
+    ],
+    "11": [
+     0,
+     0,
+     1,
+     1
+    ]
+   }
   },
   {
    "id": "dm0312",
@@ -669,31 +661,24 @@
    "tr": "slide",
    "fx": "",
    "f": [
-    0.52,
-    0.4
+    0.49,
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "sway",
-     "x": 0.09,
-     "y": 0.17,
-     "rx": 0.09,
-     "ry": 0.17
-    },
-    {
-     "k": "sway",
-     "x": 0.96,
-     "y": 0.12,
-     "rx": 0.04,
-     "ry": 0.12
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "ed982f2d-941c-48ed-8585-23902cdaf340",
-   "scene": "Medium-wide shot, sunny autumn afternoon around 1895, at the front of an old burgher house: a stone doorway with a heavy dark oak door and a massive brass handle, beside it a sunlit window with a white curtain. In the centre a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots has pulled the heavy door open by the brass handle and slips hastily inside, glancing back in alarm; right behind him a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots shoulders his way in after him, one hand flat against the door. Cool blue darkness inside the doorway.",
-   "check": "Matches 3.12 (the moment at the door): sunlit house front, window with white curtain at the right edge (x≈0.96, visible on phones, outside the desktop crop), heavy dark door with a large brass handle in Sinclair's hand, dark cool interior; Sinclair glances back in alarm, Kromer presses in right behind him with a hand on the door frame. The hallway grip of the same paragraph is shown in dm0313. A small framed picture is faintly visible inside the dark doorway (neutral). No coat of arms shown (not mentioned in this paragraph)."
+   "uuid": "",
+   "scene": "Medium-wide shot, sunny autumn afternoon around 1895, at the front of an old burgher house: a stone doorway with a heavy dark oak door and a massive brass handle, beside it a sunlit window with a white curtain. In the centre a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots has pulled the heavy door open by the brass handle and slips hastily inside, glancing back in alarm; right behind him a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots shoulders his way in after him, one hand flat against the door. Cool blue darkness inside the doorway.",
+   "check": "",
+   "shots": {
+    "12": [
+     0.14,
+     0,
+     0.84,
+     1
+    ]
+   }
   },
   {
    "id": "dm0313",
@@ -702,31 +687,37 @@
    "to": 14,
    "alt": "어둑하고 서늘한 타일 복도에서 팔을 잡힌 채 고장 난 은시계를 내미는 싱클레어, 그것을 뿌리치듯 비웃는 크로머",
    "tr": "fade",
-   "fx": "dust:cool",
+   "fx": "",
    "f": [
-    0.53,
-    0.38
+    0.45,
+    0.55
    ],
    "s": [
     [
-     0.47,
-     0.15
+     0.3,
+     0.475
     ]
    ],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.18,
-     "y": 0.25,
-     "rx": 0.035,
-     "ry": 0.24
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "b02728bf-5269-4ef6-beeb-f87c5ea56aa8",
-   "scene": "Medium two-shot in the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, the front door shut. At centre-left a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots stands close, gripping the smaller boy's upper arm hard with one hand and bending to him with a low contemptuous sneer, refusing what is offered. At centre-right a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, pale and frightened, holds out to him on his open palm an old silver pocket watch on a short chain. Cold slate-blue shadows, a pale gleam on the watch; threatening mood.",
-   "check": "Matches 3.13–3.14 (and the grip from 3.12): dim tiled hallway, front door shut; Kromer grips Sinclair's upper arm and bends to him with a sneer; Sinclair holds out a silver pocket watch on a chain in his open palm. s: 3.14 Kromer's face. That the watch is broken cannot be seen. A coat on the rack and an umbrella stand at right (neutral). Sinclair's hair is drawn darker/neater than in dm0303."
+   "uuid": "",
+   "scene": "Medium two-shot in the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, the front door shut. At centre-left a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots stands close, gripping the smaller boy's upper arm hard with one hand and bending to him with a low contemptuous sneer, refusing what is offered. At centre-right a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, pale and frightened, holds out to him on his open palm an old silver pocket watch on a short chain. Cold slate-blue shadows, a pale gleam on the watch; threatening mood.",
+   "check": "",
+   "shots": {
+    "13": [
+     0.14,
+     0.1,
+     0.76,
+     1
+    ],
+    "14": [
+     0.1,
+     0.05,
+     0.5,
+     0.9
+    ]
+   }
   },
   {
    "id": "dm0315",
@@ -735,26 +726,18 @@
    "to": 15,
    "alt": "평화의 냄새가 사라진 어둑한 복도에 홀로 선 소년",
    "tr": "fade",
-   "fx": "dust:cool",
+   "fx": "",
    "f": [
     0.5,
-    0.4
+    0.5
    ],
    "s": [],
-   "live": [
-    {
-     "k": "light",
-     "x": 0.72,
-     "y": 0.21,
-     "rx": 0.07,
-     "ry": 0.2
-    }
-   ],
+   "live": [],
    "w": 1280,
    "h": 853,
-   "uuid": "c2b68d79-73e1-4029-9fda-fbfaab787117",
-   "scene": "Wide high-angle shot down into the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door. Completely alone in the middle of the checkered tile floor stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, very small in the big dark space, arms hanging, head bowed, his face stricken and hollow. The front door is shut behind him; long cold indigo shadows stretch across the tiles, only a faint pale gleam from the glazed inner door touches his shoulders. Mood of desolation, a child's safe world collapsed.",
-   "check": "Matches 3.15: the boy alone, head bowed, small in the dark checkered-tile hallway, front door shut, pale light only from the glazed inner door; banister of the staircase in the foreground (leads into 4.0). That Kromer has left is implied by 4.0, not stated in 3.15. Layout of the hallway differs in details from dm0313 (position of the glazed door), same materials (checkered tiles, dark panelling, dark door)."
+   "uuid": "",
+   "scene": "Wide high-angle shot down into the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door. Completely alone in the middle of the checkered tile floor stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, very small in the big dark space, arms hanging, head bowed, his face stricken and hollow. The front door is shut behind him; long cold blue-grey shadows stretch across the tiles, only a faint pale gleam from the glazed inner door touches his shoulders. Mood of desolation, a child's safe world collapsed.",
+   "check": ""
   },
   {
    "id": "dm0400",
