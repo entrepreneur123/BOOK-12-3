@@ -30,12 +30,14 @@ def check(path, local=None):
     for c in b["ch"]:
         for p in c["p"]:
             if p.count("⟦") != p.count("⟧"): bad_br.append(p[:60])
+            # 핵심 문장 표시 ⟪…⟫ 는 ⟦⟧ 바깥에서만 감싼다(안에서 열리거나 닫히면 원문 대조가 깨진다)
+            if p.count("⟪") != p.count("⟫") or re.search(r"⟦[^⟧]*[⟪⟫]", p) or re.search(r"⟪[^⟫]*⟪", p): bad_br.append(p[:60])
             segs += re.findall(r"⟦[^|⟧]+\|([^⟧]+)⟧", p)
     segs += [orig(x["q"]) for x in [b["cover"]] + b["ch"] if orig(x.get("q", {}))]
     bad = [s for s in segs if any(norm(x) and norm(x) not in ref for x in s.split("…"))]
     for s in bad: print("원전과 다름:", s[:140])
     for s in bad_br: print("괄호 짝이 안 맞음:", s)
-    ko = "".join(re.sub(r"\|[^⟧]+⟧", "", p).replace("⟦", "") for c in b["ch"] for p in c["p"])
+    ko = "".join(re.sub(r"⟪!?|[⟦⟫]", "", re.sub(r"\|[^⟧]+⟧", "", p)) for c in b["ch"] for p in c["p"])
     notes = "".join(c.get("note", "") for c in b["ch"])
     quotes = "".join(c["q"]["ko"] for c in b["ch"])
     n = len(ko); total = n + len(notes) + len(quotes)

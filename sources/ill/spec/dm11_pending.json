@@ -1,0 +1,33 @@
+{
+ "note": "NOT GENERATED: Figma AI credits ran out (limit resets 2026-12-05T00:00:00Z). Planned beats for 11.6-11.8, prompt-ready (prompt = style + blank line + 'Scene: ' + scene). After generating, append to dm11.json with measured f/live. Until then paragraphs 11.6-11.8 have NO picture; do not let dm1105 cover them (11.6 is outdoors at dawn, 11.7-11.8 are in Pistorius' room).",
+ "style": "Hand-drawn book illustration for a literary novel: fine pen-and-ink linework with layered watercolor washes on textured paper, delicate cross-hatching in the shadows, in the tradition of early 20th-century European storybook illustration. Palette of deep indigo and slate-blue shadows against warm ochre and gold light. Richly detailed setting, cinematic wide composition, main subject inside the central two-thirds of the frame. No text, no lettering, no border, no signature.",
+ "pending": [
+  {
+   "id": "dm1106",
+   "at": 6,
+   "to": 6,
+   "alt": "잿빛 하늘에 첫 빛줄기가 차갑게 번지는 새벽, 크나우어의 팔을 잡고 건물 밖으로 이끌며 말하는 싱클레어",
+   "tr": "slide",
+   "fx": "",
+   "scene": "Wide shot, the first grey dawn of a winter morning, about 1911. In the background stands a half-built brick house at the edge of town with bare walls, empty window openings and a gaping black door opening without a door, heaps of bricks partly covered with grey snow, sand and rubble around it. In the centre foreground, walking away from the building toward the viewer, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers and a dark overcoat leads by the arm a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat; the taller youth speaks earnestly to him as they walk, the small one walks with bowed head, exhausted. Only these two people. Low over the flat horizon behind them the first horizontal streaks of daylight glimmer unspeakably cold and lifeless in a grey sky: no sun, no warm colour, only wan pale light on grey snow, in cold slate-blue and grey tones."
+  },
+  {
+   "id": "dm1107",
+   "at": 7,
+   "to": 7,
+   "alt": "싱클레어의 모진 말에 하얗게 질린 피스토리우스",
+   "tr": "dark",
+   "fx": "dust:warm",
+   "scene": "Close over-the-shoulder shot, evening, about 1911, in a large dim scholar's room with tall shelves of old leather-bound books, a wood fire burning in an open stone fireplace at the right edge of the background. In the left foreground, seen from behind in sharp three-quarter profile, a lanky pale youth of seventeen with dark-blond hair parted at the side, in a dark grey student's jacket, leaning forward, his mouth hard, having just said something cruel. In the centre, facing us, sitting on the threadbare carpet, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth: he has stopped in mid-sentence, his face has turned deathly white, his dark eyes wide and wounded, his lips parted. Only these two people. Firelight from the right, indigo shadows."
+  },
+  {
+   "id": "dm1108",
+   "at": 8,
+   "to": 8,
+   "alt": "장작을 한 개비 더 넣으며 조용히 말하는 피스토리우스와 그를 바라보는 싱클레어",
+   "tr": "fade",
+   "fx": "embers:X,Y (measure on the picture)",
+   "scene": "Medium-wide shot, the same evening, about 1911, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. In the centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth crouches at the fireplace and lays one more log on the fire with both hands, his face in profile, composed but pained, his eyes lowered, speaking quietly. Right of centre, a little behind him, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers sits on the threadbare carpet and watches him, ashamed and moved, his hands lying still in his lap. Only these two people. Warm firelight, bookshelves in indigo shadow. Quiet, wounded mood."
+  }
+ ]
+}

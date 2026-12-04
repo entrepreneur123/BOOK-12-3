@@ -1,0 +1,232 @@
+[
+ {
+  "id": "dm1000",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 녘 교외의 작은 교회 옆 돌기둥에 걸터앉아 외투 깃을 세우고 오르간 소리에 귀 기울이는 싱클레어",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.61,
+    "y": 0.18,
+    "rx": 0.06,
+    "ry": 0.16
+   },
+   {
+    "k": "light",
+    "x": 0.6,
+    "y": 0.75,
+    "rx": 0.2,
+    "ry": 0.14
+   },
+   {
+    "k": "drift",
+    "x": 0.12,
+    "y": 0.14,
+    "rx": 0.12,
+    "ry": 0.14
+   }
+  ],
+  "scene": "Wide establishing shot, a cold evening at dusk, about 1910. A small old stone church at the edge of town in a narrow, empty cobbled lane, its heavy wooden door shut, a faint glow in one tall arched window, a low rounded guard stone at the corner of the church wall. In the centre foreground, sitting alone on the guard stone beside the church wall, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark overcoat with the collar turned up and long dark trousers; his head is slightly raised and tilted toward the church, listening intently to organ music coming from inside. Nobody else in the lane. Deep indigo dusk, the warm glow of the window falling across the cobbles. Hushed, rapt mood.",
+  "uuid": "54ecf6a2-8ec9-4ec0-a929-595fd01fcadd",
+  "check": "OK. One youth alone in a dark overcoat (collar up) sitting on a stone beside a small stone church at dusk; door shut; one lit arched window; lane empty. Extra: a lit house window and a lamp far down the lane (background). No text. Stone is larger/rougher than a typical guard stone."
+ },
+ {
+  "id": "dm1001",
+  "at": 1,
+  "to": 1,
+  "alt": "벽을 따라 책이 늘어선 방에 서 있는 음악가 피스토리우스",
+  "tr": "dark",
+  "fx": "dust:warm",
+  "f": [
+   0.38,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.05,
+    "y": 0.45,
+    "rx": 0.02,
+    "ry": 0.04
+   },
+   {
+    "k": "light",
+    "x": 0.06,
+    "y": 0.5,
+    "rx": 0.14,
+    "ry": 0.2
+   }
+  ],
+  "scene": "Medium-wide interior shot, evening, about 1910: a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace in the middle of the far wall, a threadbare carpet in front of the hearth, a writing desk and an upright piano in the shadows; the fireplace is still dark and unlit. In the centre, standing alone beside the writing desk where an oil lamp burns, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth; one hand rests on a row of thick old volumes, and he looks toward the viewer with a searching, self-willed expression. Blank book spines. Warm lamp light on his face and the worn bindings, the rest in deep indigo shadow.",
+  "uuid": "82618a61-e5b2-4187-becb-949ac953ab9c",
+  "check": "OK. Pistorius alone, stocky, tousled dark hair, clean-shaven, hand on a row of old books; book-lined walls; fireplace unlit; oil lamp. He wears a long worn coat over a waistcoat rather than a short jacket. Neutral extras: two busts, a globe, an armchair, an upright piano with open sheet music at the far right edge (music notation only, illegible, outside the desktop crop). The piano/desk come from the German original, not the condensed text."
+ },
+ {
+  "id": "dm1002",
+  "at": 2,
+  "to": 2,
+  "alt": "벽난로 앞에 무릎을 꿇고 싱클레어를 손짓해 부르는 피스토리우스",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.4,
+    "y": 0.58,
+    "rx": 0.06,
+    "ry": 0.07
+   },
+   {
+    "k": "light",
+    "x": 0.4,
+    "y": 0.6,
+    "rx": 0.2,
+    "ry": 0.2
+   }
+  ],
+  "scene": "Medium shot, evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. Left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth kneels on the threadbare carpet in front of the fireplace, where a wood fire has just begun to burn; he turns his head over his shoulder and beckons with one raised hand, calling him over. Right of centre, a few steps away, stands a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, hesitant and curious, looking at him. Only these two people. Warm flickering firelight, bookshelves in indigo shadow.",
+  "uuid": "01eaf023-ac99-4206-9a9d-b402f34d8e87",
+  "check": "OK. Pistorius kneels at the freshly lit fire and beckons; Sinclair stands at right looking at him; two people only; same book-lined room. Imperfection: Pistorius smiles broadly (text gives no expression); Sinclair stands at x~0.69-0.86, so the desktop crop cuts part of his back (face stays visible with f=0.5). Mantel clock without readable numerals."
+ },
+ {
+  "id": "dm1003",
+  "at": 3,
+  "to": 3,
+  "alt": "장작불 앞에 나란히 엎드린 두 사람, 솟아오른 가느다란 불꽃 속에 보이는 노란 새매 머리의 새",
+  "tr": "push",
+  "fx": "embers:56,45",
+  "f": [
+   0.556,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.556,
+    "y": 0.36,
+    "rx": 0.078,
+    "ry": 0.16
+   },
+   {
+    "k": "light",
+    "x": 0.556,
+    "y": 0.42,
+    "rx": 0.244,
+    "ry": 0.25
+   }
+  ],
+  "scene": "Low shot from floor level, night, in a dark book-lined room: seen from behind, two figures lie on their stomachs side by side on a threadbare carpet, propped on their elbows, silently facing an open stone fireplace in the centre of the picture. On the left a stocky, broad-shouldered young man with tousled dark hair in a worn dark jacket; on the right a lanky youth with dark-blond hair in a dark grey student's jacket. In the hearth, above a bed of glowing embers, one thin, slender flame shoots straight up, and inside this flame the fire itself faintly forms the shape of a bird with the yellow head of a sparrow-hawk. The fire is the only light; shelves of old books vanish into indigo darkness. Still, dreamlike mood.",
+  "uuid": "a76f9932-2387-4bd5-89be-73c8657c611e",
+  "check": "OK for the text: two figures lying on their stomachs from behind (dark-haired stocky one left, dark-blond youth right); one slender flame above embers shaped as a bird with a yellow hawk head. IMPERFECTION (invented detail): a dog sleeping in the dark at the far right edge (x~0.93, y~0.72), not in the text; barely visible and outside the desktop crop. Not regenerated (credits ran out); regenerate with 'no animals' if strictness requires. 오른쪽 끝(본문에 없는 동물)을 10% 잘라 냄.",
+  "_cropped": 1
+ },
+ {
+  "id": "dm1004",
+  "at": 4,
+  "to": 5,
+  "alt": "불 앞에 마주 앉아 겁에 질려 반박하는 싱클레어와 차분히 답하는 피스토리우스",
+  "tr": "dark",
+  "fx": "embers:47,38",
+  "f": [
+   0.48,
+   0.4
+  ],
+  "s": [
+   [
+    0.7,
+    0.3
+   ]
+  ],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.47,
+    "y": 0.44,
+    "rx": 0.08,
+    "ry": 0.12
+   },
+   {
+    "k": "light",
+    "x": 0.47,
+    "y": 0.45,
+    "rx": 0.25,
+    "ry": 0.25
+   }
+  ],
+  "scene": "Medium two-shot from the side, another evening, about 1910, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace with a wood fire in the middle of the far wall and a threadbare carpet in front of the hearth. The two sit on the threadbare carpet facing each other, the burning fireplace in the centre between and behind them. On the left, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, sitting bolt upright, frightened, eyes wide, one hand half raised in protest, speaking. On the right, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, sitting calmly with one arm resting on his raised knee, looking straight at the youth with a steady, earnest gaze. Only these two people. Flickering gold firelight on their faces, bookshelves in indigo shadow.",
+  "uuid": "9b307aba-fc93-4355-af3e-662add72b857",
+  "check": "OK. Two-shot at the burning fire: Sinclair left, alarmed, hand raised, speaking (10.4); Pistorius right, calm, steady gaze (10.5, camera point s). Two people only, hands well formed. Imperfection: Sinclair looks a little younger (about 15-16) than in dm1006; Pistorius wears a dark tie instead of a loose neckcloth. Sitting on the carpet is a neutral choice (the text does not give their posture on this day)."
+ },
+ {
+  "id": "dm1006",
+  "at": 6,
+  "to": 6,
+  "alt": "불빛을 받으며 대답하지 못하고 말없이 눈을 내리깐 싱클레어의 얼굴",
+  "tr": "push",
+  "fx": "dust:warm",
+  "f": [
+   0.48,
+   0.38
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.04,
+    "y": 0.6,
+    "rx": 0.05,
+    "ry": 0.12
+   },
+   {
+    "k": "light",
+    "x": 0.06,
+    "y": 0.6,
+    "rx": 0.12,
+    "ry": 0.2
+   }
+  ],
+  "scene": "Close-up portrait, night, firelight: the head and shoulders of a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie, in the centre of the frame. One side of his face is lit warm gold by an unseen wood fire, the other side lies in deep indigo shadow. He has fallen silent: lips closed, eyes wide and lowered, the look of someone struck in his most secret place and unable to answer. Behind him, out of focus, tall shelves of old leather-bound books in darkness. No other person in the picture. Still, shaken, inward mood.",
+  "uuid": "03d57184-a24d-4143-a351-4fc219f56189",
+  "check": "OK. Close-up of Sinclair alone, silent, eyes lowered, firelight from the left, bookshelves behind. Face well formed; dark-blond side-parted hair, dark grey jacket, white collar, dark tie as in the bible."
+ },
+ {
+  "id": "dm1007",
+  "at": 7,
+  "to": 7,
+  "alt": "사그라드는 불씨 앞에 앉은 두 사람, 나직이 말하는 피스토리우스와 생각에 잠긴 싱클레어",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.59,
+    "y": 0.33,
+    "rx": 0.09,
+    "ry": 0.09
+   }
+  ],
+  "scene": "Wide high-angle shot from behind and above, late at night, in a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace where the wood fire has burned down to a low bed of dull red embers in the middle of the far wall and a threadbare carpet in front of the hearth; the room is almost dark. On the carpet before the hearth sit two figures: left of centre, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth, turned toward his companion, speaking softly, his face half lit by the embers; right of centre, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, chin resting on his hand, gazing into the dying embers, lost in thought. Only these two people. Bookshelves sinking into indigo darkness. Quiet, meditative mood.",
+  "uuid": "ae127ea3-92c3-43a5-8c2c-3ca5d970eb31",
+  "check": "OK. High-angle wide shot from behind, room almost dark, fire sunk to red embers; Pistorius (left) turned to Sinclair (right), who sits with his hand at his chin. Two people only. Picture is very dark overall; faces are not readable (seen from behind/above)."
+ }
+]

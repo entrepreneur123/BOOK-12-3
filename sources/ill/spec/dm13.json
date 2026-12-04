@@ -1,0 +1,87 @@
+[
+ {
+  "id": "dm1300",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 녘, 들판의 좁은 길을 홀로 걸어 나아가는 싱클레어의 뒷모습",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.45,
+   0.45
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "drift",
+    "x": 0.6,
+    "y": 0.12,
+    "rx": 0.4,
+    "ry": 0.12
+   },
+   {
+    "k": "light",
+    "x": 0.685,
+    "y": 0.35,
+    "rx": 0.08,
+    "ry": 0.06
+   },
+   {
+    "k": "sway",
+    "x": 0.14,
+    "y": 0.2,
+    "rx": 0.12,
+    "ry": 0.2
+   },
+   {
+    "k": "sway",
+    "x": 0.78,
+    "y": 0.8,
+    "rx": 0.22,
+    "ry": 0.15
+   }
+  ],
+  "scene": "Wide shot from behind at dusk. At the centre, small in a wide landscape and seen from behind, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, walks alone along a narrow winding footpath across open, gently rolling country, the path ahead of him fading into dim blue distance. Tall grass on both sides, a few solitary trees, no houses, no other people. A last band of warm gold light lies on the horizon under a deep indigo evening sky with drifting clouds. Mood of solitude, resolve and inner certainty: one man feeling his own way forward.",
+  "uuid": "23bcf584-dc63-4722-9aa6-bbf01bf3519e",
+  "check": "13.0 (reflective paragraph: the one duty of finding oneself and feeling one's own way forward): an image made of what the sentence names - one man alone on his own path. Sinclair small, from behind, dark suit, on a narrow winding footpath through open country at sunset; no other people, no houses. The landscape itself is a neutral choice; the text names no place."
+ },
+ {
+  "id": "dm1301",
+  "at": 1,
+  "to": 1,
+  "alt": "여름날, 싱클레어의 팔을 잡고 낮은 목소리로 전쟁이 올 거라고 말하는 데미안",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.46,
+   0.3
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "sway",
+    "x": 0.2,
+    "y": 0.1,
+    "rx": 0.2,
+    "ry": 0.1
+   },
+   {
+    "k": "sway",
+    "x": 0.92,
+    "y": 0.3,
+    "rx": 0.08,
+    "ry": 0.15
+   },
+   {
+    "k": "drift",
+    "x": 0.75,
+    "y": 0.1,
+    "rx": 0.12,
+    "ry": 0.08
+   }
+  ],
+  "scene": "Medium two-shot on a hot, still summer day in an empty suburban street lined with garden fences and old trees, 1914. Left of centre, a tall slender man in his early twenties with dark brown hair, a calm, ageless, still face with a clear steady gaze, wearing a brown suit with a white collar, pale and grave, holds his friend by the arm as they walk slowly towards the viewer and speaks to him in a low voice. Right of centre, a slender young man of twenty with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark three-piece suit, listens, struck and serious, his eyes on his friend's face. Dappled gold sunlight on the road, high white summer clouds; far behind them a saddled horse stands tied to a garden fence. Heavy, foreboding stillness. No other people.",
+  "uuid": "0212990e-e4c1-42bb-aa23-69871d9bf3f1",
+  "check": "13.1: bright summer day; exactly two people: Demian (dark brown hair, brown suit, white collar) holds Sinclair by the arm and speaks gravely to him; Sinclair (dark-blond, dark three-piece suit) looks at him, struck. Place and the horse are from the original, not from the condensed paragraph: Demian rides up, ties his horse to the garden fence, takes Sinclair's arm and walks down the empty street speaking low (the horse is taken up again by 13.6 'riding on a horse'). The horse stands small in the background at x 0.82. Demian's raised hand seems to hold a small dark object (unclear, minor). No lettering."
+ }
+]

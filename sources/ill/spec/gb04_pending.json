@@ -1,0 +1,126 @@
+{
+ "note": "NOT GENERATED: the first four generate_image calls (gb0300-gb0303, sent together once) all returned 'Insufficient Figma AI credits for this operation' (limit resets 2026-12-05T00:00:00Z); generation was stopped as the brief requires, no call was repeated. Chapter 4 therefore has NO pictures yet (spec/gb04.json is an empty array). Below: the planned beats, one picture per paragraph, prompt-ready (prompt = style + blank line + 'Scene: ' + scene). After generating: check each picture against its paragraph, measure f / live on the contact sheet, confirm fx is really visible, then move the entries into gb04.json with uuid and check. 'plan' = what the picture must show / deliberately omits. Fixed descriptions used: spec/gb_chars_03.txt.",
+ "style": "Hand-drawn book illustration for a literary novel: fine pen-and-ink linework with layered watercolor and gouache washes on textured paper, delicate cross-hatching in the shadows, in the tradition of 1920s American magazine illustration. Palette of deep midnight blue and sea green against champagne gold and warm cream light. Richly detailed setting, cinematic wide composition, main subject inside the central two-thirds of the frame. No text, no lettering, no border, no signature.",
+ "pending": [
+  {
+   "id": "gb0400",
+   "at": 0,
+   "to": 0,
+   "alt": "일요일 아침, 개츠비의 잔디밭에 다시 모여 반짝이는 손님들과 꽃밭 사이에서 소문을 주고받는 두 아가씨",
+   "tr": "dark",
+   "fx": "",
+   "s": [],
+   "scene": "Wide shot on a bright Sunday morning in summer 1922: the lawns and flower gardens of a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, a marble swimming pool and wide lawns and gardens running down to the bay. Crowds of fashionable guests, men in white flannels and straw boaters, women in pale summer dresses and cloche hats, stroll, laugh and glitter on the grass. In the centre foreground, between rose beds and a table of cocktail glasses, two young women in light summer dresses lean their heads together, gossiping, one glancing toward the house. Far across the sparkling water, the small white steeple of a shore village church. Sparkling, noisy, idle mood.",
+   "words": 127,
+   "plan": "4.0: Sunday morning, church bells in the shore villages (steeple far off), the world back on Gatsby's lawn, young ladies gossiping among his cocktails and flowers."
+  },
+  {
+   "id": "gb0401",
+   "at": 1,
+   "to": 1,
+   "alt": "7월 말 아침, 크림색 차를 몰고 시내로 가던 개츠비가 옆자리의 닉에게 불쑥 묻는 장면",
+   "tr": "dark",
+   "fx": "",
+   "s": [],
+   "scene": "Wide side-on shot on a bright late-July morning in 1922 on a tree-lined Long Island road: a long, rich cream-yellow open touring car with green leather seats, bright with nickel trim, driving along the road. At the wheel sits an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair and a rare reassuring smile, wearing a caramel-coloured suit, turning his head toward his passenger with an abrupt, searching, uneasy look instead of a smile. Beside him sits a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, looking back at him, taken aback. Sunlight flashing on the windshield, summer trees and a white fence along the road, a glimpse of blue bay in the distance. Mood: gleaming and restless, a question hanging in the air.",
+   "words": 144,
+   "plan": "4.1: late-July morning, Gatsby's cream car on the way to town, his sudden question. Caramel suit from the original; nickel trim from the original."
+  },
+  {
+   "id": "gb0402",
+   "at": 2,
+   "to": 2,
+   "alt": "운전대를 잡은 채 서둘러 자기 내력을 말하는 개츠비와, 곁에서 그를 지켜보는 닉",
+   "tr": "push",
+   "fx": "",
+   "s": [],
+   "scene": "Close two-shot inside the moving cream-yellow open touring car with green leather seats, seen over the passenger's shoulder, on a bright late-July morning in 1922. In the left foreground, from behind, the shoulder and profile of a lean man of thirty with neatly combed brown hair in a light grey summer suit, watching sideways, sceptical. In the centre, at the steering wheel, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair and a rare reassuring smile, wearing a caramel-coloured suit, speaks while staring ahead at the road, unsmiling, his jaw tight and his expression hurried and evasive, as if a phrase has stuck in his throat; one hand on the wheel. Nickel-rimmed windshield, summer road and trees streaming past in sharp morning light. Mood: doubt, a story that does not quite ring true.",
+   "words": 136,
+   "plan": "4.2: he hurries or chokes on 'educated at Oxford'; Nick doubts. Same car, same clothes as 4.1. The tales of European capitals are not drawn (they are only told)."
+  },
+  {
+   "id": "gb0403",
+   "at": 3,
+   "to": 3,
+   "alt": "닉의 손바닥에 놓인 메달과, 개츠비가 내민 크리켓 배트를 든 옥스퍼드 시절 사진",
+   "tr": "push",
+   "fx": "",
+   "s": [],
+   "scene": "Extreme close-up looking down inside the cream-yellow open touring car with green leather seats, bright morning sunlight, 1922: in the centre, the open palm of a man in a light grey suit sleeve holds a small round military medal slung on a ribbon, its engraving too fine to read. From the right, the sun-tanned hand of a man in a caramel-coloured suit sleeve holds out a small old photograph of young men in blazers lounging in a stone archway with spires beyond, one of them holding a cricket bat. Sharp shadows on the green leather. Only hands and sleeves are visible, no faces. Mood: astonished belief.",
+   "words": 106,
+   "plan": "4.3: the medal dropped into Nick's palm (inscription unreadable on purpose) and the Oxford photograph with the cricket bat. Palace on the Grand Canal / tiger skins are Nick's fancy and are not drawn."
+  },
+  {
+   "id": "gb0404",
+   "at": 4,
+   "to": 4,
+   "alt": "지하 식당의 식탁에서 울프심이 닉에게 상아 조각으로 만든 커프스단추를 보여 주는 장면, 개츠비의 자리는 비어 있다",
+   "tr": "dark",
+   "fx": "",
+   "s": [],
+   "scene": "Medium two-shot at midday in summer 1922 in a cool, dim basement restaurant in Manhattan with slowly turning ceiling fans, white tablecloths and a short stair up to the bright street. At a table in the centre, on the left, a small, stout businessman of fifty in a dark suit, with a calm, courteous expression, holds up his forearm to show the white shirt cuff at his wrist, fastened with a cufflink made of a small piece of ivory. On the right, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, leans forward, looking at the cufflink with startled curiosity. A third chair at the table stands empty, a napkin on its seat. Other diners in the dim background. Discreet, faintly uncanny mood.",
+   "words": 141,
+   "plan": "4.4: 42nd Street cellar restaurant; Gatsby is away at the telephone (empty chair); Wolfshiem shows his cuff buttons. Wolfshiem drawn from the bible only, neutrally; no anatomical detail on the cufflinks."
+  },
+  {
+   "id": "gb0405",
+   "at": 5,
+   "to": 5,
+   "alt": "식당에서 톰 뷰캐넌에게 개츠비를 소개하려고 닉이 돌아섰지만, 개츠비가 있던 자리는 비어 있다",
+   "tr": "fade",
+   "fx": "",
+   "s": [],
+   "scene": "Medium shot at midday in summer 1922 in a cool, dim basement restaurant in Manhattan with slowly turning ceiling fans, white tablecloths and a short stair up to the bright street. In the centre, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, turns round to his right with an open hand, in the middle of an introduction, puzzled. On the left stands a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, looking on coldly. On the right, where the man in the centre is turning, there is nobody: only empty floor beside an empty table with a pushed-back chair. Other diners far off in the dim background. Mood: an abrupt, baffling disappearance.",
+   "words": 145,
+   "plan": "4.5: Nick introduces the two men to Tom, turns toward Mr Gatsby, and he is no longer there. Wolfshiem has already left. The World's Series remark (earlier in the paragraph) is not drawn."
+  },
+  {
+   "id": "gb0406",
+   "at": 6,
+   "to": 6,
+   "alt": "1917년 10월 아침 루이빌, 하얀 로드스터에 앉아 말하는 열여덟 살 데이지를 바라보는 젊은 중위",
+   "tr": "dark",
+   "fx": "",
+   "s": [],
+   "scene": "A memory of October 1917: a bright autumn morning on a quiet residential street of large houses, lawns and old trees turning gold, in Louisville, Kentucky. Medium shot of a small white open roadster parked at the curb. In it sit two people: on the left, at the wheel, a slender, lovely girl of eighteen with dark shining hair pinned up, in a white dress, talking animatedly; on the right, a slim young army lieutenant of twenty-seven with short dark-blond hair, in an olive-drab United States Army officer's uniform of 1917 with a peaked cap, turned wholly toward her and gazing at her with absorbed, tender, wondering attention while she speaks. Fallen leaves on the pavement, soft golden light through the branches. No other people. Mood: young, luminous, romantic.",
+   "words": 129,
+   "plan": "4.6: what Jordan tells: October 1917, Daisy Fay, eighteen, in white, in her white roadster with a lieutenant who looks at her as she speaks. The Plaza tea garden where Jordan tells it is not drawn. Descriptions shared with gb_chars_05."
+  },
+  {
+   "id": "gb0407",
+   "at": 7,
+   "to": 7,
+   "alt": "결혼 전날 저녁, 꽃무늬 드레스 차림으로 침대에 누워 한 손에 와인 병, 다른 손에 편지를 쥔 데이지",
+   "tr": "dark",
+   "fx": "",
+   "s": [],
+   "scene": "A memory of June 1919: wide shot from the doorway, at a discreet distance, of a young woman's bedroom in a prosperous Louisville house on a June evening, a white bed, lace curtains, a dressing table with flowers. On the bed in the centre lies a slender, lovely young woman of twenty with dark shining hair pinned up, in a flowered evening dress, her face half turned away from the viewer; one hand loosely holds a wine bottle resting on the coverlet, the other clutches a folded letter against her chest. Beside the bed, a wicker wastebasket with a string of pearls trailing over its rim. Soft evening light through the curtains. No one else in the room. Mood: stillness and grief on the eve of a wedding.",
+   "words": 128,
+   "plan": "4.7: eve of the wedding, flowered dress, bottle in one hand and letter in the other, pearls and the wastebasket; shown from a distance with her face turned away (restraint). Jordan (who enters) is the viewpoint and is not drawn; the bath and the wedding are not drawn."
+  },
+  {
+   "id": "gb0408",
+   "at": 8,
+   "to": 8,
+   "alt": "해 질 무렵 센트럴파크를 지나는 마차에서 조던이 닉에게 개츠비의 부탁을 전하는 장면",
+   "tr": "dark",
+   "fx": "",
+   "s": [],
+   "scene": "Wide shot at dusk in summer 1922 in Central Park, New York: an open horse-drawn victoria carriage rolls along a tree-lined park drive, drawn by one horse, a coachman in a dark coat and top hat on the box seen from behind. On the carriage seat, in the centre, sit a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, turned toward her companion and speaking, and beside her a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, listening intently, struck by what he hears. Tall apartment buildings beyond the trees against a gold-and-green evening sky; lamps beginning to light. Mood: gentle motion, a secret revealed.",
+   "words": 140,
+   "plan": "4.8: back in 1922, the carriage in Central Park as the story ends; Jordan passes on Gatsby's request. Victoria carriage and dusk from the original."
+  },
+  {
+   "id": "gb0409",
+   "at": 9,
+   "to": 9,
+   "alt": "어두워진 거리의 마차에서 닉이 곁에 앉은 조던을 팔로 끌어당기는 장면",
+   "tr": "push",
+   "fx": "",
+   "s": [],
+   "scene": "Close two-shot in the evening after dark, summer 1922: the seat of an open horse-drawn victoria carriage leaving the park, city buildings with dark cornices and dazzling electric signs, blank shapes of coloured light with no lettering, passing behind. Right of centre, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, has put his arm around the shoulders of the woman beside him and draws her closer. Left of centre, a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, leans toward him, looking up at his face with a faint, wan smile. Warm glow of street lamps on their faces, deep midnight-blue shadows. Mood: tender, urban, a quiet closeness.",
+   "words": 144,
+   "plan": "4.9: dark cornices and blinding signs; Nick draws the girl beside him closer with his arm. No kiss shown."
+  }
+ ]
+}

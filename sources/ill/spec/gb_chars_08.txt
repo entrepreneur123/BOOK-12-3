@@ -1,0 +1,42 @@
+# Gatsby chapters 8-9 (the pool; against the current) — fixed descriptions chosen by the illustrator of gb08, gb09.
+# (text) = stated in the Korean text; (orig.) = from Fitzgerald's original; (neutral) = period-neutral filler, not in the text.
+# Bible characters/places are used verbatim from BRIEF.md. Lower chapter files win: Gatsby's suit, Michaelis and the night garage are taken from gb_chars_07.
+# STATUS 2026-12-04: no picture generated yet (Figma AI credits exhausted). Planned beats and prompt-ready scenes are in gb08_pending.json and gb09_pending.json.
+
+## Clothing in chapters 8-9
+- GATSBY, dawn and morning of chapter 8 (8.5, 8.6): gb_chars_07 wording, same suit as the night before: `an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie` (pink suit: orig. "his gorgeous pink rag of a suit ... against the white steps"); in 8.6 with `a radiant, understanding smile` (text).
+- GATSBY at the pool (8.11): seen from behind, `wearing a dark navy one-piece 1920s men's bathing suit with a sleeveless top and thigh-length legs` (text: bathing suit; cut and colour neutral), carrying a rolled pneumatic mattress on his shoulder (text).
+- YOUNG GATSBY, 1917-1919 (8.1-8.4, memories): gb_chars_05 wording: `a slim young army lieutenant of twenty-seven with short dark-blond hair, in an olive-drab United States Army officer's uniform of 1917 with a peaked cap` (text: officer at Camp Taylor). At Oxford in 1919 and on the train home (8.3, 8.4) the same man and uniform, worded `a slim young army officer with short dark-blond hair, in an olive-drab United States Army officer's uniform with a peaked cap` (still in uniform after France: orig., he could not buy regular clothes).
+- YOUNG DAISY, Louisville 1917 (8.1, 8.2): gb_chars_05 wording: `a slender, lovely girl of eighteen with dark shining hair pinned up, in a white dress` (text 8.2: gleaming like silver)
+- NICK: bible suit. At the funeral in the drizzle (9.7): bible + `under a dark raincoat, holding a black umbrella` (neutral). Late October on Fifth Avenue (9.9, 9.10): bible face + `wearing a dark grey overcoat over his suit and a grey felt hat` (neutral).
+- TOM on Fifth Avenue in late October (9.9, 9.10): bible + `wearing a tan autumn overcoat over a dark suit, bare-headed, hat in his left hand` (neutral)
+- JORDAN at the last meeting (9.8): bible face/figure + `dressed to play golf in a pale knitted sweater and a pleated skirt, a brown fingerless golf glove lying on her knee, sitting very still in a big armchair` (orig.)
+- WOLFSHIEM (9.4): bible, drawn neutrally and respectfully.
+- GEORGE WILSON (8.8-8.10): bible; in 8.10 on foot on a West Egg road, seen from a distance, no weapon visible.
+
+## Further characters
+- MICHAELIS (8.8, 8.9): gb_chars_07 verbatim: `a young Greek coffee-shop keeper of about thirty with short black hair and a clean-shaven, kindly face, in a white shirt with rolled sleeves, a dark waistcoat and a long white apron`
+- HENRY C. GATZ, Gatsby's father (9.2, 9.5, 9.6, 9.7): `a solemn, helpless-looking old man of about seventy with thin grey hair and a sparse grey beard, bundled up in a long cheap grey ulster overcoat` (text: solemn old man, helpless and dismayed, long cheap overcoat; sparse grey beard: orig.)
+- THE OWL-EYED MAN (9.7; first in chapter 3): `a stout middle-aged man with enormous round owl-eyed spectacles, in a dark suit` (text: owl-eyed glasses; stout, middle-aged: orig.). If a gb_chars_03 file fixes him differently, that one wins for later use.
+- THE LUTHERAN MINISTER (9.6, 9.7): `a Lutheran minister in a black suit with a white clerical collar` (neutral)
+- GATSBY'S GARDENER (8.5, 8.12): `an elderly gardener in shirtsleeves, a brown waistcoat and a straw hat` (neutral)
+- GATSBY'S BUTLER (8.12): `a butler in a black tailcoat and striped trousers` (neutral)
+- GATSBY'S CHAUFFEUR (8.12): `a chauffeur in a dark double-breasted uniform with a peaked cap` (neutral)
+- THE PASSER-BY who is asked the way (8.10): `a local man in shirtsleeves and a straw boater` (neutral; text: "someone")
+- Police, press photographers, reporters (9.0): `uniformed policemen of 1922, press photographers with large folding plate cameras and reporters in straw boaters with notebooks` (text; look neutral)
+
+## Further places
+- DAISY'S HOUSE IN LOUISVILLE (8.1, 8.2): `a large, beautiful white house with a deep columned porch, tall lit windows and a wide lawn under old trees` (text: her house; beautiful house, largest lawn: orig.)
+- OXFORD (8.3): `an old English college quadrangle of honey-coloured stone with Gothic windows and spires, in spring` (text: Oxford, spring; look neutral)
+- THE TRAIN OUT OF LOUISVILLE (8.4): `the open rear vestibule of a 1919 day-coach passenger train pulling away, the town and its low buildings sliding back in low golden sun` (orig.: open vestibule, day-coach, sun)
+- GATSBY'S FRONT STEPS AND PORCH (8.5, 8.6, 9.0, 9.11): gb_chars_05 wording `the broad white marble front steps of the mansion` (text 9.11: white steps), a tall clipped hedge at the edge of the lawn between the two houses (text 8.5: hedge).
+- GATSBY'S POOL (8.11, 8.12): `a long rectangular marble swimming pool among lawns, with yellowing trees around it and fallen leaves on the water` (text: marble pool, yellowing trees, leaves)
+- GATSBY'S HALL (9.1, 9.2, 9.5, 9.6): `the vast, high-ceilinged entrance hall of the mansion, with a pale marble floor, a sweeping white marble staircase, tall arched windows and a great crystal chandelier` (text 9.2: height and splendour of the hall; 5.9: marble steps; rest neutral)
+- NICK'S OFFICE IN THE CITY (8.7): `a plain bond-office desk by a window over lower Manhattan, with a candlestick telephone, ledgers and a railway timetable` (text: office, telephone, timetable; look neutral)
+- WILSON'S OFFICE inside the garage at night (8.8, 8.9): gb_chars_07 night garage + `the small bare office in the corner of the garage, with a plain wooden desk, a wooden chair and a window facing the ash heaps and the billboard` (desk, office: orig.; window: text 8.9)
+- WEST EGG ROAD (8.10): `a dusty country road in West Egg lined with hedges and big trees, the tower of the colossal mansion far off above the treetops` (neutral)
+- WOLFSHIEM'S OFFICE (9.4): `a sober wood-panelled Manhattan business office with a large desk and a leather chair` (neutral; no lettering on the door)
+- THE CEMETERY (9.7): `a small country cemetery with an iron gate between stone posts, wet grass and dark trees, in thick grey drizzle`; three cars: `a black motor hearse, a black limousine and a station wagon, all of 1922` (text: three cars, drizzle, gate; hearse, limousine, station wagon: orig.)
+- JORDAN'S ROOM (9.8): `a quiet sitting room with a big armchair by a window, in soft afternoon light` (big chair: orig.; rest neutral)
+- FIFTH AVENUE (9.9, 9.10): `the sidewalk of Fifth Avenue on a late-October afternoon, in front of a jewellery store window glittering with pearls and silver` (text: Fifth Avenue, jewellery store; no lettering)
+- THE BEACH BELOW GATSBY'S HOUSE (9.11-9.13): `the dark sandy beach below the unlit mansion, the moon high over the Sound, and far across the bay a single small green lamp at the end of a dock` (text)

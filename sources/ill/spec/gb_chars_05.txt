@@ -1,0 +1,39 @@
+# Gatsby fixed descriptions chosen by the illustrator of chapters 5-6 (gb05, gb06).
+# (text) = stated in the Korean text; (orig.) = from Fitzgerald's original; (neutral) = period-neutral filler, not in the text.
+# Nick, Gatsby, Daisy, Tom and the fixed places NICK'S HOUSE / GATSBY'S MANSION are used verbatim from BRIEF.md.
+# If gb_chars_01 / gb_chars_03 describe the same person or place differently, the lower chapter number wins.
+
+## Clothing used in chapters 5-6
+- GATSBY, chapter 5 (whole reunion day, 5.1-5.9): `wearing a white flannel suit, a silver shirt and a gold tie` (text 5.1). Pale, with dark sleepless shadows under his eyes until the reunion (text).
+- GATSBY, 5.0 (2 a.m. on the lawn), 6.4, 6.5, 6.6: bible default `a white flannel suit, a silver shirt and a gold tie` (text gives none). In 6.4 he carries `a hat and a light overcoat in his hand` (text: 모자와 외투; "light" orig.).
+- DAISY, chapter 5: bible `white summer dress` + `a three-cornered lavender hat` (text 5.2). Hat on at Nick's house and on the lawn (5.2-5.5), hat off inside Gatsby's rooms (5.6-5.9) (neutral; orig. has her brushing her hair in his bedroom).
+- DAISY, 6.5 (party at night): bible white dress (text gives none).
+- TOM, 6.5 (party): bible default `a pale summer suit` (text gives none). TOM in 6.4 (on horseback) is not drawn (picture shows the empty drive after the riders have gone).
+- NICK: bible suit throughout.
+
+## Further characters
+- JAMES GATZ, age 17 (6.0, 6.2): `a lean, sun-browned seventeen-year-old youth with short dark-blond hair and an eager, watchful face, wearing a torn green jersey and a pair of canvas trousers` (text: 17, torn green jersey, canvas trousers; hair from the bible Gatsby; rest neutral)
+- JAMES GATZ on his parents' farm (6.1): same youth, `wearing a worn work shirt and patched trousers` (neutral)
+- GATZ'S PARENTS (6.1): `two tired, shabby farm people, a stooped man in overalls and a thin woman in a faded apron` (text: shiftless, unsuccessful farm people; clothing neutral). Small, in the background.
+- YOUNG GATSBY aboard the yacht (6.3): same youth, `a lean, sun-browned young man of about eighteen with short dark-blond hair, wearing a blue coat, white duck trousers and a yachting cap` (text)
+- DAN CODY: `a grey-haired, florid man of fifty with a hard, weathered face, wearing a dark yachting jacket and a white yachting cap` (text: fifty, copper millionaire; grey, florid, hard face, yachting costume orig.)
+- LIEUTENANT GATSBY, autumn 1917 (6.7, 6.8): `a slim young army lieutenant of twenty-seven with short dark-blond hair, in an olive-drab United States Army officer's uniform of 1917 with a peaked cap` (text 4.6: lieutenant/officer; uniform detail neutral). [shared with chapter 4 — gb_chars_03 wins if it differs]
+- DAISY FAY, age 18, autumn 1917 (6.7, 6.8): `a slender, lovely girl of eighteen with dark shining hair pinned up, in a white dress` (text 4.6: eighteen, always dressed in white; hair up neutral for 1917). [shared with chapter 4 — gb_chars_03 wins if it differs]
+
+## Further places
+- NICK'S LIVING ROOM (5.1, 5.3, 5.4): `the small, modest living room of a wooden bungalow: pale plank walls, a brick fireplace with a wooden mantelpiece on which stands an old stopped mantel clock, a worn sofa with faded upholstery, a low tea table with a tea set, and one window with plain white curtains` (text: mantelpiece, stopped clock, sofa; rest neutral). On the reunion day `crowded with vases and pots of fresh flowers` (text: a greenhouse of flowers). Rain on the window in 5.1 and 5.3, sunshine in 5.4 (text).
+- NICK'S YARD in the rain (5.2): the small lawn of NICK'S HOUSE in pouring rain, `dripping lilac bushes without blossom` (orig.), a large motor car with its folding top up (orig.: a large open car; top neutral).
+- GATSBY'S BEDROOM (5.6, 5.7): `a large, plainly furnished bedroom in the mansion with tall windows facing the bay, two enormous open wardrobe cabinets against the wall filled with stacked shirts, suits and ties, and a broad table` (text: two big wardrobes, table, window; "simplest room" orig.). Shirt colours: coral, apple-green, lavender, faint orange (orig.).
+- A ROOM IN THE MANSION, late afternoon (5.8): `a large dim room in the mansion in the rainy late afternoon, lit only by a single shaded lamp, with a couch` (orig.: music room, one lamp, couch; no pianist drawn because the Korean text has none).
+- MANSION FRONT STEPS (5.9, 6.4): `the broad white marble front steps of the mansion` (text 5.9: marble steps) and `a wide gravel drive curving away under tall summer trees` (orig. 6.4: drive, August foliage).
+- LAKE SUPERIOR SHORE (6.0, 6.2): `a wild, empty beach on the south shore of Lake Superior, pale sand and driftwood, dark pines behind, a great expanse of cold blue-green water` (text: south shore; rest neutral), year about 1907.
+- CODY'S YACHT "TUOLOMEE": `a large, elegant white steam yacht of about 1907 with one buff funnel, two raked masts and a railed deck` (text: yacht, railed deck; rest neutral). No name lettering shown.
+- GATZ FARM, North Dakota (6.1): `a poor, weather-beaten wooden farmhouse and a sagging barn on the flat, treeless North Dakota prairie` (text: North Dakota, unsuccessful farmers; rest neutral)
+- GATSBY'S PARTY GARDEN at night (6.5): the gardens of GATSBY'S MANSION `hung with strings of coloured lights, with supper tables, a dance floor laid on the lawn and a jazz orchestra, crowded with guests in evening clothes and bright flapper dresses` (text ch.3; coloured lights orig.). [shared with chapter 3 — gb_chars_03 wins if it differs]
+- THE GARDEN AFTER THE PARTY (6.6): the same garden deep in the night, empty, `a path littered with fruit rinds, discarded party favours and crushed flowers` (orig.), the coloured lights still glowing.
+- LOUISVILLE STREET, autumn night 1917 (6.7, 6.8): `a quiet residential street of old trees shedding their leaves, the sidewalk white with moonlight` (text), with dark wooden houses behind (neutral), stars (text 6.8).
+
+## Status (2026-12-04)
+# No picture of chapters 5-6 has been generated: the Figma image tool answered "Insufficient Figma AI credits" (limit resets 2026-12-05T00:00:00Z).
+# spec/gb05.json and spec/gb06.json are empty arrays; spec/gb05_pending.json and spec/gb06_pending.json hold the planned beats and ready-to-use Scene paragraphs (same layout as gb07_pending.json).
+# gb_chars_03.txt (written afterwards) adopted the wording above for the party garden, the 1917 lieutenant and Daisy at 18: nothing differs.

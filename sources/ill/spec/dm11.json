@@ -1,0 +1,178 @@
+[
+ {
+  "id": "dm1100",
+  "at": 0,
+  "to": 0,
+  "alt": "하숙방 책상에 홀로 턱을 괴고 앉아 생각에 잠긴 열여덟 살 무렵의 싱클레어",
+  "tr": "dark",
+  "fx": "dust:cool",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot, interior, a grey winter afternoon about 1911: a small plain boarding-house room with faded blue-grey striped wallpaper, a narrow iron bed along the left wall, a plain wooden table and chair under a tall west-facing window with a wooden cross-bar, a washstand and a brass oil lamp. At the table in the centre sits alone a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, turned three-quarters toward the viewer, his chin propped on one fist, the other hand lying on a closed schoolbook, staring past the viewer with a brooding, restless, self-doubting look. The lamp is unlit; pale cold daylight from the window falls on one side of his face and on the table. Nobody else in the room. Solitary, inward mood.",
+  "uuid": "e1f26c2e-bdc9-46c0-9e19-6a6d7dcd6fab",
+  "check": "OK (reflective paragraph: narrator alone in his room). Striped blue-grey wallpaper, iron bed left, table under the window, washstand, unlit brass lamp, closed book. Extras: snowy roofs and a church tower outside the window (winter, consistent with the grey snow of 11.4), two small framed pictures and a hanging coat on the wall. No text."
+ },
+ {
+  "id": "dm1101",
+  "at": 1,
+  "to": 1,
+  "alt": "저녁, 집 문 앞에서 싱클레어를 기다렸다가 올려다보며 묻는 작고 여린 붉은 금발의 크나우어",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.52,
+   0.45
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.57,
+    "y": 0.07,
+    "rx": 0.02,
+    "ry": 0.04
+   },
+   {
+    "k": "light",
+    "x": 0.57,
+    "y": 0.1,
+    "rx": 0.15,
+    "ry": 0.15
+   },
+   {
+    "k": "drift",
+    "x": 0.12,
+    "y": 0.08,
+    "rx": 0.1,
+    "ry": 0.08
+   }
+  ],
+  "scene": "Medium-wide shot, a cold winter evening at dusk, about 1911: the front door of a plain three-storey town house in a narrow cobbled lane, lit by one gas street lamp. Right of centre, close by the doorstep, waits a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat; he looks up anxiously and asks a question, his hands clasped tightly in front of him, his whole small figure worn out and tense. Left of centre, just arriving, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers and a dark overcoat has stopped and looks down at him in surprise. Only these two people in the lane. Warm gaslight on the two figures and the door, deep indigo dusk in the lane behind them. Uneasy, confiding mood.",
+  "uuid": "445567b2-00b4-4ad3-a9dd-abe53e40d573",
+  "check": "OK. Evening lane, house door, one gas lamp; Knauer small, frail, reddish-blond, hands clasped, looking up and speaking; Sinclair taller, in overcoat, looking down. Two people only. Extra: snow on the kerb and doorstep (winter is implied by 11.4, not stated in 11.1)."
+ },
+ {
+  "id": "dm1102",
+  "at": 2,
+  "to": 2,
+  "alt": "실망한 눈에 미움이 번득이는 크나우어의 얼굴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.62,
+   0.5
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.54,
+    "y": 0.09,
+    "rx": 0.025,
+    "ry": 0.05
+   },
+   {
+    "k": "light",
+    "x": 0.54,
+    "y": 0.12,
+    "rx": 0.12,
+    "ry": 0.14
+   }
+  ],
+  "scene": "Close over-the-shoulder shot, the same narrow cobbled lane at dusk under the same gas street lamp, a cold winter evening about 1911. In the left foreground, seen from behind and out of focus, the shoulder and the back of the head of a lanky youth with dark-blond hair in a dark overcoat. In the centre, facing us, the face and shoulders of a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat: he has just been refused help; his face is bitterly disappointed, his mouth pressed tight, and his eyes glint with sudden hatred as he stares up at the taller youth. Warm gaslight from above on his thin reddish-blond hair, the dark house wall and door behind him. Only these two people.",
+  "uuid": "4fb6a1ad-2981-42ac-b866-e7c2be21d75a",
+  "check": "OK. Over Sinclair's shoulder (back of head, dark overcoat, left half of frame) onto Knauer's face: disappointed, hostile glare, mouth pressed. Same lane, same lamp and door. Knauer's hair is fuller and more golden-red than 'thin reddish-blond'. Knauer's face sits at x~0.62."
+ },
+ {
+  "id": "dm1103",
+  "at": 3,
+  "to": 3,
+  "alt": "밤, 자기 방 벽에 붙여 둔 꿈의 얼굴 그림 앞에 서 있는 싱클레어",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.72,
+   0.3
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.4,
+    "y": 0.43,
+    "rx": 0.015,
+    "ry": 0.04
+   },
+   {
+    "k": "light",
+    "x": 0.4,
+    "y": 0.47,
+    "rx": 0.14,
+    "ry": 0.18
+   }
+  ],
+  "scene": "Medium shot, interior, deep night, about 1911: a small plain boarding-house room with faded blue-grey striped wallpaper, a narrow iron bed along the left wall, a plain wooden table and chair under a tall west-facing window with a wooden cross-bar, a washstand and a brass oil lamp; the window is black with night and the brass oil lamp burns on the table. Pinned to the wallpaper of the right-hand wall, opposite the bed, hangs a watercolour portrait painted on a sheet of paper about the size of a book page: the head and shoulders of an ageless face that is half a man's and half a woman's, dreamy yet full of will, with dark brown hair, a bright forehead, wide-open greenish eyes of which the right eye sits very slightly higher than the left, and a strong red mouth. In the centre, seen from behind in three-quarter view, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers stands motionless in front of the painted face and looks up at it, his head slightly tilted as if listening to a voice inside himself. Nobody else in the room. Warm lamp light on the portrait and his profile. Tense, listening stillness.",
+  "uuid": "2e78c8a8-217e-4eff-a798-c5d3ff836d02",
+  "check": "PARTLY UNSATISFACTORY. Right: night, Sinclair alone from behind in his room (striped wallpaper, iron bed left, table and lit lamp under the black window, washstand), standing before a painted face pinned to the right wall, head raised as if listening. Problems: (1) the model drew 'half man, half woman' literally as a face split down the middle (short lighter hair on one side, long dark wavy hair on the other); overall it reads as a woman's face, not the ageless androgynous face of ch. 8; (2) the sheet is poster-sized, larger than the 'book page' size fixed in dm_chars_08.txt; (3) Sinclair's hair looks tousled brown rather than side-parted dark-blond; (4) the portrait is at x~0.84 (use f to keep it in the crop). Could not regenerate: Figma AI credits exhausted. Recommended retry wording: 'one single androgynous face, not split, short dark brown hair'."
+ },
+ {
+  "id": "dm1104",
+  "at": 4,
+  "to": 4,
+  "alt": "바람 부는 밤, 회색 눈 덮인 벽돌 더미를 지나 짓다 만 건물의 검은 문구멍으로 다가가는 싱클레어",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.52,
+   0.6
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "drift",
+    "x": 0.25,
+    "y": 0.15,
+    "rx": 0.25,
+    "ry": 0.15
+   },
+   {
+    "k": "light",
+    "x": 0.14,
+    "y": 0.48,
+    "rx": 0.02,
+    "ry": 0.03
+   },
+   {
+    "k": "sway",
+    "x": 0.5,
+    "y": 0.68,
+    "rx": 0.05,
+    "ry": 0.1
+   }
+  ],
+  "scene": "Wide establishing shot, deep winter night with a strong wind, about 1911. In the centre stands a half-built brick house at the edge of town with bare walls, empty window openings and a gaping black door opening without a door, heaps of bricks partly covered with grey snow, sand and rubble around it. In the centre foreground, seen from behind, a lanky youth with dark-blond hair in a dark overcoat and long dark trousers, his coat and hair blown by the wind, walks as if driven toward the black door opening, only a few steps away from it. No other person is visible. Heavy grey night sky, a single faint street lamp far away in the background, cold slate-blue and grey tones, the snow on the brick heaps a dull grey. Uneasy, sleepwalking mood.",
+  "uuid": "1acfbb46-558f-4005-a0a6-d48888810fb1",
+  "check": "OK. Night, windy; half-built brick house with a black door opening and empty windows; brick heaps under snow; Sinclair alone from behind, coat blown, a few steps from the door. The moment 'someone rose in the dark: Knauer' is shown in dm1105. Extras: scaffolding, ladder, wheelbarrow, a far street lamp and church spire. Imperfections: the snow is whiter than 'grey', and faint wind-driven flakes are visible near the building (the text mentions lying snow and wind, not snowfall) - no 'snow' fx given."
+ },
+ {
+  "id": "dm1105",
+  "at": 5,
+  "to": 5,
+  "alt": "짓다 만 건물 안 어둠 속에서 몸을 일으킨 크나우어와 마주 선 싱클레어",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.47,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium two-shot, deep winter night, inside the bare shell of a half-built brick house: rough brick walls, an empty door opening and empty window openings through which dim grey night light falls, boards and broken bricks on the ground, a pale heap of sand. Right of centre, a small, frail, narrow-shouldered schoolboy of eighteen with thin reddish-blond hair and a pale, anxious face, wearing a dark school jacket with a white collar and a dark overcoat has just risen from the ground out of the darkness; he stands unsteadily, shivering, staring in shock, his hands empty. Left of centre, facing him, stands a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers and a dark overcoat, dazed like a sleepwalker, speaking quietly. Only these two people, nothing in their hands. Cold slate-blue darkness, a faint pale light on the two faces.",
+  "uuid": "66c42d16-45c3-4ee1-baf5-3a1caec65a91",
+  "check": "OK. Inside the bare brick shell at night: Sinclair (left, overcoat) speaking, Knauer (right, small, reddish-blond, overcoat) standing, shocked; hands empty, no object that hints at a method. Pale sand heap, boards, broken bricks, snow, as in the German original. Imperfection: Knauer is already fully upright (not shown in the act of rising); the scene is lighter than 'darkness' so the figures can be read; Sinclair stands at x~0.17-0.36 (left edge of the desktop crop)."
+ }
+]

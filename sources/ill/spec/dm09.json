@@ -1,0 +1,233 @@
+[
+ {
+  "id": "dm0900",
+  "at": 0,
+  "to": 0,
+  "alt": "꿈에 나타난 문장의 새를 그리는 장면: 금빛 노란 새매 머리의 맹금이 어두운 지구에서 알을 깨듯 몸을 밀어 올린다, 푸른 하늘을 배경으로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.52,
+   0.5
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "fire",
+    "x": 0.905,
+    "y": 0.08,
+    "rx": 0.03,
+    "ry": 0.06
+   },
+   {
+    "k": "light",
+    "x": 0.9,
+    "y": 0.15,
+    "rx": 0.1,
+    "ry": 0.15
+   }
+  ],
+  "scene": "Close shot from above of a plain wooden table in a small plain boarding-house room at night, lit by a brass oil lamp standing at the upper right. In the centre, large, lies a watercolour painting on a sheet of paper: a bird of prey with the sharp, bold head of a sparrow-hawk coloured golden yellow, the lower half of its body still stuck inside a dark globe of the world, heaving itself up and out of the globe as if out of a giant egg, against a plain blue sky. From the lower left the hand of a youth in a dark grey jacket sleeve holds a fine brush and adds a last touch of yellow to the bird's head. Around the sheet lie a small box of watercolour paints, brushes and a glass of clouded water. Warm lamp light, deep blue shadows.",
+  "uuid": "4403353a-8933-48c3-8027-d2bb3146d3b9",
+  "check": "The painting as the text describes it: bird of prey with a golden-yellow hawk's head, half its body inside the globe, breaking out of it like an egg shell, blue sky ground. IMPERFECTION: the globe is a blue-and-ochre terrestrial globe, dark only where it cracks open at the top, not uniformly 'dark'; the bird's body is brown and white. Night and oil lamp are a neutral choice (the text gives no time). Only Sinclair's hand and sleeve are seen. No text."
+ },
+ {
+  "id": "dm0901",
+  "at": 1,
+  "to": 1,
+  "alt": "편지도 이름도 없이 그림을 큰 봉투에 넣어 우체통에 부치는 싱클레어",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.6,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "drift",
+    "x": 0.22,
+    "y": 0.12,
+    "rx": 0.22,
+    "ry": 0.1
+   },
+   {
+    "k": "sway",
+    "x": 0.38,
+    "y": 0.33,
+    "rx": 0.05,
+    "ry": 0.12
+   },
+   {
+    "k": "ripple",
+    "x": 0.25,
+    "y": 0.5,
+    "rx": 0.1,
+    "ry": 0.02
+   }
+  ],
+  "scene": "Wide shot of a street corner in a larger German town about 1910 on a quiet overcast day: old plastered houses, cobblestones. On the house wall at the centre hangs a plain blue cast-iron letter box of the period with a wide slot, without any lettering or emblem. In front of it stands a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie, long trousers and a dark overcoat, seen in three-quarter view from behind. In both hands he holds a very large flat pale envelope, as big as a school atlas, much wider than his hand, and lifts it towards the slot; the back of the envelope faces the viewer and is completely blank. His expression is quiet and resigned, as if he did not care whether it ever arrives. Nobody else nearby. Soft slate-blue daylight.",
+  "uuid": "e3e421ac-5446-4e00-b0fc-07939a220d11",
+  "check": "REGENERATED once: the first version showed a small letter-sized envelope, contradicting 'a large envelope / no letter'. Final: Sinclair alone at a blue wall letter box holding a large blank envelope, no address or lettering visible, overcast day. The trimming of the edges and the writing of the address are not shown. Trees have sparse autumn leaves; the text gives no season. Letter box at x 0.68-0.83, Sinclair at x 0.42-0.65."
+ },
+ {
+  "id": "dm0902",
+  "at": 2,
+  "to": 2,
+  "alt": "쉬는 시간이 끝나고 교실 자리로 돌아와 책 사이에 꽂힌 쪽지를 발견하는 싱클레어",
+  "tr": "dark",
+  "fx": "dust:warm",
+  "f": [
+   0.47,
+   0.42
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.09,
+    "y": 0.22,
+    "rx": 0.09,
+    "ry": 0.2
+   }
+  ],
+  "scene": "Wide shot in a classroom of a boys' grammar school about 1910 with rows of dark wooden bench-desks, tall windows along the left wall, a blank blackboard and a raised teacher's desk at the front, at the end of the break; daylight streams in, a few boys in dark jackets drift back to their seats in the background. At the centre, a lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar, dark tie and long trousers, has just come back to his own bench-desk and stands looking down at it: from between the closed schoolbooks stacked on his desk the edge of a small folded slip of paper sticks out. He reaches for it casually, unsuspecting. No teacher in the room. Warm ochre window light, slate shadows.",
+  "uuid": "40e00fb0-0dd2-4e12-94cc-7b853dd49b8f",
+  "check": "Classroom at the end of the break, boys returning, no teacher; Sinclair at his desk reaching for a slip of paper lying between/among his books. The slip lies on top of the books rather than clearly wedged between them (minor). Blackboard blank, wall pictures without legible text."
+ },
+ {
+  "id": "dm0903",
+  "at": 3,
+  "to": 3,
+  "alt": "쪽지를 펼쳐 읽으며 소스라치는 싱클레어: 데미안의 답",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.47,
+   0.42
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "sway",
+    "x": 0.11,
+    "y": 0.3,
+    "rx": 0.05,
+    "ry": 0.12
+   }
+  ],
+  "scene": "Close-up at a dark wooden bench-desk in a classroom of a boys' grammar school about 1910, tall windows on the left. A lanky pale youth of seventeen with dark-blond hair parted at the side, grey eyes and a serious, inward face, wearing a dark grey student's jacket, white collar and dark tie, sits bent over a small unfolded slip of paper that he holds up in both hands, its blank back turned to the viewer so that no writing can be seen. His eyes are wide, his face has gone pale and rigid with shock, his shoulders drawn in as if struck by a great cold; he is reading. Closed schoolbooks lie on the desk before him. Blurred in the background, rows of bench-desks and the backs of other boys. Cool slate-blue shadow on his face, a thin edge of warm window light.",
+  "uuid": "693b8dca-4f93-449f-98a4-611651e49ae2",
+  "check": "Same classroom, close-up; he reads the unfolded note with a shocked, pale face; the writing is not visible (back of the paper). The content of the note (the bird, Abraxas) is deliberately not drawn. Covers 9.3 as the same moment seen closer (9.2 = finding it, 9.3 = what it was). A plaster bust and a teacher-like figure at the far right background are neutral classroom detail. Compared with dm0902 the blackboard is on the right wall instead of the front (small continuity difference)."
+ },
+ {
+  "id": "dm0904",
+  "at": 4,
+  "to": 4,
+  "alt": "그날 마지막 시간, 대학에서 갓 온 젊은 보조 교사가 그 이름을 말하자 고개를 드는 싱클레어",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.6,
+   0.33
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.09,
+    "y": 0.2,
+    "rx": 0.09,
+    "ry": 0.18
+   }
+  ],
+  "scene": "View from the back of a classroom of a boys' grammar school about 1910 with rows of dark wooden bench-desks, tall windows along the left wall, a blank blackboard and a raised teacher's desk at the front, in the late afternoon, long low golden light. At the front, in the centre, stands a slim, clean-shaven young assistant teacher of about twenty-four in a dark suit with a high white collar, lecturing with one hand lightly raised and an open book in the other, speaking in passing. In the right-centre foreground, seen from behind over the shoulder, a lanky youth of seventeen with dark-blond hair parted at the side, in a dark grey student's jacket and white collar, has jerked his head up from his desk and stares at the teacher, electrified. The other pupils sit in rows with their backs to the viewer, listless.",
+  "uuid": "feff5d91-3bde-4268-9252-b88181187a5f",
+  "check": "Last lesson (late light), a young teacher standing at the front with a book, Sinclair in the foreground seen from behind with his head raised while the others bend over their desks. Blackboard blank; a wall map and a framed portrait carry no legible text. Sinclair's hair looks a little more tousled and browner than elsewhere (back view). Teacher at x 0.47-0.60, Sinclair's head at x 0.63-0.78."
+ },
+ {
+  "id": "dm0905",
+  "at": 5,
+  "to": 5,
+  "alt": "되풀이되는 꿈: 파란 바탕에 노란 문장의 새가 빛나는 아버지 집 대문에서, 어머니가 아닌 크고 힘센 형상이 팔을 벌려 맞이한다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.56,
+    "y": 0.05,
+    "rx": 0.05,
+    "ry": 0.06
+   },
+   {
+    "k": "light",
+    "x": 0.67,
+    "y": 0.25,
+    "rx": 0.03,
+    "ry": 0.05
+   },
+   {
+    "k": "sway",
+    "x": 0.25,
+    "y": 0.5,
+    "rx": 0.06,
+    "ry": 0.2
+   },
+   {
+    "k": "ripple",
+    "x": 0.06,
+    "y": 0.52,
+    "rx": 0.06,
+    "ry": 0.08
+   }
+  ],
+  "scene": "Dreamlike wide shot in soft mist: the entrance of a prosperous old burgher house, its heavy front door with a brass handle standing open onto a dim tiled hallway, and above the house door a coat of arms glowing like a lamp: a yellow heraldic bird on a blue ground. In the open doorway at the centre stands a very tall, mighty figure in long dark flowing garments, with an ageless face that is half a man's and half a woman's, dark brown hair, a bright forehead, wide-open greenish eyes and a strong red mouth, calmly opening both arms. Before the figure, in the lower centre foreground and seen from behind, a lanky youth of seventeen with dark-blond hair parted at the side, in a dark overcoat, steps forward to be embraced, small against the towering figure. Golden light pours from the doorway into deep indigo dusk; a mood of awe and dread at once.",
+  "uuid": "b9a4fc32-65e3-4f24-a5b9-46a09b2d45a5",
+  "check": "Father's house door with a glowing yellow heraldic bird on a blue shield above it; in the doorway a tall mighty figure with open arms (not the mother), Sinclair from behind stepping towards the embrace; the embrace itself is not shown (restraint). IMPERFECTIONS: the figure has long dark hair and reads as more feminine than the painted face of dm0805/dm0806; the heraldic bird is an eagle-like spread bird, not specifically a sparrow-hawk; the house is grander than in the childhood chapters and stands by water; a faint statue in the hallway and a faint shape in the lit window at the far right (x 0.93) are background detail. The mother, who first comes to meet him, is not shown (the picture is the moment of the change)."
+ },
+ {
+  "id": "dm0906",
+  "at": 6,
+  "to": 6,
+  "alt": "열 살의 나를 갈라놓았던 두 세계: 밝은 아버지의 집 거실과 부엌 뒤의 어둠 사이에 선 아이",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.48,
+   0.45
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.15,
+    "y": 0.15,
+    "rx": 0.07,
+    "ry": 0.12
+   },
+   {
+    "k": "sway",
+    "x": 0.19,
+    "y": 0.2,
+    "rx": 0.04,
+    "ry": 0.12
+   },
+   {
+    "k": "light",
+    "x": 0.76,
+    "y": 0.25,
+    "rx": 0.03,
+    "ry": 0.06
+   }
+  ],
+  "scene": "Wide interior shot inside a prosperous old burgher house about 1890, seen from a dim cool tiled entrance hallway. On the left, an open door shows a bright spotless living room with white curtains, polished wood, a wall clock and a small harmonium, flooded with warm golden daylight. On the right, a dark narrow passage leads past the kitchen door towards the back of the house, sunk in deep indigo shadow. In the centre, between the two, seen from behind, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, small and still, the golden light touching one shoulder and the darkness the other. No other people. Quiet, contemplative mood.",
+  "uuid": "c85f4603-a183-4b7f-9c22-edacaf2bdd4e",
+  "check": "Reflective paragraph drawn from the things it names: the ten-year-old Sinclair (child bible, seen from behind) between the bright living room of the father's house (left: white curtains, wall clock, harmonium/small piano) and the dark passage to the back of the house (right). No other figure, no text. The 'god who need not split the two' and 'the egg' are not pictured. The dark passage ends in a small window/back door; a staircase at the right edge is neutral detail."
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "dm0400",
+  "at": 0,
+  "to": 0,
+  "alt": "어두운 계단 맨 아랫단에 웅크려 우는 소년을, 장작을 가지러 내려온 리나가 찾아낸 장면",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.52,
+   0.45
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.54,
+    "y": 0.05,
+    "rx": 0.05,
+    "ry": 0.05
+   },
+   {
+    "k": "light",
+    "x": 0.945,
+    "y": 0.14,
+    "rx": 0.03,
+    "ry": 0.05
+   }
+  ],
+  "scene": "Medium shot at the foot of a dark wooden staircase at the back of the dim, cool entrance hallway of an old burgher house around 1895: checkered tile floor, dark wood panelling, heavy oak front door with a brass handle, glazed inner door, dusk. On the lowest step, huddled against the newel post, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots crouches with his knees drawn up, crying, one fist at his eyes. Beside him at centre-right, having just come down the stairs, a young housemaid in a dark dress with a white apron and her hair pinned up, an empty wicker firewood basket on her arm, bends toward him with a surprised, concerned face. Deep indigo darkness, a faint warm light from above the stairs.",
+  "uuid": "bd4d3b06-3afa-4005-8fa1-5294de0ad02a",
+  "check": "Matches 4.0: dark hallway (checkered tiles, dark panelling), the boy huddled on the lowest stair step crying with a fist at his eyes; Lina (dark dress, white apron, hair pinned up) has come down with an empty wicker firewood basket and bends to him. A lamp glows at the top of the stairs and a lantern beyond the glazed door (neutral light sources). Her apron has shoulder frills, unlike dm0204 (plain bib)."
+ },
+ {
+  "id": "dm0401",
+  "at": 1,
+  "to": 1,
+  "alt": "현관 옷걸이에 걸린 아버지의 모자와 어머니의 양산을 올려다보는 소년, 매트에 묻은 진흙과 발밑의 그림자",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.62,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "light",
+    "x": 0.33,
+    "y": 0.31,
+    "rx": 0.08,
+    "ry": 0.27
+   }
+  ],
+  "scene": "Low-angle shot inside the entrance hallway of a prosperous old burgher house around 1895, by the glazed inner door: on a carved wooden coat rack in warm, gentle light hang a father's black hat and a mother's pale parasol, tidy and familiar. In the centre foreground, on the doormat on the checkered tile floor, stands a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, seen from behind and slightly from the side, looking up at the hat and parasol with a sad, shut-out expression; his boots are caked with mud that has smeared the mat, and a long dark shadow stretches from his feet across the tiles. Gold light on the rack, slate-blue shadow around the boy.",
+  "uuid": "57328b6a-dfbf-4e41-b30e-b726110274fe",
+  "check": "Matches 4.1: coat rack with the father's black hat and the mother's pale parasol in warm light; the boy seen from behind on the doormat, mud from his boots smeared on the mat and tiles, his shadow on the floor. Hat (x≈0.73) and parasol (x≈0.82) are right of centre, so f is set to 0.62 to keep boy and rack in the desktop crop. Daylight is still seen through the glazed door, brighter than the dusk of dm0400."
+ }
+]

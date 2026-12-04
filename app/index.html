@@ -317,22 +317,22 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* ---------- 리더: 그림 한 장이 화면 전체에 깔린다 ----------
    그림 자리(넓은 화면은 왼쪽, 폰·세로 화면은 위쪽 10분의 3)에서는 선명하고, 글 쪽으로 갈수록 같은 그림이 흐려지고 어두워져 글이 그 위에 놓인다.
    선명한 층과 흐린 층은 같은 자리·같은 크기로 겹쳐 움직이므로 경계선이 생기지 않는다(피사계 심도처럼). */
-.reader{position:fixed;inset:0;z-index:20;overflow:hidden;background:var(--tint);color:var(--rink);transition:--tint 1.4s,background-color 1s;
+.reader{position:fixed;inset:0;z-index:20;overflow:hidden;background:var(--tint);color:var(--rink);transition:--tint 1.4s,background-color 1s,--mt 2.4s cubic-bezier(.42,0,.18,1),--mb 2.4s cubic-bezier(.42,0,.18,1);
  --tint:#121829;--rink:#ece8e1;--rmute:#b4b0bb;--rline:#ffffff26;--rcard:#ffffff0f;--sa:78%;--sb:56%;--fw:58vw;--fh:100vh}
 .reader.t-paper{--tint:#f2eee6;--rink:#22201e;--rmute:#5f5a54;--rline:#0000001c;--rcard:#00000008;--sa:90%;--sb:70%}
 .reader.t-white{--tint:#ffffff;--rink:#1d1c1b;--rmute:#5f5a54;--rline:#0000001a;--rcard:#00000007;--sa:93%;--sb:74%}
 /* 흐린 층: 같은 그림을 미리 흐리게 만든 작은 파일(img/b/)로 깔고, 그림 밖은 거울처럼 이어 붙인다 */
 .bd{position:absolute;inset:0;overflow:hidden;background:var(--tint)}
 .bd .kb>img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none}
-.bd .kb>.mx{left:calc(100% - 2px);transform:scaleX(-1)}.bd .kb>.my{top:calc(100% - 2px);transform:scaleY(-1)}.bd .kb>.mxy{left:calc(100% - 2px);top:calc(100% - 2px);transform:scale(-1)}
 .bd .kb>.fb{filter:blur(28px)}
 /* 선명한 층: 그림 자리 밖으로 갈수록 투명해진다 */
 .stage{position:absolute;inset:0;z-index:1;margin:0;overflow:hidden;
- -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(var(--fw)*.56),#000c calc(var(--fw)*.72),#0005 calc(var(--fw)*.86),#0000 var(--fw));
- mask-image:linear-gradient(90deg,#000 0,#000 calc(var(--fw)*.56),#000c calc(var(--fw)*.72),#0005 calc(var(--fw)*.86),#0000 var(--fw))}
+ -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(var(--fw)*.74),#000a calc(var(--fw)*.86),#0000 var(--fw)),linear-gradient(180deg,#0000 var(--mt,-200px),#000 calc(var(--mt,-200px) + 56px),#000 calc(var(--mb,4000px) - 56px),#0000 var(--mb,4000px));
+ mask-image:linear-gradient(90deg,#000 0,#000 calc(var(--fw)*.74),#000a calc(var(--fw)*.86),#0000 var(--fw)),linear-gradient(180deg,#0000 var(--mt,-200px),#000 calc(var(--mt,-200px) + 56px),#000 calc(var(--mb,4000px) - 56px),#0000 var(--mb,4000px));
+ -webkit-mask-composite:source-in;mask-composite:intersect}
 /* 글 밑 그늘: 그림의 빛깔(--tint)로 천천히 짙어진다. 짙기(--sa)는 그림 밝기에 맞춰 글자 대비가 넉넉하도록 계산 */
 .shade{position:absolute;inset:0;z-index:2;pointer-events:none;
- background:linear-gradient(90deg,transparent 0,transparent calc(var(--fw)*.42),color-mix(in srgb,var(--tint) var(--sb),transparent) calc(var(--fw)*.8),color-mix(in srgb,var(--tint) var(--sa),transparent) calc(var(--fw) + 3vw),color-mix(in srgb,var(--tint) var(--sa),transparent) 100%),
+ background:linear-gradient(90deg,transparent 0,transparent calc(var(--fw)*.6),color-mix(in srgb,var(--tint) var(--sb),transparent) calc(var(--fw)*.86),color-mix(in srgb,var(--tint) var(--sa),transparent) calc(var(--fw) + 3vw),color-mix(in srgb,var(--tint) var(--sa),transparent) 100%),
   linear-gradient(0deg,color-mix(in srgb,var(--tint) 55%,transparent) 0,transparent 140px)}
 .scene{position:absolute;left:0;top:0;transform-origin:0 0;opacity:1;transition:transform var(--cam,2.8s) cubic-bezier(.42,0,.18,1),opacity 1.3s ease}
 .kb{position:absolute;inset:0;transform-origin:50% 50%;animation:var(--kb,kbA) 46s ease-in-out infinite alternate}
@@ -359,7 +359,10 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .glc .gf{margin-top:8px;font-size:11.5px;opacity:.5}
 @media(prefers-reduced-motion:reduce){.glc{transition:none}}
 .scene.in.on{opacity:1}
+.scene.late{transition-delay:0s,.55s}.scene.out{opacity:0!important;transition:opacity .55s ease}
 @property --tint{syntax:'<color>';inherits:true;initial-value:#121829}
+@property --mt{syntax:'<length>';inherits:true;initial-value:-200px}
+@property --mb{syntax:'<length>';inherits:true;initial-value:4000px}
 .pic>img,.pic>canvas{position:absolute;inset:0;width:100%;height:100%;max-width:none}
 .pic>img{object-fit:cover}
 .pic>canvas.live{opacity:0;transition:opacity .5s}
@@ -385,6 +388,16 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .txt p{margin:0 0 1.1em;text-wrap:pretty}
 .de{display:none;margin:.45em 0 .7em;padding:.1em 0 .1em .9em;border-left:2px solid var(--rline);font:italic .9em/1.6 var(--latin);color:var(--rmute)}
 .de-all .de{display:block}
+/* 핵심 문장: 화면에 들어오면 그림의 빛깔이 천천히 스민다. 반전 문장은 맞은편 빛깔 */
+.key{font-style:normal;color:hsl(var(--kh,36) 58% 79%);text-shadow:0 0 22px hsl(var(--kh,36) 70% 60%/.28)}
+.key.turn{color:hsl(calc(var(--kh,36) + 150) 62% 82%);text-shadow:0 0 22px hsl(calc(var(--kh,36) + 150) 70% 62%/.3)}
+.t-paper .key,.t-white .key{color:hsl(var(--kh,36) 62% 27%);text-shadow:none}
+.t-paper .key.turn,.t-white .key.turn{color:hsl(calc(var(--kh,36) + 150) 64% 24%)}
+.mv .txt p[data-k] .key{color:inherit;text-shadow:none;transition:color 1.6s .7s ease,text-shadow 1.6s .7s ease}
+.mv .txt p[data-k].seen .key{color:hsl(var(--kh,36) 58% 79%);text-shadow:0 0 22px hsl(var(--kh,36) 70% 60%/.28)}
+.mv .txt p[data-k].seen .key.turn{color:hsl(calc(var(--kh,36) + 150) 62% 82%);text-shadow:0 0 22px hsl(calc(var(--kh,36) + 150) 70% 62%/.3)}
+.mv.t-paper .txt p[data-k].seen .key,.mv.t-white .txt p[data-k].seen .key{color:hsl(var(--kh,36) 62% 27%);text-shadow:none}
+.mv.t-paper .txt p[data-k].seen .key.turn,.mv.t-white .txt p[data-k].seen .key.turn{color:hsl(calc(var(--kh,36) + 150) 64% 24%);text-shadow:none}
 .spot{margin:2em auto;max-width:180px;text-align:center}
 .spot img{width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
 .spot figcaption{margin-top:10px;font:12.5px/1.5 var(--ui);color:var(--rmute)}
@@ -432,7 +445,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .pcap{position:absolute;left:clamp(16px,2.4vw,32px);bottom:calc(68px + env(safe-area-inset-bottom));z-index:3;max-width:calc(var(--fw) * .78);padding:6px 12px;border-radius:999px;background:#0b0e1a5c;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#f3efe8;font:12.5px/1.45 var(--ui);transition:opacity .6s;pointer-events:none}
 .pcap.off{opacity:0}
 /* 폰·세로 화면: 그림은 화면 위쪽 10분의 3(--sh)에서 선명하고, 그 아래로 같은 그림이 흐려지며 글 밑까지 이어진다. 글은 그 아래에서만 스크롤되고 위로 올라가면 흐려지며 사라진다 */
-.narrow .stage{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(var(--sh)*.86),#000b calc(var(--sh)*1.02),#0005 calc(var(--sh)*1.2),#0000 var(--fh));mask-image:linear-gradient(180deg,#000 0,#000 calc(var(--sh)*.86),#000b calc(var(--sh)*1.02),#0005 calc(var(--sh)*1.2),#0000 var(--fh))}
+.narrow .stage{-webkit-mask-composite:source-over;mask-composite:add;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(var(--sh)*.86),#000b calc(var(--sh)*1.02),#0005 calc(var(--sh)*1.2),#0000 var(--fh));mask-image:linear-gradient(180deg,#000 0,#000 calc(var(--sh)*.86),#000b calc(var(--sh)*1.02),#0005 calc(var(--sh)*1.2),#0000 var(--fh))}
 .narrow .shade{background:linear-gradient(180deg,transparent 0,transparent calc(var(--sh)*.6),color-mix(in srgb,var(--tint) calc(var(--sb) * .8),transparent) calc(var(--sh)*.92),color-mix(in srgb,var(--tint) var(--sa),transparent) calc(var(--sh) + 44px),color-mix(in srgb,var(--tint) var(--sa),transparent) 100%)}
 .narrow .pcap{left:14px;right:auto;bottom:auto;top:calc(var(--sh) - 50px);max-width:calc(100% - 28px);padding:3px 10px;font-size:11px;background:#0b0e1a4d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .narrow .scroller{top:calc(var(--sh) - 10px);-webkit-mask-image:linear-gradient(180deg,#0000 0,#000 46px);mask-image:linear-gradient(180deg,#0000 0,#000 46px)}
@@ -564,7 +577,7 @@ const BOOKS=window.BOOKS,IDS=Object.keys(BOOKS),$=s=>document.querySelector(s),$
 const ROM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV'];
 const store={get(k,d){try{const v=localStorage.getItem('ob-'+k);return v===null?d:JSON.parse(v)}catch(_){return d}},set(k,v){try{localStorage.setItem('ob-'+k,JSON.stringify(v))}catch(_){}}};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const plain=s=>s.replace(/\|[^⟧]+⟧/g,'').replace(/⟦/g,'');
+const plain=s=>s.replace(/\|[^⟧]+⟧/g,'').replace(/⟪!?|[⟦⟫]/g,'');
 const reduceMQ=matchMedia('(prefers-reduced-motion: reduce)');
 const IC={
  play:'<svg class="i" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>',
@@ -584,7 +597,7 @@ const readHref=(n,b=B)=>`#read-${b.id}-${n}`;
 const orig=q=>q.de||q.en||'';
 let B,PAGES,SC,TR,PL;
 /* 장마다 그림 여러 장: pics=[{at:문단 번호, img, cap, f:[x,y], m:움직임, fx:입자}]. 글을 내리다 그 문단에 닿으면 위 그림이 바뀐다 */
-function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||[{at:0,img:b.cover.img,cap:b.cover.cap,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}];
+function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||[{at:0,img:b.cover.img,cap:b.cover.cap,alt:b.cover.alt,fx:b.cover.fx,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}];
  b.ch.forEach((c,k)=>{if(!c.pics)c.pics=c.img?[{at:0,img:c.img,cap:c.cap,m:(b.scene[k+1]||{}).m,f:(b.scene[k+1]||{}).f}]:[];if(c.pics.length){c.img=c.pics[0].img;c.cap=c.cap||c.pics[0].cap}});
  /* 플레이리스트 표지 '@3' = 3장의 첫 그림 */
  (b.playlists||[]).forEach(p=>{if(/^@\d+$/.test(p.cover||''))p.cover=(b.ch[+p.cover.slice(1)-1]||b.ch[0]).img})}
@@ -606,8 +619,10 @@ function glossify(t,i){
  for(const h of hits){o+=esc(t.slice(at,h.s))+`<span class="gl" tabindex="0" role="button" aria-haspopup="dialog" data-g="${h.j}">${esc(t.slice(h.s,h.e))}</span>`;at=h.e}
  return o+esc(t.slice(at));
 }
-const mark=(s,i)=>s.split(/(⟦[^⟧]*⟧)/).map(x=>{const m=/^⟦([^|⟧]+)\|([^⟧]+)⟧$/.exec(x);
+const mark0=(s,i)=>s.split(/(⟦[^⟧]*⟧)/).map(x=>{const m=/^⟦([^|⟧]+)\|([^⟧]+)⟧$/.exec(x);
  return m?`<span class="o">${glossify(m[1],i)}</span><span class="de" lang="${B.lang}" data-l="${B.langName}">${esc(m[2])}</span>`:glossify(x,i)}).join('');
+/* 핵심 문장 ⟪…⟫ 과 반전 문장 ⟪!…⟫ 은 그림의 빛깔로 물든다(⟦⟧ 바깥에서만 감싼다) */
+const mark=(s,i)=>s.split(/(⟪[^⟫]*⟫)/).map(x=>{const m=/^⟪(!?)([^⟫]*)⟫$/.exec(x);return m?`<em class="key${m[1]?' turn':''}">${mark0(m[2],i)}</em>`:mark0(x,i)}).join('');
 let saved=store.get('saved',[]);
 const key=(i,k)=>(B.id==='demian'?'':B.id+'/')+i+':'+k,isSaved=id=>saved.some(x=>x.id===id);
 const saveBtn=(id,label)=>`<button class="ib sv" type="button" data-save="${id}" aria-pressed="${isSaved(id)}" aria-label="${label} 밑줄에 저장">${IC.heart}</button>`;
@@ -618,8 +633,10 @@ const KB=['kbA','kbB','kbC','kbD'];
 const focal=s=>{if(s.f)return s.f;const r=(s.m||[]).filter(x=>x[0]==='fire'||x[0]==='breathe'||x[0]==='light');if(!r.length)return[.5,.5];const c=k=>Math.min(.72,Math.max(.28,r.reduce((a,x)=>a+x[k],0)/r.length));return[c(1),c(2)]};
 /* 선명한 층(stage)과 흐린 층(bd)은 같은 크기·같은 움직임. 흐린 층은 미리 흐리게 만든 작은 파일(img/b/)을 쓰고, 그림 밖은 거울처럼 이어 붙인다 */
 const blurOf=src=>src.replace(/^img\//,'img/b/');
-const sceneHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k%4]}"><div class="pic"><img src="${x.img}" width="${x.w||1280}" height="${x.h||960}" alt="${esc(x.cap||'')}" decoding="async"${k?'':' fetchpriority="high"'}></div></div></div>`;
-const blurHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k%4]}">${['','mx','my','mxy'].map(c=>`<img${c?` class="${c}"`:''} src="${blurOf(x.img)}" alt="" decoding="async">`).join('')}</div></div>`;
+const sceneHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k%4]}"><div class="pic"><img src="${x.img}" width="${x.w||1280}" height="${x.h||960}" alt="${esc(x.alt||x.cap||'')}" decoding="async"${k?'':' fetchpriority="high"'}></div></div></div>`;
+/* 흐린 배경 타일(열,행): 홀수 칸은 거울로 뒤집어 이음매 없이 잇는다. 세로 그림도 넓은 화면 양끝까지, 폰은 글 아래 끝까지 */
+const BDT=[[0,0],[-1,0],[1,0],[2,0],[0,-1],[-1,-1],[1,-1],[2,-1],[0,1],[-1,1],[1,1],[2,1],[0,2],[0,3]];
+const blurHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k%4]}">${BDT.map(([c,r])=>`<img${c||r?` style="left:calc(${c*100}% - ${c*2}px);top:calc(${r*100}% - ${r*2}px);transform:scale(${c%2?-1:1},${r%2?-1:1})"`:''} src="${blurOf(x.img)}" alt="" decoding="async">`).join('')}</div></div>`;
 function stageHTML(c,i){
  if(!(c.pics||[]).length)return `<div class="typo2"><span class="rn">${ROM[i]}</span><span class="ru"></span><h3>${esc(c.t)}</h3><p>${esc(c.sub)}</p></div>`;
  return '';
@@ -628,7 +645,7 @@ function stageHTML(c,i){
 const MDEF=[['drift',.5,.14,.7,.2,.0022,1],['light',.5,.45,.35,.3,0,.5,.18]];
 function pageHTML(c,i){glSeen=new Set();
  if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2>${B.title}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
-  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다. <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요.</p>
+  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요.</p>
   <div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button><button class="btn line" type="button" data-open-pl>플레이리스트 고르기</button></div>`;
  const at=c.qAt??c.p.length,sp=c.spots||[];
  return `<p class="chn"><b>${ROM[i]}</b><span>${esc(c.sub)}</span></p><h2>${esc(c.t)}</h2>`+
@@ -650,13 +667,13 @@ const FS=[15,16.5,18,19.5,21],LH=[1.75,1.95,2.15],THS=[['scene','장면'],['pape
 const moving=()=>S.mo&&!reduceMQ.matches;
 /* 판형: 가로가 넉넉하면(아이패드 가로·데스크톱) 나란히, 아니면 그림이 뒤에 깔리는 스크롤. 바뀌었으면 true */
 /* 그림 자리(FR): 넓은 화면은 왼쪽 58%, 폰·세로 화면은 위쪽 10분의 3(선명) + 그 아래로 흐려지는 자리. tx·ty = 볼 곳을 놓을 화면 위치 */
-const FR={fw:0,fh:0,tx:0,ty:0};
+const FR={fw:0,fh:0,ch:0,tx:0,ty:0};
 function layout(){
  const W=innerWidth,H=innerHeight,w=W>=900&&W/H>=1.1,was=wide;
  wide=w;reader.classList.toggle('wide',w);reader.classList.toggle('narrow',!w);
  /* 폰 주소창이 접히고 펴질 때마다 그림 높이가 출렁이지 않도록 너비가 바뀔 때만 다시 잰다 */
  if(W!==lastW||!SH||was!==w){lastW=W;SH=Math.round(H*.3);reader.style.setProperty('--sh',SH+'px')}
- if(w){FR.fw=Math.round(W*.58);FR.fh=H;FR.tx=FR.fw*.44;FR.ty=H*.47}else{FR.fw=W;FR.fh=Math.round(SH*1.45);FR.tx=W/2;FR.ty=SH*.5}
+ if(w){FR.fw=Math.round(W*.58);FR.fh=H;FR.ch=0;FR.tx=FR.fw*.47;FR.ty=H*.47}else{FR.fw=W;FR.fh=Math.round(SH*1.45);FR.ch=Math.round(SH*1.04);FR.tx=W/2;FR.ty=SH*.5}
  reader.style.setProperty('--fw',FR.fw+'px');reader.style.setProperty('--fh',FR.fh+'px');
  return was!==w;
 }
@@ -690,15 +707,24 @@ function openAt(i,f){
 let scRaf=0,pfT=0,PK=-1,SHK='',swapT=0,PARA=[],NOTE=null,lastScrollT=0;
 const bd=$('#bd'),pcap=$('#pcap');
 function shotsOf(x,n){const f=focal(x),s=x.s&&x.s.length?x.s:[f],o=[{p:f,z:1}];
- for(let i=1;i<n;i++){const q=s[(i-1)%s.length];o.push({p:q,z:i%2?1.2:1.12})}
+ for(let i=1;i<n;i++){const q=s[(i-1)%s.length];o.push({p:q,z:i%2?1.42:1.3})}
  return o}
 function picFor(c,k){const P=c.pics||[];let j=0;for(let i=1;i<P.length;i++)if(P[i].at<=k)j=i;return j}
 function shotFor(c,j,k){const P=c.pics,x=P[j],np=(c.p||[]).length;if(k>=np)return{p:focal(x),z:1,e:1};
  const end=j+1<P.length?P[j+1].at:np,L=shotsOf(x,Math.max(1,end-x.at));return L[Math.min(L.length-1,Math.max(0,k-x.at))]}
 /* 샷을 화면에 맞춘다: 그림을 그림 자리(FR)에 꽉 차게 놓고(z배 확대), 볼 곳이 tx·ty에 오도록 옮기되 그림 자리를 벗어나지 않게 */
-function camOf(x,sh){const w=x.w||1280,h=x.h||960,s0=Math.max(FR.fw/w,FR.fh/h),W0=w*s0,H0=h*s0,W=W0*sh.z,H=H0*sh.z;
- const ox=Math.min(0,Math.max(FR.fw-W,FR.tx-sh.p[0]*W)),oy=Math.min(0,Math.max(FR.fh-H,FR.ty-sh.p[1]*H));
+/* 넓은 화면은 그림 전체가 그림 자리 안에 들어오게(가로·세로 중 빠듯한 쪽에 맞춰 6% 넘치게), 폰은 위쪽 띠를 꽉 채우게.
+   그림이 자리보다 작은 쪽은 볼 곳(tx·ty) 높이에 가운데로 놓고, 큰 쪽은 볼 곳이 tx·ty에 오도록 옮기되 자리를 벗어나지 않게 */
+function fit(x){const w=x.w||1280,h=x.h||960,s0=FR.ch?Math.max(FR.fw/w,FR.ch/h):Math.min(FR.fw/w,FR.fh/h)*1.06;return{W0:w*s0,H0:h*s0}}
+const place=(F,S,t,p)=>S<=F?(F-S)*(t/F):Math.min(0,Math.max(F-S,t-p*S));
+function camOf(x,sh){const{W0,H0}=fit(x),W=W0*sh.z,H=H0*sh.z,fh=FR.ch||FR.fh;
+ /* 폰: 띠(ch)보다 그림이 길면 볼 곳을 띠 가운데로, 짧으면 위에 붙인다 */
+ const ox=place(FR.fw,W,FR.tx,sh.p[0]),oy=FR.ch?Math.min(0,Math.max(fh-H,FR.ty-sh.p[1]*H)):place(FR.fh,H,FR.ty,sh.p[1]);
  return{W0,H0,t:`translate3d(${ox.toFixed(1)}px,${oy.toFixed(1)}px,0) scale(${sh.z})`}}
+/* 넓은 화면: 그림 위아래 끝이 흐려지며 사라질 자리(--mt·--mb). 그림이 화면 높이를 다 채우면 흐림 없음 */
+function edges(x,sh){if(FR.ch){reader.style.removeProperty('--mt');reader.style.removeProperty('--mb');return}const H0=fit(x).H0*(sh?sh.z:1);
+ if(H0>=FR.fh-4){reader.style.setProperty('--mt','-200px');reader.style.setProperty('--mb',(FR.fh+200)+'px')}
+ else{const t=(FR.fh-H0)*(FR.ty/FR.fh);reader.style.setProperty('--mt',t.toFixed(0)+'px');reader.style.setProperty('--mb',(t+H0).toFixed(0)+'px')}}
 function aim(els,x,sh,now){const g=camOf(x,sh);for(const el of els){if(!el)continue;el.style.width=g.W0.toFixed(1)+'px';el.style.height=g.H0.toFixed(1)+'px';
  if(now){el.style.transition='none';el.style.transform=g.t;void el.offsetWidth;el.style.transition=''}else el.style.transform=g.t}}
 const pre=new Set();function preload(x){if(!x||pre.has(x.img))return;pre.add(x.img);for(const src of[x.img,blurOf(x.img)]){const im=new Image();im.decoding='async';im.src=src}}
@@ -710,29 +736,32 @@ function liven(k){const c=PAGES[cur],x=c.pics[k],pic=stage.querySelector('.scene
 /* 그림이 바뀔 때: 새 그림을 조금 다가선 자리에서 겹쳐 드러내며 제자리로 물러나게(밀려 들어오는 전환), 다 드러나면 옛 그림을 치운다 */
 function showPic(j,sh){
  const c=PAGES[cur],x=c.pics[j];PK=j;
- const oldS=[...stage.querySelectorAll('.scene')],oldB=[...bd.querySelectorAll('.scene')],first=!oldS.length,mv=moving();
+ const oldS=[...stage.querySelectorAll('.scene')],oldB=[...bd.querySelectorAll('.scene')],first=!oldS.length,mv=moving(),tr=first||!mv?'':(x.tr||'fade');
+ /* 전환: fade 겹쳐 밀려 들어옴 · push 같은 장면으로 바싹 다가섬 · slide 옆에서 따라 들어옴 · dark 어둠을 한 번 거쳐(시간·장소가 건너뛸 때) */
+ const from=tr==='push'?{p:sh.p,z:sh.z*1.22}:tr==='slide'?{p:[Math.min(1,sh.p[0]+.18),sh.p[1]],z:sh.z*1.05}:{p:sh.p,z:sh.z*1.07};
  const w1=document.createElement('div');w1.innerHTML=sceneHTML(x,cur*5+j);const sc=w1.firstChild;
  const w2=document.createElement('div');w2.innerHTML=blurHTML(x,cur*5+j);const bc=w2.firstChild;
  bc.querySelectorAll('img').forEach(b=>b.addEventListener('error',()=>{b.src=x.img;b.classList.add('fb')},{once:true}));
- aim([sc,bc],x,first||!mv?sh:{p:sh.p,z:sh.z*1.07},true);
+ aim([sc,bc],x,tr?from:sh,true);if(tr==='dark'){sc.classList.add('late');bc.classList.add('late')}
  if(first||!mv){sc.classList.add('on');bc.classList.add('on')}
  stage.appendChild(sc);bd.appendChild(bc);
  const im=sc.querySelector('img');
  const go=()=>{if(PK!==j||!sc.isConnected)return;
-  if(!first&&mv)requestAnimationFrame(()=>requestAnimationFrame(()=>{sc.classList.add('on');bc.classList.add('on');aim([sc,bc],x,sh,false)}));
-  clearTimeout(swapT);swapT=setTimeout(()=>{oldS.forEach(o=>o.remove());oldB.forEach(o=>o.remove());if(PK===j)liven(j)},first||!mv?30:1400);
-  caption(x.cap);paint(im)};
+  if(tr)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(tr==='dark')oldS.concat(oldB).forEach(o=>o.classList.add('out'));sc.classList.add('on');bc.classList.add('on');aim([sc,bc],x,sh,false)}));
+  clearTimeout(swapT);swapT=setTimeout(()=>{oldS.forEach(o=>o.remove());oldB.forEach(o=>o.remove());if(PK===j)liven(j)},!tr?30:tr==='dark'?1900:1400);
+  caption(x.cap);paint(im);edges(x,sh)};
  if(im.complete&&im.naturalWidth)go();else{im.addEventListener('load',go,{once:true});im.addEventListener('error',()=>{sc.remove();bc.remove()},{once:true})}
  preload(c.pics[j+1]);preload(c.pics[j+2]);
 }
 /* 창 크기가 바뀌면 지금 샷을 새 그림 자리에 바로 다시 맞춘다 */
-function reaim(){if(PK<0)return;const c=PAGES[cur],x=c.pics[PK],sh=shotFor(c,PK,paraAt());aim([...stage.querySelectorAll('.scene'),...bd.querySelectorAll('.scene')],x,sh,true);SHK=PK+'|'+sh.p+'|'+sh.z}
-function moveCam(sh){const x=PAGES[cur].pics[PK];aim([stage.querySelector('.scene:last-of-type'),bd.querySelector('.scene:last-of-type')],x,sh,!moving())}
+function reaim(){if(PK<0)return;const c=PAGES[cur],x=c.pics[PK],sh=shotFor(c,PK,paraAt());aim([...stage.querySelectorAll('.scene'),...bd.querySelectorAll('.scene')],x,sh,true);edges(x,sh);SHK=PK+'|'+sh.p+'|'+sh.z}
+function moveCam(sh){const x=PAGES[cur].pics[PK];edges(x,sh);aim([stage.querySelector('.scene:last-of-type'),bd.querySelector('.scene:last-of-type')],x,sh,!moving())}
 /* 그림의 빛깔로 글 쪽을 물들이고(장면 테마), 그림 밝기에 맞춰 글 밑 그늘 짙기(--sa)를 정한다: 글자 대비가 약 6:1 이상 되도록 */
 const tintCv=document.createElement('canvas');tintCv.width=tintCv.height=16;
 const lumOf=(r,g,b)=>{const c=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;return .2126*c(r)+.7152*c(g)+.0722*c(b)};
 function paint(img){if(!img)return;const f=()=>{try{const g=tintCv.getContext('2d',{willReadFrequently:true});g.drawImage(img,0,0,16,16);const d=g.getImageData(0,0,16,16).data,L=[];let r=0,gg=0,b=0;
   for(let i=0;i<d.length;i+=4){r+=d[i];gg+=d[i+1];b+=d[i+2];L.push(lumOf(d[i],d[i+1],d[i+2]))}const n=L.length;L.sort((a,b)=>a-b);let a;
+  {const [kh,ks]=hsl(r/n,gg/n,b/n);reader.style.setProperty('--kh',ks>.06?kh.toFixed(0):'36')}
   if(S.th==='scene'){const [h,sat]=hsl(r/n,gg/n,b/n);reader.style.setProperty('--tint',`hsl(${h.toFixed(0)} ${Math.min(34,sat*100*.8).toFixed(0)}% 10%)`);
    const Lp=L[Math.floor(n*.98)];a=Math.min(.93,Math.max(.55,(Lp-.12)/(Lp-.012)))}
   else{const Lq=L[Math.floor(n*.25)],Lt=S.th==='white'?1:.85;a=Math.min(.95,Math.max(.72,(.36-Lq)/(Lt-Lq)))}
@@ -740,8 +769,10 @@ function paint(img){if(!img)return;const f=()=>{try{const g=tintCv.getContext('2
  if(img.complete&&img.naturalWidth)f();else img.addEventListener('load',f,{once:true})}
 function hsl(r,g,b){r/=255;g/=255;b/=255;const mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;if(!d)return[0,0,l];const s=d/(1-Math.abs(2*l-1));let h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;return[(h*60+360)%360,s,l]}
 /* 지금 읽는 문단: 화면 42% 선을 넘어선 마지막 문단. 장 끝 해설이 선을 넘으면 문단 수 */
-function paraAt(){const line=scroller.getBoundingClientRect().top+scroller.clientHeight*.42;if(NOTE&&NOTE.getBoundingClientRect().top<line)return PARA.length;
- let k=0;for(let j=0;j<PARA.length;j++){if(PARA[j].getBoundingClientRect().top<line)k=j;else break}return k}
+/* 지금 읽는 문단: 문단 머리가 읽는 선(넓은 화면 42%, 폰·세로 화면은 글 영역의 34%)을 넘으면 그 문단.
+   장 첫머리에서 처음부터 선 위에 놓인 문단들은, 앞 문단마다 조금씩(최대 90px) 내려야 다음 그림으로 넘어간다(화면이 길어도 첫 그림을 건너뛰지 않게). */
+function paraAt(){const line=scroller.getBoundingClientRect().top+scroller.clientHeight*(wide?.42:.34);if(NOTE&&NOTE.getBoundingClientRect().top<line)return PARA.length;
+ const st=scroller.scrollTop;let k=0,need=0;for(let j=0;j<PARA.length;j++){const r=PARA[j].getBoundingClientRect();if(j&&(r.top>=line||(r.top+st<line&&st<need)))break;k=j;need+=Math.min(r.height+20,90)}return k}
 function syncPic(){const c=PAGES[cur];if(!(c.pics&&c.pics.length))return;const k=paraAt(),j=picFor(c,k),sh=shotFor(c,j,k),key=j+'|'+sh.p+'|'+sh.z;
  if(j!==PK)showPic(j,sh);else if(key!==SHK)moveCam(sh);SHK=key}
 /* 문단이 처음 화면에 들어오면 떠오른다 */
@@ -847,6 +878,7 @@ const FX=(()=>{
    case 'dust':{const col=arg==='cool'?'#cfe0ff':'#ffd9a0';for(let i=0,c=n(14,40,9000);i<c;i++)ps.push({k:'dust',col,u:R(),v:R(),vx:(R()-.5)*5,vy:-(1.5+R()*6),r:.6+R()*1.4,ph:R()*TAU,a:.12+R()*.3})}break;
    case 'rain':for(let i=0,c=n(70,160,1800);i<c;i++)ps.push({k:'rain',u:R(),v:R(),sp:.9+R()*.5,l:8+R()*10,a:.12+R()*.18});break;
    case 'petals':for(let i=0,c=n(10,22,14000);i<c;i++)ps.push({k:'petal',u:R(),v:R(),vy:.035+R()*.04,sw:6+R()*12,fq:.4+R()*.7,ph:R()*TAU,rot:R()*TAU,vr:(R()-.5)*1.6,s:1.6+R()*1.8,a:.5+R()*.4});break;
+   case 'snow':for(let i=0,c=n(40,110,3200);i<c;i++)ps.push({k:'snow',u:R(),v:R(),vy:.03+R()*.05,sw:4+R()*10,fq:.3+R()*.6,ph:R()*TAU,s:.8+R()*1.6,a:.35+R()*.5});break;
    case 'fireflies':for(let i=0,c=n(8,18,16000);i<c;i++)ps.push({k:'fly',col:R()<.5?'#f1ff9e':'#ffe08a',u:R()*.7,v:.35+R()*.6,vx:0,vy:0,ph:R()*TAU,fq:.5+R()*1.2,r:1.2+R()*1.2});break;
    case 'flecks':for(let i=0,c=n(16,40,8000);i<c;i++)ps.push({k:'fleck',u:R(),v:R(),vy:-(.01+R()*.025),vx:(R()-.5)*.01,s:1+R()*1.8,rot:R()*TAU,vr:(R()-.5)*1.2,ph:R()*TAU,a:.3+R()*.5});break;
    case 'embers':{const [ix,iy]=(arg||'85,60').split(',').map(Number);emit.push({u:ix/100,v:iy/100,acc:0});break}
@@ -864,6 +896,7 @@ const FX=(()=>{
     case 'dust':{p.u+=p.vx*dt/W;p.v+=p.vy*dt/H;if(p.v<-.03){p.v=1.02;p.u=R()}if(p.u<-.03)p.u=1.02;if(p.u>1.03)p.u=-.02;g.globalAlpha=p.a*(.6+.4*Math.sin(t*.8+p.ph));const s=p.r*6;g.drawImage(sprite(p.col),p.u*W-s/2,p.v*H-s/2,s,s);break}
     case 'rain':{p.v+=p.sp*dt;p.u+=p.sp*.12*dt*H/W;if(p.v>1.02){p.v=-.05;p.u=R()*1.1-.08}const x=p.u*W,y=p.v*H;g.globalAlpha=p.a;g.strokeStyle='#cbd7ee';g.lineWidth=.8;g.beginPath();g.moveTo(x,y);g.lineTo(x-p.l*.12,y-p.l);g.stroke();break}
     case 'petal':{p.v+=p.vy*dt;p.rot+=p.vr*dt;if(p.v>1.05){p.v=-.05;p.u=R()}const x=p.u*W+Math.sin(t*p.fq+p.ph)*p.sw,y=p.v*H;g.globalAlpha=p.a;g.fillStyle='#fffaf2';g.beginPath();g.ellipse(x,y,p.s,p.s*.55,p.rot,0,TAU);g.fill();break}
+    case 'snow':{p.v+=p.vy*dt;if(p.v>1.04){p.v=-.04;p.u=R()}const x=p.u*W+Math.sin(t*p.fq+p.ph)*p.sw,y=p.v*H;g.globalAlpha=p.a;g.fillStyle='#f6f8ff';g.beginPath();g.arc(x,y,p.s,0,TAU);g.fill();break}
     case 'fly':{p.vx+=(R()-.5)*.08*dt;p.vy+=(R()-.5)*.08*dt;p.vx*=.98;p.vy*=.98;p.u+=p.vx*dt;p.v+=p.vy*dt;if(p.u<0||p.u>.75)p.vx*=-1;if(p.v<.3||p.v>1)p.vy*=-1;const b=Math.max(0,Math.sin(t*p.fq+p.ph));g.globalAlpha=b*b*.9;const s=p.r*8;g.drawImage(sprite(p.col),p.u*W-s/2,p.v*H-s/2,s,s);break}
     case 'fleck':{p.u+=p.vx*dt;p.v+=p.vy*dt;p.rot+=p.vr*dt;if(p.v<-.04){p.v=1.03;p.u=R()}g.globalAlpha=p.a*(.4+.6*Math.abs(Math.sin(t*1.3+p.ph)));g.save();g.translate(p.u*W,p.v*H);g.rotate(p.rot);g.fillStyle='#f4d58a';g.beginPath();g.moveTo(0,-p.s);g.lineTo(p.s*.6,0);g.lineTo(0,p.s);g.lineTo(-p.s*.6,0);g.closePath();g.fill();g.restore();break}
     case 'ember':{p.life+=dt;if(p.life>p.max){ps.splice(i,1);break}p.vx+=(R()-.5)*.12*dt;p.u+=p.vx*dt;p.v+=p.vy*dt;const k=p.life/p.max;g.globalAlpha=Math.max(0,k<.15?k/.15:1-k)*.95;const s=p.r*6;g.drawImage(sprite(k<.5?'#ffc46b':'#ff7b3a'),p.u*W-s/2,p.v*H-s/2,s,s);break}

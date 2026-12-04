@@ -1,0 +1,84 @@
+[
+ {
+  "id": "dm0600",
+  "at": 0,
+  "to": 0,
+  "alt": "밧줄장이 골목에서 마주친 크로머가 움찔하며 얼굴을 일그러뜨리고 돌아서는 장면",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.52,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "sway",
+    "x": 0.07,
+    "y": 0.2,
+    "rx": 0.05,
+    "ry": 0.2
+   },
+   {
+    "k": "sway",
+    "x": 0.91,
+    "y": 0.2,
+    "rx": 0.04,
+    "ry": 0.15
+   }
+  ],
+  "scene": "Medium-wide shot in a narrow cobbled lane of rope-makers' workshops in a small southern German town about 1900, coils of hemp rope hanging beside an open workshop door, plain daylight. In the foreground, a little right of centre and seen from behind, a slight ten-year-old boy with neat dark-blond hair in a dark navy wool jacket, short dark trousers, grey knee stockings and black laced boots stands still. A few steps ahead of him, in the centre, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a ruddy face with a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat, mud-stained trousers and heavy boots, has just caught sight of him: he flinches, his face twisted into an ugly grimace instead of his grin, and his body is already turning away to go back the way he came, avoiding the smaller boy. Nobody else in the lane. Tense, astonished mood.",
+  "uuid": "b22f4001-7dc7-404d-8358-727b2fc43d4f",
+  "check": "Checked vs 6.0: rope-makers' lane (hemp coils, workshop); Kromer flinches, grimaces and turns away; Sinclair seen from behind, standing still; nobody else. Imperfection: Kromer's grimace is strong (bared teeth); Sinclair's jacket shows worn/patched spots on the sleeves; wet cobbles (weather not given in the text)."
+ },
+ {
+  "id": "dm0601",
+  "at": 1,
+  "to": 1,
+  "alt": "달아나는 크로머의 뒷모습을 놀란 눈으로 바라보는 싱클레어",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.58,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "sway",
+    "x": 0.34,
+    "y": 0.47,
+    "rx": 0.05,
+    "ry": 0.3
+   }
+  ],
+  "scene": "Close-up from the side in the same narrow cobbled rope-makers' lane with coils of hemp rope hanging by a workshop door, plain daylight. A little right of centre, head and shoulders in three-quarter profile, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, gazes down the lane to the left, his eyes wide with astonishment and dawning, incredulous joy, lips parted. Far down the lane on the left, small and out of focus, the back view of a big boy in a patched brown jacket and a worn brown flat cap hurries away from him. Mood of amazed relief.",
+  "uuid": "a634acdd-bfcb-49c8-b6ea-fa44b89885fd",
+  "check": "Checked vs 6.1: Sinclair's astonished face in close-up, Kromer's back hurrying away down the same rope-makers' lane. NOT fully satisfied: the fleeing Kromer stands at x~0.15, outside the central 60% (may be cut on the desktop crop; Sinclair's face is at x~0.66), and Sinclair's head is turned toward the viewer rather than toward Kromer. A boat mast and water show in the far background at the left edge (small). Not regenerated: image credits ran out."
+ },
+ {
+  "id": "dm0602",
+  "at": 2,
+  "to": 2,
+  "alt": "학교 앞에서 기다리던 데미안에게 싱클레어가 어떻게 한 거냐고 다그치고, 데미안이 웃는 장면",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.47,
+   0.4
+  ],
+  "s": [],
+  "live": [
+   {
+    "k": "sway",
+    "x": 0.2,
+    "y": 0.08,
+    "rx": 0.17,
+    "ry": 0.08
+   }
+  ],
+  "scene": "Medium two-shot at the foot of the stone steps in front of the old Latin school of a small southern German town about 1900, a pale sandstone building with a carved stone portal, stone steps and iron wall lanterns, beside an old chestnut tree with yellowing leaves, daylight. On the left, a tall slender boy of about fourteen with dark brown hair, a calm, strikingly mature and still face with a clear steady gaze, wearing a well-cut dark grey jacket with a black mourning band around the left upper sleeve, a white collar and long dark trousers, leans relaxed against the stone balustrade of the steps where he has been waiting, laughing kindly and a little amused. On the right, a slight ten-year-old boy with neat dark-blond hair parted at the side, a pale thoughtful face and large grey eyes, wearing a dark navy wool jacket with a white shirt collar, short dark trousers, grey knee stockings and black laced boots, a leather satchel on his back, stands close in front of him, looking up urgently and pressing him with questions, one hand raised in a questioning gesture. Other pupils only as tiny distant figures in the background. Warm, relieved mood.",
+  "uuid": "10f5d996-26f6-4c6c-9d5a-979e1526b5a0",
+  "check": "Checked vs 6.2: in front of the Latin school (same portal, steps, lantern, autumn chestnut as dm0500/dm0108); Demian leans on the balustrade, smiling; Sinclair with satchel questions him urgently, hand raised; other pupils only small in the far background. Imperfection: the mourning band is on Demian's RIGHT sleeve (as in dm0509; left in dm0500/dm0502) (The text only says 'a black mourning band on the sleeve'; which arm is not stated.) Sinclair wears a small dark tie."
+ }
+]
