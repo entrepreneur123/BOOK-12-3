@@ -127,7 +127,8 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 @media(max-width:760px){.etab{margin-left:-20px;margin-right:-20px;padding:0 20px}.fin{grid-template-columns:92px minmax(0,1fr);gap:16px}}
 .ask{display:grid;gap:8px;margin-top:8px}
 .ask button{padding:14px 16px;border-radius:14px;background:var(--soft);text-align:left;font:15px/1.6 var(--serif);color:var(--ink)}
-.ask button::before{content:'Q';margin-right:10px;font:600 13px var(--latin);color:var(--mute)}
+.ask .aq{margin:0;padding:14px 16px;border-radius:14px;background:var(--soft);font:15px/1.6 var(--serif);color:var(--ink)}
+.ask button::before,.ask .aq::before{content:'Q';margin-right:10px;font:600 13px var(--latin);color:var(--mute)}
 .wr{margin-top:14px;padding:14px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line)}
 .wr textarea{display:block;width:100%;min-height:110px;padding:4px;border:0;resize:vertical;background:none;font:16px/1.7 var(--serif);color:var(--ink);outline:none}
 .wr .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
@@ -1239,10 +1240,12 @@ function endPanel(){
    <p class="cnote" style="margin-top:18px">해석과 ‘이 책이 하고 싶은 말’은 오래된 문장 편집부가 정리한 읽기이며, ${esc(B.author)}의 말이 아닙니다.</p></div>`;return}
  /* 독자 후기 */
  const nick=store.get('nick','');
- P.innerHTML=`<div class="aft"><h3>책을 덮고, 잠시 생각해 봐요</h3><div class="ask">${(A.ask||[]).map((q,k)=>`<button type="button" data-ask="${k}">${esc(q)}</button>`).join('')}</div>
-  <form class="wr" id="rvForm"><label class="sr" for="rvT" style="position:absolute;left:-9999px">후기</label><textarea id="rvT" maxlength="1000" placeholder="이 책을 덮고 남은 생각을 적어 주세요. 위의 질문을 누르면 그 질문으로 시작할 수 있어요."></textarea>
+ /* 후기 서버가 없는 곳(아티팩트)에서는 쓰는 칸을 감추고 질문만 생각거리로 보여 준다 */
+  const live=!!(SITE&&location.origin===SITE);
+  P.innerHTML=`<div class="aft"><h3>책을 덮고, 잠시 생각해 봐요</h3><div class="ask">${(A.ask||[]).map((q,k)=>live?`<button type="button" data-ask="${k}">${esc(q)}</button>`:`<p class="aq">${esc(q)}</p>`).join('')}</div>
+  ${live?`<form class="wr" id="rvForm"><label class="sr" for="rvT" style="position:absolute;left:-9999px">후기</label><textarea id="rvT" maxlength="1000" placeholder="이 책을 덮고 남은 생각을 적어 주세요. 위의 질문을 누르면 그 질문으로 시작할 수 있어요."></textarea>
    <div class="row"><input id="rvN" maxlength="16" placeholder="이름(비워 두면 익명의 독자)" value="${esc(nick)}" aria-label="이름"><span class="cnt" id="rvC">0 / 1000</span><button class="btn" type="submit">후기 올리기</button></div></form>
-  <p class="cnote">별점을 골라 두면 후기와 함께 올라가요. 내 글은 이 기기에서 지울 수 있어요. 다른 사람을 해치는 글은 신고가 쌓이면 가려져요.</p>
+  <p class="cnote">별점을 골라 두면 후기와 함께 올라가요. 내 글은 이 기기에서 지울 수 있어요. 다른 사람을 해치는 글은 신고가 쌓이면 가려져요.</p>`:''}
   <div id="rvList"></div></div>`;
  drawReviews();if(!RV.data&&!RV.err)loadReviews();
 }
