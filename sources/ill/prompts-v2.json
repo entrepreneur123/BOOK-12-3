@@ -2198,5 +2198,725 @@
   "cover": false,
   "fx1": "",
   "scene": "The dark Sound just before dawn; wide shot low over the water. In the centre a small wooden rowing boat with one anonymous rower, seen only as a small dark silhouette from behind, pulls hard against a strong current; the water streams back past the bow in long ridged lines, pushing the boat back as it labours forward. Far ahead across the bay, small and steady, a single green lamp glows at the end of a dock. Above the dark far shore the sky is clearing: a first thin band of champagne-gold morning light under deep midnight blue, a few last stars. No other boats; mood of stubborn hope and quiet sorrow."
+ },
+ {
+  "id": "sd0000",
+  "at": 0,
+  "to": 0,
+  "alt": "새벽의 넓은 강, 대나무 숲 기슭의 초가 나루와 작은 나룻배, 강물을 바라보는 한 사람",
+  "tr": "fade",
+  "cover": true,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Upright picture. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms at dawn, mist rising from the water; on the near bank a small straw-thatched ferryman's hut beside a plain wooden landing with a small wooden rowing boat and a bamboo raft. On the landing a single small figure, a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, seen from behind, stands looking out over the wide river. Calm, luminous, timeless mood."
+ },
+ {
+  "id": "sd0100",
+  "at": 0,
+  "to": 0,
+  "alt": "강가 나룻배 곁 무화과나무 그늘에 나란히 앉은 젊은 싯다르타와 고빈다, 뒤로 살나무 숲",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Wide view of a sunny river bank beside a few moored wooden boats at the edge of a small town of mud-brick houses; behind, a grove of tall sal trees. In the deep shade of a large fig tree on the bank sit two young men side by side: a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, sitting upright with eyes closed and lips still, in silent meditation, and beside him, turned towards him admiringly, a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest. Bright warm morning light on the water, calm mood."
+ },
+ {
+  "id": "sd0101",
+  "at": 1,
+  "to": 1,
+  "alt": "집 안뜰에서 아버지의 가르침을 듣는 싯다르타, 그 뒤에 그림자처럼 앉은 고빈다",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Medium-wide view of the shaded inner courtyard of a plain Brahmin house with whitewashed walls and a wooden veranda. an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest sits on a mat teaching, a bundle of palm-leaf manuscripts before him. Facing him sits a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, attentive but with a distant, unsatisfied gaze. Just behind Siddhartha, like his shadow, sits a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, looking at Siddhartha with love. Dappled light, quiet mood."
+ },
+ {
+  "id": "sd0102",
+  "at": 2,
+  "to": 2,
+  "alt": "새벽 강물에 허리까지 들어가 두 손으로 물을 끼얹으며 목욕재계하는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Wide view of the river at dawn, mist on the far bank. Alone, standing waist-deep in the water, a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest performs the morning ablution, pouring water from his cupped hands over his head, his face thoughtful and troubled. Seen from the side, small in the wide frame. Pale gold light, ripples around him."
+ },
+ {
+  "id": "sd0103",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 반얀나무 아래 명상을 마치고 고빈다에게 결심을 말하는 싯다르타, 먼 길 위에 세 사마나",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening under a huge banyan tree with hanging aerial roots at the edge of town. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest sits cross-legged, having just finished meditating, and speaks with a calm, immovable face to a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest, who sits facing him and has gone pale with alarm. Far away on a dusty road in the background, small, three gaunt wandering ascetics, thin as sticks, with long matted hair and dry scraggly beards, wearing only loincloths walk away from the town. Low golden evening light."
+ },
+ {
+  "id": "sd0104",
+  "at": 4,
+  "to": 4,
+  "alt": "밤, 별이 걸린 작은 창 너머로 아버지가 들여다보는 방에 팔짱을 끼고 서 있는 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "stars",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night inside a plain room of a Brahmin house; a small window in the back wall shows the starry sky. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest stands motionless in the middle of the room with his arms folded, moonlight shining on his bare shins. From outside, through that small window, the face of an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest looks in silently, worried and hurt. Dark blue moonlit night."
+ },
+ {
+  "id": "sd0105",
+  "at": 5,
+  "to": 5,
+  "alt": "새벽 첫 햇살이 드는 방, 마주 선 아버지와 꼼짝 않고 서 있는 아들",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same plain room at the first light of dawn; a ray of early sunlight falls through the small window onto the floor. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest still stands with his arms folded, tired, his knees slightly trembling, his face calm and resolved. Facing him a few steps away stands an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest, seen in three-quarter view from behind, realising his son has already left him. Cool grey-blue room, warm first ray."
+ },
+ {
+  "id": "sd0106",
+  "at": 6,
+  "to": 6,
+  "alt": "첫 햇살 속 고요한 마을을 떠나는 싯다르타와 마지막 오두막 곁에서 일어나 따라나서는 고빈다",
+  "tr": "slide",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Early sunrise at the edge of a still, quiet small town of mud-brick houses and thatched huts; a dusty road leads out towards a distant forest. a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest walks slowly away along the road, seen from behind, stiff-legged. Beside the last thatched hut, a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest rises from where he was crouching and starts to follow him. Long shadows, pale gold sky."
+ },
+ {
+  "id": "sd0200",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁 길 위에서 흰옷을 가난한 브라만에게 건네는 싯다르타, 앞에서 기다리는 깡마른 사마나들",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening on a dusty country road through scrubland. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak hands his folded white garment to a poor, thin old Brahmin in a ragged dhoti who receives it gratefully. A few steps ahead on the road wait a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak and three gaunt wandering ascetics, thin as sticks, with long matted hair and dry scraggly beards, wearing only loincloths. Low red evening sun, long shadows."
+ },
+ {
+  "id": "sd0201",
+  "at": 1,
+  "to": 1,
+  "alt": "뙤약볕 아래 꼼짝 않고 선 고행자 싯다르타, 대숲 위를 나는 왜가리 한 마리",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Blazing midday sun over a dry clearing at the edge of a tall bamboo forest. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands utterly still in the full sun, eyes closed. A grey heron flies over the bamboo forest above him, wings spread. In the shade at the edge of the clearing sits a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, also motionless in meditation. Harsh white light, heat haze."
+ },
+ {
+  "id": "sd0202",
+  "at": 2,
+  "to": 2,
+  "alt": "탁발 그릇을 들고 마을 길을 걸으며 이야기하는 두 고행자",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village lane of mud huts with thatched roofs in the morning, a few chickens. Walking side by side with empty wooden begging bowls in their hands: a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak, speaking earnestly, and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, listening. Women at a doorway in the distance. Soft morning light."
+ },
+ {
+  "id": "sd0203",
+  "at": 3,
+  "to": 4,
+  "alt": "숲길에 멈춰 서서 놀란 고빈다와 담담히 말하는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A forest path among tall trees in late afternoon. a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak has stopped on the path, raising one hand in protest, his face frightened. Facing him, calm and serious, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak speaks. Slanting gold light through the leaves."
+ },
+ {
+  "id": "sd0205",
+  "at": 5,
+  "to": 5,
+  "alt": "화를 내던 늙은 사마나 앞에 바짝 다가서 눈길을 붙잡는 싯다르타, 팔을 늘어뜨린 노인",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A camp of ascetics in a forest clearing with a few rough leaf shelters. a gaunt, very old ascetic of about sixty with long matted white hair and a white beard, wearing only a loincloth has been shouting but now stands with his arms hanging limp, spellbound, beginning to bow. Very close in front of him, holding his gaze with full concentration, stands a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak. A little behind, astonished, stands a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak. Dusky green light."
+ },
+ {
+  "id": "sd0300",
+  "at": 0,
+  "to": 0,
+  "alt": "아침, 탁발하며 고요히 걷는 붓다 고타마와 길가에서 그를 알아보는 두 고행자",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a street on the edge of the city of Savatthi, near the entrance of a shady grove (the Jetavana). Walking slowly and humbly along the street, lost in thought, comes a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile, his free hand hanging still. At the side of the street, watching him in reverence, stand a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak and a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak. Soft morning light, peaceful mood."
+ },
+ {
+  "id": "sd0301",
+  "at": 1,
+  "to": 1,
+  "alt": "저녁 숲에서 가르침을 들은 뒤 울기 시작하는 고빈다의 어깨에 손을 얹은 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in the Jetavana grove under great trees. In the background, small, a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile sits teaching before a crowd of monks with shaven heads in simple saffron-yellow robes and listeners. In the foreground, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak rests his hand on the shoulder of a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak, who has just given himself to the teaching and has begun to weep. Warm dusk light through leaves."
+ },
+ {
+  "id": "sd0302",
+  "at": 2,
+  "to": 3,
+  "alt": "아침 숲길에서 붓다에게 말을 건네는 젊은 사마나",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on a path in the Jetavana grove under mango trees. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands with his palms joined respectfully, speaking. Facing him, listening calmly, stands a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile. Nobody else near. Green shade with shafts of sunlight."
+ },
+ {
+  "id": "sd0304",
+  "at": 4,
+  "to": 4,
+  "alt": "반쯤 미소 지으며 사마나를 바라보다 걸어서 멀어지는 붓다",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same grove path. a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile, half-smiling, looks into the eyes of a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak for a last moment and is turning to walk away down the path between the trees. Siddhartha stands still, watching him. Soft green light."
+ },
+ {
+  "id": "sd0305",
+  "at": 5,
+  "to": 5,
+  "alt": "숲 어귀에 혼자 선 싯다르타, 멀리 누런 옷의 승려들 사이에 선 고빈다",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The edge of the Jetavana grove. In the foreground, seen from behind, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands alone, looking back into the grove. Far inside the grove, small among a group of monks with shaven heads in simple saffron-yellow robes, stands a young monk with a shaven head and no beard in a simple saffron-yellow robe, his back turned. Late morning light, a feeling of farewell."
+ },
+ {
+  "id": "sd0400",
+  "at": 0,
+  "to": 1,
+  "alt": "숲을 뒤로하고 혼자 걸어 나오는 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A dirt road leading out of a dense, dark forest grove into open sunlit country. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak walks alone out of the grove towards the viewer, deep in thought, the shadowed grove behind him. Midday light."
+ },
+ {
+  "id": "sd0402",
+  "at": 2,
+  "to": 2,
+  "alt": "처음 보는 듯 파랑·노랑·초록으로 빛나는 세상을 둘러보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Wide landscape from a low hill: a winding blue river, fields of yellow flowers, green forests, blue sky with white clouds, birds in the air. On the hill path in the foreground, small, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands looking around at the world with wonder, as if seeing it for the first time. Clear, vivid, joyful colours."
+ },
+ {
+  "id": "sd0403",
+  "at": 3,
+  "to": 3,
+  "alt": "길 위에 갑자기 멈춰 선 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A lonely dirt road across open country in the afternoon, the road stretching far towards distant hills. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak has stopped suddenly in the middle of the road, standing rigid, looking down at the road ahead of him, his face struck by a thought. No animals. Still air, long shadows."
+ },
+ {
+  "id": "sd0404",
+  "at": 4,
+  "to": 4,
+  "alt": "별이 가득한 밤하늘 아래 넓은 들판에 홀로 선 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "stars",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night on a wide, empty plain under an enormous starry sky. Small in the middle of the plain, a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak stands alone, upright, his face turned up to the stars. Cold blue night, silver starlight."
+ },
+ {
+  "id": "sd0500",
+  "at": 0,
+  "to": 0,
+  "alt": "햇살 드는 숲과 들 사이 길을 아이처럼 둘러보며 걷는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "dust:warm",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A sunny path between a green forest and rice fields with palm trees, butterflies over the grass. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak walks along it with an open, childlike, delighted face, looking around at the trees and the sky. Bright morning light."
+ },
+ {
+  "id": "sd0501",
+  "at": 1,
+  "to": 1,
+  "alt": "아침, 대나무 뗏목으로 넓은 강을 건네주는 뱃사공과 사마나",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Early morning on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms; the broad water shimmers reddish in the dawn light. On a bamboo raft in the middle of the river, a lean, middle-aged ferryman with brown weathered skin, grey-streaked hair tied back and a short beard, wearing a plain cotton loincloth and a faded cloth over one shoulder pushes with a long bamboo pole, and a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak sits on the raft looking at the river. Behind them on the bank, small, a small straw-thatched ferryman's hut beside a plain wooden landing with a small wooden rowing boat and a bamboo raft. Peaceful mood."
+ },
+ {
+  "id": "sd0502",
+  "at": 2,
+  "to": 2,
+  "alt": "울타리 두른 숲 앞, 네 사람이 멘 가마에 앉은 카말라를 바라보는 사마나",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Late afternoon outside a big city, beside a beautiful fenced pleasure grove with a gate. A small procession of servants and maids carrying baskets passes; in the middle, an ornamented sedan chair carried by four bearers, with a colourful canopy, in which a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists sits on red cushions. At the grove entrance stands a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak, dusty, watching her. Warm golden light."
+ },
+ {
+  "id": "sd0503",
+  "at": 3,
+  "to": 3,
+  "alt": "카말라의 숲 정자에서 수염을 밀고 머리에 기름을 바른 싯다르타 앞에서 소리 내어 웃는 카말라",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's pleasure grove, in an open pavilion among flowering trees. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists reclines on a daybed, laughing out loud. Standing before her is a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, still barefoot and wearing only an old loincloth, speaking confidently. Dappled afternoon light."
+ },
+ {
+  "id": "sd0504",
+  "at": 4,
+  "to": 4,
+  "alt": "시 한 편을 들은 카말라가 금팔찌가 울리도록 손뼉 치는 장면",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same open pavilion in the pleasure grove among flowering trees. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists claps her hands in delight so that her gold bangles ring, smiling at a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, who stands before her barefoot in an old loincloth, having just recited a poem, looking amazed. Warm light."
+ },
+ {
+  "id": "sd0505",
+  "at": 5,
+  "to": 5,
+  "alt": "이튿날 카말라의 정원에서 마주 앉아 이야기하는 두 사람",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The next day in a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's pavilion among flowering trees. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists sits on a daybed, looking at a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, now wearing a plain new cotton upper garment, who sits facing her and answers calmly. Morning light."
+ },
+ {
+  "id": "sd0600",
+  "at": 0,
+  "to": 0,
+  "alt": "상인 카마스와미의 집에서 종이에 철필로 글을 써 보이는 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich merchant's reception room with carved wooden pillars, bales of cloth and sacks stacked at the side. a quick, supple merchant of about fifty with strongly greying hair, very clever, cautious eyes and a greedy mouth, in a rich merchant's robe of dark green cotton stands at a low table watching with sharp eyes, while a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits writing on a sheet of paper with a stylus. Light through a latticed window."
+ },
+ {
+  "id": "sd0601",
+  "at": 1,
+  "to": 1,
+  "alt": "고운 옷차림으로 저녁마다 카말라를 찾아가는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening at the gate of a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's pleasure grove; lamps glow among the trees. a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, walks in through the gate. Waiting under the trees, a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists greets him with a smile. Warm lamplight and blue dusk."
+ },
+ {
+  "id": "sd0602",
+  "at": 2,
+  "to": 2,
+  "alt": "쌀을 사러 간 마을의 혼례 잔치에서 농부들과 어울리는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village wedding feast in the open air beside rice fields: farmers sitting on mats with leaf plates of food, a bride and groom garlanded, children running. Among the farmers sits a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, laughing and talking, a child on his knee. Warm afternoon light."
+ },
+ {
+  "id": "sd0603",
+  "at": 3,
+  "to": 3,
+  "alt": "북적이는 장터에서 사람들을 바라보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "dust:warm",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A busy bazaar street of an ancient Indian city: merchants haggling over sacks of rice and bales of cloth, porters with loads, a man counting coins, a crowd. From the shade of a shop's veranda, a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, watches the people with a faint, distant smile. Bright dusty light."
+ },
+ {
+  "id": "sd0604",
+  "at": 4,
+  "to": 4,
+  "alt": "밤 정원 테라스에서 카말라에게 낙엽과 별 이야기를 하는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "stars",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night on a garden terrace in a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's grove; a few dry leaves drift down from a tree, and above, the sky is full of stars. a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits beside a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, pointing up at the stars as he speaks. A small oil lamp between them."
+ },
+ {
+  "id": "sd0605",
+  "at": 5,
+  "to": 5,
+  "alt": "등잔불 아래 싯다르타의 얼굴을 오래 들여다보는 카말라",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's pavilion at night, lit by a single oil lamp; light curtains. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sitting close, looks long and thoughtfully into the face of a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, who sits with a tired expression, looking away. Warm lamplight, intimate and melancholy mood, both fully clothed."
+ },
+ {
+  "id": "sd0700",
+  "at": 0,
+  "to": 1,
+  "alt": "부자가 된 싯다르타의 잔칫상, 고기와 단것과 술, 시중드는 하인들",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich man's dining hall in the evening with carved pillars and lamps. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border reclines on cushions before a low table laden with roast meat, sweets and a jug of wine, a cup in his hand. Servants bring dishes. Heavy, warm, slightly stale light."
+ },
+ {
+  "id": "sd0702",
+  "at": 2,
+  "to": 2,
+  "alt": "등불 아래 주사위 노름판에 큰 돈을 건 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night, a gambling room lit by oil lamps. Around a low board, several men in fine clothes sit playing dice, coins heaped on the board. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border leans forward tensely over the board, a pair of dice in his raised hand, his face anxious and feverish. Smoky amber light."
+ },
+ {
+  "id": "sd0703",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 정원에서 붓다 이야기를 듣고 한숨짓는 카말라와 곁의 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's garden under a flowering tree. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, now older with fine lines under her eyes, sits sighing, gazing into the distance. Beside her sits a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border. Soft autumnal evening light."
+ },
+ {
+  "id": "sd0704",
+  "at": 4,
+  "to": 4,
+  "alt": "꿈: 금빛 새장 앞에서 죽은 작은 새를 손에 든 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A dim dawn, dream-like. In a richly furnished room, a small golden birdcage hangs by a window, its door open. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border stands before it holding in his open palm a small dead songbird, lying stiff, looking at it with shock and grief. Hazy grey-blue light."
+ },
+ {
+  "id": "sd0705",
+  "at": 5,
+  "to": 5,
+  "alt": "자기 정원의 망고나무 아래 홀로 앉아 지난 삶을 돌아보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning in a walled pleasure garden. Under a large mango tree sits a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, alone, his hands resting loosely, staring ahead, weary and lost in remembering. The gate of the garden is closed. Pale morning light, stillness."
+ },
+ {
+  "id": "sd0706",
+  "at": 6,
+  "to": 6,
+  "alt": "창가에서 금빛 새장의 문을 열고 새를 날려 보내는 카말라",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A window of a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists's house opening onto her garden. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, now older with fine lines under her eyes, has opened the door of a small golden birdcage and holds out her hand: a small songbird flies out through the window into the sky. She watches it go. Clear morning light."
+ },
+ {
+  "id": "sd0800",
+  "at": 0,
+  "to": 0,
+  "alt": "강 위로 굽은 야자나무 곁, 고개를 떨군 채 홀로 선 지친 사람(먼 풍경)",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. A tall coconut palm grows bent out over the bank. Small and far away at the foot of the palm stands a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, worn out, his head bowed and his eyes closed, one hand resting on the trunk. Wide, quiet view; the water flows calmly; nothing dramatic happens. Muted grey-green light."
+ },
+ {
+  "id": "sd0801",
+  "at": 1,
+  "to": 1,
+  "alt": "야자나무 밑동에 쓰러져 깊이 잠든 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Dusk on the river bank under the bent coconut palm. At the foot of the palm, a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border lies curled on the grass in deep, peaceful sleep. Dusk light on the calm green river. Serene mood."
+ },
+ {
+  "id": "sd0802",
+  "at": 2,
+  "to": 2,
+  "alt": "잠에서 깬 싯다르타와 맞은편에 앉아 곁을 지킨 누런 옷의 승려 고빈다",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning under the bent coconut palm by the river. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, just awake, sits up on the grass, refreshed. Opposite him sits a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe, who has watched over his sleep, about to rise and take leave. Fresh morning light on the water."
+ },
+ {
+  "id": "sd0803",
+  "at": 3,
+  "to": 3,
+  "alt": "길을 떠나는 고빈다의 뒷모습을 웃는 얼굴로 바라보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The river bank in the morning. a monk of about forty with a shaven head and no beard in a simple saffron-yellow robe walks away along the bank path, seen from behind. Sitting under the bent coconut palm, a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border watches him go with a smiling face. Bright, clear light."
+ },
+ {
+  "id": "sd0804",
+  "at": 4,
+  "to": 5,
+  "alt": "아래로 흐르는 강물을 바라보며 웃는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, sparkling in the sun. On the bank, a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border sits looking down at the flowing water and laughs softly to himself, a feeling of love for the river on his face. Wide, gentle, luminous scene."
+ },
+ {
+  "id": "sd0900",
+  "at": 0,
+  "to": 0,
+  "alt": "강가에 무릎 꿇고 투명한 초록 물을 들여다보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Close to the edge of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border kneels on the bank looking down lovingly into the clear, transparent green water, where the river bed and pebbles shine through. Gentle light on the ripples."
+ },
+ {
+  "id": "sd0901",
+  "at": 1,
+  "to": 1,
+  "alt": "나루의 배에 선 늙은 뱃사공과 귀한 옷을 내미는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The ferry landing: a small straw-thatched ferryman's hut beside a plain wooden landing with a small wooden rowing boat and a bamboo raft on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands in the wooden boat at the landing. On the landing stands a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border, holding out his folded rich robe to the ferryman as payment. Late morning light."
+ },
+ {
+  "id": "sd0902",
+  "at": 2,
+  "to": 2,
+  "alt": "해 질 녘 강가 나무 둥치에 앉아 제 삶을 이야기하는 싯다르타와 귀 기울이는 바수데바",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Sunset on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, near the ferryman's straw-thatched hut. On a fallen tree trunk by the water sit a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, telling his story with his hands open, and a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder, listening with deep stillness, eyes half closed. The river glows orange and violet."
+ },
+ {
+  "id": "sd0903",
+  "at": 3,
+  "to": 3,
+  "alt": "오두막 앞에서 노를 깎는 싯다르타와 바구니를 엮는 바수데바, 뒤로 논",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. In front of the ferryman's straw-thatched hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms; a small rice field and banana plants beside it. a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits carving a wooden oar with a knife. Next to him a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder weaves a basket, smiling. Calm afternoon light."
+ },
+ {
+  "id": "sd0904",
+  "at": 4,
+  "to": 4,
+  "alt": "우기, 불어난 강가에서 싯다르타의 귀에 옴을 속삭이는 바수데바",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "rain",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The rainy season: a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms is swollen, brown-green and roaring under grey skies, rain falling. Under the eaves of the straw-thatched hut, a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder leans towards a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder and whispers into his ear. Grey, misty, loud water."
+ },
+ {
+  "id": "sd0905",
+  "at": 5,
+  "to": 5,
+  "alt": "물려 쓰러진 카말라를 안고 오두막으로 가는 바수데바와 곁에서 우는 아이",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Late afternoon at the ferry landing by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder carries in his arms a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress, who has fainted, towards the straw-thatched hut. Beside him runs a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child, crying. No snake visible. Urgent, sorrowful mood."
+ },
+ {
+  "id": "sd0906",
+  "at": 6,
+  "to": 6,
+  "alt": "오두막 안, 누운 카말라 곁에서 우는 아이를 무릎에 앉힌 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside the ferryman's hut at evening, lit by a small fire on the hearth. a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress lies on a simple bed of mats, eyes closed. Beside her sits a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, holding a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child on his lap; the boy has cried himself to sleep. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands in the doorway. Warm, dim, quiet light."
+ },
+ {
+  "id": "sd0907",
+  "at": 7,
+  "to": 7,
+  "alt": "등잔불 아래 카말라의 손 위에 손을 얹은 싯다르타",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside the hut by the light of a small oil lamp. a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress lies on the mat bed, looking up at a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who sits beside her, smiling gently, his hand laid on hers. Intimate, peaceful, solemn."
+ },
+ {
+  "id": "sd0908",
+  "at": 8,
+  "to": 8,
+  "alt": "이른 아침 강 위 언덕에 장작을 쌓는 두 사람",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Early morning on a small hill above a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, mist on the water. a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder and a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stack firewood for a funeral pyre. Grey-pink dawn, solemn quiet."
+ },
+ {
+  "id": "sd1000",
+  "at": 0,
+  "to": 0,
+  "alt": "강가 언덕의 장작불 앞에서 겁먹은 채 우는 아이와 곁의 싯다르타",
+  "tr": "dark",
+  "cover": false,
+  "fx1": "embers:50,40",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on the hill above a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. At some distance a funeral pyre burns with tall flames and smoke (no body visible). In the foreground a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child stands crying, frightened; a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder stands beside him, his hand near the boy's shoulder; a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands a little behind. Smoke drifting over the water."
+ },
+ {
+  "id": "sd1001",
+  "at": 1,
+  "to": 2,
+  "alt": "깨진 밥그릇 두 개 곁, 저녁 강가에서 벗에게 말하는 바수데바",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, near the straw-thatched hut; on the ground by the hut door lie two broken clay bowls. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder stands speaking gently and seriously to a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who listens with a sad face. Blue dusk, the river quiet."
+ },
+ {
+  "id": "sd1003",
+  "at": 3,
+  "to": 3,
+  "alt": "오두막 곁에서 토라진 아들을 애틋하게 바라보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Beside the ferryman's straw-thatched hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms, under fruit trees. a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child sits sulking with his back turned, arms crossed. A few steps away a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder watches him with tender, worried love. Soft afternoon light."
+ },
+ {
+  "id": "sd1004",
+  "at": 4,
+  "to": 4,
+  "alt": "잔가지를 주워 오라는 말에 발을 구르고 주먹을 쥐며 외치는 아들",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. In front of the straw-thatched hut. a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child stamps his foot, his fists clenched, shouting furiously at a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who stands calmly before him; a few dry twigs lie on the ground. Harsh midday light."
+ },
+ {
+  "id": "sd1005",
+  "at": 5,
+  "to": 5,
+  "alt": "건너편 기슭, 노가 없는 배 바닥을 가리키며 미소 짓는 바수데바",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The far bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms: the small wooden rowing boat lies pulled up on the bank, empty, with no oars. A bamboo raft has just landed beside it. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder points into the bottom of the boat, smiling at a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder. Morning light, bamboo thickets."
+ },
+ {
+  "id": "sd1006",
+  "at": 6,
+  "to": 6,
+  "alt": "옛 카말라의 정원 문 앞 길의 먼지 속에 주저앉은 싯다르타, 안에는 누런 옷의 승려들",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The entrance of a walled garden outside a city; the gate stands open and inside, among trees, monks with shaven heads in simple saffron-yellow robes walk slowly. On the dusty road before the gate, a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits on the ground, his head lowered, listening inwardly. Dusty golden late light."
+ },
+ {
+  "id": "sd1007",
+  "at": 7,
+  "to": 7,
+  "alt": "숲길을 말없이 함께 걸어 돌아가는 두 뱃사공",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A forest path at dusk leading back towards the river. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder and a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder walk side by side in silence, seen from behind. Blue-green twilight, quiet."
+ },
+ {
+  "id": "sd1100",
+  "at": 0,
+  "to": 1,
+  "alt": "나룻배에 아버지와 아들을 태워 건네주며 그들을 바라보는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Midday on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder rows the small wooden boat across; sitting in the boat are a traveller and his young son, the father's arm around the boy. Siddhartha looks at them with longing. Bright light on the water."
+ },
+ {
+  "id": "sd1102",
+  "at": 2,
+  "to": 2,
+  "alt": "건기의 강에 몸을 굽혀 물에 비친 제 얼굴을 보는 싯다르타",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in the dry season, low and quiet, under a pale sky. a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits in the small wooden boat in the shallows, bending over the side to look at his face reflected in the still water. Hushed, hazy light."
+ },
+ {
+  "id": "sd1103",
+  "at": 3,
+  "to": 3,
+  "alt": "오두막 안에서 바구니를 엮는 늙은 바수데바와 곁에 앉아 이야기하는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside the ferryman's straw-thatched hut, the door open onto the river. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder sits weaving a basket, listening with a quiet, joyful face. Beside him sits a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, speaking with emotion. Warm, low light."
+ },
+ {
+  "id": "sd1104",
+  "at": 4,
+  "to": 5,
+  "alt": "강가의 자리에 나란히 앉아 강물에 귀 기울이는 두 노인",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. On a tree trunk by the water sit a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder and a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, side by side, listening to the river with stillness; the flowing water shimmers with many reflections of light. Golden evening glow."
+ },
+ {
+  "id": "sd1106",
+  "at": 6,
+  "to": 6,
+  "alt": "숲으로 떠나는 바수데바의 뒷모습과 깊이 절하는 싯다르타",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The edge of the forest by the river. a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder walks away into the trees, seen from behind, his steps full of peace, light falling on him. On the path behind him a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder bows deeply. Radiant, solemn light."
+ },
+ {
+  "id": "sd1200",
+  "at": 0,
+  "to": 0,
+  "alt": "나룻배 위에서 늙은 뱃사공에게 묻는 늙은 승려 고빈다",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in the morning. In the small wooden boat crossing the river, a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder rows, laughing gently with old eyes, while a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe sits facing him, asking a question. Soft light on the water."
+ },
+ {
+  "id": "sd1201",
+  "at": 1,
+  "to": 1,
+  "alt": "오두막 앞에서 뱃사공의 눈을 들여다보는 고빈다",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening in front of the straw-thatched ferryman's hut by a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe looks spellbound into the eyes of a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder, who stands before him smiling. Warm dusk light."
+ },
+ {
+  "id": "sd1202",
+  "at": 2,
+  "to": 3,
+  "alt": "이튿날 아침 강가에서 마주 앉아 이야기하는 두 노인",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Morning on the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits on a stone, speaking calmly with an open hand, and a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe sits facing him, listening doubtfully. Clear morning light."
+ },
+ {
+  "id": "sd1204",
+  "at": 4,
+  "to": 4,
+  "alt": "허리를 굽혀 집어 든 돌 하나를 손바닥에 올려 보이는 싯다르타",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder holds a small river stone in his open palm, looking at it with love, smiling. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe watches, puzzled. Morning light on the stone and the water."
+ },
+ {
+  "id": "sd1205",
+  "at": 5,
+  "to": 6,
+  "alt": "앉아 있는 늙은 뱃사공의 이마에 입 맞추려 몸을 굽히는 고빈다",
+  "tr": "push",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms in soft light. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits still with a quiet smile. a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe bends down towards him, about to kiss his forehead. Around them the river glimmers like glass. Hushed, sacred mood."
+ },
+ {
+  "id": "sd1207",
+  "at": 7,
+  "to": 7,
+  "alt": "고요히 미소 짓는 이 앞에 땅에 닿도록 절하는 고빈다",
+  "tr": "fade",
+  "cover": false,
+  "fx1": "",
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. On the bank of a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms. a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder sits motionless with a serene smile. Before him, a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe bows down to the ground, tears on his old face. Golden morning light over the river."
  }
 ]

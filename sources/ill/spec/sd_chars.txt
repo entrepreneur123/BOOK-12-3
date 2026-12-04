@@ -1,0 +1,34 @@
+# Fixed descriptions for SIDDHARTHA (sd). Paste verbatim into every scene.
+# Source = Project Gutenberg #2499 (German). Anything the text does not state is a plain, period-fitting neutral choice, marked (neutral).
+# Setting: northern India in the Buddha's time, plain and unglamorous (no temples with gold, no jewels except where the text names them).
+
+SID_YOUNG (ch.1; text: "schöne Sohn", sun browned his light shoulders at the river, black eyes):
+`a slender young Brahmin of about eighteen with sun-browned bare shoulders, dark eyes and long black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest`
+  (neutral: age, hair knot, dhoti, sacred thread)
+SID_SAMANA (ch.2-5.2; text: flesh gone from thighs and cheeks, enlarged eyes, long nails, dry scraggly beard, loincloth + earth-coloured unsewn cloak; later long hair with dust):
+`a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak`
+SID_CITY (ch.5.3-6; text: beard shaved, hair combed and oiled; later fine clothes and shoes):
+`a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled`  + clothes per scene: `wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes` (neutral colours)
+SID_RICH (ch.7-8; text: rich, servants, meat, wine; at forty grey hairs among the black; perfumed hair, rich man's clothes):
+`a man in his forties, clean-shaven, with grey streaks in his long black hair, his face grown heavy and tired, wearing a rich man's robe of dark red silk with a gold-embroidered border` (neutral colours)
+SID_FERRY (ch.9-11; text: hair half grey; gives away his rich clothes, works as ferryman):
+`a lean man of about fifty with half-grey hair tied back and a short greying beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder` (neutral: beard, cloth)
+SID_OLD (ch.12; text: old ferryman, old eyes, golden laugh):
+`a thin, very old ferryman with white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded ochre cloth over one shoulder` (neutral: beard)
+GOV_YOUNG (ch.1): `a slightly shorter, gentle young Brahmin of the same age with black hair tied in a knot on top of his head, wearing a plain white cotton dhoti and a thin white sacred thread across his chest` (neutral)
+GOV_SAMANA (ch.2): `a second gaunt young ascetic, a little shorter, with long tangled black hair and a short scraggly black beard, wearing only a loincloth and an earth-coloured unsewn cloak`
+GOV_MONK (ch.3 on; text: yellow robe given to novices; ch.8: yellow robe, neither hair nor beard): `a monk with a shaven head and no beard in a simple saffron-yellow robe`; ch.8 add `of about forty`; ch.12 `a very old monk with a shaven head and a deeply lined face in a simple saffron-yellow robe`
+FATHER (ch.1; text: Brahmin, scholar): `an elderly Brahmin scholar with grey hair tied in a knot and a short grey beard, wearing a white cotton dhoti and a white shawl, a sacred thread across his chest` (neutral)
+SAMANAS (ch.1-2; text: three gaunt, burnt-out men, wandering ascetics): `gaunt wandering ascetics, thin as sticks, with long matted hair and dry scraggly beards, wearing only loincloths`
+OLD_SAMANA (ch.2; text: the oldest, about sixty): `a gaunt, very old ascetic of about sixty with long matted white hair and a white beard, wearing only a loincloth`
+GOTAMA (ch.3; text: a plain man in a yellow robe with alms bowl, quiet, faint inward smile, hands hanging still): `a plain, quiet man of middle age with a shaven head, in a simple saffron-yellow robe draped over one shoulder, holding a plain alms bowl, his face calm with a faint inward smile` (neutral: shaven head, like his monks)
+MONKS: `monks with shaven heads in simple saffron-yellow robes`
+KAMALA (ch.5-7; text: black hair piled high, very fair delicate clever face, light-red mouth like a fresh-split fig, eyebrows painted in high arches, dark clever watchful eyes, light slender neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles):
+`a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists`
+KAMALA_PILGRIM (ch.9; text: simple dress, on foot, tired; aged, grey hair): `a woman in her forties with black hair touched with grey, in a simple plain pale cotton dress`
+KAMASWAMI (ch.6; text: quick, supple, strongly greying hair, very clever cautious eyes, greedy mouth): `a quick, supple merchant of about fifty with strongly greying hair, very clever, cautious eyes and a greedy mouth, in a rich merchant's robe of dark green cotton` (neutral: age, robe)
+VASUDEVA_5 (ch.5; ferryman, bamboo raft): `a lean, middle-aged ferryman with brown weathered skin, grey-streaked hair tied back and a short beard, wearing a plain cotton loincloth and a faded cloth over one shoulder` (neutral: all but ferryman)
+VASUDEVA (ch.9-11; text: strongly aged, smile radiant; later eyes and arms weak): `a lean, very old ferryman with brown weathered skin, white hair tied back and a short white beard, wearing a plain cotton loincloth and a faded cloth over one shoulder` (neutral)
+SON (ch.9-10; text: boy of eleven, spoiled, raised rich): `a slight eleven-year-old boy with black hair and a sulky, pampered face, wearing a fine embroidered tunic of a rich town child` (neutral: hair, tunic)
+RIVER / FERRY (ch.5, 8-12; text: wide river, clear green water, bamboo raft and later a boat, straw hut of the ferryman, coconut palm bent over the bank in ch.8):
+`a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms; on the near bank a small straw-thatched hut of a ferryman beside a plain wooden landing with a small wooden rowing boat and a bamboo raft`

@@ -53,7 +53,7 @@ def clean(sc):
 
 def prompt(row, variant='F'):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
-    book = 'demian' if row['id'].startswith('dm') else 'gatsby'
+    book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen'}[row['id'][:2]]
     return st[book][variant] + '\n\nScene: ' + row['scene']
 
 if __name__ == '__main__':
@@ -64,8 +64,9 @@ if __name__ == '__main__':
     else:
         out = os.path.join(ROOT, 'prompts-v2.json')
         json.dump(rows, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        dm = [r for r in rows if r['id'].startswith('dm')]; gb = [r for r in rows if r['id'].startswith('gb')]
-        print(f'{out}: 데미안 {len(dm)}장(표지 포함), 개츠비 {len(gb)}장(표지 포함)')
+        n = {}
+        for r in rows: n[r['id'][:2]] = n.get(r['id'][:2], 0) + 1
+        print(f'{out}:', ', '.join(f'{k} {v}장' for k, v in sorted(n.items())), '(표지 포함)')
         left = [w for r in rows for w in ('large grey eyes', 'lovely woman') if w in r['scene']]
         print('남은 옛 낱말:', left)
         cu = [r['id'] for r in rows if 'lose-up' in r['scene']]

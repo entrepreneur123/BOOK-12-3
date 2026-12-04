@@ -1,0 +1,98 @@
+[
+ {
+  "id": "sd0600",
+  "at": 0,
+  "to": 0,
+  "alt": "상인 카마스와미의 집에서 종이에 철필로 글을 써 보이는 싯다르타",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A rich merchant's reception room with carved wooden pillars, bales of cloth and sacks stacked at the side. a quick, supple merchant of about fifty with strongly greying hair, very clever, cautious eyes and a greedy mouth, in a rich merchant's robe of dark green cotton stands at a low table watching with sharp eyes, while a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits writing on a sheet of paper with a stylus. Light through a latticed window.",
+  "check": ""
+ },
+ {
+  "id": "sd0601",
+  "at": 1,
+  "to": 1,
+  "alt": "고운 옷차림으로 저녁마다 카말라를 찾아가는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Evening at the gate of Kamala's pleasure grove; lamps glow among the trees. a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, walks in through the gate. Waiting under the trees, a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists greets him with a smile. Warm lamplight and blue dusk.",
+  "check": ""
+ },
+ {
+  "id": "sd0602",
+  "at": 2,
+  "to": 2,
+  "alt": "쌀을 사러 간 마을의 혼례 잔치에서 농부들과 어울리는 싯다르타",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A village wedding feast in the open air beside rice fields: farmers sitting on mats with leaf plates of food, a bride and groom garlanded, children running. Among the farmers sits a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, laughing and talking, a child on his knee. Warm afternoon light.",
+  "check": ""
+ },
+ {
+  "id": "sd0603",
+  "at": 3,
+  "to": 3,
+  "alt": "북적이는 장터에서 사람들을 바라보는 싯다르타",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A busy bazaar street of an ancient Indian city: merchants haggling over sacks of rice and bales of cloth, porters with loads, a man counting coins, a crowd. From the shade of a shop's veranda, a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, watches the people with a faint, distant smile. Bright dusty light.",
+  "check": ""
+ },
+ {
+  "id": "sd0604",
+  "at": 4,
+  "to": 4,
+  "alt": "밤 정원 테라스에서 카말라에게 낙엽과 별 이야기를 하는 싯다르타",
+  "tr": "fade",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Night on a garden terrace in Kamala's grove; a few dry leaves drift down from a tree, and above, the sky is full of stars. a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, wearing fine clothes: a long cream cotton robe with an indigo embroidered border and soft leather shoes, sits beside a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, pointing up at the stars as he speaks. A small oil lamp between them.",
+  "check": ""
+ },
+ {
+  "id": "sd0605",
+  "at": 5,
+  "to": 5,
+  "alt": "등잔불 아래 싯다르타의 얼굴을 오래 들여다보는 카말라",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside Kamala's pavilion at night, lit by a single oil lamp; light curtains. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists, sitting close, looks long and thoughtfully into the face of a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, who sits with a tired expression, looking away. Warm lamplight, intimate and melancholy mood, both fully clothed.",
+  "check": ""
+ }
+]

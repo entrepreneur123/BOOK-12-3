@@ -1,0 +1,98 @@
+[
+ {
+  "id": "sd0500",
+  "at": 0,
+  "to": 0,
+  "alt": "햇살 드는 숲과 들 사이 길을 아이처럼 둘러보며 걷는 싯다르타",
+  "tr": "fade",
+  "fx": "dust:warm",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. A sunny path between a green forest and rice fields with palm trees, butterflies over the grass. a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak walks along it with an open, childlike, delighted face, looking around at the trees and the sky. Bright morning light.",
+  "check": ""
+ },
+ {
+  "id": "sd0501",
+  "at": 1,
+  "to": 1,
+  "alt": "아침, 대나무 뗏목으로 넓은 강을 건네주는 뱃사공과 사마나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Early morning on a wide, calm river of clear green water flowing between banks of bamboo thickets and tall coconut palms; the broad water shimmers reddish in the dawn light. On a bamboo raft in the middle of the river, a lean, middle-aged ferryman with brown weathered skin, grey-streaked hair tied back and a short beard, wearing a plain cotton loincloth and a faded cloth over one shoulder pushes with a long bamboo pole, and a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak sits on the raft looking at the river. Behind them on the bank, small, a small straw-thatched ferryman's hut beside a plain wooden landing with a small wooden rowing boat and a bamboo raft. Peaceful mood.",
+  "check": ""
+ },
+ {
+  "id": "sd0502",
+  "at": 2,
+  "to": 2,
+  "alt": "울타리 두른 숲 앞, 네 사람이 멘 가마에 앉은 카말라를 바라보는 사마나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Late afternoon outside a big city, beside a beautiful fenced pleasure grove with a gate. A small procession of servants and maids carrying baskets passes; in the middle, an ornamented sedan chair carried by four bearers, with a colourful canopy, in which a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists sits on red cushions. At the grove entrance stands a gaunt young ascetic with hollow cheeks and thin legs, long tangled black hair, a dry scraggly black beard and long fingernails, wearing only a loincloth and an earth-coloured unsewn cloak, dusty, watching her. Warm golden light.",
+  "check": ""
+ },
+ {
+  "id": "sd0503",
+  "at": 3,
+  "to": 3,
+  "alt": "카말라의 숲 정자에서 수염을 밀고 머리에 기름을 바른 싯다르타 앞에서 소리 내어 웃는 카말라",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. Inside Kamala's pleasure grove, in an open pavilion among flowering trees. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists reclines on a daybed, laughing out loud. Standing before her is a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, still barefoot and wearing only an old loincloth, speaking confidently. Dappled afternoon light.",
+  "check": ""
+ },
+ {
+  "id": "sd0504",
+  "at": 4,
+  "to": 4,
+  "alt": "시 한 편을 들은 카말라가 금팔찌가 울리도록 손뼉 치는 장면",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The same open pavilion in the pleasure grove among flowering trees. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists claps her hands in delight so that her gold bangles ring, smiling at a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, who stands before her barefoot in an old loincloth, having just recited a poem, looking amazed. Warm light.",
+  "check": ""
+ },
+ {
+  "id": "sd0505",
+  "at": 5,
+  "to": 5,
+  "alt": "이튿날 카말라의 정원에서 마주 앉아 이야기하는 두 사람",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Ancient northern India in the Buddha's time, plain and unglamorous. The next day in Kamala's pavilion among flowering trees. a young woman with black hair piled high on her head, a very fair, delicate, clever face, light-red lips, high painted arched eyebrows, dark watchful eyes, a slender pale neck rising from a green and gold upper garment, long slim pale hands with broad gold bangles on her wrists sits on a daybed, looking at a lean, sun-tanned young man, clean-shaven, with long black hair combed smooth and oiled, now wearing a plain new cotton upper garment, who sits facing her and answers calmly. Morning light.",
+  "check": ""
+ }
+]
