@@ -533,25 +533,25 @@
    "tr": "push",
    "fx": "",
    "f": [
-    0.45,
+    0.5,
     0.5
    ],
    "s": [
     [
-     0.25,
-     0.385
+     0.375,
+     0.4
     ],
     [
-     0.675,
-     0.615
+     0.71,
+     0.535
     ],
     [
-     0.275,
-     0.425
+     0.375,
+     0.4
     ],
     [
-     0.685,
-     0.6
+     0.71,
+     0.535
     ]
    ],
    "live": [],
@@ -559,37 +559,37 @@
    "h": 853,
    "uuid": "",
    "scene": "Close two-shot, shoulders up, in the shadow under the stone arch of an old bridge by a river, autumn afternoon around 1895. At left-centre, large in the frame and leaning in, a big rough thirteen-year-old boy with broad shoulders, unkempt brown hair under a worn brown flat cap, a coarse ruddy face with small sly eyes, a flat nose, a sly grin and a gap between his front teeth, wearing a patched brown jacket over a waistcoat; his grin has gone thin and cold, his eyes half closed to piercing slits, fixing the smaller boy with a threatening stare. At right-centre, slightly lower, facing him, a slight ten-year-old boy with neat dark-blond hair parted at the side, a plain pale face with small eyes and ears that stick out a little, wearing a dark navy wool jacket with a white shirt collar, his chin stubbornly lifted, lips pressed together, cheeks flushed, but his wide eyes betraying choking fear. Tense, breathless mood.",
-   "check": "",
+   "check": "12-04 밤 다시 그림: 룽게식 평평한 얼굴, 모자 위 여백(폰에서 잘리던 문제)",
    "shots": {
     "3": [
+     0.05,
      0,
-     0,
-     0.9,
+     0.95,
      1
     ],
     "4": [
-     0,
-     0.05,
-     0.5,
-     0.72
+     0.15,
+     0.02,
+     0.6,
+     0.78
     ],
     "5": [
-     0.45,
-     0.25,
-     0.9,
-     0.98
+     0.5,
+     0.12,
+     0.92,
+     0.95
     ],
     "6": [
-     0,
-     0.05,
-     0.55,
-     0.8
+     0.15,
+     0.02,
+     0.6,
+     0.78
     ],
     "7": [
-     0.42,
-     0.2,
-     0.95,
-     1
+     0.5,
+     0.12,
+     0.92,
+     0.95
     ]
    }
   },
@@ -1124,8 +1124,8 @@
    "tr": "push",
    "fx": "",
    "f": [
-    0.465,
-    0.45
+    0.325,
+    0.425
    ],
    "s": [],
    "live": [],
@@ -1133,13 +1133,13 @@
    "h": 853,
    "uuid": "",
    "scene": "Half-length view, three-quarter view from slightly below, of a tall slender boy of about fourteen with dark brown hair and a calm, strikingly mature and still face, wearing a well-cut dark grey jacket with a white collar, as he walks along a street and speaks: his eyes are the centre of the picture, clear, steady, alert and fearless, with a little more intelligence and boldness in them than one is used to, and a faint knowing smile on his lips. Behind him, the half-timbered gabled houses of a cobbled street in a small southern German town about 1900, in warm autumn afternoon light. At the lower right edge, the dark-blond head of a smaller boy looking up at him. Uncanny, quiet intensity.",
-   "check": "",
+   "check": "12-04 밤 다시 그림: 미남형 클로즈업 대신 룽게식 얼굴",
    "shots": {
     "3": [
-     0.18,
+     0.05,
      0,
-     0.75,
-     0.9
+     0.6,
+     0.85
     ]
    }
   },
@@ -2068,7 +2068,7 @@
    "h": 853,
    "uuid": "",
    "scene": "Close-up at a dark wooden bench-desk in a classroom of a boys' grammar school about 1910, tall windows on the left. A lanky pale youth of seventeen with dark-blond hair parted at the side, a plain, serious, inward face, wearing a dark grey student's jacket, white collar and dark tie, sits bent over a small unfolded slip of paper that he holds up in both hands, its blank back turned to the viewer so that no writing can be seen. His eyes are wide, his face has gone pale and rigid with shock, his shoulders drawn in as if struck by a great cold; he is reading. Closed schoolbooks lie on the desk before him. Blurred in the background, rows of bench-desks and the backs of other boys. Cool slate-blue shadow on his face, a thin edge of warm window light.",
-   "check": "",
+   "check": "12-04 밤 다시 그림: 사진 같은 얼굴 → 룽게식",
    "shots": {
     "3": [
      0.18,
@@ -2182,8 +2182,8 @@
    "live": [
     {
      "k": "fire",
-     "x": 0.067,
-     "y": 0.49,
+     "x": 0.1,
+     "y": 0.47,
      "rx": 0.01,
      "ry": 0.025
     }
@@ -2192,7 +2192,7 @@
    "h": 853,
    "uuid": "",
    "scene": "Medium-wide interior shot, evening, about 1910: a large, dim, somewhat neglected scholar's room with tall shelves of old leather-bound books along the walls, an open stone fireplace in the middle of the far wall, a threadbare carpet in front of the hearth, a writing desk and an upright piano in the shadows; the fireplace is still dark and unlit. In the centre, standing alone beside the writing desk where an oil lamp burns, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth; one hand rests on a row of thick old volumes, and he looks toward the viewer with a searching, self-willed expression. Blank book spines. Warm lamp light on his face and the worn bindings, the rest in deep blue-grey shadow.",
-   "check": ""
+   "check": "12-04 밤 다시 그림: 인물을 작게"
   },
   {
    "id": "dm1002",
@@ -2532,33 +2532,25 @@
    "tr": "dark",
    "fx": "",
    "f": [
-    0.65,
-    0.54
+    0.5,
+    0.5
    ],
    "s": [],
    "live": [
     {
      "k": "fire",
-     "x": 0.93,
-     "y": 0.58,
-     "rx": 0.05,
-     "ry": 0.1
+     "x": 0.975,
+     "y": 0.73,
+     "rx": 0.03,
+     "ry": 0.06
     }
    ],
    "w": 1280,
    "h": 853,
    "uuid": "",
    "scene": "Close over-the-shoulder shot, evening, about 1911, in a large dim scholar's room with tall shelves of old leather-bound books, a wood fire burning in an open stone fireplace at the right edge of the background. In the left foreground, seen from behind in sharp three-quarter profile, a lanky pale youth of seventeen with dark-blond hair parted at the side, in a dark grey student's jacket, leaning forward, his mouth hard, having just said something cruel. In the centre, facing us, sitting on the threadbare carpet, a stocky, broad-shouldered young man in his late twenties with tousled dark hair, dark brown eyes under a strong, stubborn brow, a plain, somewhat wild, clean-shaven face with a soft, almost childlike mouth, wearing a worn dark jacket and a loose dark neckcloth: he has stopped in mid-sentence, his face has turned deathly white, his dark eyes wide and wounded, his lips parted. Only these two people. Firelight from the right, blue-grey shadows.",
-   "check": "",
-   "amb": "fire",
-   "shots": {
-    "7": [
-     0.3,
-     0.08,
-     1,
-     1
-    ]
-   }
+   "check": "12-04 밤 다시 그림: 영화 스틸 같은 클로즈업 → 먼 시점",
+   "amb": "fire"
   },
   {
    "id": "dm1108",
