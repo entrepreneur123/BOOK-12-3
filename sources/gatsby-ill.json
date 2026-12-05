@@ -1559,6 +1559,258 @@
      0.357
     ]
    }
+  },
+  {
+   "id": "gb0600",
+   "ch": 6,
+   "at": 0,
+   "to": 0,
+   "alt": "슈피리어 호 기슭, 찢어진 초록 저지와 캔버스 바지 차림의 열일곱 살 소년이 여울 위에 닻을 내리는 흰 요트를 바라본다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.227,
+    0.152
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:2",
+   "scene": "Wide shot, a summer afternoon about 1907. A wild, empty beach on the south shore of Lake Superior, pale sand and driftwood, dark pines behind, a great expanse of cold blue-green water. In the foreground, left of centre, seen in three-quarter view from behind, a lean, sun-browned seventeen-year-old youth with short dark-blond hair and an eager, watchful face, wearing a torn green jersey and a pair of canvas trousers, has stopped loafing along the shore and stares out at the lake. Offshore, right of centre, a large, elegant white steam yacht of about 1907 with one buff funnel, two raked masts and a railed deck is dropping anchor over shallow, pale, treacherous water where sandy flats show through the waves. A small empty rowing boat lies pulled up on the sand nearby. Windy sky with building clouds, glitter on the water. Mood of sudden destiny.",
+   "check": "",
+   "shots": {
+    "0": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "gb0601",
+   "ch": 6,
+   "at": 1,
+   "to": 1,
+   "alt": "노스다코타의 초라한 농가, 멀리 선 지친 농사꾼 부부를 등지고 지평선을 바라보는 소년",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.229,
+    0.273
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:3",
+   "scene": "Wide shot, flat evening light, about 1905. A poor, weather-beaten wooden farmhouse and a sagging barn on the flat, treeless North Dakota prairie under an enormous sky. In the background, right of centre, by the farmhouse porch, two tired, shabby farm people, a stooped man in overalls and a thin woman in a faded apron, stand listlessly, small figures. In the foreground, left of centre, with his back turned to them, a lean, sun-browned seventeen-year-old youth with short dark-blond hair and an eager, watchful face, wearing a worn work shirt and patched trousers, leans on a fence post and gazes far away toward the bright horizon, lost in a dream of his own. Dry grass, long shadows. Gold light on the horizon, slate-blue shadow on the farm. Mood of restless longing.",
+   "check": "",
+   "shots": {
+    "1": [
+     0.173,
+     0.191,
+     0.284,
+     0.458
+    ]
+   }
+  },
+  {
+   "id": "gb0602",
+   "ch": 6,
+   "at": 2,
+   "to": 2,
+   "alt": "노에 기대 쉬며 흰 요트의 난간 두른 갑판을 올려다보는 소년, 난간에서 내려다보는 코디",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.496,
+    0.29
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:4",
+   "scene": "Low-angle shot from the water, a summer afternoon about 1907 on Lake Superior. In the foreground at the centre, a small wooden rowing boat rocks on cold blue-green water; in it sits a lean, sun-browned seventeen-year-old youth with short dark-blond hair and an eager, watchful face, wearing a torn green jersey and a pair of canvas trousers, resting on his oars and looking up with wonder. Above him towers the gleaming white hull of a large, elegant white steam yacht of about 1907 with one buff funnel, two raked masts and a railed deck, bright brass and varnished wood shining in the sun. At the rail above, looking down at the boy, stands a grey-haired, florid man of fifty with a hard, weathered face, wearing a dark yachting jacket and a white yachting cap. Sun glitter on the waves, pale shoals under the water. Mood of dazzled awe.",
+   "check": "",
+   "shots": {
+    "2": [
+     0.3,
+     0.0,
+     0.95,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "gb0603",
+   "ch": 6,
+   "at": 3,
+   "to": 3,
+   "alt": "요트 갑판에 푸른 코트와 흰 즈크 바지, 요트 모자 차림으로 선 젊은 개츠비와 곁에 앉은 댄 코디",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.353,
+    0.252
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:6",
+   "scene": "Medium shot on the deck of a large, elegant white steam yacht of about 1907 with one buff funnel, two raked masts and a railed deck, at sea under a bright sky, about 1908. At the centre, standing straight by the rail beside a coil of rope and polished brass fittings, a lean, sun-browned young man of about eighteen with short dark-blond hair, wearing a new blue coat, white duck trousers and a yachting cap, attentive and proud. Beside him at the right, seated in a deck chair, a grey-haired, florid man of fifty with a hard, weathered face, wearing a dark yachting jacket and a white yachting cap, looks out over the water. Open blue-green sea to the horizon, a far coastline, a white wake, wind in a plain pennant. Mood of apprenticeship to wealth and the wide world.",
+   "check": "",
+   "shots": {
+    "3": [
+     0.112,
+     0.031,
+     0.594,
+     0.589
+    ]
+   }
+  },
+  {
+   "id": "gb0604",
+   "ch": 6,
+   "at": 4,
+   "to": 4,
+   "alt": "모자와 외투를 들고 현관 계단에 나온 개츠비, 말 탄 일행이 이미 떠나 텅 빈 진입로",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.253,
+    0.113
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:7",
+   "scene": "Wide shot, a sunny Sunday afternoon in late summer 1922. On the broad white marble front steps of a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, has just come out of the front door at the centre with a hat and a light overcoat in his hand, and stops short, unsmiling, looking down a wide gravel drive curving away under tall summer trees: the drive is empty, with only fresh hoof-prints in the gravel and a little dust hanging in the sunlight. A few steps to his left on the steps stands a lean, quietly observant man of thirty with neatly combed brown hair, in a light grey summer suit and a dark tie, watching him. No horses, no other people. Mood of quiet humiliation.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.1,
+     0.05,
+     1.0,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "gb0605",
+   "ch": 6,
+   "at": 5,
+   "to": 5,
+   "alt": "토요일 밤 개츠비의 파티, 소란한 손님들 한가운데서 질린 얼굴로 둘러보는 데이지와 경멸하듯 선 톰, 그녀를 지켜보는 닉",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.504,
+    0.322
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:8",
+   "scene": "Medium-wide shot, a summer Saturday night, 1922. The gardens of a colossal mansion, hung with strings of coloured lights, with supper tables, a dance floor laid on the lawn and a jazz orchestra, crowded with noisy guests in evening clothes and bright flapper dresses. At the centre, standing still amid the whirl, a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress looks about her with dismay and distaste, drawing slightly back. Beside her at the right, a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, surveys the crowd with open contempt. Just left of them a lean, quietly observant man of thirty with neatly combed brown hair, in a light grey summer suit and a dark tie, watches her face. Garish gold and coloured light, deep blue night sky, laughing dancers blurred around them. Harsh, jarring mood.",
+   "check": "",
+   "shots": {
+    "5": [
+     0.0,
+     0.141,
+     1.0,
+     0.649
+    ]
+   }
+  },
+  {
+   "id": "gb0606",
+   "ch": 6,
+   "at": 6,
+   "to": 6,
+   "alt": "파티가 끝난 텅 빈 정원, 굳은 얼굴의 개츠비에게 조심스레 말을 건네는 닉",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.438,
+    0.197
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:9",
+   "scene": "Two-shot, deep in the night after a party, 1922. The gardens of the mansion, now empty and silent: strings of coloured lights still glowing over deserted supper tables with abandoned glasses, a path littered with fruit rinds, discarded party favours and crushed flowers. At the centre, standing on the littered path, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, tired and unsmiling, looks down with a troubled, stubborn face. Facing him at the left, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, speaks to him gently, one hand slightly raised. Behind them the dark mass of the mansion with a few lit windows, midnight-blue sky. Mood of weariness and stubborn hope.",
+   "check": "",
+   "shots": {
+    "6": [
+     0.262,
+     0.069,
+     0.614,
+     0.48
+    ]
+   }
+  },
+  {
+   "id": "gb0607",
+   "ch": 6,
+   "at": 7,
+   "to": 7,
+   "alt": "오 년 전 가을밤, 낙엽 지는 거리의 달빛에 하얗게 빛나는 보도 위에서 서로를 향해 돌아선 젊은 장교와 흰 옷의 데이지",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.462,
+    0.212
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:10",
+   "scene": "Wide shot, an autumn night in 1917 in an old Southern American town. A quiet residential street of old trees shedding their leaves, the sidewalk white with moonlight, dark wooden houses with porches behind, leaves drifting down. At the centre of the bright sidewalk two young people have stopped walking and turned to face each other, standing close, not yet touching: on the left a slim young army lieutenant of twenty-seven with short dark-blond hair, in an olive-drab United States Army officer's uniform of 1917, his peaked cap in his hand; on the right a slender, lovely girl of eighteen with dark shining hair pinned up, in a white dress, looking up at him. Full moon behind the branches, long blue shadows, cool silver light. Hushed, breathless mood.",
+   "check": "",
+   "shots": {
+    "7": [
+     0.354,
+     0.09,
+     0.569,
+     0.463
+    ]
+   }
+  },
+  {
+   "id": "gb0608",
+   "ch": 6,
+   "at": 8,
+   "to": 8,
+   "alt": "별이 가득한 밤하늘 아래 달빛 속에서 입 맞추는 두 사람의 옆모습",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.411,
+    0.261
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "24:12",
+   "scene": "Medium two-shot from a respectful distance, the same autumn night in 1917, a moonlit sidewalk under old trees shedding their leaves. In near-silhouette against a luminous night sky full of stars, a slim young army lieutenant of twenty-seven with short dark-blond hair, in an olive-drab United States Army officer's uniform of 1917, bends his head and gently kisses a slender, lovely girl of eighteen with dark shining hair pinned up, in a white dress, whose face is lifted to his like an opening flower. Their figures at the centre, seen in profile from the waist up, rimmed with silver moonlight; her white dress glows softly. A few falling leaves, a great field of stars above, deep midnight blue with a faint gold glow. Tender, solemn, still mood.",
+   "check": "",
+   "shots": {
+    "8": [
+     0.366,
+     0.201,
+     0.455,
+     0.396
+    ]
+   }
   }
  ]
 }
