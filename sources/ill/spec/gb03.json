@@ -1,1 +1,353 @@
-[]
+[
+ {
+  "id": "gb0300",
+  "at": 0,
+  "to": 0,
+  "alt": "여름밤, 색등을 건 이웃 저택의 푸른 정원에서 샴페인 잔을 든 남녀들이 별빛 아래 나방처럼 오가는 모습",
+  "tr": "dark",
+  "fx": "stars",
+  "f": [
+   0.802,
+   0.58
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide establishing shot on a summer night in 1922, seen from a dark neighbouring lawn across a low hedge: the blue night garden of a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, and wide lawns and gardens running down to the bay. The garden is hung with strings of coloured lights; small round tables with white cloths stand on the lawn; the broad white marble front steps of the mansion lead up to the brightly lit house. Men in black dinner jackets and young women in beaded flapper evening dresses with bobbed hair drift in small groups among the lights like moths, champagne glasses in their hands. A sky full of summer stars above the dark water. Dreamy, festive mood, music carried on the night air.",
+  "uuid": "16:2",
+  "check": "",
+  "shots": {
+   "0": [
+    0.782,
+    0.553,
+    0.822,
+    0.642
+   ]
+  }
+ },
+ {
+  "id": "gb0301",
+  "at": 1,
+  "to": 1,
+  "alt": "해가 진 뒤 불빛이 밝아지는 정원에서 악단이 연주하고 손님들이 모여드는, 파티가 막 시작된 장면",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.52,
+   0.494
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide shot just after sunset in summer 1922, the sky still deep blue-green and the garden lights growing brighter: in the centre, on a low platform on the lawn, a large dance orchestra in white dinner jackets plays with saxophones, trombones, cornets, violins, a double bass and drums, the brass catching golden light; the bass drum is plain, without lettering. Around the platform men in black dinner jackets and young women in beaded flapper evening dresses with bobbed hair laugh, talk in clusters and begin to dance. Behind them rise the broad white marble front steps of the mansion and the lit windows of a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy; strings of coloured lights hang in the trees. Bright, effervescent mood of a party just beginning.",
+  "uuid": "19:2",
+  "check": "",
+  "shots": {
+   "1": [
+    0.0,
+    0.224,
+    1.0,
+    0.892
+   ]
+  }
+ },
+ {
+  "id": "gb0302",
+  "at": 2,
+  "to": 2,
+  "alt": "토요일 아침, 방갈로 문 앞에서 파란 제복의 운전사가 닉에게 초대 쪽지를 건네는 장면",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.513,
+   0.235
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium two-shot on a bright Saturday morning in early summer 1922, at the front door of a small weather-beaten wooden bungalow squeezed between two huge estates, with a small lawn. Left of centre, on the doorstep, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, reaches out to take a small cream envelope, mildly surprised. Right of centre, facing him, a chauffeur in a robin's-egg-blue uniform and a peaked cap holds out the envelope with a formal, respectful nod. The envelope is plain, no writing visible. Behind the chauffeur, beyond a hedge, the stone tower of the neighbouring colossal mansion rises in the morning sun. Fresh light, long cool shadows on the grass; calm, courteous mood.",
+  "uuid": "19:3",
+  "check": "",
+  "shots": {
+   "2": [
+    0.292,
+    0.074,
+    0.734,
+    0.513
+   ]
+  }
+ },
+ {
+  "id": "gb0303",
+  "at": 3,
+  "to": 3,
+  "alt": "밤의 정원 테이블에서 한 아가씨가 몸을 기울여 개츠비에 대한 소문을 속삭이고, 조던과 닉이 듣는 장면",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.504,
+   0.328
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium group shot at night, summer 1922, at a small round table with a white cloth on the lawn of a great garden party hung with strings of coloured lights; the broad white marble front steps of the mansion and its lit windows behind. Left of centre, two young women with bobbed hair in matching yellow evening dresses; one leans far over the table, a hand beside her mouth, whispering eagerly. In the centre sits a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, listening with faint amusement. Right of centre sits a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing white flannels: a white flannel suit and a dark tie, leaning in to hear. Champagne glasses on the table. Conspiratorial, gossiping mood.",
+  "uuid": "19:4",
+  "check": "",
+  "shots": {
+   "3": [
+    0.211,
+    0.135,
+    0.796,
+    0.745
+   ]
+  }
+ },
+ {
+  "id": "gb0304",
+  "at": 4,
+  "to": 4,
+  "alt": "고딕풍 서재에서 올빼미 눈 같은 안경을 쓴 뚱뚱한 중년 남자가 취한 채 책장을 가리키며 책이 진짜라고 말하는 장면",
+  "tr": "dark",
+  "fx": "dust:warm",
+  "f": [
+   0.613,
+   0.222
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide interior shot at night, 1922: a high Gothic library panelled with carved English oak, with tall shelves full of leather-bound books and a great oak table. Left of centre, a stout middle-aged man with enormous round owl-eyed spectacles, in a dark suit, sits unsteadily on the edge of the table, tipsy and flushed, pointing at the bookshelves and holding an open book in his other hand, astonished and delighted. Right of centre, in the doorway, stand a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, and a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing white flannels: a white flannel suit and a dark tie, watching him. No readable titles on the book spines. The floor is an empty patterned carpet: no dog, no animals of any kind. Warm lamplight, deep shadows; amused mood.",
+  "uuid": "19:5",
+  "check": "",
+  "shots": {
+   "4": [
+    0.279,
+    0.083,
+    0.948,
+    0.526
+   ]
+  }
+ },
+ {
+  "id": "gb0305",
+  "at": 5,
+  "to": 5,
+  "alt": "달이 높이 뜬 밤, 정원 테이블에서 또래의 남자가 닉에게 자신이 개츠비라고 밝히는 장면",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.445,
+   0.291
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium two-shot at night under a high bright moon, summer 1922, at a small round table with a white cloth on the lawn of a garden party; coloured lights in the trees and dancers blurred behind. Left of centre sits a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing white flannels: a white flannel suit and a dark tie, turned toward the other man in surprised embarrassment, one champagne glass before him. Right of centre sits an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair and a rare reassuring smile, wearing a black dinner jacket, a white shirt and a black bow tie, leaning forward, one open hand raised lightly toward his own chest as he introduces himself, courteous and a little apologetic; he has no glass. Moonlight on the cloth, golden light on their faces.",
+  "uuid": "19:6",
+  "check": "",
+  "shots": {
+   "5": [
+    0.091,
+    0.066,
+    0.799,
+    0.786
+   ]
+  }
+ },
+ {
+  "id": "gb0306",
+  "at": 6,
+  "to": 6,
+  "alt": "이해한다는 듯 드문 안도감을 주는 미소를 짓는 개츠비의 얼굴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.27,
+   0.221
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot at night, summer 1922, seen from across a small garden table: an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair and a rare reassuring smile, wearing a black dinner jacket, a white shirt and a black bow tie, shown from the waist up, seated, in the centre of the frame, looking straight at the viewer with a warm, understanding, deeply reassuring smile, his eyes kind and attentive. Behind him, softly out of focus, the coloured lights of a garden party, moonlit trees and tiny blurred figures of dancers. Soft golden light on his face from the party lamps, cool moonlight on his shoulder. Intimate, quietly magnetic mood.",
+  "uuid": "20:9",
+  "check": "",
+  "shots": {
+   "6": [
+    0.0,
+    0.0,
+    0.563,
+    0.815
+   ]
+  }
+ },
+ {
+  "id": "gb0307",
+  "at": 7,
+  "to": 7,
+  "alt": "개츠비가 전화를 받으러 간 뒤, 정원 테이블에서 조던이 닉에게 가볍게 이야기하는 장면",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.303,
+   0.301
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot at night under a high moon, summer 1922, at a small round table with a white cloth on the lawn of a garden party hung with coloured lights. Left of centre, a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, leans back in her chair, speaking lightly with a faint ironic smile. Right of centre, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing white flannels: a white flannel suit and a dark tie, listens, turned toward her. Between them an empty chair pushed back. Far in the background a small figure in a black dinner jacket walks up the broad white marble front steps of the mansion toward the lit house, following a butler in a black tailcoat and striped trousers. Cool, urbane mood.",
+  "uuid": "20:8",
+  "check": "",
+  "shots": {
+   "7": [
+    0.006,
+    0.141,
+    0.6,
+    0.626
+   ]
+  }
+ },
+ {
+  "id": "gb0308",
+  "at": 8,
+  "to": 8,
+  "alt": "대리석 계단에 홀로 서서 흥겨운 손님들을 흡족하게 둘러보는 개츠비, 아무도 그에게 기대지 않는다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.571,
+   0.631
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot from the lawn at a slightly low angle, late at night under a high moon, summer 1922: the broad white marble front steps of a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, its windows brightly lit. Alone in the centre, halfway up the steps, stands an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair and a rare reassuring smile, wearing a black dinner jacket, a white shirt and a black bow tie, hands empty, no glass, looking over his guests with quiet approval. Below, on the lawn under strings of coloured lights, men in black dinner jackets and young women in beaded flapper evening dresses with bobbed hair dance and laugh; young women rest their heads playfully on men's shoulders. An empty space surrounds the solitary man; nobody touches him.",
+  "uuid": "20:2",
+  "check": "",
+  "shots": {
+   "8": [
+    0.48,
+    0.05,
+    0.98,
+    0.72
+   ]
+  }
+ },
+ {
+  "id": "gb0309",
+  "at": 9,
+  "to": 9,
+  "alt": "잔디밭을 건너 집으로 가던 닉이 돌아보니, 텅 빈 저택 현관에서 주인이 손을 들어 작별 인사를 하고 있다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.298,
+   0.292
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot late at night, summer 1922, from behind: in the left foreground, seen from the back, a lean man of thirty with neatly combed brown hair, wearing white flannels, pauses on a dark lawn and looks back over his shoulder. In the centre distance stands a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy; its tall windows and great open doors pour light onto the empty broad white marble front steps and a deserted garden with abandoned tables and a few coloured lights still glowing. On the porch, in the open doorway, stands one small solitary figure, an elegant man with short dark-blond hair in a black dinner jacket, one hand raised in a formal gesture of farewell. A pale moon above the house. No other people. Mood: sudden emptiness, complete isolation.",
+  "uuid": "20:3",
+  "check": "",
+  "shots": {
+   "9": [
+    0.2,
+    0.08,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "gb0310",
+  "at": 10,
+  "to": 10,
+  "alt": "여름 황혼의 뉴욕 거리, 사람들 사이를 혼자 걷는 닉",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.241,
+   0.295
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide street shot at summer twilight in Manhattan, 1922: a broad avenue between tall stone buildings, windows and shopfronts beginning to glow gold against a deep blue-violet sky, taxicabs and motor cars of the early 1920s with lit lamps, crowds of well-dressed pedestrians hurrying in pairs and groups, men in straw boaters and women in cloche hats. In the centre of the pavement, walking alone toward the viewer, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, hands in his pockets, with a wistful, lonely look, a little apart from everyone else. Shop signs are blank shapes of light with no lettering. Mood: enchanted metropolitan twilight and a haunting loneliness.",
+  "uuid": "20:4",
+  "check": "",
+  "shots": {
+   "10": [
+    0.0,
+    0.183,
+    0.511,
+    0.53
+   ]
+  }
+ },
+ {
+  "id": "gb0311",
+  "at": 11,
+  "to": 11,
+  "alt": "빗속에 덮개를 연 채 세워 둔 빌린 차와, 별장 베란다에 태연히 서 있는 조던",
+  "tr": "dark",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot on a rainy midsummer afternoon in 1922 at a shingled country house with a deep covered veranda and a gravel drive: in the centre foreground stands an open two-seater motor car of the early 1920s with its folding top down, steady rain pouring onto its leather seats and pooling on the floorboards. In the middle distance, sheltered under the veranda roof, small, stands a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, looking away from the car with an untroubled air. Grey sky, wet trees, puddles on the gravel. No other figures. Mood: careless, quietly damning.",
+  "uuid": "20:5",
+  "check": "",
+  "shots": {
+   "11": [
+    0.42,
+    0.15,
+    0.98,
+    0.75
+   ]
+  },
+  "amb": "rain"
+ },
+ {
+  "id": "gb0312",
+  "at": 12,
+  "to": 12,
+  "alt": "조던이 모는 차가 길가 일꾼들 곁을 바짝 스쳐 지나가고, 옆자리의 닉이 그녀에게 따지는 장면",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.415,
+   0.24
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium front three-quarter shot of a dark green open roadster of the early 1920s on a sunny, flat Long Island country road in summer 1922, lined with American oak and maple trees, wooden fences and green fields; no cypress trees, no hills, no hilltop towns. At the steering wheel, a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, drives with a careless half-smile, eyes on the road. Beside her in the passenger seat, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, turns toward her, protesting with a raised hand and a worried frown. Just behind the car at the roadside, three road workmen in flat caps and work coats with shovels have stepped back; one looks down at a button on the front of his coat. Dust from the wheels, bright daylight. Reckless, light mood.",
+  "uuid": "20:6",
+  "check": "",
+  "shots": {
+   "12": [
+    0.014,
+    0.115,
+    0.816,
+    0.494
+   ]
+  }
+ },
+ {
+  "id": "gb0313",
+  "at": 13,
+  "to": 13,
+  "alt": "밤, 방갈로의 책상에서 고향으로 보낼 편지에 서명하는 닉",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.549,
+   0.353
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium side-view shot at night in summer 1922 inside a small, plain room in a wooden bungalow with pale plank walls, a simple writing desk under a shaded lamp by an open window. At the desk sits a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, signing the bottom of a letter with a fountain pen, his face thoughtful and a little troubled. The lamp casts warm light over the sheet covered in illegible handwriting, a few envelopes and an inkwell. Through the open window, the summer night with dark trees and a few stars. Quiet, honest, self-examining mood.",
+  "uuid": "20:7",
+  "check": "",
+  "shots": {
+   "13": [
+    0.399,
+    0.146,
+    0.698,
+    0.817
+   ]
+  }
+ }
+]
