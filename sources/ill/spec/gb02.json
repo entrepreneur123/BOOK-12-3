@@ -1,1 +1,278 @@
-[]
+[
+ {
+  "id": "gb0200",
+  "at": 0,
+  "to": 0,
+  "alt": "철길과 도로가 나란히 지나는 재의 계곡, 잿더미 사이를 희미하게 움직이는 잿빛 사람들",
+  "tr": "fade",
+  "fx": "dust:cool",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide establishing shot of a desolate valley of ashes between Long Island and New York on a hot, hazy summer afternoon in 1922. In the centre a motor road hastily joins a railway track and runs close beside it. All around, grey ash grows like wheat into ridges and hills and grotesque gardens, and heaps of ash take the shapes of houses and chimneys and rising smoke. Among them move dim ash-grey labourers with spades, half dissolved in the powdery air, as if made of ash and already crumbling. Bleak leaden sky, a pale sun veiled by drifting dust, everything in shades of ash grey with only a faint cold blue in the shadows and a thin gold on the rails. No lettering anywhere.",
+  "uuid": "8:47",
+  "check": ""
+ },
+ {
+  "id": "gb0201",
+  "at": 1,
+  "to": 1,
+  "alt": "잿더미 위에 선 낡은 광고판, 얼굴 없이 노란 안경 너머로 내려다보는 거대한 파란 눈",
+  "tr": "push",
+  "fx": "dust:cool",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Low-angle shot looking up at a huge, old, weather-beaten oculist's billboard standing on wooden posts above the grey ash heaps of a desolate waste land, on a hazy summer afternoon. The billboard shows only a pair of enormous blue eyes, each a yard high, looking out from behind a pair of enormous yellow spectacles that rest on a nose that does not exist: no face, no nose, no mouth, only the two eyes and the yellow spectacles on a blank faded ground. The paint is dimmed and peeling from years of sun and rain, and the eyes brood solemnly over the dumping ground. Below, small in the frame, ridges of ash, a leaning telegraph pole and drifting grey dust. The billboard carries absolutely no words, letters or numbers. No people.",
+  "uuid": "8:55",
+  "check": ""
+ },
+ {
+  "id": "gb0202",
+  "at": 2,
+  "to": 2,
+  "alt": "잿더미 옆에 멈춘 기차에서 닉의 팔꿈치를 잡아 끌어내리는 톰",
+  "tr": "fade",
+  "fx": "dust:cool",
+  "f": [
+   0.549,
+   0.171
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot beside a dark green suburban passenger train of 1922, halted next to grey ash heaps on a hazy Sunday afternoon. At centre, a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, has jumped down from the open carriage door and grips the elbow of the man behind him, literally hauling him off the train with a determined, overbearing look. Behind him on the carriage step, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, is pulled forward off balance, surprised and reluctant. Ridges of ash and drifting grey dust in the background. Only these two men in view.",
+  "uuid": "8:61",
+  "check": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.015,
+    0.848,
+    0.524
+   ]
+  }
+ },
+ {
+  "id": "gb0203",
+  "at": 3,
+  "to": 3,
+  "alt": "정비소 안, 걸레에 손을 닦는 윌슨을 지나쳐 톰의 눈을 똑바로 보며 악수하는 머틀",
+  "tr": "slide",
+  "fx": "dust:cool",
+  "f": [
+   0.516,
+   0.189
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium wide shot inside a bare dusty garage interior with one dust-covered wrecked car in the dim back corner and bare cement-coloured walls, daylight entering from the open front, on a Sunday afternoon in 1922. At centre, a full-figured, vital woman in her middle thirties with dark hair, wearing a dark blue spotted crêpe-de-chine dress, has walked forward with a slow smile and shakes hands with a powerfully built, straw-haired man of thirty with a hard mouth and arrogant eyes, wearing a pale summer suit, who stands at centre-right; she looks him straight in the eye. Behind her at the left, in the doorway of a small office, ignored like a ghost, stands a pale, worn, blond garage owner with light blue eyes, faintly handsome and spiritless, in oil-stained work clothes, wiping his hands on a rag, his grey figure almost blending into the cement-coloured wall. At the far right edge, partly seen, a lean brown-haired man in a light grey suit watches.",
+  "uuid": "15:2",
+  "check": "",
+  "shots": {
+   "3": [
+    0.021,
+    0.0,
+    1.0,
+    0.601
+   ]
+  }
+ },
+ {
+  "id": "gb0204",
+  "at": 4,
+  "to": 4,
+  "alt": "뉴욕 거리, 연보랏빛 택시 창밖으로 몸을 내밀어 강아지 파는 노인에게서 강아지를 받는 머틀",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.447,
+   0.251
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Street-level medium shot on a Manhattan street on a warm summer Sunday afternoon in 1922, brownstone houses and sunlit pavement. At centre, a lavender-coloured taxicab with grey upholstery has pulled up at the kerb. From its open rear window leans a full-figured, vital woman in her middle thirties with dark hair, only her head, shoulders and arms visible, in a brown figured muslin dress, reaching out eagerly with both hands and delighted eyes to take a small brown-and-black Airedale-like puppy. Holding the puppy up to her from the pavement at centre-left stands a thin, grey-haired old street vendor with a basket of puppies hung from his neck. Inside the taxi behind her, in shadow, the indistinct shapes of two men in summer suits. No signs and no lettering on the taxi or the buildings.",
+  "uuid": "15:3",
+  "check": "",
+  "shots": {
+   "4": [
+    0.171,
+    0.091,
+    0.722,
+    0.592
+   ]
+  }
+ },
+ {
+  "id": "gb0205",
+  "at": 5,
+  "to": 5,
+  "alt": "태피스트리 가구로 꽉 찬 아파트 거실에서 위스키 잔을 들고 앉아 있는 닉",
+  "tr": "dark",
+  "fx": "dust:warm",
+  "f": [
+   0.473,
+   0.248
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide interior shot of a small top-floor apartment living room crowded to the doors with a set of tapestried furniture far too large for it, the upholstery woven with scenes of ladies swinging in the gardens of Versailles; sofas and armchairs are jammed so close together there is hardly room to walk, and late afternoon sun slants through one window that looks out over city rooftops. At centre, squeezed into one of the big tapestried armchairs, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, sits holding a glass of whisky, his face flushed and his gaze hazy and slightly dazed. On a small table beside him stand a whisky bottle and glasses. Dim, hazy, cheerful light. Only this one man.",
+  "uuid": "15:4",
+  "check": "",
+  "shots": {
+   "5": [
+    0.36,
+    0.084,
+    0.586,
+    0.619
+   ]
+  }
+ },
+ {
+  "id": "gb0206",
+  "at": 6,
+  "to": 6,
+  "alt": "연기 자욱한 좁은 거실 한가운데서 크림색 드레스 차림으로 오만하게 팔을 휘두르는 머틀과 둘러앉은 손님들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.516,
+   0.292
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium wide shot in a small top-floor apartment living room crowded with oversized tapestried furniture woven with scenes of ladies swinging in the gardens of Versailles, early evening, lamps lit, the air thick with blue cigarette smoke. At centre stands a full-figured, vital woman in her middle thirties with dark hair, wearing an elaborate afternoon dress of cream-coloured chiffon; she sweeps about with her chin raised and one arm flung out in a grand, haughty gesture, and the little room seems to shrink around her. Seated around her, looking up: at the left a slender, worldly woman of about thirty with a solid, sticky bob of red hair, a face powdered milky white and many pottery bracelets on her arms, in a jade-green sleeveless dress; at the right a pale, slight, mild-mannered man in a dark suit beside a languid, handsome, sharp-featured woman in a dark plum dress.",
+  "uuid": "15:5",
+  "check": "",
+  "shots": {
+   "6": [
+    0.058,
+    0.0,
+    0.974,
+    0.766
+   ]
+  }
+ },
+ {
+  "id": "gb0207",
+  "at": 7,
+  "to": 7,
+  "alt": "소파에서 닉의 귀에 대고 속삭이는 캐서린",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.674,
+   0.307
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium two-shot on a tapestried sofa in a crowded, smoky top-floor apartment living room, by lamplight in the evening. At centre-left, a slender, worldly woman of about thirty with a solid, sticky bob of red hair, a face powdered milky white, thinly drawn eyebrows and many pottery bracelets on her arms, in a jade-green sleeveless dress, leans close and whispers behind her raised hand into the ear of the man beside her, her eyes sliding sideways toward the back of the room. At centre-right, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, listens with a faintly shocked, sceptical look. In the soft background, a dark-haired woman in a cream-coloured chiffon dress sits close to a powerfully built, straw-haired man in a pale summer suit.",
+  "uuid": "15:6",
+  "check": "",
+  "shots": {
+   "7": [
+    0.323,
+    0.027,
+    1.0,
+    0.89
+   ]
+  }
+ },
+ {
+  "id": "gb0208",
+  "at": 8,
+  "to": 8,
+  "alt": "잔을 든 채 경멸 어린 얼굴로 남편 이야기를 하는 머틀",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.434,
+   0.237
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot, seen from the waist up, in a smoky, lamp-lit top-floor apartment living room crowded with tapestried furniture, night outside the window. At centre, a full-figured, vital woman in her middle thirties with dark hair, wearing an elaborate afternoon dress of cream-coloured chiffon, sits forward on a tapestried sofa with a glass in one hand, speaking with a bitter, contemptuous curl of the lip and hard bright eyes, her free hand flicked out dismissively as if brushing someone away. Beside her at the left edge, partly in frame, a slender woman with a solid, sticky bob of red hair and pottery bracelets on her arm, in a jade-green sleeveless dress, listens and nods. Blue cigarette smoke drifts through the gold lamplight.",
+  "uuid": "15:7",
+  "check": "",
+  "shots": {
+   "8": [
+    0.143,
+    0.004,
+    0.726,
+    0.714
+   ]
+  }
+ },
+ {
+  "id": "gb0209",
+  "at": 9,
+  "to": 9,
+  "alt": "어두워 가는 거리에서 아파트 꼭대기 층의 노란 창들을 올려다보는 행인",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Low-angle exterior shot from a darkening Manhattan street at dusk on a summer evening in 1922, looking up at a tall brick apartment house. High above, in the centre of the frame, the top-floor windows form a line of glowing yellow squares against the deep blue evening sky, with tiny shadows of people moving behind them. Down in the street at the lower centre, small and seen from behind, a single casual passer-by in a hat has paused on the pavement and looks up at the yellow windows, wondering. Street lamps are just beginning to glow, the trees of a park stand at the far end of the street, and everything else sinks into blue shadow. Mood of secrecy and solitude. Only this one figure, no lettering.",
+  "uuid": "15:8",
+  "check": "",
+  "shots": {
+   "9": [
+    0.42,
+    0.0,
+    1.0,
+    0.78
+   ]
+  }
+ },
+ {
+  "id": "gb0210",
+  "at": 10,
+  "to": 10,
+  "alt": "머틀이 들려주는 첫 만남: 기차의 마주 보는 자리에서 톰에게서 눈을 떼지 못하는 머틀",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.512,
+   0.206
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A remembered scene inside a suburban railway carriage of about 1920, in soft daylight from the windows; medium two-shot of the two small seats that face each other at the end of the car. At centre-left sits a full-figured, vital woman in her middle thirties with dark hair, in a dark dress and a small hat, her eyes fixed on the man opposite as if she could not look away, lips slightly parted, flushed and excited. At centre-right, facing her, sits a powerfully built, straw-haired man of thirty with a hard mouth and arrogant eyes, wearing a black dress suit and patent leather shoes, looking back at her with a bold, steady gaze. Other passengers are only dim shapes far down the car. The edges of the picture are slightly hazy, like a memory. No advertisements, no lettering.",
+  "uuid": "15:9",
+  "check": "",
+  "shots": {
+   "10": [
+    0.208,
+    0.038,
+    0.816,
+    0.578
+   ]
+  }
+ },
+ {
+  "id": "gb0211",
+  "at": 11,
+  "to": 11,
+  "alt": "자정 무렵, 소파에서 수건으로 얼굴을 누른 채 잡지를 펼치려는 머틀을 뒤로하고 모자를 들고 문간에 선 닉",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot from the doorway of a small top-floor apartment living room crowded with oversized tapestried furniture, around midnight, harsh lamplight and stale cigarette smoke. In the right foreground, seen from behind, a lean brown-haired man in a light grey suit stands in the open doorway holding his hat in his hand, about to leave, looking back into the room. In the middle distance at centre, a dark-haired woman in a cream-coloured chiffon dress half lies on a tapestried sofa, turned away from us, pressing a towel to her face with one hand while the other tries to spread an open magazine over the upholstery; a red-haired woman in a jade-green dress bends over her to help. At the far left, a powerfully built, straw-haired man in a pale summer suit stands with his back turned. An overturned glass and crumpled towels on the floor. No visible wound; shown with distance and discretion.",
+  "uuid": "15:10",
+  "check": ""
+ }
+]
