@@ -1289,6 +1289,276 @@
      0.528
     ]
    }
+  },
+  {
+   "id": "gb0500",
+   "ch": 5,
+   "at": 0,
+   "to": 0,
+   "alt": "새벽 두 시, 탑에서 지하실까지 불을 밝힌 개츠비의 저택 앞, 덥수룩한 잔디와 잘 깎인 잔디의 경계에 선 닉과 개츠비",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.392,
+    0.469
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "22:2",
+   "scene": "Wide night shot, two o'clock in the morning, summer 1922, Long Island. In the background a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, and wide lawns, blazes with electric light in every window from the tower to the cellar, throwing gold light across the grass. In the middle ground, at the centre, two men stand talking exactly on the sharp line where a shaggy, unkempt little lawn in the foreground meets the mansion's perfectly trimmed lawn: on the left a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie; on the right an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, who looks down thoughtfully at the ragged grass. Deep midnight-blue sky, quiet, expectant mood.",
+   "check": "",
+   "shots": {
+    "0": [
+     0.246,
+     0.389,
+     0.538,
+     0.648
+    ]
+   }
+  },
+  {
+   "id": "gb0501",
+   "ch": 5,
+   "at": 1,
+   "to": 1,
+   "alt": "비 오는 오후, 꽃으로 가득한 닉의 거실에 흰 플란넬 양복·은빛 셔츠·금빛 넥타이 차림의 창백한 개츠비가 서둘러 들어오는 장면",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.484,
+    0.292
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:3",
+   "scene": "Medium shot, interior, a dark rainy afternoon in summer 1922. The small, modest living room of a wooden bungalow: pale plank walls, a brick fireplace with a wooden mantelpiece on which stands an old stopped mantel clock, a worn sofa with faded upholstery, a low tea table with a tea set, and one window with plain white curtains; the room is crowded with vases and pots of fresh flowers on every surface. Rain pours down the window panes. At the centre, just inside the open door, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, hurries in: he is pale and tense, with dark sleepless shadows under his eyes, not smiling. At the left, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, turns toward him. Grey rain light, anxious mood.",
+   "check": "",
+   "amb": "rain",
+   "shots": {
+    "1": [
+     0.207,
+     0.044,
+     0.762,
+     0.705
+    ]
+   }
+  },
+  {
+   "id": "gb0502",
+   "ch": 5,
+   "at": 2,
+   "to": 2,
+   "alt": "빗속에 멈춘 차에서 라벤더색 삼각 모자 아래 얼굴을 비스듬히 기울인 채 환하게 웃으며 내다보는 데이지",
+   "tr": "fade",
+   "fx": "rain",
+   "f": [
+    0.658,
+    0.371
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:11",
+   "scene": "Medium shot from the point of view of someone standing in a small rain-soaked yard, pouring summer rain, about four in the afternoon, 1922. A large dark motor car of 1922 with its folding top raised has just stopped on the wet drive beside dripping lilac bushes without blossom. From the open rear window, at the centre of the frame, a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, wearing a three-cornered lavender hat, leans out, her face tipped sideways beneath the hat, looking straight at the viewer with a bright, ecstatic smile; a damp strand of dark hair lies across her cheek. Silver streaks of rain, glistening drops on the car body, soft grey-green light, and behind, blurred, a small weather-beaten wooden bungalow. Joyful, radiant mood. No other person visible.",
+   "check": "",
+   "amb": "rain",
+   "shots": {
+    "2": [
+     0.593,
+     0.279,
+     0.724,
+     0.579
+    ]
+   }
+  },
+  {
+   "id": "gb0503",
+   "ch": 5,
+   "at": 3,
+   "to": 3,
+   "alt": "닉의 거실 벽난로 선반에서 떨어지려는 멈춘 시계를 떨리는 손으로 붙잡는 개츠비, 소파 끝에 앉아 그를 보는 데이지",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.376,
+    0.263
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:6",
+   "scene": "Medium shot, interior, rainy afternoon, 1922. The small, modest living room of a wooden bungalow: pale plank walls, a brick fireplace with a wooden mantelpiece, a worn sofa with faded upholstery, a low tea table with a tea set, one window with plain white curtains streaked with rain, vases and pots of fresh flowers everywhere. Right of centre, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, deathly pale and unsmiling, who was leaning back against the mantelpiece, has twisted round and catches with the trembling fingers of both hands an old stopped mantel clock that is tilting off the shelf behind his head. Left of centre, on the edge of a stiff wooden chair, sits a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, wearing a three-cornered lavender hat, frightened but graceful, watching him. In the left background a lean, quietly observant man of thirty with neatly combed brown hair, in a light grey summer suit and a dark tie, stands by the door. Painfully embarrassed mood.",
+   "check": "",
+   "amb": "rain",
+   "shots": {
+    "3": [
+     0.029,
+     0.031,
+     0.723,
+     0.65
+    ]
+   }
+  },
+  {
+   "id": "gb0504",
+   "ch": 5,
+   "at": 4,
+   "to": 4,
+   "alt": "비가 그치고 햇빛이 드는 거실, 소파 양 끝에 앉아 서로를 바라보는 두 사람. 데이지의 얼굴은 눈물로 얼룩지고 개츠비는 빛나고 있다",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.489,
+    0.241
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "6:207",
+   "scene": "Frontal two-shot, interior, the same small, modest living room of a wooden bungalow: pale plank walls, a brick fireplace with a wooden mantelpiece on which stands an old stopped mantel clock, a worn sofa with faded upholstery, a low tea table with a tea set, one window with plain white curtains, vases and pots of fresh flowers everywhere. The rain has stopped and bright sunshine now streams through the window, twinkling on the wet glass and filling the room with gold light. On the sofa, one at each end, two people sit turned toward each other, gazing at one another as if a question hung in the air, all embarrassment gone: at the left end a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, wearing a three-cornered lavender hat, her cheeks streaked with tears; at the right end an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, who literally glows with quiet joy. No one else in the room. Hushed, tender mood.",
+   "check": "",
+   "shots": {
+    "4": [
+     0.197,
+     0.107,
+     0.781,
+     0.526
+    ]
+   }
+  },
+  {
+   "id": "gb0505",
+   "ch": 5,
+   "at": 5,
+   "to": 5,
+   "alt": "비 갠 뒤 햇빛 속, 잔디밭에서 자기 저택을 바라보는 개츠비와 곁에 선 데이지와 닉",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:7",
+   "scene": "Wide establishing shot, bright sunshine just after rain, late afternoon, 1922. Three people stand on a wet, glistening lawn, seen from behind and slightly from the side, looking up at a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, a marble swimming pool and wide lawns and gardens running down to the bay, which fills the background. At the centre an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, gazes up at his house with quiet pride. On his left a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, wearing a three-cornered lavender hat, looks at the house too. On his right a lean, quietly observant man of thirty with neatly combed brown hair, in a light grey summer suit and a dark tie. Rain-washed sky with breaking clouds, sparkling drops on the grass, luminous mood.",
+   "check": ""
+  },
+  {
+   "id": "gb0506",
+   "ch": 5,
+   "at": 6,
+   "to": 6,
+   "alt": "활짝 연 커다란 옷장 두 개 앞, 탁자를 덮은 형형색색 셔츠 더미에 얼굴을 묻고 우는 데이지와 셔츠를 든 채 멈춘 개츠비",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.41,
+    0.191
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:8",
+   "scene": "Medium shot, interior, afternoon light, 1922. A large, plainly furnished bedroom in the mansion with tall windows facing the bay, two enormous open wardrobe cabinets against the wall filled with stacked shirts, suits and ties, and a broad table. The table at the centre is covered with a soft, many-coloured disorder of unfolded men's shirts in sheer linen, thick silk and fine flannel, coral, apple-green, lavender and faint orange, striped and checked. a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress bends over the table with her face buried in the heap of shirts, her shoulders shaking as she weeps. Behind the table, right of centre, in front of the open wardrobes, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, stands holding one more folded shirt, stopped in mid-gesture, looking down at her in surprise. At the left a lean, quietly observant man of thirty with neatly combed brown hair, in a light grey summer suit and a dark tie, watches. One shirt still falling through the air. Bittersweet mood.",
+   "check": "",
+   "shots": {
+    "6": [
+     0.068,
+     0.084,
+     0.752,
+     0.421
+    ]
+   }
+  },
+  {
+   "id": "gb0507",
+   "ch": 5,
+   "at": 7,
+   "to": 7,
+   "alt": "다시 비 내리는 창가에 나란히 선 개츠비와 데이지의 뒷모습, 안개에 가려 보이지 않는 만 건너편",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:10",
+   "scene": "Shot from behind, interior looking out, 1922. A large, plainly furnished bedroom in the mansion; at the centre a tall window facing the bay, rain running down the panes again. Two figures stand side by side at the window with their backs to us, looking out: on the right an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, who lifts one hand slightly toward the far side of the water; on the left a slender, lovely woman of twenty-three with dark shining bobbed hair and a white summer dress. Outside, the lawn runs down to a grey bay completely veiled in rain and mist: the opposite shore cannot be seen at all, only pale fog over the water. Cool grey-blue light from the window, the room behind them in shadow. Quiet, wistful mood.",
+   "check": "",
+   "amb": "rain"
+  },
+  {
+   "id": "gb0508",
+   "ch": 5,
+   "at": 8,
+   "to": 8,
+   "alt": "등불 하나만 켠 어둑한 방, 데이지 곁에 앉은 개츠비의 얼굴에 돌아온 당혹한 기색",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.487,
+    0.26
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:9",
+   "scene": "Medium shot, interior, a large dim room in the mansion in the rainy late afternoon, lit only by a single shaded lamp, with a couch, 1922. At the centre, seen from the waist up, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a white flannel suit, a silver shirt and a gold tie, seated on the couch: his expression is one of faint bewilderment and doubt, his brows slightly drawn, his eyes looking past the woman beside him into the distance, not smiling. Close beside him at the left, slightly out of focus and turned toward him, sits a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress. Warm gold lamp light on one side of his face, deep midnight-blue shadow on the other, a rain-dark window behind. Uncertain, dreamlike mood.",
+   "check": "",
+   "amb": "rain",
+   "shots": {
+    "8": [
+     0.151,
+     0.0,
+     0.823,
+     0.889
+    ]
+   }
+  },
+  {
+   "id": "gb0509",
+   "ch": 5,
+   "at": 9,
+   "to": 9,
+   "alt": "불 켜진 저택을 뒤로하고 대리석 계단을 내려가 빗속으로 홀로 걸어 나가는 닉",
+   "tr": "slide",
+   "fx": "rain",
+   "f": [
+    0.666,
+    0.225
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "23:4",
+   "scene": "Wide shot from the foot of the steps, a rainy dusk, 1922. A lone man, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, comes down the broad white marble front steps of the mansion into the falling rain, alone at the centre of the frame, his head slightly bowed, not looking back. Behind and above him the great front door and tall windows of a colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, glow with warm gold light; no one else is visible. Rain streaks the blue dusk, the wet marble reflects the lit windows, puddles on the gravel in the foreground. Lonely, quiet mood.",
+   "check": "",
+   "amb": "rain",
+   "shots": {
+    "9": [
+     0.625,
+     0.167,
+     0.708,
+     0.357
+    ]
+   }
   }
  ]
 }
