@@ -1,1 +1,361 @@
-[]
+[
+ {
+  "id": "gb0700",
+  "at": 0,
+  "to": 0,
+  "alt": "토요일 밤, 창마다 불이 꺼진 채 어둠에 잠긴 개츠비의 저택",
+  "tr": "fade",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide night shot from a neighbouring lawn. A colossal mansion imitating a Normandy town hall, with a tower on one side, new stone under a thin beard of raw ivy, a marble swimming pool and wide lawns and gardens running down to the bay, stands completely dark on a late-summer Saturday night: every single window is black, no lamps, no lanterns, no music, no guests, no motor-cars on the empty gravel drive. Only starlight and a faint sheen from the water of the bay outline the tower, the roofs and the still, unlit swimming pool in deep midnight blue. The wide lawn in the foreground is empty and silent. No people anywhere. Mood: a great house of parties gone suddenly dark and deserted.",
+  "uuid": "25:2",
+  "check": ""
+ },
+ {
+  "id": "gb0701",
+  "at": 1,
+  "to": 1,
+  "alt": "차양으로 그늘진 서늘한 방, 소파에 누운 조던 앞에서 개츠비의 얼굴을 끌어당겨 입 맞추는 데이지와 지켜보는 닉",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.723,
+   0.124
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide interior shot at noon on the hottest day of summer. A large drawing room with tall French windows at both ends, long pale white curtains, a wine-coloured rug, a frosted white ornamental ceiling and one enormous couch, kept dark and cool by striped awnings lowered outside the windows, with an electric fan on a side table. In the centre, a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress has risen and, on tiptoe, draws down the face of an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, and kisses him tenderly. Behind them on the enormous couch lies a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, watching. At the right, a little apart, stands a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, looking on in surprise. Nobody else is in the room. Cool blue-green shade, thin gold slits of sunlight under the awnings. Mood: a reckless, whispered declaration.",
+  "uuid": "25:3",
+  "check": "",
+  "shots": {
+   "1": [
+    0.465,
+    0.0,
+    0.981,
+    0.396
+   ]
+  }
+ },
+ {
+  "id": "gb0702",
+  "at": 2,
+  "to": 2,
+  "alt": "점심 식탁에서 개츠비를 바라보는 데이지와, 그것을 알아챈 톰",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.54,
+   0.272
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot across a lunch table. A dining room darkened against the heat by lowered awnings, with a long table laid with a white cloth, silver and glasses. At the left-centre sits a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, leaning forward and looking across the table with open tenderness at the man opposite; at the right-centre sits an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, his eyes resting on her. Between them, at the head of the table in the centre background, sits a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, who has just understood: he stares at his wife, astonished, his mouth a little open. In the near foreground two more guests are seen only from behind as dark shapes: a young woman with short yellow hair and a man with brown hair. Cold drinks with ice; shaded midday light. Mood: a secret given away by one look.",
+  "uuid": "25:4",
+  "check": "",
+  "shots": {
+   "2": [
+    0.201,
+    0.025,
+    0.879,
+    0.757
+   ]
+  }
+ },
+ {
+  "id": "gb0703",
+  "at": 3,
+  "to": 3,
+  "alt": "뙤약볕 아래 뷰캐넌 저택 앞에서 닉에게 뻣뻣하게 돌아서서 말하는 개츠비",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.526,
+   0.225
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium two-shot outdoors in blazing early-afternoon sun on the hottest day of summer. On the gravel drive in front of a cheerful red-and-white Georgian Colonial mansion overlooking the bay, with a long lawn running up from the beach, a line of French windows and a sunny porch, two men stand alone. At the left-centre, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, has turned stiffly toward his companion, shoulders rigid, face strained, speaking in a low voice. At the right-centre, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, listens and hesitates, searching for a word. Behind them clipped shrubs, the white porch columns, hard short shadows and shimmering heat. No one else is in sight. Mood: tense confidence between two men in another man's grounds.",
+  "uuid": "25:5",
+  "check": "",
+  "shots": {
+   "3": [
+    0.262,
+    0.033,
+    0.789,
+    0.642
+   ]
+  }
+ },
+ {
+  "id": "gb0704",
+  "at": 4,
+  "to": 4,
+  "alt": "햇빛에 금빛으로 빛나는 흰 저택 높은 창가의 데이지",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.675,
+   0.173
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Low-angle point-of-view shot from the gravel drive, looking up at the sunny white porch and white columns of a cheerful red-and-white Georgian Colonial mansion in blazing afternoon sun. At the top of the porch steps in the centre, just stepping out of the open front door into the sun, stands a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, wearing a small tight hat of metallic cloth, radiant, the sunlight gilding the white columns, the white door frame and her figure, like a king's daughter in a white palace. In the lower foreground at the centre, seen from behind, the head and shoulders of a lean man with neatly combed brown hair in a light grey summer suit look up toward her. Deep blue sky, dazzling gold and white light. Mood: glittering, unreachable wealth.",
+  "uuid": "25:6",
+  "check": "",
+  "shots": {
+   "4": [
+    0.636,
+    0.119,
+    0.714,
+    0.295
+   ]
+  }
+ },
+ {
+  "id": "gb0705",
+  "at": 5,
+  "to": 5,
+  "alt": "윌슨의 정비소 앞에 선 노란 차와 병색 짙은 윌슨, 위층 창 커튼 틈으로 조던을 내려다보는 머틀",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.633,
+   0.313
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot on a hot, hazy afternoon beside the valley of ashes: grey ash heaps under a white sky, and a small block of yellow brick on the edge of the ash-grey waste land, with a single gasoline pump in front and two upstairs windows with curtains above the garage door. A long, rich cream-yellow open touring car with green leather seats has stopped at the pump; on its front seat sit a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, at the wheel, and beside him a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, and a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie. At the pump beside the car stands a pale, worn, blond garage owner with light blue eyes, faintly handsome and spiritless, in oil-stained work clothes, hollow-eyed and sickly pale, filling the tank and talking to the driver. Above, in an upstairs window at the centre, a curtain is drawn a little aside and the face of a full-figured, vital woman in her middle thirties with dark hair, wearing a dark blue spotted crêpe-de-chine dress, peers down, her eyes wide with jealous terror, fixed on the young woman in the car. No lettering on the building.",
+  "uuid": "25:7",
+  "check": "",
+  "shots": {
+   "5": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ {
+  "id": "gb0706",
+  "at": 6,
+  "to": 6,
+  "alt": "숨 막히게 더운 플라자 호텔 응접실에서 마주 선 톰과 개츠비, 소파의 데이지와 조던, 창가의 닉",
+  "tr": "dark",
+  "fx": "dust:warm",
+  "f": [
+   0.6,
+   0.305
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide establishing interior shot on a sweltering late afternoon. The large, stifling parlor of a grand New York hotel suite in 1922, with tall open windows looking over the treetops of a park, heavy drawn-back curtains, a marble mantelpiece with a mirror above it, a patterned carpet, a round table, a sofa and upholstered armchairs. Five people. At the left-centre stands a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, challenging the man opposite. At the right-centre stands an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, upright and composed, answering him calmly. Between them in the background, on the sofa, sit a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, and a slender, small-breasted young woman with an erect, athletic carriage, short autumn-leaf yellow hair, grey sun-strained eyes and a cool, bored expression, in a white dress, both limp with the heat. By an open window at the right stands a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, watching. Hazy gold light, motionless curtains, airless heat. Mood: a quarrel beginning.",
+  "uuid": "25:8",
+  "check": "",
+  "shots": {
+   "6": [
+    0.221,
+    0.075,
+    0.979,
+    0.659
+   ]
+  }
+ },
+ {
+  "id": "gb0707",
+  "at": 7,
+  "to": 7,
+  "alt": "데이지 곁에 서서 톰에게 맞서며 데이지에게 간절히 청하는 개츠비",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.636,
+   0.201
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Over-the-shoulder medium shot on a sweltering late afternoon in the large, stifling parlor of a grand New York hotel suite in 1922, with tall open windows looking over the treetops of a park, heavy drawn-back curtains, a marble mantelpiece with a mirror above it, a patterned carpet, a round table, a sofa and upholstered armchairs. In the dark left foreground, seen from behind, the broad back and straw-haired head of a powerfully built man in a pale summer suit. Facing him in the centre, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, stands close beside a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress; he bends toward her, pleading earnestly, one hand open, while his eyes defy the man in the foreground; she stands with lowered eyes, torn and frightened. Behind them the marble mantelpiece with its mirror and a tall open window. Hot gold light. Mood: a man staking everything on one sentence.",
+  "uuid": "25:11",
+  "check": "",
+  "shots": {
+   "7": [
+    0.479,
+    0.005,
+    0.793,
+    0.601
+   ]
+  }
+ },
+ {
+  "id": "gb0708",
+  "at": 8,
+  "to": 8,
+  "alt": "담배와 타는 성냥을 카펫에 내던지고 흐느끼는 데이지, 눈을 감은 개츠비",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.426,
+   0.139
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium shot from slightly above on a sweltering late afternoon in the large, stifling parlor of a grand New York hotel suite in 1922, with tall open windows looking over the treetops of a park, heavy drawn-back curtains, a marble mantelpiece with a mirror above it, a patterned carpet, a round table, a sofa and upholstered armchairs. In the centre stands a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, sobbing, her trembling hands flung downward, crying out toward the man beside her. At the right-centre stands an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, his eyes closed, his face struck and still. On the patterned carpet at her feet lie a cigarette she has just thrown down and a match that is still burning with a tiny flame. In the left background stands a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, watching, grim and sure. Hot, heavy gold light. Mood: the moment a dream cracks.",
+  "uuid": "25:12",
+  "check": "",
+  "shots": {
+   "8": [
+    0.019,
+    0.0,
+    0.833,
+    0.502
+   ]
+  }
+ },
+ {
+  "id": "gb0709",
+  "at": 9,
+  "to": 9,
+  "alt": "방 건너편에서 제 안으로 물러난 데이지를 향해 애타게 말하는 개츠비와 그 사이에 선 톰",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.299,
+   0.251
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot across the room in fading late-afternoon light, emphasising distance, in the large, stifling parlor of a grand New York hotel suite in 1922, with tall open windows looking over the treetops of a park, heavy drawn-back curtains, a marble mantelpiece with a mirror above it, a patterned carpet, a round table, a sofa and upholstered armchairs. In the right foreground, in profile, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, leans forward, talking urgently, one hand half reaching out across the room, his face haunted and desperate. Far across the room at the left, a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, sits withdrawn in an armchair, turned away, arms drawn in, eyes lowered, not answering. Between them in the middle distance stands a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, hands in his pockets, contemptuous and victorious. Long amber light, deepening blue shadows. Mood: reaching for something that can no longer be touched.",
+  "uuid": "25:13",
+  "check": "",
+  "shots": {
+   "9": [
+    0.0,
+    0.1,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ {
+  "id": "gb0710",
+  "at": 10,
+  "to": 10,
+  "alt": "서늘해지는 황혼 속, 롱아일랜드로 뻗은 길을 달려가는 파란 쿠페",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot from behind and slightly above in the cooling twilight of a late-summer evening. A blue coupé of the early 1920s drives away from the viewer along a long, straight, empty motor road leading out of the city toward Long Island; through its small rear window three dim silhouettes are just visible, and its lamps are newly lit. The road stretches far ahead into deepening blue dusk under a fading gold and sea-green sky; low dark land, telegraph poles, a few first distant lights. No other vehicles. Mood: a long, ominous road ahead; foreboding.",
+  "uuid": "25:14",
+  "check": ""
+ },
+ {
+  "id": "gb0711",
+  "at": 11,
+  "to": 11,
+  "alt": "어스름 속에 두 팔을 휘저으며 정비소에서 길로 뛰쳐나가는 머틀과 커피집 문간의 마이클리스, 멀리 다가오는 전조등",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.228,
+   0.249
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide shot at dusk, a little after seven on a summer evening, on the motor road beside the valley of ashes: grey ash heaps fading into blue twilight. In the left foreground, seen from behind in the lit open doorway of a small plain wooden coffee shop, stands a young Greek coffee-shop keeper of about thirty with short black hair, in a white shirt with rolled sleeves, a dark waistcoat and a long white apron, startled, looking toward the road. In the centre stands a small block of yellow brick on the edge of the ash-grey waste land, with a single gasoline pump in front and two upstairs windows with curtains above the garage door, a dim light in its open door; out of it a woman in a dark blue dress, small in the distance and seen from behind, runs into the dusky road waving both arms above her head and shouting. Far down the road at the right, the two small headlamps of an approaching motor-car glow through the dusk. Mood: dread, the seconds before.",
+  "uuid": "25:15",
+  "check": "",
+  "shots": {
+   "11": [
+    0.3,
+    0.1,
+    1.0,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "gb0712",
+  "at": 12,
+  "to": 12,
+  "alt": "밤의 정비소, 문설주를 붙잡고 몸을 흔드는 윌슨의 두 팔을 붙든 톰, 뒤쪽 작업대 위에 담요로 싸인 형체",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.449,
+   0.247
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium-wide interior shot at night. A bare dusty garage interior with one dust-covered wrecked car, lit by a single yellow lamp in a metal basket hanging from the ceiling. At the centre-right, on the raised threshold of the small office, a pale, worn, blond garage owner with light blue eyes, faintly handsome and spiritless, in oil-stained work clothes, clings to the doorpost, swaying, his face lifted, crying out in grief. In front of him a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, grips him firmly by both upper arms and speaks hard and close into his face. Just behind stands a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, grave. In the left background, by the wall, a work-table bears a still form completely wrapped in a blanket, half hidden by the dark backs of silent men in caps; more onlookers crowd the open garage door against the night. Nothing graphic. Mood: shock and grief.",
+  "uuid": "25:16",
+  "check": "",
+  "shots": {
+   "12": [
+    0.145,
+    0.074,
+    0.752,
+    0.583
+   ]
+  }
+ },
+ {
+  "id": "gb0713",
+  "at": 13,
+  "to": 13,
+  "alt": "달빛 비치는 뷰캐넌 저택 진입로, 덤불 사이에서 나와 닉에게 말하는 개츠비",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.477,
+   0.376
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Medium two-shot at night under a bright moon. On the gravel drive in front of a red-and-white Georgian Colonial mansion, bordered by clipped shrubs and tall bushes, with a gate at its end. At the left-centre, an elegant, sun-tanned man of thirty-two with short, neatly trimmed dark-blond hair, wearing a pale pink summer suit, a white shirt and a dark blue tie, has just stepped out from between two tall dark bushes onto the drive, his pale pink suit luminous in the moonlight, his face anxious and drawn, speaking quietly. Facing him at the right-centre, a lean, quietly observant man of thirty with neatly combed brown hair and a plain honest face, wearing a light grey summer suit and a dark tie, has stopped on his way toward the gate and looks at him with dawning shock. Behind them the dark house with two or three lit windows. Blue moon-shadows on pale gravel. Mood: a hushed confession.",
+  "uuid": "25:17",
+  "check": "",
+  "shots": {
+   "13": [
+    0.232,
+    0.149,
+    0.722,
+    0.764
+   ]
+  }
+ },
+ {
+  "id": "gb0714",
+  "at": 14,
+  "to": 14,
+  "alt": "블라인드 틈으로 보이는 부엌 식탁의 데이지와 톰, 멀리 달빛 속에 서서 집을 지키는 개츠비",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.319,
+   0.297
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Wide night shot in moonlight along the side of a red-and-white Georgian Colonial mansion. In the left-centre foreground, a small ground-floor pantry window glows warm gold; its blind is drawn down except for a gap above the sill, and through the gap is seen a plain kitchen with a bare wooden table under a hanging lamp, where a slender, lovely woman of twenty-three with dark shining bobbed hair, a bright, sad, charming face and a white summer dress, and a powerfully built, straw-haired man of thirty with a hard mouth, arrogant eyes and a heavy, aggressive stance, wearing a pale summer suit, sit facing each other across a plate of cold fried chicken, leaning close and talking low, like two conspirators. Outside the window, in shadow and seen from behind, a lean brown-haired man in a light grey suit bends to look in. Far in the right-centre background, on the moonlit gravel drive, the small solitary figure of a man in a pale pink suit stands motionless, hands in his pockets, gazing up at the dark upper windows. Mood: a vigil over nothing.",
+  "uuid": "25:18",
+  "check": "",
+  "shots": {
+   "14": [
+    0.0,
+    0.05,
+    1.0,
+    0.9
+   ]
+  }
+ }
+]
