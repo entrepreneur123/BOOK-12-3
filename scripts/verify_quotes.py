@@ -6,9 +6,12 @@
   (따옴표·작은따옴표·줄표·말줄임표·공백·대소문자 차이만 무시). q 원문의 "…"는 생략 표시라 앞뒤 조각을 각각 대조.
 - 원전을 주지 않으면 책 데이터의 sourceUrl(Project Gutenberg, 일본어는 아오조라 문고 XHTML)을 내려받는다.
 - 일본어(lang 'ja'): 아오조라 문고 XHTML에서 본문만 꺼내 후리가나(ruby)와 입력자 주를 떼고, 공백·줄바꿈은 모두 무시하고 대조한다.
+- 위키문헌(sourceUrl이 *.wikisource.org/wiki/…, 예: 『죄와 벌』 러시아어 원문): 차례 문서의 위키 원문에서 하위 문서(장) 목록을 읽어
+  장마다 action=raw로 받아(캐시 ~/.cache/oraedoen-src/) 머리 틀·각주·분류·다른 언어 링크·강세 부호를 떼고 이어 붙인다.
+  판본과 추출 방법은 sources/crime-source.json에 적어 두었다.
 - 한국어 글자 수로 쪽수(1쪽=650자, 공백 포함)와 읽는 시간(분당 500자)을 계산.
 """
-import glob, json, os, re, subprocess, sys, unicodedata, urllib.request
+import glob, json, os, re, subprocess, sys, unicodedata, urllib.error, urllib.request
 PAGE, CPM = 650, 500
 
 def norm(s):
@@ -32,9 +35,49 @@ def aozora(raw):
     import html
     return html.unescape(t)
 
+UA = {"User-Agent": "OraedoenMunjang-verify/1.0 (quote check against public-domain source)"}
+
+def fetch(url, cache=True):
+    """주소 내용을 받는다. 위키문헌처럼 요청 수 제한이 있는 곳은 캐시에 두고 다시 쓰고, 제한에 걸리면 쉬었다 다시 한다."""
+    import hashlib, time
+    d = os.path.expanduser("~/.cache/oraedoen-src"); f = os.path.join(d, hashlib.sha1(url.encode()).hexdigest())
+    if cache and os.path.exists(f): return open(f, "rb").read()
+    for t in range(5):
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
+            if b"too many requests" not in raw[:400].lower(): break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503): raise
+        time.sleep(10 * (t + 1))
+    else: raise RuntimeError("받지 못함: " + url)
+    if cache: os.makedirs(d, exist_ok=True); open(f, "wb").write(raw)
+    return raw
+
+def wiki_clean(t):
+    """위키문헌 위키 원문 → 본문 글자만(머리 틀·각주·분류·다른 언어 링크·기울임 표시·강세 부호를 뗀다)."""
+    t = re.sub(r"\{\{Отексте.*?\n\}\}", "", t, flags=re.S)
+    t = re.sub(r"<ref[^>]*>.*?</ref>", "", t, flags=re.S)
+    t = re.sub(r"\{\{poem\w*\|\|?(.*?)\|?\}\}", r"\1", t, flags=re.S)
+    t = re.sub(r"\{\{[^{}]*\}\}", "", t)
+    t = re.sub(r"\[\[(?:Категория|[a-z]{2,3}(?:-[a-z]+)?):[^\]]*\]\]", "", t)
+    t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", t)
+    t = re.sub(r"'{2,}", "", t); t = re.sub(r"<[^>]+>", "", t)
+    return t.replace("\u0301", "").replace("↵", " ")
+
+def wikisource(url):
+    """차례 문서 주소 → 하위 문서(장)를 차례대로 받아 이은 본문."""
+    import html
+    from urllib.parse import unquote, quote, urlsplit
+    u = urlsplit(url); title = unquote(u.path.split("/wiki/", 1)[1])
+    raw = lambda tt: fetch(f"{u.scheme}://{u.netloc}/w/index.php?title={quote(tt.replace(' ', '_'))}&action=raw").decode("utf-8")
+    idx = raw(title)
+    parts = [x for x in re.findall(r"\[\[([^|\]]+)", idx) if x.replace("_", " ").startswith(title.replace("_", " ") + "/")]
+    return "\n\n".join(wiki_clean(html.unescape(raw(x))) for x in parts)
+
 def source(b, local=None):
     """원전 글자열. 로컬 파일(.html이면 아오조라 XHTML)이나 sourceUrl에서 읽는다."""
     name = local or b["sourceUrl"]
+    if not local and "wikisource.org/wiki/" in name: return wikisource(name)
     raw = open(local, "rb").read() if local else urllib.request.urlopen(b["sourceUrl"], timeout=60).read()
     if b.get("lang") == "ja" and re.search(r"\.html?$", name): return aozora(raw)
     src = raw.decode("utf-8")
