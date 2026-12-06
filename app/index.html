@@ -1510,7 +1510,7 @@ async function route(){
  let h=location.hash.slice(1)||'home';
  if(h==='demian')h='book-demian';
  const lg=h.match(/^read-(\d+)$/);if(lg)h='read-demian-'+lg[1];
- const mr=h.match(/^read-([a-z]+)-(\d+)$/),mb=h.match(/^book-([a-z]+)$/),me=h.match(/^end-([a-z]+)(?:-(aft|cast))?$/);
+ const mr=h.match(/^read-([a-z][a-z0-9]*)-(\d+)$/),mb=h.match(/^book-([a-z][a-z0-9]*)$/),me=h.match(/^end-([a-z][a-z0-9]*)(?:-(aft|cast))?$/);
  const m0=mr||mb||me,bid=m0&&BOOKS[m0[1]]?m0[1]:null;
  const v=mr&&bid?'read':mb&&bid?'book':me&&bid?'end':['home','shelf','notes'].includes(h)?h:'home';
  if(bid)setBook(bid);
