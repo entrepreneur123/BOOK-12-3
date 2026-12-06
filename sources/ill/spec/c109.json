@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c10900",
+  "at": 0,
+  "to": 0,
+  "alt": "밤거리 한복판에 멈춰 선 회색 말 두 필의 마차, 그 앞에 모여든 사람들 사이를 헤치고 나서는 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Late evening, getting dark, on a Petersburg street, plain house fronts drawn with few lines. In the middle of the street stands a smart gentleman's open carriage harnessed to a pair of spirited grey horses, with no passengers; the coachman, down from his box, stands beside it, and a man holds the horses by the bridle. A small crowd of people stands close round the front of the carriage, seen from a distance and mostly from behind, their backs to us; among them a policeman bends down holding a lit lantern. Whatever lies on the ground is completely hidden by the people's backs. At the edge of the crowd Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, pushes his way forward. No blood, no wounds, no injured body shown. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "마부가 마부석에 앉은 채로 그려짐(원문은 내려서 곁에 섬). 땅에 누운 사람은 사람들 등에 가려 보이지 않음. 왼쪽 아래 서명을 지움."
+ },
+ {
+  "id": "c10901",
+  "at": 1,
+  "to": 1,
+  "alt": "가난한 방으로 실려 들어오는 마르멜라도프, 하얗게 질린 카테리나 이바노브나와 아이들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A cramped, poor room with a sofa, a table and a stove. Through the open door several men, plain, simply dressed, carry in Marmeladov, a man over fifty, of middle height and stout build, greying, with a large bald patch, a swollen, sallow face from constant drinking, puffy eyelids and tiny slit-like reddish eyes, in an old, completely ragged black tailcoat with only one button left, buttoned on that one; face of a few rough lines, lying limp and unconscious in their arms, his head turned away. Katerina Ivanovna, a terribly thin woman, slender, rather tall, with fine dark-blond hair and flushed spots on her cheeks, about thirty, her hands pressed to her chest, her lips parched; face of a few rough lines, pale but upright, points to the sofa and holds a pillow. On a chair sits a small boy, stiff and straight, in his shirt; beside him the eldest girl of about nine, tall for her age and thin as a match, in a thin torn shirt with an old short cloak thrown over her bare shoulders, with big dark eyes; face of a few rough lines. In the dark passage behind the door a few lodgers' heads drawn with a few lines. No blood, no wounds, no injured body shown. Wide view, the figures fairly small in the space.",
+  "check": "마르멜라도프의 얼굴이 보임(고개를 돌리지 않음), 피·상처 없음. 폴레치카는 해진 셔츠 대신 원피스."
+ },
+ {
+  "id": "c10902",
+  "at": 2,
+  "to": 2,
+  "alt": "촛동강 하나가 비추는 임종 자리, 소파의 마르멜라도프 곁의 늙은 사제와 난로 곁에 아이들과 무릎 꿇은 카테리나 이바노브나",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night in the same cramped, poor room. Marmeladov, a man over fifty, of middle height and stout build, greying, with a large bald patch, a swollen, sallow face from constant drinking, puffy eyelids and tiny slit-like reddish eyes, in an old, completely ragged black tailcoat with only one button left, buttoned on that one; face of a few rough lines, lies on the sofa with a pillow under his head, covered to the chest with a blanket, his eyes open. Beside the sofa a grey-haired little old priest bends over him. In the corner by the stove Katerina Ivanovna, a terribly thin woman, slender, rather tall, with fine dark-blond hair and flushed spots on her cheeks, about thirty, her hands pressed to her chest, her lips parched; face of a few rough lines, kneels, with two small children kneeling before her: a barefoot little girl, trembling, and a small boy crossing himself. A single candle stub on the table is the only light; deep hatched shadow fills the rest of the room. No blood, no wounds, no injured body shown. Wide view, the figures fairly small in the space.",
+  "check": "사제·촛동강·난로 곁에 무릎 꿇은 카테리나 이바노브나와 두 아이. 사내아이는 성호 대신 얼굴을 가림. 피 없음."
+ },
+ {
+  "id": "c10903",
+  "at": 3,
+  "to": 5,
+  "alt": "문턱을 넘지 못하고 문간에 선 소냐, 방 안쪽의 소파와 촛동강",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "scene": "Seen from inside the same poor room at night: the open door onto the dark passage. In the doorway, stopped at the very threshold and not crossing it, stands Sonya, a small, thin girl of about eighteen, rather pretty, fair-haired, with remarkable blue eyes, in a gaudy coloured silk dress bought fourth-hand, with a very long, absurd train and an immense crinoline filling the whole doorway, light-coloured boots, a little parasol in her hand, and an absurd round straw hat with a bright fire-coloured feather; face of a few rough lines. Her dress is drawn modestly, fully covering her, long sleeves, nothing revealing; she stands still, looking lost toward the bed. Behind her in the dark passage a few lodgers' heads drawn with a few lines. In the foreground, at one side and in shadow, the end of the sofa with a pillow and a blanket, and a candle stub on the table. No blood, no wounds, no injured body shown. Wide view, the figures fairly small in the space.",
+  "check": "소냐는 몸을 다 가린 수수한 모습(크리놀린·밀짚모자·깃털·양산). 문단 대조 통과."
+ },
+ {
+  "id": "c10906",
+  "at": 6,
+  "to": 6,
+  "alt": "어두운 계단, 뒤쫓아 와 가는 팔로 그를 껴안는 폴레치카",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A dark tenement staircase at night, deep black shadows, a dim landing window. Halfway down the stairs stands Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, bending down; on the step above him the eldest girl of about nine, tall for her age and thin as a match, in a thin torn shirt with an old short cloak thrown over her bare shoulders, with big dark eyes; face of a few rough lines, who has run after him, hugs him round the neck with her thin arms, crying. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": "우는 폴레치카가 목을 껴안음. 다른 사람 없음."
+ },
+ {
+  "id": "c10907",
+  "at": 7,
+  "to": 7,
+  "alt": "밤 열 시, 여자가 뛰어내린 바로 그 다리 위에 홀로 선 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "After ten at night on a bridge over a Petersburg canal, the black water below, plain house fronts on the far bank drawn with few lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, stands alone at the railing, upright, head raised, proud and self-assured. Large dark sky in sparse hatching. No other people. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "다리 위 홀로 선 그. 문단 대조 통과."
+ },
+ {
+  "id": "c10908",
+  "at": 8,
+  "to": 8,
+  "alt": "불빛 새는 골방 문을 열자 소파에서 달려드는 어머니와 누이, 넋 나간 듯 선 그",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night. The tiny, low garret room like a cupboard with peeling yellowish wallpaper and a huge ragged sofa, a candle burning on the table. The door has just been opened; just inside it stands Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, frozen like a dead man. From the sofa two women rush toward him with open arms: Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, and Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines. Behind him on the dark landing stands Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "네 사람. 문단 대조 통과."
+ }
+]

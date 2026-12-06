@@ -1,0 +1,77 @@
+[
+ {
+  "id": "c11100",
+  "at": 0,
+  "to": 2,
+  "alt": "식구들이 모인 골방에 조심스레 들어서는 수수한 차림의 소냐",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Daytime in the tiny garret room with peeling yellowish wallpaper. The door has quietly opened and Sonya, a small, thin, very young girl of about eighteen, almost like a little girl, fair-haired, with remarkable blue eyes, modestly and even poorly dressed, with a modest, decent manner; a thin, pale, rather irregular little face with a sharp little nose and chin, clear but somewhat frightened; face of a few rough lines, comes in timidly, looking round. Everyone turns to her with surprise: Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, rising from the ragged sofa; Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, and Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines, on chairs; Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, standing. Only these five people. Wide view, the figures fairly small in the space.",
+  "check": "다섯 사람. 문단 대조 통과."
+ },
+ {
+  "id": "c11103",
+  "at": 3,
+  "to": 3,
+  "alt": "대문 앞 보도에서 이야기하는 세 사람과, 그 곁을 지나며 그들을 눈에 담는 지팡이 짚은 신사",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Daytime on the pavement before the gateway of a big Petersburg tenement, plain house fronts drawn with few lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, and Sonya, a small, thin, very young girl of about eighteen, almost like a little girl, fair-haired, with remarkable blue eyes, modestly and even poorly dressed, with a modest, decent manner; a thin, pale, rather irregular little face with a sharp little nose and chin, clear but somewhat frightened; face of a few rough lines, have stopped on the pavement to say a few words. Just walking round them passes a gentleman of about fifty, taller than average, portly, with broad, steep shoulders that make him look slightly stooped, foppishly and comfortably dressed like a stately gentleman, a handsome cane in his hand and fresh gloves; a broad face with high cheekbones and a fresh complexion, very thick, quite fair hair barely greying, and a broad, thick spade-shaped beard still lighter than his hair; face of a few rough lines, glancing quickly but closely at the three of them, especially at Raskolnikov. Only these four people. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "신사(이름 붙이지 않음)의 턱수염이 원문보다 조금 짙게 보임."
+ },
+ {
+  "id": "c11104",
+  "at": 4,
+  "to": 4,
+  "alt": "실내복 차림으로 손님을 맞는 포르피리, 웃음을 참으며 들어서는 두 사람",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A room in a government flat: a sofa, a round table, a carpet on the floor. Porfiry Petrovich, a man of about thirty-five, shorter than average, plump, even with a little paunch, clean-shaven, without moustache or side-whiskers, his hair cropped close on a large round head especially rounded at the back; a puffy, round, slightly snub-nosed face, lively and even mocking, watery eyes under almost white, blinking eyelashes as if winking at someone; at home in a dressing gown, very clean linen and trodden-down slippers; face of a few rough lines, rises to greet his guests. Through the door come Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, holding back laughter, and Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, flushed and embarrassed. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "세 사람. 문단 대조 통과."
+ },
+ {
+  "id": "c11105",
+  "at": 5,
+  "to": 7,
+  "alt": "소파 양 끝에 앉은 포르피리와 그, 카펫의 한 점을 보며 답하는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same room in Porfiry's flat with a sofa and a carpet. Porfiry Petrovich, a man of about thirty-five, shorter than average, plump, even with a little paunch, clean-shaven, without moustache or side-whiskers, his hair cropped close on a large round head especially rounded at the back; a puffy, round, slightly snub-nosed face, lively and even mocking, watery eyes under almost white, blinking eyelashes as if winking at someone; at home in a dressing gown, very clean linen and trodden-down slippers; face of a few rough lines, sits at one end of the sofa, leaning toward his guest, watching him. At the other end sits Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, his cap beside him, speaking firmly with his eyes fixed on one point on the carpet. On a chair nearby sits Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, a cigarette in his hand. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "세 사람, 라주미힌 담배. 문단 대조 통과."
+ },
+ {
+  "id": "c11108",
+  "at": 8,
+  "to": 9,
+  "alt": "일어서는 그에게 다가서서 왼쪽 눈을 찡긋하며 소리 없이 웃는 포르피리",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same room in Porfiry's flat. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, has stood up to leave, his cap in his hand, looking down haughtily. Close in front of him stands Porfiry Petrovich, a man of about thirty-five, shorter than average, plump, even with a little paunch, clean-shaven, without moustache or side-whiskers, his hair cropped close on a large round head especially rounded at the back; a puffy, round, slightly snub-nosed face, lively and even mocking, watery eyes under almost white, blinking eyelashes as if winking at someone; at home in a dressing gown, very clean linen and trodden-down slippers; face of a few rough lines, winking his left eye and laughing silently. Near the door stands Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "포르피리가 웃고 있으나 윙크는 또렷하지 않음."
+ }
+]

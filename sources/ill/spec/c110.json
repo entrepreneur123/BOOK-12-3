@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c11000",
+  "at": 0,
+  "to": 1,
+  "alt": "초 하나 켠 골방, 소파에서 어머니와 누이의 손을 잡은 그와 문가의 라주미힌",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night, the tiny garret room with peeling yellowish wallpaper, lit by one candle. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, lies half raised on the ragged sofa, holding his mother's hand and his sister's hand, looking from one to the other in silence. Beside the sofa Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, weeping, and Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines. By the door stands Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "그는 누워 있지 않고 소파에 기대 앉음."
+ },
+ {
+  "id": "c11002",
+  "at": 2,
+  "to": 2,
+  "alt": "텅 빈 밤 보도 한복판에 무릎 꿇고 두 부인의 손을 잡은 라주미힌",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Late night, a long, empty Petersburg pavement along plain house fronts drawn with few lines. In the middle of the empty pavement Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, kneels, gripping the hands of two ladies standing before him: Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, in a mantle and a little hat; and Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines, in a little hat and a mantle. No other people. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "보도가 젖은 듯 반짝임(비는 오지 않음)."
+ },
+ {
+  "id": "c11003",
+  "at": 3,
+  "to": 3,
+  "alt": "아침 아홉 시 여관 방, 루진의 편지를 내보이는 어머니와 라주미힌, 창가의 두냐",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Nine in the morning in a small, poor room of cheap furnished lodgings: a table, a few chairs, a narrow window. Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, sits at the table talking earnestly. Opposite him Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, holds out an opened letter to him. By the window stands Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines, listening, a gold watch with enamel hanging on a thin chain round her neck. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "세 사람, 편지·두냐의 목 시계줄. 문단 대조 통과."
+ },
+ {
+  "id": "c11004",
+  "at": 4,
+  "to": 4,
+  "alt": "씻고 옷을 갖춰 입고 소파 한구석에 앉은 그, 맞은편의 조시모프와 식구들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Daytime in the tiny, low garret room with peeling yellowish wallpaper. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, washed, combed and fully dressed, sits in one corner of the ragged sofa. In the other corner of the sofa sits Zosimov, the doctor, a tall, fat man of about twenty-seven with a puffy, colourlessly pale, clean-shaven face and straight whitish-fair hair, in spectacles, a big gold ring on a fat finger, in a wide, foppish light summer coat and light summer trousers; face of a few rough lines. On chairs facing him sit Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, and Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines. Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, stands nearby. In the doorway stands Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines. Only these six people, crowded in the small room. Wide view, the figures fairly small in the space.",
+  "check": "여섯 사람. 조시모프가 원문(27세)보다 나이 들어 보임(1~8장과 같음)."
+ },
+ {
+  "id": "c11005",
+  "at": 5,
+  "to": 5,
+  "alt": "관 같은 낮은 골방을 둘러보는 어머니, 하얗게 질린 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny garret room with a ceiling so low it nearly touches the heads, like a coffin, peeling yellowish wallpaper. Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, stands looking round the room with fear. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, sits on the ragged sofa, deathly pale, staring as if from far away. Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines, sits on a chair, watching him. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "세 사람. 문단 대조 통과."
+ },
+ {
+  "id": "c11006",
+  "at": 6,
+  "to": 6,
+  "alt": "루진의 편지를 손에 든 그와 그 앞에 맞선 두냐",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny garret room. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, sits on the ragged sofa holding an opened letter, pale. Before him stands Dunya, a young woman, remarkably good-looking, tall, wonderfully slender, strong and self-assured, her face like her brother's, dark-blond hair a little lighter than his, almost black, flashing, proud eyes, pale, a rather small mouth with the fresh lower lip slightly protruding together with the chin, in a dark dress of light material with a white transparent scarf tied round her neck, poorly dressed; face of a few rough lines, upright, proud, facing him. Pulkheria Alexandrovna, Raskolnikov's mother, a woman of forty-three who looks much younger than her years, still keeping traces of former beauty, her hair beginning to grey and thin, small radiating wrinkles round the eyes, cheeks sunken and dried from worry and grief — a portrait of Dunya's face twenty years later; poorly dressed; face of a few rough lines, sits anxiously on a chair at the side. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "오른쪽 아래 서명을 지움. 세 사람."
+ }
+]

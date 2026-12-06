@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c11200",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁 거리를 나란히 걷는 두 사람, 펄쩍 뛰는 라주미힌과 차분한 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Evening on a Petersburg street, plain house fronts drawn with few lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, and Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, walk side by side along the pavement; Razumikhin waves his arms, indignant, while Raskolnikov walks calmly, speaking. Only one or two passers-by far away, drawn with a few lines. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "먼 행인 2명. 문단 대조 통과."
+ },
+ {
+  "id": "c11201",
+  "at": 1,
+  "to": 1,
+  "alt": "문에 갈고리를 건 골방, 벽지 구멍에 손을 넣어 더듬는 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny garret room, its door shut and fastened with a hook. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, crouches in the corner by the wall, his hand thrust into a hole in the torn yellowish wallpaper near the floor, feeling about inside. Nothing else in the room but the ragged sofa and a table. Nobody else. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "벽지 구멍을 더듬는 그, 다른 물건 없음."
+ },
+ {
+  "id": "c11202",
+  "at": 2,
+  "to": 2,
+  "alt": "대문 아래에서 그를 가리키는 문지기와, 말없이 그를 훑어보는 소시민 차림의 사내",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Under the deep arched gateway of a Petersburg tenement, daytime. The porter, plain, simply dressed, stands at the door of his lodge and points straight at Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, who has just come down. Beside the porter stands a short man looking like a tradesman, dressed in something like a long dressing gown with a waistcoat, from a distance looking very like a peasant woman, his head in a greasy cap hanging down, his whole body stooped; a flabby, wrinkled face of over fifty, small puffy eyes looking gloomy, stern and displeased; face of a few rough lines, looking Raskolnikov up and down without a word. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "문지기는 턱수염·앞치마. 오른쪽 아래 머리글자를 지움."
+ },
+ {
+  "id": "c11203",
+  "at": 3,
+  "to": 3,
+  "alt": "말없이 나란히 걷는 두 사람, 땅을 보며 걷는 사내와 그 옆얼굴을 들여다보는 그",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A Petersburg street, plain house fronts drawn with few lines, a crossroads ahead. a short man looking like a tradesman, dressed in something like a long dressing gown with a waistcoat, from a distance looking very like a peasant woman, his head in a greasy cap hanging down, his whole body stooped; a flabby, wrinkled face of over fifty, small puffy eyes looking gloomy, stern and displeased; face of a few rough lines, walks along the pavement with an even, unhurried step, his eyes on the ground. Beside him walks Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, glancing sideways into his face. Only these two people. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "두 사람만, 거리는 비어 있음."
+ },
+ {
+  "id": "c11204",
+  "at": 4,
+  "to": 5,
+  "alt": "소파에 누워 자는 척하는 그, 문간에서 망설이며 들여다보는 라주미힌",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Evening in the tiny garret room with peeling yellowish wallpaper. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, lies stretched out on the ragged sofa with his eyes closed, pretending to sleep; his cap lies on the table. In the doorway stands Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, hesitating, looking in. Behind him in the dark doorway Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "세 사람, 탁자 위 모자. 문단 대조 통과."
+ },
+ {
+  "id": "c11206",
+  "at": 6,
+  "to": 6,
+  "alt": "꿈속, 구릿빛 둥근 달이 창 안을 들여다보는 텅 빈 방과 구석에 웅크려 고개 숙인 노파",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A dream. A room in an empty flat at night, flooded with moonlight from the windows: chairs, a mirror, a yellow sofa and little pictures in frames on the walls, everything as it was. An enormous round copper-red moon looks straight in at the window. In the corner between a small cupboard and the window, a woman's old cloak hanging on the wall has been drawn aside; behind it on a chair sits a tiny, dried-up old woman, all hunched up, her head bowed low so that her face cannot be seen, her shoulders shaking with silent laughter. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, stoops low before her, peering up at her face. Only these two figures. No weapon, no blood, no bodies, no violence anywhere in the picture. No axe. Wide view, the figures fairly small in the space.",
+  "check": "달은 흑백이라 구릿빛이 드러나지 않음. 노파는 고개를 숙여 얼굴이 안 보임, 도끼·폭력 없음."
+ },
+ {
+  "id": "c11207",
+  "at": 7,
+  "to": 7,
+  "alt": "꿈에서 깬 그의 소파 곁 의자에 앉아 두 손으로 지팡이를 짚은 낯선 사람",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Seen from Raskolnikov's side: in the foreground, from behind and in shadow, Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat, bareheaded; face of a few rough lines, lies on the ragged sofa in the tiny garret room, his eyes half open. On a chair right beside the sofa sits a stranger, a man no longer young, thick-set, with a thick, fair, almost white beard; face of a few rough lines, quietly, both hands resting on his cane, his chin lowered onto his hands; his hat stands on the floor beside the chair. He is a broad-shouldered, well-fed man of about fifty, not an old man, comfortably and well dressed like a gentleman, not ragged; his face only a few simple lines, no wrinkles drawn. The door behind is closed. Still evening light through a small window; a large fly on the glass. Only these two people. Wide view, the figures fairly small in the space.",
+  "check": "1차 생성은 낯선 사람이 누더기 차림의 마른 노인으로 나와 한 번 다시 그림(원문 '젊지 않은 건장한' 신사로). 여전히 쉰보다 조금 늙어 보임. 이름 붙이지 않음."
+ }
+]
