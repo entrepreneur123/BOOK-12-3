@@ -1,0 +1,122 @@
+[
+ {
+  "id": "c10600",
+  "at": 0,
+  "to": 0,
+  "alt": "새벽, 골방 구석 찢긴 벽지 구멍에 물건을 쑤셔 넣는 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Before dawn in the tiny, low garret room like a cupboard with yellowish wallpaper; in the corner the wallpaper is torn away, leaving a hole. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, shivering, crouches in the corner pushing small wrapped things into the hole behind the torn wallpaper. Grey light from the small window. Nobody else. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "원문의 소파 대신 좁은 침대가 그려짐. 창밖 먼 지붕에 작은 뾰족 선. 핏자국 없음."
+ },
+ {
+  "id": "c10601",
+  "at": 1,
+  "to": 1,
+  "alt": "열 시, 소환장을 내미는 수위와 문간의 나스타샤, 소파에서 몸을 일으킨 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning in the same tiny garret room with peeling yellowish wallpaper and a ragged sofa. In the low doorway the house porter, a man plain, simply dressed, holds out a folded grey paper, a summons; behind him stands Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, has half risen from the sofa, staring at the paper. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "왼쪽 아래 서명 같은 낙서를 지움."
+ },
+ {
+  "id": "c10602",
+  "at": 2,
+  "to": 4,
+  "alt": "경찰서, 붉은 콧수염의 부서장 일리야 페트로비치와 맞서 소리치는 그, 책상의 서기",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A cramped police office on the fourth floor of a new building, crowded with plain wooden desks and papers. Ilya Petrovich, a police lieutenant, assistant to the district superintendent, with reddish moustaches sticking out horizontally on both sides and very small features; face of a few rough lines, stands shouting, one hand raised. Facing him Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, shouts back, pale. At a desk sits Zametov, the police clerk, a very young man of about twenty-two with a swarthy, mobile face that looks older than his years, dressed fashionably like a fop, his hair parted at the back, combed and pomaded, many rings on his white well-scrubbed fingers and gold chains on his waistcoat; face of a few rough lines, watching. A few waiting people on a bench at the back, drawn with a few lines. Wide view, the figures fairly small in the space.",
+  "check": "오른쪽 아래 작은 서명을 지움(첫 시도가 어두운 의자 결을 끌어와 네모 얼룩이 생겨 바닥 결로 다시 덮음). 뒤 벤치에 기다리는 사람 3명(작게)."
+ },
+ {
+  "id": "c10605",
+  "at": 5,
+  "to": 5,
+  "alt": "기절했다 깨어나 의자에 앉은 그, 둘러서서 내려다보는 서장·부서장·서기",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same cramped police office. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, sits slumped on a chair, deathly pale, having just come round from a faint. Standing round him and looking down at him: Nikodim Fomich, the district police superintendent, an officer with an open, fresh face and splendid, very thick fair side-whiskers; face of a few rough lines; Ilya Petrovich, a police lieutenant, assistant to the district superintendent, with reddish moustaches sticking out horizontally on both sides and very small features; face of a few rough lines; and Zametov, the police clerk, a very young man of about twenty-two with a swarthy, mobile face that looks older than his years, dressed fashionably like a fop, his hair parted at the back, combed and pomaded, many rings on his white well-scrubbed fingers and gold chains on his waistcoat; face of a few rough lines. A man at his side holds a yellow glass of water. Everyone silent. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "물컵은 자묘토프가 들고 있음(원문은 '다른 사람'). 네 사람."
+ },
+ {
+  "id": "c10606",
+  "at": 6,
+  "to": 6,
+  "alt": "외딴 마당, 맨 벽과 대문 사이의 큰 돌을 들어 올리는 그",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A secluded, fenced-off yard entered through a gateway: on one side the blank, unwhitewashed wall of a four-storey house, on the other a wooden fence; some building materials lying about. By the outer stone wall, between the gateway and a gutter, a big rough unhewn stone. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, bends over the stone, gripping it with both hands. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": "문단 대조 통과."
+ },
+ {
+  "id": "c10607",
+  "at": 7,
+  "to": 7,
+  "alt": "바실리옙스키섬 5층, 해진 실내복 차림의 라주미힌과 기름천 소파에 쓰러진 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A small, poor student room on a fifth floor, books and papers on a table. Razumikhin, a tall, thin, black-haired young man, always badly shaven, at home in a dressing gown worn to rags and slippers on bare feet, dishevelled and unwashed; face of a few rough lines, stands looking with surprise at his visitor, Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, who has dropped onto a shabby oilcloth sofa. Only these two people. Wide view, the figures fairly small in the space.",
+  "check": "왼쪽 아래 서명을 지움."
+ },
+ {
+  "id": "c10608",
+  "at": 8,
+  "to": 8,
+  "alt": "구름 한 점 없는 날, 니콜라옙스키 다리 위에서 손바닥의 동전을 내려다보는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A long bridge over the wide river on a bright, cloudless day; the water almost the colour of the sky. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, stands alone at the railing in the middle of the bridge, looking down at a small coin in his open palm, the river spreading wide before him. The far bank only a low line. Large open sky left as bare paper. No domes, no spires, no buildings with towers. Nobody else on the bridge. Wide view, the figures fairly small in the space.",
+  "check": "돔·첨탑 없음. 문단 대조 통과."
+ },
+ {
+  "id": "c10609",
+  "at": 9,
+  "to": 9,
+  "alt": "어둠 속 골방, 초와 수프 접시를 들고 들어선 나스타샤와 겁에 질린 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night in the tiny garret room. Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines, has just come in with a lit candle and a plate of soup, looking long at Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, who half sits on the ragged sofa, frozen with fear. Deep black shadows all round the small circle of candlelight. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": "문단 대조 통과."
+ }
+]

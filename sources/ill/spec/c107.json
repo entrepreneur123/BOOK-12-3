@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c10700",
+  "at": 0,
+  "to": 0,
+  "alt": "열에 들떠 누운 그와 곁에 앉은 나스타샤",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny, low garret room with peeling yellowish wallpaper. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, lies in fever on the ragged sofa, tossing, half delirious. On a chair beside him sits Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines, watching him. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": "원문의 소파 대신 침대 모양. 문단 대조 통과."
+ },
+ {
+  "id": "c10701",
+  "at": 1,
+  "to": 2,
+  "alt": "아침 열 시, 카프탄 차림의 심부름꾼과 몸을 숙이고 들어온 라주미힌, 서명하는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning, ten o'clock, in the same tiny garret room. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, sits up on the sofa signing a paper. Beside him stands a young fellow in a caftan, with a small beard, looking like an artel worker; face of a few rough lines, holding a small packet of money. Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, has just come in, stooping his tall body under the low door. Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines, stands by the door. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "그는 소파 대신 탁자에서 서명. 라주미힌이 모자를 듦. 네 사람."
+ },
+ {
+  "id": "c10703",
+  "at": 3,
+  "to": 3,
+  "alt": "혼자 일어나 난로를 열고 재를 뒤지는 그",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny garret room, daytime. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, alone, barefoot, kneels before a small stove in the corner, its little door open, raking through the ashes with his fingers. The ragged sofa with a thrown-off blanket behind him. Nobody else. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "난로 재를 뒤지는 장면, 핏자국 없음. 소파 대신 침대."
+ },
+ {
+  "id": "c10704",
+  "at": 4,
+  "to": 6,
+  "alt": "저녁, 의사 조시모프와 라주미힌, 문가의 나스타샤, 벽지 꽃을 세며 벽을 보고 누운 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Evening in the same tiny garret room. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, lies on the ragged sofa turned to the wall, staring at the dirty yellow wallpaper with small white flowers. On a chair sits Zosimov, the doctor, a tall, fat man of about twenty-seven with a puffy, colourlessly pale, clean-shaven face and straight whitish-fair hair, in spectacles, a big gold ring on a fat finger, in a wide, foppish light summer coat and light summer trousers; face of a few rough lines. Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, talks excitedly, gesturing. At the door stands Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines, listening. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "조시모프가 원문(27세)보다 나이 들어 보임(의심)."
+ },
+ {
+  "id": "c10707",
+  "at": 7,
+  "to": 7,
+  "alt": "문간에 선 새 옷 차림의 루진, 그를 바라보는 누운 그와 라주미힌·조시모프",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny, low garret room. In the doorway stands Luzhin, a stiff, portly gentleman of forty-five with a cautious, peevish face, in brand-new fashionable clothes of light, youthful colours — a light-brown summer jacket, light trousers and waistcoat, a light cambric tie — dark side-whiskers shaped like two cutlets, a clean-shaven chin, his hair only slightly greying and curled by a barber, holding a brand-new round hat and a pair of lilac gloves in his hands; face of a few rough lines, looking round the low little room with offended surprise. On the ragged sofa Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, unwashed and dishevelled, lies looking back at him. Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, sits unmoving, staring at the newcomer. Zosimov, the doctor, a tall, fat man of about twenty-seven with a puffy, colourlessly pale, clean-shaven face and straight whitish-fair hair, in spectacles, a big gold ring on a fat finger, in a wide, foppish light summer coat and light summer trousers; face of a few rough lines, sits on a chair. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "조시모프가 원문(27세)보다 나이 들어 보임(의심). 루진의 커틀릿 구레나룻은 뚜렷하지 않음."
+ },
+ {
+  "id": "c10708",
+  "at": 8,
+  "to": 8,
+  "alt": "몸을 반쯤 일으켜 외치는 그, 모욕을 지고 나가는 루진",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same tiny garret room. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, has half risen from the sofa, pale and shaking, shouting. Luzhin, a stiff, portly gentleman of forty-five with a cautious, peevish face, in brand-new fashionable clothes of light, youthful colours — a light-brown summer jacket, light trousers and waistcoat, a light cambric tie — dark side-whiskers shaped like two cutlets, a clean-shaven chin, his hair only slightly greying and curled by a barber, holding a brand-new round hat and a pair of lilac gloves in his hands; face of a few rough lines, turns away to the door, stiff and offended, hat in hand. Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines, and Zosimov, the doctor, a tall, fat man of about twenty-seven with a puffy, colourlessly pale, clean-shaven face and straight whitish-fair hair, in spectacles, a big gold ring on a fat finger, in a wide, foppish light summer coat and light summer trousers; face of a few rough lines, look on. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": "네 사람. 루진 바지가 체크무늬(원문은 '밝은 가벼운 바지')."
+ },
+ {
+  "id": "c10709",
+  "at": 9,
+  "to": 9,
+  "alt": "어두운 계단을 내려가며 이야기하는 조시모프와 라주미힌",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A dark, narrow back staircase of a tenement in the evening. Going down the stairs side by side, talking in low voices: Zosimov, the doctor, a tall, fat man of about twenty-seven with a puffy, colourlessly pale, clean-shaven face and straight whitish-fair hair, in spectacles, a big gold ring on a fat finger, in a wide, foppish light summer coat and light summer trousers; face of a few rough lines; and Razumikhin, a tall, thin, black-haired young man, always badly shaven; face of a few rough lines. Deep black shadows. Only these two people. Wide view, the figures fairly small in the space.",
+  "check": "문단 대조 통과."
+ }
+]

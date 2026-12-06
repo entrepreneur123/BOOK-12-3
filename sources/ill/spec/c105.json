@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c10500",
+  "at": 0,
+  "to": 0,
+  "alt": "허름한 선술집, 차 한 잔을 앞에 두고 생각에 사로잡혀 앉은 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A poor, shabby little tavern in Petersburg with low ceiling and plain wooden tables. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, sits alone at a small table with a glass of tea in front of him, lost in a strange thought, staring at nothing. Only one or two other customers far in the background, drawn with a few lines. Wide view, the figures fairly small in the space.",
+  "check": "뒤쪽 손님 2명(작게). 문단 대조 통과."
+ },
+ {
+  "id": "c10501",
+  "at": 1,
+  "to": 2,
+  "alt": "옆 탁자에서 차를 마시며 노파 이야기를 하는 대학생과 젊은 장교, 그 말을 듣고 몸을 떠는 그",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "scene": "The same shabby little tavern; a billiard table in the back. At the next small table sit a student and a young officer, plain; faces of a few rough lines, drinking tea and talking; the student leans forward, gesturing heatedly. At his own table nearby Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, sits half turned away, listening, tense. Only these three people. Wide view, the figures fairly small in the space.",
+  "check": "뒤에 당구대. 세 사람. 문단 대조 통과."
+ },
+ {
+  "id": "c10503",
+  "at": 3,
+  "to": 3,
+  "alt": "초도 켜지 않은 골방, 해진 소파에 쓰러져 누운 그와 수프 그릇을 든 나스타샤",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The tiny, low garret room like a cupboard with peeling yellowish wallpaper and a huge ragged sofa. On the sofa Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, lies heavily as if made of lead, his face to the wall. In the doorway Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines, holds a bowl of soup. Dim light. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": "원문(얼굴을 벽 쪽으로)과 달리 바깥쪽을 보고 누움."
+ },
+ {
+  "id": "c10504",
+  "at": 4,
+  "to": 4,
+  "alt": "볕 드는 안마당, 두 계단 아래로 반쯤 열린 컴컴한 수위실 문 앞에 멈춘 그",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The inner courtyard of a big Petersburg tenement on a bright evening. In the wall, two steps down, the low door of the porter's lodge stands half open; inside only solid black darkness, nothing visible in it. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, stands before the steps, stopped short, looking into the dark doorway. Nobody else in the courtyard. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "수위실 문 안은 검게만 그림, 도끼 없음. 문은 '두 계단 아래'가 아니라 계단 위로 그려짐."
+ },
+ {
+  "id": "c10505",
+  "at": 5,
+  "to": 5,
+  "alt": "큰 집 대문으로 들어서는 높다란 건초 수레, 그 옆에 가려져 들어가는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The deep arched gateway of a huge Petersburg tenement house in the summer evening. A huge cart loaded high with hay is just driving in through the gateway, drawn by one horse, the driver walking beside it. Close beside the cart, half hidden by the hay, Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, slips in through the gateway. Only these figures. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "건초 수레 곁 마부 1명 + 그. 문단 대조 통과."
+ },
+ {
+  "id": "c10506",
+  "at": 6,
+  "to": 8,
+  "alt": "4층 어두운 층계참, 닫힌 문과 양철 초인종 앞에서 숨죽여 귀를 기울이는 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A dark, narrow fourth-floor landing of a back staircase. A plain closed door with a small tin bell on a wire beside it. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, stands close to the closed door, holding his breath, his ear turned to it, listening. Deep black shadows on the stairs below. Nobody else. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "문은 닫힌 채. 6~8문단(살인)은 이 그림 하나로 간접 처리. 무기·피·시신 없음."
+ },
+ {
+  "id": "c10509",
+  "at": 9,
+  "to": 9,
+  "alt": "칠장이들이 비워 둔 2층 빈집, 칠한 바닥의 통과 붓, 열린 문 뒤 그늘에 몸을 붙인 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "An empty, unfurnished flat on the second floor, its door standing wide open onto the stairs. Freshly painted floor; in the middle of the room a small tub and a broken pot of paint with a brush in it. Bare walls. Pressed flat against the wall in the deep shadow behind the open door stands Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, hiding, motionless. Nobody else. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "빈집·통·칠 그릇과 붓, 문 뒤 그늘의 그. 무기·피 없음."
+ }
+]

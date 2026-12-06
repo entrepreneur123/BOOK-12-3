@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c10800",
+  "at": 0,
+  "to": 0,
+  "alt": "새 옷을 입고 해 지는 여덟 시의 거리로 나서는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "About eight in the evening, the sun setting, a hot Petersburg street with plain tall house fronts drawn with few lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, walks out alone, calm and determined. Only two or three passers-by in the distance. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "먼 행인 2명. 문단 대조 통과."
+ },
+ {
+  "id": "c10801",
+  "at": 1,
+  "to": 2,
+  "alt": "가게 앞에서 손풍금에 맞춰 노래하는 열다섯 살 소녀, 동전을 쥐여 주는 그",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "On the paved street before a small shop near the Haymarket: a young black-haired organ-grinder turning a barrel organ, and in front of him on the pavement a girl of about fifteen dressed like a young lady, in a crinoline, a little mantle, gloves and a straw hat with a fire-coloured feather, all old and worn, singing; faces of a few rough lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, stands beside two or three listeners, holding out a five-kopeck coin to the girl. Only these few people. Wide view, the figures fairly small in the space.",
+  "check": "청중 2명(노파·노인). 문단 대조 통과."
+ },
+ {
+  "id": "c10803",
+  "at": 3,
+  "to": 5,
+  "alt": "음식점 ‘수정궁’, 신문 더미를 앞에 두고 자묘토프와 마주 앉아 노려보는 그",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A tavern-restaurant room with small tables, a window onto the street. At a table with a glass of tea and a pile of old newspapers sits Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, leaning close across the table, staring; opposite him sits Zametov, the police clerk, a very young man of about twenty-two with a swarthy, mobile face that looks older than his years, dressed fashionably like a fop, his hair parted at the back, combed and pomaded, many rings on his white well-scrubbed fingers and gold chains on his waistcoat; face of a few rough lines, gone white as the tablecloth, drawing back. Only one waiter far in the background. Wide view, the figures fairly small in the space.",
+  "check": "오른쪽 아래 서명을 지움. 뒤쪽 급사 1명, 창밖 행인 몇."
+ },
+ {
+  "id": "c10806",
+  "at": 6,
+  "to": 6,
+  "alt": "저무는 노을, 운하 다리 난간에 팔꿈치를 괸 그와 강둑에 몰려드는 사람들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Dusk on a bridge over a Petersburg canal, the last pink light of sunset, the black water below. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, leans with both elbows on the railing in the middle of the bridge. On both embankments people are running together and gathering at the edge, looking down at the canal and pointing. The water surface is calm and empty; nothing and nobody in the water. No domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": "투신 장면 자체는 그리지 않음: 물은 비어 있고 양쪽 둑의 사람들만. 먼 지붕에 작은 막대 몇 개."
+ },
+ {
+  "id": "c10807",
+  "at": 7,
+  "to": 7,
+  "alt": "노파의 집, 누런 벽지를 흰 새 벽지로 바르는 일꾼 둘과 문간에 선 그",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The old pawnbroker's flat, now empty of furniture, the door standing open. Two workmen, plain, simply dressed, are pasting new white wallpaper with little lilac flowers over the old yellow, worn wallpaper; one stands on a low stool. In the doorway stands Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, looking at the new wallpaper with hostility. Only these three people. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "일꾼 둘(하나는 걸상 위)과 문간의 그. 무기·피 없음."
+ },
+ {
+  "id": "c10808",
+  "at": 8,
+  "to": 8,
+  "alt": "어둑해지는 네거리 한가운데의 그, 이백 걸음 앞 마차를 둘러싼 사람들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Dusk at a crossroads in Petersburg, plain house fronts drawn with few lines. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, in cheap, plain second-hand clothes — light grey summer woollen trousers and a waistcoat — and a cheap, quite ordinary peaked cap; face of a few rough lines, stands alone in the middle of the crossroads on the stone paving, looking round. Far ahead, about two hundred paces away, in the deepening darkness, a small group of people crowds round a carriage standing in the middle of the street, drawn small with a few lines. No domes, no spires. No weapon, no blood, no bodies, no violence anywhere in the picture. Wide view, the figures fairly small in the space.",
+  "check": "먼 마차 둘레의 사람들은 작게만, 다친 사람은 보이지 않음."
+ }
+]
