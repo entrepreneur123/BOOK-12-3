@@ -73,6 +73,7 @@ def main():
     ap.add_argument('--mode', choices=['oil', 'etch'], required=True)
     ap.add_argument('--width', type=int, default=1280)
     ap.add_argument('--seed', type=int, default=7)
+    ap.add_argument('--quality', type=int, default=70)
     a = ap.parse_args()
     img = cv2.imread(a.src, cv2.IMREAD_COLOR)
     if img is None: raise SystemExit('그림을 읽지 못함: ' + a.src)
@@ -80,7 +81,8 @@ def main():
         img = cv2.resize(img, (a.width, round(img.shape[0] * a.width / img.shape[1])), interpolation=cv2.INTER_AREA)
     rng = np.random.default_rng(a.seed)
     out = oil(img, rng) if a.mode == 'oil' else etch(img, rng)
-    cv2.imwrite(a.out, out, [cv2.IMWRITE_WEBP_QUALITY, 86])
+    from PIL import Image   # 판화 결이 잘아 q86은 장당 ~430KB → 기본 q70·method 6(약 15% 줄어듦, 눈으로 차이 없음)
+    Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB)).save(a.out, 'WEBP', quality=a.quality, method=6)
     print(a.out, out.shape[1], 'x', out.shape[0])
 
 
