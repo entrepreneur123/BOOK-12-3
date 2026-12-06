@@ -13,7 +13,11 @@
 | 개츠비 | `app/book-gatsby.js` | `gb`(새 삽화), 예전 명화 `g*` | `sources/gatsby-*.json`, `sources/ill/spec/gb*.json`, `app/img/gb*`·`g*`, `app/img/b/` 같은 이름, `app/img/cast/gb*` |
 | 싯다르타 | `app/book-siddhartha.js` | `sd` | `sources/siddhartha-*.json`, `sources/ill/spec/sd*.json`, `app/img/sd*`, `app/img/b/sd*`, `app/img/cast/sd*` |
 | 인간 실격 | `app/book-ningen.js` | `nn` | `sources/ningen-*.json`, `sources/ill/spec/nn*.json`, `app/img/nn*`, `app/img/b/nn*`, `app/img/cast/nn*` |
+| 신곡(12-06~) | `app/book-commedia.js` | `dc` | `sources/commedia-*.json`, `sources/ill/spec/dc*.json`, `sources/ill/samples/commedia/`, `app/img/dc*`, `app/img/b/dc*`, `app/img/cast/dc*` |
+| 죄와 벌 1(12-06~) | `app/book-crime1.js` | `c1` | `sources/crime1-*.json`, `sources/ill/spec/c1*.json`, `app/img/c1*`, `app/img/b/c1*` + **두 권이 함께 쓰는 것**: `sources/crime-*.json`(화풍·인물 공통 기록), `sources/ill/samples/crime/`, `app/img/cast/cr*`(초상) |
+| 죄와 벌 2(12-06~) | `app/book-crime2.js` | `c2` | `sources/crime2-*.json`, `sources/ill/spec/c2*.json`, `app/img/c2*`, `app/img/b/c2*` (화풍·초상은 1권 세션이 정한 것을 그대로 쓴다) |
 
+- 새 책 세션(신곡·죄와 벌 1·2, 12-06~)은 `app/index.html`에 자기 `<script>` 한 줄만 더한다. 원문 언어 키 `q.it`·`q.ru`와 여러 권 책(`BOOK.vol={n,of,prev,next}`: 책 소개에 ‘전 2권 중 1권’, 마지막 장과 책을 덮으며에 ‘이어서 2권 읽기’)은 12-06에 미리 넣어 두었다. 화면이 더 필요하면 직접 고치지 말고 사용자 보고에 적는다.
 - **`app/index.html`(리더·카메라·전환)은 데미안 세션만 고친다.** 사용자 요청 ①②(확대 위치·부드러운 전환)는 데미안 세션이 먼저 해서 푸시한다. 다른 세션은 화면 문제를 찾으면 고치지 말고 데미안 세션에 `send_message`로 알린다(무엇이, 어느 책 몇 장 몇 문단, 어느 기기에서, 스크린샷 경로 대신 말로).
 - 함께 쓰는 도구(`scripts/*.py`, `sources/ill/tools/*.py`)를 고쳐야 하면, 다른 책을 깨뜨리지 않게 고치고(새 접두어를 받게 하는 식), 커밋 메시지에 적는다.
 - 함께 쓰는 기록(`sources/music.json`, `sources/cast/portraits.json`, `sources/ill/prompts-v2.json`, `sources/ill/styles-v2.json`, `PLAYBOOK.md`, `CLAUDE.md`)은 **자기 책 항목만 더하거나 고친다.** 남의 항목을 지우지 않는다.

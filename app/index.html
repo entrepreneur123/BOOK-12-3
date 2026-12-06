@@ -381,6 +381,10 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .nm{font-weight:600;text-decoration:underline 1px;text-decoration-color:color-mix(in srgb,currentColor 42%,transparent);text-underline-offset:.34em;text-decoration-skip-ink:auto;border-radius:2px;cursor:pointer}
 .nm.on,.nm:hover{text-decoration-color:currentColor}
 .nm:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+/* 다시 나오는 이름: 표시 없이 누르면 인물 카드. 카드가 열린 동안만 옅게 */
+.nr{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:transparent}
+.nr.on{background:color-mix(in srgb,currentColor 14%,transparent)}
+.glc .gf .gh{display:block;margin-bottom:6px;font-size:12.5px;opacity:.7}
 .glc .wh{display:flex;align-items:center;gap:12px;margin:4px 0 10px}
 .glc .wh .av{display:grid;place-items:center;flex:none;width:52px;height:52px;overflow:hidden;border-radius:50%;background:#efeae2;color:#1d1c1b;font:600 19px/1 var(--serif)}
 .glc .wh .av img{width:100%;height:100%;object-fit:cover}
@@ -452,6 +456,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 장 머리(12-06): 장면의 때·곳과 '지난 이야기'(편집부가 쓴 앞 장 요약). 처음 읽는 사람이 어디서 무슨 일이 이어지는지 잡도록 */
 .txt h2:has(+.lead){margin-bottom:18px}
 .lead{margin:0 0 2.6em}
+.bi .vol{margin-top:6px;font-size:13.5px;color:var(--mute)}.bi .vol a{text-decoration:underline;text-underline-offset:3px}
 .lead .when{display:flex;align-items:center;gap:10px;margin:0 0 14px;font:500 13px/1.5 var(--ui);letter-spacing:.04em;color:var(--rmute)}
 .lead .when::before{content:"";width:22px;height:1px;background:currentColor;opacity:.7}
 .lead .prev{margin:0;padding:12px 16px 13px;border-radius:12px;background:var(--rcard);border:1px solid var(--rline);font:14.5px/1.75 var(--ui);color:var(--rink)}
@@ -682,7 +687,9 @@ const stats=b=>{const t=pagesOf(b).reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,
 /* 책마다 따로 저장(데미안은 1판과 같은 이름을 그대로 써서 읽던 위치가 이어진다) */
 const kk=(k,b=B)=>b.id==='demian'?k:k+':'+b.id;
 const readHref=(n,b=B)=>`#read-${b.id}-${n}`;
-const orig=q=>q.de||q.en||q.ja||'';
+const orig=q=>q.de||q.en||q.ja||q.it||q.ru||'';
+/* 여러 권으로 나눈 책(BOOK.vol={n,of,prev,next}): 앞뒤 권 */
+const volOf=(b,k)=>b.vol&&b.vol[k]&&BOOKS[b.vol[k]];
 let B,PAGES,SC,TR;
 /* 장마다 그림 여러 장: pics=[{at:문단 번호, img, cap, f:[x,y], m:움직임, fx:입자}]. 글을 내리다 그 문단에 닿으면 위 그림이 바뀐다 */
 function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||(!b.cover.img?[]:[{at:0,img:b.cover.img,cap:b.cover.cap,alt:b.cover.alt,fx:b.cover.fx,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}]);
@@ -707,15 +714,21 @@ const GLK={종교:'종교',시대:'시대 배경',말뜻:'말뜻',흐름:'그 �
    같은 자리에 풀이가 있으면 인물 카드에 풀이를 함께 싣는다 */
 const NMB=/[가-힣A-Za-z]/;
 function anchorOf(c){const w=c.w||c.n,b=w.indexOf('|');return b<0?{s:w,n:w.length}:{s:w.replace('|',''),n:b}}
+/* 다시 나오는 인물(12-06, 킨들 X-Ray처럼): 이미 나온 인물(cast.ch ≤ 이 장)의 이름 꼴(cast.a)을 누르면 같은 인물 카드.
+   글에는 아무 표시도 하지 않는다(밑줄투성이가 되지 않게). 긴 이름부터 잡아 겹치지 않게 */
+let ALB=null,ALS=[];
 function glossify(t,i){
- const hits=[];
+ const hits=[];if(ALB!==B){ALB=B;ALS=(B.cast||[]).flatMap((c,ci)=>(c.a||[]).map(w=>({w,ci}))).sort((x,y)=>y.w.length-x.w.length)}
  (B.cast||[]).forEach((c,ci)=>{if(c.ch!==i||nmSeen.has(ci))return;const a=anchorOf(c);let k=-1;
   while((k=t.indexOf(a.s,k+1))>=0){if(k&&NMB.test(t[k-1]))continue;if(hits.some(h=>k<h.e&&k+a.n>h.s))continue;hits.push({s:k,e:k+a.n,c:ci});nmSeen.add(ci);break}});
  (B.gloss||[]).forEach((g,j)=>{if(glSeen.has(j)||(g.ch&&g.ch!==i))return;const k=t.indexOf(g.w);if(k<0)return;const o=hits.find(h=>k<h.e&&k+g.w.length>h.s);
   if(o){if(o.c!==undefined&&o.g===undefined){o.g=j;glSeen.add(j)}return}hits.push({s:k,e:k+g.w.length,j});glSeen.add(j)});
+ for(const a of ALS){if(B.cast[a.ci].ch>i)continue;let k=-1;
+  while((k=t.indexOf(a.w,k+1))>=0){if(k&&NMB.test(t[k-1]))continue;if(hits.some(h=>k<h.e&&k+a.w.length>h.s))continue;hits.push({s:k,e:k+a.w.length,r:a.ci})}}
  if(!hits.length)return esc(t);hits.sort((a,b)=>a.s-b.s);let o='',at=0;
  for(const h of hits){const w=esc(t.slice(h.s,h.e));o+=esc(t.slice(at,h.s))+(h.c!==undefined
   ?`<span class="nm" tabindex="0" role="button" aria-haspopup="dialog" data-c="${h.c}"${h.g!==undefined?` data-g="${h.g}"`:''}>${w}</span>`
+  :h.r!==undefined?`<span class="nr" data-c="${h.r}">${w}</span>`
   :`<span class="gl" tabindex="0" role="button" aria-haspopup="dialog" data-g="${h.j}">${w}</span>`);at=h.e}
  return o+esc(t.slice(at));
 }
@@ -746,7 +759,7 @@ function stageHTML(c,i){
 const MDEF=[['drift',.5,.14,.7,.2,.0022,1],['light',.5,.45,.35,.3,0,.5,.18]];
 function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
  if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2>${B.title}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
-  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다.</p>
+  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 그 뒤로도 이름을 누르면 언제든 다시 볼 수 있어요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다.</p>
   ${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}<div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button>${Object.keys(TR).length?'<button class="btn line" type="button" data-mtoggle>음악과 함께 읽기</button>':''}</div>`;
  const at=c.qAt??c.p.length,sp=c.spots||[],brk=c.brk||[],nx=PAGES[i+1];
  const lead=c.when||c.prev?`<div class="lead">${c.when?`<p class="when">${esc(c.when)}</p>`:''}${c.prev?`<p class="prev"><b>지난 이야기</b>${esc(c.prev)}</p>`:''}</div>`:'';
@@ -756,7 +769,7 @@ function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
   (at>=c.p.length?quote(c.q,i):'')+
   `<aside class="note"><p class="nl">지금, 나에게<span>편집자의 글</span>${saveBtn(key(i,'n'),'이 해설')}</p><p>${esc(c.note)}</p></aside>`+
   (nx?`<button class="nx" type="button" data-go="${i+1}"><span><small>다음 장 · ${ROM[i+1]}</small><b>${esc(nx.t)}</b>${nx.q?`<i>“${esc(nx.q.ko)}”</i>`:''}</span>${IC.arrow}</button>`
-   :`<a class="nx" href="#end-${B.id}"><span><small>마지막 장을 덮었어요</small><b>책을 덮으며 · 다른 독자들의 후기</b></span>${IC.arrow}</a>`);
+   :(volOf(B,'next')?`<a class="nx" href="${readHref(1,volOf(B,'next'))}"><span><small>${B.vol.n}권을 덮었어요 · 이어서</small><b>『${esc(volOf(B,'next').title)}』 읽기</b></span>${IC.arrow}</a>`:'')+`<a class="nx" href="#end-${B.id}"><span><small>마지막 장을 덮었어요</small><b>책을 덮으며 · 다른 독자들의 후기</b></span>${IC.arrow}</a>`);
 }
 /* ---- 리더 상태 ---- */
 const reader=$('#v-read'),stage=$('#stage'),txt=$('#txt'),scroller=$('#scroller');
@@ -1019,7 +1032,7 @@ reader.addEventListener('pointerup',swStop);reader.addEventListener('pointercanc
 reader.addEventListener('click',e=>{if(performance.now()-swEnd<350){e.stopPropagation();e.preventDefault()}},true);
 /* 형광펜 낱말을 누르면 풀이. 손가락으로 스크롤하다 멈추려고 누른 것은 풀이를 열지 않는다(스크롤 직후 0.35초) */
 scroller.addEventListener('click',e=>{
- const gl=e.target.closest('.gl,.nm');if(gl){e.stopPropagation();if(e.detail&&performance.now()-lastScrollT<350)return;gl.classList.contains('nm')?openWho(+gl.dataset.c,gl):openGloss(gl);return}
+ const gl=e.target.closest('.gl,.nm,.nr');if(gl){e.stopPropagation();if(e.detail&&performance.now()-lastScrollT<350)return;gl.dataset.c!==undefined?openWho(+gl.dataset.c,gl):openGloss(gl);return}
  const g=e.target.closest('[data-go]');if(g)turn(+g.dataset.go);
 });
 scroller.addEventListener('keydown',e=>{const gl=e.target.closest('.gl,.nm');if(gl&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();gl.classList.contains('nm')?openWho(+gl.dataset.c,gl):openGloss(gl)}});
@@ -1027,20 +1040,20 @@ scroller.addEventListener('keydown',e=>{const gl=e.target.closest('.gl,.nm');if(
 const glc=document.createElement('div');glc.className='glc';glc.setAttribute('role','dialog');glc.setAttribute('aria-modal','false');glc.hidden=true;
 let glFrom=null;
 function openGloss(el){const g=(B.gloss||[])[+el.dataset.g];if(!g)return;if(!glc.isConnected)reader.appendChild(glc);
- $$('.gl.on,.nm.on').forEach(x=>x.classList.remove('on'));el.classList.add('on');glFrom=el;
+ $$('.gl.on,.nm.on,.nr.on').forEach(x=>x.classList.remove('on'));el.classList.add('on');glFrom=el;
  glc.innerHTML=`<p class="gk">${esc(GLK[g.k]||'풀이')}<button class="ib" type="button" data-glx aria-label="닫기">${IC.close}</button></p><h4>${esc(g.w)}</h4><p>${esc(g.d)}</p><p class="gf">편집부 풀이</p>`;
  glc.setAttribute('aria-label',g.w+' 풀이');glc.hidden=false;requestAnimationFrame(()=>glc.classList.add('open'));glc.querySelector('[data-glx]').focus({preventScroll:true})}
-function closeGloss(back){if(glc.hidden)return;glc.classList.remove('open');$$('.gl.on,.nm.on').forEach(x=>x.classList.remove('on'));setTimeout(()=>{if(!glc.classList.contains('open'))glc.hidden=true},260);if(back&&glFrom)glFrom.focus({preventScroll:true});glFrom=null}
+function closeGloss(back){if(glc.hidden)return;glc.classList.remove('open');$$('.gl.on,.nm.on,.nr.on').forEach(x=>x.classList.remove('on'));setTimeout(()=>{if(!glc.classList.contains('open'))glc.hidden=true},260);if(back&&glFrom)glFrom.focus({preventScroll:true});glFrom=null}
 /* 인물 카드: 처음 나오는 이름이나 그림 위 인물 자막을 누르면. 초상·이름·원어·역할·소개(등장인물 목록과 같은 글), 같은 자리의 풀이가 있으면 함께 */
 const avHTML=c=>c.img?`<img src="${c.img}" alt="" width="56" height="56" decoding="async">`:esc(avOf(c.n));
 function openWho(ci,el){const c=(B.cast||[])[ci];if(!c)return;if(!glc.isConnected)reader.appendChild(glc);
- $$('.gl.on,.nm.on').forEach(x=>x.classList.remove('on'));if(el)el.classList.add('on');glFrom=el||null;
+ $$('.gl.on,.nm.on,.nr.on').forEach(x=>x.classList.remove('on'));if(el)el.classList.add('on');glFrom=el||null;
  const g=el&&el.dataset.g!==undefined?(B.gloss||[])[+el.dataset.g]:null;
- glc.innerHTML=`<p class="gk">${c.ch===cur?'이 장에서 처음 나오는 인물':'등장인물'}<button class="ib" type="button" data-glx aria-label="닫기">${IC.close}</button></p><div class="wh"><span class="av" aria-hidden="true">${avHTML(c)}</span><div><h4>${esc(c.n)}<small lang="${B.lang}">${esc(c.o)}</small></h4><p class="r">${esc(c.r)}</p></div></div><p>${esc(c.d)}</p>${g?`<p class="gx"><b>편집부 풀이</b>${esc(g.d)}</p>`:''}<p class="gf"><button type="button" data-allcast>읽은 데까지 나온 인물 모두 보기</button></p>`;
+ glc.innerHTML=`<p class="gk">${c.ch===cur?'이 장에서 처음 나오는 인물':'등장인물'}<button class="ib" type="button" data-glx aria-label="닫기">${IC.close}</button></p><div class="wh"><span class="av" aria-hidden="true">${avHTML(c)}</span><div><h4>${esc(c.n)}<small lang="${B.lang}">${esc(c.o)}</small></h4><p class="r">${esc(c.r)}</p></div></div><p>${esc(c.d)}</p>${g?`<p class="gx"><b>편집부 풀이</b>${esc(g.d)}</p>`:''}<p class="gf">${c.a&&c.a.length?'<span class="gh">뒤에서도 이름을 누르면 이 소개가 다시 떠요</span>':''}<button type="button" data-allcast>읽은 데까지 나온 인물 모두 보기</button></p>`;
  glc.setAttribute('aria-label',c.n+' 소개');glc.hidden=false;requestAnimationFrame(()=>glc.classList.add('open'));glc.querySelector('[data-glx]').focus({preventScroll:true})}
 glc.addEventListener('click',e=>{if(e.target.closest('[data-glx]'))closeGloss(true);else if(e.target.closest('[data-allcast]')){closeGloss(false);tocTab='cast';$('#tocList').innerHTML=tocHTML();sheet($('#sToc'),true)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!glc.hidden)closeGloss(true)});
-document.addEventListener('pointerdown',e=>{if(!glc.hidden&&!glc.contains(e.target)&&!e.target.closest('.gl,.nm,.wi'))closeGloss(false)});
+document.addEventListener('pointerdown',e=>{if(!glc.hidden&&!glc.contains(e.target)&&!e.target.closest('.gl,.nm,.nr,.wi'))closeGloss(false)});
 function hidePop(){$$('.o.open').forEach(x=>{x.classList.remove('open');x.setAttribute('aria-expanded','false')})}
 let rsT;addEventListener('resize',()=>{if(reader.hidden)return;clearTimeout(rsT);rsT=setTimeout(()=>{const f=frac();if(layout())scroller.scrollTop=f*(scroller.scrollHeight-scroller.clientHeight);reaim();Live.resize();FX.resize();onScroll()},150)});
 /* 등장인물: 이름 첫 글자 동그라미 + 이름·원어·역할·소개. 리더에서는 지금까지 읽은 장에 나온 인물만 */
@@ -1365,7 +1378,7 @@ function renderBook(){
  const p=progOf(B),st=stats(B);
  $('#v-book').innerHTML=`
  <section class="bi">${COVER()}
-  <div><span class="tag">${esc(B.tag)}</span><h1>${B.title}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>
+  <div><span class="tag">${esc(B.tag)}</span><h1>${B.title}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>${B.vol?`<p class="vol">전 ${B.vol.of}권 중 ${B.vol.n}권${volOf(B,'prev')?` · <a href="#book-${B.vol.prev}">${B.vol.n-1}권 『${esc(volOf(B,'prev').title)}』</a>`:''}${volOf(B,'next')?` · <a href="#book-${B.vol.next}">${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』</a>`:''}</p>`:''}
    <div class="facts"><div><b>${B.ch.length}장</b><span>${B.cover.img?'장마다 그림':'그림은 준비 중'}</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
    <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a><a class="btn sub" href="#end-${B.id}-cast">등장인물</a></div></div>
  </section>
@@ -1406,6 +1419,7 @@ function renderEnd(tab){
  $('#v-end').innerHTML=`
  <section class="fin">${COVER()}<div><small>${done?'책을 덮으며':'독자 후기 · 책을 덮으며'}</small><h1>${done?`『${B.title}』${eul(B.title)} 다 읽었어요`:`『${B.title}』`}</h1>
   <p class="st">${done?`${B.ch.length}개의 장 · 약 ${st.pages}쪽 · 밑줄 ${nSaved}개`:`${progOf(B).done?`${Math.max(0,...store.get(kk('visited'),[0]))} / ${B.ch.length}장까지 읽었어요`:'아직 읽기 전이에요'} · <a href="${readHref(progOf(B).pos)}" style="text-decoration:underline;text-underline-offset:3px">${progOf(B).started?'이어 읽기':'읽기 시작'}</a>`}</p>
+  ${done&&volOf(B,'next')?`<p class="st"><a class="btn" href="${readHref(1,volOf(B,'next'))}">이어서 ${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』 읽기</a></p>`:''}
   <div class="rate"><span>이 책은 어땠나요?</span><span class="stars" role="radiogroup" aria-label="별점">${[1,2,3,4,5].map(k=>`<button type="button" role="radio" data-star="${k}" aria-checked="${k<=mine}" aria-label="별 ${k}개">${STAR}</button>`).join('')}</span></div></div></section>
  <nav class="etab" role="tablist" aria-label="책을 덮으며">${[['rv','독자 후기'],['aft','줄거리·해석'],['cast','등장인물']].map(([k,t])=>`<button type="button" role="tab" data-etab="${k}" aria-selected="${endTab===k}">${t}</button>`).join('')}</nav>
  <div id="endP"></div>`;
