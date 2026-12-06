@@ -1,5 +1,5 @@
 {
- "_note": "등장인물 초상: 책 삽화에서 그 인물이 나온 장면의 얼굴을 잘라 쓴다(새 그림 아님). from=원본 그림, crop=[x,y,변] 원본 픽셀",
+ "_note": "등장인물 초상(2026-12-06부터 모든 인물): 책 삽화에 그 인물의 얼굴이 있으면 잘라 쓴다(from=원본 그림, crop=[x,y,변] 원본 픽셀). 삽화에 없으면 그 책의 확정 화풍으로 새로 그린다(gen: 생성 → scripts/<medium>로 책 화풍 후처리 → 얼굴 기준 정사각형으로 잘라 192px). 생성 프롬프트에는 원문·본문에 있는 외모만 쓰고, 묘사가 없는 인물은 직업·처지만 적는다(머리색·수염·소지품을 지어내지 않음). 죄와 벌 1·2권은 같은 cr 초상을 함께 쓴다.",
  "demian": [
   {
    "n": "에밀 싱클레어",
@@ -171,6 +171,707 @@
     357,
     273,
     151
+   ]
+  }
+ ],
+ "gatsby": [
+  {
+   "n": "닉 캐러웨이",
+   "img": "img/cast/gb00.webp",
+   "from": "gb0313",
+   "crop": [
+    534,
+    172,
+    335
+   ]
+  },
+  {
+   "n": "제이 개츠비",
+   "img": "img/cast/gb01.webp",
+   "from": "gb0306",
+   "crop": [
+    354,
+    160,
+    342
+   ]
+  },
+  {
+   "n": "데이지 뷰캐넌",
+   "img": "img/cast/gb02.webp",
+   "from": "gb0106",
+   "crop": [
+    451,
+    151,
+    239
+   ]
+  },
+  {
+   "n": "톰 뷰캐넌",
+   "img": "img/cast/gb03.webp",
+   "from": "gb0107",
+   "crop": [
+    952,
+    162,
+    326
+   ]
+  },
+  {
+   "n": "조던 베이커",
+   "img": "img/cast/gb04.webp",
+   "from": "gb0110",
+   "crop": [
+    432,
+    55,
+    186
+   ]
+  },
+  {
+   "n": "머틀 윌슨",
+   "img": "img/cast/gb05.webp",
+   "from": "gb0208",
+   "crop": [
+    605,
+    52,
+    296
+   ]
+  },
+  {
+   "n": "조지 윌슨",
+   "img": "img/cast/gb06.webp",
+   "from": "gb0712",
+   "crop": [
+    199,
+    97,
+    197
+   ]
+  },
+  {
+   "n": "캐서린",
+   "img": "img/cast/gb07.webp",
+   "from": "gb0207",
+   "crop": [
+    320,
+    120,
+    250
+   ]
+  },
+  {
+   "n": "마이어 울프심",
+   "img": "img/cast/gb08.webp",
+   "from": "gb0404",
+   "crop": [
+    216,
+    166,
+    269
+   ]
+  },
+  {
+   "n": "댄 코디",
+   "img": "img/cast/gb09.webp",
+   "gen": "gb_cody",
+   "post": "scripts/medium_gatsby.py --mode A",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "클립스프링어",
+   "img": "img/cast/gb10.webp",
+   "gen": "gb_klip",
+   "post": "scripts/medium_gatsby.py --mode A",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "헨리 C. 개츠",
+   "img": "img/cast/gb11.webp",
+   "gen": "gb_gatz",
+   "post": "scripts/medium_gatsby.py --mode A",
+   "crop": [
+    33,
+    0,
+    952
+   ]
+  }
+ ],
+ "ningen": [
+  {
+   "n": "‘나’",
+   "img": "img/cast/nn00.webp",
+   "from": "nn1302",
+   "crop": [
+    270,
+    260,
+    300
+   ]
+  },
+  {
+   "n": "오바 요조",
+   "img": "img/cast/nn01.webp",
+   "gen": "nn_yozo",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    220,
+    0,
+    756
+   ]
+  },
+  {
+   "n": "아버지",
+   "img": "img/cast/nn02.webp",
+   "gen": "nn_father",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    143,
+    61,
+    737
+   ]
+  },
+  {
+   "n": "다케이치",
+   "img": "img/cast/nn03.webp",
+   "gen": "nn_takeichi",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    122,
+    0,
+    901
+   ]
+  },
+  {
+   "n": "호리키 마사오",
+   "img": "img/cast/nn04.webp",
+   "gen": "nn_horiki",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    0,
+    0,
+    970
+   ]
+  },
+  {
+   "n": "쓰네코",
+   "img": "img/cast/nn05.webp",
+   "gen": "nn_tsuneko",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    227,
+    0,
+    669
+   ]
+  },
+  {
+   "n": "넙치(시부타)",
+   "img": "img/cast/nn06.webp",
+   "gen": "nn_flatfish",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    143,
+    61,
+    737
+   ]
+  },
+  {
+   "n": "시즈코",
+   "img": "img/cast/nn07.webp",
+   "gen": "nn_shizuko",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    150,
+    0,
+    705
+   ]
+  },
+  {
+   "n": "시게코",
+   "img": "img/cast/nn08.webp",
+   "gen": "nn_shigeko",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    143,
+    61,
+    737
+   ]
+  },
+  {
+   "n": "교바시의 마담",
+   "img": "img/cast/nn09.webp",
+   "gen": "nn_madam",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    206,
+    70,
+    643
+   ]
+  },
+  {
+   "n": "요시코",
+   "img": "img/cast/nn10.webp",
+   "gen": "nn_yoshiko",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    180,
+    26,
+    788
+   ]
+  },
+  {
+   "n": "약국의 부인",
+   "img": "img/cast/nn11.webp",
+   "gen": "nn_pharm",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    16,
+    15,
+    737
+   ]
+  },
+  {
+   "n": "데쓰",
+   "img": "img/cast/nn12.webp",
+   "gen": "nn_tetsu",
+   "post": "scripts/medium_ningen.py",
+   "crop": [
+    94,
+    0,
+    929
+   ]
+  }
+ ],
+ "commedia": [
+  {
+   "n": "단테",
+   "img": "img/cast/dc00.webp",
+   "gen": "dc_dante",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    160,
+    0,
+    855
+   ]
+  },
+  {
+   "n": "베르길리우스",
+   "img": "img/cast/dc01.webp",
+   "gen": "dc_virgil",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    238,
+    49,
+    648
+   ]
+  },
+  {
+   "n": "베아트리체",
+   "img": "img/cast/dc02.webp",
+   "gen": "dc_beatrice",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    138,
+    34,
+    621
+   ]
+  },
+  {
+   "n": "프란체스카",
+   "img": "img/cast/dc03.webp",
+   "gen": "dc_francesca",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    14,
+    100,
+    492
+   ]
+  },
+  {
+   "n": "파리나타",
+   "img": "img/cast/dc04.webp",
+   "gen": "dc_farinata",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    269,
+    0,
+    427
+   ]
+  },
+  {
+   "n": "오디세우스",
+   "img": "img/cast/dc05.webp",
+   "gen": "dc_ulisse",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    143,
+    61,
+    737
+   ]
+  },
+  {
+   "n": "우골리노",
+   "img": "img/cast/dc06.webp",
+   "gen": "dc_ugolino",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    210,
+    0,
+    664
+   ]
+  },
+  {
+   "n": "루시퍼",
+   "img": "img/cast/dc07.webp",
+   "gen": "dc_lucifer",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    252,
+    179,
+    528
+   ]
+  },
+  {
+   "n": "카토",
+   "img": "img/cast/dc08.webp",
+   "gen": "dc_cato",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    283,
+    55,
+    470
+   ]
+  },
+  {
+   "n": "카셀라",
+   "img": "img/cast/dc09.webp",
+   "gen": "dc_casella",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    186,
+    37,
+    498
+   ]
+  },
+  {
+   "n": "만프레디",
+   "img": "img/cast/dc10.webp",
+   "gen": "dc_manfredi",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    186,
+    0,
+    669
+   ]
+  },
+  {
+   "n": "오데리시",
+   "img": "img/cast/dc11.webp",
+   "gen": "dc_oderisi",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    514,
+    165,
+    485
+   ]
+  },
+  {
+   "n": "피카르다",
+   "img": "img/cast/dc12.webp",
+   "gen": "dc_piccarda",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    30,
+    37,
+    822
+   ]
+  },
+  {
+   "n": "카차구이다",
+   "img": "img/cast/dc13.webp",
+   "from": "dc1204",
+   "crop": [
+    618,
+    0,
+    260
+   ]
+  },
+  {
+   "n": "베르나르도",
+   "img": "img/cast/dc14.webp",
+   "gen": "dc_bernardo",
+   "post": "scripts/medium_commedia.py --mode tempera",
+   "crop": [
+    185,
+    0,
+    651
+   ]
+  }
+ ],
+ "crime": [
+  {
+   "n": "라스콜니코프",
+   "img": "img/cast/cr00.webp",
+   "gen": "cr_rask",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "알료나 이바노브나",
+   "img": "img/cast/cr01.webp",
+   "gen": "cr_alena",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "마르멜라도프",
+   "img": "img/cast/cr02.webp",
+   "gen": "cr_marm",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "카테리나 이바노브나",
+   "img": "img/cast/cr03.webp",
+   "gen": "cr_kat",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    105,
+    0,
+    889
+   ]
+  },
+  {
+   "n": "소냐",
+   "img": "img/cast/cr04.webp",
+   "gen": "cr_sonya",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "나스타샤",
+   "img": "img/cast/cr05.webp",
+   "gen": "cr_nast",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "풀헤리야 알렉산드로브나",
+   "img": "img/cast/cr06.webp",
+   "gen": "cr_mother",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "두냐",
+   "img": "img/cast/cr07.webp",
+   "gen": "cr_dunya",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    56.143125000000055,
+    0,
+    967
+   ]
+  },
+  {
+   "n": "스비드리가일로프",
+   "img": "img/cast/cr08.webp",
+   "gen": "cr_svid",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "마르파 페트로브나",
+   "img": "img/cast/cr09.webp",
+   "gen": "cr_marfa",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "루진",
+   "img": "img/cast/cr10.webp",
+   "gen": "cr_luzhin",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    45,
+    0,
+    963
+   ]
+  },
+  {
+   "n": "라주미힌",
+   "img": "img/cast/cr11.webp",
+   "gen": "cr_razu",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    38,
+    0,
+    921
+   ]
+  },
+  {
+   "n": "리자베타",
+   "img": "img/cast/cr12.webp",
+   "gen": "cr_liza",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1003
+   ]
+  },
+  {
+   "n": "일리야 페트로비치",
+   "img": "img/cast/cr13.webp",
+   "gen": "cr_ilya",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    34,
+    0,
+    924
+   ]
+  },
+  {
+   "n": "니코딤 포미치",
+   "img": "img/cast/cr14.webp",
+   "gen": "cr_nikodim",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "자묘토프",
+   "img": "img/cast/cr15.webp",
+   "gen": "cr_zam",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    68,
+    0,
+    884
+   ]
+  },
+  {
+   "n": "조시모프",
+   "img": "img/cast/cr16.webp",
+   "gen": "cr_zosimov",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    211,
+    6,
+    624
+   ]
+  },
+  {
+   "n": "포르피리",
+   "img": "img/cast/cr17.webp",
+   "gen": "cr_porfiry",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "미콜카",
+   "img": "img/cast/cr18.webp",
+   "gen": "cr_mikolka",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "폴레치카",
+   "img": "img/cast/cr19.webp",
+   "gen": "cr_polenka",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    45.79562499999997,
+    0,
+    978
+   ]
+  },
+  {
+   "n": "레베쟈트니코프",
+   "img": "img/cast/cr20.webp",
+   "gen": "cr_lebez",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "아말리야 이바노브나",
+   "img": "img/cast/cr21.webp",
+   "gen": "cr_amalia",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    1024
+   ]
+  },
+  {
+   "n": "카페르나우모프",
+   "img": "img/cast/cr22.webp",
+   "gen": "cr_kaper",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    0,
+    0,
+    999
+   ]
+  },
+  {
+   "n": "레슬리히 부인",
+   "img": "img/cast/cr23.webp",
+   "gen": "cr_resslich",
+   "post": "scripts/medium_crime.py --mode etch",
+   "crop": [
+    15.623906250000005,
+    2,
+    1008
    ]
   }
  ]

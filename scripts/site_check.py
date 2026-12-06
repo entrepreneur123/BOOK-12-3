@@ -11,7 +11,7 @@ import json, os, re, sys
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = f'{R}/app'
-books = sorted(f for f in os.listdir(A) if re.fullmatch(r'book-[a-z]+\.js', f))
+books = sorted(f for f in os.listdir(A) if re.fullmatch(r'book-[a-z][a-z0-9]*\.js', f))
 text = ''.join(open(f'{A}/{f}', encoding='utf-8').read() for f in ['index.html', *books])
 refs = set(re.findall(r'(?:img|music)/[\w/.\-]+\.(?:webp|png|jpg|mp4)', text))
 refs |= {f'img/b/{os.path.basename(p)}' for p in refs if re.fullmatch(r'img/[^/]+\.webp', p)}
