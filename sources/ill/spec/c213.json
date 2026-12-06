@@ -1,0 +1,79 @@
+[
+ {
+  "id": "c21300",
+  "at": 0,
+  "to": 0,
+  "alt": "시베리아, 넓고 인적 없는 강가의 도시와 요새, 감옥",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Siberia: a wide, deserted river; on its high bank a small town with a wooden fortress wall and inside it a prison stockade; a vast empty sky. No people near.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21301",
+  "at": 1,
+  "to": 2,
+  "alt": "법정에서 증언하는 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A provincial courtroom: judges behind a long table, a few listeners on benches. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), thinner, stands before them, speaking calmly and clearly.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21303",
+  "at": 3,
+  "to": 3,
+  "alt": "쓸쓸하고 조용한 작은 결혼식, 두냐와 라주미힌",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small, sad and quiet wedding in a simple room: Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) and Razumikhin (a tall, thin, black-haired young man, badly shaven) stand side by side; a few guests, among them Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) and a young doctor. Muted, no celebration.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21304",
+  "at": 4,
+  "to": 4,
+  "alt": "이르티시강 가의 작업장 창고 앞에서 소냐와 잠시 마주한 죄수 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A shed on the bank of a wide Siberian river, a working day. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), now a convict with a shaved head in a convict's grey jacket and fetters, stands by the shed; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) in a poor old burnous and a green shawl stands a few steps away, timid. A guard sits far off.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

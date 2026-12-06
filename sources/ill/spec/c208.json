@@ -1,0 +1,69 @@
+[
+ {
+  "id": "c20800",
+  "at": 0,
+  "to": 0,
+  "alt": "관 앞에서 추도 기도가 이어지는 소냐의 방, 문간에 선 라스콜니코프",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The low barn-like room with three windows, bright sun. A plain coffin on a table; a priest reading, a deacon with a censer, thin smoke of incense. Three children kneel before the coffin; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) prays behind them. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the doorway.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20801",
+  "at": 1,
+  "to": 1,
+  "alt": "다락방에서 라스콜니코프를 다그치는 라주미힌",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The tiny garret room with peeling wallpaper, afternoon. Razumikhin (a tall, thin, black-haired young man, badly shaven) stands, agitated, talking at Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who sits on the sofa calm and tired. The window shows nothing outside but a blank wall.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20802",
+  "at": 2,
+  "to": 5,
+  "alt": "담배를 들고 다락방 의자에 앉아 조용히 말하는 포르피리와 그를 응시하는 라스콜니코프",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The same tiny garret room, afternoon. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) sits on a chair with a cigarette, leaning forward, speaking quietly and seriously; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits opposite on the sofa, staring at him, rigid. Two figures only. The window shows nothing outside but a blank wall.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

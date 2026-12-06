@@ -1,0 +1,83 @@
+[
+ {
+  "id": "c20900",
+  "at": 0,
+  "to": 2,
+  "alt": "술집 뒷방 창가, 샴페인 병 앞에 파이프를 문 스비드리가일로프와 마주 앉은 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A small back room of a cheap tavern in the afternoon, one window open, a doorway to a hall with small tables. At the table by the window sits Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) with a pipe, an opened champagne bottle and a glass before him; opposite sits Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), tense. Nobody else in the room.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20903",
+  "at": 3,
+  "to": 3,
+  "alt": "소냐의 방과 맞붙은 빈방, 잠긴 문 앞의 의자 하나를 가리키는 스비드리가일로프와 두냐",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "An empty unfurnished room in the early evening, bare walls, a locked door in one wall and a single chair placed right by it. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) points at the chair; Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands stiffly, pale, listening.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20904",
+  "at": 4,
+  "to": 4,
+  "alt": "잠긴 방에서 권총을 겨눈 두냐와 몇 걸음 앞에 선 스비드리가일로프",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A plain furnished room in the evening. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands in a corner behind a small table, deathly pale, holding a small old pocket revolver pointed at Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), who stands several paces away, a thin trickle of blood at his temple, staring at her. Gloomy light before a storm.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20905",
+  "at": 5,
+  "to": 5,
+  "alt": "창가에 등을 돌리고 선 스비드리가일로프, 뒤쪽 탁자 위의 열쇠",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same plain room, evening, darker. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands at the window with his back to the room, alone; on the table behind him lies a key. A small revolver lies on the floor. The door stands open. Nobody else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

@@ -1,0 +1,89 @@
+[
+ {
+  "id": "c20600",
+  "at": 0,
+  "to": 1,
+  "alt": "소냐의 방, 침대 끝에 앉은 라스콜니코프와 두 걸음 앞에 선 소냐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The low barn-like room with three windows onto the canal, late afternoon, grey light. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the edge of the bed, pale, twisted helpless smile; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands two steps away facing him, anxious.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20602",
+  "at": 2,
+  "to": 3,
+  "alt": "무릎을 꿇고 라스콜니코프를 끌어안은 소냐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The same low room. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) kneels before Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) who sits on the bed, and embraces him; his head is bowed. Two figures, bare room around.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20604",
+  "at": 4,
+  "to": 5,
+  "alt": "방 안을 서성이며 열에 들떠 말하는 라스콜니코프와 두 손을 맞잡은 소냐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The same low room with the oblique wall and three windows. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the middle talking feverishly, one hand raised; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sits clasping her hands, horrified.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20606",
+  "at": 6,
+  "to": 6,
+  "alt": "폭풍 뒤 빈 바닷가에 내던져진 듯 나란히 앉은 두 사람, 소냐가 작은 나무 십자가를 내민다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same low room in the dusk. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) and Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sit side by side on the bed, crushed and silent. Sonya holds out to him a small plain wooden cross on a cord; he does not take it yet.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

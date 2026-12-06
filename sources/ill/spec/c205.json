@@ -1,0 +1,89 @@
+[
+ {
+  "id": "c20500",
+  "at": 0,
+  "to": 1,
+  "alt": "탁자 위 지폐 묶음 앞에 앉은 루진이 십 루블짜리 지폐를 소냐에게 내밀고, 창가에 레베쟈트니코프가 서 있다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A plain lodging room in the morning. At a table with banknotes and an abacus sits Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes), holding out a ten-rouble note to Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), who sits opposite, timid and confused. By the window stands Lebezyatnikov (a puny, short, very fair-haired young man with cutlet-shaped side-whiskers), watching.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20502",
+  "at": 2,
+  "to": 3,
+  "alt": "빌린 그릇이 놓인 긴 식탁, 가장 가난한 하숙인 몇과 카테리나 이바노브나, 그 옆의 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A poor room arranged for a memorial dinner: a long table with mismatched borrowed crockery, bottles of vodka, a dish of pancakes. At the table sit a few of the poorest lodgers: a small Pole, a deaf old man, a drunken retired official without a waistcoat. At the head sits Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), coughing into a handkerchief; beside her Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat). In a back corner three small children sit on a trunk.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20504",
+  "at": 4,
+  "to": 4,
+  "alt": "뒤집힌 주머니에서 떨어진 여덟 겹으로 접힌 지폐가 루진의 발치에 놓이고, 얼어붙은 소냐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same crowded memorial-dinner room. In the middle Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands frozen, white with shock, her dress pocket turned out; at the feet of Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes) lies a small banknote folded small. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress) clutches Sonya. Guests and lodgers stare; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands by the wall with his arms crossed.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20505",
+  "at": 5,
+  "to": 6,
+  "alt": "문간에서 들어서며 루진을 가리키는 레베쟈트니코프",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The same room. In the doorway stands Lebezyatnikov (a puny, short, very fair-haired young man with cutlet-shaped side-whiskers), flushed and indignant, pointing at Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes), who has turned pale. Lodgers turn their heads. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) weeps, the children cling to her.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]
