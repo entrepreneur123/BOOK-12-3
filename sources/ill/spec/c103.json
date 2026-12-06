@@ -36,7 +36,7 @@
   "alt": "장대비 속, 덮개 없는 짐마차에 농부와 함께 실려 가는 두냐",
   "tr": "dark",
   "fx": "rain",
-  "amb": "",
+  "amb": "rain",
   "f": [
    0.5,
    0.55
@@ -56,8 +56,8 @@
    0.55,
    0.5
   ],
-  "scene": "Night in a modest provincial room. Dunya, a young woman, plain, simply dressed; face of a few rough lines, kneels before an icon in the corner, praying long and fervently, a small lamp burning before the icon. The rest of the room in deep hatched shadow. Nobody else. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "scene": "Night in a modest provincial room, seen from the side. Dunya, a young woman, plain, simply dressed; face of a few rough lines, kneels on the floor before a small dark icon in the corner, praying, her head bowed. A tiny oil lamp hangs before the icon, a small flame and nothing more; no glow or halo around her, her figure drawn with the same even hatching as the room. The window is shuttered. A plain table and a bed in hatched shadow. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": "다시 생성 1회(첫 그림은 인물 둘레 후광·창밖 돔). 남은 빛 번짐이 조금 있음."
  },
  {
   "id": "c10304",
@@ -102,6 +102,6 @@
    0.5
   ],
   "scene": "The same empty boulevard with trees, now deserted. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, sits alone on the bench, bent forward, troubled. Nobody else on the boulevard. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "왼쪽 아래 서명과 나무 너머 작은 첨탑을 지움."
  }
 ]

@@ -57,7 +57,7 @@
    0.5
   ],
   "scene": "The same dream by the tavern: the big cart is full of drunken peasants, plain, simply dressed, laughing; standing at the front of the cart a peasant, Mikolka, plain, simply dressed, raises a whip. The small skinny old mare strains in the harness and sinks down. In the foreground a small boy of about seven breaks away from his father, plain, simply dressed, and runs toward the mare. The whip only raised; no wounds, no blood. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "원문대로 주점 앞 구경꾼과 짐마차의 취객이 여럿. 채찍은 들기만 함, 상처 없음. 짐마차 위 술병 몇 개."
  },
  {
   "id": "c10404",
@@ -71,8 +71,8 @@
    0.45,
    0.5
   ],
-  "scene": "The same dusty road by the tavern in the dream. In the foreground a small boy of about seven holding the hand of his father, both plain, simply dressed; faces of a few rough lines: the father carries the sobbing small boy in his arms away from a group of peasants standing round a cart in the background, drawn with a few lines. No animal shown in detail, nothing bloody. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "scene": "The same dusty road by a country tavern in a dream, evening. In the foreground a father, plain, simply dressed; face of a few rough lines, walks away carrying in his arms his sobbing small boy of about seven, who hides his face on his father's shoulder. Far behind them, small and drawn with only a few lines, a group of peasants stands in a close ring around the back of a big cart, their backs turned, hiding whatever lies on the ground; no horse or animal visible anywhere. Nothing bloody. Wide view, the figures fairly small in the space.",
+  "check": "다시 생성 1회(첫 그림은 죽어야 할 말이 뒤에 서 있었음)."
  },
  {
   "id": "c10405",
@@ -87,7 +87,7 @@
    0.55
   ],
   "scene": "Bushes and grass on a Petersburg island at dusk. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, sits up in the grass after waking, drenched in sweat, his elbows on his knees and his head in both hands. His hat lies on the grass. Nobody else. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "양쪽 아래 서명을 지움. 먼 강 건너 건물에 아주 작은 탑 선이 남음."
  },
  {
   "id": "c10406",
@@ -102,7 +102,7 @@
    0.5
   ],
   "scene": "A bridge over the wide Neva river at sunset. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, stands at the railing, alone, quietly looking at the river and the bright setting sun low over the water. Large open sky left as bare paper and sparse hatching. No buildings with domes or spires, no other people. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "왼쪽 아래 서명을 지움. 원문에 없는 작은 배 하나가 멀리 있음."
  },
  {
   "id": "c10407",
@@ -117,7 +117,7 @@
    0.5
   ],
   "scene": "Evening at about nine on a corner of the Haymarket square in Petersburg; traders are closing up their stalls. At the corner a townsman and his wife, plain, simply dressed, selling thread, tape and cotton kerchiefs from two tables; faces of a few rough lines. Standing before them, Lizaveta, a tall, awkward, timid, meek woman of thirty-five, simply dressed, holding a bundle; face of a few rough lines, listening thoughtfully. Passing by behind them, Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines. Only one or two other traders in the distance, drawn with a few lines. No domes, no spires. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "오른쪽 아래 서명을 지움. 먼 행인·상인이 4~5명(작게)."
  },
  {
   "id": "c10408",
@@ -132,6 +132,6 @@
    0.5
   ],
   "scene": "Night. The tiny, low garret room like a cupboard with peeling yellowish wallpaper and a huge ragged sofa. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, enters through the low door and stops, like a man condemned to death. Deep black shadows. Nobody else. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "원문에 없는 탁자 위 술병을 지움."
  }
 ]
