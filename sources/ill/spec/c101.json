@@ -1,0 +1,92 @@
+[
+ {
+  "id": "c10100",
+  "at": 0,
+  "to": 1,
+  "alt": "5층 지붕 밑 골방을 나와 어두운 계단을 고양이처럼 살며시 내려가는 젊은이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A narrow, dark back staircase of a tall five-storey Petersburg tenement in summer. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, steps quietly down the stairs, slipping past a closed kitchen door on the landing below. Bare walls, a small dirty window high up. No other people. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10102",
+  "at": 2,
+  "to": 3,
+  "alt": "석회와 비계, 먼지로 숨 막히는 한여름 거리에서 낡은 높은 모자를 움켜쥐는 젊은이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "A hot, dusty Petersburg street in July: lime dust, wooden scaffolding on a house front, piles of brick, dust in the air. In the foreground Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, raising a hand to clutch his tall hat. Behind him a big empty cart drawn by a huge dray horse passes, a drunk man sitting on it pointing at him. Only these figures; no domes, no spires. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10104",
+  "at": 4,
+  "to": 4,
+  "alt": "어두운 뒷계단 층계참, 좁게 열린 문틈에서 의심스럽게 내다보는 작은 노파",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "scene": "A dark, narrow landing of a back staircase in a big tenement. A door opened only a crack; in the dark gap the old pawnbroker Alena Ivanovna, a tiny, dried-up old woman of about sixty with sharp, spiteful little eyes and a small sharp nose, bareheaded, her whitish, hardly greyed hair thickly greased; some flannel rag wound round her thin long neck like a chicken's leg, a worn, yellowed fur jacket hanging on her shoulders despite the heat; face of a few rough lines, peers out suspiciously with small glinting eyes. Before the door stands Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines. A small tin bell by the door. Deep black shadow on the stairs. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10105",
+  "at": 5,
+  "to": 5,
+  "alt": "노란 벽지와 제라늄, 모슬린 커튼, 성화 앞 등잔불이 있는 노파의 깨끗한 방",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A small, very clean room of a poor old widow: yellow wallpaper, pots of geraniums on the windowsill, muslin curtains, the setting sun shining in brightly through the window. Old polished yellow wooden furniture: a sofa with a high curved back, an oval table, a chest of drawers with a mirror, chairs along the walls. In the corner a small icon with a little lamp burning before it. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, stands just inside the door looking round. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10106",
+  "at": 6,
+  "to": 6,
+  "alt": "은시계를 저울질하는 노파와 그 앞에 선 젊은이, 뒤쪽 커튼",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Inside the same clean room with yellow wallpaper: the old pawnbroker Alena Ivanovna, a tiny, dried-up old woman of about sixty with sharp, spiteful little eyes and a small sharp nose, bareheaded, her whitish, hardly greyed hair thickly greased; some flannel rag wound round her thin long neck like a chicken's leg, a worn, yellowed fur jacket hanging on her shoulders despite the heat; face of a few rough lines, stands by the window holding an old silver watch in her hand, looking at it; Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, stands opposite her, tense, watching. Behind them a cotton curtain hangs across a doorway to another room. Only these two people. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10107",
+  "at": 7,
+  "to": 7,
+  "alt": "반지하 선술집, 찬 맥주잔을 앞에 둔 젊은이와 떨어져 앉아 술병을 둔 사내",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "A dirty, half-basement tavern with a low vaulted ceiling and steps coming down from the street door. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, sits at a bare wooden table with a glass of cold beer. Apart from him, at another table, Marmeladov, a man over fifty, of middle height and stout build, greying, with a large bald patch, a swollen, sallow face from constant drinking, puffy eyelids and tiny slit-like reddish eyes, in an old, completely ragged black tailcoat with only one button left, buttoned on that one; face of a few rough lines, sits alone with a bottle in front of him, glancing around. A counter at the back. Only these two figures. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]

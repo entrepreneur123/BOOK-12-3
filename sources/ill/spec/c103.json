@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c10300",
+  "at": 0,
+  "to": 0,
+  "alt": "누런 벽지가 떨어진 장롱 같은 골방, 해진 소파의 그에게 양배추 수프를 가져온 나스타샤",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A tiny garret room like a cupboard, about six paces long, with a very low ceiling and shabby yellowish wallpaper peeling from the walls. A huge clumsy sofa covered in ragged chintz fills almost a whole wall; on it Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, half sits up after sleeping in his clothes. Beside him Nastasya, the landlady's cook and only servant, a woman, plain, simply dressed; face of a few rough lines, holds a bowl of cabbage soup. Three old chairs and a painted table with a few dusty books and notebooks. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10301",
+  "at": 1,
+  "to": 1,
+  "alt": "혼자 남아 어머니의 편지에 입을 맞추는 그",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "The same tiny, low garret room with peeling yellowish wallpaper. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, alone, sits on the ragged sofa holding an opened letter of several pages, lifting it to his lips. Daylight from a small window. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10302",
+  "at": 2,
+  "to": 2,
+  "alt": "장대비 속, 덮개 없는 짐마차에 농부와 함께 실려 가는 두냐",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Pouring rain over flat open country roads. An open peasant cart with no cover moves along a muddy road, drawn by a single horse. In it sits Dunya, a young woman, plain, simply dressed; face of a few rough lines, wet, with her head bowed, beside a peasant, plain, simply dressed, who drives. Only these two people. The rain drawn as slanting lines. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10303",
+  "at": 3,
+  "to": 3,
+  "alt": "밤새 서성이다 성화 앞에 무릎 꿇고 기도하는 두냐",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "scene": "Night in a modest provincial room. Dunya, a young woman, plain, simply dressed; face of a few rough lines, kneels before an icon in the corner, praying long and fervently, a small lamp burning before the icon. The rest of the room in deep hatched shadow. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10304",
+  "at": 4,
+  "to": 6,
+  "alt": "모자를 들고 골방을 나서 바실리옙스키섬 쪽으로 걷는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "A hot Petersburg street in summer leading toward a bridge over a wide river. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, walks fast and absently, alone in the foreground, muttering to himself. Only two or three passers-by in the distance, drawn with a few lines. No domes, no spires, no landmarks. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10307",
+  "at": 7,
+  "to": 7,
+  "alt": "한낮의 빈 가로수길, 벤치에 쓰러진 처녀와 멋쟁이 신사, 둘 사이에 선 순경",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "An almost empty city boulevard in the afternoon heat, with a row of trees and a bench. On the bench a very young girl of fifteen or sixteen, small, fair-haired, in a light dress put on oddly, barely fastened and torn at the back of the waist with a piece hanging loose; face of a few rough lines, slumps in the corner with her head thrown back and eyes closed. A few steps away a gentleman of about thirty, stout, fat, ruddy, with pink lips and a small moustache, very foppishly dressed, holding a riding whip; face of a few rough lines. Between him and Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, who has his fists clenched, stands a policeman with a soldierly face, grey moustache and side-whiskers; face of a few rough lines. Only these four people. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10308",
+  "at": 8,
+  "to": 8,
+  "alt": "혼자 남아 빈 가로수길 벤치에 앉아 괴로워하는 그",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same empty boulevard with trees, now deserted. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, wearing a tall round worn-out hat, faded reddish, full of holes and stains, without a brim, crushed to one side; face of a few rough lines, sits alone on the bench, bent forward, troubled. Nobody else on the boulevard. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]
