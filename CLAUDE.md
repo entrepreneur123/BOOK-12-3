@@ -72,6 +72,7 @@
     - 생성기: **추가 결제가 드는 것은 쓰지 않는다**(Vercel AI Gateway 등 종량 과금 금지). 지금은 Figma 이미지 생성(요금제 안의 일일 한도, 하루 약 76장, 매일 00:00 UTC 재설정). 다른 프로젝트 전용 계정·프로젝트(예: Magic Patterns의 GRID CLASH)는 건드리지 않는다. ElevenLabs는 배경음악·성우 전용.
     - 명세: 장별 `sources/ill/spec/<dm|gb>NN.json`(id=`<책><장2자리><첫 문단2자리>`, at·to·alt·tr 전환(fade·dark·push·slide)·fx·f·s·live·scene·check·img 다른 그림 다시 쓰기·wind·people·off 쉬는 그림) → `python3 sources/ill/tools/build_ill.py dm demian <그림 폴더>`(문제가 있으면 쓰지 않음) → `sources/<책>-ill.json` → `python3 scripts/apply_ill.py app/book-<id>.js sources/<책>-ill.json`으로 책 데이터에 적용(사람 자리 `sources/<책>-people.json`을 함께 읽는다).
   - 3판(펼친 책·쪽 넘김)은 `backup/v3-book/`에 보관.
+- 음악 화면(2026-12-06 사용자): 재생·멈춤 단추 하나만, 곡 이름·플레이리스트는 보이지 않는다(장면 따라 곡 바뀜·환경음은 유지, `PLAYBOOK.md` 6절). 인물 첫 등장 밑줄·장 머리말(`when`·`prev`·`brk`)·스와이프는 `PLAYBOOK.md` 11절 ⑨.
 - 음악: 저작권이 끝난 실제 연주 녹음만(Musopen String Quartet, archive.org `MusopenCollectionAsFlac` = Public Domain Mark 1.0). 신시사이저·AI 생성 음악은 쓰지 않는다.
   - `BOOK.tracks={id:{t 곡 이름, by 작곡가, perf 연주, src 'music/<id>.mp4', url 출처, lic}}`, `BOOK.playlists`(scene = 장면 따라 듣기, cover '@3' = 3장 첫 그림), 장면 `scene[i].bgm` 곡. 환경음(rain·wind·fire, 녹음 아래 작게)은 **그림마다** `pics[].amb`(명세의 `amb`)로 정한다: 그 그림에 비·바람·불이 실제로 보일 때만. 없으면 리더가 fx `rain`→빗소리, `embers`→장작 소리만 추정하고 나머지는 조용하다(2026-12-04 사용자: ‘배경이 비도 아닌데 빗소리’). 장 전체에 거는 `scene[i].amb`는 그림 없는 장에서만 쓴다.
   - 처리: 앞뒤 무음 다듬기 → 통합 음량 -20 LUFS(실피크 -1 dBTP 이하) → AAC 128k, MP4 그릇(.mp4, faststart: 아티팩트가 .m4a를 받지 않음). 출처·md5·처리는 `sources/music.json`.
