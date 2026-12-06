@@ -694,59 +694,113 @@ window.BOOK = {
  "scene": [
   {
    "t": "#1c1c19",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1b"
   },
   {
    "t": "#1e1d18",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1b"
   },
   {
    "t": "#1b1a16",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1b"
   },
   {
    "t": "#1d1c19",
-   "fx": ""
+   "fx": "",
+   "bgm": "noct"
   },
   {
    "t": "#1a1c18",
-   "fx": ""
+   "fx": "",
+   "bgm": "pat4"
   },
   {
    "t": "#16161a",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1d"
   },
   {
    "t": "#1a1b1d",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1d"
   },
   {
    "t": "#1c1b17",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1b"
   },
   {
    "t": "#1b1a1a",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1d"
   },
   {
    "t": "#191818",
-   "fx": ""
+   "fx": "",
+   "bgm": "pat4"
   },
   {
    "t": "#1c1b19",
-   "fx": ""
+   "fx": "",
+   "bgm": "noct"
   },
   {
    "t": "#1a1a17",
-   "fx": ""
+   "fx": "",
+   "bgm": "bor1d"
   },
   {
    "t": "#151517",
-   "fx": ""
+   "fx": "",
+   "bgm": "pat4"
   }
  ],
- "tracks": {},
- "playlists": [],
+ "tracks": {
+  "bor1b": {
+   "t": "현악 사중주 1번 가장조 2악장 안단테 콘 모토",
+   "by": "보로딘",
+   "perf": "Musopen String Quartet",
+   "src": "music/bor1b.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "bor1d": {
+   "t": "현악 사중주 1번 가장조 4악장 안단테 - 알레그로 리솔루토",
+   "by": "보로딘",
+   "perf": "Musopen String Quartet",
+   "src": "music/bor1d.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "noct": {
+   "t": "현악 사중주 2번 라장조 3악장 「녹턴」",
+   "by": "보로딘",
+   "perf": "Musopen String Quartet",
+   "src": "music/noct.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "pat4": {
+   "t": "교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소",
+   "by": "차이콥스키",
+   "perf": "Czech National Symphony Orchestra",
+   "src": "music/pat4.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  }
+ },
+ "playlists": [
+  {
+   "id": "scene",
+   "t": "장면 따라 듣기",
+   "d": "장이 바뀌면 곡도 바뀌어요. 보로딘의 현악 사중주 두 곡과 차이콥스키 「비창」의 끝 악장.",
+   "cover": "@1"
+  }
+ ],
+ "plSub": "실제 연주 녹음(현악 사중주·관현악), 장면에 맞춰",
  "authorShort": "도스토옙스키",
  "authorEn": "Fyodor Dostoevsky",
  "titleEn": "Crime and Punishment",
