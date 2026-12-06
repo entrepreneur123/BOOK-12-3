@@ -1,0 +1,107 @@
+[
+ {
+  "id": "c10200",
+  "at": 0,
+  "to": 1,
+  "alt": "선술집에서 라스콜니코프에게 말을 거는 마르멜라도프, 옷과 머리에 건초 부스러기",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A dirty half-basement tavern with a low ceiling. At a small wooden table Marmeladov, a man over fifty, of middle height and stout build, greying, with a large bald patch, a swollen, sallow face from constant drinking, puffy eyelids and tiny slit-like reddish eyes, in an old, completely ragged black tailcoat with only one button left, buttoned on that one; face of a few rough lines, with bits of hay stuck to his coat and hair, leans forward and speaks earnestly to Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, who sits across from him listening. A bottle and a glass on the table. Behind a counter at the back a boy of about fourteen. Only these figures. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10202",
+  "at": 2,
+  "to": 2,
+  "alt": "먼 시골, 어린 셋과 남겨져 손을 쥐어짜며 우는 카테리나 이바노브나",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A memory: a poor, bare room in a remote country town. Katerina Ivanovna, a terribly thin woman, slender, rather tall, with fine dark-blond hair and flushed spots on her cheeks, about thirty, her hands pressed to her chest, her lips parched; face of a few rough lines, stands wringing her hands and weeping. Three small children, plain, simply dressed, cling near her. A bare table, a small window onto empty flat country. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10203",
+  "at": 3,
+  "to": 3,
+  "alt": "굶는 아이들 곁에서 방을 서성이는 카테리나 이바노브나와, 그 앞에 묻는 소냐",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A small, poor room with a low ceiling and a bare table. Katerina Ivanovna, a terribly thin woman, slender, rather tall, with fine dark-blond hair and flushed spots on her cheeks, about thirty, her hands pressed to her chest, her lips parched; face of a few rough lines, paces the room. Facing her, Sonya, a young girl, plain, simply dressed; face of a few rough lines, stands quietly with her hands folded, asking a question. In a corner three small hungry children, plain, simply dressed, sit huddled. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10204",
+  "at": 4,
+  "to": 5,
+  "alt": "커다란 초록 숄을 머리까지 덮어쓰고 벽을 보고 누운 소냐, 그 발치에 무릎 꿇은 카테리나 이바노브나",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Evening in the same poor room, lit by a single candle. On a narrow bed against the wall a girl lies with her face to the wall, completely covered, head and face, by a large shawl; only the shape of her body under the shawl. Katerina Ivanovna, a terribly thin woman, slender, rather tall, with fine dark-blond hair and flushed spots on her cheeks, about thirty, her hands pressed to her chest, her lips parched; face of a few rough lines, kneels on the floor at the foot of the bed, bowed over the girl's feet. On a table nearby a few banknotes lie. Quiet and still. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10206",
+  "at": 6,
+  "to": 6,
+  "alt": "선술집에서 일어서서 외치는 마르멜라도프, 카운터 뒤에서 비웃는 주인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "The dirty half-basement tavern. Marmeladov, a man over fifty, of middle height and stout build, greying, with a large bald patch, a swollen, sallow face from constant drinking, puffy eyelids and tiny slit-like reddish eyes, in an old, completely ragged black tailcoat with only one button left, buttoned on that one; face of a few rough lines, has risen from his seat, one arm raised, speaking out to the room. Behind the counter the tavern keeper, plain, simply dressed, leans and grins. Two or three drinkers, plain, simply dressed, laugh at a table. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, sits at the table beside Marmeladov. No more people. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10207",
+  "at": 7,
+  "to": 7,
+  "alt": "타다 남은 초가 비추는 4층 꼭대기 방, 문간에 무릎 꿇은 마르멜라도프와 카테리나 이바노브나, 동생을 안은 큰딸",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Near eleven at night, a cramped poor room at the top of a staircase, lit by a burnt-down candle stub. Katerina Ivanovna, a terribly thin woman, slender, rather tall, with fine dark-blond hair and flushed spots on her cheeks, about thirty, her hands pressed to her chest, her lips parched; face of a few rough lines, stands in the middle of the room, turning toward the door. In the open doorway Marmeladov, a man over fifty, of middle height and stout build, greying, with a large bald patch, a swollen, sallow face from constant drinking, puffy eyelids and tiny slit-like reddish eyes, in an old, completely ragged black tailcoat with only one button left, buttoned on that one; face of a few rough lines, kneels on the floor. In a corner the eldest girl of about nine, tall for her age and thin as a match, in a thin torn shirt with an old short cloak thrown over her bare shoulders, with big dark eyes; face of a few rough lines, holds her crying little brother, a small boy of about seven, in her thin arms. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, stands by the window, his hand near the windowsill. Bare walls, a sofa, a table. No more people. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "c10208",
+  "at": 8,
+  "to": 8,
+  "alt": "어두운 계단을 홀로 내려오며 생각에 잠긴 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A dark, steep tenement staircase at night, deep black shadows, a dim landing window. Raskolnikov, a young man, remarkably good-looking, with fine dark eyes and dark-blond hair, taller than average, thin and slender, dressed in rags, bareheaded; face of a few rough lines, alone, stops halfway down the stairs, his head lowered in thought. Nobody else. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]

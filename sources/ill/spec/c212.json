@@ -1,0 +1,89 @@
+[
+ {
+  "id": "c21200",
+  "at": 0,
+  "to": 1,
+  "alt": "해 질 녘 소냐의 방, 라스콜니코프의 가슴에 나무 십자가를 걸어 주는 소냐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Dusk in the low barn-like room with three windows. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) puts a small plain wooden cross on a cord around the neck of Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who stands bowed. On the table an open drawer.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21202",
+  "at": 2,
+  "to": 3,
+  "alt": "센나야 광장 한가운데 무릎을 꿇고 땅에 입 맞추는 라스콜니코프, 웃는 사람들, 판잣집 뒤에 숨은 소냐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The Haymarket square in Petersburg at dusk: low market stalls and wooden booths, a few loafers and a drunk. In the middle of the square Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) kneels and bows down, kissing the dirty ground. Some bystanders laugh. Far off, half hidden behind a wooden booth, Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) watches.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21204",
+  "at": 4,
+  "to": 5,
+  "alt": "경찰서 마당 출구 곁에 창백하게 선 소냐를 바라보는 라스콜니코프",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The narrow courtyard of a police office building at dusk, a staircase door. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands swaying at the foot of the stairs; near the courtyard exit stands Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), pale, deathly, looking at him wildly. Nobody else.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21206",
+  "at": 6,
+  "to": 6,
+  "alt": "경찰서 사무실 탁자에 기대어 진술하는 라스콜니코프와 입을 벌린 일리야 페트로비치",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A police office room with desks and papers at dusk. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), white-lipped, leans on a desk, speaking; behind the desk a lieutenant of police in uniform with his mouth open; clerks come running from the next room. A glass of water on the desk.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]

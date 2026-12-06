@@ -1,0 +1,93 @@
+[
+ {
+  "id": "c20200",
+  "at": 0,
+  "to": 1,
+  "alt": "밤거리를 서둘러 걸으며 이야기하는 라스콜니코프와 라주미힌",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A Petersburg street at about eight in the evening in summer, plain tall house fronts drawn with few lines. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) and Razumikhin (a tall, thin, black-haired young man, badly shaven) walk quickly side by side, talking. No other people except one or two far off.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20202",
+  "at": 2,
+  "to": 4,
+  "alt": "사모바르가 끓는 둥근 탁자 양 끝에 마주 앉은 두냐와 루진, 어머니와 라스콜니코프, 라주미힌",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A modest rented furnished room in the evening: a round table with a boiling samovar. At the two ends of the table face each other Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) and Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes). Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits beside his sister; Razumikhin (a tall, thin, black-haired young man, badly shaven) sits nearer Luzhin; opposite them sits his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap). A tense, stiff gathering of five people only.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20205",
+  "at": 5,
+  "to": 5,
+  "alt": "‘나가 주시오!’ — 모자를 쥐고 창백하게 일어선 루진 앞에 다가선 라스콜니코프",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same modest room with the round table and samovar. Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes) stands, pale and twisted with anger, holding his hat; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) steps close to him, quiet and stern, pointing to the door. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands pale behind the table, his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap) sits frightened, Razumikhin (a tall, thin, black-haired young man, badly shaven) half rises.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20206",
+  "at": 6,
+  "to": 7,
+  "alt": "등잔 하나 아래 어두운 복도에서 말없이 서로를 바라보는 라스콜니코프와 라주미힌",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A long dark corridor of a cheap lodging house at night, lit by a single small lamp on the wall. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) and Razumikhin (a tall, thin, black-haired young man, badly shaven) stand facing each other close by the lamp, silent, looking into each other's eyes; Razumikhin is turning deathly pale. Deep black shadows around.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "c20300",
+  "at": 0,
+  "to": 1,
+  "alt": "운하 쪽 창 셋, 비스듬한 벽, 천장 낮은 헛간 같은 방에서 촛불을 든 소냐가 라스콜니코프를 맞는다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Night. A large but very low room like a barn, an irregular four-cornered shape: one wall with three windows onto a canal runs obliquely, making one sharp corner that disappears into darkness. Almost no furniture: a bed, a plain deal table with a small cloth and two wicker chairs, a small chest of drawers; shabby yellowish wallpaper blackened in the corners. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands holding a bent brass candlestick with a burning candle-end, startled; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has just entered.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20302",
+  "at": 2,
+  "to": 2,
+  "alt": "어둑한 방에서 얼굴을 묻고 흐느끼는 소냐와 서성이는 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same low barn-like room at night lit by one candle-end. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sits on a chair hiding her face in her hands, weeping; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) paces near the table, his back half turned. Large dark empty corners.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20303",
+  "at": 3,
+  "to": 3,
+  "alt": "바닥에 엎드려 소냐의 발에 입을 맞추는 라스콜니코프, 놀라 물러서는 소냐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same low room at night, one candle-end. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has suddenly bent down to the floor and kisses the foot of Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), who recoils in fright as from a madman. Simple, stark composition, two figures only.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20304",
+  "at": 4,
+  "to": 6,
+  "alt": "휘어진 촛대의 꺼져 가는 촛불 아래, 낡은 가죽 장정 신약 성서를 떨리는 손으로 읽는 소냐와 탁자에 팔을 괴고 듣는 라스콜니코프",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The same poor low room at night. On the plain table a bent brass candlestick with a dying candle-end. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands reading aloud from an old, worn, leather-bound New Testament held in trembling hands; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits at the table, elbow on it, head on his hand, looking aside. Only the small circle of candlelight; the rest of the room deep black.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20307",
+  "at": 7,
+  "to": 7,
+  "alt": "잠긴 문 너머 텅 빈 방에서 문에 귀를 대고 엿듣는 스비드리가일로프",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "An empty, unfurnished room at night with bare walls and a locked door in one wall. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands hidden close by that locked door, listening intently, in darkness; a faint line of light under the door. Nobody else.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]

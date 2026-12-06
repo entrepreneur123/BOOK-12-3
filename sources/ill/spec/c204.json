@@ -1,0 +1,93 @@
+[
+ {
+  "id": "c20400",
+  "at": 0,
+  "to": 2,
+  "alt": "관청 가구가 놓인 방에서 공처럼 서성이며 떠드는 포르피리와 소파에 앉은 라스콜니코프, 구석의 잠긴 문",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A government office room in the morning: a large writing desk before a sofa covered with oilcloth, a bureau, a cupboard in the corner, plain polished wooden chairs; in the back partition a locked door. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) walks about the room talking and laughing, round as a ball; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the sofa, pale, watching coldly.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20403",
+  "at": 3,
+  "to": 4,
+  "alt": "물잔을 내미는 포르피리 앞에서 탁자를 내리치며 일어선 라스콜니코프",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The same government office room. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has jumped up and strikes the desk with his fist, furious; Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head), startled, holds out a glass of water from a carafe. The locked door in the partition behind them.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20405",
+  "at": 5,
+  "to": 5,
+  "alt": "포르피리의 방 안으로 끌려 들어와 무릎을 꿇은 젊은 칠장이 미콜카",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same government office room. A very young commoner, thin, with hair cut round in the peasant fashion, a painter's worker, deathly pale, kneels on the floor, having just burst in; a guard grabs his shoulder at the door, a few curious faces in the doorway. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) turns to him astonished; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the corner staring wildly.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c20406",
+  "at": 6,
+  "to": 7,
+  "alt": "라스콜니코프의 다락방 문간에서 손가락이 바닥에 닿도록 절하는 모피공",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The tiny garret room with peeling wallpaper, daytime. In the open door stands a commoner tradesman, a furrier, in a long caftan, with a sad face, bowing deeply so that one finger of his right hand touches the floor. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), deathly pale, stands facing him. The window shows nothing outside but a blank wall.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]
