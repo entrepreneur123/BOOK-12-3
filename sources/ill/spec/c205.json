@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "A plain lodging room in the morning. At a table with banknotes and an abacus sits Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes), holding out a ten-rouble note to Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), who sits opposite, timid and confused. By the window stands Lebezyatnikov (a puny, short, very fair-haired young man with cutlet-shaped side-whiskers), watching.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -41,7 +41,7 @@
   ],
   "live": [],
   "scene": "A poor room arranged for a memorial dinner: a long table with mismatched borrowed crockery, bottles of vodka, a dish of pancakes. At the table sit a few of the poorest lodgers: a small Pole, a deaf old man, a drunken retired official without a waistcoat. At the head sits Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), coughing into a handkerchief; beside her Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat). In a back corner three small children sit on a trunk.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -59,7 +59,7 @@
   "s": [],
   "live": [],
   "scene": "The same crowded memorial-dinner room. In the middle Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands frozen, white with shock, her dress pocket turned out; at the feet of Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes) lies a small banknote folded small. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress) clutches Sonya. Guests and lodgers stare; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands by the wall with his arms crossed.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -82,7 +82,7 @@
   ],
   "live": [],
   "scene": "The same room. In the doorway stands Lebezyatnikov (a puny, short, very fair-haired young man with cutlet-shaped side-whiskers), flushed and indignant, pointing at Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes), who has turned pale. Lodgers turn their heads. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) weeps, the children cling to her.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

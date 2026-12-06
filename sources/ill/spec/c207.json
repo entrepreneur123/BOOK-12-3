@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "The tiny garret room with yellowish worn wallpaper, toward evening. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits alone on the ragged sofa, head down. In the doorway Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) has just come in and looks at him. The window shows nothing outside but a blank wall.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -36,7 +36,7 @@
   "s": [],
   "live": [],
   "scene": "A canal embankment in Petersburg near a bridge, toward sunset. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), in an old dress, a green shawl and a broken straw hat, claps her thin hands; a girl of about ten sings; a small boy in a red-and-white turban dressed as a Turk and a small girl in a red knitted cap with a broken white ostrich feather dance. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) follows begging her. A small crowd of boys and girls watching. Plain houses drawn with few lines.",
-  "check": "",
+  "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -54,7 +54,7 @@
   "s": [],
   "live": [],
   "scene": "The same canal embankment at sunset. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress) has fallen on the pavement; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) kneels by her; a policeman and an elderly official with an order at his neck bend over; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) pushes through the small crowd. No blood shown, just the fallen figure and the people.",
-  "check": "",
+  "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -77,7 +77,7 @@
   ],
   "live": [],
   "scene": "The low barn-like room with three windows onto the canal, evening. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), dying, half raised on Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress)'s bed, pale and wasted; Sonya holds her; three small children in their street costumes (a turban, a cap with a feather) stand by the bed. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands near the window.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -95,7 +95,7 @@
   "s": [],
   "live": [],
   "scene": "The same low room in the evening. By the window Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) speaks quietly to Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who has gone pale and cold. In the background, a bed with a still figure covered and a few people around it, small and indistinct.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

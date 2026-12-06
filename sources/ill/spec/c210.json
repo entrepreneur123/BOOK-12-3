@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "Night, a heavy thunderstorm over a Petersburg canal street: slanting rain in long straight lines, a flash of lightning, puddles. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), soaked through, walks toward the dark entrance of an old house. Nobody else.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853,
   "amb": "rain"
@@ -37,7 +37,7 @@
   "s": [],
   "live": [],
   "scene": "Midnight, the rain has stopped, a strong wind. On a wooden bridge over a wide black river Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands at the rail looking down at the dark water. Empty, a few lamps far off.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -55,7 +55,7 @@
   "s": [],
   "live": [],
   "scene": "A tiny, stuffy room of a shabby wooden hotel under a staircase: a sloping ceiling, worn yellow wallpaper, a dirty bed, a painted table with a candle and an untouched plate. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) sits on the edge of the bed wrapped in his coat, shivering, lost in thought. Night.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -73,7 +73,7 @@
   "s": [],
   "live": [],
   "scene": "Early morning in a dense milky fog: a wooden pavement, yellow wooden houses with closed shutters drawn faintly, a tall fire watchtower above a big house with a locked gate. At the gate stands a small watchman in a grey soldier's greatcoat and a brass helmet; Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) in his wet coat stands before him, talking. Fog swallows everything else. No weapon shown.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

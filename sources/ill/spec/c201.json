@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "Evening in a tiny, very low garret room with shabby yellowish wallpaper peeling off, a sloping ceiling, one small window. On a ragged old sofa Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has just woken and half sits up, staring warily. On a chair near the door sits Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), hat on his knee, calm. A small table with a few books and papers. Wide view of the whole room.",
-  "check": "",
+  "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -45,7 +45,7 @@
   ],
   "live": [],
   "scene": "The same tiny low garret room with peeling yellowish wallpaper, evening. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) leans forward on his chair, twisting his mouth into a strange smile as he talks; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the edge of the ragged sofa, rigid, chilled, listening. Only these two men. Seen from the side, both figures at middle distance. The window shows nothing outside but a blank wall.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -63,7 +63,7 @@
   "s": [],
   "live": [],
   "scene": "The low doorway of the same garret room, evening, a dark narrow stair landing outside. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), hat in hand, leaving, nearly collides in the doorway with Razumikhin (a tall, thin, black-haired young man, badly shaven) who is coming in. Behind them, inside the room, Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the sofa watching.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

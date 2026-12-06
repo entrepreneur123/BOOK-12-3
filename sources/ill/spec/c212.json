@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "Dusk in the low barn-like room with three windows. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) puts a small plain wooden cross on a cord around the neck of Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who stands bowed. On the table an open drawer.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -41,7 +41,7 @@
   ],
   "live": [],
   "scene": "The Haymarket square in Petersburg at dusk: low market stalls and wooden booths, a few loafers and a drunk. In the middle of the square Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) kneels and bows down, kissing the dirty ground. Some bystanders laugh. Far off, half hidden behind a wooden booth, Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) watches.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -64,7 +64,7 @@
   ],
   "live": [],
   "scene": "The narrow courtyard of a police office building at dusk, a staircase door. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands swaying at the foot of the stairs; near the courtyard exit stands Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), pale, deathly, looking at him wildly. Nobody else.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -82,7 +82,7 @@
   "s": [],
   "live": [],
   "scene": "A police office room with desks and papers at dusk. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), white-lipped, leans on a desk, speaking; behind the desk a lieutenant of police in uniform with his mouth open; clerks come running from the next room. A glass of water on the desk.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

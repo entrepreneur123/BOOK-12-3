@@ -22,7 +22,7 @@
   ],
   "live": [],
   "scene": "A modest furnished room in the evening, a journal lying open on the table. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), his clothes dirty and torn from a night in the rain, kneels before his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap), kissing her feet; she bends over him weeping and embracing him.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -49,7 +49,7 @@
   ],
   "live": [],
   "scene": "The tiny garret room in a fresh, clear evening light. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) sits waiting and rises; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands before her, exhausted, his face drawn. Two figures. The window shows nothing outside but a blank wall.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -67,7 +67,7 @@
   "s": [],
   "live": [],
   "scene": "A Petersburg street in the clear evening. In the foreground at a street corner Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) looks back over his shoulder; far down the street Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands looking back at him. Plain house fronts drawn with few lines, empty street.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

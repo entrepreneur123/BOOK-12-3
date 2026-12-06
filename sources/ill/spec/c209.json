@@ -22,7 +22,7 @@
   ],
   "live": [],
   "scene": "A small back room of a cheap tavern in the afternoon, one window open, a doorway to a hall with small tables. At the table by the window sits Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) with a pipe, an opened champagne bottle and a glass before him; opposite sits Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), tense. Nobody else in the room.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -40,7 +40,7 @@
   "s": [],
   "live": [],
   "scene": "An empty unfurnished room in the early evening, bare walls, a locked door in one wall and a single chair placed right by it. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) points at the chair; Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands stiffly, pale, listening.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -58,7 +58,7 @@
   "s": [],
   "live": [],
   "scene": "A plain furnished room in the evening. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands in a corner behind a small table, deathly pale, holding a small old pocket revolver pointed at Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), who stands several paces away, a thin trickle of blood at his temple, staring at her. Gloomy light before a storm.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -76,7 +76,7 @@
   "s": [],
   "live": [],
   "scene": "The same plain room, evening, darker. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands at the window with his back to the room, alone; on the table behind him lies a key. A small revolver lies on the floor. The door stands open. Nobody else.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

@@ -13,7 +13,7 @@
   "s": [],
   "live": [],
   "scene": "The low barn-like room with three windows, bright sun. A plain coffin on a table; a priest reading, a deacon with a censer, thin smoke of incense. Three children kneel before the coffin; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) prays behind them. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the doorway.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -31,7 +31,7 @@
   "s": [],
   "live": [],
   "scene": "The tiny garret room with peeling wallpaper, afternoon. Razumikhin (a tall, thin, black-haired young man, badly shaven) stands, agitated, talking at Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who sits on the sofa calm and tired. The window shows nothing outside but a blank wall.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -62,7 +62,7 @@
   ],
   "live": [],
   "scene": "The same tiny garret room, afternoon. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) sits on a chair with a cigarette, leaning forward, speaking quietly and seriously; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits opposite on the sofa, staring at him, rigid. Two figures only. The window shows nothing outside but a blank wall.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

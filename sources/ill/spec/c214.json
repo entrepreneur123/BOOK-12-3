@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "A crowded prison barracks: long wooden plank beds, convicts with shaved heads sitting in groups apart. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, lies alone on a piece of felt on the planks, eyes lowered, apart from all.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -36,7 +36,7 @@
   "s": [],
   "live": [],
   "scene": "A prison hospital ward with a barred window: narrow beds; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) lies feverish, his eyes closed. Outside the bars, the pale spring light. Nobody else near.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -54,7 +54,7 @@
   "s": [],
   "live": [],
   "scene": "Early clear spring morning on a high riverbank in Siberia: a shed with a kiln, a pile of logs. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, sits on the logs gazing at the wide deserted river; on the far bank a sunlit boundless steppe with tiny black dots of nomad yurts. Nobody else.",
-  "check": "",
+  "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -72,7 +72,7 @@
   "s": [],
   "live": [],
   "scene": "The same high riverbank by the logs, early morning. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, has thrown himself at the feet of Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) (in a poor old burnous and a green shawl, pale and thin) and weeps, embracing her knees; she looks down at him with joy. The wide river behind.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -95,7 +95,7 @@
   ],
   "live": [],
   "scene": "Night in the prison barracks, plank beds, convicts asleep in the dark. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, lies on his plank bed holding a small old worn book taken from under his pillow, not opening it, thinking. A faint light.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }

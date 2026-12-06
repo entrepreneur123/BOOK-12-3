@@ -18,7 +18,7 @@
   ],
   "live": [],
   "scene": "Night. A large but very low room like a barn, an irregular four-cornered shape: one wall with three windows onto a canal runs obliquely, making one sharp corner that disappears into darkness. Almost no furniture: a bed, a plain deal table with a small cloth and two wicker chairs, a small chest of drawers; shabby yellowish wallpaper blackened in the corners. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands holding a bent brass candlestick with a burning candle-end, startled; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has just entered.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -36,7 +36,7 @@
   "s": [],
   "live": [],
   "scene": "The same low barn-like room at night lit by one candle-end. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sits on a chair hiding her face in her hands, weeping; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) paces near the table, his back half turned. Large dark empty corners.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -54,7 +54,7 @@
   "s": [],
   "live": [],
   "scene": "The same low room at night, one candle-end. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has suddenly bent down to the floor and kisses the foot of Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), who recoils in fright as from a madman. Simple, stark composition, two figures only.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -81,7 +81,7 @@
   ],
   "live": [],
   "scene": "The same poor low room at night. On the plain table a bent brass candlestick with a dying candle-end. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands reading aloud from an old, worn, leather-bound New Testament held in trembling hands; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits at the table, elbow on it, head on his hand, looking aside. Only the small circle of candlelight; the rest of the room deep black.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  },
@@ -99,7 +99,7 @@
   "s": [],
   "live": [],
   "scene": "An empty, unfurnished room at night with bare walls and a locked door in one wall. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands hidden close by that locked door, listening intently, in darkness; a faint line of light under the door. Nobody else.",
-  "check": "",
+  "check": "문단 대조 통과",
   "w": 1280,
   "h": 853
  }
