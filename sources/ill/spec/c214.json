@@ -1,0 +1,102 @@
+[
+ {
+  "id": "c21400",
+  "at": 0,
+  "to": 1,
+  "alt": "판자 침상이 늘어선 감옥 막사, 펠트 천 위에 홀로 누운 라스콜니코프와 떨어져 앉은 죄수들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A crowded prison barracks: long wooden plank beds, convicts with shaved heads sitting in groups apart. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, lies alone on a piece of felt on the planks, eyes lowered, apart from all.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21402",
+  "at": 2,
+  "to": 2,
+  "alt": "감옥 병원의 철창 창가, 열에 들떠 누운 라스콜니코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A prison hospital ward with a barred window: narrow beds; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) lies feverish, his eyes closed. Outside the bars, the pale spring light. Nobody else near.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21403",
+  "at": 3,
+  "to": 3,
+  "alt": "이른 아침, 높은 강가의 통나무에 앉아 넓은 강과 건너편 초원을 바라보는 라스콜니코프",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early clear spring morning on a high riverbank in Siberia: a shed with a kiln, a pile of logs. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, sits on the logs gazing at the wide deserted river; on the far bank a sunlit boundless steppe with tiny black dots of nomad yurts. Nobody else.",
+  "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21404",
+  "at": 4,
+  "to": 4,
+  "alt": "통나무 위에서 소냐의 무릎을 껴안고 우는 라스콜니코프",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same high riverbank by the logs, early morning. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, has thrown himself at the feet of Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) (in a poor old burnous and a green shawl, pale and thin) and weeps, embracing her knees; she looks down at him with joy. The wide river behind.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21405",
+  "at": 5,
+  "to": 6,
+  "alt": "밤, 막사의 판자 침상, 베개 밑에서 낡은 복음서를 꺼내 든 라스콜니코프",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Night in the prison barracks, plank beds, convicts asleep in the dark. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, lies on his plank bed holding a small old worn book taken from under his pillow, not opening it, thinking. A faint light.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]

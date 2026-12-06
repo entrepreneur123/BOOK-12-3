@@ -1,0 +1,74 @@
+[
+ {
+  "id": "c21100",
+  "at": 0,
+  "to": 2,
+  "alt": "어머니 앞에 엎드려 그 발에 입 맞추는 라스콜니코프, 그를 껴안고 우는 어머니",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A modest furnished room in the evening, a journal lying open on the table. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), his clothes dirty and torn from a night in the rain, kneels before his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap), kissing her feet; she bends over him weeping and embracing him.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21103",
+  "at": 3,
+  "to": 5,
+  "alt": "맑게 갠 저녁, 다락방에서 마주한 두냐와 라스콜니코프",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The tiny garret room in a fresh, clear evening light. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) sits waiting and rises; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands before her, exhausted, his face drawn. Two figures. The window shows nothing outside but a blank wall.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21106",
+  "at": 6,
+  "to": 6,
+  "alt": "모퉁이에서 마지막으로 돌아보는 라스콜니코프와 멀리 선 두냐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Petersburg street in the clear evening. In the foreground at a street corner Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) looks back over his shoulder; far down the street Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands looking back at him. Plain house fronts drawn with few lines, empty street.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]

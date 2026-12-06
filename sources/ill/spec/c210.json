@@ -1,0 +1,80 @@
+[
+ {
+  "id": "c21000",
+  "at": 0,
+  "to": 1,
+  "alt": "폭우 속 운하 가의 낡은 집으로 들어서는 흠뻑 젖은 스비드리가일로프",
+  "tr": "dark",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Night, a heavy thunderstorm over a Petersburg canal street: slanting rain in long straight lines, a flash of lightning, puddles. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), soaked through, walks toward the dark entrance of an old house. Nobody else.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain"
+ },
+ {
+  "id": "c21002",
+  "at": 2,
+  "to": 2,
+  "alt": "자정, 바람 부는 다리 위에서 검은 강물을 내려다보는 스비드리가일로프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Midnight, the rain has stopped, a strong wind. On a wooden bridge over a wide black river Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands at the rail looking down at the dark water. Empty, a few lamps far off.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21003",
+  "at": 3,
+  "to": 3,
+  "alt": "계단 아래 비좁은 여관 방, 촛불 하나와 손대지 않은 접시 앞에 외투를 두르고 앉은 스비드리가일로프",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tiny, stuffy room of a shabby wooden hotel under a staircase: a sloping ceiling, worn yellow wallpaper, a dirty bed, a painted table with a candle and an untouched plate. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) sits on the edge of the bed wrapped in his coat, shivering, lost in thought. Night.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "c21004",
+  "at": 4,
+  "to": 4,
+  "alt": "짙은 안개 속, 소방 망루가 선 집 대문 앞의 놋쇠 투구 쓴 경비병과 스비드리가일로프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early morning in a dense milky fog: a wooden pavement, yellow wooden houses with closed shutters drawn faintly, a tall fire watchtower above a big house with a locked gate. At the gate stands a small watchman in a grey soldier's greatcoat and a brass helmet; Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) in his wet coat stands before him, talking. Fog swallows everything else. No weapon shown.",
+  "check": "문단 대조 통과",
+  "w": 1280,
+  "h": 853
+ }
+]

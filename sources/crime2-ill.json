@@ -1,0 +1,1308 @@
+{
+ "_note": "본문 장면에 맞춰 그린 삽화의 명세.",
+ "partial": {},
+ "pics": [
+  {
+   "id": "c20100",
+   "ch": 1,
+   "at": 0,
+   "to": 1,
+   "alt": "잠에서 깬 라스콜니코프가 다락방 의자에 앉은 낯선 손님 스비드리가일로프를 경계하며 바라본다",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Evening in a tiny, very low garret room with shabby yellowish wallpaper peeling off, a sloping ceiling, one small window. On a ragged old sofa Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has just woken and half sits up, staring warily. On a chair near the door sits Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), hat on his knee, calm. A small table with a few books and papers. Wide view of the whole room.",
+   "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과"
+  },
+  {
+   "id": "c20102",
+   "ch": 1,
+   "at": 2,
+   "to": 4,
+   "alt": "‘마르파 페트로브나가 찾아와 주신다오’ — 의자에서 몸을 기울여 이상한 미소로 말하는 스비드리가일로프와 굳은 라스콜니코프",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same tiny low garret room with peeling yellowish wallpaper, evening. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) leans forward on his chair, twisting his mouth into a strange smile as he talks; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the edge of the ragged sofa, rigid, chilled, listening. Only these two men. Seen from the side, both figures at middle distance. The window shows nothing outside but a blank wall.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20105",
+   "ch": 1,
+   "at": 5,
+   "to": 5,
+   "alt": "모자를 들고 나가던 스비드리가일로프가 다락방 문간에서 들어오던 라주미힌과 부딪친다",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The low doorway of the same garret room, evening, a dark narrow stair landing outside. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), hat in hand, leaving, nearly collides in the doorway with Razumikhin (a tall, thin, black-haired young man, badly shaven) who is coming in. Behind them, inside the room, Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the sofa watching.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20200",
+   "ch": 2,
+   "at": 0,
+   "to": 1,
+   "alt": "밤거리를 서둘러 걸으며 이야기하는 라스콜니코프와 라주미힌",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A Petersburg street at about eight in the evening in summer, plain tall house fronts drawn with few lines. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) and Razumikhin (a tall, thin, black-haired young man, badly shaven) walk quickly side by side, talking. No other people except one or two far off.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20202",
+   "ch": 2,
+   "at": 2,
+   "to": 4,
+   "alt": "사모바르가 끓는 둥근 탁자 양 끝에 마주 앉은 두냐와 루진, 어머니와 라스콜니코프, 라주미힌",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A modest rented furnished room in the evening: a round table with a boiling samovar. At the two ends of the table face each other Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) and Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes). Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits beside his sister; Razumikhin (a tall, thin, black-haired young man, badly shaven) sits nearer Luzhin; opposite them sits his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap). A tense, stiff gathering of five people only.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20205",
+   "ch": 2,
+   "at": 5,
+   "to": 5,
+   "alt": "‘나가 주시오!’ — 모자를 쥐고 창백하게 일어선 루진 앞에 다가선 라스콜니코프",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same modest room with the round table and samovar. Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes) stands, pale and twisted with anger, holding his hat; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) steps close to him, quiet and stern, pointing to the door. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands pale behind the table, his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap) sits frightened, Razumikhin (a tall, thin, black-haired young man, badly shaven) half rises.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20206",
+   "ch": 2,
+   "at": 6,
+   "to": 7,
+   "alt": "등잔 하나 아래 어두운 복도에서 말없이 서로를 바라보는 라스콜니코프와 라주미힌",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A long dark corridor of a cheap lodging house at night, lit by a single small lamp on the wall. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) and Razumikhin (a tall, thin, black-haired young man, badly shaven) stand facing each other close by the lamp, silent, looking into each other's eyes; Razumikhin is turning deathly pale. Deep black shadows around.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20300",
+   "ch": 3,
+   "at": 0,
+   "to": 1,
+   "alt": "운하 쪽 창 셋, 비스듬한 벽, 천장 낮은 헛간 같은 방에서 촛불을 든 소냐가 라스콜니코프를 맞는다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night. A large but very low room like a barn, an irregular four-cornered shape: one wall with three windows onto a canal runs obliquely, making one sharp corner that disappears into darkness. Almost no furniture: a bed, a plain deal table with a small cloth and two wicker chairs, a small chest of drawers; shabby yellowish wallpaper blackened in the corners. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands holding a bent brass candlestick with a burning candle-end, startled; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has just entered.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20302",
+   "ch": 3,
+   "at": 2,
+   "to": 2,
+   "alt": "어둑한 방에서 얼굴을 묻고 흐느끼는 소냐와 서성이는 라스콜니코프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same low barn-like room at night lit by one candle-end. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sits on a chair hiding her face in her hands, weeping; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) paces near the table, his back half turned. Large dark empty corners.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20303",
+   "ch": 3,
+   "at": 3,
+   "to": 3,
+   "alt": "바닥에 엎드려 소냐의 발에 입을 맞추는 라스콜니코프, 놀라 물러서는 소냐",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same low room at night, one candle-end. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has suddenly bent down to the floor and kisses the foot of Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), who recoils in fright as from a madman. Simple, stark composition, two figures only.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20304",
+   "ch": 3,
+   "at": 4,
+   "to": 6,
+   "alt": "휘어진 촛대의 꺼져 가는 촛불 아래, 낡은 가죽 장정 신약 성서를 떨리는 손으로 읽는 소냐와 탁자에 팔을 괴고 듣는 라스콜니코프",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same poor low room at night. On the plain table a bent brass candlestick with a dying candle-end. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands reading aloud from an old, worn, leather-bound New Testament held in trembling hands; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits at the table, elbow on it, head on his hand, looking aside. Only the small circle of candlelight; the rest of the room deep black.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20307",
+   "ch": 3,
+   "at": 7,
+   "to": 7,
+   "alt": "잠긴 문 너머 텅 빈 방에서 문에 귀를 대고 엿듣는 스비드리가일로프",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An empty, unfurnished room at night with bare walls and a locked door in one wall. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands hidden close by that locked door, listening intently, in darkness; a faint line of light under the door. Nobody else.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20400",
+   "ch": 4,
+   "at": 0,
+   "to": 2,
+   "alt": "관청 가구가 놓인 방에서 공처럼 서성이며 떠드는 포르피리와 소파에 앉은 라스콜니코프, 구석의 잠긴 문",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A government office room in the morning: a large writing desk before a sofa covered with oilcloth, a bureau, a cupboard in the corner, plain polished wooden chairs; in the back partition a locked door. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) walks about the room talking and laughing, round as a ball; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the sofa, pale, watching coldly.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20403",
+   "ch": 4,
+   "at": 3,
+   "to": 4,
+   "alt": "물잔을 내미는 포르피리 앞에서 탁자를 내리치며 일어선 라스콜니코프",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same government office room. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) has jumped up and strikes the desk with his fist, furious; Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head), startled, holds out a glass of water from a carafe. The locked door in the partition behind them.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20405",
+   "ch": 4,
+   "at": 5,
+   "to": 5,
+   "alt": "포르피리의 방 안으로 끌려 들어와 무릎을 꿇은 젊은 칠장이 미콜카",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same government office room. A very young commoner, thin, with hair cut round in the peasant fashion, a painter's worker, deathly pale, kneels on the floor, having just burst in; a guard grabs his shoulder at the door, a few curious faces in the doorway. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) turns to him astonished; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the corner staring wildly.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20406",
+   "ch": 4,
+   "at": 6,
+   "to": 7,
+   "alt": "라스콜니코프의 다락방 문간에서 손가락이 바닥에 닿도록 절하는 모피공",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The tiny garret room with peeling wallpaper, daytime. In the open door stands a commoner tradesman, a furrier, in a long caftan, with a sad face, bowing deeply so that one finger of his right hand touches the floor. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), deathly pale, stands facing him. The window shows nothing outside but a blank wall.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20500",
+   "ch": 5,
+   "at": 0,
+   "to": 1,
+   "alt": "탁자 위 지폐 묶음 앞에 앉은 루진이 십 루블짜리 지폐를 소냐에게 내밀고, 창가에 레베쟈트니코프가 서 있다",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A plain lodging room in the morning. At a table with banknotes and an abacus sits Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes), holding out a ten-rouble note to Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), who sits opposite, timid and confused. By the window stands Lebezyatnikov (a puny, short, very fair-haired young man with cutlet-shaped side-whiskers), watching.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20502",
+   "ch": 5,
+   "at": 2,
+   "to": 3,
+   "alt": "빌린 그릇이 놓인 긴 식탁, 가장 가난한 하숙인 몇과 카테리나 이바노브나, 그 옆의 라스콜니코프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A poor room arranged for a memorial dinner: a long table with mismatched borrowed crockery, bottles of vodka, a dish of pancakes. At the table sit a few of the poorest lodgers: a small Pole, a deaf old man, a drunken retired official without a waistcoat. At the head sits Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), coughing into a handkerchief; beside her Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat). In a back corner three small children sit on a trunk.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20504",
+   "ch": 5,
+   "at": 4,
+   "to": 4,
+   "alt": "뒤집힌 주머니에서 떨어진 여덟 겹으로 접힌 지폐가 루진의 발치에 놓이고, 얼어붙은 소냐",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same crowded memorial-dinner room. In the middle Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands frozen, white with shock, her dress pocket turned out; at the feet of Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes) lies a small banknote folded small. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress) clutches Sonya. Guests and lodgers stare; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands by the wall with his arms crossed.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20505",
+   "ch": 5,
+   "at": 5,
+   "to": 6,
+   "alt": "문간에서 들어서며 루진을 가리키는 레베쟈트니코프",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room. In the doorway stands Lebezyatnikov (a puny, short, very fair-haired young man with cutlet-shaped side-whiskers), flushed and indignant, pointing at Luzhin (a stiff, portly middle-aged gentleman with a cautious, peevish face, in fashionable new clothes), who has turned pale. Lodgers turn their heads. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) weeps, the children cling to her.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20600",
+   "ch": 6,
+   "at": 0,
+   "to": 1,
+   "alt": "소냐의 방, 침대 끝에 앉은 라스콜니코프와 두 걸음 앞에 선 소냐",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The low barn-like room with three windows onto the canal, late afternoon, grey light. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits on the edge of the bed, pale, twisted helpless smile; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) stands two steps away facing him, anxious.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20602",
+   "ch": 6,
+   "at": 2,
+   "to": 3,
+   "alt": "무릎을 꿇고 라스콜니코프를 끌어안은 소냐",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same low room. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) kneels before Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) who sits on the bed, and embraces him; his head is bowed. Two figures, bare room around.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20604",
+   "ch": 6,
+   "at": 4,
+   "to": 5,
+   "alt": "방 안을 서성이며 열에 들떠 말하는 라스콜니코프와 두 손을 맞잡은 소냐",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same low room with the oblique wall and three windows. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the middle talking feverishly, one hand raised; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sits clasping her hands, horrified.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20606",
+   "ch": 6,
+   "at": 6,
+   "to": 6,
+   "alt": "폭풍 뒤 빈 바닷가에 내던져진 듯 나란히 앉은 두 사람, 소냐가 작은 나무 십자가를 내민다",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same low room in the dusk. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) and Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) sit side by side on the bed, crushed and silent. Sonya holds out to him a small plain wooden cross on a cord; he does not take it yet.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20700",
+   "ch": 7,
+   "at": 0,
+   "to": 1,
+   "alt": "누런 벽지의 다락방에 홀로 앉은 라스콜니코프, 문간의 두냐",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The tiny garret room with yellowish worn wallpaper, toward evening. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits alone on the ragged sofa, head down. In the doorway Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) has just come in and looks at him. The window shows nothing outside but a blank wall.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20702",
+   "ch": 7,
+   "at": 2,
+   "to": 2,
+   "alt": "운하 가에서 아이들에게 노래와 춤을 시키는 카테리나 이바노브나, 터번을 쓴 사내아이와 깃털 모자의 계집아이",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A canal embankment in Petersburg near a bridge, toward sunset. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), in an old dress, a green shawl and a broken straw hat, claps her thin hands; a girl of about ten sings; a small boy in a red-and-white turban dressed as a Turk and a small girl in a red knitted cap with a broken white ostrich feather dance. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) follows begging her. A small crowd of boys and girls watching. Plain houses drawn with few lines.",
+   "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과"
+  },
+  {
+   "id": "c20703",
+   "ch": 7,
+   "at": 3,
+   "to": 3,
+   "alt": "길바닥에 쓰러진 카테리나 이바노브나 곁으로 사람들이 몰려든다",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same canal embankment at sunset. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress) has fallen on the pavement; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) kneels by her; a policeman and an elderly official with an order at his neck bend over; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) pushes through the small crowd. No blood shown, just the fallen figure and the people.",
+   "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과"
+  },
+  {
+   "id": "c20704",
+   "ch": 7,
+   "at": 4,
+   "to": 5,
+   "alt": "소냐의 침대에 누운 카테리나 이바노브나 주위에 모인 아이들과 소냐",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The low barn-like room with three windows onto the canal, evening. Katerina Ivanovna (a terribly thin, rather tall woman with dark-blond hair and flushed red spots on her cheeks, in a worn striped dress), dying, half raised on Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress)'s bed, pale and wasted; Sonya holds her; three small children in their street costumes (a turban, a cap with a feather) stand by the bed. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands near the window.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20706",
+   "ch": 7,
+   "at": 6,
+   "to": 6,
+   "alt": "창가에 선 라스콜니코프에게 다가와 말을 거는 스비드리가일로프",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same low room in the evening. By the window Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) speaks quietly to Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who has gone pale and cold. In the background, a bed with a still figure covered and a few people around it, small and indistinct.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20800",
+   "ch": 8,
+   "at": 0,
+   "to": 0,
+   "alt": "관 앞에서 추도 기도가 이어지는 소냐의 방, 문간에 선 라스콜니코프",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The low barn-like room with three windows, bright sun. A plain coffin on a table; a priest reading, a deacon with a censer, thin smoke of incense. Three children kneel before the coffin; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) prays behind them. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands in the doorway.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20801",
+   "ch": 8,
+   "at": 1,
+   "to": 1,
+   "alt": "다락방에서 라스콜니코프를 다그치는 라주미힌",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The tiny garret room with peeling wallpaper, afternoon. Razumikhin (a tall, thin, black-haired young man, badly shaven) stands, agitated, talking at Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who sits on the sofa calm and tired. The window shows nothing outside but a blank wall.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20802",
+   "ch": 8,
+   "at": 2,
+   "to": 5,
+   "alt": "담배를 들고 다락방 의자에 앉아 조용히 말하는 포르피리와 그를 응시하는 라스콜니코프",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same tiny garret room, afternoon. Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) sits on a chair with a cigarette, leaning forward, speaking quietly and seriously; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) sits opposite on the sofa, staring at him, rigid. Two figures only. The window shows nothing outside but a blank wall.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20900",
+   "ch": 9,
+   "at": 0,
+   "to": 2,
+   "alt": "술집 뒷방 창가, 샴페인 병 앞에 파이프를 문 스비드리가일로프와 마주 앉은 라스콜니코프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small back room of a cheap tavern in the afternoon, one window open, a doorway to a hall with small tables. At the table by the window sits Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) with a pipe, an opened champagne bottle and a glass before him; opposite sits Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), tense. Nobody else in the room.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20903",
+   "ch": 9,
+   "at": 3,
+   "to": 3,
+   "alt": "소냐의 방과 맞붙은 빈방, 잠긴 문 앞의 의자 하나를 가리키는 스비드리가일로프와 두냐",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An empty unfurnished room in the early evening, bare walls, a locked door in one wall and a single chair placed right by it. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) points at the chair; Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands stiffly, pale, listening.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20904",
+   "ch": 9,
+   "at": 4,
+   "to": 4,
+   "alt": "잠긴 방에서 권총을 겨눈 두냐와 몇 걸음 앞에 선 스비드리가일로프",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A plain furnished room in the evening. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands in a corner behind a small table, deathly pale, holding a small old pocket revolver pointed at Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), who stands several paces away, a thin trickle of blood at his temple, staring at her. Gloomy light before a storm.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c20905",
+   "ch": 9,
+   "at": 5,
+   "to": 5,
+   "alt": "창가에 등을 돌리고 선 스비드리가일로프, 뒤쪽 탁자 위의 열쇠",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same plain room, evening, darker. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands at the window with his back to the room, alone; on the table behind him lies a key. A small revolver lies on the floor. The door stands open. Nobody else.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21000",
+   "ch": 10,
+   "at": 0,
+   "to": 1,
+   "alt": "폭우 속 운하 가의 낡은 집으로 들어서는 흠뻑 젖은 스비드리가일로프",
+   "tr": "dark",
+   "fx": "rain",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night, a heavy thunderstorm over a Petersburg canal street: slanting rain in long straight lines, a flash of lightning, puddles. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes), soaked through, walks toward the dark entrance of an old house. Nobody else.",
+   "check": "문단 대조 통과",
+   "amb": "rain"
+  },
+  {
+   "id": "c21002",
+   "ch": 10,
+   "at": 2,
+   "to": 2,
+   "alt": "자정, 바람 부는 다리 위에서 검은 강물을 내려다보는 스비드리가일로프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Midnight, the rain has stopped, a strong wind. On a wooden bridge over a wide black river Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) stands at the rail looking down at the dark water. Empty, a few lamps far off.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21003",
+   "ch": 10,
+   "at": 3,
+   "to": 3,
+   "alt": "계단 아래 비좁은 여관 방, 촛불 하나와 손대지 않은 접시 앞에 외투를 두르고 앉은 스비드리가일로프",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A tiny, stuffy room of a shabby wooden hotel under a staircase: a sloping ceiling, worn yellow wallpaper, a dirty bed, a painted table with a candle and an untouched plate. Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) sits on the edge of the bed wrapped in his coat, shivering, lost in thought. Night.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21004",
+   "ch": 10,
+   "at": 4,
+   "to": 4,
+   "alt": "짙은 안개 속, 소방 망루가 선 집 대문 앞의 놋쇠 투구 쓴 경비병과 스비드리가일로프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early morning in a dense milky fog: a wooden pavement, yellow wooden houses with closed shutters drawn faintly, a tall fire watchtower above a big house with a locked gate. At the gate stands a small watchman in a grey soldier's greatcoat and a brass helmet; Svidrigailov (a broad, well-kept gentleman of about fifty with thick fair hair and a fair beard, a pale mask-like face, in light foppish summer clothes) in his wet coat stands before him, talking. Fog swallows everything else. No weapon shown.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21100",
+   "ch": 11,
+   "at": 0,
+   "to": 2,
+   "alt": "어머니 앞에 엎드려 그 발에 입 맞추는 라스콜니코프, 그를 껴안고 우는 어머니",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A modest furnished room in the evening, a journal lying open on the table. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), his clothes dirty and torn from a night in the rain, kneels before his mother (a woman of forty-three who keeps traces of former beauty, in a modest dark dress and cap), kissing her feet; she bends over him weeping and embracing him.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21103",
+   "ch": 11,
+   "at": 3,
+   "to": 5,
+   "alt": "맑게 갠 저녁, 다락방에서 마주한 두냐와 라스콜니코프",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ],
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The tiny garret room in a fresh, clear evening light. Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) sits waiting and rises; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands before her, exhausted, his face drawn. Two figures. The window shows nothing outside but a blank wall.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21106",
+   "ch": 11,
+   "at": 6,
+   "to": 6,
+   "alt": "모퉁이에서 마지막으로 돌아보는 라스콜니코프와 멀리 선 두냐",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A Petersburg street in the clear evening. In the foreground at a street corner Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) looks back over his shoulder; far down the street Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) stands looking back at him. Plain house fronts drawn with few lines, empty street.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21200",
+   "ch": 12,
+   "at": 0,
+   "to": 1,
+   "alt": "해 질 녘 소냐의 방, 라스콜니코프의 가슴에 나무 십자가를 걸어 주는 소냐",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk in the low barn-like room with three windows. Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) puts a small plain wooden cross on a cord around the neck of Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), who stands bowed. On the table an open drawer.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21202",
+   "ch": 12,
+   "at": 2,
+   "to": 3,
+   "alt": "센나야 광장 한가운데 무릎을 꿇고 땅에 입 맞추는 라스콜니코프, 웃는 사람들, 판잣집 뒤에 숨은 소냐",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The Haymarket square in Petersburg at dusk: low market stalls and wooden booths, a few loafers and a drunk. In the middle of the square Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) kneels and bows down, kissing the dirty ground. Some bystanders laugh. Far off, half hidden behind a wooden booth, Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) watches.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21204",
+   "ch": 12,
+   "at": 4,
+   "to": 5,
+   "alt": "경찰서 마당 출구 곁에 창백하게 선 소냐를 바라보는 라스콜니코프",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The narrow courtyard of a police office building at dusk, a staircase door. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) stands swaying at the foot of the stairs; near the courtyard exit stands Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress), pale, deathly, looking at him wildly. Nobody else.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21206",
+   "ch": 12,
+   "at": 6,
+   "to": 6,
+   "alt": "경찰서 사무실 탁자에 기대어 진술하는 라스콜니코프와 입을 벌린 일리야 페트로비치",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A police office room with desks and papers at dusk. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), white-lipped, leans on a desk, speaking; behind the desk a lieutenant of police in uniform with his mouth open; clerks come running from the next room. A glass of water on the desk.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21300",
+   "ch": 13,
+   "at": 0,
+   "to": 0,
+   "alt": "시베리아, 넓고 인적 없는 강가의 도시와 요새, 감옥",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Siberia: a wide, deserted river; on its high bank a small town with a wooden fortress wall and inside it a prison stockade; a vast empty sky. No people near.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21301",
+   "ch": 13,
+   "at": 1,
+   "to": 2,
+   "alt": "법정에서 증언하는 라스콜니코프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A provincial courtroom: judges behind a long table, a few listeners on benches. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), thinner, stands before them, speaking calmly and clearly.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21303",
+   "ch": 13,
+   "at": 3,
+   "to": 3,
+   "alt": "쓸쓸하고 조용한 작은 결혼식, 두냐와 라주미힌",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small, sad and quiet wedding in a simple room: Dunya (a tall, slender, strong young woman resembling her brother, in a plain dark dress) and Razumikhin (a tall, thin, black-haired young man, badly shaven) stand side by side; a few guests, among them Porfiry (a short, plump, clean-shaven man of about thirty-five with a big round close-cropped head) and a young doctor. Muted, no celebration.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21304",
+   "ch": 13,
+   "at": 4,
+   "to": 4,
+   "alt": "이르티시강 가의 작업장 창고 앞에서 소냐와 잠시 마주한 죄수 라스콜니코프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A shed on the bank of a wide Siberian river, a working day. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), now a convict with a shaved head in a convict's grey jacket and fetters, stands by the shed; Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) in a poor old burnous and a green shawl stands a few steps away, timid. A guard sits far off.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21400",
+   "ch": 14,
+   "at": 0,
+   "to": 1,
+   "alt": "판자 침상이 늘어선 감옥 막사, 펠트 천 위에 홀로 누운 라스콜니코프와 떨어져 앉은 죄수들",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A crowded prison barracks: long wooden plank beds, convicts with shaved heads sitting in groups apart. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, lies alone on a piece of felt on the planks, eyes lowered, apart from all.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21402",
+   "ch": 14,
+   "at": 2,
+   "to": 2,
+   "alt": "감옥 병원의 철창 창가, 열에 들떠 누운 라스콜니코프",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A prison hospital ward with a barred window: narrow beds; Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat) lies feverish, his eyes closed. Outside the bars, the pale spring light. Nobody else near.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21403",
+   "ch": 14,
+   "at": 3,
+   "to": 3,
+   "alt": "이른 아침, 높은 강가의 통나무에 앉아 넓은 강과 건너편 초원을 바라보는 라스콜니코프",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early clear spring morning on a high riverbank in Siberia: a shed with a kiln, a pile of logs. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, sits on the logs gazing at the wide deserted river; on the far bank a sunlit boundless steppe with tiny black dots of nomad yurts. Nobody else.",
+   "check": "1차 생성 반려 후 다시 그림(창밖 첨탑 / 해 원반 / 장면에 없는 죄수 한 명) — 문단 대조 통과"
+  },
+  {
+   "id": "c21404",
+   "ch": 14,
+   "at": 4,
+   "to": 4,
+   "alt": "통나무 위에서 소냐의 무릎을 껴안고 우는 라스콜니코프",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same high riverbank by the logs, early morning. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, has thrown himself at the feet of Sonya (a small, thin, fair-haired girl of eighteen in a plain dark dress) (in a poor old burnous and a green shawl, pale and thin) and weeps, embracing her knees; she looks down at him with joy. The wide river behind.",
+   "check": "문단 대조 통과"
+  },
+  {
+   "id": "c21405",
+   "ch": 14,
+   "at": 5,
+   "to": 6,
+   "alt": "밤, 막사의 판자 침상, 베개 밑에서 낡은 복음서를 꺼내 든 라스콜니코프",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.5,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night in the prison barracks, plank beds, convicts asleep in the dark. Raskolnikov (a thin, slender young man of twenty-three, taller than average, dark-blond hair, in a shabby worn student's coat), a convict with a shaved head, lies on his plank bed holding a small old worn book taken from under his pillow, not opening it, thinking. A faint light.",
+   "check": "문단 대조 통과"
+  }
+ ]
+}
