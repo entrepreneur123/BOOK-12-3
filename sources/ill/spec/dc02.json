@@ -1,0 +1,82 @@
+[
+ {
+  "id": "dc0200",
+  "at": 0,
+  "to": 0,
+  "alt": "꼭대기에 어두운 글이 새겨진 지옥의 문 앞, 단테의 손을 잡고 들어서는 베르길리우스",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A great gloomy stone gateway in black rock at twilight; above the arch runs a dark carved band of unreadable marks (no letters). Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap holds the hand of Dante, a slender man in a long rose-red robe and a red cap over a white coif with a calm face and leads him through the open gate into darkness. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0201",
+  "at": 1,
+  "to": 1,
+  "alt": "쉬지 않고 도는 깃발을 쫓아 달리는 벌거벗은 영혼 무리와 말벌",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A starless dark plain inside the gate: a long crowd of small naked souls runs endlessly behind a plain whirling banner on a pole, stung by wasps and large flies. At the side Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif watch. The souls are small, simple, without detail.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0202",
+  "at": 2,
+  "to": 2,
+  "alt": "아케론강 기슭에서 배를 저어 오는 흰 머리의 뱃사공 카론과 하나씩 배로 내려가는 영혼들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. The bank of a wide dark-grey river. An old boatman with long white hair and beard and rings of fire around his eyes stands in a small boat with an oar raised, shouting. Small naked souls step down one by one from the bank into the boat like leaves falling. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif stand apart on the bank.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0203",
+  "at": 3,
+  "to": 3,
+  "alt": "한숨만 있는 첫째 원 림보, 그림자들 사이를 지나는 베르길리우스와 단테",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A dim valley without fire: crowds of quiet pale souls, men, women and children, stand sighing in a grey wood of souls. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap walks ahead with a pale face, Dante, a slender man in a long rose-red robe and a red cap over a white coif following. No torment, only sadness.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0204",
+  "at": 4,
+  "to": 4,
+  "alt": "일곱 겹 성벽의 성과 푸른 풀밭, 단테를 맞아들이는 옛 시인 넷",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A small bright place in the darkness: a noble castle ringed seven times by high walls with a little stream before it, and a fresh green meadow inside. Four dignified old poets in long robes, the first holding a sword, greet Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif with a gesture of welcome. Only these six people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

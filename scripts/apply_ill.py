@@ -71,7 +71,7 @@ def main(book, spec, people=None):
             out.append(head); i += 1
             old = []
             while True:
-                l = L[i].rstrip(); m = re.match(r'^\s*\{at:(\d+),img:"img/(?!(?:dm|gb|sd|nn)\d{4}\.)', l)
+                l = L[i].rstrip(); m = re.match(r'^\s*\{at:(\d+),img:"img/(?!(?:dm|gb|sd|nn|dc)\d{4}\.)', l)
                 if m: old.append((int(m.group(1)), re.sub(r"\]?,$", "", l)))
                 if l.endswith("}],"): break
                 i += 1

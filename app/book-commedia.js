@@ -1,4 +1,4 @@
-/* 『신곡』 원고 데이터 — 한 책 = 한 파일. 글 먼저 내는 책(그림·음악은 화풍을 고른 뒤에)
+/* 『신곡』 원고 데이터 — 한 책 = 한 파일. 그림: 장면 삽화 67장+표지(sources/commedia-ill.json, 시에나 필사본 템페라 화풍), 음악: 퍼블릭 도메인 실연 녹음(sources/music.json)
    ⟦한국어|원문⟧ : 단테의 이탈리아어 원문(Project Gutenberg #1000)을 직접 옮긴 문장. 원문은 scripts/verify_quotes.py로 대조 검증.
    ⟪…⟫ 핵심 문장, ⟪!…⟫ 반전 문장(⟦⟧ 단위를 통째로 감쌈).
    표시 없는 문장 : 원작 장면을 줄여 다시 쓴 부분(원작에 없는 사건·대사는 넣지 않음).
@@ -12,14 +12,19 @@ author:'단테 알리기에리',
 year:1321,
 lang:'it',
 langName:'이탈리아어',
-cover:{c:'#2b2a33',o:'La Divina Commedia',q:{ko:'두려워해야 할 것은 남을 해칠 힘을 가진 것들뿐이다. 다른 것들은 그렇지 않다. 두려울 것이 없으니까.',it:'Temer si dee di sole quelle cose c’hanno potenza di fare altrui male; de l’altre no, ché non son paurose.',who:'『신곡』 지옥편 제2곡 · 베아트리체의 말'}},
+cover:{img:'img/dc0000.webp',w:853,h:1280,alt:'아래는 불꽃이 이는 어두운 골짜기, 가운데는 새벽 바다에 솟은 계단 모양의 산, 위는 별과 빛의 둥근 고리가 걸린 맑은 하늘. 바위 위에서 올려다보는 베르길리우스와 단테',f:[0.5,0.55],c:'#2b2a33',o:'La Divina Commedia',q:{ko:'두려워해야 할 것은 남을 해칠 힘을 가진 것들뿐이다. 다른 것들은 그렇지 않다. 두려울 것이 없으니까.',it:'Temer si dee di sole quelle cose c’hanno potenza di fare altrui male; de l’altre no, ché non son paurose.',who:'『신곡』 지옥편 제2곡 · 베아트리체의 말'}},
 take:[
  ['가장 깊은 곳을 지나는 길','지름길이 막혔을 때 단테는 가장 낮은 곳까지 내려갔다가 그 반대편으로 올라왔다.'],
  ['바람 같은 이름','세상의 명성은 이쪽에서 불다 저쪽에서 부는 바람. 방향이 바뀌면 이름도 바뀐다.'],
  ['별을 움직이는 사랑','지옥의 바닥에도, 연옥의 꼭대기에도, 천국의 끝에도 ‘별’이 있다. 세 편은 모두 그 낱말로 끝난다.']
 ],
 ch:[
-{t:'어두운 숲',sub:'지옥편 제1~2곡에서',when:'어느 봄날 새벽 · 어두운 숲',brk:[4],
+{t:'어두운 숲',sub:'지옥편 제1~2곡에서',when:'어느 봄날 새벽 · 어두운 숲',brk:[4],img:'img/dc0100.webp',pics:[
+  {at:0,img:"img/dc0100.webp",alt:"밤의 어둡고 빽빽한 숲 속에서 길을 잃고 홀로 선 단테",f:[0.5,0.5],w:1280,h:853},
+  {at:1,img:"img/dc0101.webp",alt:"첫 햇살이 어깨에 걸린 언덕을 오르는 단테 앞을 막아선 표범과 사자와 여윈 암늑대",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:2,img:"img/dc0102.webp",alt:"암늑대에게 밀려 비탈을 미끄러지는 단테 앞에 나타난 베르길리우스의 그림자",f:[0.5,0.5],w:1280,h:853,s:[[0.84,0.12]],tr:"slide"},
+  {at:4,img:"img/dc0104.webp",alt:"날이 저무는 어스름 속, 길 앞에서 머뭇거리는 단테와 그를 돌아보는 베르길리우스",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:5,img:"img/dc0105.webp",alt:"매달린 듯 머무는 이들 사이의 베르길리우스에게 하늘에서 내려와 눈물 머금고 부탁하는 베아트리체",f:[0.5,0.5],w:1280,h:853,s:[[0.31,0.43]],tr:"dark"}],
  p:[
  '⟪⟦우리 인생길의 한가운데에서 정신을 차려 보니 나는 어두운 숲속에 있었다. 곧은 길을 잃었던 것이다.|Nel mezzo del cammin di nostra vita mi ritrovai per una selva oscura, ché la diritta via era smarrita.⟧⟫ 이렇게 고백하는 사람은 피렌체의 시인 단테다. ⟦아, 그 숲이 어떠했는지 말하기란 얼마나 힘든가. 거칠고 험하고 사나운 그 숲은 생각만 해도 두려움이 되살아난다!|Ahi quanto a dir qual era è cosa dura esta selva selvaggia e aspra e forte che nel pensier rinova la paura!⟧ 어떻게 들어갔는지도 그는 잘 기억하지 못했다. 그때 그는 잠에 그토록 취해 있었다.',
  '숲이 끝나는 골짜기에서 언덕 하나를 올려다보니, 그 어깨가 이미 햇살을 두르고 있었다. 밤새 떨던 마음이 조금 가라앉아 그는 비탈을 오르기 시작했다. 그런데 얼룩 가죽의 날랜 표범이 앞을 막았고, 머리를 치켜든 사자가 달려들 듯했고, 마지막으로 ⟦여윈 몸에 온갖 탐욕을 잔뜩 실은 듯한 암늑대 한 마리|Ed una lupa, che di tutte brame sembiava carca ne la sua magrezza⟧가 나타났다. 늑대는 한 걸음씩 다가와 그를 ⟦해가 입을 다무는 곳|là dove ’l sol tace⟧으로 도로 밀어 냈다.',
@@ -32,7 +37,12 @@ ch:[
  q:{ko:'원했던 것을 원하지 않게 되고, 새 생각이 들 때마다 뜻을 바꾸어, 시작에서 아주 물러나 버리는 사람처럼.',it:'E qual è quei che disvuol ciò che volle e per novi pensier cangia proposta, sì che dal cominciar tutto si tolle',who:'지옥편 제2곡'},qAt:5,
  note:'인생의 한가운데에서 길을 잃었다는 고백으로 이 긴 시는 시작한다. 혼자 오르던 길이 막히자 단테가 한 일은 소리쳐 도움을 청하는 것이었다. 그리고 눈앞의 언덕 대신 가장 깊은 곳을 지나 돌아가는 길을 받아들였다. 그날 저녁에도 겁이 나 한 번 주저앉았다. 막다른 언덕 앞에서 나는 누구의 이름을 부를까?'},
 
-{t:'문 위의 글',sub:'지옥편 제3~4곡에서',when:'그날 저녁 · 지옥의 문',prev:'인생의 한가운데 어두운 숲에서 길을 잃은 단테 앞에 로마 시인 베르길리우스가 나타났다. 하늘의 베아트리체가 그를 보냈다. 두 사람은 저승길에 나섰다.',brk:[3],
+{t:'문 위의 글',sub:'지옥편 제3~4곡에서',when:'그날 저녁 · 지옥의 문',prev:'인생의 한가운데 어두운 숲에서 길을 잃은 단테 앞에 로마 시인 베르길리우스가 나타났다. 하늘의 베아트리체가 그를 보냈다. 두 사람은 저승길에 나섰다.',brk:[3],img:'img/dc0200.webp',pics:[
+  {at:0,img:"img/dc0200.webp",alt:"꼭대기에 어두운 글이 새겨진 지옥의 문 앞, 단테의 손을 잡고 들어서는 베르길리우스",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:1,img:"img/dc0201.webp",alt:"쉬지 않고 도는 깃발을 쫓아 달리는 벌거벗은 영혼 무리와 말벌",f:[0.5,0.5],w:1280,h:853},
+  {at:2,img:"img/dc0202.webp",alt:"아케론강 기슭에서 배를 저어 오는 흰 머리의 뱃사공 카론과 하나씩 배로 내려가는 영혼들",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:3,img:"img/dc0203.webp",alt:"한숨만 있는 첫째 원 림보, 그림자들 사이를 지나는 베르길리우스와 단테",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:4,img:"img/dc0204.webp",alt:"일곱 겹 성벽의 성과 푸른 풀밭, 단테를 맞아들이는 옛 시인 넷",f:[0.5,0.5],w:1280,h:853,tr:"push"}],
  p:[
  '⟪⟦나를 지나 고통의 도시로 가고, 나를 지나 영원한 고통으로 가고, 나를 지나 길 잃은 무리 속으로 간다.|Per me si va ne la città dolente, per me si va ne l’etterno dolore, per me si va tra la perduta gente.⟧⟫ 문 꼭대기에 어두운 빛깔로 새겨진 글은 이렇게 끝났다. ⟦여기 들어오는 너희는 모든 희망을 버려라.|Lasciate ogne speranza, voi ch’intrate⟧ 단테가 말했다. ⟦“스승님, 저 말의 뜻이 저에게는 가혹합니다.”|«Maestro, il senso lor m’è duro»⟧ 베르길리우스가 답했다. ⟦“여기서는 모든 의심을 버려야 한다. 모든 비겁함은 여기서 죽어야 한다.”|Qui si convien lasciare ogne sospetto; ogne viltà convien che qui sia morta.⟧ 그리고 밝은 얼굴로 단테의 손을 잡아 ⟦감추어진 것들 속으로 나를 들여보냈다.|mi mise dentro a le segrete cose.⟧',
  '별 없는 공기 속에 한숨과 울음과 비명이 울렸다. 문 바로 안쪽에서 처음 만난 무리는 ⟦치욕도 칭찬도 없이 산 자들|che visser sanza ’nfamia e sanza lodo⟧이었다. 하느님을 거역하지도 섬기지도 않고 자기만 챙긴 천사들도 그 속에 섞여 있었다. 하늘은 아름다움이 흐려질까 봐 그들을 내쫓고, 깊은 지옥은 죄인들이 그들 앞에서 우쭐할까 봐 받지 않는다. 그들은 벌거벗은 채 쉬지 않고 도는 깃발을 뒤쫓으며 말벌과 쇠파리에 찔렸다. ⟦“그들 얘기는 말자. 보고 지나가거라.”|non ragioniam di lor, ma guarda e passa⟧',
@@ -43,7 +53,12 @@ ch:[
  q:{ko:'이들에게는 죽음이라는 희망조차 없고, 그 눈먼 삶은 너무도 낮아 다른 어떤 운명이든 부러워한다.',it:'Questi non hanno speranza di morte, e la lor cieca vita è tanto bassa, che ’nvidïosi son d’ogne altra sorte.',who:'지옥편 제3곡 · 베르길리우스의 말'},qAt:2,
  note:'지옥문 안쪽에서 단테가 처음 본 이들은 큰 죄인이 아니었다. 칭찬도 욕도 받지 않고 살며 끝내 어느 편에도 서지 않은 사람들이다. 하늘도 지옥도 그들을 받지 않고, 세상은 그 이름을 남기지 않는다. 베르길리우스는 보고 지나가라고만 한다. 내가 미뤄 둔 선택은 무엇일까?'},
 
-{t:'바람에 실린 두 사람',sub:'지옥편 제5곡에서',when:'지옥 제2원 · 그치지 않는 폭풍',prev:'지옥문에는 ‘모든 희망을 버려라’라고 적혀 있었다. 단테는 아케론강을 건너, 세례를 받지 못한 옛 시인과 철학자들이 한숨짓는 첫째 원 림보를 지났다.',brk:[],
+{t:'바람에 실린 두 사람',sub:'지옥편 제5곡에서',when:'지옥 제2원 · 그치지 않는 폭풍',prev:'지옥문에는 ‘모든 희망을 버려라’라고 적혀 있었다. 단테는 아케론강을 건너, 세례를 받지 못한 옛 시인과 철학자들이 한숨짓는 첫째 원 림보를 지났다.',brk:[],img:'img/dc0300.webp',pics:[
+  {at:0,img:"img/dc0300.webp",alt:"둘째 원 입구에서 꼬리로 제 몸을 감고 영혼을 심판하는 미노스",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:1,img:"img/dc0301.webp",alt:"빛 없는 폭풍 속에 찌르레기 떼처럼 휩쓸려 날리는 영혼들",f:[0.5,0.5],w:1280,h:853,amb:"wind"},
+  {at:2,img:"img/dc0302.webp",alt:"바람에 실려 함께 다가오는 두 영혼과 그들에게 말을 거는 단테",f:[0.5,0.5],w:1280,h:853,s:[[0.3,0.21],[0.74,0.13]],amb:"wind"},
+  {at:5,img:"img/dc0305.webp",alt:"어느 날 함께 랜슬롯 이야기를 읽다 마주 보는 두 사람(회상)",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:6,img:"img/dc0306.webp",alt:"정신을 잃고 죽은 몸처럼 쓰러지는 단테와 곁의 베르길리우스",f:[0.5,0.5],w:1280,h:853,tr:"dark",amb:"wind"}],
  p:[
  '둘째 원은 첫째 원보다 좁고, 고통은 그만큼 더 크다. 입구에서는 미노스가 으르렁거리며 지키고 있었다. 영혼은 그 앞에서 죄를 모두 털어놓고, 미노스는 그 영혼이 지옥 어디에 있을지 알아본다. ⟦그는 꼬리로 제 몸을 감는다. 그 영혼을 아래로 내려보내려는 단계만큼.|cignesi con la coda tante volte quantunque gradi vuol che giù sia messa.⟧ 미노스가 단테를 보고 쉽게 들어왔다고 믿지 말라며 경고하자, 베르길리우스는 카론에게 했던 말을 그대로 되풀이했다.',
  '⟦나는 모든 빛이 말을 잃은 곳에 이르렀다. 그곳은 거꾸로 부는 바람에 시달리는 폭풍 속 바다처럼 울부짖었다.|Io venni in loco d’ogne luce muto, che mugghia come fa mar per tempesta, se da contrari venti è combattuto.⟧ ⟦지옥의 폭풍은 결코 쉬지 않고|La bufera infernal, che mai non resta⟧ 영혼들을 휩쓸어 이리저리 내동댕이쳤다. 여기 벌받는 이들은 ⟦이성을 욕망 아래 둔|che la ragion sommettono al talento⟧ 육욕의 죄인들이었다. 그들은 겨울 찌르레기 떼처럼, 길게 줄지어 우는 학처럼 날려 다녔다. 베르길리우스가 헬레네와 클레오파트라, 아킬레우스와 트리스탄을 가리키며 사랑 때문에 목숨을 잃은 이들의 이름을 천 명도 넘게 불러 주었다.',
@@ -56,7 +71,12 @@ ch:[
  q:{ko:'어느 날 우리는 재미 삼아 랜슬롯이 사랑에 사로잡힌 이야기를 읽고 있었어요. 우리 둘뿐이었고, 아무 의심도 없었지요.',it:'Noi leggiavamo un giorno per diletto di Lancialotto come amor lo strinse; soli eravamo e sanza alcun sospetto.',who:'지옥편 제5곡 · 프란체스카의 말'},qAt:5,
  note:'단테는 프란체스카를 꾸짖지 않는다. 울고, 쓰러진다. 그녀를 지옥에 둔 판결과 그 앞에서 무너지는 마음이 한 장면에 나란히 있다. 그녀는 사랑과 한 권의 책을 탓했다. 내 마음을 움직인 이야기는 나를 어디까지 데려갔을까? 책을 덮을 때를 나는 알고 있었나?'},
 
-{t:'불타는 무덤들',sub:'지옥편 제6~10곡에서',when:'지옥 제3원 · 차가운 비',prev:'바람에 휩쓸려 다니는 육욕의 원에서 단테는 프란체스카가 들려준 사랑과 죽음의 이야기를 듣다가 정신을 잃고 쓰러졌다.',brk:[2,4],
+{t:'불타는 무덤들',sub:'지옥편 제6~10곡에서',when:'지옥 제3원 · 차가운 비',prev:'바람에 휩쓸려 다니는 육욕의 원에서 단테는 프란체스카가 들려준 사랑과 죽음의 이야기를 듣다가 정신을 잃고 쓰러졌다.',brk:[2,4],img:'img/dc0400.webp',pics:[
+  {at:0,img:"img/dc0400.webp",alt:"차갑고 무거운 비와 우박 속, 케르베로스 목구멍에 흙을 던지는 베르길리우스",f:[0.5,0.5],w:1280,h:853,fx:"rain",amb:"rain"},
+  {at:1,img:"img/dc0401.webp",alt:"스틱스 늪 건너 붉은 첨탑의 디스 성, 성문 위의 쫓겨난 천사들과 문이 닫혀 돌아오는 베르길리우스",f:[0.5,0.5],w:1280,h:853,s:[[0.34,0.8]],tr:"slide"},
+  {at:3,img:"img/dc0403.webp",alt:"탑 위의 세 복수의 여신, 늪을 건너와 성문을 여는 하늘의 사자를 지켜보는 베르길리우스와 단테",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:4,img:"img/dc0404.webp",alt:"불길이 흩어진 무덤의 들판, 열린 관에서 가슴을 펴고 일어선 파리나타",f:[0.5,0.5],w:1280,h:853,fx:"embers:50,60",amb:"fire"},
+  {at:5,img:"img/dc0405.webp",alt:"같은 무덤 위로 턱까지 일어나 아들을 묻는 다른 그림자와, 꼿꼿이 선 파리나타",f:[0.5,0.5],w:1280,h:853,s:[[0.69,0.43]],fx:"embers:50,60",amb:"fire"}],
  p:[
  '정신이 돌아오니 셋째 원이었다. ⟦영원하고 저주받은, 차갑고 무거운 비|de la piova etterna, maladetta, fredda e greve⟧가 우박과 눈과 섞여 내렸다. 머리 셋 달린 개 케르베로스가 짖어 대자 베르길리우스는 흙을 두 주먹 가득 쥐어 그 목구멍에 던졌다. 탐식의 죄로 진창에 누운 영혼 하나가 일어나 자기를 알아보겠느냐고 물었다. ⟦“너희 시민들은 나를 차코라 불렀지.”|Voi cittadini mi chiamaste Ciacco⟧ 피렌체 사람이었다. 단테가 두 패로 갈라진 고향의 앞날과 불화의 까닭을 묻자, 그는 피를 부를 싸움을 예언하고 까닭을 이렇게 말했다. ⟦교만, 질투, 탐욕. 이 세 불씨가 사람들 마음에 불을 질렀다.|superbia, invidia e avarizia sono le tre faville c’hanno i cuori accesi⟧',
  '재물을 움켜쥐거나 헤프게 쓴 이들이 무거운 짐을 굴리며 서로 부딪치는 넷째 원을 지나, 두 사람은 분노한 이들이 진흙 속에서 서로를 물어뜯는 스틱스 늪을 배로 건넜다. 늪 건너편에는 지옥 깊은 곳을 두르는 디스의 성이 있었다.',
@@ -69,7 +89,12 @@ ch:[
  q:{ko:'일이 가까워지거나 지금 벌어지면 우리 지성은 아무 소용이 없다. 누가 전해 주지 않으면 너희 인간 세상의 사정을 우리는 하나도 모른다.',it:'Quando s’appressano o son, tutto è vano nostro intelletto; e s’altri non ci apporta, nulla sapem di vostro stato umano.',who:'지옥편 제10곡 · 파리나타의 말'},qAt:6,
  note:'파리나타는 불타는 무덤 속에서도 고향의 당파 싸움 이야기부터 꺼낸다. 바로 곁의 아버지는 아들의 안부를 묻다가 ‘했었다’는 한마디에 무너진다. 자존심과 걱정이 같은 들판에 나란히 누워 있다. 그리고 둘 다 먼 앞날은 보면서 지금 일어나는 일은 모른다. 내가 오래 붙들고 있는 싸움은 지금 여기의 일일까?'},
 
-{t:'자살자의 숲',sub:'지옥편 제11~13곡에서',when:'디스 성안 · 낭떠러지 끝',prev:'단테는 차가운 비의 원과 스틱스 늪을 지났다. 하늘의 사자가 닫힌 디스의 성문을 열었고, 불타는 무덤 속의 피렌체 사람 파리나타가 단테가 머지않아 겪을 고난을 넌지시 일러 주었다.',brk:[2],
+{t:'자살자의 숲',sub:'지옥편 제11~13곡에서',when:'디스 성안 · 낭떠러지 끝',prev:'단테는 차가운 비의 원과 스틱스 늪을 지났다. 하늘의 사자가 닫힌 디스의 성문을 열었고, 불타는 무덤 속의 피렌체 사람 파리나타가 단테가 머지않아 겪을 고난을 넌지시 일러 주었다.',brk:[2],img:'img/dc0500.webp',pics:[
+  {at:0,img:"img/dc0500.webp",alt:"큰 무덤 뚜껑 뒤에 앉아 남은 지옥의 짜임을 들려주는 베르길리우스",f:[0.5,0.5],w:1280,h:853,s:[[0.12,0.45]]},
+  {at:2,img:"img/dc0502.webp",alt:"벼랑 아래 피가 끓는 강과 활을 든 켄타우로스들",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:3,img:"img/dc0503.webp",alt:"뒤틀린 가시나무 숲에서 잔가지를 꺾고 놀라 물러서는 단테, 가지 위의 하르피이아",f:[0.5,0.5],w:1280,h:853,s:[[0.41,0.12]],tr:"push"},
+  {at:5,img:"img/dc0505.webp",alt:"잎을 뜯어 먹는 하르피이아들과 신음하는 가시나무 숲",f:[0.5,0.5],w:1280,h:853},
+  {at:6,img:"img/dc0506.webp",alt:"흩어진 잎을 모아 작은 덤불 발치에 돌려주는 단테",f:[0.5,0.5],w:1280,h:853,tr:"slide"}],
  p:[
  '깊은 바닥에서 올라오는 악취가 지독해서 두 사람은 큰 무덤 뒤에 잠시 머물렀다. 시간을 헛되이 보내지 않으려고 베르길리우스는 남은 지옥의 생김새를 들려주었다. ⟦하늘이 미워하는 모든 악의는 해침을 목적으로 하고, 그런 목적은 모두 힘이나 속임수로 남을 괴롭힌다.|D’ogne malizia, ch’odio in cielo acquista, ingiuria è ’l fine, ed ogne fin cotale o con forza o con frode altrui contrista.⟧ ⟦그러나 속임수는 인간에게만 있는 악이라 하느님의 마음을 더 상하게 한다. 그래서 속인 자들이 더 아래에 있다.|Ma perché frode è de l’uom proprio male, più spiace a Dio; e però stan di sotto li frodolenti⟧',
  '그러니 일곱째 원은 폭력의 원이다. 이웃에게, 자기 자신에게, 하느님에게 힘을 쓴 자들이 세 둘레에 나뉘어 있다. 여덟째 원에는 자기를 믿지 않는 이를 속인 자들이, 맨 밑의 가장 작은 아홉째 원에는 자기를 믿은 이를 배반한 자들이 있다. 성벽 바깥의 위쪽 원들, 곧 육욕과 탐식과 탐욕과 분노의 원은 욕망을 다스리지 못한 죄라 하느님을 덜 거스른다고 했다. 지옥은 내려갈수록 무거워진다.',
@@ -82,7 +107,13 @@ ch:[
  q:{ko:'한쪽 끝이 타는 생나무 장작이 다른 끝에서 신음하며 빠져나가는 바람에 피식거리듯, 부러진 가지에서는 말과 피가 함께 흘러나왔다.',it:'Come d’un stizzo verde ch’arso sia da l’un de’ capi, che da l’altro geme e cigola per vento che va via, sì de la scheggia rotta usciva insieme parole e sangue',who:'지옥편 제13곡'},qAt:4,
  note:'이 숲에서 단테가 한 일은 많지 않다. 가지를 꺾었다가 피가 흐르자 손을 놓았고, 연민에 목이 메어 질문을 스승에게 넘겼고, 떠나기 전 흩어진 잎을 주워 덤불 발치에 돌려주었다. 무너진 사람의 말을 나는 끝까지 들어 본 적이 있나? 마음이 힘들 때는 109에 전화할 수 있다.'},
 
-{t:'마지막 항해',sub:'지옥편 제14~26곡에서',when:'지옥 제7원 · 불비 내리는 모래밭',prev:'디스 성안에서 베르길리우스는 지옥의 짜임을 들려주었다. 단테는 피의 강을 건너, 스스로 목숨을 끊은 이들이 가시나무가 된 숲을 지났다.',brk:[3],
+{t:'마지막 항해',sub:'지옥편 제14~26곡에서',when:'지옥 제7원 · 불비 내리는 모래밭',prev:'디스 성안에서 베르길리우스는 지옥의 짜임을 들려주었다. 단테는 피의 강을 건너, 스스로 목숨을 끊은 이들이 가시나무가 된 숲을 지났다.',brk:[3],img:'img/dc0600.webp',pics:[
+  {at:0,img:"img/dc0600.webp",alt:"불꽃 조각이 눈처럼 내리는 모래밭과 낭떠러지에서 떠오른 괴물 게리온",f:[0.5,0.5],w:1280,h:853,fx:"embers:50,40",amb:"fire"},
+  {at:1,img:"img/dc0601.webp",alt:"게리온의 등에 탄 단테와 그를 감싸 안은 베르길리우스, 어두운 허공을 돌며 내려감",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:2,img:"img/dc0602.webp",alt:"쇳빛 돌의 열 겹 구렁 말레볼제와 그 위를 건너는 돌다리",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:3,img:"img/dc0603.webp",alt:"반딧불처럼 불꽃이 가득한 여덟째 구렁, 끝이 둘로 갈라진 불꽃",f:[0.5,0.5],w:1280,h:853,fx:"embers:50,70",amb:"fire"},
+  {at:4,img:"img/dc0604.webp",alt:"좁은 해협을 지나 넓은 바다로 나아가는 한 척의 배와 늙은 동료들",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:5,img:"img/dc0605.webp",alt:"멀리 나타난 높은 산과 배를 삼키는 회오리",f:[0.5,0.5],w:1280,h:853,tr:"push"}],
  p:[
  '숲 너머는 풀 한 포기 없는 모래밭이었다. 벌거벗은 영혼 무리 위로 ⟦바람 없는 알프스에 눈이 내리듯, 넓은 불꽃 조각들이 천천히 떨어졌다.|piovean di foco dilatate falde, come di neve in alpe sanza vento.⟧ 모래밭 끝, 아래가 보이지 않는 낭떠러지에서 베르길리우스가 괴물 하나를 불러올렸다. 속임수의 더러운 형상, 게리온이었다. ⟦그 얼굴은 의로운 사람의 얼굴이었다.|La faccia sua era faccia d’uom giusto⟧ 겉가죽은 그토록 너그러워 보였지만 나머지 몸은 뱀이었고, 꼬리 끝에는 전갈 같은 독침이 있었다.',
  '베르길리우스가 먼저 그 등에 올라 단테를 앞에 태우고 두 팔로 감싸 안았다. 하늘에서 고삐를 놓친 파에톤도, 밀랍이 녹아 깃털이 빠지던 이카로스도 그보다 무섭지는 않았으리라. ⟦사방이 허공이었고, 짐승 말고는 아무것도 보이지 않았다.|ne l’aere d’ogne parte, e vidi spenta ogne veduta fuor che de la fera.⟧ ⟦그것은 천천히, 천천히 헤엄쳐 가며 돌고 내려갔다.|Ella sen va notando lenta lenta; rota e discende⟧ 바닥에 두 사람을 내려놓자 게리온은 활시위를 떠난 화살처럼 사라졌다.',
@@ -94,7 +125,13 @@ ch:[
  q:{ko:'형제들이여, 십만 가지 위험을 넘어 서쪽 끝에 이른 그대들이여, 우리 감각에 남은 이 짧은 깨어 있음에게, 해를 따라가 사람 없는 세계를 겪는 일을 거절하지 말라.',it:'O frati … che per cento milia perigli siete giunti a l’occidente, a questa tanto picciola vigilia d’i nostri sensi ch’è del rimanente non vogliate negar l’esperïenza, di retro al sol, del mondo sanza gente.',who:'지옥편 제26곡 · 오디세우스의 말'},qAt:5,
  note:'오디세우스는 가족도 의무도 뒤로하고 ‘덕과 앎’을 좇아 아무도 가지 않은 바다로 나갔다. 단테는 그 연설에 가장 빛나는 문장을 주고도 그를 속인 자들의 구렁에 두었다. 알고 싶은 마음은 사람을 사람답게 하지만 노를 날개로 바꾸게도 한다. 지금 나를 바다로 내모는 열망은 무엇일까?'},
 
-{t:'얼음 호수, 그리고 별',sub:'지옥편 제32~34곡에서',when:'지옥 맨 밑 · 얼어붙은 호수',prev:'단테는 괴물 게리온의 등을 타고 속인 자들의 열 겹 구렁으로 내려갔다. 불꽃 속의 오디세우스가 덕과 앎을 좇아 떠난 마지막 항해와 난파를 들려주었다.',brk:[4],
+{t:'얼음 호수, 그리고 별',sub:'지옥편 제32~34곡에서',when:'지옥 맨 밑 · 얼어붙은 호수',prev:'단테는 괴물 게리온의 등을 타고 속인 자들의 열 겹 구렁으로 내려갔다. 불꽃 속의 오디세우스가 덕과 앎을 좇아 떠난 마지막 항해와 난파를 들려주었다.',brk:[4],img:'img/dc0700.webp',pics:[
+  {at:0,img:"img/dc0700.webp",alt:"거인 안타이오스가 손에 쥔 두 사람을 지옥 밑바닥에 내려놓음",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:1,img:"img/dc0701.webp",alt:"유리처럼 언 호수에 머리만 내민 영혼들 사이를 조심스레 걷는 베르길리우스와 단테",f:[0.5,0.5],w:1280,h:853,fx:"snow"},
+  {at:2,img:"img/dc0702.webp",alt:"얼음에 가슴까지 갇힌 채 고개를 들어 이야기를 시작하는 우골리노",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:3,img:"img/dc0703.webp",alt:"탑 안 좁은 틈으로 드는 빛 속, 말없이 아이들을 바라보는 아버지(회상)",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:4,img:"img/dc0704.webp",alt:"가슴까지 얼음에 묻힌 세 얼굴의 루시퍼와 박쥐 날개, 얼음 속에 비치는 영혼들",f:[0.5,0.5],w:1280,h:853,fx:"snow"},
+  {at:5,img:"img/dc0705.webp",alt:"둥근 틈으로 나와 별 하늘을 다시 보는 단테와 베르길리우스",f:[0.5,0.5],w:1280,h:853,tr:"dark",fx:"stars"}],
  p:[
  '구렁들 끝의 우물에 서 있던 거인 안타이오스가 두 사람을 손에 쥐어 ⟦루시퍼와 유다를 삼키는 바닥|al fondo che divora Lucifero con Giuda⟧에 가볍게 내려놓았다. 단테는 여기서 붓을 멈칫한다. ⟦우주의 바닥을 그려 내는 일은 장난삼아 할 일이 아니고, 엄마 아빠를 부르는 혀로 할 일도 아니다.|ché non è impresa da pigliare a gabbo discriver fondo a tutto l’universo, né da lingua che chiami mamma o babbo.⟧',
  '발아래는 ⟦얼어서 물이 아니라 유리처럼 보이는 호수|un lago che per gelo avea di vetro e non d’acqua sembiante⟧였다. 지옥의 마지막 아홉째 원, 자기를 믿은 이를 배반한 자들이 얼음에 갇혀 황새가 부리를 딱딱거리듯 이를 부딪쳤다. 한 구멍에 둘이 얼어, 한 머리가 다른 머리의 모자처럼 얹혀 있었다. ⟦굶주린 사람이 빵을 먹듯|e come ’l pan per fame si manduca⟧ 위의 자가 아래 자의 뒤통수를 물어뜯고 있었다.',
@@ -106,7 +143,13 @@ ch:[
  q:{ko:'그가 지금 추한 만큼 한때 아름다웠고, 그런데도 자기를 지은 이에게 눈썹을 치켜들었다면, 모든 슬픔이 그에게서 나오는 것도 마땅하다.',it:'S’el fu sì bel com’ elli è ora brutto, e contra ’l suo fattore alzò le ciglia, ben dee da lui procedere ogne lutto.',who:'지옥편 제34곡'},qAt:5,
  note:'지옥의 바닥은 불이 아니라 얼음이다. 루시퍼가 날개를 퍼덕일수록 바람이 일어 호수가 언다. 그 몸짓이 제 감옥을 더 단단하게 만드는 셈이다. 단테는 가장 무서운 것을 피하지 않고 그 몸을 타고 내려간 끝에 위로 올라왔다. 나는 어떤 바람으로 내 호수를 얼리고 있을까?'},
 
-{t:'바닷가의 새벽',sub:'연옥편 제1~3곡에서',when:'새벽 · 연옥산 아래 바닷가',prev:'얼음 호수 밑바닥에서 단테는 배반자들과 세 얼굴의 루시퍼를 보았다. 베르길리우스의 목에 매달려 루시퍼의 털을 타고 땅의 한가운데를 지나 좁은 길을 올라, 마침내 다시 별을 보았다.',brk:[4],
+{t:'바닷가의 새벽',sub:'연옥편 제1~3곡에서',when:'새벽 · 연옥산 아래 바닷가',prev:'얼음 호수 밑바닥에서 단테는 배반자들과 세 얼굴의 루시퍼를 보았다. 베르길리우스의 목에 매달려 루시퍼의 털을 타고 땅의 한가운데를 지나 좁은 길을 올라, 마침내 다시 별을 보았다.',brk:[4],img:'img/dc0800.webp',pics:[
+  {at:0,img:"img/dc0800.webp",alt:"새벽 바다 위의 연옥산 섬과 동녘의 금성, 남쪽 하늘의 네 별",f:[0.5,0.5],w:1280,h:853,s:[[0.7,0.3]],tr:"dark",fx:"stars"},
+  {at:2,img:"img/dc0802.webp",alt:"네 별빛을 받은 흰 수염의 노인 카토와 무릎 꿇은 단테",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:3,img:"img/dc0803.webp",alt:"이슬 젖은 풀에 손을 적셔 단테의 얼굴을 씻기는 베르길리우스, 바닷가의 갈대",f:[0.5,0.5],w:1280,h:853},
+  {at:4,img:"img/dc0804.webp",alt:"흰 날개의 천사가 모는 배로 온 영혼들, 단테를 안으려는 카셀라",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:5,img:"img/dc0805.webp",alt:"바닷가에서 노래하는 카셀라와 넋을 놓고 듣는 영혼들, 외치며 다가오는 노인 카토",f:[0.5,0.5],w:1280,h:853},
+  {at:6,img:"img/dc0806.webp",alt:"산기슭에서 가슴의 상처를 보여 주는 금발의 영혼 만프레디",f:[0.5,0.5],w:1280,h:853,tr:"push"}],
  p:[
  '⟪⟦더 나은 물을 달리려고 내 재주의 작은 배가 이제 돛을 올린다. 그토록 잔혹한 바다를 뒤에 남기고.|Per correr miglior acque alza le vele omai la navicella del mio ingegno, che lascia dietro a sé mar sì crudele⟧⟫ 이제 단테가 노래할 곳은 ⟦인간의 영혼이 스스로를 씻어 하늘에 오를 만해지는 둘째 왕국|quel secondo regno dove l’umano spirito si purga e di salire al ciel diventa degno⟧, 연옥이다. 지옥과 반대편 바다 한가운데에 솟은 산이다.',
  '⟦동쪽 사파이어의 고운 빛깔이|Dolce color d’orïental zaffiro⟧ 죽은 공기에 지친 눈을 다시 기쁘게 했다. 사랑을 북돋는 아름다운 별이 동녘 하늘을 온통 웃게 하고 있었다. 오른쪽으로 돌아 남쪽 하늘을 보니 첫 사람들 말고는 아무도 본 적 없는 네 별이 떠 있었다.',
@@ -119,7 +162,13 @@ ch:[
  q:{ko:'우리는 외딴 들판을 걸어갔다. 잃어버린 길로 돌아가는 사람처럼, 그 길에 닿기까지는 걸음마다 헛걸음 같기만 한.',it:'Noi andavam per lo solingo piano com’ om che torna a la perduta strada, che ’nfino ad essa li pare ire in vano.',who:'연옥편 제1곡'},qAt:3,
  note:'천사의 배에서 막 내린 영혼들과 단테가 맨 먼저 한 일은 바닷가에 모여 단테의 옛 벗 카셀라의 노래를 듣는 것이었다. 카토는 그들을 꾸짖는다. 노래가 나빠서가 아니라 산을 오를 시간에 멈춰 섰기 때문이다. 쉬는 것과 주저앉는 것은 겉으로 비슷하다. 지금 나를 바닷가에 붙잡는 다정한 노래는 무엇일까?'},
 
-{t:'이마의 일곱 글자',sub:'연옥편 제9~17곡에서',when:'밤에서 아침 · 연옥의 문 아래',prev:'연옥산 아래 바닷가에서 단테는 산지기 카토를 만나 얼굴을 씻었다. 천사의 배로 온 영혼들과 옛 벗 카셀라, 끝에 뉘우친 만프레디를 만났다.',brk:[5],
+{t:'이마의 일곱 글자',sub:'연옥편 제9~17곡에서',when:'밤에서 아침 · 연옥의 문 아래',prev:'연옥산 아래 바닷가에서 단테는 산지기 카토를 만나 얼굴을 씻었다. 천사의 배로 온 영혼들과 옛 벗 카셀라, 끝에 뉘우친 만프레디를 만났다.',brk:[5],img:'img/dc0900.webp',pics:[
+  {at:0,img:"img/dc0900.webp",alt:"바위 틈 같은 문과 빛깔이 다른 세 계단, 칼을 든 문지기 천사",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:1,img:"img/dc0901.webp",alt:"칼끝으로 단테의 이마에 일곱 개의 P를 새기는 천사",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:2,img:"img/dc0902.webp",alt:"등에 큰 바위를 지고 무릎을 가슴에 붙인 채 걷는 교만한 이들",f:[0.5,0.5],w:1280,h:853},
+  {at:3,img:"img/dc0903.webp",alt:"함께 허리를 숙이고 걸으며 바위 밑의 채식사 오데리시와 말하는 단테",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:4,img:"img/dc0904.webp",alt:"천사의 날개가 이마를 스친 뒤 이마를 더듬으며 계단을 오르는 단테",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:5,img:"img/dc0905.webp",alt:"밤의 넷째 둘레에서 사랑에 대해 들려주는 베르길리우스",f:[0.5,0.5],w:1280,h:853,tr:"dark",fx:"stars"}],
  p:[
  '산기슭에서 밤을 맞은 단테는 풀밭에서 잠들었다. 베르길리우스의 말로는, 새벽에 성녀 루치아가 와서 말했다고 한다. ⟦“나는 루치아다. 잠든 이 사람을 내가 데려가게 해 다오.”|I’ son Lucia; lasciatemi pigliar costui che dorme⟧ 그녀가 그를 안고 산 위로 올라, 문이 보이는 곳에 내려놓았다. 깨어 보니 바위가 갈라진 틈 같은 자리에 문 하나가 있었다. 그 아래 세 계단은 빛깔이 달랐다. 첫째는 매끈한 흰 대리석이라 ⟦나는 거기 비친 내 모습을 보았다|ch’io mi specchiai in esso qual io paio⟧. 둘째는 짙고 거칠게 그을린 채 가로세로 갈라진 돌, 셋째는 혈관에서 솟는 피처럼 붉은 반암이었다. 맨 위에 천사가 칼을 들고 앉아 있었다.',
  '단테는 엎드려 ⟦먼저 세 번 가슴을 친 뒤|ma tre volte nel petto pria mi diedi⟧ 문을 열어 달라고 빌었다. ⟦그는 칼끝으로 내 이마에 일곱 개의 P를 새기고 말했다. “안에 들어가면 이 상처들을 씻도록 하라.”|Sette P ne la fronte mi descrisse col punton de la spada, e «Fa che lavi, quando se’ dentro, queste piaghe» disse.⟧ 천사는 베드로에게서 받았다는 금 열쇠와 은 열쇠로 문을 열고 일렀다. ⟦“들어가라. 그러나 일러두니, 뒤를 돌아보는 자는 밖으로 돌아간다.”|Intrate; ma facciovi accorti che di fuor torna chi ’n dietro si guata⟧',
@@ -131,7 +180,12 @@ ch:[
  q:{ko:'너희의 명성은 풀빛과 같다. 왔다가 가고, 그것을 땅에서 풋풋하게 돋게 한 바로 그 해가 그 빛을 바래게 한다.',it:'La vostra nominanza è color d’erba, che viene e va, e quei la discolora per cui ella esce de la terra acerba',who:'연옥편 제11곡 · 오데리시의 말'},qAt:4,
  note:'오데리시는 다른 채식사의 책장이 더 웃는다고 먼저 인정하고, 살아서는 남보다 앞서려는 마음 때문에 너그럽지 못했다고 고백한다. 명성을 바람에 견주는 말은 흔해도, 등에 바위를 진 사람이 하면 다르게 들린다. 내 이마에 새겨진 글자 가운데 가장 깊은 것은 무엇일까?'},
 
-{t:'불의 벽 너머',sub:'연옥편 제27~33곡에서',when:'해 질 녘 · 연옥 일곱째 둘레의 불길',prev:'연옥의 문에서 천사가 단테의 이마에 죄(peccatum)의 머리글자로 읽는 P 일곱 개를 새겼다. 둘레를 하나 지날 때마다 글자가 하나씩 지워졌고, 단테는 산을 올랐다.',brk:[3],
+{t:'불의 벽 너머',sub:'연옥편 제27~33곡에서',when:'해 질 녘 · 연옥 일곱째 둘레의 불길',prev:'연옥의 문에서 천사가 단테의 이마에 죄(peccatum)의 머리글자로 읽는 P 일곱 개를 새겼다. 둘레를 하나 지날 때마다 글자가 하나씩 지워졌고, 단테는 산을 올랐다.',brk:[3],img:'img/dc1000.webp',pics:[
+  {at:0,img:"img/dc1000.webp",alt:"마지막 둘레를 막은 불의 벽과 노래하는 천사, 깍지 끼고 머뭇거리는 단테",f:[0.5,0.5],w:1280,h:853,s:[[0.63,0.12]],tr:"dark",fx:"embers:50,55",amb:"fire"},
+  {at:2,img:"img/dc1002.webp",alt:"새벽 맨 위 계단에서 단테를 바라보며 마지막 말을 하는 베르길리우스",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:3,img:"img/dc1003.webp",alt:"강 건너 꽃구름 속에 나타난 베아트리체",f:[0.5,0.5],w:1280,h:853,tr:"push",fx:"petals"},
+  {at:4,img:"img/dc1004.webp",alt:"왼쪽으로 돌아섰으나 베르길리우스가 사라진 빈자리 앞의 단테, 강 건너의 베아트리체",f:[0.5,0.5],w:1280,h:853,s:[[0.74,0.13]],tr:"slide"},
+  {at:6,img:"img/dc1006.webp",alt:"강가의 여인이 단테를 목까지 레테 강물에 담가 건네줌",f:[0.5,0.5],w:1280,h:853,tr:"slide"}],
  p:[
  '마지막 둘레에서 불길이 길을 막았다. 천사가 노래하듯 말했다. ⟦“불이 먼저 물기 전에는 더 갈 수 없다, 거룩한 영혼들이여. 그 속으로 들어가라.”|Più non si va, se pria non morde, anime sante, il foco: intrate in esso⟧ 단테는 깍지 낀 두 손 위로 몸을 내밀고 불을 바라보았다. 언젠가 본 불에 타던 사람들의 몸이 눈앞에 떠올랐다. 베르길리우스가 말했다. ⟦“여기에는 고통은 있어도 죽음은 없다.”|qui può esser tormento, ma non morte⟧ “기억하라, 기억하라!” 게리온의 등 위에서도 지켜 주었는데 하느님께 더 가까운 여기서 무엇을 못 하겠느냐고. 그래도 단테는 꼼짝하지 않았다.',
  '⟪⟦“보아라, 아들아. 베아트리체와 너 사이에 이 벽이 있다.”|Or vedi, figlio: tra Bëatrice e te è questo muro⟧⟫ 그 이름에 단테의 굳은 마음이 풀렸다. 베르길리우스는 고개를 저으며 “이쪽에 그냥 있겠다는 거냐?” 하더니 ⟦사과에 넘어간 아이에게 하듯 웃었다.|indi sorrise come al fanciul si fa ch’è vinto al pome.⟧ 불 속은 ⟦끓는 유리에 몸을 던지면 시원하겠다 싶을 만큼|in un bogliente vetro gittato mi sarei per rinfrescarmi⟧ 뜨거웠다. 베르길리우스는 내내 베아트리체 이야기를 하며 걸었다. “그녀의 눈이 벌써 보이는 것 같구나.”',
@@ -144,7 +198,11 @@ ch:[
  q:{ko:'내가 살에서 영으로 올라가, 아름다움과 덕이 더 자랐을 때, 나는 그에게 덜 소중하고 덜 반가운 사람이 되었다.',it:'Quando di carne a spirto era salita, e bellezza e virtù cresciuta m’era, fu’ io a lui men cara e men gradita',who:'연옥편 제30곡 · 베아트리체의 말'},qAt:5,
  note:'베르길리우스는 작별 인사도 없이 떠난다. 마지막 말은 이제 네 뜻대로 하라는 것이었다. 가르치는 사람의 일은 결국 자기가 필요 없어지게 만드는 것이다. 단테는 그 이름을 세 번 되뇌며 울지만, 베아트리체는 아직 울지 말라고 한다. 고맙다는 말을 다 전하지 못한 스승이 내게도 있나?'},
 
-{t:'달의 하늘',sub:'천국편 제1~3곡에서',when:'아침 · 지상 낙원에서 하늘로',prev:'불의 벽을 지나 산꼭대기 지상 낙원에서 베아트리체가 나타나자 베르길리우스가 조용히 떠났다. 단테는 베아트리체를 다시 만나 꾸중을 듣고 울며 고백한 뒤 망각의 강을 건넜다.',brk:[4],
+{t:'달의 하늘',sub:'천국편 제1~3곡에서',when:'아침 · 지상 낙원에서 하늘로',prev:'불의 벽을 지나 산꼭대기 지상 낙원에서 베아트리체가 나타나자 베르길리우스가 조용히 떠났다. 단테는 베아트리체를 다시 만나 꾸중을 듣고 울며 고백한 뒤 망각의 강을 건넜다.',brk:[4],img:'img/dc1100.webp',pics:[
+  {at:0,img:"img/dc1100.webp",alt:"온 우주를 꿰뚫어 퍼지는 빛, 어느 곳은 더 밝고 어느 곳은 덜 밝게",f:[0.5,0.5],w:1280,h:853},
+  {at:1,img:"img/dc1101.webp",alt:"해를 바라보는 베아트리체와 그녀를 바라보는 단테, 떠오르기 시작함",f:[0.5,0.5],w:1280,h:853,s:[[0.45,0.6]],tr:"push"},
+  {at:3,img:"img/dc1103.webp",alt:"노래하며 나아가는 큰 배를 따라오는 작은 배들",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:4,img:"img/dc1104.webp",alt:"물에 비친 듯 희미한 얼굴들이 있는 달의 하늘, 미소 짓는 피카르다",f:[0.5,0.5],w:1280,h:853,s:[[0.26,0.52]],tr:"dark"}],
  p:[
  '⟦모든 것을 움직이는 이의 영광이 온 우주를 꿰뚫고, 어느 곳에서는 더, 다른 곳에서는 덜 빛난다.|La gloria di colui che tutto move per l’universo penetra, e risplende in una parte più e meno altrove.⟧ ⟦그 빛을 가장 많이 받는 하늘에 나는 있었고, 거기서 내려온 이가 다시 말할 줄도 말할 수도 없는 것들을 보았다.|Nel ciel che più de la sua luce prende fu’ io, e vidi cose che ridire né sa né può chi di là sù discende⟧ 그래도 마음속에 보물처럼 간직한 만큼은 노래하겠다고 단테는 말한다.',
  '지상 낙원의 아침, 베아트리체가 왼쪽으로 돌아서서 해를 바라보았다. ⟦독수리도 그토록 해를 똑바로 본 적은 없다.|aguglia sì non li s’affisse unquanco.⟧ 그녀를 따라 해를 보던 단테는 하늘에 해가 하나 더 뜬 듯 낮에 낮이 더해지는 것을 보았다. 이윽고 그는 그녀의 눈을 바라보았고, 그 눈을 보는 사이 안에서부터 바뀌었다. ⟦인간을 넘어서는 일을 말로 나타낼 수는 없다.|Trasumanar significar per verba non si poria⟧',
@@ -156,7 +214,11 @@ ch:[
  q:{ko:'우리의 지성은 그리워하던 것에 다가갈수록 깊이 빠져들어, 기억이 그 뒤를 따라가지 못한다.',it:'perché appressando sé al suo disire, nostro intelletto si profonda tanto, che dietro la memoria non può ire.',who:'천국편 제1곡'},qAt:1,
  note:'피카르다는 가장 느린 하늘에 있으면서도 더 높은 자리를 바라지 않는다고 웃으며 말한다. 체념처럼 들리지만, 그녀의 말로는 바라는 것과 가진 것이 어긋나지 않는 상태다. 남과 견주는 순간 내 자리는 언제나 가장 낮은 곳이 된다. 나는 지금 무엇에 목말라하고 있나?'},
 
-{t:'남의 빵은 짜다',sub:'천국편 제15~17곡에서',when:'화성의 하늘 · 빛의 십자가',prev:'베아트리체의 눈을 따라 단테는 하늘로 올랐다. 첫 하늘인 달에서 수녀였던 피카르다는 그분의 뜻 안에 우리의 평화가 있다고 말했다.',brk:[2],
+{t:'남의 빵은 짜다',sub:'천국편 제15~17곡에서',when:'화성의 하늘 · 빛의 십자가',prev:'베아트리체의 눈을 따라 단테는 하늘로 올랐다. 첫 하늘인 달에서 수녀였던 피카르다는 그분의 뜻 안에 우리의 평화가 있다고 말했다.',brk:[2],img:'img/dc1200.webp',pics:[
+  {at:0,img:"img/dc1200.webp",alt:"화성의 붉은 하늘, 빛들이 이룬 큰 십자가와 그 오른팔에서 내려오는 별",f:[0.5,0.5],w:1280,h:853,s:[[0.41,0.6]],tr:"dark",fx:"stars"},
+  {at:2,img:"img/dc1202.webp",alt:"고향 피렌체의 성문을 나서 떠나는 단테(카차구이다의 예언)",f:[0.5,0.5],w:1280,h:853,tr:"dark"},
+  {at:3,img:"img/dc1203.webp",alt:"남의 집 계단을 오르는 단테(남의 빵의 짠맛)",f:[0.5,0.5],w:1280,h:853,tr:"slide"},
+  {at:4,img:"img/dc1204.webp",alt:"햇살 받은 금거울처럼 번쩍이는 카차구이다의 빛과 바람에 꺾이는 높은 산꼭대기",f:[0.5,0.5],w:1280,h:853,s:[[0.65,0.87]],tr:"push"}],
  p:[
  '하늘에서 하늘로 오를 때마다 베아트리체는 더 아름다워졌다. 붉은 화성의 하늘에서는 빛들이 모여 커다란 십자가를 이루고 있었다. 그 십자가의 오른팔에서 별 하나가 미끄러져 내려와, 옛날 저승에서 아들을 알아본 아이네이아스의 아버지처럼 다정하게 몸을 내밀었다. 라틴어로 ⟦“오, 내 핏줄이여|O sanguis meus⟧” 하고 부르는 소리에 놀라 베아트리체를 돌아보니, ⟦그녀의 눈 속에 미소가 타오르고 있어 나는 내 눈으로 내 영광과 내 천국의 바닥에 닿은 줄 알았다.|ché dentro a li occhi suoi ardeva un riso tal, ch’io pensai co’ miei toccar lo fondo de la mia gloria e del mio paradiso.⟧',
  '⟦“오, 내 잎이여, 너를 기다리기만 해도 기뻤다. 나는 너의 뿌리였다.”|O fronda mia in che io compiacemmi pur aspettando, io fui la tua radice⟧ 그는 단테의 증조부의 아버지, 고조부 카차구이다였다. 그는 자기가 살던 옛 피렌체를 이야기했다. ⟦옛 성벽 안의 피렌체는 … 평화로웠고, 검소하고 정숙했다.|Fiorenza dentro da la cerchia antica … si stava in pace, sobria e pudica.⟧ 그는 황제 코라도를 따라 기사가 되었고, 먼 곳에서 싸우다 거짓된 세상에서 풀려났다. ⟦그리고 순교에서 이 평화로 왔다.|e venni dal martiro a questa pace⟧',
@@ -168,7 +230,12 @@ ch:[
  q:{ko:'그래서 이 하늘들에서도, 산에서도, 고통의 골짜기에서도 네게는 이름난 영혼들만 보였다.',it:'Però ti son mostrate in queste rote, nel monte e ne la valle dolorosa pur l’anime che son di fama note',who:'천국편 제17곡 · 카차구이다의 말'},qAt:6,
  note:'단테는 이 시를 고향에서 쫓겨난 채 썼다. 카차구이다의 예언은 이야기 속에서는 앞날이지만 시인에게는 이미 겪은 일이었다. 남의 빵이 짜다는 말에는 그 세월이 들어 있다. 그런 그가 들은 대답은 다 말하라는 것이었다. 나는 듣기 싫었던 말을 몇 번이나 곱씹어 보았나?'},
 
-{t:'태양과 다른 별들을 움직이는 사랑',sub:'천국편 제30~33곡에서',when:'가장 높은 하늘 · 순수한 빛',prev:'화성의 하늘에서 고조부 카차구이다는 단테에게 피렌체에서 쫓겨날 앞날을 일러 주고, 본 것을 숨김없이 쓰라고 했다. 단테는 별들의 하늘을 지나 더 높이 올랐다.',brk:[3],
+{t:'태양과 다른 별들을 움직이는 사랑',sub:'천국편 제30~33곡에서',when:'가장 높은 하늘 · 순수한 빛',prev:'화성의 하늘에서 고조부 카차구이다는 단테에게 피렌체에서 쫓겨날 앞날을 일러 주고, 본 것을 숨김없이 쓰라고 했다. 단테는 별들의 하늘을 지나 더 높이 올랐다.',brk:[3],img:'img/dc1300.webp',pics:[
+  {at:0,img:"img/dc1300.webp",alt:"두 기슭이 봄꽃으로 물든 빛의 강",f:[0.5,0.5],w:1280,h:853,tr:"dark",fx:"flecks"},
+  {at:1,img:"img/dc1301.webp",alt:"천 겹이 넘는 층에 흰옷의 영혼들이 앉은 거대한 흰 장미",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:2,img:"img/dc1302.webp",alt:"베아트리체 대신 나타난 흰옷의 노인과, 높은 자리에서 웃으며 돌아보는 베아트리체",f:[0.5,0.5],w:1280,h:853,s:[[0.42,0.62]],tr:"slide"},
+  {at:4,img:"img/dc1304.webp",alt:"빛 속을 바라보는 단테와 기도하는 노인",f:[0.5,0.5],w:1280,h:853,tr:"push"},
+  {at:5,img:"img/dc1305.webp",alt:"세 가지 빛깔의 같은 크기 세 둘레와 그 속의 사람 모습",f:[0.5,0.5],w:1280,h:853,s:[[0.55,0.59]],tr:"dark"}],
  p:[
  '베아트리체가 길잡이다운 목소리로 말했다. ⟪⟦“우리는 가장 큰 몸을 벗어나 순수한 빛인 하늘에 왔다. 사랑으로 가득한 지성의 빛, 기쁨으로 가득한 참된 선의 사랑, 모든 달콤함을 넘어서는 기쁨.”|Noi siamo usciti fore del maggior corpo al ciel ch’è pura luce: luce intellettüal, piena d’amore; amor di vero ben, pien di letizia; letizia che trascende ogne dolzore.⟧⟫ 번개처럼 빛이 감싸 단테는 아무것도 보지 못했다. 그러다 새로운 눈이 뜨이자 ⟦강의 모습을 한 빛|lume in forma di rivera⟧이 보였다. 두 기슭은 놀라운 봄으로 물들어 있었다.',
  '그 빛은 둥글게 펼쳐져 해를 두르고도 남을 만큼 넓었고, 그 둘레에 천 겹이 넘는 층으로 하늘에 돌아온 이들이 앉아 있었다. 거대한 흰 장미였다. ⟦거기서는 가깝고 먼 것이 아무것도 더하거나 덜지 않는다.|Presso e lontano, lì, né pon né leva⟧ 베아트리체는 그를 장미의 노란 한가운데로 이끌며 흰옷 입은 이들의 모임이 얼마나 큰지 보라고 했다.',
@@ -230,10 +297,31 @@ after:{
   '단테가 만난 영혼들 가운데 가장 이해되는 사람, 가장 이해되지 않는 사람은 누구였나요?'
  ]
 },
-scene:[{t:'#1b1a20'},{t:'#14171c'},{t:'#18141a'},{t:'#1a1420'},{t:'#21140f'},{t:'#141a14'},{t:'#22160d'},{t:'#121a22'},{t:'#1b2530'},{t:'#24211b'},{t:'#2a1d16'},{t:'#2b2c35'},{t:'#33221a'},{t:'#35322a'}],
-tracks:{},
-playlists:[],
+scene:[{t:'#1b1a20',bgm:'k465a'},{t:'#14171c',bgm:'k465a'},{t:'#18141a',bgm:'k421a'},{t:'#1a1420',bgm:'men3'},{t:'#21140f',bgm:'men2'},{t:'#141a14',bgm:'lv18d'},{t:'#22160d',bgm:'men4'},{t:'#121a22',bgm:'pat4'},{t:'#1b2530',bgm:'lark'},{t:'#24211b',bgm:'k421b'},{t:'#2a1d16',bgm:'k465b'},{t:'#2b2c35',bgm:'lv18b'},{t:'#33221a',bgm:'bor1b'},{t:'#35322a',bgm:'suk'}],
+tracks:{
+ k465a:{"t":"현악 사중주 19번 「불협화음」 1악장 아다지오–알레그로","by":"모차르트","perf":"Musopen String Quartet","src":"music/k465a.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ k421a:{"t":"현악 사중주 15번 라단조 1악장 알레그로 모데라토","by":"모차르트","perf":"Musopen String Quartet","src":"music/k421a.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ men3:{"t":"현악 사중주 6번 바단조 3악장 아다지오","by":"멘델스존","perf":"Musopen String Quartet","src":"music/men3.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ men2:{"t":"현악 사중주 6번 바단조 2악장 알레그로 아사이","by":"멘델스존","perf":"Musopen String Quartet","src":"music/men2.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ lv18d:{"t":"현악 사중주 6번 4악장 「라 말린코니아(우울)」","by":"베토벤","perf":"Musopen String Quartet","src":"music/lv18d.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ men4:{"t":"현악 사중주 6번 바단조 4악장 피날레: 알레그로 몰토","by":"멘델스존","perf":"Musopen String Quartet","src":"music/men4.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ pat4:{"t":"교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소","by":"차이콥스키","perf":"Czech National Symphony Orchestra","src":"music/pat4.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ lark:{"t":"현악 사중주 「종달새」 2악장 아다지오 칸타빌레","by":"하이든","perf":"Musopen String Quartet","src":"music/lark.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ k421b:{"t":"현악 사중주 15번 라단조 2악장 안단테","by":"모차르트","perf":"Musopen String Quartet","src":"music/k421b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ k465b:{"t":"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레","by":"모차르트","perf":"Musopen String Quartet","src":"music/k465b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ lv18b:{"t":"현악 사중주 6번 내림나장조 2악장 아다지오 마 논 트로포","by":"베토벤","perf":"Musopen String Quartet","src":"music/lv18b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ bor1b:{"t":"현악 사중주 1번 2악장 안단테 콘 모토","by":"보로딘","perf":"Musopen String Quartet","src":"music/bor1b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
+ suk:{"t":"옛 체코 코랄 「성 바츨라프」에 의한 명상","by":"수크","perf":"Musopen String Quartet","src":"music/suk.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"}
+},
+playlists:[
+ {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요.',cover:'@1'},
+ {id:'dark',t:'어둠 속의 현악',d:'지옥편의 어두운 장들에 맞춘 곡.',cover:'@3',tracks:['k465a','k421a','men3','men2','lv18d','men4','pat4']},
+ {id:'light',t:'빛을 향해',d:'연옥과 천국의 느린 곡.',cover:'@11',tracks:['lark','k421b','k465b','lv18b','bor1b','suk']}
+],
 authorShort:'단테',
+banner:'img/dc0102.webp',feature:1,
+art:'그림: 본문 장면에 맞춰 AI 이미지 생성기로 그린 삽화(15세기 시에나 필사본 채색을 본뜬 화풍)',
+artNote:'그림은 사람이 그린 것이 아니라, 본문 장면에 맞춰 AI 이미지 생성기로 그린 삽화입니다. 화풍은 1440년대 시에나의 화가 조반니 디 파올로가 『신곡』 필사본에 그린 템페라 채색을 본떴습니다.',
 authorEn:'Dante Alighieri',
 titleEn:'The Divine Comedy',
 tag:'고전 시 · 이탈리아 · 1321',

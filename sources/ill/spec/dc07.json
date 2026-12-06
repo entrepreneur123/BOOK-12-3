@@ -1,0 +1,98 @@
+[
+ {
+  "id": "dc0700",
+  "at": 0,
+  "to": 0,
+  "alt": "거인 안타이오스가 손에 쥔 두 사람을 지옥 밑바닥에 내려놓음",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. At the rim of a dark well a huge giant bends down like a leaning tower and sets Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap, who holds Dante, a slender man in a long rose-red robe and a red cap over a white coif, down onto the dark bottom with his hand. Grey cold air.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0701",
+  "at": 1,
+  "to": 1,
+  "alt": "유리처럼 언 호수에 머리만 내민 영혼들 사이를 조심스레 걷는 베르길리우스와 단테",
+  "tr": "fade",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of the bottom of Hell: icy grey-blue lake, pale cold light, dark rocks. A frozen lake like glass; heads of small souls stick out of the ice, faces turned down, teeth chattering. In one hole two heads are frozen together, one above the other. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif walk carefully on the ice.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0702",
+  "at": 2,
+  "to": 2,
+  "alt": "얼음에 가슴까지 갇힌 채 고개를 들어 이야기를 시작하는 우골리노",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of the bottom of Hell: icy grey-blue lake, pale cold light. On the frozen lake a gaunt grey-haired man with a stern face is frozen in the ice up to his chest behind another head; he has lifted his head and turns to speak. Dante, a slender man in a long rose-red robe and a red cap over a white coif and Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap stand on the ice listening. No blood, no wounds shown.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0703",
+  "at": 3,
+  "to": 3,
+  "alt": "탑 안 좁은 틈으로 드는 빛 속, 말없이 아이들을 바라보는 아버지(회상)",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside a bare stone tower room with one small narrow slit window: an old grey-haired father in a dark robe sits on a stone bench, silent and stone-faced, looking at his four young sons in plain tunics who sit around him; the low door is shut. Dim grey light from the slit. Quiet, no violence, no blood.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0704",
+  "at": 4,
+  "to": 4,
+  "alt": "가슴까지 얼음에 묻힌 세 얼굴의 루시퍼와 박쥐 날개, 얼음 속에 비치는 영혼들",
+  "tr": "fade",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of the bottom of Hell: icy grey-blue lake, pale cold light, black rocks. In the frozen lake a huge figure stands chest-deep in ice: three faces on one head (red in front, yellowish-white on the right, black on the left), and under each face a pair of large bat-like wings without feathers, spread wide. Small figures are held in his mouths. Small souls lie inside the clear ice like straws in glass. Tiny Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif stand far in front.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0705",
+  "at": 5,
+  "to": 5,
+  "alt": "둥근 틈으로 나와 별 하늘을 다시 보는 단테와 베르길리우스",
+  "tr": "dark",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night: from a round opening in a rocky hillside Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif climb out under a dark blue sky full of small painted stars. A little stream runs from the cave. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

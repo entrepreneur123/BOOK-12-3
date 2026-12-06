@@ -1,0 +1,103 @@
+[
+ {
+  "id": "dc0800",
+  "at": 0,
+  "to": 1,
+  "alt": "새벽 바다 위의 연옥산 섬과 동녘의 금성, 남쪽 하늘의 네 별",
+  "tr": "dark",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.7,
+    0.3
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. Dawn over a calm sea: a high terraced mountain on a small island; in the east a bright planet in a rose sky, in the south four bright stars. On the shore, small, stand Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif looking up.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0802",
+  "at": 2,
+  "to": 2,
+  "alt": "네 별빛을 받은 흰 수염의 노인 카토와 무릎 꿇은 단테",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. On the dawn shore a venerable old man with a long white beard and long white hair falling to his chest in two strands stands, his face lit by four stars. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap makes Dante, a slender man in a long rose-red robe and a red cap over a white coif kneel before him.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0803",
+  "at": 3,
+  "to": 3,
+  "alt": "이슬 젖은 풀에 손을 적셔 단테의 얼굴을 씻기는 베르길리우스, 바닷가의 갈대",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. Early morning on a lonely beach with reeds at the water's edge: Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap kneels and spreads both hands on the dewy grass, and wipes the tear-stained face of Dante, a slender man in a long rose-red robe and a red cap over a white coif; a reed is tied around Dante's waist. Sea glittering behind.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0804",
+  "at": 4,
+  "to": 4,
+  "alt": "흰 날개의 천사가 모는 배로 온 영혼들, 단테를 안으려는 카셀라",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. Sunrise on the sea: a light boat without oars or sail driven by a white-winged angel at the stern brings many souls singing to the beach. On the beach one soul runs to embrace Dante, a slender man in a long rose-red robe and a red cap over a white coif, whose arms pass through him. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap stands nearby.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0805",
+  "at": 5,
+  "to": 5,
+  "alt": "바닷가에서 노래하는 카셀라와 넋을 놓고 듣는 영혼들, 외치며 다가오는 노인 카토",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. On the sunny shore a soul sings while Dante, a slender man in a long rose-red robe and a red cap over a white coif, Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and a group of souls stand listening, enchanted. The white-bearded old man strides toward them crying out, and some souls start to scatter like doves toward the mountain.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0806",
+  "at": 6,
+  "to": 6,
+  "alt": "산기슭에서 가슴의 상처를 보여 주는 금발의 영혼 만프레디",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. At the foot of the steep mountain a blond, handsome soul in a simple tunic shows a wound high on his chest; one eyebrow is split by a scar. Dante, a slender man in a long rose-red robe and a red cap over a white coif looks at him; Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and a few souls stand behind.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "dc1200",
+  "at": 0,
+  "to": 1,
+  "alt": "화성의 붉은 하늘, 빛들이 이룬 큰 십자가와 그 오른팔에서 내려오는 별",
+  "tr": "dark",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.41,
+    0.6
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of the heaven of Mars: deep warm red sky. A huge cross formed of many small bright lights on a red sky; one star runs down from the right arm of the cross toward Dante, a slender man in a long rose-red robe and a red cap over a white coif and Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown, who stand small below.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1202",
+  "at": 2,
+  "to": 2,
+  "alt": "고향 피렌체의 성문을 나서 떠나는 단테(카차구이다의 예언)",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A walled Italian city of the early 1300s with towers along a river; through the city gate Dante, a slender man in a long rose-red robe and a red cap over a white coif walks out alone carrying a small bundle, looking back. Grey morning. Only this one person.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1203",
+  "at": 3,
+  "to": 3,
+  "alt": "남의 집 계단을 오르는 단테(남의 빵의 짠맛)",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A plain stone outdoor staircase of a stranger's house in a small Italian town; Dante, a slender man in a long rose-red robe and a red cap over a white coif climbs it slowly and wearily, holding a piece of bread. Only this one person.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1204",
+  "at": 4,
+  "to": 5,
+  "alt": "햇살 받은 금거울처럼 번쩍이는 카차구이다의 빛과 바람에 꺾이는 높은 산꼭대기",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.65,
+    0.87
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of the heaven of Mars: deep warm red sky. In the red sky a single bright light flashes like a mirror catching the sun, speaking to Dante, a slender man in a long rose-red robe and a red cap over a white coif and Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown who stand small before it. Below, flat and small, a strong wind bends the trees on the highest mountain peaks.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "dc0600",
+  "at": 0,
+  "to": 0,
+  "alt": "불꽃 조각이 눈처럼 내리는 모래밭과 낭떠러지에서 떠오른 괴물 게리온",
+  "tr": "fade",
+  "fx": "embers:50,40",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A barren plain of sand where broad flakes of fire fall slowly like snow in windless mountains onto small naked souls. At the edge of a cliff rises Geryon: a monster with the kind face of an honest man, a long patterned serpent body and a scorpion tail. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif stand on the cliff edge.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "fire"
+ },
+ {
+  "id": "dc0601",
+  "at": 1,
+  "to": 1,
+  "alt": "게리온의 등에 탄 단테와 그를 감싸 안은 베르길리우스, 어두운 허공을 돌며 내려감",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Empty dark air above a deep abyss: Geryon swims slowly downward in wide circles; on its back sits Dante, a slender man in a long rose-red robe and a red cap over a white coif and behind him Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap, holding him in his arms. Far below, small fires.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0602",
+  "at": 2,
+  "to": 2,
+  "alt": "쇳빛 돌의 열 겹 구렁 말레볼제와 그 위를 건너는 돌다리",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A view from above of Malebolge: a round field of iron-grey stone cut into ten concentric ditches like castle moats, crossed by stone bridges leading to a central well. On a bridge stand Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif, looking down into a ditch.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0603",
+  "at": 3,
+  "to": 3,
+  "alt": "반딧불처럼 불꽃이 가득한 여덟째 구렁, 끝이 둘로 갈라진 불꽃",
+  "tr": "fade",
+  "fx": "embers:50,70",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A deep dark ditch full of moving tongues of flame like fireflies in a valley; one tall flame is split into two horns at the top. On the stone bridge above, Dante, a slender man in a long rose-red robe and a red cap over a white coif leans and looks down, holding a rock, Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap beside him.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "fire"
+ },
+ {
+  "id": "dc0604",
+  "at": 4,
+  "to": 4,
+  "alt": "좁은 해협을 지나 넓은 바다로 나아가는 한 척의 배와 늙은 동료들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small medieval ship with a single sail and oars on a wide open sea, passing between two rocky headlands of a narrow strait; a few old sailors row. Clear sea, simple stylised waves, pale sky.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0605",
+  "at": 5,
+  "to": 5,
+  "alt": "멀리 나타난 높은 산과 배를 삼키는 회오리",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On an empty ocean a dark, very high mountain rises far away; near it a whirlwind spins and lifts the stern of a small medieval ship, its bow plunging into the waves. Simple stylised waves, dim sky.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

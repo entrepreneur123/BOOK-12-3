@@ -1,0 +1,92 @@
+[
+ {
+  "id": "dc0500",
+  "at": 0,
+  "to": 1,
+  "alt": "큰 무덤 뚜껑 뒤에 앉아 남은 지옥의 짜임을 들려주는 베르길리우스",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.12,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. At the rim of a high broken cliff, behind the raised lid of a great stone tomb, Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap sits and explains with a raised hand, while Dante, a slender man in a long rose-red robe and a red cap over a white coif listens. Below the cliff the pit falls away into darkness in steps.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0502",
+  "at": 2,
+  "to": 2,
+  "alt": "벼랑 아래 피가 끓는 강과 활을 든 켄타우로스들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. At the foot of a rocky landslide a curved river of boiling red blood; small figures sunk in it up to the eyebrows. Along the bank run centaurs with bows. One centaur guides Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif along the bank toward a shallow ford.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0503",
+  "at": 3,
+  "to": 4,
+  "alt": "뒤틀린 가시나무 숲에서 잔가지를 꺾고 놀라 물러서는 단테, 가지 위의 하르피이아",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.41,
+    0.12
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A pathless forest of dark, knotted, twisted thorn trees with no green leaves and no fruit; harpies (birds with human faces) perch on the branches. Dante, a slender man in a long rose-red robe and a red cap over a white coif has just broken a small twig from a large thorn tree and drawn back in fear; dark blood runs from the broken spot. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap stands beside him.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0505",
+  "at": 5,
+  "to": 5,
+  "alt": "잎을 뜯어 먹는 하르피이아들과 신음하는 가시나무 숲",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. The dark forest of twisted thorn trees seen wider: harpies with human faces and bird bodies feed on the leaves of the trees; the trees seem to groan. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif stand small among them, listening.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0506",
+  "at": 6,
+  "to": 6,
+  "alt": "흩어진 잎을 모아 작은 덤불 발치에 돌려주는 단테",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. In the dark thorn forest Dante, a slender man in a long rose-red robe and a red cap over a white coif kneels and gathers scattered torn leaves and lays them at the foot of a small torn bush, gently. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap waits beside him. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]
