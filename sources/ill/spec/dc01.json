@@ -1,0 +1,92 @@
+[
+ {
+  "id": "dc0100",
+  "at": 0,
+  "to": 0,
+  "alt": "밤의 어둡고 빽빽한 숲 속에서 길을 잃고 홀로 선 단테",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Night in a dark, dense, tangled forest of tall twisted trees with no path. Alone among the trunks stands Dante, a slender man in a long rose-red robe and a red cap over a white coif, lost and afraid, looking around. Only this one person. No moon.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0101",
+  "at": 1,
+  "to": 1,
+  "alt": "첫 햇살이 어깨에 걸린 언덕을 오르는 단테 앞을 막아선 표범과 사자와 여윈 암늑대",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Early morning at the foot of a hill whose top is touched by the first sunlight, a dark forest behind. Dante, a slender man in a long rose-red robe and a red cap over a white coif climbs the bare slope; in front of him on the path stand three beasts one above the other: a light spotted leopard, a lion with raised head, and a lean starved she-wolf. Only this person and these three animals.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0102",
+  "at": 2,
+  "to": 3,
+  "alt": "암늑대에게 밀려 비탈을 미끄러지는 단테 앞에 나타난 베르길리우스의 그림자",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.84,
+    0.12
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. reused from style sample sources/ill/samples/commedia/",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0104",
+  "at": 4,
+  "to": 4,
+  "alt": "날이 저무는 어스름 속, 길 앞에서 머뭇거리는 단테와 그를 돌아보는 베르길리우스",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Dusk: the day is going, the air brown and dim over rocky hills; a few animals lie down to rest far off. At the edge of a dark descending path Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap turns back to look at Dante, a slender man in a long rose-red robe and a red cap over a white coif, who stands hesitating with a hand on his chest. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0105",
+  "at": 5,
+  "to": 6,
+  "alt": "매달린 듯 머무는 이들 사이의 베르길리우스에게 하늘에서 내려와 눈물 머금고 부탁하는 베아트리체",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.31,
+    0.43
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A dim grey place of quiet, suspended pale souls standing in rows. Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown has come down from a small patch of pale blue heaven and stands before Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap, speaking to him with her hands raised, her eyes shining. Only these two figures in front, the pale souls small and faint behind.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "dc1000",
+  "at": 0,
+  "to": 1,
+  "alt": "마지막 둘레를 막은 불의 벽과 노래하는 천사, 깍지 끼고 머뭇거리는 단테",
+  "tr": "dark",
+  "fx": "embers:50,55",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.63,
+    0.12
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. Sunset on the highest terrace: a wall of flames rises from the rock across the path; an angel stands outside the fire singing. Dante, a slender man in a long rose-red robe and a red cap over a white coif stands with clasped hands leaning forward, afraid; Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap turns to him and speaks.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "fire"
+ },
+ {
+  "id": "dc1002",
+  "at": 2,
+  "to": 2,
+  "alt": "새벽 맨 위 계단에서 단테를 바라보며 마지막 말을 하는 베르길리우스",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. Dawn at the top of a stone stairway; beyond, a green grove with flowers. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap stands and looks into the face of Dante, a slender man in a long rose-red robe and a red cap over a white coif, speaking his last words with a gesture of crowning. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1003",
+  "at": 3,
+  "to": 3,
+  "alt": "강 건너 꽃구름 속에 나타난 베아트리체",
+  "tr": "push",
+  "fx": "petals",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. The Earthly Paradise: a clear stream through a flowering grove. On the far bank, in a cloud of flowers thrown by small angels, stands Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown. On the near bank Dante, a slender man in a long rose-red robe and a red cap over a white coif looks across, trembling; Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap beside him.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1004",
+  "at": 4,
+  "to": 5,
+  "alt": "왼쪽으로 돌아섰으나 베르길리우스가 사라진 빈자리 앞의 단테, 강 건너의 베아트리체",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.74,
+    0.13
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. The flowering bank of the stream in the Earthly Paradise: Dante, a slender man in a long rose-red robe and a red cap over a white coif has turned to the left like a frightened child toward an empty place where no one stands, tears on his face. Across the stream, small, Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1006",
+  "at": 6,
+  "to": 6,
+  "alt": "강가의 여인이 단테를 목까지 레테 강물에 담가 건네줌",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. A clear stream in a flowering grove: a graceful lady in a simple pale dress walks lightly on the water, drawing Dante, a slender man in a long rose-red robe and a red cap over a white coif, who is in the water up to his neck, across to the far bank where Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown waits.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

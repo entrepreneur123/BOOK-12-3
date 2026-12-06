@@ -1,0 +1,98 @@
+[
+ {
+  "id": "dc0900",
+  "at": 0,
+  "to": 0,
+  "alt": "바위 틈 같은 문과 빛깔이 다른 세 계단, 칼을 든 문지기 천사",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. High on the mountain a gate set in a cleft of rock; below it three steps: the first of smooth white marble, the second dark rough cracked stone, the third red porphyry like blood. On the threshold sits an angel in an ash-grey robe holding a bare sword. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif approach. Morning.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0901",
+  "at": 1,
+  "to": 1,
+  "alt": "칼끝으로 단테의 이마에 일곱 개의 P를 새기는 천사",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. At the gate Dante, a slender man in a long rose-red robe and a red cap over a white coif kneels on the steps before the seated angel in an ash-grey robe, who touches Dante's forehead with the point of his sword; two keys, one gold-coloured and one silver, hang at the angel's side. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap stands behind.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0902",
+  "at": 2,
+  "to": 2,
+  "alt": "등에 큰 바위를 지고 무릎을 가슴에 붙인 채 걷는 교만한 이들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. A narrow stone terrace on the mountainside, marble carvings on the wall. Souls bent double under heavy stones on their backs, knees to their chests like corbel figures, walk slowly in a line. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif watch.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0903",
+  "at": 3,
+  "to": 3,
+  "alt": "함께 허리를 숙이고 걸으며 바위 밑의 채식사 오데리시와 말하는 단테",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. On the stone terrace Dante, a slender man in a long rose-red robe and a red cap over a white coif walks bent low beside a soul bowed under a heavy stone, who twists his head to look up and speak to him. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap walks ahead.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0904",
+  "at": 4,
+  "to": 4,
+  "alt": "천사의 날개가 이마를 스친 뒤 이마를 더듬으며 계단을 오르는 단테",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. A narrow stairway cut in the rock. A white-winged angel touches Dante, a slender man in a long rose-red robe and a red cap over a white coif's forehead with his wing; then Dante climbs lightly, touching his forehead with his right fingers, while Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap smiles. ",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0905",
+  "at": 5,
+  "to": 5,
+  "alt": "밤의 넷째 둘레에서 사랑에 대해 들려주는 베르길리우스",
+  "tr": "dark",
+  "fx": "stars",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Purgatory: dawn rose and pale blue-green sky, grey-brown terraced mountain, fresh green. Night on a stone terrace of the mountain under a dark blue sky with a few small stars: Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap sits on a rock speaking with a raised hand, Dante, a slender man in a long rose-red robe and a red cap over a white coif sits listening. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

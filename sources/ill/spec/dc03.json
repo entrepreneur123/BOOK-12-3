@@ -1,0 +1,94 @@
+[
+ {
+  "id": "dc0300",
+  "at": 0,
+  "to": 0,
+  "alt": "둘째 원 입구에서 꼬리로 제 몸을 감고 영혼을 심판하는 미노스",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. At the entrance of a narrower dark circle sits Minos, a monstrous judge with a long serpent tail wrapped several times around his body, snarling; a small naked soul stands before him confessing. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif stand to the side.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0301",
+  "at": 1,
+  "to": 1,
+  "alt": "빛 없는 폭풍 속에 찌르레기 떼처럼 휩쓸려 날리는 영혼들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A place of no light, a black howling storm: flocks of small naked souls swept through the air like starlings and in a long line like cranes, tossed up and down. At the lower edge Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap and Dante, a slender man in a long rose-red robe and a red cap over a white coif stand small on a rock watching.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "wind"
+ },
+ {
+  "id": "dc0302",
+  "at": 2,
+  "to": 4,
+  "alt": "바람에 실려 함께 다가오는 두 영혼과 그들에게 말을 거는 단테",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.3,
+    0.21
+   ],
+   [
+    0.74,
+    0.13
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. In a dark windy sky two small naked souls, a woman and a young man, float together side by side toward the rocky edge like two doves coming to their nest. Dante, a slender man in a long rose-red robe and a red cap over a white coif speaks to them with an open hand; Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap stands behind him. Only these four figures.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "wind"
+ },
+ {
+  "id": "dc0305",
+  "at": 5,
+  "to": 5,
+  "alt": "어느 날 함께 랜슬롯 이야기를 읽다 마주 보는 두 사람(회상)",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A quiet room of an Italian house about 1280, in clear light colours: a young woman in a long rose gown and a young man in a blue tunic sit side by side on a bench reading one open book together; the young man leans to kiss her. Only these two people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0306",
+  "at": 6,
+  "to": 6,
+  "alt": "정신을 잃고 죽은 몸처럼 쓰러지는 단테와 곁의 베르길리우스",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. On the dark rocky edge of the windy circle Dante, a slender man in a long rose-red robe and a red cap over a white coif falls to the ground fainting, like a dead body falling, while Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap bends toward him. Two small floating souls far off in the dark wind. Only these figures.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "wind"
+ }
+]

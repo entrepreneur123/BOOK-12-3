@@ -1,0 +1,76 @@
+[
+ {
+  "id": "dc1100",
+  "at": 0,
+  "to": 0,
+  "alt": "온 우주를 꿰뚫어 퍼지는 빛, 어느 곳은 더 밝고 어느 곳은 덜 밝게",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. A flat medieval diagram-like view of the heavens: concentric pale blue circles of the spheres around a small earth, and from the top a broad radiance spreading through them, brighter in some places, fainter in others. No people.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1101",
+  "at": 1,
+  "to": 2,
+  "alt": "해를 바라보는 베아트리체와 그녀를 바라보는 단테, 떠오르기 시작함",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.45,
+    0.6
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. reused from style sample sources/ill/samples/commedia/",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1103",
+  "at": 3,
+  "to": 3,
+  "alt": "노래하며 나아가는 큰 배를 따라오는 작은 배들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. A wide calm sea seen flat: one larger ship with a sail moves forward ahead, and behind it several tiny little boats follow in its wake. No visible faces.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1104",
+  "at": 4,
+  "to": 5,
+  "alt": "물에 비친 듯 희미한 얼굴들이 있는 달의 하늘, 미소 짓는 피카르다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.26,
+    0.52
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. The pearly white sphere of the Moon like still clear water; faint pale faces of souls appear in it like reflections. One of them, a young woman in a simple nun's veil, smiles and speaks to Dante, a slender man in a long rose-red robe and a red cap over a white coif; Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown stands beside him.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

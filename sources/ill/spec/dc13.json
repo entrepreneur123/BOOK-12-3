@@ -1,0 +1,92 @@
+[
+ {
+  "id": "dc1300",
+  "at": 0,
+  "to": 0,
+  "alt": "두 기슭이 봄꽃으로 물든 빛의 강",
+  "tr": "dark",
+  "fx": "flecks",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. A river of golden-white light flowing between two banks painted with spring flowers; sparks rise from the river and settle on the flowers. Dante, a slender man in a long rose-red robe and a red cap over a white coif and Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown stand small on one bank.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1301",
+  "at": 1,
+  "to": 1,
+  "alt": "천 겹이 넘는 층에 흰옷의 영혼들이 앉은 거대한 흰 장미",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. A gigantic white rose seen from inside like a round amphitheatre of more than a thousand tiers, rows of tiny souls in white robes seated on its petals, a pale yellow centre of light. Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown leads Dante, a slender man in a long rose-red robe and a red cap over a white coif, both tiny, toward the centre.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1302",
+  "at": 2,
+  "to": 3,
+  "alt": "베아트리체 대신 나타난 흰옷의 노인과, 높은 자리에서 웃으며 돌아보는 베아트리체",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.42,
+    0.62
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. Inside the white rose: beside Dante, a slender man in a long rose-red robe and a red cap over a white coif stands a kind old man with a white beard in a white robe, pointing upward; high above in the third row from the top, Beatrice, a slender woman with a white veil crowned with an olive wreath and a green mantle over a flame-red gown sits on her throne within the light, smiling down at them.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1304",
+  "at": 4,
+  "to": 4,
+  "alt": "빛 속을 바라보는 단테와 기도하는 노인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. An immense circle of pure white light. Dante, a slender man in a long rose-red robe and a red cap over a white coif stands looking straight up into it, his face calm; behind him the old man in white with clasped hands prays. Only these two people, small.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc1305",
+  "at": 5,
+  "to": 6,
+  "alt": "세 가지 빛깔의 같은 크기 세 둘레와 그 속의 사람 모습",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.55,
+    0.59
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Paradise: a plain pale clear blue and white sky emptied of landscape, figures small in plain light. In a field of pure light three interlocking circles of equal size in three colours (rose, blue and pale fiery red), and within one circle a faint simple human figure. Below, tiny, Dante, a slender man in a long rose-red robe and a red cap over a white coif looks up. No other figures.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ }
+]

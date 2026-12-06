@@ -1,0 +1,95 @@
+[
+ {
+  "id": "dc0400",
+  "at": 0,
+  "to": 0,
+  "alt": "차갑고 무거운 비와 우박 속, 케르베로스 목구멍에 흙을 던지는 베르길리우스",
+  "tr": "fade",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. A dark plain under endless cold heavy rain, hail and snow, the ground foul mud where souls lie. A huge three-headed dog with red eyes barks; Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap throws two fistfuls of earth into its mouths. Dante, a slender man in a long rose-red robe and a red cap over a white coif stands beside him. One soul sits up from the mud.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "rain"
+ },
+ {
+  "id": "dc0401",
+  "at": 1,
+  "to": 2,
+  "alt": "스틱스 늪 건너 붉은 첨탑의 디스 성, 성문 위의 쫓겨난 천사들과 문이 닫혀 돌아오는 베르길리우스",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.34,
+    0.8
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Across a murky marsh stands the city of Dis: iron-grey walls with red-hot towers. On top of the closed gate crowd many dark fallen angels with bat-like wings, gesturing angrily. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap walks back from the shut gate slowly with lowered eyes; Dante, a slender man in a long rose-red robe and a red cap over a white coif waits near a small boat on the marsh shore.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0403",
+  "at": 3,
+  "to": 3,
+  "alt": "탑 위의 세 복수의 여신, 늪을 건너와 성문을 여는 하늘의 사자를 지켜보는 베르길리우스와 단테",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Three furies with snakes for hair shriek on top of a red-hot tower. Below, a messenger from heaven in a plain long robe walks across the dark marsh without wetting his feet and touches the great gate with a small wand, opening it. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap shields the eyes of Dante, a slender man in a long rose-red robe and a red cap over a white coif with his hands.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음."
+ },
+ {
+  "id": "dc0404",
+  "at": 4,
+  "to": 4,
+  "alt": "불길이 흩어진 무덤의 들판, 열린 관에서 가슴을 펴고 일어선 파리나타",
+  "tr": "fade",
+  "fx": "embers:50,60",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. Inside the city: a wide field of open stone tombs with lids raised, small flames scattered between them heating the tombs red. From one tomb a proud man with a stern face stands up to the waist, chest and brow raised as if despising hell. Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap pushes Dante, a slender man in a long rose-red robe and a red cap over a white coif toward him.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "fire"
+ },
+ {
+  "id": "dc0405",
+  "at": 5,
+  "to": 6,
+  "alt": "같은 무덤 위로 턱까지 일어나 아들을 묻는 다른 그림자와, 꼿꼿이 선 파리나타",
+  "tr": "fade",
+  "fx": "embers:50,60",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [
+   [
+    0.69,
+    0.43
+   ]
+  ],
+  "live": [],
+  "scene": "Palette of Hell: dark earth-brown and smoky grey-green ground, black stepped rocks, dim brownish-red sky without stars. The same field of open burning tombs: in one tomb the proud man stands upright, unmoved; beside him an older shade has risen only up to his chin, looking around with a weeping, anxious face. Dante, a slender man in a long rose-red robe and a red cap over a white coif stands before the tomb hesitating; Virgil, an older bearded man in a long blue-grey robe and a soft blue-grey cap waits nearby.",
+  "check": "2026-12-06: 문단과 대조함(인물·사물·장소). 원문에 없는 인물·사물을 넣지 않음.",
+  "amb": "fire"
+ }
+]
