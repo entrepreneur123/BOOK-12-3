@@ -10,6 +10,9 @@
 Pages 정적 파일 올리기(업로드용 JWT)가 막힌다(오류 8000013). 그래서
 - app/의 파일은 내용 해시(sha256 앞 32자)를 열쇠로 D1에 base64 조각(원본 1,000,000바이트씩)으로 담고
   (FILES = oraedoen-munjang-files: 화면·책·그림·글꼴, MUSIC = oraedoen-munjang-music: 음악),
+  D1 무료 한도는 데이터베이스 하나에 500MB라, 무리(FILES·MUSIC)마다 데이터베이스를 여럿 둔다(-2, -3 …, 묶음 이름 MUSIC2 …).
+  이미 올라간 파일은 그 자리에 두고, 새 파일은 자리가 남은 곳(LIMIT 아래)에 넣고, 모자라면 다음 것을 만든다(2026-12-11).
+  파일 목록(MANIFEST)에 파일마다 담긴 묶음 이름을 적어 server.js가 그곳에서 꺼낸다,
 - site/server.js + site/api.js + 파일 목록을 이어 붙인 _worker.js 하나만 Pages에 올린다(이건 계정 토큰으로 된다).
 같은 내용의 파일은 다시 올리지 않으므로 여러 세션이 차례로 돌려도 된다. 푸시 전 점검(SESSIONS.md 3절)을 먼저 통과시킨다.
 """
@@ -19,7 +22,9 @@ ACC = 'd31556842f78f0422063faba9d97d3cd'  # 'book' 계정
 API = f'https://api.cloudflare.com/client/v4/accounts/{ACC}'
 PROJECT = 'oraedoen-munjang'
 REVIEWS_DB = 'a0c47e31-2fb6-4eb7-9b24-e1caf7afebd9'  # oraedoen-munjang-db(후기, schema.sql)
-DBS = {'FILES': 'oraedoen-munjang-files', 'MUSIC': 'oraedoen-munjang-music'}
+DBS = {'FILES': 'oraedoen-munjang-files', 'MUSIC': 'oraedoen-munjang-music'}  # 무리의 첫 데이터베이스. 둘째부터 이름 뒤에 -2, -3 …
+LIMIT = 470_000_000  # 데이터베이스 하나에 채울 한도(무료 500MB, 여유를 둔다)
+MAX_SHARDS = 6       # 무리마다 데이터베이스 수 상한(계정 무료 한도 10개 안에서: 후기 1 + FILES·MUSIC)
 CHUNK = 1_000_000
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = f'{R}/app'
@@ -102,19 +107,46 @@ def main():
                 continue
             b = open(os.path.join(d, f), 'rb').read()
             files[p] = (hashlib.sha256(b).hexdigest()[:32], len(b), max(1, -(-len(b) // CHUNK)))
-    uids = {k: database(v) for k, v in DBS.items()}
     which = lambda p: 'MUSIC' if p.startswith('music/') else 'FILES'
-    todo = {}
-    for k, uid in uids.items():
-        have = set()
-        if uid:
-            for row in q(uid, 'SELECT k, COUNT(*) n FROM f GROUP BY k')[0]['results']:
-                have.add((row['k'], row['n']))
-        for p, (h, size, n) in files.items():
-            if which(p) == k and (h, n) not in have:
-                todo.setdefault(k, {})[h] = p
+    alld = {d['name']: d for d in (call('GET', '/d1/database?per_page=100') or [])}
+    shard_name = lambda g, j: DBS[g] if j == 0 else f'{DBS[g]}-{j + 1}'
+    bind_name = lambda g, j: g if j == 0 else f'{g}{j + 1}'
+    uids, used, have = {}, {}, {}  # 묶음 이름 → uuid, 지금 크기, {(해시, 조각 수)}
+    for g in DBS:
+        for j in range(MAX_SHARDS):
+            d = alld.get(shard_name(g, j))
+            if not d:
+                if j == 0:
+                    uids[bind_name(g, 0)] = database(DBS[g]); used[bind_name(g, 0)] = 0; have[bind_name(g, 0)] = set()
+                break
+            b = bind_name(g, j); uids[b] = d['uuid']
+            info = call('GET', f'/d1/database/{d["uuid"]}') or {}
+            used[b] = int(info.get('file_size') or d.get('file_size') or 0)
+            have[b] = {(r['k'], r['n']) for r in q(d['uuid'], 'SELECT k, COUNT(*) n FROM f GROUP BY k')[0]['results']}
+    est = lambda size, n: int(size * 4 / 3) + 200 * n  # base64 + 행 머리
+    where, todo, pending = {}, {}, {}
+    for p, (h, size, n) in sorted(files.items()):
+        g = which(p)
+        groups = [b for b in uids if b == g or (b.startswith(g) and b[len(g):].isdigit())]
+        hit = next((b for b in groups if (h, n) in have[b]), None)
+        if hit is None:
+            hit = next((b for b in groups if b in todo and h in todo[b]), None)
+        if hit is None:
+            need = est(size, n)
+            hit = next((b for b in groups if used[b] + pending.get(b, 0) + need < LIMIT), None)
+            if hit is None:
+                j = len(groups)
+                if j >= MAX_SHARDS:
+                    raise SystemExit(f'{g}: 데이터베이스 {MAX_SHARDS}개가 모두 찼습니다 → 음악 비트레이트·곡 수를 줄이거나 저장 방식을 바꿔야 함')
+                hit = bind_name(g, j)
+                uids[hit] = None if DRY else database(shard_name(g, j)); used[hit] = 0; have[hit] = set()
+                print(f'새 데이터베이스 {shard_name(g, j)}({hit})')
+            pending[hit] = pending.get(hit, 0) + need
+            todo.setdefault(hit, {})[h] = p
+        where[p] = hit
     total = sum(files[p][1] for k in todo for p in todo[k].values())
-    print(f'파일 {len(files)}개 · 새로 올릴 것 {sum(map(len, todo.values()))}개({total / 1e6:.1f}MB)')
+    print(f'파일 {len(files)}개 · 새로 올릴 것 {sum(map(len, todo.values()))}개({total / 1e6:.1f}MB) · ' +
+          ', '.join(f'{b} {used[b] / 1e6:.0f}MB+{pending.get(b, 0) / 1e6:.0f}MB' for b in uids))
     if DRY:
         for k in todo:
             print(k, sorted(todo[k].values())[:20])
@@ -138,7 +170,7 @@ def main():
                 print(f'  {k}: {n_done + 1}/{len(hs)}')
         flush()
     # 서버 한 파일로 묶기
-    manifest = {'chunk': CHUNK, 'files': {p: list(v) for p, v in sorted(files.items())}}
+    manifest = {'chunk': CHUNK, 'files': {p: list(v) + [where[p]] for p, v in sorted(files.items())}}
     worker = (open(f'{R}/site/server.js', encoding='utf-8').read() + '\n' + open(f'{R}/site/api.js', encoding='utf-8').read()
               + f'\nconst MANIFEST = {json.dumps(manifest, separators=(",", ":"))};\n')
     # 프로젝트 설정: D1 묶기, nodejs_compat(Buffer), 소금(SALT)은 처음 한 번만 만든다(바꾸면 '내 글' 표시가 끊김)
@@ -148,7 +180,7 @@ def main():
         cur = (proj.get('deployment_configs') or {}).get(env) or {}
         ev = {} if (cur.get('env_vars') or {}).get('SALT') else {'SALT': {'type': 'secret_text', 'value': secrets.token_hex(24)}}
         cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
-                    'd1_databases': {'DB': {'id': REVIEWS_DB}, 'FILES': {'id': uids['FILES']}, 'MUSIC': {'id': uids['MUSIC']}}}
+                    'd1_databases': {'DB': {'id': REVIEWS_DB}, **{b: {'id': u} for b, u in uids.items()}}}
         if ev:
             cfg[env]['env_vars'] = ev
     call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
@@ -174,7 +206,7 @@ def main():
     print(f'배포 완료: {"점검용 미리보기만" if BRANCH != "main" else f"https://{PROJECT}.pages.dev"} (이번 배포 {dep["url"]}, 커밋 {commit[:7]}{" + 수정 중" if dirty else ""})')
     if '--prune' in sys.argv:
         for k, uid in uids.items():
-            keep = {files[p][0] for p in files if which(p) == k}
+            keep = {files[p][0] for p in files if where[p] == k}
             old = [r['k'] for r in q(uid, 'SELECT DISTINCT k FROM f')[0]['results'] if r['k'] not in keep]
             for i in range(0, len(old), 90):
                 q(uid, f'DELETE FROM f WHERE k IN ({",".join("?" * len(old[i:i + 90]))})', old[i:i + 90])
