@@ -1105,6 +1105,72 @@
    "out_bytes": 4050610,
    "md5_out": "eb4b0381b5fdff8bbb83df4e554a22b5",
    "processed": "앞뒤 무음 -50 dB 다듬기 → 선형 이득으로 통합 -20 LUFS(alimiter 0.84) → 0.4초 페이드 인·끝 페이드 아웃 → AAC-LC 128k 44.1kHz mp4 faststart · SP 첫 면 끝(악장 중간)에서 5초 페이드 아웃"
+  },
+  "hf_rose": {
+   "book": "huck",
+   "file": "app/music/hf_rose.mp4",
+   "source": "https://archive.org/download/loc-jukebox-186498-to-a-wild-rose/jukebox-186498_to-a-wild-rose.mp3",
+   "md5": "d93d4ce59bf3cdab5255097ba9b07d81",
+   "title": "「들장미에게」(「숲의 스케치」에서)",
+   "by": "맥다월",
+   "perf": "Venetian Trio(1917년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "f8c02879a40ebd864ec1f341f925a50a"
+  },
+  "hf_dream": {
+   "book": "huck",
+   "file": "app/music/hf_dream.mp4",
+   "source": "https://archive.org/download/loc-jukebox-133339-come-where-my-love-lies-dreaming/jukebox-133339_come-where-my-love-lies-dreaming.mp3",
+   "md5": "11055420f87c5306f30efa37625575d9",
+   "title": "「꿈꾸는 내 사랑에게로 오라」(기악 편곡)",
+   "by": "포스터",
+   "perf": "Neapolitan Trio(1913년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "f0cc623abfbbf62932779e3c7c19dc5f"
+  },
+  "hf_lily": {
+   "book": "huck",
+   "file": "app/music/hf_lily.mp4",
+   "source": "https://archive.org/download/loc-jukebox-27223-to-a-water-lily/jukebox-27223_to-a-water-lily.mp3",
+   "md5": "718d0b677c6e708f49382bfd583a6086",
+   "title": "「수련에게」(「숲의 스케치」에서)",
+   "by": "맥다월",
+   "perf": "Florentine Quartet(1917년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "78360ad2d737b87395da7356d3a4862d"
+  },
+  "hf_hope": {
+   "book": "huck",
+   "file": "app/music/hf_hope.mp4",
+   "source": "https://archive.org/download/loc-jukebox-260296-the-last-hope/jukebox-260296_the-last-hope.mp3",
+   "md5": "32d6263660fa25fe9e16df817f4e6585",
+   "title": "「마지막 희망」",
+   "by": "고트샬크",
+   "perf": "Ferdinand Himmelreich, 피아노(1912년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "85bb28a549ea23ea9eedd6c55c7dbefb"
+  },
+  "hf_ark": {
+   "book": "huck",
+   "file": "app/music/hf_ark.mp4",
+   "source": "https://archive.org/download/loc-jukebox-654006-arkansas-traveler/jukebox-654006_arkansas-traveler.mp3",
+   "md5": "be22c3008ddb8fab1d8c5e685a70ab36",
+   "title": "「아칸소 나그네」(미국 옛 피들 곡)",
+   "by": "전래",
+   "perf": "Don Richardson, 피들(1916년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "274e8a9a9115dceed371c5fc870ac165"
+  },
+  "hf_pasq": {
+   "book": "huck",
+   "file": "app/music/hf_pasq.mp4",
+   "source": "https://archive.org/download/loc-jukebox-132161-pasquinade/jukebox-132161_pasquinade.mp3",
+   "md5": "b2c9679d91f623a0a06b63baee09600e",
+   "title": "「파스키나드」",
+   "by": "고트샬크",
+   "perf": "Frank La Forge, 피아노(1912년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "d9767c43d8ac47be840dcc9a708d3d52"
   }
  },
  "_commedia": "신곡(2026-12-06): 새 녹음 없이 이미 처리한 13곡을 다시 씀(k465a·k421a·men3·men2·lv18d·men4·pat4·lark·k421b·k465b·lv18b·bor1b·suk). 이탈리아 14세기 음악의 퍼블릭 도메인 실연 녹음을 저장소에서 찾지 못해, 지옥편은 단조·느린 악장, 연옥·천국편은 느리고 밝은 악장으로 장면 분위기에 맞춤. 곡 출처·md5는 위 각 항목.",
@@ -1112,5 +1178,6 @@
  "_n1984": "1984(2026-12-11, 음악 지침 PLAYBOOK 11절 ⑭에 따라 다른 책과 겹치지 않는 곡으로): 홀스트 「행성」(1914~16 작곡, 홀스트 1934년 사망)의 네 악장. 녹음은 작곡가 자신이 지휘한 1926년 컬럼비아 전기 녹음(퍼블릭 도메인 표시). 같은 곡의 1981년 녹음(CC0 표시)은 개인이 올린 상업 음반으로 보여 쓰지 않았다.",
  "_1211": "12-11 사용자 “책마다 똑같은 클래식 돌려막기 말고 컨셉에 맞춰”: 싯다르타(sd_*)·인간 실격(nn_*)·신곡(dc_*)·개츠비(gb_*)에 새 곡을 넣고, 데미안의 현악 사중주·죄와 벌의 러시아 곡과 겹치던 곡을 뺐다. 지금 책끼리 같은 곡은 죄와 벌 1·2권(한 작품)뿐.",
  "_animal": "동물농장(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 영국 시골·민요·전원에 맞춰 그레인저 「셰퍼즈 헤이」, 영국 민요 모리스 춤 「로더넘 번치스」, 에드워드 저먼(1936년 사망)의 「헨리 8세」 춤곡 둘과 「넬 귄」 시골 춤·목가풍 춤, 엘가(1934년 사망) 「사랑의 인사」(카살스 1915, CC0)와 「위풍당당 행진곡」. 녹음은 1910~1916년 미국 음반(의회도서관 내셔널 주크박스 디지털화, archive.org 사본 Public Domain Mark 1.0). 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1(저먼 「헨리 8세」 두 곡은 실피크가 0 dBFS를 넘어 리미터 추가), 0.4초 페이드 인, AAC 128k 44.1 kHz faststart. 원본 md5는 archive.org 값과 대조해 일치. 본 윌리엄스·홀스트 「세인트 폴 모음곡」은 퍼블릭 도메인 녹음을 찾지 못함.",
- "_hamlet": "『햄릿』(12-11): 다른 책과 겹치지 않게 시벨리우스(1957년 사망, 한국 기준 저작권 만료) 관현악곡 5곡. 엘리자베스 시대 류트(다울랜드)·닐센·리스트 「햄릿」은 archive.org에서 퍼블릭 도메인 표시 녹음을 찾지 못함. 녹음은 1915(미국 빅터, 의회도서관 내셔널 주크박스)·1932(영국, 카야누스/런던 교향악단)·1940(미국, 오먼디/필라델피아) — archive.org 항목의 퍼블릭 도메인 표시를 따름. 책 전체 21.6MB(지침 30MB 이내)."
+ "_hamlet": "『햄릿』(12-11): 다른 책과 겹치지 않게 시벨리우스(1957년 사망, 한국 기준 저작권 만료) 관현악곡 5곡. 엘리자베스 시대 류트(다울랜드)·닐센·리스트 「햄릿」은 archive.org에서 퍼블릭 도메인 표시 녹음을 찾지 못함. 녹음은 1915(미국 빅터, 의회도서관 내셔널 주크박스)·1932(영국, 카야누스/런던 교향악단)·1940(미국, 오먼디/필라델피아) — archive.org 항목의 퍼블릭 도메인 표시를 따름. 책 전체 21.6MB(지침 30MB 이내).",
+ "_huck": "허클베리 핀의 모험(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 19세기 미국·미시시피강에 맞춰 미국 작곡가 맥다월(1908년 사망) 「숲의 스케치」의 「들장미에게」·「수련에게」, 포스터(1864년 사망) 「꿈꾸는 내 사랑에게로 오라」 기악 편곡, 고트샬크(1869년 사망) 「마지막 희망」·「파스키나드」 피아노, 전래 피들 곡 「아칸소 나그네」. 녹음은 1912~1917년 미국 음반(의회도서관 내셔널 주크박스, archive.org 사본 Public Domain Mark 1.0; 설명문에 Music Modernization Act로 공개된 녹음이라 적힘). 노예제·민스트럴 쇼와 얽힌 포스터의 다른 노래(「올드 블랙 조」 등)는 쓰지 않음. 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1.5 + 리미터(「아칸소 나그네」는 원본이 0 dBFS 가까이 잘려 있어 4배 업샘플 리미터로 다시 처리), 0.4초 페이드 인·1.2초 페이드 아웃, AAC 128k 44.1 kHz faststart. 결과 -20.0~-20.4 LUFS, 실피크 -1.1~-2.3 dBTP, 6곡 17MB. 원본 md5는 archive.org 값과 일치."
 }
