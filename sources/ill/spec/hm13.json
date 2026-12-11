@@ -1,0 +1,110 @@
+[
+ {
+  "id": "hm1300",
+  "at": 0,
+  "to": 1,
+  "alt": "배 안 어둠 속에서 몰래 편지 꾸러미를 뜯는 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dark cabin of a ship at night, a swinging lantern. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), with a sea-gown wrapped around him, breaks the wax seal of a packet of letters. No writing visible. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1302",
+  "at": 2,
+  "to": 3,
+  "alt": "모자를 손에 들고 꾸민 인사를 하는 오즈릭, 호레이쇼와 듣고 선 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A great hall of the castle. Osric (a young courtier in showy clothes, holding his feathered hat in his hand) bows elaborately; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and Horatio (a plain young scholar in a simple dark gown, no ornaments) listen with amused patience.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1304",
+  "at": 4,
+  "to": 4,
+  "alt": "왕과 왕비가 지켜보는 가운데 칼을 겨루는 햄릿과 레어티스, 탁자 위의 잔",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The great hall. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) fence with rapiers; King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown) watch from chairs; a table with wine cups and a jug stands near the king; Osric holds a judge's staff.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1305",
+  "at": 5,
+  "to": 5,
+  "alt": "쓰러지는 왕비, 칼을 맞바꾼 채 서로를 찌른 두 젊은이, 혼란에 빠진 궁정",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The great hall in uproar. Queen Gertrude (a queen in middle age, in a long gown with a crown) sinks fainting from her chair, a cup fallen from her hand; Laertes staggers back wounded; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands with a rapier, turning towards King Claudius. Courtiers cry out. No blood shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1306",
+  "at": 6,
+  "to": 6,
+  "alt": "쓰러진 햄릿을 끌어안은 호레이쇼",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The great hall, fallen still. Horatio (a plain young scholar in a simple dark gown, no ornaments) kneels on the floor holding Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) in his arms; Hamlet's eyes are closing. The scene around is dim. No blood shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1307",
+  "at": 7,
+  "to": 7,
+  "alt": "군기를 든 병사들과 함께 들어서는 포틴브라스, 네 대장이 햄릿을 들어 올린다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The great hall. Fortinbras (a young prince in armour at the head of soldiers with banners) has entered; four captains in armour lift a body covered with a cloak onto their shoulders; Horatio (a plain young scholar in a simple dark gown, no ornaments) stands by with bowed head. Cold daylight through tall windows.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]
