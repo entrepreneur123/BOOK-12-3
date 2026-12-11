@@ -18,22 +18,25 @@
      "id": "oldman",
      "t": "노인과 바다",
      "session": "session_01CHbyEuj2vdE3Y1Xn77jdaQ",
-     "status": "working",
-     "n": 278
+     "status": "images",
+     "n": 278,
+     "note": "글·삽화 73·초상 7·음악 6 배포(103c9c6). 남음: 어긋난 삽화 5컷 다시 그리기(12-12 00:15 UTC), 플레이리스트 설명 고침"
     },
     {
      "id": "animal",
      "t": "동물농장",
      "session": "session_01CHbyEso6gjK2rQznjkAaR3",
-     "status": "working",
-     "n": 5
+     "status": "done",
+     "n": 5,
+     "note": "2026-12-11 완성·배포(eb7dd1f): 글 11장·인용 171 불일치 0·삽화 103·초상 15·음악 8(겹침 0). 조율 재확인: 폰·PC 전 장 오류 0"
     },
     {
      "id": "n1984",
      "t": "1984",
      "session": "session_01CHbyEqJQDzwbC4g2T73J1S",
-     "status": "working",
-     "n": 77
+     "status": "images",
+     "n": 77,
+     "note": "글·음악(홀스트 4) 배포. 남음: 삽화 49컷+초상(12-12 00:10 UTC부터)"
     }
    ]
   }
