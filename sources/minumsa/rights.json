@@ -1,0 +1,6913 @@
+{
+ "rule": "Korea (as applied here): public domain if every author died in 1962 or earlier (life+50 had expired before the 2013-07-01 change to life+70); any author who died 1963 or later, or is alive -> protected; anonymous/ancient works -> public domain. Death years from Wikidata (P570, preferred rank), with 1955-1970 cases cross-checked against Wikipedia. Non-authors (translators/editors/illustrators) in the catalog author field are excluded from the test. alive = no date of death (P570) in Wikidata; every such author was born 1937 or later. Not legal advice; posthumously published works may need a separate check under older Korean acts.",
+ "checked": "2026-12-11",
+ "authors": {
+  "오비디우스": {
+   "orig": "Publius Ovidius Naso",
+   "died": 17,
+   "alive": false,
+   "wikidata": "Q7198",
+   "note": null
+  },
+  "윌리엄 셰익스피어": {
+   "orig": "William Shakespeare",
+   "died": 1616,
+   "alive": false,
+   "wikidata": "Q692",
+   "note": null
+  },
+  "프란츠 카프카": {
+   "orig": "Franz Kafka",
+   "died": 1924,
+   "alive": false,
+   "wikidata": "Q905",
+   "note": null
+  },
+  "조지 오웰": {
+   "orig": "George Orwell",
+   "died": 1950,
+   "alive": false,
+   "wikidata": "Q3335",
+   "note": null
+  },
+  "마크 트웨인": {
+   "orig": "Mark Twain",
+   "died": 1910,
+   "alive": false,
+   "wikidata": "Q7245",
+   "note": null
+  },
+  "조지프 콘래드": {
+   "orig": "Joseph Conrad",
+   "died": 1924,
+   "alive": false,
+   "wikidata": "Q82925",
+   "note": null
+  },
+  "토마스 만": {
+   "orig": "Thomas Mann",
+   "died": 1955,
+   "alive": false,
+   "wikidata": "Q37030",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "장폴 사르트르": {
+   "orig": "Jean-Paul Sartre",
+   "died": 1980,
+   "alive": false,
+   "wikidata": "Q9364",
+   "note": null
+  },
+  "김동인": {
+   "orig": "東 文仁",
+   "died": 1951,
+   "alive": false,
+   "wikidata": "Q625815",
+   "note": null
+  },
+  "현진건": {
+   "orig": "Hyun Jin-geon",
+   "died": 1943,
+   "alive": false,
+   "wikidata": "Q5962515",
+   "note": null
+  },
+  "이광수": {
+   "orig": "香山 光郞",
+   "died": 1950,
+   "alive": false,
+   "wikidata": "Q495454",
+   "note": "abducted to North Korea in 1950; Wikidata and ko.wikipedia give death 1950-10-25"
+  },
+  "나도향": {
+   "orig": "나도향",
+   "died": 1927,
+   "alive": false,
+   "wikidata": "Q6956378",
+   "note": null
+  },
+  "최서해": {
+   "orig": "Choi Seo-hae",
+   "died": 1932,
+   "alive": false,
+   "wikidata": "Q624447",
+   "note": null
+  },
+  "채만식": {
+   "orig": "Chae Man-shik",
+   "died": 1950,
+   "alive": false,
+   "wikidata": "Q623552",
+   "note": null
+  },
+  "이상": {
+   "orig": "Yi Sang",
+   "died": 1937,
+   "alive": false,
+   "wikidata": "Q486028",
+   "note": null
+  },
+  "이효석": {
+   "orig": "Lee Hyo-seok",
+   "died": 1942,
+   "alive": false,
+   "wikidata": "Q483075",
+   "note": null
+  },
+  "이태준": {
+   "orig": "李泰俊",
+   "died": 1970,
+   "alive": false,
+   "wikidata": "Q12612992",
+   "note": "Wikidata death 1970 is year-precision only (died in North Korea; exact date uncertain); irrelevant here because 염상섭(1963) already makes vol. 10 protected; 1955–1970 borderline: Wikipedia summary not available for cross-check (Wikidata value only)"
+  },
+  "정비석": {
+   "orig": "Pi-sŏk Chŏng",
+   "died": 1991,
+   "alive": false,
+   "wikidata": "Q16175943",
+   "note": null
+  },
+  "염상섭": {
+   "orig": "Yom Sang-seop",
+   "died": 1963,
+   "alive": false,
+   "wikidata": "Q8054832",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "김유정": {
+   "orig": "金裕貞",
+   "died": 1937,
+   "alive": false,
+   "wikidata": "Q624299",
+   "note": null
+  },
+  "서머싯 몸": {
+   "orig": "William Somerset Maugham",
+   "died": 1965,
+   "alive": false,
+   "wikidata": "Q134942",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "알렉산드르 솔제니친": {
+   "orig": "Александр Исаевич Солженицын",
+   "died": 2008,
+   "alive": false,
+   "wikidata": "Q34474",
+   "note": null
+  },
+  "너새니얼 호손": {
+   "orig": "Nathaniel Hawthorne",
+   "died": 1864,
+   "alive": false,
+   "wikidata": "Q69339",
+   "note": null
+  },
+  "아모스 오즈": {
+   "orig": "עמוס עוז",
+   "died": 2018,
+   "alive": false,
+   "wikidata": "Q151872",
+   "note": null
+  },
+  "위앤커": {
+   "orig": "袁珂 (Yuan Ke)",
+   "died": 2001,
+   "alive": false,
+   "wikidata": "Q8060025",
+   "note": "袁珂 (Yuan Ke), Chinese mythologist; Wikidata death is year-precision 2001"
+  },
+  "오노레 드 발자크": {
+   "orig": "Honoré de Balzac",
+   "died": 1850,
+   "alive": false,
+   "wikidata": "Q9711",
+   "note": "a deprecated 1851 statement exists; preferred 1850"
+  },
+  "윌리엄 골딩": {
+   "orig": "William Gerald Golding",
+   "died": 1993,
+   "alive": false,
+   "wikidata": "Q44183",
+   "note": null
+  },
+  "김동리": {
+   "orig": "Kim Tong-ni",
+   "died": 1995,
+   "alive": false,
+   "wikidata": "Q625849",
+   "note": null
+  },
+  "황순원": {
+   "orig": "황순원",
+   "died": 2000,
+   "alive": false,
+   "wikidata": "Q18914",
+   "note": null
+  },
+  "오영수": {
+   "orig": "Oh Young-su",
+   "died": 1979,
+   "alive": false,
+   "wikidata": "Q7080583",
+   "note": null
+  },
+  "손창섭": {
+   "orig": "Son Chang-sop",
+   "died": 2010,
+   "alive": false,
+   "wikidata": "Q12602771",
+   "note": null
+  },
+  "정한숙": {
+   "orig": "Jung Hansuk",
+   "died": 1997,
+   "alive": false,
+   "wikidata": "Q12616122",
+   "note": null
+  },
+  "이호철": {
+   "orig": "Lee Ho-cheol",
+   "died": 2016,
+   "alive": false,
+   "wikidata": "Q14292022",
+   "note": null
+  },
+  "장용학": {
+   "orig": "Chang Yong-hak",
+   "died": 1999,
+   "alive": false,
+   "wikidata": "Q12614625",
+   "note": "Wikidata has two conflicting death dates (1989 and 1999); protected either way"
+  },
+  "서기원": {
+   "orig": "서기원",
+   "died": 2005,
+   "alive": false,
+   "wikidata": "Q16095550",
+   "note": "Wikidata describes him as politician; same person (novelist, 1930–2005); protected either way"
+  },
+  "박경리": {
+   "orig": "Park Kyung-ni",
+   "died": 2008,
+   "alive": false,
+   "wikidata": "Q39963",
+   "note": null
+  },
+  "강신재": {
+   "orig": "Kang Shin-jae",
+   "died": 2001,
+   "alive": false,
+   "wikidata": "Q12582964",
+   "note": null
+  },
+  "선우휘": {
+   "orig": "Sunwoo Hwe",
+   "died": 1986,
+   "alive": false,
+   "wikidata": "Q485089",
+   "note": null
+  },
+  "요한 볼프강 폰 괴테": {
+   "orig": "Johann Wolfgang von Goethe",
+   "died": 1832,
+   "alive": false,
+   "wikidata": "Q5879",
+   "note": null
+  },
+  "도리스 레싱": {
+   "orig": "Doris May Lessing",
+   "died": 2013,
+   "alive": false,
+   "wikidata": "Q40874",
+   "note": null
+  },
+  "루이제 린저": {
+   "orig": "Luise Rinser",
+   "died": 2002,
+   "alive": false,
+   "wikidata": "Q69178",
+   "note": null
+  },
+  "밀란 쿤데라": {
+   "orig": "Milan Kundera",
+   "died": 2023,
+   "alive": false,
+   "wikidata": "Q93166",
+   "note": null
+  },
+  "잭 런던": {
+   "orig": "Jack London",
+   "died": 1916,
+   "alive": false,
+   "wikidata": "Q45765",
+   "note": null
+  },
+  "헨리 제임스": {
+   "orig": "Henry James",
+   "died": 1916,
+   "alive": false,
+   "wikidata": "Q170509",
+   "note": null
+  },
+  "귄터 그라스": {
+   "orig": "Günter Grass",
+   "died": 2015,
+   "alive": false,
+   "wikidata": "Q6538",
+   "note": null
+  },
+  "가브리엘 가르시아 마르케스": {
+   "orig": "Gabriel García Márquez",
+   "died": 2014,
+   "alive": false,
+   "wikidata": "Q5878",
+   "note": null
+  },
+  "귀스타브 플로베르": {
+   "orig": "Gustave Flaubert",
+   "died": 1880,
+   "alive": false,
+   "wikidata": "Q43444",
+   "note": null
+  },
+  "마누엘 푸익": {
+   "orig": "Manuel Puig",
+   "died": 1990,
+   "alive": false,
+   "wikidata": "Q284560",
+   "note": null
+  },
+  "장 지오노": {
+   "orig": "Jean Giono",
+   "died": 1970,
+   "alive": false,
+   "wikidata": "Q177411",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "지그프리트 렌츠": {
+   "orig": "Siegfried Lenz",
+   "died": 2014,
+   "alive": false,
+   "wikidata": "Q76412",
+   "note": null
+  },
+  "라이너 마리아 릴케": {
+   "orig": "Rainer Maria Rilke",
+   "died": 1926,
+   "alive": false,
+   "wikidata": "Q76483",
+   "note": null
+  },
+  "사뮈엘 베케트": {
+   "orig": "Samuel Beckett",
+   "died": 1989,
+   "alive": false,
+   "wikidata": "Q37327",
+   "note": null
+  },
+  "헤르만 헤세": {
+   "orig": "Hermann Karl Hesse",
+   "died": 1962,
+   "alive": false,
+   "wikidata": "Q25973",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "제임스 조이스": {
+   "orig": "James Augustine Aloysius Joyce",
+   "died": 1941,
+   "alive": false,
+   "wikidata": "Q6882",
+   "note": null
+  },
+  "제롬 데이비드 샐린저": {
+   "orig": "Jerome David Salinger",
+   "died": 2010,
+   "alive": false,
+   "wikidata": "Q79904",
+   "note": null
+  },
+  "스탕달": {
+   "orig": "Stendhal",
+   "died": 1842,
+   "alive": false,
+   "wikidata": "Q502",
+   "note": null
+  },
+  "이문열": {
+   "orig": "Yi Mun-yol",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q116288",
+   "note": null
+  },
+  "르 클레지오": {
+   "orig": "J. M. G. Le Clézio",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q42037",
+   "note": null
+  },
+  "아베 코보": {
+   "orig": "安部公房",
+   "died": 1993,
+   "alive": false,
+   "wikidata": "Q186273",
+   "note": null
+  },
+  "D. H. 로렌스": {
+   "orig": "David Herbert Lawrence",
+   "died": 1930,
+   "alive": false,
+   "wikidata": "Q34970",
+   "note": null
+  },
+  "가와바타 야스나리": {
+   "orig": "川端 康成",
+   "died": 1972,
+   "alive": false,
+   "wikidata": "Q43736",
+   "note": null
+  },
+  "알렉산드르 푸시킨": {
+   "orig": "Александр Сергеевич Пушкин",
+   "died": 1837,
+   "alive": false,
+   "wikidata": "Q7200",
+   "note": null
+  },
+  "페터 한트케": {
+   "orig": "Peter Handke",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q44107",
+   "note": null
+  },
+  "니콜라이 고골": {
+   "orig": "Микола Васильович Гоголь-Яновський гербу Яструбець",
+   "died": 1852,
+   "alive": false,
+   "wikidata": "Q43718",
+   "note": null
+  },
+  "유진 오닐": {
+   "orig": "Eugene Gladstone O'Neill",
+   "died": 1953,
+   "alive": false,
+   "wikidata": "Q93157",
+   "note": null
+  },
+  "안톤 체호프": {
+   "orig": "Антон Павлович Чехов",
+   "died": 1904,
+   "alive": false,
+   "wikidata": "Q5685",
+   "note": null
+  },
+  "가오싱젠": {
+   "orig": "高行健",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q18143",
+   "note": null
+  },
+  "김만중": {
+   "orig": "金萬重",
+   "died": 1692,
+   "alive": false,
+   "wikidata": "Q496510",
+   "note": null
+  },
+  "외젠 이오네스코": {
+   "orig": "Eugen Ionescu",
+   "died": 1994,
+   "alive": false,
+   "wikidata": "Q46706",
+   "note": null
+  },
+  "이솝": {
+   "orig": "Αἴσωπος",
+   "died": -563,
+   "alive": false,
+   "wikidata": "Q43423",
+   "note": "semi-legendary ancient Greek fabulist; work is ancient"
+  },
+  "F. 스콧 피츠제럴드": {
+   "orig": "Francis Scott Key Fitzgerald",
+   "died": 1940,
+   "alive": false,
+   "wikidata": "Q93354",
+   "note": null
+  },
+  "노발리스": {
+   "orig": "Novalis",
+   "died": 1801,
+   "alive": false,
+   "wikidata": "Q60684",
+   "note": null
+  },
+  "이사벨 아옌데": {
+   "orig": "Isabel Allende",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q83566",
+   "note": null
+  },
+  "이반 세르게예비치 투르게네프": {
+   "orig": "Ivan Turgenev",
+   "died": 1883,
+   "alive": false,
+   "wikidata": "Q42831",
+   "note": null
+  },
+  "윌리엄 포크너": {
+   "orig": "William Cuthbert Faulkner",
+   "died": 1962,
+   "alive": false,
+   "wikidata": "Q38392",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "파스칼": {
+   "orig": "Blaise Pascal",
+   "died": 1662,
+   "alive": false,
+   "wikidata": "Q1290",
+   "note": null
+  },
+  "로브그리예": {
+   "orig": "Alain Robbe-Grillet",
+   "died": 2008,
+   "alive": false,
+   "wikidata": "Q216266",
+   "note": null
+  },
+  "나쓰메 소세키": {
+   "orig": "夏目漱石",
+   "died": 1916,
+   "alive": false,
+   "wikidata": "Q180903",
+   "note": null
+  },
+  "제인 오스틴": {
+   "orig": "Jane Austen",
+   "died": 1817,
+   "alive": false,
+   "wikidata": "Q36322",
+   "note": null
+  },
+  "레프 니콜라예비치 톨스토이": {
+   "orig": "Лев Никола́евич Толсто́й",
+   "died": 1910,
+   "alive": false,
+   "wikidata": "Q7243",
+   "note": null
+  },
+  "미셸 투르니에": {
+   "orig": "Michel Tournier",
+   "died": 2016,
+   "alive": false,
+   "wikidata": "Q160783",
+   "note": null
+  },
+  "V. S. 나이폴": {
+   "orig": "Vidiadhar Surajprasad Naipaul",
+   "died": 2018,
+   "alive": false,
+   "wikidata": "Q44593",
+   "note": null
+  },
+  "후안 룰포": {
+   "orig": "Juan Rulfo",
+   "died": 1986,
+   "alive": false,
+   "wikidata": "Q200661",
+   "note": null
+  },
+  "프리드리히 니체": {
+   "orig": "Friedrich Nietzsche",
+   "died": 1900,
+   "alive": false,
+   "wikidata": "Q9358",
+   "note": null
+  },
+  "비톨트 곰브로비치": {
+   "orig": "Witold Gombrowicz",
+   "died": 1969,
+   "alive": false,
+   "wikidata": "Q275175",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "다자이 오사무": {
+   "orig": "太宰 治",
+   "died": 1948,
+   "alive": false,
+   "wikidata": "Q317685",
+   "note": null
+  },
+  "안토니오 스카르메타": {
+   "orig": "Antonio Skármeta",
+   "died": 2024,
+   "alive": false,
+   "wikidata": "Q605194",
+   "note": null
+  },
+  "이탈로 칼비노": {
+   "orig": "Italo Calvino",
+   "died": 1985,
+   "alive": false,
+   "wikidata": "Q154756",
+   "note": null
+  },
+  "라우라 에스키벨": {
+   "orig": "Laura Esquivel",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q230586",
+   "note": null
+  },
+  "샬럿 브론테": {
+   "orig": "Charlotte Brontë",
+   "died": 1855,
+   "alive": false,
+   "wikidata": "Q127332",
+   "note": null
+  },
+  "앤서니 버지스": {
+   "orig": "Anthony Burgess",
+   "died": 1993,
+   "alive": false,
+   "wikidata": "Q217619",
+   "note": null
+  },
+  "빅토르 위고": {
+   "orig": "Victor Hugo",
+   "died": 1885,
+   "alive": false,
+   "wikidata": "Q535",
+   "note": null
+  },
+  "단테 알리기에리": {
+   "orig": "Dante Alighieri",
+   "died": 1321,
+   "alive": false,
+   "wikidata": "Q1067",
+   "note": null
+  },
+  "단테 가브리엘 로세티": {
+   "orig": null,
+   "died": 1882,
+   "alive": null,
+   "wikidata": "Q186748",
+   "note": "NOT AN AUTHOR: not an author of Vita nuova: English translator/illustrator credited in the Minumsa edition; died 1882 anyway"
+  },
+  "에밀리 브론테": {
+   "orig": "Emily Brontë",
+   "died": 1848,
+   "alive": false,
+   "wikidata": "Q80137",
+   "note": null
+  },
+  "미겔 데 우나무노": {
+   "orig": "Miguel de Unamuno y Jugo",
+   "died": 1936,
+   "alive": false,
+   "wikidata": "Q185085",
+   "note": null
+  },
+  "베르나르마리 콜테스": {
+   "orig": "Bernard-Marie Koltès",
+   "died": 1989,
+   "alive": false,
+   "wikidata": "Q379934",
+   "note": null
+  },
+  "황석영": {
+   "orig": "황석영",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q484947",
+   "note": null
+  },
+  "새뮤얼 존슨": {
+   "orig": "Samuel Johnson",
+   "died": 1784,
+   "alive": false,
+   "wikidata": "Q183266",
+   "note": null
+  },
+  "헨릭 시엔키에비츠": {
+   "orig": "Henryk Sienkiewicz",
+   "died": 1916,
+   "alive": false,
+   "wikidata": "Q41502",
+   "note": null
+  },
+  "버지니아 울프": {
+   "orig": "Virginia Woolf",
+   "died": 1941,
+   "alive": false,
+   "wikidata": "Q40909",
+   "note": null
+  },
+  "쥘리앙 그라크": {
+   "orig": "Julien Gracq",
+   "died": 2007,
+   "alive": false,
+   "wikidata": "Q298051",
+   "note": null
+  },
+  "레오니드 치프킨": {
+   "orig": "Leonid Tsypkin",
+   "died": 1982,
+   "alive": false,
+   "wikidata": "Q1277149",
+   "note": null
+  },
+  "오르한 파묵": {
+   "orig": "Orhan Pamuk",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q241248",
+   "note": null
+  },
+  "존 바스": {
+   "orig": "John Simmons Barth",
+   "died": 2024,
+   "alive": false,
+   "wikidata": "Q315683",
+   "note": null
+  },
+  "조지 엘리엇": {
+   "orig": "Marian Evans",
+   "died": 1880,
+   "alive": false,
+   "wikidata": "Q131333",
+   "note": null
+  },
+  "마르그리트 뒤라스": {
+   "orig": "Marguerite Duras",
+   "died": 1996,
+   "alive": false,
+   "wikidata": "Q153248",
+   "note": null
+  },
+  "토머스 하디": {
+   "orig": "Thomas Hardy",
+   "died": 1928,
+   "alive": false,
+   "wikidata": "Q132805",
+   "note": null
+  },
+  "토머스 핀천": {
+   "orig": "Thomas Pynchon",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q35155",
+   "note": null
+  },
+  "김승옥": {
+   "orig": "Kim Seung-ok",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q483284",
+   "note": null
+  },
+  "안드레이 플라토노프": {
+   "orig": "Андрей Платонович Платонов",
+   "died": 1951,
+   "alive": false,
+   "wikidata": "Q315147",
+   "note": null
+  },
+  "표도르 도스토옙스키": {
+   "orig": "Фёдор Михайлович Достоевский",
+   "died": 1881,
+   "alive": false,
+   "wikidata": "Q991",
+   "note": null
+  },
+  "앙드레 지드": {
+   "orig": "André Gide",
+   "died": 1951,
+   "alive": false,
+   "wikidata": "Q47484",
+   "note": "Wikidata also holds an erroneous 1922 statement; preferred-rank value is 1951-02-19 (en.wikipedia: 1869–1951)"
+  },
+  "노먼 메일러": {
+   "orig": "Norman Kingsley Mailer",
+   "died": 2007,
+   "alive": false,
+   "wikidata": "Q180962",
+   "note": null
+  },
+  "엔도 슈사쿠": {
+   "orig": "遠藤 周作",
+   "died": 1996,
+   "alive": false,
+   "wikidata": "Q316217",
+   "note": null
+  },
+  "테네시 윌리엄스": {
+   "orig": "Tennessee Williams",
+   "died": 1983,
+   "alive": false,
+   "wikidata": "Q134262",
+   "note": null
+  },
+  "아돌포 비오이 카사레스": {
+   "orig": "Adolfo Bioy Casares",
+   "died": 1999,
+   "alive": false,
+   "wikidata": "Q298035",
+   "note": null
+  },
+  "일연": {
+   "orig": "一然",
+   "died": 1289,
+   "alive": false,
+   "wikidata": "Q484286",
+   "note": null
+  },
+  "보들레르": {
+   "orig": "Charles Baudelaire",
+   "died": 1867,
+   "alive": false,
+   "wikidata": "Q501",
+   "note": null
+  },
+  "제임스 M. 케인": {
+   "orig": "James Mallahan Cain",
+   "died": 1977,
+   "alive": false,
+   "wikidata": "Q81071",
+   "note": null
+  },
+  "치누아 아체베": {
+   "orig": "Chinua Achebe",
+   "died": 2013,
+   "alive": false,
+   "wikidata": "Q155845",
+   "note": null
+  },
+  "존 스타인벡": {
+   "orig": "Jeffery Ernest Steinbeck",
+   "died": 1968,
+   "alive": false,
+   "wikidata": "Q39212",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "요한 페터 에커만": {
+   "orig": "Johann Peter Eckermann",
+   "died": 1854,
+   "alive": false,
+   "wikidata": "Q58018",
+   "note": null
+  },
+  "아이리스 머독": {
+   "orig": "Jean Iris Murdoch",
+   "died": 1999,
+   "alive": false,
+   "wikidata": "Q217495",
+   "note": null
+  },
+  "프랑수아즈 사강": {
+   "orig": "Françoise Sagan",
+   "died": 2004,
+   "alive": false,
+   "wikidata": "Q1646",
+   "note": null
+  },
+  "하인리히 뵐": {
+   "orig": "Heinrich Böll",
+   "died": 1985,
+   "alive": false,
+   "wikidata": "Q42747",
+   "note": null
+  },
+  "이디스 워튼": {
+   "orig": "Edith Wharton",
+   "died": 1937,
+   "alive": false,
+   "wikidata": "Q276032",
+   "note": null
+  },
+  "장 주네": {
+   "orig": "Jean Genet",
+   "died": 1986,
+   "alive": false,
+   "wikidata": "Q184622",
+   "note": null
+  },
+  "앙드레 브르통": {
+   "orig": "André Breton",
+   "died": 1966,
+   "alive": false,
+   "wikidata": "Q161955",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "조지프 헬러": {
+   "orig": "Joseph Heller",
+   "died": 1999,
+   "alive": false,
+   "wikidata": "Q208101",
+   "note": null
+  },
+  "미하일 알렉산드로비치 숄로호프": {
+   "orig": "Михаил Александрович Шолохов",
+   "died": 1984,
+   "alive": false,
+   "wikidata": "Q42398",
+   "note": null
+  },
+  "랠프 엘리슨": {
+   "orig": "Ralph Ellison",
+   "died": 1994,
+   "alive": false,
+   "wikidata": "Q299965",
+   "note": null
+  },
+  "존 치버": {
+   "orig": "John Cheever",
+   "died": 1982,
+   "alive": false,
+   "wikidata": "Q336151",
+   "note": null
+  },
+  "세스 노터봄": {
+   "orig": "Cees Nooteboom",
+   "died": 2026,
+   "alive": false,
+   "wikidata": "Q158394",
+   "note": null
+  },
+  "마르그리트 유르스나르": {
+   "orig": "Marguerite Yourcenar",
+   "died": 1987,
+   "alive": false,
+   "wikidata": "Q163118",
+   "note": null
+  },
+  "윌리엄 스타이런": {
+   "orig": "William Styron",
+   "died": 2006,
+   "alive": false,
+   "wikidata": "Q245257",
+   "note": null
+  },
+  "허균": {
+   "orig": "Heo Gyun",
+   "died": 1618,
+   "alive": false,
+   "wikidata": "Q469450",
+   "note": null
+  },
+  "로버트 쿠버": {
+   "orig": "Robert Coover",
+   "died": 2024,
+   "alive": false,
+   "wikidata": "Q1282338",
+   "note": null
+  },
+  "외젠 다비": {
+   "orig": "Eugène Dabit",
+   "died": 1936,
+   "alive": false,
+   "wikidata": "Q733235",
+   "note": null
+  },
+  "김시습": {
+   "orig": "김시습",
+   "died": 1493,
+   "alive": false,
+   "wikidata": "Q496550",
+   "note": null
+  },
+  "글로리아 네일러": {
+   "orig": "Gloria Naylor",
+   "died": 2016,
+   "alive": false,
+   "wikidata": "Q3510225",
+   "note": null
+  },
+  "앨리스 워커": {
+   "orig": "Alice Walker",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q215868",
+   "note": null
+  },
+  "조르주 베르나노스": {
+   "orig": "Georges Bernanos",
+   "died": 1948,
+   "alive": false,
+   "wikidata": "Q315072",
+   "note": null
+  },
+  "찰스 디킨스": {
+   "orig": "Charles Dickens",
+   "died": 1870,
+   "alive": false,
+   "wikidata": "Q5686",
+   "note": null
+  },
+  "A. J. 크로닌": {
+   "orig": "A. J. Cronin",
+   "died": 1981,
+   "alive": false,
+   "wikidata": "Q179059",
+   "note": null
+  },
+  "소포클레스": {
+   "orig": "Σοφοκλῆς",
+   "died": -405,
+   "alive": false,
+   "wikidata": "Q7235",
+   "note": null
+  },
+  "아서 밀러": {
+   "orig": "Arthur Miller",
+   "died": 2005,
+   "alive": false,
+   "wikidata": "Q80596",
+   "note": null
+  },
+  "오스카 와일드": {
+   "orig": "Oscar Fingal O’Flahertie Wills Wilde",
+   "died": 1900,
+   "alive": false,
+   "wikidata": "Q30875",
+   "note": null
+  },
+  "기 드 모파상": {
+   "orig": "Guy de Maupassant",
+   "died": 1893,
+   "alive": false,
+   "wikidata": "Q9327",
+   "note": null
+  },
+  "카밀로 호세 셀라": {
+   "orig": "Camilo José Cela",
+   "died": 2002,
+   "alive": false,
+   "wikidata": "Q132589",
+   "note": null
+  },
+  "엘리오 비토리니": {
+   "orig": "Elio Vittorini",
+   "died": 1966,
+   "alive": false,
+   "wikidata": "Q468658",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "잭 케루악": {
+   "orig": "Jack Kerouac",
+   "died": 1969,
+   "alive": false,
+   "wikidata": "Q160534",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "미하일 유리예비치 레르몬토프": {
+   "orig": "Михаил Юрьевич Лермонтов",
+   "died": 1841,
+   "alive": false,
+   "wikidata": "Q46599",
+   "note": null
+  },
+  "카를로스 푸엔테스": {
+   "orig": "Carlos Fuentes Macías",
+   "died": 2012,
+   "alive": false,
+   "wikidata": "Q154691",
+   "note": null
+  },
+  "안토니오 무뇨스 몰리나": {
+   "orig": "Antonio Muñoz Molina",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q450335",
+   "note": null
+  },
+  "켄 키지": {
+   "orig": "Ken Kesey",
+   "died": 2001,
+   "alive": false,
+   "wikidata": "Q244390",
+   "note": null
+  },
+  "에벌린 워": {
+   "orig": "Evelyn Waugh",
+   "died": 1966,
+   "alive": false,
+   "wikidata": "Q107002",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "에리히 마리아 레마르크": {
+   "orig": "Erich Maria Remarque",
+   "died": 1970,
+   "alive": false,
+   "wikidata": "Q47293",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "에드워드 올비": {
+   "orig": "Edward Albee",
+   "died": 2016,
+   "alive": false,
+   "wikidata": "Q219420",
+   "note": null
+  },
+  "헨리크 입센": {
+   "orig": "Henrik Johan Ibsen",
+   "died": 1906,
+   "alive": false,
+   "wikidata": "Q36661",
+   "note": null
+  },
+  "피에르 파올로 파솔리니": {
+   "orig": "Pier Paolo Pasolini",
+   "died": 1975,
+   "alive": false,
+   "wikidata": "Q25120",
+   "note": null
+  },
+  "미하일 불가코프": {
+   "orig": "Михаил Афанасьевич Булгаков",
+   "died": 1940,
+   "alive": false,
+   "wikidata": "Q835",
+   "note": null
+  },
+  "에두아르도 멘도사": {
+   "orig": "Eduardo Mendoza Garriga",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q72541",
+   "note": null
+  },
+  "우베 욘존": {
+   "orig": "Uwe Johnson",
+   "died": 1984,
+   "alive": false,
+   "wikidata": "Q61627",
+   "note": null
+  },
+  "마거릿 애트우드": {
+   "orig": "Margaret Atwood",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q183492",
+   "note": null
+  },
+  "잉에보르크 바흐만": {
+   "orig": "Ingeborg Bachmann",
+   "died": 1973,
+   "alive": false,
+   "wikidata": "Q78506",
+   "note": null
+  },
+  "프리드리히 뒤렌마트": {
+   "orig": "Friedrich Reinhold Dürrenmatt",
+   "died": 1990,
+   "alive": false,
+   "wikidata": "Q23481",
+   "note": null
+  },
+  "알베르 카뮈": {
+   "orig": "Albert Camus",
+   "died": 1960,
+   "alive": false,
+   "wikidata": "Q34670",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "알렉상드르 뒤마": {
+   "orig": "Alexandre Dumas",
+   "died": 1870,
+   "alive": false,
+   "wikidata": "Q38337",
+   "note": "La Tulipe noire is by Dumas père (Q38337); Dumas fils (d. 1895) would also be PD"
+  },
+  "알프레트 되블린": {
+   "orig": "Alfred Döblin",
+   "died": 1957,
+   "alive": false,
+   "wikidata": "Q57389",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "호르헤 루이스 보르헤스": {
+   "orig": "Jorge Luis Borges",
+   "died": 1986,
+   "alive": false,
+   "wikidata": "Q909",
+   "note": null
+  },
+  "프리드리히 실러": {
+   "orig": "Johann Christoph Friedrich von Schiller",
+   "died": 1805,
+   "alive": false,
+   "wikidata": "Q22670",
+   "note": null
+  },
+  "어니스트 헤밍웨이": {
+   "orig": "Ernest Miller Hemingway",
+   "died": 1961,
+   "alive": false,
+   "wikidata": "Q23434",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "조반니 보카치오": {
+   "orig": "Giovanni Boccaccio",
+   "died": 1375,
+   "alive": false,
+   "wikidata": "Q1402",
+   "note": null
+  },
+  "크리스타 볼프": {
+   "orig": "Christa Wolf",
+   "died": 2011,
+   "alive": false,
+   "wikidata": "Q57382",
+   "note": null
+  },
+  "에드거 앨런 포": {
+   "orig": "Edgar Allan Poe",
+   "died": 1849,
+   "alive": false,
+   "wikidata": "Q16867",
+   "note": null
+  },
+  "게오르크 뷔히너": {
+   "orig": null,
+   "died": 1837,
+   "alive": false,
+   "wikidata": "Q154014",
+   "note": null
+  },
+  "무라카미 하루키": {
+   "orig": "村上 春樹",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q134798",
+   "note": null
+  },
+  "드니 디드로": {
+   "orig": "Denis Diderot",
+   "died": 1784,
+   "alive": false,
+   "wikidata": "Q448",
+   "note": null
+  },
+  "레몽 라디게": {
+   "orig": "Raymond Radiguet",
+   "died": 1923,
+   "alive": false,
+   "wikidata": "Q333615",
+   "note": null
+  },
+  "알랭푸르니에": {
+   "orig": "Alain-Fournier",
+   "died": 1914,
+   "alive": false,
+   "wikidata": "Q298394",
+   "note": null
+  },
+  "아쿠타가와 류노스케": {
+   "orig": "芥川 龍之介",
+   "died": 1927,
+   "alive": false,
+   "wikidata": "Q186326",
+   "note": null
+  },
+  "앙리 보스코": {
+   "orig": "Henri Bosco",
+   "died": 1976,
+   "alive": false,
+   "wikidata": "Q1399264",
+   "note": null
+  },
+  "앙드레 말로": {
+   "orig": "André Malraux",
+   "died": 1976,
+   "alive": false,
+   "wikidata": "Q151164",
+   "note": null
+  },
+  "나지브 마흐푸즈": {
+   "orig": "نجيب محفوظ",
+   "died": 2006,
+   "alive": false,
+   "wikidata": "Q7176",
+   "note": null
+  },
+  "응구기 와 시옹오": {
+   "orig": "Ngũgĩ wa Thiong'o",
+   "died": 2025,
+   "alive": false,
+   "wikidata": "Q302910",
+   "note": null
+  },
+  "임레 케르테스": {
+   "orig": "Kertész Imre",
+   "died": 2016,
+   "alive": false,
+   "wikidata": "Q47755",
+   "note": null
+  },
+  "차오위": {
+   "orig": "曹禺",
+   "died": 1996,
+   "alive": false,
+   "wikidata": "Q353783",
+   "note": null
+  },
+  "모옌": {
+   "orig": "莫言",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q8998",
+   "note": null
+  },
+  "한사오궁": {
+   "orig": "Han Shaogong",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q716800",
+   "note": null
+  },
+  "오 헨리": {
+   "orig": "William Sydney Porter",
+   "died": 1910,
+   "alive": false,
+   "wikidata": "Q172788",
+   "note": null
+  },
+  "보리스 파스테르나크": {
+   "orig": "Борис Леонидович Пастернак",
+   "died": 1960,
+   "alive": false,
+   "wikidata": "Q41223",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "자우메 카브레": {
+   "orig": "Jaume Cabré",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q614296",
+   "note": null
+  },
+  "코맥 매카시": {
+   "orig": "Cormac McCarthy",
+   "died": 2023,
+   "alive": false,
+   "wikidata": "Q272610",
+   "note": null
+  },
+  "가즈오 이시구로": {
+   "orig": "Kazuo Ishiguro",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q272855",
+   "note": null
+  },
+  "라오서": {
+   "orig": "舒庆春",
+   "died": 1966,
+   "alive": false,
+   "wikidata": "Q315167",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "헨리 데이비드 소로": {
+   "orig": "Henry David Thoreau",
+   "died": 1862,
+   "alive": false,
+   "wikidata": "Q131149",
+   "note": null
+  },
+  "E.T.A. 호프만": {
+   "orig": "Ernst Theodor Amadeus Hoffmann",
+   "died": 1822,
+   "alive": false,
+   "wikidata": "Q150471",
+   "note": null
+  },
+  "올가 토카르추크": {
+   "orig": "Olga Nawoja Tokarczuk",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q254032",
+   "note": null
+  },
+  "김수영": {
+   "orig": "Kim Su-yeong",
+   "died": 1968,
+   "alive": false,
+   "wikidata": "Q4556301",
+   "note": "1955–1970 borderline: Wikipedia summary not available for cross-check (Wikidata value only)"
+  },
+  "페르난도 바예호": {
+   "orig": "Fernando Vallejo",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q706272",
+   "note": null
+  },
+  "사마천": {
+   "orig": "司馬遷",
+   "died": -85,
+   "alive": false,
+   "wikidata": "Q9372",
+   "note": null
+  },
+  "에밀 졸라": {
+   "orig": "Émile Zola",
+   "died": 1902,
+   "alive": false,
+   "wikidata": "Q504",
+   "note": null
+  },
+  "아르투어 슈니츨러": {
+   "orig": "Arthur Schnitzler",
+   "died": 1931,
+   "alive": false,
+   "wikidata": "Q44331",
+   "note": null
+  },
+  "욘 포세": {
+   "orig": "Jon Fosse",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q443868",
+   "note": null
+  },
+  "시몬 드 보부아르": {
+   "orig": "Simone de Beauvoir",
+   "died": 1986,
+   "alive": false,
+   "wikidata": "Q7197",
+   "note": null
+  },
+  "제프리 초서": {
+   "orig": "Geoffrey Chaucer",
+   "died": 1400,
+   "alive": false,
+   "wikidata": "Q5683",
+   "note": null
+  },
+  "피터 케리": {
+   "orig": "Peter Carey",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q313254",
+   "note": null
+  },
+  "아서 코넌 도일": {
+   "orig": "Arthur Conan Doyle",
+   "died": 1930,
+   "alive": false,
+   "wikidata": "Q35610",
+   "note": null
+  },
+  "허먼 멜빌": {
+   "orig": "Herman Melville",
+   "died": 1891,
+   "alive": false,
+   "wikidata": "Q4985",
+   "note": null
+  },
+  "에드나 오브라이언": {
+   "orig": "Edna O'Brien",
+   "died": 2024,
+   "alive": false,
+   "wikidata": "Q178225",
+   "note": null
+  },
+  "다와다 요코": {
+   "orig": "多和田葉子",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q451058",
+   "note": null
+  },
+  "장아이링": {
+   "orig": "张爱玲",
+   "died": 1995,
+   "alive": false,
+   "wikidata": "Q197155",
+   "note": null
+  },
+  "마이클 온다치": {
+   "orig": "Michael Ondaatje",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q313593",
+   "note": null
+  },
+  "주세페 토마시 디 람페두사": {
+   "orig": "Giuseppe Tomasi di Lampedusa",
+   "died": 1957,
+   "alive": false,
+   "wikidata": "Q213482",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "제프리 유제니디스": {
+   "orig": "Jeffrey Eugenides",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q357108",
+   "note": null
+  },
+  "페터 플람": {
+   "orig": "Peter Flamm (Erich Mosse)",
+   "died": 1963,
+   "alive": false,
+   "wikidata": "Q55857102",
+   "note": "pen name of Erich Mosse; Wikidata item Q55857102 (label Erich Mosse, alias Peter Flamm), died 1963-06-23; 1955–1970 borderline: Wikipedia summary not available for cross-check (Wikidata value only)"
+  },
+  "로버트 루이스 스티븐슨": {
+   "orig": "Robert Louis Stevenson",
+   "died": 1894,
+   "alive": false,
+   "wikidata": "Q1512",
+   "note": null
+  },
+  "박지원": {
+   "orig": "Pak Chiwŏn",
+   "died": 1805,
+   "alive": false,
+   "wikidata": "Q495720",
+   "note": "Joseon writer 朴趾源 (Q495720), not the modern politicians of the same name"
+  },
+  "제럴드 머네인": {
+   "orig": "Gerald Murnane",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q710823",
+   "note": null
+  },
+  "나탈리 사로트": {
+   "orig": "Nathalie Sarraute",
+   "died": 1999,
+   "alive": false,
+   "wikidata": "Q297758",
+   "note": null
+  },
+  "윌리엄 S. 버로스": {
+   "orig": "William S. Burroughs",
+   "died": 1997,
+   "alive": false,
+   "wikidata": "Q188176",
+   "note": null
+  },
+  "피천득": {
+   "orig": "피천득",
+   "died": 2007,
+   "alive": false,
+   "wikidata": "Q7189945",
+   "note": null
+  },
+  "리처드 예이츠": {
+   "orig": "Richard Yates",
+   "died": 1992,
+   "alive": false,
+   "wikidata": "Q544611",
+   "note": null
+  },
+  "오자키 고요": {
+   "orig": "尾崎紅葉",
+   "died": 1903,
+   "alive": false,
+   "wikidata": "Q975273",
+   "note": null
+  },
+  "미르체아 커르터레스쿠": {
+   "orig": "Mircea Cărtărescu",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q442931",
+   "note": null
+  },
+  "레오나르도 샤샤": {
+   "orig": "Leonardo Sciascia",
+   "died": 1989,
+   "alive": false,
+   "wikidata": "Q317142",
+   "note": null
+  },
+  "미겔 데 세르반테스": {
+   "orig": "Miguel de Cervantes Saavedra",
+   "died": 1616,
+   "alive": false,
+   "wikidata": "Q5682",
+   "note": null
+  },
+  "넬라 라슨": {
+   "orig": "Nella Larsen",
+   "died": 1964,
+   "alive": false,
+   "wikidata": "Q453665",
+   "note": "1955–1970 borderline: cross-checked against Wikipedia summary"
+  },
+  "아니 에르노": {
+   "orig": "Annie Ernaux",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q1153825",
+   "note": null
+  },
+  "세사르 아이라": {
+   "orig": "César Aira",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q166590",
+   "note": null
+  },
+  "마이자": {
+   "orig": "麦家 (Mai Jia)",
+   "died": null,
+   "alive": true,
+   "wikidata": "Q8974704",
+   "note": null
+  },
+  "이미륵": {
+   "orig": "Mirok Li",
+   "died": 1950,
+   "alive": false,
+   "wikidata": "Q949895",
+   "note": "Mirok Li; wrote 압록강은 흐른다 in German (Der Yalu fließt, 1946)"
+  },
+  "가브리엘레 단눈치오": {
+   "orig": "Gabriele D’Annunzio",
+   "died": 1938,
+   "alive": false,
+   "wikidata": "Q193236",
+   "note": null
+  },
+  "테제르 외즐뤼": {
+   "orig": "Tezer Özlü",
+   "died": 1986,
+   "alive": false,
+   "wikidata": "Q2408128",
+   "note": null
+  },
+  "발리스 스루오가": {
+   "orig": "Balys Sruoga",
+   "died": 1947,
+   "alive": false,
+   "wikidata": "Q571888",
+   "note": null
+  },
+  "범입본": {
+   "orig": "范立本 (Fan Liben)",
+   "died": null,
+   "alive": false,
+   "wikidata": null,
+   "note": "no person item in Wikidata; the work 明心寶鑑 (Q6864853) is described as a 14th-century Chinese book, so treated as a pre-modern work"
+  },
+  "이남호": {
+   "orig": null,
+   "died": null,
+   "alive": null,
+   "wikidata": null,
+   "note": "NOT AN AUTHOR: 엮은이(editor) of 한국단편문학선 1, not an author of the works; not looked up"
+  },
+  "이현경": {
+   "orig": null,
+   "died": null,
+   "alive": null,
+   "wikidata": null,
+   "note": "NOT AN AUTHOR: translator of 올빼미의 낮 (listed in catalog author field); not an author"
+  },
+  "김택규": {
+   "orig": null,
+   "died": null,
+   "alive": null,
+   "wikidata": null,
+   "note": "NOT AN AUTHOR: translator of 암호 해독자 (listed in catalog author field); not an author"
+  }
+ },
+ "volumes": [
+  {
+   "n": 1,
+   "t": "변신 이야기 1",
+   "authors": [
+    "오비디우스"
+   ],
+   "status": "pd",
+   "orig_title": "Metamorphoses",
+   "lang": "la",
+   "src": "https://la.wikisource.org/wiki/Metamorphoses_(Ovidius)",
+   "src_note": "Latin original, books I-XV"
+  },
+  {
+   "n": 2,
+   "t": "변신 이야기 2",
+   "authors": [
+    "오비디우스"
+   ],
+   "status": "pd",
+   "orig_title": "Metamorphoses",
+   "lang": "la",
+   "src": "https://la.wikisource.org/wiki/Metamorphoses_(Ovidius)",
+   "src_note": "Latin original, books I-XV"
+  },
+  {
+   "n": 3,
+   "t": "햄릿",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "Hamlet",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1524",
+   "src_note": null
+  },
+  {
+   "n": 4,
+   "t": "변신, 시골의사",
+   "authors": [
+    "프란츠 카프카"
+   ],
+   "status": "pd",
+   "orig_title": "Die Verwandlung; Ein Landarzt",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/22367",
+   "src_note": "Ein Landarzt: PG #21989"
+  },
+  {
+   "n": 5,
+   "t": "동물농장",
+   "authors": [
+    "조지 오웰"
+   ],
+   "status": "pd",
+   "orig_title": "Animal Farm",
+   "lang": "en",
+   "src": "https://gutenberg.net.au/ebooks01/0100011h.html",
+   "src_note": "Gutenberg Australia (not on PG US)"
+  },
+  {
+   "n": 6,
+   "t": "허클베리 핀의 모험",
+   "authors": [
+    "마크 트웨인"
+   ],
+   "status": "pd",
+   "orig_title": "Adventures of Huckleberry Finn",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/76",
+   "src_note": null
+  },
+  {
+   "n": 7,
+   "t": "암흑의 핵심",
+   "authors": [
+    "조지프 콘래드"
+   ],
+   "status": "pd",
+   "orig_title": "Heart of Darkness",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/219",
+   "src_note": null
+  },
+  {
+   "n": 8,
+   "t": "토니오 크뢰거, 트리스탄, 베니스에서의 죽음",
+   "authors": [
+    "토마스 만"
+   ],
+   "status": "pd",
+   "orig_title": "Tonio Kröger; Tristan; Der Tod in Venedig",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/23313",
+   "src_note": "Tristan PG #13810, Der Tod in Venedig PG #12108"
+  },
+  {
+   "n": 9,
+   "t": "문학이란 무엇인가",
+   "authors": [
+    "장폴 사르트르"
+   ],
+   "status": "protected",
+   "status_note": "장폴 사르트르 died 1980"
+  },
+  {
+   "n": 10,
+   "t": "한국단편문학선 1",
+   "authors": [
+    "김동인",
+    "현진건",
+    "이광수",
+    "나도향",
+    "최서해",
+    "채만식",
+    "이상",
+    "이효석",
+    "이태준",
+    "정비석",
+    "염상섭",
+    "이남호",
+    "김유정"
+   ],
+   "status": "protected",
+   "status_note": "이태준 died 1970; 정비석 died 1991; 염상섭 died 1963"
+  },
+  {
+   "n": 11,
+   "t": "인간의 굴레에서 1",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 12,
+   "t": "인간의 굴레에서 2",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 13,
+   "t": "이반 데니소비치, 수용소의 하루",
+   "authors": [
+    "알렉산드르 솔제니친"
+   ],
+   "status": "protected",
+   "status_note": "알렉산드르 솔제니친 died 2008"
+  },
+  {
+   "n": 14,
+   "t": "너새니얼 호손 단편선",
+   "authors": [
+    "너새니얼 호손"
+   ],
+   "status": "pd",
+   "orig_title": "(selected tales: Twice-Told Tales, Mosses from an Old Manse, etc.)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/512",
+   "src_note": "anthology; stories spread over PG #512 (Mosses) and #508 (Twice-Told Tales)"
+  },
+  {
+   "n": 15,
+   "t": "나의 미카엘",
+   "authors": [
+    "아모스 오즈"
+   ],
+   "status": "protected",
+   "status_note": "아모스 오즈 died 2018"
+  },
+  {
+   "n": 16,
+   "t": "중국신화전설 1",
+   "authors": [
+    "위앤커"
+   ],
+   "status": "protected",
+   "status_note": "위앤커 died 2001"
+  },
+  {
+   "n": 17,
+   "t": "중국신화전설 2",
+   "authors": [
+    "위앤커"
+   ],
+   "status": "protected",
+   "status_note": "위앤커 died 2001"
+  },
+  {
+   "n": 18,
+   "t": "고리오 영감",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Le Père Goriot",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Le_Père_Goriot",
+   "src_note": null
+  },
+  {
+   "n": 19,
+   "t": "파리대왕",
+   "authors": [
+    "윌리엄 골딩"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 골딩 died 1993"
+  },
+  {
+   "n": 20,
+   "t": "한국단편문학선 2",
+   "authors": [
+    "김동리",
+    "황순원",
+    "오영수",
+    "손창섭",
+    "정한숙",
+    "이호철",
+    "장용학",
+    "서기원",
+    "박경리",
+    "강신재",
+    "선우휘"
+   ],
+   "status": "protected",
+   "status_note": "김동리 died 1995; 황순원 died 2000; 오영수 died 1979; 손창섭 died 2010; 정한숙 died 1997; 이호철 died 2016; 장용학 died 1999; 서기원 died 2005; 박경리 died 2008; 강신재 died 2001; 선우휘 died 1986"
+  },
+  {
+   "n": 21,
+   "t": "파우스트 1",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Faust. Der Tragödie erster Teil",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2229",
+   "src_note": null
+  },
+  {
+   "n": 22,
+   "t": "파우스트 2",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Faust. Der Tragödie zweiter Teil",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2230",
+   "src_note": null
+  },
+  {
+   "n": 23,
+   "t": "빌헬름 마이스터의 수업시대 1",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Wilhelm Meisters Lehrjahre",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2335",
+   "src_note": "PG splits it into 8 Bände (#2335-#2342)"
+  },
+  {
+   "n": 24,
+   "t": "빌헬름 마이스터의 수업시대 2",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Wilhelm Meisters Lehrjahre",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2335",
+   "src_note": "PG splits it into 8 Bände (#2335-#2342)"
+  },
+  {
+   "n": 25,
+   "t": "젊은 베르테르의 슬픔",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Die Leiden des jungen Werthers",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2407",
+   "src_note": "Band 1; Band 2 is PG #2408"
+  },
+  {
+   "n": 26,
+   "t": "이피게니에, 스텔라",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Iphigenie auf Tauris; Stella",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2054",
+   "src_note": "src covers Iphigenie only; Stella not found on PG or de.wikisource"
+  },
+  {
+   "n": 27,
+   "t": "다섯째 아이",
+   "authors": [
+    "도리스 레싱"
+   ],
+   "status": "protected",
+   "status_note": "도리스 레싱 died 2013"
+  },
+  {
+   "n": 28,
+   "t": "삶의 한가운데",
+   "authors": [
+    "루이제 린저"
+   ],
+   "status": "protected",
+   "status_note": "루이제 린저 died 2002"
+  },
+  {
+   "n": 29,
+   "t": "농담",
+   "authors": [
+    "밀란 쿤데라"
+   ],
+   "status": "protected",
+   "status_note": "밀란 쿤데라 died 2023"
+  },
+  {
+   "n": 30,
+   "t": "야성의 부름",
+   "authors": [
+    "잭 런던"
+   ],
+   "status": "pd",
+   "orig_title": "The Call of the Wild",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/215",
+   "src_note": null
+  },
+  {
+   "n": 31,
+   "t": "아메리칸",
+   "authors": [
+    "헨리 제임스"
+   ],
+   "status": "pd",
+   "orig_title": "The American",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/177",
+   "src_note": null
+  },
+  {
+   "n": 32,
+   "t": "양철북 1",
+   "authors": [
+    "귄터 그라스"
+   ],
+   "status": "protected",
+   "status_note": "귄터 그라스 died 2015"
+  },
+  {
+   "n": 33,
+   "t": "양철북 2",
+   "authors": [
+    "귄터 그라스"
+   ],
+   "status": "protected",
+   "status_note": "귄터 그라스 died 2015"
+  },
+  {
+   "n": 34,
+   "t": "백년의 고독 1",
+   "authors": [
+    "가브리엘 가르시아 마르케스"
+   ],
+   "status": "protected",
+   "status_note": "가브리엘 가르시아 마르케스 died 2014"
+  },
+  {
+   "n": 35,
+   "t": "백년의 고독 2",
+   "authors": [
+    "가브리엘 가르시아 마르케스"
+   ],
+   "status": "protected",
+   "status_note": "가브리엘 가르시아 마르케스 died 2014"
+  },
+  {
+   "n": 36,
+   "t": "마담 보바리",
+   "authors": [
+    "귀스타브 플로베르"
+   ],
+   "status": "pd",
+   "orig_title": "Madame Bovary",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/14155",
+   "src_note": null
+  },
+  {
+   "n": 37,
+   "t": "거미여인의 키스",
+   "authors": [
+    "마누엘 푸익"
+   ],
+   "status": "protected",
+   "status_note": "마누엘 푸익 died 1990"
+  },
+  {
+   "n": 38,
+   "t": "달과 6펜스",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 39,
+   "t": "폴란드의 풍차",
+   "authors": [
+    "장 지오노"
+   ],
+   "status": "protected",
+   "status_note": "장 지오노 died 1970"
+  },
+  {
+   "n": 40,
+   "t": "독일어 시간 1",
+   "authors": [
+    "지그프리트 렌츠"
+   ],
+   "status": "protected",
+   "status_note": "지그프리트 렌츠 died 2014"
+  },
+  {
+   "n": 41,
+   "t": "독일어 시간 2",
+   "authors": [
+    "지그프리트 렌츠"
+   ],
+   "status": "protected",
+   "status_note": "지그프리트 렌츠 died 2014"
+  },
+  {
+   "n": 42,
+   "t": "말테의 수기",
+   "authors": [
+    "라이너 마리아 릴케"
+   ],
+   "status": "pd",
+   "orig_title": "Die Aufzeichnungen des Malte Laurids Brigge",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2188",
+   "src_note": null
+  },
+  {
+   "n": 43,
+   "t": "고도를 기다리며",
+   "authors": [
+    "사뮈엘 베케트"
+   ],
+   "status": "protected",
+   "status_note": "사뮈엘 베케트 died 1989"
+  },
+  {
+   "n": 44,
+   "t": "데미안",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Demian",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/41907",
+   "src_note": null
+  },
+  {
+   "n": 45,
+   "t": "젊은 예술가의 초상",
+   "authors": [
+    "제임스 조이스"
+   ],
+   "status": "pd",
+   "orig_title": "A Portrait of the Artist as a Young Man",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/4217",
+   "src_note": null
+  },
+  {
+   "n": 46,
+   "t": "카탈로니아 찬가",
+   "authors": [
+    "조지 오웰"
+   ],
+   "status": "pd",
+   "orig_title": "Homage to Catalonia",
+   "lang": "en",
+   "src": "https://gutenberg.net.au/ebooks02/0201111h.html",
+   "src_note": "Gutenberg Australia"
+  },
+  {
+   "n": 47,
+   "t": "호밀밭의 파수꾼",
+   "authors": [
+    "제롬 데이비드 샐린저"
+   ],
+   "status": "protected",
+   "status_note": "제롬 데이비드 샐린저 died 2010"
+  },
+  {
+   "n": 48,
+   "t": "파르마의 수도원 1",
+   "authors": [
+    "스탕달"
+   ],
+   "status": "pd",
+   "orig_title": "La Chartreuse de Parme",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/796",
+   "src_note": null
+  },
+  {
+   "n": 49,
+   "t": "파르마의 수도원 2",
+   "authors": [
+    "스탕달"
+   ],
+   "status": "pd",
+   "orig_title": "La Chartreuse de Parme",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/796",
+   "src_note": null
+  },
+  {
+   "n": 50,
+   "t": "수레바퀴 아래서",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Unterm Rad",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/49908",
+   "src_note": null
+  },
+  {
+   "n": 51,
+   "t": "황제를 위하여",
+   "authors": [
+    "이문열"
+   ],
+   "status": "protected",
+   "status_note": "이문열 alive"
+  },
+  {
+   "n": 53,
+   "t": "오셀로",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "Othello",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1127",
+   "src_note": null
+  },
+  {
+   "n": 54,
+   "t": "조서",
+   "authors": [
+    "르 클레지오"
+   ],
+   "status": "protected",
+   "status_note": "르 클레지오 alive"
+  },
+  {
+   "n": 55,
+   "t": "모래의 여자",
+   "authors": [
+    "아베 코보"
+   ],
+   "status": "protected",
+   "status_note": "아베 코보 died 1993"
+  },
+  {
+   "n": 56,
+   "t": "부덴브로크 가의 사람들 1",
+   "authors": [
+    "토마스 만"
+   ],
+   "status": "pd",
+   "orig_title": "Buddenbrooks",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/34811",
+   "src_note": null
+  },
+  {
+   "n": 57,
+   "t": "부덴브로크 가의 사람들 2",
+   "authors": [
+    "토마스 만"
+   ],
+   "status": "pd",
+   "orig_title": "Buddenbrooks",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/34811",
+   "src_note": null
+  },
+  {
+   "n": 58,
+   "t": "싯다르타",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Siddhartha",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2499",
+   "src_note": null
+  },
+  {
+   "n": 59,
+   "t": "아들과 연인 1",
+   "authors": [
+    "D. H. 로렌스"
+   ],
+   "status": "pd",
+   "orig_title": "Sons and Lovers",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/217",
+   "src_note": null
+  },
+  {
+   "n": 60,
+   "t": "아들과 연인 2",
+   "authors": [
+    "D. H. 로렌스"
+   ],
+   "status": "pd",
+   "orig_title": "Sons and Lovers",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/217",
+   "src_note": null
+  },
+  {
+   "n": 61,
+   "t": "설국",
+   "authors": [
+    "가와바타 야스나리"
+   ],
+   "status": "protected",
+   "status_note": "가와바타 야스나리 died 1972"
+  },
+  {
+   "n": 62,
+   "t": "벨킨 이야기, 스페이드 여왕",
+   "authors": [
+    "알렉산드르 푸시킨"
+   ],
+   "status": "pd",
+   "orig_title": "Повести Белкина; Пиковая дама",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Повести_покойного_Ивана_Петровича_Белкина_(Пушкин)",
+   "src_note": null
+  },
+  {
+   "n": 63,
+   "t": "넙치 1",
+   "authors": [
+    "귄터 그라스"
+   ],
+   "status": "protected",
+   "status_note": "귄터 그라스 died 2015"
+  },
+  {
+   "n": 64,
+   "t": "넙치 2",
+   "authors": [
+    "귄터 그라스"
+   ],
+   "status": "protected",
+   "status_note": "귄터 그라스 died 2015"
+  },
+  {
+   "n": 65,
+   "t": "소망 없는 불행",
+   "authors": [
+    "페터 한트케"
+   ],
+   "status": "protected",
+   "status_note": "페터 한트케 alive"
+  },
+  {
+   "n": 66,
+   "t": "나르치스와 골드문트",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Narziß und Goldmund",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/79173",
+   "src_note": null
+  },
+  {
+   "n": 67,
+   "t": "황야의 이리",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Der Steppenwolf",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/75802",
+   "src_note": null
+  },
+  {
+   "n": 68,
+   "t": "페테르부르크 이야기",
+   "authors": [
+    "니콜라이 고골"
+   ],
+   "status": "pd",
+   "orig_title": "Петербургские повести",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Петербургские_повести_(Гоголь)",
+   "src_note": null
+  },
+  {
+   "n": 69,
+   "t": "밤으로의 긴 여로",
+   "authors": [
+    "유진 오닐"
+   ],
+   "status": "pd",
+   "orig_title": "Long Day's Journey into Night",
+   "lang": "en",
+   "src": null,
+   "src_note": "posthumously published 1956; not found on PG/PGA/Faded Page"
+  },
+  {
+   "n": 70,
+   "t": "체호프 단편선",
+   "authors": [
+    "안톤 체호프"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories)",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Антон_Павлович_Чехов",
+   "src_note": "anthology; ru.wikisource author page"
+  },
+  {
+   "n": 71,
+   "t": "버스 정류장",
+   "authors": [
+    "가오싱젠"
+   ],
+   "status": "protected",
+   "status_note": "가오싱젠 alive"
+  },
+  {
+   "n": 72,
+   "t": "구운몽",
+   "authors": [
+    "김만중"
+   ],
+   "status": "pd",
+   "orig_title": "구운몽 (九雲夢)",
+   "lang": "ko/lzh",
+   "src": "https://ko.wikisource.org/wiki/구운몽",
+   "src_note": "original-language (Korean vs Classical Chinese) primacy is disputed; zh.wikisource has 九雲夢"
+  },
+  {
+   "n": 73,
+   "t": "대머리 여가수",
+   "authors": [
+    "외젠 이오네스코"
+   ],
+   "status": "protected",
+   "status_note": "외젠 이오네스코 died 1994"
+  },
+  {
+   "n": 74,
+   "t": "이솝 우화집",
+   "authors": [
+    "이솝"
+   ],
+   "status": "pd",
+   "orig_title": "Αἰσώπου Μῦθοι",
+   "lang": "grc",
+   "src": "https://el.wikisource.org/wiki/Αισώπου_Μύθοι",
+   "src_note": "ancient Greek fables"
+  },
+  {
+   "n": 75,
+   "t": "위대한 개츠비",
+   "authors": [
+    "F. 스콧 피츠제럴드"
+   ],
+   "status": "pd",
+   "orig_title": "The Great Gatsby",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/64317",
+   "src_note": null
+  },
+  {
+   "n": 76,
+   "t": "푸른 꽃",
+   "authors": [
+    "노발리스"
+   ],
+   "status": "pd",
+   "orig_title": "Heinrich von Ofterdingen",
+   "lang": "de",
+   "src": null,
+   "src_note": "no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 77,
+   "t": "1984",
+   "authors": [
+    "조지 오웰"
+   ],
+   "status": "pd",
+   "orig_title": "Nineteen Eighty-Four",
+   "lang": "en",
+   "src": "https://gutenberg.net.au/ebooks01/0100021h.html",
+   "src_note": "Gutenberg Australia"
+  },
+  {
+   "n": 78,
+   "t": "영혼의 집 1",
+   "authors": [
+    "이사벨 아옌데"
+   ],
+   "status": "protected",
+   "status_note": "이사벨 아옌데 alive"
+  },
+  {
+   "n": 79,
+   "t": "영혼의 집 2",
+   "authors": [
+    "이사벨 아옌데"
+   ],
+   "status": "protected",
+   "status_note": "이사벨 아옌데 alive"
+  },
+  {
+   "n": 80,
+   "t": "첫사랑",
+   "authors": [
+    "이반 세르게예비치 투르게네프"
+   ],
+   "status": "pd",
+   "orig_title": "Первая любовь",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Первая_любовь_(Тургенев)",
+   "src_note": null
+  },
+  {
+   "n": 81,
+   "t": "내가 죽어 누워 있을 때",
+   "authors": [
+    "윌리엄 포크너"
+   ],
+   "status": "pd",
+   "orig_title": "As I Lay Dying",
+   "lang": "en",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20171024",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 82,
+   "t": "런던 스케치",
+   "authors": [
+    "도리스 레싱"
+   ],
+   "status": "protected",
+   "status_note": "도리스 레싱 died 2013"
+  },
+  {
+   "n": 83,
+   "t": "팡세",
+   "authors": [
+    "파스칼"
+   ],
+   "status": "pd",
+   "orig_title": "Pensées",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Pensées_(Pascal)",
+   "src_note": null
+  },
+  {
+   "n": 84,
+   "t": "질투",
+   "authors": [
+    "로브그리예"
+   ],
+   "status": "protected",
+   "status_note": "로브그리예 died 2008"
+  },
+  {
+   "n": 85,
+   "t": "채털리 부인의 연인 1",
+   "authors": [
+    "D. H. 로렌스"
+   ],
+   "status": "pd",
+   "orig_title": "Lady Chatterley's Lover",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/73144",
+   "src_note": null
+  },
+  {
+   "n": 86,
+   "t": "채털리 부인의 연인 2",
+   "authors": [
+    "D. H. 로렌스"
+   ],
+   "status": "pd",
+   "orig_title": "Lady Chatterley's Lover",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/73144",
+   "src_note": null
+  },
+  {
+   "n": 87,
+   "t": "그 후",
+   "authors": [
+    "나쓰메 소세키"
+   ],
+   "status": "pd",
+   "orig_title": "それから",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000148/card56143.html",
+   "src_note": null
+  },
+  {
+   "n": 88,
+   "t": "오만과 편견",
+   "authors": [
+    "제인 오스틴"
+   ],
+   "status": "pd",
+   "orig_title": "Pride and Prejudice",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1342",
+   "src_note": null
+  },
+  {
+   "n": 89,
+   "t": "부활 1",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Воскресение",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Воскресение_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 90,
+   "t": "부활 2",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Воскресение",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Воскресение_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 91,
+   "t": "방드르디, 태평양의 끝",
+   "authors": [
+    "미셸 투르니에"
+   ],
+   "status": "protected",
+   "status_note": "미셸 투르니에 died 2016"
+  },
+  {
+   "n": 92,
+   "t": "미겔 스트리트",
+   "authors": [
+    "V. S. 나이폴"
+   ],
+   "status": "protected",
+   "status_note": "V. S. 나이폴 died 2018"
+  },
+  {
+   "n": 93,
+   "t": "페드로 파라모",
+   "authors": [
+    "후안 룰포"
+   ],
+   "status": "protected",
+   "status_note": "후안 룰포 died 1986"
+  },
+  {
+   "n": 94,
+   "t": "차라투스트라는 이렇게 말했다",
+   "authors": [
+    "프리드리히 니체"
+   ],
+   "status": "pd",
+   "orig_title": "Also sprach Zarathustra",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/7205",
+   "src_note": null
+  },
+  {
+   "n": 95,
+   "t": "적과 흑",
+   "authors": [
+    "스탕달"
+   ],
+   "status": "pd",
+   "orig_title": "Le Rouge et le Noir",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/798",
+   "src_note": null
+  },
+  {
+   "n": 96,
+   "t": "적과 흑 2",
+   "authors": [
+    "스탕달"
+   ],
+   "status": "pd",
+   "orig_title": "Le Rouge et le Noir",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/798",
+   "src_note": null
+  },
+  {
+   "n": 97,
+   "t": "콜레라 시대의 사랑 1",
+   "authors": [
+    "가브리엘 가르시아 마르케스"
+   ],
+   "status": "protected",
+   "status_note": "가브리엘 가르시아 마르케스 died 2014"
+  },
+  {
+   "n": 98,
+   "t": "콜레라 시대의 사랑 2",
+   "authors": [
+    "가브리엘 가르시아 마르케스"
+   ],
+   "status": "protected",
+   "status_note": "가브리엘 가르시아 마르케스 died 2014"
+  },
+  {
+   "n": 99,
+   "t": "맥베스",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "Macbeth",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1129",
+   "src_note": null
+  },
+  {
+   "n": 100,
+   "t": "춘향전",
+   "authors": [],
+   "status": "pd",
+   "status_note": "anonymous (Wikidata Q717065: author = unknown value)",
+   "orig_title": "춘향전",
+   "lang": "ko",
+   "src": null,
+   "src_note": "anonymous; many versions (완판·경판); no page found on ko.wikisource; no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 101,
+   "t": "페르디두르케",
+   "authors": [
+    "비톨트 곰브로비치"
+   ],
+   "status": "protected",
+   "status_note": "비톨트 곰브로비치 died 1969"
+  },
+  {
+   "n": 102,
+   "t": "포르노그라피아",
+   "authors": [
+    "비톨트 곰브로비치"
+   ],
+   "status": "protected",
+   "status_note": "비톨트 곰브로비치 died 1969"
+  },
+  {
+   "n": 103,
+   "t": "인간 실격",
+   "authors": [
+    "다자이 오사무"
+   ],
+   "status": "pd",
+   "orig_title": "人間失格",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000035/card301.html",
+   "src_note": null
+  },
+  {
+   "n": 104,
+   "t": "네루다의 우편배달부",
+   "authors": [
+    "안토니오 스카르메타"
+   ],
+   "status": "protected",
+   "status_note": "안토니오 스카르메타 died 2024"
+  },
+  {
+   "n": 105,
+   "t": "이탈리아 기행 1",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Italienische Reise",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2404",
+   "src_note": "Band 1; Band 2 is PG #2405"
+  },
+  {
+   "n": 106,
+   "t": "이탈리아 기행 2",
+   "authors": [
+    "요한 볼프강 폰 괴테"
+   ],
+   "status": "pd",
+   "orig_title": "Italienische Reise",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/2405",
+   "src_note": "Band 2"
+  },
+  {
+   "n": 107,
+   "t": "나무 위의 남작",
+   "authors": [
+    "이탈로 칼비노"
+   ],
+   "status": "protected",
+   "status_note": "이탈로 칼비노 died 1985"
+  },
+  {
+   "n": 108,
+   "t": "달콤 쌉싸름한 초콜릿",
+   "authors": [
+    "라우라 에스키벨"
+   ],
+   "status": "protected",
+   "status_note": "라우라 에스키벨 alive"
+  },
+  {
+   "n": 109,
+   "t": "제인 에어 1",
+   "authors": [
+    "샬럿 브론테"
+   ],
+   "status": "pd",
+   "orig_title": "Jane Eyre",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1260",
+   "src_note": null
+  },
+  {
+   "n": 110,
+   "t": "제인 에어 2",
+   "authors": [
+    "샬럿 브론테"
+   ],
+   "status": "pd",
+   "orig_title": "Jane Eyre",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1260",
+   "src_note": null
+  },
+  {
+   "n": 111,
+   "t": "크눌프",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Knulp",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/17622",
+   "src_note": null
+  },
+  {
+   "n": 112,
+   "t": "시계태엽 오렌지",
+   "authors": [
+    "앤서니 버지스"
+   ],
+   "status": "protected",
+   "status_note": "앤서니 버지스 died 1993"
+  },
+  {
+   "n": 113,
+   "t": "파리의 노트르담 1",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Notre-Dame de Paris",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/19657",
+   "src_note": null
+  },
+  {
+   "n": 114,
+   "t": "파리의 노트르담 2",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Notre-Dame de Paris",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/19657",
+   "src_note": null
+  },
+  {
+   "n": 115,
+   "t": "새로운 인생",
+   "authors": [
+    "단테 알리기에리",
+    "단테 가브리엘 로세티"
+   ],
+   "status": "pd",
+   "orig_title": "Vita nuova",
+   "lang": "it",
+   "src": "https://www.gutenberg.org/ebooks/71218",
+   "src_note": "Minumsa edition also uses D. G. Rossetti (d. 1882) illustrations/translation"
+  },
+  {
+   "n": 116,
+   "t": "로드 짐 1",
+   "authors": [
+    "조지프 콘래드"
+   ],
+   "status": "pd",
+   "orig_title": "Lord Jim",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/5658",
+   "src_note": null
+  },
+  {
+   "n": 117,
+   "t": "로드 짐 2",
+   "authors": [
+    "조지프 콘래드"
+   ],
+   "status": "pd",
+   "orig_title": "Lord Jim",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/5658",
+   "src_note": null
+  },
+  {
+   "n": 118,
+   "t": "폭풍의 언덕",
+   "authors": [
+    "에밀리 브론테"
+   ],
+   "status": "pd",
+   "orig_title": "Wuthering Heights",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/768",
+   "src_note": null
+  },
+  {
+   "n": 119,
+   "t": "텔크테에서의 만남",
+   "authors": [
+    "귄터 그라스"
+   ],
+   "status": "protected",
+   "status_note": "귄터 그라스 died 2015"
+  },
+  {
+   "n": 120,
+   "t": "검찰관",
+   "authors": [
+    "니콜라이 고골"
+   ],
+   "status": "pd",
+   "orig_title": "Ревизор",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Ревизор_(Гоголь)",
+   "src_note": null
+  },
+  {
+   "n": 121,
+   "t": "안개",
+   "authors": [
+    "미겔 데 우나무노"
+   ],
+   "status": "pd",
+   "orig_title": "Niebla",
+   "lang": "es",
+   "src": "https://www.gutenberg.org/ebooks/49836",
+   "src_note": null
+  },
+  {
+   "n": 122,
+   "t": "나사의 회전",
+   "authors": [
+    "헨리 제임스"
+   ],
+   "status": "pd",
+   "orig_title": "The Turn of the Screw",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/209",
+   "src_note": null
+  },
+  {
+   "n": 123,
+   "t": "피츠제럴드 단편선 1",
+   "authors": [
+    "F. 스콧 피츠제럴드"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/4368",
+   "src_note": "anthology; Flappers and Philosophers #4368, Tales of the Jazz Age #6695, All the Sad Young Men #68229"
+  },
+  {
+   "n": 124,
+   "t": "목화밭의 고독 속에서",
+   "authors": [
+    "베르나르마리 콜테스"
+   ],
+   "status": "protected",
+   "status_note": "베르나르마리 콜테스 died 1989"
+  },
+  {
+   "n": 125,
+   "t": "돼지꿈",
+   "authors": [
+    "황석영"
+   ],
+   "status": "protected",
+   "status_note": "황석영 alive"
+  },
+  {
+   "n": 126,
+   "t": "라셀라스",
+   "authors": [
+    "새뮤얼 존슨"
+   ],
+   "status": "pd",
+   "orig_title": "The History of Rasselas, Prince of Abissinia",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/652",
+   "src_note": null
+  },
+  {
+   "n": 127,
+   "t": "리어 왕",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "King Lear",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1128",
+   "src_note": null
+  },
+  {
+   "n": 128,
+   "t": "쿠오 바디스 1",
+   "authors": [
+    "헨릭 시엔키에비츠"
+   ],
+   "status": "pd",
+   "orig_title": "Quo vadis",
+   "lang": "pl",
+   "src": "https://pl.wikisource.org/wiki/Quo_vadis",
+   "src_note": null
+  },
+  {
+   "n": 129,
+   "t": "쿠오 바디스 2",
+   "authors": [
+    "헨릭 시엔키에비츠"
+   ],
+   "status": "pd",
+   "orig_title": "Quo vadis",
+   "lang": "pl",
+   "src": "https://pl.wikisource.org/wiki/Quo_vadis",
+   "src_note": null
+  },
+  {
+   "n": 130,
+   "t": "자기만의 방·3기니 (세계문학전집)",
+   "authors": [
+    "버지니아 울프"
+   ],
+   "status": "pd",
+   "orig_title": "A Room of One's Own; Three Guineas",
+   "lang": "en",
+   "src": "https://gutenberg.net.au/ebooks02/0200791h.html",
+   "src_note": "Gutenberg Australia; Three Guineas: ebooks02/0200931h.html"
+  },
+  {
+   "n": 131,
+   "t": "시르트의 바닷가",
+   "authors": [
+    "쥘리앙 그라크"
+   ],
+   "status": "protected",
+   "status_note": "쥘리앙 그라크 died 2007"
+  },
+  {
+   "n": 132,
+   "t": "이성과 감성",
+   "authors": [
+    "제인 오스틴"
+   ],
+   "status": "pd",
+   "orig_title": "Sense and Sensibility",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/161",
+   "src_note": null
+  },
+  {
+   "n": 133,
+   "t": "바덴바덴에서의 여름",
+   "authors": [
+    "레오니드 치프킨"
+   ],
+   "status": "protected",
+   "status_note": "레오니드 치프킨 died 1982"
+  },
+  {
+   "n": 134,
+   "t": "새로운 인생",
+   "authors": [
+    "오르한 파묵"
+   ],
+   "status": "protected",
+   "status_note": "오르한 파묵 alive"
+  },
+  {
+   "n": 135,
+   "t": "무지개 1",
+   "authors": [
+    "D. H. 로렌스"
+   ],
+   "status": "pd",
+   "orig_title": "The Rainbow",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/28948",
+   "src_note": null
+  },
+  {
+   "n": 136,
+   "t": "무지개 2",
+   "authors": [
+    "D. H. 로렌스"
+   ],
+   "status": "pd",
+   "orig_title": "The Rainbow",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/28948",
+   "src_note": null
+  },
+  {
+   "n": 137,
+   "t": "인생의 베일",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 138,
+   "t": "보이지 않는 도시들",
+   "authors": [
+    "이탈로 칼비노"
+   ],
+   "status": "protected",
+   "status_note": "이탈로 칼비노 died 1985"
+  },
+  {
+   "n": 139,
+   "t": "연초 도매상 1",
+   "authors": [
+    "존 바스"
+   ],
+   "status": "protected",
+   "status_note": "존 바스 died 2024"
+  },
+  {
+   "n": 140,
+   "t": "연초 도매상 2",
+   "authors": [
+    "존 바스"
+   ],
+   "status": "protected",
+   "status_note": "존 바스 died 2024"
+  },
+  {
+   "n": 141,
+   "t": "연초 도매상 3",
+   "authors": [
+    "존 바스"
+   ],
+   "status": "protected",
+   "status_note": "존 바스 died 2024"
+  },
+  {
+   "n": 142,
+   "t": "플로스 강의 물방앗간 1",
+   "authors": [
+    "조지 엘리엇"
+   ],
+   "status": "pd",
+   "orig_title": "The Mill on the Floss",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/6688",
+   "src_note": null
+  },
+  {
+   "n": 143,
+   "t": "플로스 강의 물방앗간 2",
+   "authors": [
+    "조지 엘리엇"
+   ],
+   "status": "pd",
+   "orig_title": "The Mill on the Floss",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/6688",
+   "src_note": null
+  },
+  {
+   "n": 144,
+   "t": "연인",
+   "authors": [
+    "마르그리트 뒤라스"
+   ],
+   "status": "protected",
+   "status_note": "마르그리트 뒤라스 died 1996"
+  },
+  {
+   "n": 145,
+   "t": "이름 없는 주드 1",
+   "authors": [
+    "토머스 하디"
+   ],
+   "status": "pd",
+   "orig_title": "Jude the Obscure",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/153",
+   "src_note": null
+  },
+  {
+   "n": 146,
+   "t": "이름 없는 주드 2",
+   "authors": [
+    "토머스 하디"
+   ],
+   "status": "pd",
+   "orig_title": "Jude the Obscure",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/153",
+   "src_note": null
+  },
+  {
+   "n": 147,
+   "t": "제49호 품목의 경매",
+   "authors": [
+    "토머스 핀천"
+   ],
+   "status": "protected",
+   "status_note": "토머스 핀천 alive"
+  },
+  {
+   "n": 148,
+   "t": "성역",
+   "authors": [
+    "윌리엄 포크너"
+   ],
+   "status": "pd",
+   "orig_title": "Sanctuary",
+   "lang": "en",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20141103",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 149,
+   "t": "무진기행",
+   "authors": [
+    "김승옥"
+   ],
+   "status": "protected",
+   "status_note": "김승옥 alive"
+  },
+  {
+   "n": 150,
+   "t": "신곡 1",
+   "authors": [
+    "단테 알리기에리"
+   ],
+   "status": "pd",
+   "orig_title": "Divina Commedia (Inferno)",
+   "lang": "it",
+   "src": "https://www.gutenberg.org/ebooks/1000",
+   "src_note": "complete Commedia"
+  },
+  {
+   "n": 152,
+   "t": "신곡 3",
+   "authors": [
+    "단테 알리기에리"
+   ],
+   "status": "pd",
+   "orig_title": "Divina Commedia (Paradiso)",
+   "lang": "it",
+   "src": "https://www.gutenberg.org/ebooks/1000",
+   "src_note": "complete Commedia"
+  },
+  {
+   "n": 153,
+   "t": "구덩이",
+   "authors": [
+    "안드레이 플라토노프"
+   ],
+   "status": "pd",
+   "orig_title": "Котлован",
+   "lang": "ru",
+   "src": null,
+   "src_note": "published posthumously (1969 abroad / 1987 USSR); no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 154,
+   "t": "카라마조프가의 형제들 1",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Братья Карамазовы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Братья_Карамазовы_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 155,
+   "t": "카라마조프가의 형제들 2",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Братья Карамазовы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Братья_Карамазовы_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 156,
+   "t": "카라마조프가의 형제들 3",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Братья Карамазовы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Братья_Карамазовы_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 157,
+   "t": "지상의 양식",
+   "authors": [
+    "앙드레 지드"
+   ],
+   "status": "pd",
+   "orig_title": "Les Nourritures terrestres",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Les_Nourritures_terrestres",
+   "src_note": null
+  },
+  {
+   "n": 158,
+   "t": "밤의 군대들",
+   "authors": [
+    "노먼 메일러"
+   ],
+   "status": "protected",
+   "status_note": "노먼 메일러 died 2007"
+  },
+  {
+   "n": 159,
+   "t": "주홍 글자",
+   "authors": [
+    "너새니얼 호손"
+   ],
+   "status": "pd",
+   "orig_title": "The Scarlet Letter",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/33",
+   "src_note": null
+  },
+  {
+   "n": 160,
+   "t": "깊은 강",
+   "authors": [
+    "엔도 슈사쿠"
+   ],
+   "status": "protected",
+   "status_note": "엔도 슈사쿠 died 1996"
+  },
+  {
+   "n": 161,
+   "t": "욕망이라는 이름의 전차",
+   "authors": [
+    "테네시 윌리엄스"
+   ],
+   "status": "protected",
+   "status_note": "테네시 윌리엄스 died 1983"
+  },
+  {
+   "n": 162,
+   "t": "마사 퀘스트",
+   "authors": [
+    "도리스 레싱"
+   ],
+   "status": "protected",
+   "status_note": "도리스 레싱 died 2013"
+  },
+  {
+   "n": 163,
+   "t": "운명의 딸 1",
+   "authors": [
+    "이사벨 아옌데"
+   ],
+   "status": "protected",
+   "status_note": "이사벨 아옌데 alive"
+  },
+  {
+   "n": 164,
+   "t": "운명의 딸 2",
+   "authors": [
+    "이사벨 아옌데"
+   ],
+   "status": "protected",
+   "status_note": "이사벨 아옌데 alive"
+  },
+  {
+   "n": 165,
+   "t": "모렐의 발명",
+   "authors": [
+    "아돌포 비오이 카사레스"
+   ],
+   "status": "protected",
+   "status_note": "아돌포 비오이 카사레스 died 1999"
+  },
+  {
+   "n": 166,
+   "t": "삼국유사",
+   "authors": [
+    "일연"
+   ],
+   "status": "pd",
+   "orig_title": "三國遺事",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/三國遺事",
+   "src_note": null
+  },
+  {
+   "n": 167,
+   "t": "풀잎은 노래한다",
+   "authors": [
+    "도리스 레싱"
+   ],
+   "status": "protected",
+   "status_note": "도리스 레싱 died 2013"
+  },
+  {
+   "n": 168,
+   "t": "파리의 우울",
+   "authors": [
+    "보들레르"
+   ],
+   "status": "pd",
+   "orig_title": "Le Spleen de Paris (Petits poèmes en prose)",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Le_Spleen_de_Paris",
+   "src_note": null
+  },
+  {
+   "n": 169,
+   "t": "포스트맨은 벨을 두 번 울린다",
+   "authors": [
+    "제임스 M. 케인"
+   ],
+   "status": "protected",
+   "status_note": "제임스 M. 케인 died 1977"
+  },
+  {
+   "n": 170,
+   "t": "썩은 잎",
+   "authors": [
+    "가브리엘 가르시아 마르케스"
+   ],
+   "status": "protected",
+   "status_note": "가브리엘 가르시아 마르케스 died 2014"
+  },
+  {
+   "n": 171,
+   "t": "모든 것이 산산이 부서지다",
+   "authors": [
+    "치누아 아체베"
+   ],
+   "status": "protected",
+   "status_note": "치누아 아체베 died 2013"
+  },
+  {
+   "n": 172,
+   "t": "한여름 밤의 꿈",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "A Midsummer Night's Dream",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1514",
+   "src_note": null
+  },
+  {
+   "n": 173,
+   "t": "로미오와 줄리엣",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "Romeo and Juliet",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1513",
+   "src_note": null
+  },
+  {
+   "n": 174,
+   "t": "분노의 포도 1",
+   "authors": [
+    "존 스타인벡"
+   ],
+   "status": "protected",
+   "status_note": "존 스타인벡 died 1968"
+  },
+  {
+   "n": 175,
+   "t": "분노의 포도 2",
+   "authors": [
+    "존 스타인벡"
+   ],
+   "status": "protected",
+   "status_note": "존 스타인벡 died 1968"
+  },
+  {
+   "n": 176,
+   "t": "괴테와의 대화 1",
+   "authors": [
+    "요한 페터 에커만"
+   ],
+   "status": "pd",
+   "orig_title": "Gespräche mit Goethe in den letzten Jahren seines Lebens",
+   "lang": "de",
+   "src": null,
+   "src_note": "no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 177,
+   "t": "괴테와의 대화 2",
+   "authors": [
+    "요한 페터 에커만"
+   ],
+   "status": "pd",
+   "orig_title": "Gespräche mit Goethe in den letzten Jahren seines Lebens",
+   "lang": "de",
+   "src": null,
+   "src_note": "no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 178,
+   "t": "그물을 헤치고",
+   "authors": [
+    "아이리스 머독"
+   ],
+   "status": "protected",
+   "status_note": "아이리스 머독 died 1999"
+  },
+  {
+   "n": 179,
+   "t": "브람스를 좋아하세요...",
+   "authors": [
+    "프랑수아즈 사강"
+   ],
+   "status": "protected",
+   "status_note": "프랑수아즈 사강 died 2004"
+  },
+  {
+   "n": 180,
+   "t": "카타리나 블룸의 잃어버린 명예",
+   "authors": [
+    "하인리히 뵐"
+   ],
+   "status": "protected",
+   "status_note": "하인리히 뵐 died 1985"
+  },
+  {
+   "n": 181,
+   "t": "에덴의 동쪽 1",
+   "authors": [
+    "존 스타인벡"
+   ],
+   "status": "protected",
+   "status_note": "존 스타인벡 died 1968"
+  },
+  {
+   "n": 182,
+   "t": "에덴의 동쪽 2",
+   "authors": [
+    "존 스타인벡"
+   ],
+   "status": "protected",
+   "status_note": "존 스타인벡 died 1968"
+  },
+  {
+   "n": 183,
+   "t": "순수의 시대",
+   "authors": [
+    "이디스 워튼"
+   ],
+   "status": "pd",
+   "orig_title": "The Age of Innocence",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/541",
+   "src_note": null
+  },
+  {
+   "n": 184,
+   "t": "도둑 일기",
+   "authors": [
+    "장 주네"
+   ],
+   "status": "protected",
+   "status_note": "장 주네 died 1986"
+  },
+  {
+   "n": 185,
+   "t": "나자",
+   "authors": [
+    "앙드레 브르통"
+   ],
+   "status": "protected",
+   "status_note": "앙드레 브르통 died 1966"
+  },
+  {
+   "n": 186,
+   "t": "캐치-22 1",
+   "authors": [
+    "조지프 헬러"
+   ],
+   "status": "protected",
+   "status_note": "조지프 헬러 died 1999"
+  },
+  {
+   "n": 187,
+   "t": "캐치-22 2",
+   "authors": [
+    "조지프 헬러"
+   ],
+   "status": "protected",
+   "status_note": "조지프 헬러 died 1999"
+  },
+  {
+   "n": 188,
+   "t": "숄로호프 단편선",
+   "authors": [
+    "미하일 알렉산드로비치 숄로호프"
+   ],
+   "status": "protected",
+   "status_note": "미하일 알렉산드로비치 숄로호프 died 1984"
+  },
+  {
+   "n": 189,
+   "t": "말",
+   "authors": [
+    "장폴 사르트르"
+   ],
+   "status": "protected",
+   "status_note": "장폴 사르트르 died 1980"
+  },
+  {
+   "n": 190,
+   "t": "보이지 않는 인간 1",
+   "authors": [
+    "랠프 엘리슨"
+   ],
+   "status": "protected",
+   "status_note": "랠프 엘리슨 died 1994"
+  },
+  {
+   "n": 191,
+   "t": "보이지 않는 인간 2",
+   "authors": [
+    "랠프 엘리슨"
+   ],
+   "status": "protected",
+   "status_note": "랠프 엘리슨 died 1994"
+  },
+  {
+   "n": 192,
+   "t": "왑샷 가문 연대기",
+   "authors": [
+    "존 치버"
+   ],
+   "status": "protected",
+   "status_note": "존 치버 died 1982"
+  },
+  {
+   "n": 193,
+   "t": "왑샷 가문 몰락기",
+   "authors": [
+    "존 치버"
+   ],
+   "status": "protected",
+   "status_note": "존 치버 died 1982"
+  },
+  {
+   "n": 194,
+   "t": "필립과 다른 사람들",
+   "authors": [
+    "세스 노터봄"
+   ],
+   "status": "protected",
+   "status_note": "세스 노터봄 died 2026"
+  },
+  {
+   "n": 195,
+   "t": "하드리아누스 황제의 회상록 1",
+   "authors": [
+    "마르그리트 유르스나르"
+   ],
+   "status": "protected",
+   "status_note": "마르그리트 유르스나르 died 1987"
+  },
+  {
+   "n": 196,
+   "t": "하드리아누스 황제의 회상록 2",
+   "authors": [
+    "마르그리트 유르스나르"
+   ],
+   "status": "protected",
+   "status_note": "마르그리트 유르스나르 died 1987"
+  },
+  {
+   "n": 197,
+   "t": "소피의 선택 1",
+   "authors": [
+    "윌리엄 스타이런"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 스타이런 died 2006"
+  },
+  {
+   "n": 198,
+   "t": "소피의 선택 2",
+   "authors": [
+    "윌리엄 스타이런"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 스타이런 died 2006"
+  },
+  {
+   "n": 199,
+   "t": "피츠제럴드 단편선 2",
+   "authors": [
+    "F. 스콧 피츠제럴드"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/68229",
+   "src_note": "anthology; see also #4368"
+  },
+  {
+   "n": 200,
+   "t": "홍길동전",
+   "authors": [
+    "허균"
+   ],
+   "status": "pd",
+   "orig_title": "홍길동전",
+   "lang": "ko",
+   "src": "https://ko.wikisource.org/wiki/홍길동전",
+   "src_note": "attribution to 허균 is traditional"
+  },
+  {
+   "n": 201,
+   "t": "요술 부지깽이",
+   "authors": [
+    "로버트 쿠버"
+   ],
+   "status": "protected",
+   "status_note": "로버트 쿠버 died 2024"
+  },
+  {
+   "n": 202,
+   "t": "북호텔",
+   "authors": [
+    "외젠 다비"
+   ],
+   "status": "pd",
+   "orig_title": "Hôtel du Nord",
+   "lang": "fr",
+   "src": null,
+   "src_note": "no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 203,
+   "t": "톰 소여의 모험",
+   "authors": [
+    "마크 트웨인"
+   ],
+   "status": "pd",
+   "orig_title": "The Adventures of Tom Sawyer",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/74",
+   "src_note": null
+  },
+  {
+   "n": 204,
+   "t": "금오신화",
+   "authors": [
+    "김시습"
+   ],
+   "status": "pd",
+   "orig_title": "金鰲新話",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/金鰲新話",
+   "src_note": null
+  },
+  {
+   "n": 205,
+   "t": "테스 1",
+   "authors": [
+    "토머스 하디"
+   ],
+   "status": "pd",
+   "orig_title": "Tess of the d'Urbervilles",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/110",
+   "src_note": null
+  },
+  {
+   "n": 206,
+   "t": "테스 2",
+   "authors": [
+    "토머스 하디"
+   ],
+   "status": "pd",
+   "orig_title": "Tess of the d'Urbervilles",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/110",
+   "src_note": null
+  },
+  {
+   "n": 207,
+   "t": "브루스터플레이스의 여자들",
+   "authors": [
+    "글로리아 네일러"
+   ],
+   "status": "protected",
+   "status_note": "글로리아 네일러 died 2016"
+  },
+  {
+   "n": 208,
+   "t": "더 이상 평안은 없다",
+   "authors": [
+    "치누아 아체베"
+   ],
+   "status": "protected",
+   "status_note": "치누아 아체베 died 2013"
+  },
+  {
+   "n": 209,
+   "t": "그레인지 코플랜드의 세 번째 인생",
+   "authors": [
+    "앨리스 워커"
+   ],
+   "status": "protected",
+   "status_note": "앨리스 워커 alive"
+  },
+  {
+   "n": 210,
+   "t": "어느 시골 신부의 일기",
+   "authors": [
+    "조르주 베르나노스"
+   ],
+   "status": "pd",
+   "orig_title": "Journal d'un curé de campagne",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Journal_d’un_curé_de_campagne",
+   "src_note": "also Faded Page pid 20180307"
+  },
+  {
+   "n": 211,
+   "t": "타라스 불바",
+   "authors": [
+    "니콜라이 고골"
+   ],
+   "status": "pd",
+   "orig_title": "Тарас Бульба",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Тарас_Бульба_(Гоголь)",
+   "src_note": null
+  },
+  {
+   "n": 212,
+   "t": "위대한 유산 1",
+   "authors": [
+    "찰스 디킨스"
+   ],
+   "status": "pd",
+   "orig_title": "Great Expectations",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1400",
+   "src_note": null
+  },
+  {
+   "n": 213,
+   "t": "위대한 유산 2",
+   "authors": [
+    "찰스 디킨스"
+   ],
+   "status": "pd",
+   "orig_title": "Great Expectations",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1400",
+   "src_note": null
+  },
+  {
+   "n": 214,
+   "t": "면도날",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 215,
+   "t": "성채 1",
+   "authors": [
+    "A. J. 크로닌"
+   ],
+   "status": "protected",
+   "status_note": "A. J. 크로닌 died 1981"
+  },
+  {
+   "n": 216,
+   "t": "성채 2",
+   "authors": [
+    "A. J. 크로닌"
+   ],
+   "status": "protected",
+   "status_note": "A. J. 크로닌 died 1981"
+  },
+  {
+   "n": 217,
+   "t": "오이디푸스 왕",
+   "authors": [
+    "소포클레스"
+   ],
+   "status": "pd",
+   "orig_title": "Οἰδίπους Τύραννος",
+   "lang": "grc",
+   "src": "https://el.wikisource.org/wiki/Οιδίπους_Τύραννος",
+   "src_note": null
+  },
+  {
+   "n": 218,
+   "t": "세일즈맨의 죽음",
+   "authors": [
+    "아서 밀러"
+   ],
+   "status": "protected",
+   "status_note": "아서 밀러 died 2005"
+  },
+  {
+   "n": 219,
+   "t": "안나 카레니나 1",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Анна Каренина",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Анна_Каренина_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 220,
+   "t": "안나 카레니나 2",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Анна Каренина",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Анна_Каренина_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 221,
+   "t": "안나 카레니나 3",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Анна Каренина",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Анна_Каренина_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 222,
+   "t": "오스카 와일드 작품선",
+   "authors": [
+    "오스카 와일드"
+   ],
+   "status": "pd",
+   "orig_title": "(selected works)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/174",
+   "src_note": "anthology; PG has all of Wilde (e.g. Dorian Gray #174); volume contents not checked"
+  },
+  {
+   "n": 223,
+   "t": "벨아미",
+   "authors": [
+    "기 드 모파상"
+   ],
+   "status": "pd",
+   "orig_title": "Bel-Ami",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Bel-Ami",
+   "src_note": null
+  },
+  {
+   "n": 224,
+   "t": "파스쿠알 두아르테 가족",
+   "authors": [
+    "카밀로 호세 셀라"
+   ],
+   "status": "protected",
+   "status_note": "카밀로 호세 셀라 died 2002"
+  },
+  {
+   "n": 225,
+   "t": "시칠리아에서의 대화",
+   "authors": [
+    "엘리오 비토리니"
+   ],
+   "status": "protected",
+   "status_note": "엘리오 비토리니 died 1966"
+  },
+  {
+   "n": 226,
+   "t": "길 위에서 1",
+   "authors": [
+    "잭 케루악"
+   ],
+   "status": "protected",
+   "status_note": "잭 케루악 died 1969"
+  },
+  {
+   "n": 227,
+   "t": "길 위에서 2",
+   "authors": [
+    "잭 케루악"
+   ],
+   "status": "protected",
+   "status_note": "잭 케루악 died 1969"
+  },
+  {
+   "n": 228,
+   "t": "우리 시대의 영웅",
+   "authors": [
+    "미하일 유리예비치 레르몬토프"
+   ],
+   "status": "pd",
+   "orig_title": "Герой нашего времени",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Герой_нашего_времени_(Лермонтов)",
+   "src_note": null
+  },
+  {
+   "n": 229,
+   "t": "아우라",
+   "authors": [
+    "카를로스 푸엔테스"
+   ],
+   "status": "protected",
+   "status_note": "카를로스 푸엔테스 died 2012"
+  },
+  {
+   "n": 230,
+   "t": "클링조어의 마지막 여름",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Klingsors letzter Sommer",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/42338",
+   "src_note": null
+  },
+  {
+   "n": 231,
+   "t": "리스본의 겨울",
+   "authors": [
+    "안토니오 무뇨스 몰리나"
+   ],
+   "status": "protected",
+   "status_note": "안토니오 무뇨스 몰리나 alive"
+  },
+  {
+   "n": 232,
+   "t": "뻐꾸기 둥지 위로 날아간 새",
+   "authors": [
+    "켄 키지"
+   ],
+   "status": "protected",
+   "status_note": "켄 키지 died 2001"
+  },
+  {
+   "n": 233,
+   "t": "페널티킥 앞에 선 골키퍼의 불안",
+   "authors": [
+    "페터 한트케"
+   ],
+   "status": "protected",
+   "status_note": "페터 한트케 alive"
+  },
+  {
+   "n": 234,
+   "t": "참을 수 없는 존재의 가벼움",
+   "authors": [
+    "밀란 쿤데라"
+   ],
+   "status": "protected",
+   "status_note": "밀란 쿤데라 died 2023"
+  },
+  {
+   "n": 235,
+   "t": "바다여, 바다여 1",
+   "authors": [
+    "아이리스 머독"
+   ],
+   "status": "protected",
+   "status_note": "아이리스 머독 died 1999"
+  },
+  {
+   "n": 236,
+   "t": "바다여, 바다여 2",
+   "authors": [
+    "아이리스 머독"
+   ],
+   "status": "protected",
+   "status_note": "아이리스 머독 died 1999"
+  },
+  {
+   "n": 237,
+   "t": "한 줌의 먼지",
+   "authors": [
+    "에벌린 워"
+   ],
+   "status": "protected",
+   "status_note": "에벌린 워 died 1966"
+  },
+  {
+   "n": 238,
+   "t": "뜨거운 양철 지붕 위의 고양이·유리 동물원",
+   "authors": [
+    "테네시 윌리엄스"
+   ],
+   "status": "protected",
+   "status_note": "테네시 윌리엄스 died 1983"
+  },
+  {
+   "n": 239,
+   "t": "지하로부터의 수기",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Записки из подполья",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Записки_из_подполья_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 240,
+   "t": "키메라",
+   "authors": [
+    "존 바스"
+   ],
+   "status": "protected",
+   "status_note": "존 바스 died 2024"
+  },
+  {
+   "n": 241,
+   "t": "반쪼가리 자작",
+   "authors": [
+    "이탈로 칼비노"
+   ],
+   "status": "protected",
+   "status_note": "이탈로 칼비노 died 1985"
+  },
+  {
+   "n": 242,
+   "t": "벌집",
+   "authors": [
+    "카밀로 호세 셀라"
+   ],
+   "status": "protected",
+   "status_note": "카밀로 호세 셀라 died 2002"
+  },
+  {
+   "n": 243,
+   "t": "불멸",
+   "authors": [
+    "밀란 쿤데라"
+   ],
+   "status": "protected",
+   "status_note": "밀란 쿤데라 died 2023"
+  },
+  {
+   "n": 244,
+   "t": "파우스트 박사 1",
+   "authors": [
+    "토마스 만"
+   ],
+   "status": "pd",
+   "orig_title": "Doktor Faustus",
+   "lang": "de",
+   "src": null,
+   "src_note": "only an English translation found (Faded Page); no German original on listed hosts; no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 245,
+   "t": "파우스트 박사 2",
+   "authors": [
+    "토마스 만"
+   ],
+   "status": "pd",
+   "orig_title": "Doktor Faustus",
+   "lang": "de",
+   "src": null,
+   "src_note": "only an English translation found (Faded Page); no German original on listed hosts; no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 246,
+   "t": "사랑할 때와 죽을 때",
+   "authors": [
+    "에리히 마리아 레마르크"
+   ],
+   "status": "protected",
+   "status_note": "에리히 마리아 레마르크 died 1970"
+  },
+  {
+   "n": 247,
+   "t": "누가 버지니아 울프를 두려워하랴?",
+   "authors": [
+    "에드워드 올비"
+   ],
+   "status": "protected",
+   "status_note": "에드워드 올비 died 2016"
+  },
+  {
+   "n": 248,
+   "t": "인형의 집",
+   "authors": [
+    "헨리크 입센"
+   ],
+   "status": "pd",
+   "orig_title": "Et Dukkehjem",
+   "lang": "no",
+   "src": "https://no.wikisource.org/wiki/Et_Dukkehjem",
+   "src_note": "written in Dano-Norwegian (1879)"
+  },
+  {
+   "n": 249,
+   "t": "위폐범들",
+   "authors": [
+    "앙드레 지드"
+   ],
+   "status": "pd",
+   "orig_title": "Les Faux-monnayeurs",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Les_Faux-monnayeurs",
+   "src_note": null
+  },
+  {
+   "n": 250,
+   "t": "무정",
+   "authors": [
+    "이광수"
+   ],
+   "status": "pd",
+   "orig_title": "무정",
+   "lang": "ko",
+   "src": "https://ko.wikisource.org/wiki/무정",
+   "src_note": null
+  },
+  {
+   "n": 251,
+   "t": "의지와 운명 1",
+   "authors": [
+    "카를로스 푸엔테스"
+   ],
+   "status": "protected",
+   "status_note": "카를로스 푸엔테스 died 2012"
+  },
+  {
+   "n": 252,
+   "t": "의지와 운명 2",
+   "authors": [
+    "카를로스 푸엔테스"
+   ],
+   "status": "protected",
+   "status_note": "카를로스 푸엔테스 died 2012"
+  },
+  {
+   "n": 253,
+   "t": "폭력적인 삶",
+   "authors": [
+    "피에르 파올로 파솔리니"
+   ],
+   "status": "protected",
+   "status_note": "피에르 파올로 파솔리니 died 1975"
+  },
+  {
+   "n": 254,
+   "t": "거장과 마르가리타",
+   "authors": [
+    "미하일 불가코프"
+   ],
+   "status": "pd",
+   "orig_title": "Мастер и Маргарита",
+   "lang": "ru",
+   "src": null,
+   "src_note": "published posthumously 1966-67; no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 255,
+   "t": "경이로운 도시 1",
+   "authors": [
+    "에두아르도 멘도사"
+   ],
+   "status": "protected",
+   "status_note": "에두아르도 멘도사 alive"
+  },
+  {
+   "n": 256,
+   "t": "경이로운 도시 2",
+   "authors": [
+    "에두아르도 멘도사"
+   ],
+   "status": "protected",
+   "status_note": "에두아르도 멘도사 alive"
+  },
+  {
+   "n": 257,
+   "t": "야콥을 둘러싼 추측들",
+   "authors": [
+    "우베 욘존"
+   ],
+   "status": "protected",
+   "status_note": "우베 욘존 died 1984"
+  },
+  {
+   "n": 258,
+   "t": "왕자와 거지",
+   "authors": [
+    "마크 트웨인"
+   ],
+   "status": "pd",
+   "orig_title": "The Prince and the Pauper",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1837",
+   "src_note": null
+  },
+  {
+   "n": 259,
+   "t": "존재하지 않는 기사",
+   "authors": [
+    "이탈로 칼비노"
+   ],
+   "status": "protected",
+   "status_note": "이탈로 칼비노 died 1985"
+  },
+  {
+   "n": 260,
+   "t": "눈먼 암살자 1 (세계문학전집)",
+   "authors": [
+    "마거릿 애트우드"
+   ],
+   "status": "protected",
+   "status_note": "마거릿 애트우드 alive"
+  },
+  {
+   "n": 261,
+   "t": "눈먼 암살자 2 (세계문학전집)",
+   "authors": [
+    "마거릿 애트우드"
+   ],
+   "status": "protected",
+   "status_note": "마거릿 애트우드 alive"
+  },
+  {
+   "n": 262,
+   "t": "베니스의 상인",
+   "authors": [
+    "윌리엄 셰익스피어"
+   ],
+   "status": "pd",
+   "orig_title": "The Merchant of Venice",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/1515",
+   "src_note": null
+  },
+  {
+   "n": 263,
+   "t": "말리나",
+   "authors": [
+    "잉에보르크 바흐만"
+   ],
+   "status": "protected",
+   "status_note": "잉에보르크 바흐만 died 1973"
+  },
+  {
+   "n": 264,
+   "t": "사볼타 사건의 진실",
+   "authors": [
+    "에두아르도 멘도사"
+   ],
+   "status": "protected",
+   "status_note": "에두아르도 멘도사 alive"
+  },
+  {
+   "n": 265,
+   "t": "뒤렌마트 희곡선",
+   "authors": [
+    "프리드리히 뒤렌마트"
+   ],
+   "status": "protected",
+   "status_note": "프리드리히 뒤렌마트 died 1990"
+  },
+  {
+   "n": 266,
+   "t": "이방인",
+   "authors": [
+    "알베르 카뮈"
+   ],
+   "status": "pd",
+   "orig_title": "L'Étranger",
+   "lang": "fr",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20150715",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 267,
+   "t": "페스트",
+   "authors": [
+    "알베르 카뮈"
+   ],
+   "status": "pd",
+   "orig_title": "La Peste",
+   "lang": "fr",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 268,
+   "t": "검은 튤립",
+   "authors": [
+    "알렉상드르 뒤마"
+   ],
+   "status": "pd",
+   "orig_title": "La Tulipe noire",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/1910",
+   "src_note": null
+  },
+  {
+   "n": 269,
+   "t": "베를린 알렉산더 광장 1",
+   "authors": [
+    "알프레트 되블린"
+   ],
+   "status": "pd",
+   "orig_title": "Berlin Alexanderplatz",
+   "lang": "de",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 270,
+   "t": "베를린 알렉산더 광장 2",
+   "authors": [
+    "알프레트 되블린"
+   ],
+   "status": "pd",
+   "orig_title": "Berlin Alexanderplatz",
+   "lang": "de",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 271,
+   "t": "하얀 성",
+   "authors": [
+    "오르한 파묵"
+   ],
+   "status": "protected",
+   "status_note": "오르한 파묵 alive"
+  },
+  {
+   "n": 272,
+   "t": "푸슈킨 선집",
+   "authors": [
+    "알렉산드르 푸시킨"
+   ],
+   "status": "pd",
+   "orig_title": "(selected works)",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Александр_Сергеевич_Пушкин",
+   "src_note": "anthology; ru.wikisource author page"
+  },
+  {
+   "n": 273,
+   "t": "유리알 유희 1",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Das Glasperlenspiel",
+   "lang": "de",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 274,
+   "t": "유리알 유희 2",
+   "authors": [
+    "헤르만 헤세"
+   ],
+   "status": "pd",
+   "orig_title": "Das Glasperlenspiel",
+   "lang": "de",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 275,
+   "t": "픽션들",
+   "authors": [
+    "호르헤 루이스 보르헤스"
+   ],
+   "status": "protected",
+   "status_note": "호르헤 루이스 보르헤스 died 1986"
+  },
+  {
+   "n": 276,
+   "t": "신의 화살",
+   "authors": [
+    "치누아 아체베"
+   ],
+   "status": "protected",
+   "status_note": "치누아 아체베 died 2013"
+  },
+  {
+   "n": 277,
+   "t": "빌헬름 텔·간계와 사랑",
+   "authors": [
+    "프리드리히 실러"
+   ],
+   "status": "pd",
+   "orig_title": "Wilhelm Tell; Kabale und Liebe",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/77182",
+   "src_note": "Kabale und Liebe PG #6498"
+  },
+  {
+   "n": 278,
+   "t": "노인과 바다",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "The Old Man and the Sea",
+   "lang": "en",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20141070",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 279,
+   "t": "무기여 잘 있어라",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "A Farewell to Arms",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/75201",
+   "src_note": null
+  },
+  {
+   "n": 280,
+   "t": "태양은 다시 떠오른다",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "The Sun Also Rises",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/67138",
+   "src_note": null
+  },
+  {
+   "n": 281,
+   "t": "알레프",
+   "authors": [
+    "호르헤 루이스 보르헤스"
+   ],
+   "status": "protected",
+   "status_note": "호르헤 루이스 보르헤스 died 1986"
+  },
+  {
+   "n": 282,
+   "t": "일곱 박공의 집",
+   "authors": [
+    "너새니얼 호손"
+   ],
+   "status": "pd",
+   "orig_title": "The House of the Seven Gables",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/77",
+   "src_note": null
+  },
+  {
+   "n": 283,
+   "t": "에마",
+   "authors": [
+    "제인 오스틴"
+   ],
+   "status": "pd",
+   "orig_title": "Emma",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/158",
+   "src_note": null
+  },
+  {
+   "n": 284,
+   "t": "죄와 벌 1",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Преступление и наказание",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Преступление_и_наказание_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 285,
+   "t": "죄와 벌 2",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Преступление и наказание",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Преступление_и_наказание_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 286,
+   "t": "시련",
+   "authors": [
+    "아서 밀러"
+   ],
+   "status": "protected",
+   "status_note": "아서 밀러 died 2005"
+  },
+  {
+   "n": 287,
+   "t": "모두가 나의 아들",
+   "authors": [
+    "아서 밀러"
+   ],
+   "status": "protected",
+   "status_note": "아서 밀러 died 2005"
+  },
+  {
+   "n": 288,
+   "t": "누구를 위하여 종은 울리나 1",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "For Whom the Bell Tolls",
+   "lang": "en",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20210122",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 289,
+   "t": "누구를 위하여 종은 울리나 2",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "For Whom the Bell Tolls",
+   "lang": "en",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20210122",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 290,
+   "t": "구르브 연락 없다",
+   "authors": [
+    "에두아르도 멘도사"
+   ],
+   "status": "protected",
+   "status_note": "에두아르도 멘도사 alive"
+  },
+  {
+   "n": 291,
+   "t": "데카메론 1",
+   "authors": [
+    "조반니 보카치오"
+   ],
+   "status": "pd",
+   "orig_title": "Decameron",
+   "lang": "it",
+   "src": "https://it.wikisource.org/wiki/Decameron",
+   "src_note": null
+  },
+  {
+   "n": 292,
+   "t": "데카메론 2",
+   "authors": [
+    "조반니 보카치오"
+   ],
+   "status": "pd",
+   "orig_title": "Decameron",
+   "lang": "it",
+   "src": "https://it.wikisource.org/wiki/Decameron",
+   "src_note": null
+  },
+  {
+   "n": 293,
+   "t": "데카메론 3",
+   "authors": [
+    "조반니 보카치오"
+   ],
+   "status": "pd",
+   "orig_title": "Decameron",
+   "lang": "it",
+   "src": "https://it.wikisource.org/wiki/Decameron",
+   "src_note": null
+  },
+  {
+   "n": 294,
+   "t": "나누어진 하늘",
+   "authors": [
+    "크리스타 볼프"
+   ],
+   "status": "protected",
+   "status_note": "크리스타 볼프 died 2011"
+  },
+  {
+   "n": 295,
+   "t": "제브데트 씨와 아들들 1",
+   "authors": [
+    "오르한 파묵"
+   ],
+   "status": "protected",
+   "status_note": "오르한 파묵 alive"
+  },
+  {
+   "n": 296,
+   "t": "제브데트 씨와 아들들 2",
+   "authors": [
+    "오르한 파묵"
+   ],
+   "status": "protected",
+   "status_note": "오르한 파묵 alive"
+  },
+  {
+   "n": 297,
+   "t": "여인의 초상 1",
+   "authors": [
+    "헨리 제임스"
+   ],
+   "status": "pd",
+   "orig_title": "The Portrait of a Lady",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2833",
+   "src_note": "vol. 2 is PG #2834"
+  },
+  {
+   "n": 298,
+   "t": "여인의 초상 2",
+   "authors": [
+    "헨리 제임스"
+   ],
+   "status": "pd",
+   "orig_title": "The Portrait of a Lady",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2834",
+   "src_note": null
+  },
+  {
+   "n": 299,
+   "t": "압살롬, 압살롬!",
+   "authors": [
+    "윌리엄 포크너"
+   ],
+   "status": "pd",
+   "orig_title": "Absalom, Absalom!",
+   "lang": "en",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20190331",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 300,
+   "t": "이상 소설 전집",
+   "authors": [
+    "이상"
+   ],
+   "status": "pd",
+   "orig_title": "(collected fiction: 날개 etc.)",
+   "lang": "ko",
+   "src": "https://ko.wikisource.org/wiki/날개",
+   "src_note": "anthology; 날개 on ko.wikisource"
+  },
+  {
+   "n": 301,
+   "t": "레 미제라블1",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Les Misérables, t. I Fantine",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/17489",
+   "src_note": null
+  },
+  {
+   "n": 302,
+   "t": "레 미제라블2",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Les Misérables, t. II Cosette",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/17493",
+   "src_note": null
+  },
+  {
+   "n": 303,
+   "t": "레 미제라블3",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Les Misérables, t. III Marius",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/17494",
+   "src_note": null
+  },
+  {
+   "n": 304,
+   "t": "레 미제라블4",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Les Misérables, t. IV L'idylle rue Plumet et l'épopée rue Saint-Denis",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/17518",
+   "src_note": null
+  },
+  {
+   "n": 305,
+   "t": "레 미제라블5",
+   "authors": [
+    "빅토르 위고"
+   ],
+   "status": "pd",
+   "orig_title": "Les Misérables, t. V Jean Valjean",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/17519",
+   "src_note": null
+  },
+  {
+   "n": 306,
+   "t": "관객모독",
+   "authors": [
+    "페터 한트케"
+   ],
+   "status": "protected",
+   "status_note": "페터 한트케 alive"
+  },
+  {
+   "n": 307,
+   "t": "더블린 사람들",
+   "authors": [
+    "제임스 조이스"
+   ],
+   "status": "pd",
+   "orig_title": "Dubliners",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2814",
+   "src_note": null
+  },
+  {
+   "n": 308,
+   "t": "에드거 앨런 포 단편선",
+   "authors": [
+    "에드거 앨런 포"
+   ],
+   "status": "pd",
+   "orig_title": "(selected tales)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2147",
+   "src_note": "anthology; The Works of Edgar Allan Poe vols. 1-5 (#2147-#2151)"
+  },
+  {
+   "n": 309,
+   "t": "보이체크·당통의 죽음",
+   "authors": [
+    "게오르크 뷔히너"
+   ],
+   "status": "pd",
+   "orig_title": "Woyzeck; Dantons Tod",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/5322",
+   "src_note": "Dantons Tod PG #5072"
+  },
+  {
+   "n": 310,
+   "t": "노르웨이의 숲 (세계문학전집)",
+   "authors": [
+    "무라카미 하루키"
+   ],
+   "status": "protected",
+   "status_note": "무라카미 하루키 alive"
+  },
+  {
+   "n": 311,
+   "t": "운명론자 자크와 그의 주인",
+   "authors": [
+    "드니 디드로"
+   ],
+   "status": "pd",
+   "orig_title": "Jacques le fataliste et son maître",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/39976",
+   "src_note": null
+  },
+  {
+   "n": 312,
+   "t": "헤밍웨이 단편선 1",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/61085",
+   "src_note": "anthology; In Our Time #61085, Men Without Women #69683; Winner Take Nothing on Faded Page"
+  },
+  {
+   "n": 313,
+   "t": "헤밍웨이 단편선 2",
+   "authors": [
+    "어니스트 헤밍웨이"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/69683",
+   "src_note": "anthology"
+  },
+  {
+   "n": 314,
+   "t": "피라미드",
+   "authors": [
+    "윌리엄 골딩"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 골딩 died 1993"
+  },
+  {
+   "n": 315,
+   "t": "닫힌 방. 악마와 선한 신",
+   "authors": [
+    "장폴 사르트르"
+   ],
+   "status": "protected",
+   "status_note": "장폴 사르트르 died 1980"
+  },
+  {
+   "n": 316,
+   "t": "등대로",
+   "authors": [
+    "버지니아 울프"
+   ],
+   "status": "pd",
+   "orig_title": "To the Lighthouse",
+   "lang": "en",
+   "src": "https://gutenberg.net.au/ebooks01/0100101h.html",
+   "src_note": null
+  },
+  {
+   "n": 317,
+   "t": "한국 희곡선 1",
+   "authors": [],
+   "status": "unknown",
+   "status_note": "catalog lists no authors (anthology of Korean plays); authors not identified"
+  },
+  {
+   "n": 318,
+   "t": "한국 희곡선 2",
+   "authors": [],
+   "status": "unknown",
+   "status_note": "catalog lists no authors (anthology of Korean plays); authors not identified"
+  },
+  {
+   "n": 319,
+   "t": "여자의 일생",
+   "authors": [
+    "기 드 모파상"
+   ],
+   "status": "pd",
+   "orig_title": "Une vie",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/17457",
+   "src_note": null
+  },
+  {
+   "n": 320,
+   "t": "의식",
+   "authors": [
+    "세스 노터봄"
+   ],
+   "status": "protected",
+   "status_note": "세스 노터봄 died 2026"
+  },
+  {
+   "n": 321,
+   "t": "육체의 악마",
+   "authors": [
+    "레몽 라디게"
+   ],
+   "status": "pd",
+   "orig_title": "Le Diable au corps",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/60383",
+   "src_note": null
+  },
+  {
+   "n": 322,
+   "t": "감정 교육 1",
+   "authors": [
+    "귀스타브 플로베르"
+   ],
+   "status": "pd",
+   "orig_title": "L'Éducation sentimentale",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/49773",
+   "src_note": "v. 2 is PG #52893"
+  },
+  {
+   "n": 323,
+   "t": "감정 교육 2",
+   "authors": [
+    "귀스타브 플로베르"
+   ],
+   "status": "pd",
+   "orig_title": "L'Éducation sentimentale",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/52893",
+   "src_note": null
+  },
+  {
+   "n": 324,
+   "t": "불타는 평원",
+   "authors": [
+    "후안 룰포"
+   ],
+   "status": "protected",
+   "status_note": "후안 룰포 died 1986"
+  },
+  {
+   "n": 325,
+   "t": "위대한 몬느",
+   "authors": [
+    "알랭푸르니에"
+   ],
+   "status": "pd",
+   "orig_title": "Le Grand Meaulnes",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/5781",
+   "src_note": null
+  },
+  {
+   "n": 326,
+   "t": "라쇼몬",
+   "authors": [
+    "아쿠타가와 류노스케"
+   ],
+   "status": "pd",
+   "orig_title": "羅生門 (and other stories)",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000879/card127.html",
+   "src_note": null
+  },
+  {
+   "n": 327,
+   "t": "반바지 당나귀",
+   "authors": [
+    "앙리 보스코"
+   ],
+   "status": "protected",
+   "status_note": "앙리 보스코 died 1976"
+  },
+  {
+   "n": 328,
+   "t": "정복자들",
+   "authors": [
+    "앙드레 말로"
+   ],
+   "status": "protected",
+   "status_note": "앙드레 말로 died 1976"
+  },
+  {
+   "n": 329,
+   "t": "우리 동네 아이들 1",
+   "authors": [
+    "나지브 마흐푸즈"
+   ],
+   "status": "protected",
+   "status_note": "나지브 마흐푸즈 died 2006"
+  },
+  {
+   "n": 330,
+   "t": "우리 동네 아이들 2",
+   "authors": [
+    "나지브 마흐푸즈"
+   ],
+   "status": "protected",
+   "status_note": "나지브 마흐푸즈 died 2006"
+  },
+  {
+   "n": 331,
+   "t": "개선문 1",
+   "authors": [
+    "에리히 마리아 레마르크"
+   ],
+   "status": "protected",
+   "status_note": "에리히 마리아 레마르크 died 1970"
+  },
+  {
+   "n": 332,
+   "t": "개선문 2",
+   "authors": [
+    "에리히 마리아 레마르크"
+   ],
+   "status": "protected",
+   "status_note": "에리히 마리아 레마르크 died 1970"
+  },
+  {
+   "n": 333,
+   "t": "사바나의 개미 언덕",
+   "authors": [
+    "치누아 아체베"
+   ],
+   "status": "protected",
+   "status_note": "치누아 아체베 died 2013"
+  },
+  {
+   "n": 334,
+   "t": "게걸음으로",
+   "authors": [
+    "귄터 그라스"
+   ],
+   "status": "protected",
+   "status_note": "귄터 그라스 died 2015"
+  },
+  {
+   "n": 335,
+   "t": "코스모스",
+   "authors": [
+    "비톨트 곰브로비치"
+   ],
+   "status": "protected",
+   "status_note": "비톨트 곰브로비치 died 1969"
+  },
+  {
+   "n": 336,
+   "t": "좁은 문•전원교향곡•배덕자",
+   "authors": [
+    "앙드레 지드"
+   ],
+   "status": "pd",
+   "orig_title": "La Porte étroite; La Symphonie pastorale; L'Immoraliste",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/La_Symphonie_pastorale",
+   "src_note": "L'Immoraliste PG #73058"
+  },
+  {
+   "n": 337,
+   "t": "암 병동 1",
+   "authors": [
+    "알렉산드르 솔제니친"
+   ],
+   "status": "protected",
+   "status_note": "알렉산드르 솔제니친 died 2008"
+  },
+  {
+   "n": 338,
+   "t": "암 병동 2",
+   "authors": [
+    "알렉산드르 솔제니친"
+   ],
+   "status": "protected",
+   "status_note": "알렉산드르 솔제니친 died 2008"
+  },
+  {
+   "n": 339,
+   "t": "피의 꽃잎들",
+   "authors": [
+    "응구기 와 시옹오"
+   ],
+   "status": "protected",
+   "status_note": "응구기 와 시옹오 died 2025"
+  },
+  {
+   "n": 340,
+   "t": "운명",
+   "authors": [
+    "임레 케르테스"
+   ],
+   "status": "protected",
+   "status_note": "임레 케르테스 died 2016"
+  },
+  {
+   "n": 341,
+   "t": "벌거벗은 자와 죽은 자 1",
+   "authors": [
+    "노먼 메일러"
+   ],
+   "status": "protected",
+   "status_note": "노먼 메일러 died 2007"
+  },
+  {
+   "n": 342,
+   "t": "벌거벗은 자와 죽은 자 2",
+   "authors": [
+    "노먼 메일러"
+   ],
+   "status": "protected",
+   "status_note": "노먼 메일러 died 2007"
+  },
+  {
+   "n": 343,
+   "t": "시지프 신화",
+   "authors": [
+    "알베르 카뮈"
+   ],
+   "status": "pd",
+   "orig_title": "Le Mythe de Sisyphe",
+   "lang": "fr",
+   "src": "https://www.fadedpage.com/showbook.php?pid=20160912",
+   "src_note": "Faded Page (Canada)"
+  },
+  {
+   "n": 344,
+   "t": "뇌우",
+   "authors": [
+    "차오위"
+   ],
+   "status": "protected",
+   "status_note": "차오위 died 1996"
+  },
+  {
+   "n": 345,
+   "t": "모옌 중단편선",
+   "authors": [
+    "모옌"
+   ],
+   "status": "protected",
+   "status_note": "모옌 alive"
+  },
+  {
+   "n": 346,
+   "t": "일야서",
+   "authors": [
+    "한사오궁"
+   ],
+   "status": "protected",
+   "status_note": "한사오궁 alive"
+  },
+  {
+   "n": 347,
+   "t": "상속자들",
+   "authors": [
+    "윌리엄 골딩"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 골딩 died 1993"
+  },
+  {
+   "n": 348,
+   "t": "설득",
+   "authors": [
+    "제인 오스틴"
+   ],
+   "status": "pd",
+   "orig_title": "Persuasion",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/105",
+   "src_note": null
+  },
+  {
+   "n": 349,
+   "t": "히로시마 내 사랑",
+   "authors": [
+    "마르그리트 뒤라스"
+   ],
+   "status": "protected",
+   "status_note": "마르그리트 뒤라스 died 1996"
+  },
+  {
+   "n": 350,
+   "t": "오 헨리 단편선",
+   "authors": [
+    "오 헨리"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories)",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2776",
+   "src_note": "anthology"
+  },
+  {
+   "n": 351,
+   "t": "올리버 트위스트 1",
+   "authors": [
+    "찰스 디킨스"
+   ],
+   "status": "pd",
+   "orig_title": "Oliver Twist",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/730",
+   "src_note": null
+  },
+  {
+   "n": 352,
+   "t": "올리버 트위스트 2",
+   "authors": [
+    "찰스 디킨스"
+   ],
+   "status": "pd",
+   "orig_title": "Oliver Twist",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/730",
+   "src_note": null
+  },
+  {
+   "n": 353,
+   "t": "전쟁과 평화 1",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Война и мир",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Война_и_мир_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 354,
+   "t": "전쟁과 평화 2",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Война и мир",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Война_и_мир_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 355,
+   "t": "전쟁과 평화 3",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Война и мир",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Война_и_мир_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 356,
+   "t": "전쟁과 평화 4",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Война и мир",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Война_и_мир_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 357,
+   "t": "다시 찾은 브라이즈헤드",
+   "authors": [
+    "에벌린 워"
+   ],
+   "status": "protected",
+   "status_note": "에벌린 워 died 1966"
+  },
+  {
+   "n": 359,
+   "t": "사양",
+   "authors": [
+    "다자이 오사무"
+   ],
+   "status": "pd",
+   "orig_title": "斜陽",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000035/card1565.html",
+   "src_note": null
+  },
+  {
+   "n": 360,
+   "t": "좌절",
+   "authors": [
+    "임레 케르테스"
+   ],
+   "status": "protected",
+   "status_note": "임레 케르테스 died 2016"
+  },
+  {
+   "n": 362,
+   "t": "닥터 지바고 2",
+   "authors": [
+    "보리스 파스테르나크"
+   ],
+   "status": "pd",
+   "orig_title": "Доктор Живаго",
+   "lang": "ru",
+   "src": null,
+   "src_note": "vol. 1 (n=361) missing from catalog; no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  },
+  {
+   "n": 363,
+   "t": "노생거 사원",
+   "authors": [
+    "제인 오스틴"
+   ],
+   "status": "pd",
+   "orig_title": "Northanger Abbey",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/121",
+   "src_note": null
+  },
+  {
+   "n": 364,
+   "t": "[세계문학전집]개구리",
+   "authors": [
+    "모옌"
+   ],
+   "status": "protected",
+   "status_note": "모옌 alive"
+  },
+  {
+   "n": 365,
+   "t": "마왕",
+   "authors": [
+    "미셸 투르니에"
+   ],
+   "status": "protected",
+   "status_note": "미셸 투르니에 died 2016"
+  },
+  {
+   "n": 366,
+   "t": "맨스필드 파크",
+   "authors": [
+    "제인 오스틴"
+   ],
+   "status": "pd",
+   "orig_title": "Mansfield Park",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/141",
+   "src_note": null
+  },
+  {
+   "n": 367,
+   "t": "이선 프롬",
+   "authors": [
+    "이디스 워튼"
+   ],
+   "status": "pd",
+   "orig_title": "Ethan Frome",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/4517",
+   "src_note": null
+  },
+  {
+   "n": 368,
+   "t": "여름",
+   "authors": [
+    "이디스 워튼"
+   ],
+   "status": "pd",
+   "orig_title": "Summer",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/166",
+   "src_note": null
+  },
+  {
+   "n": 369,
+   "t": "나는 고백한다 1",
+   "authors": [
+    "자우메 카브레"
+   ],
+   "status": "protected",
+   "status_note": "자우메 카브레 alive"
+  },
+  {
+   "n": 370,
+   "t": "나는 고백한다 2",
+   "authors": [
+    "자우메 카브레"
+   ],
+   "status": "protected",
+   "status_note": "자우메 카브레 alive"
+  },
+  {
+   "n": 371,
+   "t": "나는 고백한다 3",
+   "authors": [
+    "자우메 카브레"
+   ],
+   "status": "protected",
+   "status_note": "자우메 카브레 alive"
+  },
+  {
+   "n": 372,
+   "t": "태엽 감는 새 연대기 1",
+   "authors": [
+    "무라카미 하루키"
+   ],
+   "status": "protected",
+   "status_note": "무라카미 하루키 alive"
+  },
+  {
+   "n": 373,
+   "t": "태엽 감는 새 연대기 2",
+   "authors": [
+    "무라카미 하루키"
+   ],
+   "status": "protected",
+   "status_note": "무라카미 하루키 alive"
+  },
+  {
+   "n": 374,
+   "t": "태엽 감는 새 연대기 3",
+   "authors": [
+    "무라카미 하루키"
+   ],
+   "status": "protected",
+   "status_note": "무라카미 하루키 alive"
+  },
+  {
+   "n": 375,
+   "t": "대사들 1",
+   "authors": [
+    "헨리 제임스"
+   ],
+   "status": "pd",
+   "orig_title": "The Ambassadors",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/432",
+   "src_note": null
+  },
+  {
+   "n": 376,
+   "t": "대사들 2",
+   "authors": [
+    "헨리 제임스"
+   ],
+   "status": "pd",
+   "orig_title": "The Ambassadors",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/432",
+   "src_note": null
+  },
+  {
+   "n": 377,
+   "t": "족장의 가을",
+   "authors": [
+    "가브리엘 가르시아 마르케스"
+   ],
+   "status": "protected",
+   "status_note": "가브리엘 가르시아 마르케스 died 2014"
+  },
+  {
+   "n": 379,
+   "t": "모두 다 예쁜 말들",
+   "authors": [
+    "코맥 매카시"
+   ],
+   "status": "protected",
+   "status_note": "코맥 매카시 died 2023"
+  },
+  {
+   "n": 380,
+   "t": "국경을 넘어",
+   "authors": [
+    "코맥 매카시"
+   ],
+   "status": "protected",
+   "status_note": "코맥 매카시 died 2023"
+  },
+  {
+   "n": 381,
+   "t": "평원의 도시들",
+   "authors": [
+    "코맥 매카시"
+   ],
+   "status": "protected",
+   "status_note": "코맥 매카시 died 2023"
+  },
+  {
+   "n": 382,
+   "t": "만년",
+   "authors": [
+    "다자이 오사무"
+   ],
+   "status": "pd",
+   "orig_title": "晩年",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000035/card2288.html",
+   "src_note": "story collection (1936); all 15 stories are separate Aozora cards (葉 card2288, 思ひ出 card1574, 魚服記 card1563, 道化の華 card255, ...)"
+  },
+  {
+   "n": 383,
+   "t": "반항하는 인간",
+   "authors": [
+    "알베르 카뮈"
+   ],
+   "status": "pd",
+   "orig_title": "L'Homme révolté",
+   "lang": "fr",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 384,
+   "t": "악령 1",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Бесы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Бесы_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 385,
+   "t": "악령 2",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Бесы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Бесы_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 386,
+   "t": "악령 3",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Бесы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Бесы_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 387,
+   "t": "태평양을 막는 제방",
+   "authors": [
+    "마르그리트 뒤라스"
+   ],
+   "status": "protected",
+   "status_note": "마르그리트 뒤라스 died 1996"
+  },
+  {
+   "n": 388,
+   "t": "[세계문학전집] 남아 있는 나날",
+   "authors": [
+    "가즈오 이시구로"
+   ],
+   "status": "protected",
+   "status_note": "가즈오 이시구로 alive"
+  },
+  {
+   "n": 389,
+   "t": "앙리 브륄라르의 생애",
+   "authors": [
+    "스탕달"
+   ],
+   "status": "pd",
+   "orig_title": "Vie de Henry Brulard",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/53749",
+   "src_note": "tome 2 is PG #53779"
+  },
+  {
+   "n": 390,
+   "t": "찻집",
+   "authors": [
+    "라오서"
+   ],
+   "status": "protected",
+   "status_note": "라오서 died 1966"
+  },
+  {
+   "n": 391,
+   "t": "태어나지 않은 아이를 위한 기도",
+   "authors": [
+    "임레 케르테스"
+   ],
+   "status": "protected",
+   "status_note": "임레 케르테스 died 2016"
+  },
+  {
+   "n": 392,
+   "t": "서머싯 몸 단편선 1",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 393,
+   "t": "서머싯 몸 단편선 2",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 394,
+   "t": "케이크와 맥주",
+   "authors": [
+    "서머싯 몸"
+   ],
+   "status": "protected",
+   "status_note": "서머싯 몸 died 1965"
+  },
+  {
+   "n": 395,
+   "t": "월든",
+   "authors": [
+    "헨리 데이비드 소로"
+   ],
+   "status": "pd",
+   "orig_title": "Walden",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/205",
+   "src_note": null
+  },
+  {
+   "n": 396,
+   "t": "모래 사나이",
+   "authors": [
+    "E.T.A. 호프만"
+   ],
+   "status": "pd",
+   "orig_title": "Der Sandmann",
+   "lang": "de",
+   "src": "https://de.wikisource.org/wiki/Der_Sandmann",
+   "src_note": null
+  },
+  {
+   "n": 397,
+   "t": "검은 책 1",
+   "authors": [
+    "오르한 파묵"
+   ],
+   "status": "protected",
+   "status_note": "오르한 파묵 alive"
+  },
+  {
+   "n": 398,
+   "t": "검은 책 2",
+   "authors": [
+    "오르한 파묵"
+   ],
+   "status": "protected",
+   "status_note": "오르한 파묵 alive"
+  },
+  {
+   "n": 399,
+   "t": "[세계문학전집]방랑자들",
+   "authors": [
+    "올가 토카르추크"
+   ],
+   "status": "protected",
+   "status_note": "올가 토카르추크 alive"
+  },
+  {
+   "n": 400,
+   "t": "시여, 침을 뱉어라",
+   "authors": [
+    "김수영"
+   ],
+   "status": "protected",
+   "status_note": "김수영 died 1968"
+  },
+  {
+   "n": 401,
+   "t": "환락의 집 1",
+   "authors": [
+    "이디스 워튼"
+   ],
+   "status": "pd",
+   "orig_title": "The House of Mirth",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/284",
+   "src_note": null
+  },
+  {
+   "n": 402,
+   "t": "환락의 집 2",
+   "authors": [
+    "이디스 워튼"
+   ],
+   "status": "pd",
+   "orig_title": "The House of Mirth",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/284",
+   "src_note": null
+  },
+  {
+   "n": 403,
+   "t": "달려라 메로스",
+   "authors": [
+    "다자이 오사무"
+   ],
+   "status": "pd",
+   "orig_title": "走れメロス",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000035/card1567.html",
+   "src_note": null
+  },
+  {
+   "n": 404,
+   "t": "아버지와 자식",
+   "authors": [
+    "이반 세르게예비치 투르게네프"
+   ],
+   "status": "pd",
+   "orig_title": "Отцы и дети",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Отцы_и_дети_(Тургенев)",
+   "src_note": null
+  },
+  {
+   "n": 405,
+   "t": "청부 살인자의 성모",
+   "authors": [
+    "페르난도 바예호"
+   ],
+   "status": "protected",
+   "status_note": "페르난도 바예호 alive"
+  },
+  {
+   "n": 406,
+   "t": "세피아빛 초상",
+   "authors": [
+    "이사벨 아옌데"
+   ],
+   "status": "protected",
+   "status_note": "이사벨 아옌데 alive"
+  },
+  {
+   "n": 407,
+   "t": "[세계문학전집]사기 열전1",
+   "authors": [
+    "사마천"
+   ],
+   "status": "pd",
+   "orig_title": "史記 列傳",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/史記",
+   "src_note": null
+  },
+  {
+   "n": 408,
+   "t": "[세계문학전집]사기 열전2",
+   "authors": [
+    "사마천"
+   ],
+   "status": "pd",
+   "orig_title": "史記 列傳",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/史記",
+   "src_note": null
+  },
+  {
+   "n": 409,
+   "t": "[세계문학전집]사기 열전3",
+   "authors": [
+    "사마천"
+   ],
+   "status": "pd",
+   "orig_title": "史記 列傳",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/史記",
+   "src_note": null
+  },
+  {
+   "n": 410,
+   "t": "[세계문학전집]사기 열전4",
+   "authors": [
+    "사마천"
+   ],
+   "status": "pd",
+   "orig_title": "史記 列傳",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/史記",
+   "src_note": null
+  },
+  {
+   "n": 411,
+   "t": "이상 시 전집",
+   "authors": [
+    "이상"
+   ],
+   "status": "pd",
+   "orig_title": "(collected poems: 오감도 etc.)",
+   "lang": "ko",
+   "src": "https://ko.wikisource.org/wiki/오감도",
+   "src_note": "anthology; some poems originally written in Japanese"
+  },
+  {
+   "n": 412,
+   "t": "어둠 속의 사건",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Une ténébreuse affaire",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Une_ténébreuse_affaire",
+   "src_note": null
+  },
+  {
+   "n": 413,
+   "t": "태평천하",
+   "authors": [
+    "채만식"
+   ],
+   "status": "pd",
+   "orig_title": "태평천하",
+   "lang": "ko",
+   "src": "https://ko.wikisource.org/wiki/태평천하",
+   "src_note": null
+  },
+  {
+   "n": 414,
+   "t": "노스트로모 1",
+   "authors": [
+    "조지프 콘래드"
+   ],
+   "status": "pd",
+   "orig_title": "Nostromo",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2021",
+   "src_note": null
+  },
+  {
+   "n": 415,
+   "t": "노스트로모 2",
+   "authors": [
+    "조지프 콘래드"
+   ],
+   "status": "pd",
+   "orig_title": "Nostromo",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2021",
+   "src_note": null
+  },
+  {
+   "n": 416,
+   "t": "제르미날 1",
+   "authors": [
+    "에밀 졸라"
+   ],
+   "status": "pd",
+   "orig_title": "Germinal",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/5711",
+   "src_note": null
+  },
+  {
+   "n": 417,
+   "t": "제르미날 2",
+   "authors": [
+    "에밀 졸라"
+   ],
+   "status": "pd",
+   "orig_title": "Germinal",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/5711",
+   "src_note": null
+  },
+  {
+   "n": 418,
+   "t": "명인",
+   "authors": [
+    "가와바타 야스나리"
+   ],
+   "status": "protected",
+   "status_note": "가와바타 야스나리 died 1972"
+  },
+  {
+   "n": 419,
+   "t": "핀처 마틴",
+   "authors": [
+    "윌리엄 골딩"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 골딩 died 1993"
+  },
+  {
+   "n": 420,
+   "t": "사라진·샤베르 대령",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Sarrasine; Le Colonel Chabert",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Le_Colonel_Chabert",
+   "src_note": null
+  },
+  {
+   "n": 421,
+   "t": "빅 서",
+   "authors": [
+    "잭 케루악"
+   ],
+   "status": "protected",
+   "status_note": "잭 케루악 died 1969"
+  },
+  {
+   "n": 422,
+   "t": "코뿔소",
+   "authors": [
+    "외젠 이오네스코"
+   ],
+   "status": "protected",
+   "status_note": "외젠 이오네스코 died 1994"
+  },
+  {
+   "n": 423,
+   "t": "블랙박스",
+   "authors": [
+    "아모스 오즈"
+   ],
+   "status": "protected",
+   "status_note": "아모스 오즈 died 2018"
+  },
+  {
+   "n": 424,
+   "t": "고양이 눈 1",
+   "authors": [
+    "마거릿 애트우드"
+   ],
+   "status": "protected",
+   "status_note": "마거릿 애트우드 alive"
+  },
+  {
+   "n": 425,
+   "t": "고양이 눈 2",
+   "authors": [
+    "마거릿 애트우드"
+   ],
+   "status": "protected",
+   "status_note": "마거릿 애트우드 alive"
+  },
+  {
+   "n": 426,
+   "t": "도둑 신부 1",
+   "authors": [
+    "마거릿 애트우드"
+   ],
+   "status": "protected",
+   "status_note": "마거릿 애트우드 alive"
+  },
+  {
+   "n": 427,
+   "t": "도둑 신부 2",
+   "authors": [
+    "마거릿 애트우드"
+   ],
+   "status": "protected",
+   "status_note": "마거릿 애트우드 alive"
+  },
+  {
+   "n": 428,
+   "t": "슈니츨러 작품선",
+   "authors": [
+    "아르투어 슈니츨러"
+   ],
+   "status": "pd",
+   "orig_title": "(selected works)",
+   "lang": "de",
+   "src": "https://de.wikisource.org/wiki/Lieutenant_Gustl",
+   "src_note": "anthology; de.wikisource also has Fräulein Else, Traumnovelle"
+  },
+  {
+   "n": 429,
+   "t": "세계의 끝과 하드보일드 원더랜드 1",
+   "authors": [
+    "무라카미 하루키"
+   ],
+   "status": "protected",
+   "status_note": "무라카미 하루키 alive"
+  },
+  {
+   "n": 430,
+   "t": "세계의 끝과 하드보일드 원더랜드 2",
+   "authors": [
+    "무라카미 하루키"
+   ],
+   "status": "protected",
+   "status_note": "무라카미 하루키 alive"
+  },
+  {
+   "n": 431,
+   "t": "멜랑콜리아 I-II",
+   "authors": [
+    "욘 포세"
+   ],
+   "status": "protected",
+   "status_note": "욘 포세 alive"
+  },
+  {
+   "n": 432,
+   "t": "도적들",
+   "authors": [
+    "프리드리히 실러"
+   ],
+   "status": "pd",
+   "orig_title": "Die Räuber",
+   "lang": "de",
+   "src": "https://www.gutenberg.org/ebooks/47804",
+   "src_note": null
+  },
+  {
+   "n": 433,
+   "t": "예브게니 오네긴·대위의 딸",
+   "authors": [
+    "알렉산드르 푸시킨"
+   ],
+   "status": "pd",
+   "orig_title": "Евгений Онегин; Капитанская дочка",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Евгений_Онегин_(Пушкин)",
+   "src_note": null
+  },
+  {
+   "n": 434,
+   "t": "초대받은 여자 1",
+   "authors": [
+    "시몬 드 보부아르"
+   ],
+   "status": "protected",
+   "status_note": "시몬 드 보부아르 died 1986"
+  },
+  {
+   "n": 435,
+   "t": "초대받은 여자 2",
+   "authors": [
+    "시몬 드 보부아르"
+   ],
+   "status": "protected",
+   "status_note": "시몬 드 보부아르 died 1986"
+  },
+  {
+   "n": 436,
+   "t": "미들마치 1",
+   "authors": [
+    "조지 엘리엇"
+   ],
+   "status": "pd",
+   "orig_title": "Middlemarch",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/145",
+   "src_note": null
+  },
+  {
+   "n": 437,
+   "t": "미들마치 2",
+   "authors": [
+    "조지 엘리엇"
+   ],
+   "status": "pd",
+   "orig_title": "Middlemarch",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/145",
+   "src_note": null
+  },
+  {
+   "n": 438,
+   "t": "이반 일리치의 죽음",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Смерть Ивана Ильича",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Смерть_Ивана_Ильича_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 439,
+   "t": "캔터베리 이야기 1",
+   "authors": [
+    "제프리 초서"
+   ],
+   "status": "pd",
+   "orig_title": "The Canterbury Tales",
+   "lang": "enm",
+   "src": "https://www.gutenberg.org/ebooks/22120",
+   "src_note": "Middle English (Skeat ed.)"
+  },
+  {
+   "n": 440,
+   "t": "캔터베리 이야기 2",
+   "authors": [
+    "제프리 초서"
+   ],
+   "status": "pd",
+   "orig_title": "The Canterbury Tales",
+   "lang": "enm",
+   "src": "https://www.gutenberg.org/ebooks/22120",
+   "src_note": "Middle English (Skeat ed.)"
+  },
+  {
+   "n": 441,
+   "t": "아소무아르(목로주점) 1",
+   "authors": [
+    "에밀 졸라"
+   ],
+   "status": "pd",
+   "orig_title": "L'Assommoir",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/6497",
+   "src_note": null
+  },
+  {
+   "n": 442,
+   "t": "아소무아르(목로주점) 2",
+   "authors": [
+    "에밀 졸라"
+   ],
+   "status": "pd",
+   "orig_title": "L'Assommoir",
+   "lang": "fr",
+   "src": "https://www.gutenberg.org/ebooks/6497",
+   "src_note": null
+  },
+  {
+   "n": 443,
+   "t": "가난한 사람들",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Бедные люди",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Бедные_люди_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 444,
+   "t": "마차오 사전 1",
+   "authors": [
+    "한사오궁"
+   ],
+   "status": "protected",
+   "status_note": "한사오궁 alive"
+  },
+  {
+   "n": 445,
+   "t": "마차오 사전 2",
+   "authors": [
+    "한사오궁"
+   ],
+   "status": "protected",
+   "status_note": "한사오궁 alive"
+  },
+  {
+   "n": 446,
+   "t": "집으로 날아가다",
+   "authors": [
+    "랠프 엘리슨"
+   ],
+   "status": "protected",
+   "status_note": "랠프 엘리슨 died 1994"
+  },
+  {
+   "n": 447,
+   "t": "집으로부터 멀리",
+   "authors": [
+    "피터 케리"
+   ],
+   "status": "protected",
+   "status_note": "피터 케리 alive"
+  },
+  {
+   "n": 448,
+   "t": "바스커빌가의 사냥개",
+   "authors": [
+    "아서 코넌 도일"
+   ],
+   "status": "pd",
+   "orig_title": "The Hound of the Baskervilles",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/2852",
+   "src_note": null
+  },
+  {
+   "n": 449,
+   "t": "사냥꾼의 스케치",
+   "authors": [
+    "이반 세르게예비치 투르게네프"
+   ],
+   "status": "pd",
+   "orig_title": "Записки охотника",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Записки_охотника_(Тургенев)",
+   "src_note": null
+  },
+  {
+   "n": 450,
+   "t": "필경사 바틀비‧선원 빌리 버드",
+   "authors": [
+    "허먼 멜빌"
+   ],
+   "status": "pd",
+   "orig_title": "Bartleby, the Scrivener; Billy Budd, Sailor",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/11231",
+   "src_note": "Billy Budd PG #76513"
+  },
+  {
+   "n": 451,
+   "t": "8월은 악마의 달",
+   "authors": [
+    "에드나 오브라이언"
+   ],
+   "status": "protected",
+   "status_note": "에드나 오브라이언 died 2024"
+  },
+  {
+   "n": 452,
+   "t": "헌등사",
+   "authors": [
+    "다와다 요코"
+   ],
+   "status": "protected",
+   "status_note": "다와다 요코 alive"
+  },
+  {
+   "n": 453,
+   "t": "색, 계",
+   "authors": [
+    "장아이링"
+   ],
+   "status": "protected",
+   "status_note": "장아이링 died 1995"
+  },
+  {
+   "n": 454,
+   "t": "겨울 여행",
+   "authors": [
+    "자우메 카브레"
+   ],
+   "status": "protected",
+   "status_note": "자우메 카브레 alive"
+  },
+  {
+   "n": 455,
+   "t": "기억의 빛",
+   "authors": [
+    "마이클 온다치"
+   ],
+   "status": "protected",
+   "status_note": "마이클 온다치 alive"
+  },
+  {
+   "n": 456,
+   "t": "표범",
+   "authors": [
+    "주세페 토마시 디 람페두사"
+   ],
+   "status": "pd",
+   "orig_title": "Il Gattopardo",
+   "lang": "it",
+   "src": null,
+   "src_note": "published posthumously 1958; not found on listed hosts"
+  },
+  {
+   "n": 457,
+   "t": "크리스마스 캐럴",
+   "authors": [
+    "찰스 디킨스"
+   ],
+   "status": "pd",
+   "orig_title": "A Christmas Carol",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/46",
+   "src_note": null
+  },
+  {
+   "n": 458,
+   "t": "버진 수어사이드",
+   "authors": [
+    "제프리 유제니디스"
+   ],
+   "status": "protected",
+   "status_note": "제프리 유제니디스 alive"
+  },
+  {
+   "n": 459,
+   "t": "미들섹스 1",
+   "authors": [
+    "제프리 유제니디스"
+   ],
+   "status": "protected",
+   "status_note": "제프리 유제니디스 alive"
+  },
+  {
+   "n": 460,
+   "t": "미들섹스 2",
+   "authors": [
+    "제프리 유제니디스"
+   ],
+   "status": "protected",
+   "status_note": "제프리 유제니디스 alive"
+  },
+  {
+   "n": 461,
+   "t": "사랑에 대하여",
+   "authors": [
+    "안톤 체호프"
+   ],
+   "status": "pd",
+   "orig_title": "О любви (and other stories)",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/О_любви_(Чехов)",
+   "src_note": null
+  },
+  {
+   "n": 462,
+   "t": "나?",
+   "authors": [
+    "페터 플람"
+   ],
+   "status": "protected",
+   "status_note": "페터 플람 died 1963"
+  },
+  {
+   "n": 463,
+   "t": "지킬 박사와 하이드 씨의 기이한 사건",
+   "authors": [
+    "로버트 루이스 스티븐슨"
+   ],
+   "status": "pd",
+   "orig_title": "Strange Case of Dr Jekyll and Mr Hyde",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/43",
+   "src_note": null
+  },
+  {
+   "n": 464,
+   "t": "박지원 소설선",
+   "authors": [
+    "박지원"
+   ],
+   "status": "pd",
+   "orig_title": "(selected stories: 양반전, 허생전 etc.)",
+   "lang": "lzh",
+   "src": "https://ko.wikisource.org/wiki/양반전",
+   "src_note": "anthology"
+  },
+  {
+   "n": 465,
+   "t": "안과 겉‧결혼‧여름",
+   "authors": [
+    "알베르 카뮈"
+   ],
+   "status": "pd",
+   "orig_title": "L'Envers et l'Endroit; Noces; L'Été",
+   "lang": "fr",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 466,
+   "t": "소중한 저주",
+   "authors": [
+    "제럴드 머네인"
+   ],
+   "status": "protected",
+   "status_note": "제럴드 머네인 alive"
+  },
+  {
+   "n": 467,
+   "t": "향성",
+   "authors": [
+    "나탈리 사로트"
+   ],
+   "status": "protected",
+   "status_note": "나탈리 사로트 died 1999"
+  },
+  {
+   "n": 468,
+   "t": "퀴어",
+   "authors": [
+    "윌리엄 S. 버로스"
+   ],
+   "status": "protected",
+   "status_note": "윌리엄 S. 버로스 died 1997"
+  },
+  {
+   "n": 469,
+   "t": "악수도 없이 헤어졌다",
+   "authors": [
+    "피천득"
+   ],
+   "status": "protected",
+   "status_note": "피천득 died 2007"
+  },
+  {
+   "n": 471,
+   "t": "쓰가루",
+   "authors": [
+    "다자이 오사무"
+   ],
+   "status": "pd",
+   "orig_title": "津軽",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000035/card2282.html",
+   "src_note": null
+  },
+  {
+   "n": 472,
+   "t": "사람은 무엇으로 사는가",
+   "authors": [
+    "레프 니콜라예비치 톨스토이"
+   ],
+   "status": "pd",
+   "orig_title": "Чем люди живы",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Чем_люди_живы_(Толстой)",
+   "src_note": null
+  },
+  {
+   "n": 473,
+   "t": "도련님",
+   "authors": [
+    "나쓰메 소세키"
+   ],
+   "status": "pd",
+   "orig_title": "坊っちゃん",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000148/card752.html",
+   "src_note": null
+  },
+  {
+   "n": 474,
+   "t": "골짜기의 백합",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Le Lys dans la vallée",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Le_Lys_dans_la_vallée",
+   "src_note": null
+  },
+  {
+   "n": 476,
+   "t": "레볼루셔너리 로드",
+   "authors": [
+    "리처드 예이츠"
+   ],
+   "status": "protected",
+   "status_note": "리처드 예이츠 died 1992"
+  },
+  {
+   "n": 477,
+   "t": "처형인의 노래 1",
+   "authors": [
+    "노먼 메일러"
+   ],
+   "status": "protected",
+   "status_note": "노먼 메일러 died 2007"
+  },
+  {
+   "n": 478,
+   "t": "처형인의 노래 2",
+   "authors": [
+    "노먼 메일러"
+   ],
+   "status": "protected",
+   "status_note": "노먼 메일러 died 2007"
+  },
+  {
+   "n": 479,
+   "t": "금색야차",
+   "authors": [
+    "오자키 고요"
+   ],
+   "status": "pd",
+   "orig_title": "金色夜叉",
+   "lang": "ja",
+   "src": "https://www.aozora.gr.jp/cards/000091/card522.html",
+   "src_note": null
+  },
+  {
+   "n": 480,
+   "t": "노스탈지아",
+   "authors": [
+    "미르체아 커르터레스쿠"
+   ],
+   "status": "protected",
+   "status_note": "미르체아 커르터레스쿠 alive"
+  },
+  {
+   "n": 481,
+   "t": "명심보감",
+   "authors": [
+    "범입본"
+   ],
+   "status": "pd",
+   "orig_title": "明心寶鑑",
+   "lang": "lzh",
+   "src": "https://zh.wikisource.org/wiki/明心寶鑑",
+   "src_note": null
+  },
+  {
+   "n": 484,
+   "t": "댈러웨이 부인",
+   "authors": [
+    "버지니아 울프"
+   ],
+   "status": "pd",
+   "orig_title": "Mrs. Dalloway",
+   "lang": "en",
+   "src": "https://www.gutenberg.org/ebooks/71865",
+   "src_note": null
+  },
+  {
+   "n": 485,
+   "t": "올빼미의 낮",
+   "authors": [
+    "레오나르도 샤샤",
+    "이현경"
+   ],
+   "status": "protected",
+   "status_note": "레오나르도 샤샤 died 1989"
+  },
+  {
+   "n": 486,
+   "t": "잃어버린 환상 1",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Illusions perdues",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Illusions_perdues",
+   "src_note": null
+  },
+  {
+   "n": 487,
+   "t": "잃어버린 환상 2",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Illusions perdues",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Illusions_perdues",
+   "src_note": null
+  },
+  {
+   "n": 488,
+   "t": "잃어버린 환상 3",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Illusions perdues",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Illusions_perdues",
+   "src_note": null
+  },
+  {
+   "n": 489,
+   "t": "사교계의 영광과 비참 1",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Splendeurs et misères des courtisanes",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Splendeurs_et_misères_des_courtisanes",
+   "src_note": null
+  },
+  {
+   "n": 490,
+   "t": "사교계의 영광과 비참 2",
+   "authors": [
+    "오노레 드 발자크"
+   ],
+   "status": "pd",
+   "orig_title": "Splendeurs et misères des courtisanes",
+   "lang": "fr",
+   "src": "https://fr.wikisource.org/wiki/Splendeurs_et_misères_des_courtisanes",
+   "src_note": null
+  },
+  {
+   "n": 491,
+   "t": "모범소설 1",
+   "authors": [
+    "미겔 데 세르반테스"
+   ],
+   "status": "pd",
+   "orig_title": "Novelas ejemplares",
+   "lang": "es",
+   "src": "https://www.gutenberg.org/ebooks/61202",
+   "src_note": null
+  },
+  {
+   "n": 492,
+   "t": "모범소설 2",
+   "authors": [
+    "미겔 데 세르반테스"
+   ],
+   "status": "pd",
+   "orig_title": "Novelas ejemplares",
+   "lang": "es",
+   "src": "https://www.gutenberg.org/ebooks/61202",
+   "src_note": null
+  },
+  {
+   "n": 493,
+   "t": "패싱",
+   "authors": [
+    "넬라 라슨"
+   ],
+   "status": "protected",
+   "status_note": "넬라 라슨 died 1964"
+  },
+  {
+   "n": 494,
+   "t": "사건",
+   "authors": [
+    "아니 에르노"
+   ],
+   "status": "protected",
+   "status_note": "아니 에르노 alive"
+  },
+  {
+   "n": 496,
+   "t": "바라모",
+   "authors": [
+    "세사르 아이라"
+   ],
+   "status": "protected",
+   "status_note": "세사르 아이라 alive"
+  },
+  {
+   "n": 497,
+   "t": "백치 1",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Идиот",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Идиот_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 498,
+   "t": "백치 2",
+   "authors": [
+    "표도르 도스토옙스키"
+   ],
+   "status": "pd",
+   "orig_title": "Идиот",
+   "lang": "ru",
+   "src": "https://ru.wikisource.org/wiki/Идиот_(Достоевский)",
+   "src_note": null
+  },
+  {
+   "n": 499,
+   "t": "암호 해독자",
+   "authors": [
+    "마이자",
+    "김택규"
+   ],
+   "status": "protected",
+   "status_note": "마이자 alive"
+  },
+  {
+   "n": 500,
+   "t": "압록강은 흐른다",
+   "authors": [
+    "이미륵"
+   ],
+   "status": "pd",
+   "orig_title": "Der Yalu fließt",
+   "lang": "de",
+   "src": null,
+   "src_note": "not found on listed hosts"
+  },
+  {
+   "n": 501,
+   "t": "밀회",
+   "authors": [
+    "아베 코보"
+   ],
+   "status": "protected",
+   "status_note": "아베 코보 died 1993"
+  },
+  {
+   "n": 502,
+   "t": "순수",
+   "authors": [
+    "가브리엘레 단눈치오"
+   ],
+   "status": "pd",
+   "orig_title": "L'innocente",
+   "lang": "it",
+   "src": "https://www.gutenberg.org/ebooks/22642",
+   "src_note": null
+  },
+  {
+   "n": 506,
+   "t": "유년의 추운 밤",
+   "authors": [
+    "테제르 외즐뤼"
+   ],
+   "status": "protected",
+   "status_note": "테제르 외즐뤼 died 1986"
+  },
+  {
+   "n": 511,
+   "t": "신들의 숲",
+   "authors": [
+    "발리스 스루오가"
+   ],
+   "status": "pd",
+   "orig_title": "Dievų miškas",
+   "lang": "lt",
+   "src": null,
+   "src_note": "no original-language full text confirmed on PG, PGA, Faded Page, Aozora or Wikisource"
+  }
+ ]
+}

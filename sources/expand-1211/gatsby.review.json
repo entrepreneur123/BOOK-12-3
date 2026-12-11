@@ -1,0 +1,248 @@
+{
+ "id": "gatsby",
+ "verdicts": [
+  {
+   "ch": 0,
+   "p": 2,
+   "verdict": "fix",
+   "problems": [
+    "군더더기: 낡은 닷지·핀란드 여자 문장은 흐름에 도움이 안 돼 뺌",
+    "'3대째 자리를 지켜 온 넉넉한 집안'은 prominent, well-to-do를 살려 '이름난 넉넉한 집안'으로"
+   ],
+   "new": "우리 캐러웨이 집안은 중서부의 한 도시에서 3대째 이름난 넉넉한 집안이고, 아버지는 종조부가 시작한 철물 도매업을 지금도 이어 간다. 1915년에 뉴헤이븐에서 대학을 마치고 전쟁에 다녀오자 ⟦중서부는 이제 세상의 따뜻한 중심이 아니라 우주의 너덜너덜한 가장자리처럼 보였다|Instead of being the warm centre of the world, the Middle West now seemed like the ragged edge of the universe⟧. 그래서 동부로 가 채권 일을 배우기로 하고, 1922년 봄 뉴욕 근교의 낡은 방갈로에 짐을 풀었다. 아버지가 1년 동안 돈을 대 주기로 한 터였다. 회사의 젊은 동료와 통근할 만한 동네에 집을 같이 얻기로 했는데, 그가 막판에 워싱턴으로 발령이 나는 바람에 나 혼자 시골로 나온 것이다. 외롭던 어느 아침, 나보다 늦게 온 남자가 길에서 나를 세웠다. ⟦“웨스트에그 마을엔 어떻게 가나요?”|How do you get to West Egg village?⟧ ⟦나는 길을 알려 주었다. 그리고 걸음을 옮기면서 나는 더는 외롭지 않았다.|I told him. And as I walked on I was lonely no longer.⟧"
+  },
+  {
+   "ch": 0,
+   "p": 3,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 0,
+   "p": 4,
+   "verdict": "fix",
+   "problems": [
+    "순서 어긋남: 톰의 재산·폴로 이야기가 '미식축구 스타였던 톰' 소개보다 앞에 와서 어색함 → 원작 순서대로 미식축구 문장 뒤로",
+    "'바람 불고 따뜻한 저녁…이스트에그로 건너갔다'가 문단 첫 문장(저녁 먹으러 간 날)과 겹침 → '거의 모르는 사이'를 시카고 문장에 합침",
+    "'떠돌던 참이었다'는 동부에 온 지금과 시제가 어긋남"
+   ],
+   "new": "그 여름의 이야기는 내가 만 건너편, 세련된 쪽인 이스트에그의 톰 뷰캐넌 부부 집에 저녁을 먹으러 간 날 시작된다. 톰의 아내 데이지는 내 먼 사촌이었고, 톰과는 대학 때부터 알았다. 전쟁 직후 시카고에서 두 사람과 이틀을 지낸 적은 있지만, 사실 거의 모르는 사이였다. 부부는 별 까닭도 없이 프랑스에서 1년을 보내고, 폴로를 하고 부자들끼리 어울리는 곳을 찾아 이리저리 떠돈 끝에 이곳에 왔다. 미식축구 스타였던 톰은 ⟦스물한 살에 너무도 날카롭고 좁은 탁월함에 이르러, 그 뒤의 모든 것이 맥 빠진 결말처럼 느껴지는 그런 사람|one of those men who reach such an acute limited excellence at twenty-one that everything afterward savours of anticlimax⟧이었다. 집안이 어마어마한 부자여서, 시카고를 떠나 동부로 올 때는 폴로 말을 한 무리나 끌고 왔다. 서른의 그는 승마복 차림으로 현관에 버티고 서 있었다. ⟦그것은 엄청난 힘을 휘두를 수 있는 몸이었다. 잔인한 몸.|It was a body capable of enormous leverage—a cruel body.⟧"
+  },
+  {
+   "ch": 0,
+   "p": 5,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 0,
+   "p": 6,
+   "verdict": "fix",
+   "problems": [
+    "중복: '균형을 잡던 아가씨의 성이 베이커라고' 문장은 같은 문단 끝의 old 문장 '소파의 다른 여자, 베이커 양'과 겹쳐 뺌"
+   ],
+   "new": "데이지가 웃으며 말했다. ⟦“나 행, 행복해서 마비될 것 같아.”|I’m p-paralysed with happiness.⟧ 그녀는 내 손을 잡고 내 얼굴을 올려다보며, 세상에서 이렇게 보고 싶던 사람은 없었다는 듯이 굴었다. 그것이 그녀의 방식이었다. ⟦그것은 귀가 오르내림을 따라가게 되는 목소리, 말 한마디 한마디가 다시는 연주되지 않을 음표의 배열인 것만 같은 목소리였다.|It was the kind of voice that the ear follows up and down, as if each speech is an arrangement of notes that will never be played again.⟧ 그녀는 세 살 난 딸이 있다며 꼭 봐야 한다고 했다. 방 안을 서성이던 톰이 내 어깨에 손을 얹었다. ⟦“요즘 뭐 하나, 닉?”|What you doing, Nick?⟧ 채권 일을 한다고 하자 그는 내가 다니는 회사 이름을 듣고는 들어 본 적도 없다고 잘라 말했다. 소파의 다른 여자, 베이커 양이 웨스트에그라면 개츠비를 알겠다고 하자 데이지가 되물었다. ⟦“개츠비? 어떤 개츠비?”|Gatsby?” demanded Daisy. “What Gatsby?⟧"
+  },
+  {
+   "ch": 0,
+   "p": 7,
+   "verdict": "fix",
+   "problems": [
+    "'다른 인종들에게 잠겨 버린다'는 원문에 없는 말을 덧붙인 풀이 → 원문대로 책 이름(고더드 『유색 제국의 발흥』)과 '백인이 완전히 잠겨 버린다'로"
+   ],
+   "new": "식탁에서 데이지는 촛불을 손가락으로 꺼 버리고 말했다. ⟦“두 주만 있으면 1년 중 가장 긴 날이야.”|In two weeks it’ll be the longest day in the year.⟧ ⟦“나는 늘 1년 중 가장 긴 날을 기다리다가 놓쳐.”|I always watch for the longest day in the year and then miss it.⟧ 그러고는 멍든 새끼손가락 마디를 내보이며 톰이 그랬다고 했다. 일부러 그런 건 아니겠지만, 짐승 같은 덩치와 결혼한 대가라고. 얼마 뒤 톰은 문명이 산산조각 나고 있다며 불쑥 언성을 높이더니, 고더드라는 사람이 쓴 『유색 제국의 발흥』을 읽어 봤느냐며, 정신 차리지 않으면 백인이 완전히 잠겨 버린다고 열을 냈다."
+  },
+  {
+   "ch": 0,
+   "p": 8,
+   "verdict": "fix",
+   "problems": [
+    "군더더기: '장미 같다' 대목은 why(다툼 맥락)와 무관하고 톰→데이지 퇴장 흐름을 끊음 → 뺌. 엿듣기·'다들 아는 줄 알았다'는 원문 그대로라 둠"
+   ],
+   "new": "전화가 울렸고, 집사가 귓속말을 하자 톰은 말없이 안으로 들어갔다. 데이지도 곧 냅킨을 던지고 들어갔다. 안쪽 방에서 낮고 격한 목소리가 웅얼웅얼 새어 나왔고, 베이커 양은 부끄러운 기색도 없이 몸을 내밀어 엿들었다. 무슨 일이 있느냐는 내 물음에 그녀는 정말 모르느냐고, 다들 아는 줄 알았다며 놀랐다. 베이커 양이 머뭇거리며 말했다. ⟪!⟦“톰한테 뉴욕에 어떤 여자가 있어요.”|Tom’s got some woman in New York.⟧⟫ ⟦“그 여자도 저녁 식사 시간엔 전화하지 않을 정도의 예의는 있어야죠. 안 그래요?”|She might have the decency not to telephone him at dinner time. Don’t you think?⟧ 두 사람이 돌아온 뒤 전화가 또 울렸다. ⟦내 본능은 당장 경찰에 전화하라는 쪽이었다.|my own instinct was to telephone immediately for the police.⟧"
+  },
+  {
+   "ch": 0,
+   "p": 9,
+   "verdict": "fix",
+   "problems": [
+    "첫 문장이 길고 뒤 old 문장 '현관 앞에서'와 겹침 → 톰·베이커 양 서재 이야기를 빼고 짧게"
+   ],
+   "new": "식탁을 떠난 뒤 나는 데이지를 따라 베란다를 돌아 나가 어둑한 고리버들 긴 의자에 나란히 앉았다. ⟦“우리 서로 잘 모르잖아, 닉.” 그녀가 불쑥 말했다. “사촌이긴 해도.”|We don’t know each other very well, Nick,” she said suddenly. “Even if we are cousins.⟧ 나는 전쟁에서 돌아오지 못해 그녀의 결혼식에도 가지 못했다. 그녀는 그동안 아주 힘들었고 이제는 모든 것에 냉소적이라고 했다. 현관 앞에서 데이지는 딸이 태어나던 날 이야기를 했다. 톰은 어디 있는지도 몰랐고, 딸이라는 말을 듣고 그녀는 고개를 돌려 울었다. ⟦“‘좋아,’ 내가 말했지. ‘딸이라서 기뻐. 그리고 이 애가 바보였으면 좋겠어. 그게 이 세상에서 여자애가 될 수 있는 최선이야. 아름답고 귀여운 바보.’”|All right,’ I said, ‘I’m glad it’s a girl. And I hope she’ll be a fool—that’s the best thing a girl can be in this world, a beautiful little fool.⟧ ⟦그녀의 목소리가 끊기고 더는 내 관심과 믿음을 붙들지 않게 된 순간, 나는 그녀가 한 말이 근본적으로 진실하지 않다는 것을 느꼈다.|The instant her voice broke off, ceasing to compel my attention, my belief, I felt the basic insincerity of what she had said.⟧ 아니나 다를까, 곧 그녀는 자기와 톰만 속한 꽤 고상한 비밀 결사의 회원임을 밝히기라도 한 듯, 아름다운 얼굴에 득의의 웃음을 띠고 나를 보았다."
+  },
+  {
+   "ch": 0,
+   "p": 10,
+   "verdict": "fix",
+   "problems": [
+    "'마침 데이지가, 그녀는 … 일러 준 참이었다' 문장이 비문에 가까움 → 고침(원문: 웨스트체스터 대회)",
+    "'주말마다'는 원문 lots of weekends보다 센 단정 → '주말이면 자주'"
+   ],
+   "new": "베이커 양이 자러 일어설 때에야 나는 그녀가 스포츠 화보에서 여러 번 본 조던 베이커라는 것을 알았다. 조던은 내일 웨스트체스터에서 골프 대회에 나간다고 데이지가 일러 준 참이었다. 그녀에 대해 들은 불쾌한 이야기도 있었는데, 무엇이었는지는 잊었다. 데이지는 조던이 올여름 주말이면 자주 여기 와 있을 테니 우리 둘을 엮어 주겠다고 했고, 루이빌에서 조던과 소녀 시절을 함께 보냈다고 했다. 떠나려는 내게 부부는 내가 고향의 어떤 아가씨와 약혼했다고 들었다고 했다. 약혼한 적은 없었다. 그 소문도 내가 동부로 온 까닭의 하나였다. 차를 몰고 돌아오면서 나는 ⟦데이지가 할 일은 아이를 품에 안고 집을 뛰쳐나오는 것|the thing for Daisy to do was to rush out of the house, child in arms⟧이라고 생각했다. 그러나 그녀에겐 그럴 생각이 없어 보였다."
+  },
+  {
+   "ch": 0,
+   "p": 11,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 2,
+   "verdict": "fix",
+   "problems": [
+    "'반 시간이나'는 원문 as long as half an hour(길게는)보다 단정적 → '길게는 반 시간 동안'",
+    "군더더기: 카페 일화는 앞 문장(어디서나 도는 이야기)과 같은 말이라 뺌"
+   ],
+   "new": "재의 계곡 한쪽에는 작고 더러운 강이 흘러, 바지선이 지나도록 도개교를 올리면 기다리는 기차의 승객들은 길게는 반 시간 동안 이 음산한 풍경을 바라봐야 했다. 기차는 이곳에서 늘 적어도 1분은 멈춰 섰다. ⟦내가 톰 뷰캐넌의 정부를 처음 만난 것도 그 때문이었다.|it was because of this that I first met Tom Buchanan’s mistress.⟧ 톰에게 여자가 있다는 건 그를 아는 곳이면 어디서나 도는 이야기였다. 나는 그녀가 궁금하긴 했어도 만나고 싶지는 않았다. 어느 일요일 오후 톰과 뉴욕행 기차를 탔는데, 기차가 서자 그는 내 팔꿈치를 잡고 말 그대로 나를 끌어내렸다. ⟦“내리자고.” 그가 우겼다. “내 여자를 소개해 주고 싶어.”|We’re getting off,” he insisted. “I want you to meet my girl.⟧"
+  },
+  {
+   "ch": 1,
+   "p": 3,
+   "verdict": "fix",
+   "problems": [
+    "군더더기: 포드 고물 문장은 이미 긴 문단에 분위기만 더함 → 뺌. 머틀 외모·잿가루 대비는 원문 그대로라 둠"
+   ],
+   "new": "황무지 가장자리에 ‘수리. 조지 B. 윌슨. 자동차 매매.’라는 간판을 단 정비소가 있었다. 주인이 걸레에 손을 닦으며 나타났다. ⟦그는 금발에 기운 없고 핏기 없는, 어렴풋이 잘생긴 남자였다.|He was a blond, spiritless man, anaemic, and faintly handsome.⟧ ⟦우리를 보자 그의 연한 파란 눈에 축축한 희망의 빛이 떠올랐다.|When he saw us a damp gleam of hope sprang into his light blue eyes.⟧ ⟦“그 차는 언제 파실 겁니까?”|When are you going to sell me that car?⟧ 톰은 다음 주라고 했다. 그때 계단을 내려온 한 여자가 문간에 섰다. 삼십 대 중반에 살집이 조금 있는 여자로, 짙은 파란색 물방울무늬 크레이프드신 드레스를 입고 있었다. 얼굴에 아름다운 구석은 하나도 없었다. ⟦몸의 신경이 쉼 없이 불씨처럼 타고 있는 듯, 그녀에게서는 한눈에 알아볼 수 있는 생기가 느껴졌다.|there was an immediately perceptible vitality about her as if the nerves of her body were continually smouldering.⟧ ⟦그녀는 천천히 미소 짓고는, 남편이 유령이라도 되는 듯 그를 지나쳐 걸어와 톰의 눈을 똑바로 바라보며 악수했다.|She smiled slowly and, walking through her husband as if he were a ghost, shook hands with Tom, looking him flush in the eye.⟧ 의자를 가져오라는 아내의 말에 윌슨은 사무실로 가면서 ⟦곧장 벽의 시멘트 빛깔 속으로 섞여 들었다|mingling immediately with the cement colour of the walls⟧. 하얀 잿가루가 그 근방의 모든 것을 덮듯 그의 짙은 양복과 옅은 머리칼을 덮고 있었다. 그의 아내만은 예외였다. 그녀는 톰 곁으로 바짝 다가섰다."
+  },
+  {
+   "ch": 1,
+   "p": 4,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 5,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 6,
+   "verdict": "fix",
+   "problems": [
+    "군더더기: 캐서린 외모 묘사(머리·분칠·팔찌)가 길어 문단 중심(머틀의 변신)을 가림 → 핵심만"
+   ],
+   "new": "머틀의 동생 캐서린과 이웃 부부가 왔다. 캐서린은 서른쯤 된 호리호리하고 세상 물정에 밝은 여자였다. 아래층에 사는 맥키 씨는 창백하고 여성스러운 사진사였다. 크림색 드레스로 갈아입자 머틀은 사람까지 달라졌다. ⟦정비소에서 그토록 눈에 띄던 강렬한 생기는 위압적인 오만으로 바뀌어 있었다.|The intense vitality that had been so remarkable in the garage was converted into impressive hauteur.⟧ ⟦그녀가 부풀어 오를수록 방은 그녀 주위로 점점 작아졌고, 마침내 그녀는 연기 자욱한 공기 속에서 시끄럽게 삐걱거리는 축 위를 빙빙 도는 것처럼 보였다.|as she expanded the room grew smaller around her, until she seemed to be revolving on a noisy, creaking pivot through the smoky air.⟧"
+  },
+  {
+   "ch": 1,
+   "p": 7,
+   "verdict": "fix",
+   "problems": [
+    "'자기라면 당장 이혼하고 서로 결혼하겠다'는 캐서린 자신이 이혼한다는 뜻으로 읽힘 → 원문 If I was them대로 '자기가 저 둘이라면'"
+   ],
+   "new": "캐서린은 내 옆집 개츠비의 파티에 가 본 적이 있었다. 그가 빌헬름 황제의 조카나 사촌이라는 소문이 있다며 무섭다고 했다. 그 많은 돈도 다 거기서 나온다는 것이었다. 그러더니 내 쪽으로 몸을 기울였다. ⟦“둘 다 자기 배우자를 못 견뎌 해요.”|Neither of them can stand the person they’re married to.⟧ 그녀는 머틀과 톰을 번갈아 보며, 자기가 저 둘이라면 당장 이혼하고 서로 결혼하겠다고 했다. 그러고는 톰의 아내가 가톨릭이라 이혼을 인정하지 않아서 톰과 머틀이 못 합친다고 속삭였다. ⟦데이지는 가톨릭이 아니었고, 나는 그 거짓말의 정교함에 조금 충격을 받았다.|Daisy was not a Catholic, and I was a little shocked at the elaborateness of the lie.⟧"
+  },
+  {
+   "ch": 1,
+   "p": 8,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 9,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 10,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 11,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 2,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 3,
+   "verdict": "fix",
+   "problems": [
+    "군더더기: 통근 기차 얼굴, '데이지네 저녁 자리에서 만났던 그 골프 선수…결승에서 진 참' 문장은 빼도 흐름이 같음(조던은 이름으로 이미 이어짐). 특히 신원 문장이 '개츠비 이야기가 오갔다' 뒤에 와 순서가 어색함. 칵테일 테이블·독일 스파이 소문은 원문 그대로라 둠"
+   ],
+   "new": "일곱 시가 조금 지나 나는 흰 플란넬 차림으로 그의 잔디밭에 건너갔다. 주인이 어디 있느냐고 물으면 다들 놀란 눈으로 모른다고 했다. 나는 혼자 온 남자가 외톨이로 보이지 않고 서성일 수 있는 유일한 곳, 칵테일 테이블 쪽으로 슬그머니 물러났다. 그때 조던 베이커가 나타났고, 그녀와 앉은 테이블에서는 개츠비 이야기가 오갔다. ⟦“누가 그러는데, 그 사람 예전에 사람을 죽인 적이 있대요.”|Somebody told me they thought he killed a man once.⟧ 누구는 그가 전쟁 때 독일 스파이였다고 했고, 또 누구는 그때 그는 미군에 있었으니 그럴 리 없다고 했다. ⟦그가 불러일으킨 낭만적 추측이 어느 정도였는지는, 이 세상에 굳이 속삭일 만한 것을 별로 찾지 못한 사람들조차 그에 대해 속삭였다는 사실이 증명했다.|It was testimony to the romantic speculation he inspired that there were whispers about him from those who had found little that it was necessary to whisper about in this world.⟧"
+  },
+  {
+   "ch": 2,
+   "p": 4,
+   "verdict": "fix",
+   "problems": [
+    "'주인을 찾으러 가자고 했다' 바로 뒤 old 문장이 '주인을 찾아 들어간'으로 시작해 겹침 → '자리에서 일어났다'로"
+   ],
+   "new": "첫 번째 저녁 식사가 나오자 조던은 나를 정원 건너편 자기 일행의 테이블로 데려갔다. 이스트에그에서 온 사람들로, 웨스트에그를 내려다보며 그 요란한 흥겨움에 물들지 않으려 점잔을 빼고 있었다. 반 시간쯤 지나 조던은 너무 점잖아서 못 견디겠다며 자리에서 일어났다. 주인을 찾아 들어간 고딕풍 서재에서는, 거대한 올빼미 눈 같은 안경을 쓴 뚱뚱한 중년 남자가 취한 채 책장을 노려보다가, 우리에게 책들이 진짜라고 했다. ⟦“완전히 진짜예요. 페이지도 있고 다 있어요. 나는 그럴듯하고 튼튼한 판지일 줄 알았거든.”|Absolutely real—have pages and everything. I thought they’d be a nice durable cardboard.⟧"
+  },
+  {
+   "ch": 2,
+   "p": 5,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 6,
+   "verdict": "fix",
+   "problems": [
+    "'당신이…당신을' 반복이 번역투 → 같은 뜻으로 자연스럽게"
+   ],
+   "new": "⟪⟦그는 이해한다는 듯 미소 지었다. 아니, 이해 이상이었다. 그것은 평생 네댓 번이나 마주칠까 말까 한, 영원한 안도감을 품은 드문 미소였다.|He smiled understandingly—much more than understandingly. It was one of those rare smiles with a quality of eternal reassurance in it, that you may come across four or five times in life.⟧⟫ 이해받고 싶은 딱 그만큼 상대를 이해하고, 스스로 믿고 싶은 모습 그대로 상대를 믿어 주는 미소였다. ⟦바로 그 순간 미소는 사라졌고, 내 앞에는 서른을 한두 살 넘긴 우아한 젊은 건달이 서 있었다. 정교하게 격식을 차린 그의 말투는 아슬아슬하게 우스꽝스러움을 비껴갔다.|Precisely at that point it vanished—and I was looking at an elegant young roughneck, a year or two over thirty, whose elaborate formality of speech just missed being absurd.⟧"
+  },
+  {
+   "ch": 2,
+   "p": 7,
+   "verdict": "fix",
+   "problems": [
+    "원문의 단서 'at least in my provincial inexperience I believed'가 빠져 화자의 판단이 일반 사실처럼 단정됨 → 되살림",
+    "'이해했을 것이다'는 accepted without question에 못 미침"
+   ],
+   "new": "그가 시카고에서 온 전화를 받으러 가자 조던은, 그가 옥스퍼드 출신이라고 하더라며 자기는 믿지 않는다고 했다. 나는 개츠비 씨가 혈색 좋고 뚱뚱한 중년일 거라고 짐작했었다. 그가 루이지애나 늪지나 뉴욕 로어이스트사이드에서 왔다 해도 두말없이 받아들였을 것이다. 그러나 적어도 세상 물정 모르는 시골 출신인 내 생각에, 젊은 남자가 어디서 왔는지도 모르게 나타나 롱아일랜드 해협에 궁전을 사들이는 일은 없었다. ⟦“그래도 난 큰 파티가 좋아요. 아주 친밀하잖아요. 작은 파티에는 사생활이란 게 없거든요.”|And I like large parties. They’re so intimate. At small parties there isn’t any privacy.⟧"
+  },
+  {
+   "ch": 2,
+   "p": 8,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 9,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 10,
+   "verdict": "fix",
+   "problems": [
+    "'우연히 있었던 일'은 원문 casual events(대수롭지 않은 일)와 뜻이 다름"
+   ],
+   "new": "지금까지 쓴 것을 다시 읽어 보니, 몇 주씩 떨어진 세 밤의 일만이 내 여름을 사로잡은 것처럼 보인다. 그러나 그것들은 북적이는 여름에 스쳐 간 대수롭지 않은 일들일 뿐이었다. 그 여름 나는 대부분 일을 했고, 저녁이면 뉴욕을 걸었다. ⟦마법 같은 대도시의 황혼 속에서 나는 때로 떨칠 수 없는 외로움을 느꼈고, 다른 이들에게서도 그것을 느꼈다|At the enchanted metropolitan twilight I felt a haunting loneliness sometimes, and felt it in others⟧."
+  },
+  {
+   "ch": 2,
+   "p": 11,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 13,
+   "verdict": "fix",
+   "problems": [
+    "'잘 끊어 내야'는 tactfully(원만하게)를 놓침"
+   ],
+   "new": "잠시 나는 그녀를 사랑한다고 생각했다. 하지만 고향에 정리해야 할 관계가 남아 있었다. 나는 매주 편지를 쓰고 ‘사랑을 담아, 닉’이라고 서명하고 있었다. 약혼은 아니어도 막연한 언약 같은 것이 있었고, 자유로워지려면 먼저 그것을 원만하게 끊어 내야 했다. ⟪⟦누구나 자신에게 기본 덕목 가운데 적어도 하나는 있다고 여기는데, 내 경우는 이것이다. 나는 내가 아는 몇 안 되는 정직한 사람 가운데 하나다.|Everyone suspects himself of at least one of the cardinal virtues, and this is mine: I am one of the few honest people that I have ever known.⟧⟫"
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "id": "commedia",
+ "chapters": [
+  0,
+  1,
+  2
+ ],
+ "edits": [
+  {
+   "ch": 0,
+   "p": 0,
+   "old": "⟪⟦우리 인생길의 한가운데에서 정신을 차려 보니 나는 어두운 숲속에 있었다. 곧은 길을 잃었던 것이다.|Nel mezzo del cammin di nostra vita mi ritrovai per una selva oscura, ché la diritta via era smarrita.⟧⟫ 이렇게 고백하는 사람은 피렌체의 시인 단테다. ⟦아, 그 숲이 어떠했는지 말하기란 얼마나 힘든가. 거칠고 험하고 사나운 그 숲은 생각만 해도 두려움이 되살아난다!|Ahi quanto a dir qual era è cosa dura esta selva selvaggia e aspra e forte che nel pensier rinova la paura!⟧ 어떻게 들어갔는지도 그는 잘 기억하지 못했다. 그때 그는 잠에 그토록 취해 있었다.",
+   "new": "⟪⟦우리 인생길의 한가운데에서 정신을 차려 보니 나는 어두운 숲속에 있었다. 곧은 길을 잃었던 것이다.|Nel mezzo del cammin di nostra vita mi ritrovai per una selva oscura, ché la diritta via era smarrita.⟧⟫ 이렇게 고백하는 사람은 피렌체의 시인 단테다. ⟦아, 그 숲이 어떠했는지 말하기란 얼마나 힘든가. 거칠고 험하고 사나운 그 숲은 생각만 해도 두려움이 되살아난다!|Ahi quanto a dir qual era è cosa dura esta selva selvaggia e aspra e forte che nel pensier rinova la paura!⟧ 그 쓰라림은 죽음보다 조금 덜할 뿐이었다. 그래도 그는 그곳에서 만난 선한 것을 말하기 위해, 거기서 본 다른 것들도 이야기하겠다고 한다. 어떻게 들어갔는지도 그는 잘 기억하지 못했다. 그때 그는 잠에 그토록 취해 있었다. 참된 길을 놓친 것도 그 잠결이었다.",
+   "added": [
+    "그 쓰라림은 죽음보다 조금 덜할 뿐이었다. 그래도 그는 그곳에서 만난 선한 것을 말하기 위해, 거기서 본 다른 것들도 이야기하겠다고 한다.",
+    "참된 길을 놓친 것도 그 잠결이었다."
+   ],
+   "basis": [
+    "그 쓰라림은 죽음보다 조금 덜할 뿐이었다. 그래도 그는… — 원전 'Tant’ è amara che poco è più morte; ma per trattar del ben ch’i’ vi trovai, dirò de l’altre cose ch’i’ v’ho scorte.' (지옥편 제1곡 7~9행)",
+    "참된 길을 놓친 것도 그 잠결이었다.… — 원전 'tant’ era pien di sonno a quel punto che la verace via abbandonai.' (지옥편 제1곡 11~12행)"
+   ],
+   "why": "첫 문단이 숲의 두려움만 말하고, 왜 이 쓰라린 이야기를 하는지(거기서 만난 선)와 길을 잃은 까닭(잠결)이 빠져 있었다."
+  },
+  {
+   "ch": 0,
+   "p": 1,
+   "old": "숲이 끝나는 골짜기에서 언덕 하나를 올려다보니, 그 어깨가 이미 햇살을 두르고 있었다. 밤새 떨던 마음이 조금 가라앉아 그는 비탈을 오르기 시작했다. 그런데 얼룩 가죽의 날랜 표범이 앞을 막았고, 머리를 치켜든 사자가 달려들 듯했고, 마지막으로 ⟦여윈 몸에 온갖 탐욕을 잔뜩 실은 듯한 암늑대 한 마리|Ed una lupa, che di tutte brame sembiava carca ne la sua magrezza⟧가 나타났다. 늑대는 한 걸음씩 다가와 그를 ⟦해가 입을 다무는 곳|là dove ’l sol tace⟧으로 도로 밀어 냈다.",
+   "new": "숲이 끝나는 골짜기에서 언덕 하나를 올려다보니, 그 어깨가 이미 햇살을 두르고 있었다. 밤새 떨던 마음이 조금 가라앉아 그는 비탈을 오르기 시작했다. 때는 아침이 막 열릴 무렵이었다. 해는 하느님의 사랑이 처음 아름다운 것들을 움직였을 때 곁에 있던 그 별들을 거느리고 떠오르고 있었고, 그 시각과 다정한 계절이 그에게 희망을 품게 했다. 그런데 얼룩 가죽의 날랜 표범이 앞을 막았고, 머리를 치켜든 사자가 달려들 듯했고, 마지막으로 ⟦여윈 몸에 온갖 탐욕을 잔뜩 실은 듯한 암늑대 한 마리|Ed una lupa, che di tutte brame sembiava carca ne la sua magrezza⟧가 나타났다. 이미 많은 사람을 비참하게 살게 한 그 짐승의 모습이 내뿜는 두려움에 짓눌려, 그는 꼭대기에 오르리라는 희망을 잃었다. 늑대는 한 걸음씩 다가와 그를 ⟦해가 입을 다무는 곳|là dove ’l sol tace⟧으로 도로 밀어 냈다.",
+   "added": [
+    "때는 아침이 막 열릴 무렵이었다. 해는 하느님의 사랑이 처음 아름다운 것들을 움직였을 때 곁에 있던 그 별들을 거느리고 떠오르고 있었고, 그 시각과 다정한 계절이 그에게 희망을 품게 했다.",
+    "이미 많은 사람을 비참하게 살게 한 그 짐승의 모습이 내뿜는 두려움에 짓눌려, 그는 꼭대기에 오르리라는 희망을 잃었다."
+   ],
+   "basis": [
+    "때는 아침이 막 열릴 무렵이었다. 해는 하느님의 사랑이… — 원전 'Temp’ era dal principio del mattino, e ’l sol montava ’n sù con quelle stelle ch’eran con lui quando l’amor divino mosse di prima quelle cose belle; sì ch’a bene sperar m’era cagione … l’ora del tempo e la dolce stagione' (지옥편 제1곡 37~43행)",
+    "이미 많은 사람을 비참하게 살게 한 그 짐승의 모습이 … — 원전 'e molte genti fé già viver grame, questa mi porse tanto di gravezza con la paura ch’uscia di sua vista, ch’io perdei la speranza de l’altezza.' (지옥편 제1곡 51~54행)"
+   ],
+   "why": "언제인지(봄날 아침, 해 뜰 무렵)가 본문에 없고, 암늑대 앞에서 무엇을 잃었는지(언덕에 오를 희망)가 빠져 왜 숲으로 밀려나는지 흐렸다."
+  },
+  {
+   "ch": 0,
+   "p": 2,
+   "old": "굴러떨어지던 그의 눈앞에 누군가 나타났다. 오랜 침묵 탓에 목소리가 희미해진 듯한 이였다. 단테는 외쳤다. ⟦“나를 불쌍히 여기소서. 그림자든 산 사람이든, 당신이 누구든!”|«Miserere di me», gridai a lui, «qual che tu sii, od ombra od omo certo!»⟧ 그림자가 답했다. ⟦“사람은 아니다. 한때 사람이었지.”|Non omo, omo già fui⟧ 그는 부모가 모두 만토바 사람이었고 아우구스투스 황제 때 로마에 살았고, 불타는 트로이에서 빠져나온 아이네이아스를 노래한 시인이라고 했다. 베르길리우스였다. 단테는 부끄러운 낯으로 말했다. ⟦“당신은 나의 스승, 나의 작가이십니다. 나를 영예롭게 한 아름다운 문체를 나는 오직 당신에게서 얻었습니다.”|Tu se’ lo mio maestro e ’l mio autore, tu se’ solo colui da cu’ io tolsi lo bello stilo che m’ha fatto onore.⟧",
+   "new": "굴러떨어지던 그의 눈앞에 누군가 나타났다. 오랜 침묵 탓에 목소리가 희미해진 듯한 이였다. 단테는 외쳤다. ⟦“나를 불쌍히 여기소서. 그림자든 산 사람이든, 당신이 누구든!”|«Miserere di me», gridai a lui, «qual che tu sii, od ombra od omo certo!»⟧ 그림자가 답했다. ⟦“사람은 아니다. 한때 사람이었지.”|Non omo, omo già fui⟧ 그는 부모가 모두 만토바 사람이었고 아우구스투스 황제 때 로마에 살았고, 불타는 트로이에서 빠져나온 아이네이아스를 노래한 시인이라고 했다. 베르길리우스였다. 그는 단테에게 왜 그 괴로운 곳으로 되돌아가느냐고, 모든 기쁨의 시작이자 까닭인 저 즐거운 산을 왜 오르지 않느냐고 물었다. 단테는 부끄러운 낯으로 말했다. ⟦“당신은 나의 스승, 나의 작가이십니다. 나를 영예롭게 한 아름다운 문체를 나는 오직 당신에게서 얻었습니다.”|Tu se’ lo mio maestro e ’l mio autore, tu se’ solo colui da cu’ io tolsi lo bello stilo che m’ha fatto onore.⟧ 그의 책을 오래 공부하고 크게 사랑해 온 정을 보아서라도, 자기를 떨게 하는 저 짐승에게서 구해 달라고 단테는 울며 청했다.",
+   "added": [
+    "그는 단테에게 왜 그 괴로운 곳으로 되돌아가느냐고, 모든 기쁨의 시작이자 까닭인 저 즐거운 산을 왜 오르지 않느냐고 물었다.",
+    "그의 책을 오래 공부하고 크게 사랑해 온 정을 보아서라도, 자기를 떨게 하는 저 짐승에게서 구해 달라고 단테는 울며 청했다."
+   ],
+   "basis": [
+    "그는 단테에게 왜 그 괴로운 곳으로 되돌아가느냐고, 모… — 원전 'Ma tu perché ritorni a tanta noia? perché non sali il dilettoso monte ch’è principio e cagion di tutta gioia?' (지옥편 제1곡 76~78행)",
+    "그의 책을 오래 공부하고 크게 사랑해 온 정을 보아서라… — 원전 'vagliami ’l lungo studio e ’l grande amore che m’ha fatto cercar lo tuo volume.' / 'Vedi la bestia per cu’ io mi volsi; aiutami da lei, famoso saggio, ch’ella mi fa tremar le vene e i polsi' / 'poi che lagrimar mi vide' (지옥편 제1곡 83~84행, 88~90행, 92행)"
+   ],
+   "why": "베르길리우스가 처음 던지는 물음(왜 산을 오르지 않느냐)이 없어 언덕의 의미가 흐렸고, 단테가 그에게 왜 매달리는지(오래 읽고 사랑한 시인, 짐승에게서 구해 달라는 청)가 빠졌다."
+  },
+  {
+   "ch": 0,
+   "p": 3,
+   "old": "베르길리우스는 그 늑대가 누구도 지나가게 두지 않는다고 했다. 그 짐승은 욕심이 결코 채워지지 않아 ⟦먹고 나면 전보다 더 굶주린다|e dopo ’l pasto ha più fame che pria⟧고. 그러니 다른 길로 가야 한다. 그가 영원한 곳으로 데려가겠다고 했다. 먼저 절망한 비명이 들리는 곳을, 다음에는 불 속에 있어도 언젠가 복된 이들에게 가리라 희망해서 만족하는 이들을 보여 주겠다고. 그보다 더 높이 오르려면 자기보다 더 걸맞은 영혼이 이끌 것이라 했다. 자신은 그 나라를 다스리는 이의 법을 거스른 자라 그 도성에 들어갈 수 없다고. ⟦그가 움직였고, 나는 그 뒤를 따랐다.|Allor si mosse, e io li tenni dietro.⟧",
+   "new": "베르길리우스는 그 늑대가 누구도 지나가게 두지 않는다고 했다. 가로막고 또 가로막아 끝내 죽이고 만다고. 그 짐승은 욕심이 결코 채워지지 않아 ⟦먹고 나면 전보다 더 굶주린다|e dopo ’l pasto ha più fame che pria⟧고. 그러니 다른 길로 가야 한다. 그가 영원한 곳으로 데려가겠다고 했다. 먼저 절망한 비명이 들리는 곳을, 다음에는 불 속에 있어도 언젠가 복된 이들에게 가리라 희망해서 만족하는 이들을 보여 주겠다고. 그보다 더 높이 오르려면 자기보다 더 걸맞은 영혼이 이끌 것이라 했다. 자신은 그 나라를 다스리는 이의 법을 거스른 자라 그 도성에 들어갈 수 없다고. 단테는 베르길리우스가 알지 못했던 하느님의 이름으로 청했다. 이 불행과 그보다 더 나쁜 것에서 벗어날 수 있도록, 방금 말한 곳으로 데려가 성 베드로의 문과 그토록 슬프다는 이들을 보게 해 달라고. ⟦그가 움직였고, 나는 그 뒤를 따랐다.|Allor si mosse, e io li tenni dietro.⟧",
+   "added": [
+    "가로막고 또 가로막아 끝내 죽이고 만다고.",
+    "단테는 베르길리우스가 알지 못했던 하느님의 이름으로 청했다. 이 불행과 그보다 더 나쁜 것에서 벗어날 수 있도록, 방금 말한 곳으로 데려가 성 베드로의 문과 그토록 슬프다는 이들을 보게 해 달라고."
+   ],
+   "basis": [
+    "가로막고 또 가로막아 끝내 죽이고 만다고.… — 원전 'non lascia altrui passar per la sua via, ma tanto lo ’mpedisce che l’uccide' (지옥편 제1곡 95~96행)",
+    "단테는 베르길리우스가 알지 못했던 하느님의 이름으로 청… — 원전 'Poeta, io ti richeggio per quello Dio che tu non conoscesti, acciò ch’io fugga questo male e peggio, che tu mi meni là dov’ or dicesti, sì ch’io veggia la porta di san Pietro e color cui tu fai cotanto mesti».' (지옥편 제1곡 130~135행)"
+   ],
+   "why": "늑대가 왜 위험한지와, 단테가 저승길에 스스로 동의하는 장면이 빠져 ‘그가 움직였고’로 너무 빨리 넘어갔다."
+  },
+  {
+   "ch": 0,
+   "p": 4,
+   "old": "⟦날이 저물고 있었다. 어스름한 공기가 땅 위의 생명들을 하루의 수고에서 풀어 주는데, 나 홀로|Lo giorno se n’andava, e l’aere bruno toglieva li animai che sono in terra da le fatiche loro; e io sol uno⟧ 길과 연민의 싸움을 앞두고 있었다. 막상 떠나려니 단테는 겁이 났다. 살아서 저세상에 다녀온 이로는 트로이의 영웅과 사도 바울이 있었지만, ⟦나는 아이네이아스가 아니고 바울도 아닙니다.|Io non Enëa, io non Paulo sono⟧",
+   "new": "⟦날이 저물고 있었다. 어스름한 공기가 땅 위의 생명들을 하루의 수고에서 풀어 주는데, 나 홀로|Lo giorno se n’andava, e l’aere bruno toglieva li animai che sono in terra da le fatiche loro; e io sol uno⟧ 길과 연민의 싸움을 앞두고 있었다. 막상 떠나려니 단테는 겁이 났다. 그는 이 험한 길에 자기를 맡기기 전에 자기 힘이 넉넉한지부터 보아 달라고 시인에게 말했다. 살아서 저세상에 다녀온 이로는 트로이의 영웅과 사도 바울이 있었지만, ⟦나는 아이네이아스가 아니고 바울도 아닙니다.|Io non Enëa, io non Paulo sono⟧ ⟦나도, 다른 누구도 내가 그럴 만하다고 믿지 않습니다.|me degno a ciò né io né altri ’l crede.⟧ 생각을 거듭할수록, 시작할 때 그토록 서둘렀던 뜻이 그 어두운 비탈에서 다 닳아 없어졌다.",
+   "added": [
+    "그는 이 험한 길에 자기를 맡기기 전에 자기 힘이 넉넉한지부터 보아 달라고 시인에게 말했다.",
+    "⟦나도, 다른 누구도 내가 그럴 만하다고 믿지 않습니다.|me degno a ciò né io né altri ’l crede.⟧ 생각을 거듭할수록, 시작할 때 그토록 서둘렀던 뜻이 그 어두운 비탈에서 다 닳아 없어졌다."
+   ],
+   "basis": [
+    "그는 이 험한 길에 자기를 맡기기 전에 자기 힘이 넉넉… — 원전 'Poeta che mi guidi, guarda la mia virtù s’ell’ è possente, prima ch’a l’alto passo tu mi fidi.' (지옥편 제2곡 10~12행)",
+    "⟦나도, 다른 누구도 내가 그럴 만하다고 믿지 않습니다… — 원전 'me degno a ciò né io né altri ’l crede.' (지옥편 제2곡 33행) / 'tal mi fec’ ïo ’n quella oscura costa, perché, pensando, consumai la ’mpresa che fu nel cominciar cotanto tosta.' (지옥편 제2곡 40~42행)"
+   ],
+   "why": "단테가 왜 망설이는지(자기 힘을 먼저 보아 달라, 아무도 자격 있다고 믿지 않는다)와 결심이 사그라드는 과정이 한 줄뿐이었다."
+  },
+  {
+   "ch": 0,
+   "p": 5,
+   "old": "베르길리우스는 그 마음을 비겁함이라 부르고, 자기가 온 까닭을 들려주었다. 매달린 듯 머무는 이들 사이에 있을 때, 별보다 눈이 빛나는 여인이 그를 불렀다. ⟪⟦“나는 베아트리체, 그대를 보내는 이다. 내가 돌아가고 싶은 곳에서 왔다. 사랑이 나를 움직였고, 사랑이 나를 말하게 한다.”|I’ son Beatrice che ti faccio andare; vegno del loco ove tornar disio; amor mi mosse, che mi fa parlare.⟧⟫ 하늘의 한 고귀한 여인이 단테의 처지를 가엾게 여겨 성녀 루치아를 불러 그를 부탁했고, 루치아가 베아트리체에게 일렀다. ⟦“너를 그토록 사랑해서, 너 때문에 평범한 무리를 벗어났던 그를 왜 돕지 않느냐?”|ché non soccorri quei che t’amò tanto, ch’uscì per te de la volgare schiera?⟧ 단테가 젊은 날 사랑한 여인, 이제는 하늘에 있는 베아트리체는 그 말에 내려와 빛나는 눈에 눈물을 머금고 베르길리우스에게 부탁했다.",
+   "new": "베르길리우스는 그 마음을 비겁함이라 부르고, 자기가 온 까닭을 들려주었다. 매달린 듯 머무는 이들 사이에 있을 때, 별보다 눈이 빛나는 여인이 그를 불렀다. 그녀는 천사 같은 목소리로 부드럽고 나직하게 말했다. 운이 따르지 않는 자기 벗이 황량한 비탈에서 길이 막혀 두려움에 돌아서고 말았다고. 하늘에서 들은 바로는 이미 길을 많이 잃어, 자기가 너무 늦게 도우러 나선 것은 아닌지 두렵다고. 어서 가서 그 다듬어진 말솜씨로 그를 살려 자기를 위로해 달라고. ⟪⟦“나는 베아트리체, 그대를 보내는 이다. 내가 돌아가고 싶은 곳에서 왔다. 사랑이 나를 움직였고, 사랑이 나를 말하게 한다.”|I’ son Beatrice che ti faccio andare; vegno del loco ove tornar disio; amor mi mosse, che mi fa parlare.⟧⟫ 이 깊은 곳까지 내려오기가 두렵지 않았느냐고 베르길리우스가 묻자, 그녀는 남을 해칠 힘이 있는 것만 두려워하면 된다고 했다. 하느님이 자기를 이곳의 비참도 불길도 닿지 않게 지으셨다고. 하늘의 한 고귀한 여인이 단테의 처지를 가엾게 여겨 성녀 루치아를 불러 그를 부탁했고, 루치아가 베아트리체에게 일렀다. ⟦“너를 그토록 사랑해서, 너 때문에 평범한 무리를 벗어났던 그를 왜 돕지 않느냐?”|ché non soccorri quei che t’amò tanto, ch’uscì per te de la volgare schiera?⟧ 단테가 젊은 날 사랑한 여인, 이제는 하늘에 있는 베아트리체는 그 말에 내려와 빛나는 눈에 눈물을 머금고 베르길리우스에게 부탁했다. 그 눈물에 그는 더 서둘러 왔고, 아름다운 산으로 가는 지름길을 막던 짐승 앞에서 단테를 데리고 나온 것이었다.",
+   "added": [
+    "그녀는 천사 같은 목소리로 부드럽고 나직하게 말했다. 운이 따르지 않는 자기 벗이 황량한 비탈에서 길이 막혀 두려움에 돌아서고 말았다고. 하늘에서 들은 바로는 이미 길을 많이 잃어, 자기가 너무 늦게 도우러 나선 것은 아닌지 두렵다고. 어서 가서 그 다듬어진 말솜씨로 그를 살려 자기를 위로해 달라고.",
+    "이 깊은 곳까지 내려오기가 두렵지 않았느냐고 베르길리우스가 묻자, 그녀는 남을 해칠 힘이 있는 것만 두려워하면 된다고 했다. 하느님이 자기를 이곳의 비참도 불길도 닿지 않게 지으셨다고.",
+    "그 눈물에 그는 더 서둘러 왔고, 아름다운 산으로 가는 지름길을 막던 짐승 앞에서 단테를 데리고 나온 것이었다."
+   ],
+   "basis": [
+    "그녀는 천사 같은 목소리로 부드럽고 나직하게 말했다. … — 원전 'cominciommi a dir soave e piana, con angelica voce' / 'l’amico mio, e non de la ventura, ne la diserta piaggia è impedito sì nel cammin, che vòlt’ è per paura; e temo che non sia già sì smarrito, ch’io mi sia tardi al soccorso levata, per quel ch’i’ ho di lui nel cielo udito. Or movi, e con la tua parola ornata e con ciò c’ha mestieri al suo campare, l’aiuta sì ch’i’ ne sia consolata.' (지옥편 제2곡 56~57행, 61~69행)",
+    "이 깊은 곳까지 내려오기가 두렵지 않았느냐고 베르길리우… — 원전 'Ma dimmi la cagion che non ti guardi de lo scender qua giuso in questo centro' / 'Temer si dee di sole quelle cose c’hanno potenza di fare altrui male' / 'I’ son fatta da Dio, sua mercé, tale, che la vostra miseria non mi tange, né fiamma d’esto ’ncendio non m’assale.' (지옥편 제2곡 82~83행, 88~93행)",
+    "그 눈물에 그는 더 서둘러 왔고, 아름다운 산으로 가는… — 원전 'li occhi lucenti lagrimando volse, per che mi fece del venir più presto. E venni a te così com’ ella volse: d’inanzi a quella fiera ti levai che del bel monte il corto andar ti tolse.' (지옥편 제2곡 116~120행)"
+   ],
+   "why": "베아트리체가 왜 베르길리우스를 보냈는지(단테가 비탈에서 길이 막혀 돌아섬, 늦을까 두려움)와 지옥에 내려오고도 해를 입지 않는 까닭, 그리고 이것이 1곡의 구출로 이어진다는 연결이 빠졌다."
+  },
+  {
+   "ch": 0,
+   "p": 6,
+   "old": "세 여인이 하늘에서 그를 걱정한다는 말에 단테는 되살아났다. ⟦밤 추위에 고개 숙이고 오므렸던 꽃들이 햇살이 하얗게 비추면 줄기 위에 모두 활짝 일어서듯|Quali fioretti dal notturno gelo chinati e chiusi, poi che ’l sol li ’mbianca, si drizzan tutti aperti in loro stelo⟧, 꺾였던 그의 힘도 그렇게 일어섰다. ⟦“이제 가십시오. 우리 둘의 뜻은 하나입니다. 당신이 길잡이, 당신이 주인, 당신이 스승입니다.”|Or va, ch’un sol volere è d’ambedue: tu duca, tu segnore e tu maestro».⟧",
+   "new": "세 여인이 하늘에서 그를 걱정한다는 말에 단테는 되살아났다. ⟦밤 추위에 고개 숙이고 오므렸던 꽃들이 햇살이 하얗게 비추면 줄기 위에 모두 활짝 일어서듯|Quali fioretti dal notturno gelo chinati e chiusi, poi che ’l sol li ’mbianca, si drizzan tutti aperti in loro stelo⟧, 꺾였던 그의 힘도 그렇게 일어섰다. 그는 거리낌 없는 사람처럼 말을 꺼냈다. 자기를 도운 그 여인의 자비와, 그 참된 말에 곧바로 따른 시인의 너그러움을 기리고, 그 말이 자기 마음을 처음의 뜻으로 되돌려 놓았다고 했다. ⟦“이제 가십시오. 우리 둘의 뜻은 하나입니다. 당신이 길잡이, 당신이 주인, 당신이 스승입니다.”|Or va, ch’un sol volere è d’ambedue: tu duca, tu segnore e tu maestro».⟧ 그렇게 말하고, 그가 걸음을 떼자 단테는 깊고 험한 숲길로 들어섰다.",
+   "added": [
+    "그는 거리낌 없는 사람처럼 말을 꺼냈다. 자기를 도운 그 여인의 자비와, 그 참된 말에 곧바로 따른 시인의 너그러움을 기리고, 그 말이 자기 마음을 처음의 뜻으로 되돌려 놓았다고 했다.",
+    "그렇게 말하고, 그가 걸음을 떼자 단테는 깊고 험한 숲길로 들어섰다."
+   ],
+   "basis": [
+    "그는 거리낌 없는 사람처럼 말을 꺼냈다. 자기를 도운 … — 원전 'ch’i’ cominciai come persona franca: «Oh pietosa colei che mi soccorse! e te cortese ch’ubidisti tosto a le vere parole che ti porse! Tu m’hai con disiderio il cor disposto sì al venir con le parole tue, ch’i’ son tornato nel primo proposto.' (지옥편 제2곡 132~138행)",
+    "그렇게 말하고, 그가 걸음을 떼자 단테는 깊고 험한 숲… — 원전 'Così li dissi; e poi che mosso fue, intrai per lo cammino alto e silvestro.' (지옥편 제2곡 141~142행)"
+   ],
+   "why": "단테가 다시 용기를 내어 무엇이라 답하는지와, 두 사람이 실제로 길을 나서는 장면이 없었다."
+  },
+  {
+   "ch": 1,
+   "p": 0,
+   "old": "⟪⟦나를 지나 고통의 도시로 가고, 나를 지나 영원한 고통으로 가고, 나를 지나 길 잃은 무리 속으로 간다.|Per me si va ne la città dolente, per me si va ne l’etterno dolore, per me si va tra la perduta gente.⟧⟫ 문 꼭대기에 어두운 빛깔로 새겨진 글은 이렇게 끝났다. ⟦여기 들어오는 너희는 모든 희망을 버려라.|Lasciate ogne speranza, voi ch’intrate⟧ 단테가 말했다. ⟦“스승님, 저 말의 뜻이 저에게는 가혹합니다.”|«Maestro, il senso lor m’è duro»⟧ 베르길리우스가 답했다. ⟦“여기서는 모든 의심을 버려야 한다. 모든 비겁함은 여기서 죽어야 한다.”|Qui si convien lasciare ogne sospetto; ogne viltà convien che qui sia morta.⟧ 그리고 밝은 얼굴로 단테의 손을 잡아 ⟦감추어진 것들 속으로 나를 들여보냈다.|mi mise dentro a le segrete cose.⟧",
+   "new": "⟪⟦나를 지나 고통의 도시로 가고, 나를 지나 영원한 고통으로 가고, 나를 지나 길 잃은 무리 속으로 간다.|Per me si va ne la città dolente, per me si va ne l’etterno dolore, per me si va tra la perduta gente.⟧⟫ ⟦정의가 나의 높은 창조주를 움직였다.|Giustizia mosse il mio alto fattore;⟧ 하느님의 권능과 가장 높은 지혜와 첫 사랑이 이 문을 지었다. 이 문보다 먼저 지어진 것은 영원한 것들뿐이고, 문도 영원히 서 있으리라. 문 꼭대기에 어두운 빛깔로 새겨진 글은 이렇게 끝났다. ⟦여기 들어오는 너희는 모든 희망을 버려라.|Lasciate ogne speranza, voi ch’intrate⟧ 단테가 말했다. ⟦“스승님, 저 말의 뜻이 저에게는 가혹합니다.”|«Maestro, il senso lor m’è duro»⟧ 베르길리우스가 답했다. ⟦“여기서는 모든 의심을 버려야 한다. 모든 비겁함은 여기서 죽어야 한다.”|Qui si convien lasciare ogne sospetto; ogne viltà convien che qui sia morta.⟧ 이제 내가 말한 곳에 왔으니, 지성의 선을 잃어버린 고통의 무리를 보게 되리라고 했다. 그리고 밝은 얼굴로 단테의 손을 잡아 ⟦감추어진 것들 속으로 나를 들여보냈다.|mi mise dentro a le segrete cose.⟧",
+   "added": [
+    "⟦정의가 나의 높은 창조주를 움직였다.|Giustizia mosse il mio alto fattore;⟧ 하느님의 권능과 가장 높은 지혜와 첫 사랑이 이 문을 지었다. 이 문보다 먼저 지어진 것은 영원한 것들뿐이고, 문도 영원히 서 있으리라.",
+    "이제 내가 말한 곳에 왔으니, 지성의 선을 잃어버린 고통의 무리를 보게 되리라고 했다."
+   ],
+   "basis": [
+    "⟦정의가 나의 높은 창조주를 움직였다.|Giustizi… — 원전 'Giustizia mosse il mio alto fattore; fecemi la divina podestate, la somma sapïenza e ’l primo amore. Dinanzi a me non fuor cose create se non etterne, e io etterno duro.' (지옥편 제3곡 4~8행)",
+    "이제 내가 말한 곳에 왔으니, 지성의 선을 잃어버린 고… — 원전 'Noi siam venuti al loco ov’ i’ t’ho detto che tu vedrai le genti dolorose c’hanno perduto il ben de l’intelletto».' (지옥편 제3곡 16~18행)"
+   ],
+   "why": "지옥문의 글이 첫 세 줄과 마지막 줄만 있어 이 문이 무엇인지(정의가 세운 영원한 문)가 흐렸고, 베르길리우스가 이제 무엇을 보게 될지 알려 주는 말이 빠졌다."
+  },
+  {
+   "ch": 1,
+   "p": 1,
+   "old": "별 없는 공기 속에 한숨과 울음과 비명이 울렸다. 문 바로 안쪽에서 처음 만난 무리는 ⟦치욕도 칭찬도 없이 산 자들|che visser sanza ’nfamia e sanza lodo⟧이었다. 하느님을 거역하지도 섬기지도 않고 자기만 챙긴 천사들도 그 속에 섞여 있었다. 하늘은 아름다움이 흐려질까 봐 그들을 내쫓고, 깊은 지옥은 죄인들이 그들 앞에서 우쭐할까 봐 받지 않는다. 그들은 벌거벗은 채 쉬지 않고 도는 깃발을 뒤쫓으며 말벌과 쇠파리에 찔렸다. ⟦“그들 얘기는 말자. 보고 지나가거라.”|non ragioniam di lor, ma guarda e passa⟧",
+   "new": "별 없는 공기 속에 한숨과 울음과 비명이 울렸다. 처음 그 소리를 듣자 단테는 눈물이 났다. 갖가지 말씨와 끔찍한 말투, 고통의 말과 성난 억양, 높은 목소리와 쉰 목소리에 손바닥 치는 소리까지 뒤섞여, 회오리바람에 날리는 모래처럼 영원히 검게 물든 공기 속을 끝없이 맴돌았다. 문 바로 안쪽에서 처음 만난 무리는 ⟦치욕도 칭찬도 없이 산 자들|che visser sanza ’nfamia e sanza lodo⟧이었다. 하느님을 거역하지도 섬기지도 않고 자기만 챙긴 천사들도 그 속에 섞여 있었다. 하늘은 아름다움이 흐려질까 봐 그들을 내쫓고, 깊은 지옥은 죄인들이 그들 앞에서 우쭐할까 봐 받지 않는다. 그들은 벌거벗은 채 쉬지 않고 도는 깃발을 뒤쫓으며 말벌과 쇠파리에 찔렸다. 얼굴을 타고 흐른 피는 눈물과 섞여 발치에서 역겨운 벌레들이 받아먹었다. 세상은 그들의 이름을 남기지 않고, 자비도 정의도 그들을 업신여긴다. ⟦“그들 얘기는 말자. 보고 지나가거라.”|non ragioniam di lor, ma guarda e passa⟧",
+   "added": [
+    "처음 그 소리를 듣자 단테는 눈물이 났다. 갖가지 말씨와 끔찍한 말투, 고통의 말과 성난 억양, 높은 목소리와 쉰 목소리에 손바닥 치는 소리까지 뒤섞여, 회오리바람에 날리는 모래처럼 영원히 검게 물든 공기 속을 끝없이 맴돌았다.",
+    "얼굴을 타고 흐른 피는 눈물과 섞여 발치에서 역겨운 벌레들이 받아먹었다. 세상은 그들의 이름을 남기지 않고, 자비도 정의도 그들을 업신여긴다."
+   ],
+   "basis": [
+    "처음 그 소리를 듣자 단테는 눈물이 났다. 갖가지 말씨… — 원전 'per ch’io al cominciar ne lagrimai. Diverse lingue, orribili favelle, parole di dolore, accenti d’ira, voci alte e fioche, e suon di man con elle facevano un tumulto, il qual s’aggira sempre in quell’ aura sanza tempo tinta, come la rena quando turbo spira.' (지옥편 제3곡 24~30행)",
+    "얼굴을 타고 흐른 피는 눈물과 섞여 발치에서 역겨운 벌… — 원전 'Elle rigavan lor di sangue il volto, che, mischiato di lagrime, a’ lor piedi da fastidiosi vermi era ricolto.' (지옥편 제3곡 67~69행) / 'Fama di loro il mondo esser non lassa; misericordia e giustizia li sdegna' (지옥편 제3곡 49~50행)"
+   ],
+   "why": "‘문 바로 안쪽’이 어떤 곳인지 소리와 장면이 부족했고, 왜 ‘그들 얘기는 말자’인지가 바로 앞에 없었다."
+  },
+  {
+   "ch": 1,
+   "p": 2,
+   "old": "아케론강 기슭에 영혼들이 모여 있었다. 배를 저어 오는 ⟦오래된 털이 하얗게 센 노인|un vecchio, bianco per antico pelo⟧은 ⟦눈가에 불꽃 바퀴를 두른|che ’ntorno a li occhi avea di fiamme rote⟧ 뱃사공 카론이었다. 그는 영혼들을 ⟦영원한 어둠 속으로, 뜨거움과 얼음 속으로|ne le tenebre etterne, in caldo e ’n gelo⟧ 건네주겠다고 외치며, 살아 있는 단테에게는 다른 길로 가라고 했다. 베르길리우스가 나섰다. ⟦“원하는 것을 할 수 있는 곳에서 그렇게 원하셨다. 더는 묻지 마라.”|vuolsi così colà dove si puote ciò che si vuole, e più non dimandare⟧ 가을에 잎이 하나 뒤에 또 하나 떨어져 가지가 제 옷을 모두 땅에 내주듯, 지치고 벌거벗은 영혼들은 이를 덜덜 떨며 하느님과 부모와 제가 태어난 때와 곳을 저주하다가, 손짓 하나에 하나씩 배로 몸을 던졌다. 그때 어두운 들판이 흔들리고 붉은빛이 번쩍여, ⟦나는 잠에 사로잡힌 사람처럼 쓰러졌다.|e caddi come l’uom cui sonno piglia.⟧",
+   "new": "더 멀리 바라보던 단테가 큰 강가에 모인 무리를 보고, 그들이 누구이기에 저토록 건너려 서두르는 듯하냐고 물었다. 베르길리우스는 강가에 걸음을 멈추면 알게 되리라고만 했다. 단테는 자기 말이 성가셨을까 봐 부끄러워 눈을 내리깐 채 강에 이를 때까지 입을 다물었다. 아케론강 기슭에 영혼들이 모여 있었다. 배를 저어 오는 ⟦오래된 털이 하얗게 센 노인|un vecchio, bianco per antico pelo⟧은 ⟦눈가에 불꽃 바퀴를 두른|che ’ntorno a li occhi avea di fiamme rote⟧ 뱃사공 카론이었다. 카론은 다가오며 소리 질렀다. ⟦“화 있으라, 사악한 영혼들아! 하늘을 보리라고는 꿈도 꾸지 마라.”|«Guai a voi, anime prave! Non isperate mai veder lo cielo⟧ 그는 영혼들을 ⟦영원한 어둠 속으로, 뜨거움과 얼음 속으로|ne le tenebre etterne, in caldo e ’n gelo⟧ 건네주겠다고 외치며, 살아 있는 단테에게는 다른 길로 가라고 했다. 베르길리우스가 나섰다. ⟦“원하는 것을 할 수 있는 곳에서 그렇게 원하셨다. 더는 묻지 마라.”|vuolsi così colà dove si puote ciò che si vuole, e più non dimandare⟧ 그 말에 뱃사공의 털북숭이 뺨이 잠잠해졌다. 가을에 잎이 하나 뒤에 또 하나 떨어져 가지가 제 옷을 모두 땅에 내주듯, 지치고 벌거벗은 영혼들은 이를 덜덜 떨며 하느님과 부모와 제가 태어난 때와 곳을 저주하다가, 손짓 하나에 하나씩 배로 몸을 던졌다. 꾸물대는 영혼은 숯불 같은 눈의 카론이 노로 내리쳤다. 베르길리우스는 하느님의 노여움 속에 죽은 이들이 온 세상에서 이리로 모이고, 하느님의 정의가 등을 떠밀어 두려움마저 건너고 싶은 마음으로 바뀐다고 했다. 착한 영혼은 결코 이 강을 건너지 않으니, 카론이 단테를 마다한 뜻도 이제 알 만하리라고. 그때 어두운 들판이 흔들리고 붉은빛이 번쩍여, ⟦나는 잠에 사로잡힌 사람처럼 쓰러졌다.|e caddi come l’uom cui sonno piglia.⟧",
+   "added": [
+    "더 멀리 바라보던 단테가 큰 강가에 모인 무리를 보고, 그들이 누구이기에 저토록 건너려 서두르는 듯하냐고 물었다. 베르길리우스는 강가에 걸음을 멈추면 알게 되리라고만 했다. 단테는 자기 말이 성가셨을까 봐 부끄러워 눈을 내리깐 채 강에 이를 때까지 입을 다물었다.",
+    "카론은 다가오며 소리 질렀다. ⟦“화 있으라, 사악한 영혼들아! 하늘을 보리라고는 꿈도 꾸지 마라.”|«Guai a voi, anime prave! Non isperate mai veder lo cielo⟧",
+    "그 말에 뱃사공의 털북숭이 뺨이 잠잠해졌다.",
+    "꾸물대는 영혼은 숯불 같은 눈의 카론이 노로 내리쳤다. 베르길리우스는 하느님의 노여움 속에 죽은 이들이 온 세상에서 이리로 모이고, 하느님의 정의가 등을 떠밀어 두려움마저 건너고 싶은 마음으로 바뀐다고 했다. 착한 영혼은 결코 이 강을 건너지 않으니, 카론이 단테를 마다한 뜻도 이제 알 만하리라고."
+   ],
+   "basis": [
+    "더 멀리 바라보던 단테가 큰 강가에 모인 무리를 보고,… — 원전 'vidi genti a la riva d’un gran fiume; per ch’io dissi: «Maestro, or mi concedi ch’i’ sappia quali sono, e qual costume le fa di trapassar parer sì pronte' / 'Le cose ti fier conte quando noi fermerem li nostri passi su la trista riviera d’Acheronte' / 'Allor con li occhi vergognosi e bassi, temendo no ’l mio dir li fosse grave, infino al fiume del parlar mi trassi.' (지옥편 제3곡 71~81행)",
+    "카론은 다가오며 소리 질렀다. ⟦“화 있으라, 사악한 … — 원전 'gridando: «Guai a voi, anime prave! Non isperate mai veder lo cielo' (지옥편 제3곡 84~85행)",
+    "그 말에 뱃사공의 털북숭이 뺨이 잠잠해졌다.… — 원전 'Quinci fuor quete le lanose gote al nocchier de la livida palude' (지옥편 제3곡 97~98행)",
+    "꾸물대는 영혼은 숯불 같은 눈의 카론이 노로 내리쳤다.… — 원전 'Caron dimonio, con occhi di bragia loro accennando, tutte le raccoglie; batte col remo qualunque s’adagia.' (지옥편 제3곡 109~111행) / 'quelli che muoion ne l’ira di Dio tutti convegnon qui d’ogne paese; e pronti sono a trapassar lo rio, ché la divina giustizia li sprona, sì che la tema si volve in disio. Quinci non passa mai anima buona; e però, se Caron di te si lagna, ben puoi sapere omai che ’l suo dir suona».' (지옥편 제3곡 122~129행)"
+   ],
+   "why": "강가에 이르는 과정과, 카론이 왜 단테를 태우지 않으려 하는지(착한 영혼은 이 강을 건너지 않는다)가 빠져 있었다."
+  },
+  {
+   "ch": 1,
+   "p": 3,
+   "old": "천둥소리에 깨어 보니 그는 강 건너, 고통의 골짜기 가장자리에 서 있었다. 지옥은 여기서부터 여러 겹의 둥근 원을 그리며 아래로 내려간다. 첫째 원 림보에는 울음이 없고 한숨만 있었다. 죄를 짓지 않았지만 세례를 받지 못한 이들, 그리스도 이전에 살아 하느님을 마땅히 섬기지 못한 이들이었다. 베르길리우스는 덧붙였다. ⟦“나 자신도 그 가운데 하나다.”|e di questi cotai son io medesmo⟧ ⟪⟦“우리는 희망 없이 그리움 속에 산다.”|che sanza speme vivemo in disio⟧⟫ 단테가 이곳에서 나간 이는 없느냐고 묻자, 베르길리우스는 자기가 여기 온 지 얼마 안 되었을 때 승리의 관을 쓴 힘센 이가 내려와 아담과 아벨, 노아와 모세, 아브라함과 다윗 같은 이들을 데리고 올라갔다고 했다. 그 전에는 구원받은 사람이 하나도 없었다고.",
+   "new": "천둥소리에 깨어 보니 그는 강 건너, 고통의 골짜기 가장자리에 서 있었다. 골짜기는 어둡고 깊은 데다 안개까지 자욱해, 아무리 바닥을 들여다보아도 아무것도 보이지 않았다. 지옥은 여기서부터 여러 겹의 둥근 원을 그리며 아래로 내려간다. 이제 저 눈먼 세계로 내려가자며 앞장서는 베르길리우스의 얼굴이 하얗게 질려 있었다. 늘 자기를 달래 주던 이가 두려워하면 자기는 어떻게 가느냐는 단테에게, 그는 이 아래 사람들의 고통이 자기 얼굴에 그린 것은 두려움이 아니라 연민이라고 했다. 첫째 원 림보에는 울음이 없고 한숨만 있었다. 죄를 짓지 않았지만 세례를 받지 못한 이들, 그리스도 이전에 살아 하느님을 마땅히 섬기지 못한 이들이었다. 베르길리우스는 덧붙였다. ⟦“나 자신도 그 가운데 하나다.”|e di questi cotai son io medesmo⟧ ⟪⟦“우리는 희망 없이 그리움 속에 산다.”|che sanza speme vivemo in disio⟧⟫ 그 림보에 매달린 이들 가운데 훌륭한 사람이 많다는 것을 알고 단테는 가슴이 아팠다. 단테가 이곳에서 나간 이는 없느냐고 묻자, 베르길리우스는 자기가 여기 온 지 얼마 안 되었을 때 승리의 관을 쓴 힘센 이가 내려와 아담과 아벨, 노아와 모세, 아브라함과 다윗 같은 이들을 데리고 올라갔다고 했다. 그 전에는 구원받은 사람이 하나도 없었다고.",
+   "added": [
+    "골짜기는 어둡고 깊은 데다 안개까지 자욱해, 아무리 바닥을 들여다보아도 아무것도 보이지 않았다.",
+    "이제 저 눈먼 세계로 내려가자며 앞장서는 베르길리우스의 얼굴이 하얗게 질려 있었다. 늘 자기를 달래 주던 이가 두려워하면 자기는 어떻게 가느냐는 단테에게, 그는 이 아래 사람들의 고통이 자기 얼굴에 그린 것은 두려움이 아니라 연민이라고 했다.",
+    "그 림보에 매달린 이들 가운데 훌륭한 사람이 많다는 것을 알고 단테는 가슴이 아팠다."
+   ],
+   "basis": [
+    "골짜기는 어둡고 깊은 데다 안개까지 자욱해, 아무리 바… — 원전 'Oscura e profonda era e nebulosa tanto che, per ficcar lo viso a fondo, io non vi discernea alcuna cosa.' (지옥편 제4곡 10~12행)",
+    "이제 저 눈먼 세계로 내려가자며 앞장서는 베르길리우스의… — 원전 '«Or discendiam qua giù nel cieco mondo», cominciò il poeta tutto smorto. «Io sarò primo, e tu sarai secondo». E io, che del color mi fui accorto, dissi: «Come verrò, se tu paventi che suoli al mio dubbiare esser conforto?». Ed elli a me: «L’angoscia de le genti che son qua giù, nel viso mi dipigne quella pietà che tu per tema senti.' (지옥편 제4곡 13~21행)",
+    "그 림보에 매달린 이들 가운데 훌륭한 사람이 많다는 것… — 원전 'Gran duol mi prese al cor quando lo ’ntesi, però che gente di molto valore conobbi che ’n quel limbo eran sospesi.' (지옥편 제4곡 43~45행)"
+   ],
+   "why": "골짜기의 모습과 베르길리우스가 하얗게 질린 까닭(제 자리의 이들에 대한 연민), 림보에 훌륭한 이들이 있다는 단테의 아픔이 빠져 있었다."
+  },
+  {
+   "ch": 1,
+   "p": 4,
+   "old": "어둠을 이기는 불빛 하나가 보였다. 호메로스를 앞세운 옛 시인 넷이 베르길리우스를 맞으러 왔다. 그들은 단테에게도 인사하더니 그를 자기들 무리에 넣어 주었다. ⟦그토록 큰 지혜들 사이에서 나는 여섯째가 되었다.|sì ch’io fui sesto tra cotanto senno.⟧ 일곱 겹 성벽 안 푸른 풀밭에는 옛 영웅과 철학자들이 무게 있는 눈으로 드물게 말하고 있었다. 소크라테스와 플라톤도 거기 있었다. 여섯 일행은 둘로 나뉘었다. 베르길리우스는 단테를 고요한 곳에서 떨리는 공기 속으로 데려갔고, 그는 ⟦빛나는 것이 하나도 없는 곳|in parte ove non è che luca⟧에 이르렀다.",
+   "new": "어둠을 이기는 불빛 하나가 보였다. 그쪽에서 한 목소리가 울렸다. ⟦“가장 높은 시인을 기리라. 떠났던 그의 그림자가 돌아온다.”|«Onorate l’altissimo poeta; l’ombra sua torna, ch’era dipartita».⟧ 호메로스를 앞세운 옛 시인 넷이 베르길리우스를 맞으러 왔다. 손에 칼을 들고 셋을 이끄는 이가 호메로스였고, 호라티우스와 오비디우스와 루카누스가 뒤따랐다. 그들은 단테에게도 인사하더니 그를 자기들 무리에 넣어 주었다. ⟦그토록 큰 지혜들 사이에서 나는 여섯째가 되었다.|sì ch’io fui sesto tra cotanto senno.⟧ 일곱 겹 성벽 안 푸른 풀밭에는 옛 영웅과 철학자들이 무게 있는 눈으로 드물게 말하고 있었다. 헥토르와 아이네이아스, 무장한 채 매의 눈을 한 카이사르가 보였고, 아는 이들의 스승이 철학자들 가운데 앉아 모두의 우러름을 받고 있었다. 소크라테스와 플라톤도 거기 있었다. 여섯 일행은 둘로 나뉘었다. 베르길리우스는 단테를 고요한 곳에서 떨리는 공기 속으로 데려갔고, 그는 ⟦빛나는 것이 하나도 없는 곳|in parte ove non è che luca⟧에 이르렀다.",
+   "added": [
+    "그쪽에서 한 목소리가 울렸다. ⟦“가장 높은 시인을 기리라. 떠났던 그의 그림자가 돌아온다.”|«Onorate l’altissimo poeta; l’ombra sua torna, ch’era dipartita».⟧",
+    "손에 칼을 들고 셋을 이끄는 이가 호메로스였고, 호라티우스와 오비디우스와 루카누스가 뒤따랐다.",
+    "헥토르와 아이네이아스, 무장한 채 매의 눈을 한 카이사르가 보였고, 아는 이들의 스승이 철학자들 가운데 앉아 모두의 우러름을 받고 있었다."
+   ],
+   "basis": [
+    "그쪽에서 한 목소리가 울렸다. ⟦“가장 높은 시인을 기… — 원전 'Intanto voce fu per me udita: «Onorate l’altissimo poeta; l’ombra sua torna, ch’era dipartita».' (지옥편 제4곡 79~81행)",
+    "손에 칼을 들고 셋을 이끄는 이가 호메로스였고, 호라티… — 원전 'Mira colui con quella spada in mano, che vien dinanzi ai tre sì come sire: quelli è Omero poeta sovrano; l’altro è Orazio satiro che vene; Ovidio è ’l terzo, e l’ultimo Lucano.' (지옥편 제4곡 86~90행)",
+    "헥토르와 아이네이아스, 무장한 채 매의 눈을 한 카이사… — 원전 'tra ’ quai conobbi Ettòr ed Enea, Cesare armato con li occhi grifagni.' (지옥편 제4곡 122~123행) / 'vidi ’l maestro di color che sanno seder tra filosofica famiglia. Tutti lo miran, tutti onor li fanno' (지옥편 제4곡 131~133행)"
+   ],
+   "why": "옛 시인들이 왜 베르길리우스를 맞으러 오는지(가장 높은 시인의 귀환을 알리는 목소리)와 그들이 누구인지, 성 안에 누가 있는지가 흐렸다."
+  },
+  {
+   "ch": 2,
+   "p": 0,
+   "old": "둘째 원은 첫째 원보다 좁고, 고통은 그만큼 더 크다. 입구에서는 미노스가 으르렁거리며 지키고 있었다. 영혼은 그 앞에서 죄를 모두 털어놓고, 미노스는 그 영혼이 지옥 어디에 있을지 알아본다. ⟦그는 꼬리로 제 몸을 감는다. 그 영혼을 아래로 내려보내려는 단계만큼.|cignesi con la coda tante volte quantunque gradi vuol che giù sia messa.⟧ 미노스가 단테를 보고 쉽게 들어왔다고 믿지 말라며 경고하자, 베르길리우스는 카론에게 했던 말을 그대로 되풀이했다.",
+   "new": "둘째 원은 첫째 원보다 좁고, 고통은 그만큼 더 크다. 입구에서는 미노스가 으르렁거리며 지키고 있었다. 영혼은 그 앞에서 죄를 모두 털어놓고, 미노스는 그 영혼이 지옥 어디에 있을지 알아본다. ⟦그는 꼬리로 제 몸을 감는다. 그 영혼을 아래로 내려보내려는 단계만큼.|cignesi con la coda tante volte quantunque gradi vuol che giù sia messa.⟧ 그 앞에는 늘 많은 영혼이 서 있었다. 차례로 나아가 말하고 듣고는 아래로 내던져졌다. 미노스가 단테를 보고 쉽게 들어왔다고 믿지 말라며 경고하자, 베르길리우스는 카론에게 했던 말을 그대로 되풀이했다. 이 사람의 정해진 길을 막지 말라고, 원하는 것을 할 수 있는 곳에서 그렇게 원하셨다고.",
+   "added": [
+    "그 앞에는 늘 많은 영혼이 서 있었다. 차례로 나아가 말하고 듣고는 아래로 내던져졌다.",
+    "이 사람의 정해진 길을 막지 말라고, 원하는 것을 할 수 있는 곳에서 그렇게 원하셨다고."
+   ],
+   "basis": [
+    "그 앞에는 늘 많은 영혼이 서 있었다. 차례로 나아가 … — 원전 'Sempre dinanzi a lui ne stanno molte: vanno a vicenda ciascuna al giudizio, dicono e odono e poi son giù volte.' (지옥편 제5곡 13~15행)",
+    "이 사람의 정해진 길을 막지 말라고, 원하는 것을 할 … — 원전 'Non impedir lo suo fatale andare: vuolsi così colà dove si puote ciò che si vuole, e più non dimandare' (지옥편 제5곡 22~24행)"
+   ],
+   "why": "미노스가 하는 일의 장면이 짧았고, 베르길리우스가 되풀이한 말이 무엇인지 본문에 없어 앞 장을 기억해야 했다."
+  },
+  {
+   "ch": 2,
+   "p": 1,
+   "old": "⟦나는 모든 빛이 말을 잃은 곳에 이르렀다. 그곳은 거꾸로 부는 바람에 시달리는 폭풍 속 바다처럼 울부짖었다.|Io venni in loco d’ogne luce muto, che mugghia come fa mar per tempesta, se da contrari venti è combattuto.⟧ ⟦지옥의 폭풍은 결코 쉬지 않고|La bufera infernal, che mai non resta⟧ 영혼들을 휩쓸어 이리저리 내동댕이쳤다. 여기 벌받는 이들은 ⟦이성을 욕망 아래 둔|che la ragion sommettono al talento⟧ 육욕의 죄인들이었다. 그들은 겨울 찌르레기 떼처럼, 길게 줄지어 우는 학처럼 날려 다녔다. 베르길리우스가 헬레네와 클레오파트라, 아킬레우스와 트리스탄을 가리키며 사랑 때문에 목숨을 잃은 이들의 이름을 천 명도 넘게 불러 주었다.",
+   "new": "이제야 고통의 소리가 들리기 시작했다. 울음이 사방에서 그를 때렸다. ⟦나는 모든 빛이 말을 잃은 곳에 이르렀다. 그곳은 거꾸로 부는 바람에 시달리는 폭풍 속 바다처럼 울부짖었다.|Io venni in loco d’ogne luce muto, che mugghia come fa mar per tempesta, se da contrari venti è combattuto.⟧ ⟦지옥의 폭풍은 결코 쉬지 않고|La bufera infernal, che mai non resta⟧ 영혼들을 휩쓸어 이리저리 내동댕이쳤다. 무너진 벼랑 앞에 이르면 그들은 비명을 지르고 울부짖으며 하느님의 힘을 저주했다. 여기 벌받는 이들은 ⟦이성을 욕망 아래 둔|che la ragion sommettono al talento⟧ 육욕의 죄인들이었다. 그들은 겨울 찌르레기 떼처럼, 길게 줄지어 우는 학처럼 날려 다녔다. 쉬리라는 희망은커녕 덜 아프리라는 희망조차 그들을 달래 주지 못했다. 베르길리우스가 헬레네와 클레오파트라, 아킬레우스와 트리스탄을 가리키며 사랑 때문에 목숨을 잃은 이들의 이름을 천 명도 넘게 불러 주었다. 옛 여인들과 기사들의 이름을 듣는 동안 단테는 연민에 사로잡혀 넋을 잃을 듯했다.",
+   "added": [
+    "이제야 고통의 소리가 들리기 시작했다. 울음이 사방에서 그를 때렸다.",
+    "무너진 벼랑 앞에 이르면 그들은 비명을 지르고 울부짖으며 하느님의 힘을 저주했다.",
+    "쉬리라는 희망은커녕 덜 아프리라는 희망조차 그들을 달래 주지 못했다.",
+    "옛 여인들과 기사들의 이름을 듣는 동안 단테는 연민에 사로잡혀 넋을 잃을 듯했다."
+   ],
+   "basis": [
+    "이제야 고통의 소리가 들리기 시작했다. 울음이 사방에서… — 원전 'Or incomincian le dolenti note a farmisi sentire; or son venuto là dove molto pianto mi percuote.' (지옥편 제5곡 25~27행)",
+    "무너진 벼랑 앞에 이르면 그들은 비명을 지르고 울부짖으… — 원전 'Quando giungon davanti a la ruina, quivi le strida, il compianto, il lamento; bestemmian quivi la virtù divina.' (지옥편 제5곡 34~36행)",
+    "쉬리라는 희망은커녕 덜 아프리라는 희망조차 그들을 달래… — 원전 'nulla speranza li conforta mai, non che di posa, ma di minor pena.' (지옥편 제5곡 44~45행)",
+    "옛 여인들과 기사들의 이름을 듣는 동안 단테는 연민에 … — 원전 'Poscia ch’io ebbi ’l mio dottore udito nomar le donne antiche e ’ cavalieri, pietà mi giunse, e fui quasi smarrito.' (지옥편 제5곡 70~72행)"
+   ],
+   "why": "둘째 원에 들어서는 순간의 소리와, 벌의 고통(희망 없음), 단테가 이야기를 청하게 되는 마음(연민)이 빠져 있었다."
+  },
+  {
+   "ch": 2,
+   "p": 2,
+   "old": "단테는 함께 다니는, 바람에 유난히 가볍게 실린 두 영혼과 이야기하고 싶었다. 바람이 그들을 가까이 데려왔을 때 그가 불렀다. ⟦그리움에 불린 비둘기들이 날개를 들어 펼친 채 다정한 둥지로 하늘을 날아오듯|Quali colombe dal disio chiamate con l’ali alzate e ferme al dolce nido vegnon per l’aere⟧, 둘이 무리에서 나와 다가왔다. 여자는 포강이 바다로 흘러드는 바닷가 도시에서 태어났다고 했다.",
+   "new": "단테는 함께 다니는, 바람에 유난히 가볍게 실린 두 영혼과 이야기하고 싶었다. 베르길리우스는 그들이 가까이 오거든 그들을 이끄는 사랑의 이름으로 청하라고, 그러면 오리라고 했다. 바람이 그들을 가까이 데려왔을 때 그가 불렀다. ⟦그리움에 불린 비둘기들이 날개를 들어 펼친 채 다정한 둥지로 하늘을 날아오듯|Quali colombe dal disio chiamate con l’ali alzate e ferme al dolce nido vegnon per l’aere⟧, 둘이 무리에서 나와 다가왔다. 그녀가 먼저 입을 열었다. 세상을 피로 물들인 자기들을 이 어두운 공기 속까지 찾아와 가엾게 여겨 주니, 우주의 왕이 자기들의 벗이라면 단테의 평안을 그분께 빌어 주겠다고. 바람이 잠잠한 동안이라면 무엇이든 듣고 말하겠다고. 여자는 포강이 바다로 흘러드는 바닷가 도시에서 태어났다고 했다.",
+   "added": [
+    "베르길리우스는 그들이 가까이 오거든 그들을 이끄는 사랑의 이름으로 청하라고, 그러면 오리라고 했다.",
+    "그녀가 먼저 입을 열었다. 세상을 피로 물들인 자기들을 이 어두운 공기 속까지 찾아와 가엾게 여겨 주니, 우주의 왕이 자기들의 벗이라면 단테의 평안을 그분께 빌어 주겠다고. 바람이 잠잠한 동안이라면 무엇이든 듣고 말하겠다고."
+   ],
+   "basis": [
+    "베르길리우스는 그들이 가까이 오거든 그들을 이끄는 사랑… — 원전 'Vedrai quando saranno più presso a noi; e tu allor li priega per quello amor che i mena, ed ei verranno' (지옥편 제5곡 76~78행)",
+    "그녀가 먼저 입을 열었다. 세상을 피로 물들인 자기들을… — 원전 'O animal grazïoso e benigno che visitando vai per l’aere perso noi che tignemmo il mondo di sanguigno, se fosse amico il re de l’universo, noi pregheremmo lui de la tua pace, poi c’hai pietà del nostro mal perverso. Di quel che udire e che parlar vi piace, noi udiremo e parleremo a voi, mentre che ’l vento, come fa, ci tace.' (지옥편 제5곡 88~96행)"
+   ],
+   "why": "두 영혼이 왜 다가오는지(사랑의 이름으로 청하라는 베르길리우스의 말)와 여자가 처음 건네는 말이 없어 곧바로 신상 이야기로 넘어갔다."
+  },
+  {
+   "ch": 2,
+   "p": 3,
+   "old": "⟦사랑은 고운 마음에 재빨리 붙는 것. 그 사랑이 이 사람을 사로잡았어요. 내게서 빼앗긴 이 아름다운 몸 때문에.|Amor, ch’al cor gentil ratto s’apprende, prese costui de la bella persona che mi fu tolta⟧ ⟪⟦사랑받는 이가 사랑하지 않는 것을 결코 용서하지 않는 사랑이, 이 사람의 기쁨으로 나를 그토록 세게 사로잡아, 보시다시피 아직도 나를 놓지 않아요.|Amor, ch’a nullo amato amar perdona, mi prese del costui piacer sì forte, che, come vedi, ancor non m’abbandona.⟧⟫ ⟦사랑이 우리를 하나의 죽음으로 이끌었어요.|Amor condusse noi ad una morte.⟧ 그리고 그들의 목숨을 끊은 자는 카이나, 피붙이를 죽인 자들이 갇힐 지옥 밑바닥이 기다린다고 했다. 두 사람은 한 집안의 인척이었다.",
+   "new": "⟦사랑은 고운 마음에 재빨리 붙는 것. 그 사랑이 이 사람을 사로잡았어요. 내게서 빼앗긴 이 아름다운 몸 때문에.|Amor, ch’al cor gentil ratto s’apprende, prese costui de la bella persona che mi fu tolta⟧ 그렇게 빼앗긴 방식이 아직도 그녀를 괴롭힌다고 했다. ⟪⟦사랑받는 이가 사랑하지 않는 것을 결코 용서하지 않는 사랑이, 이 사람의 기쁨으로 나를 그토록 세게 사로잡아, 보시다시피 아직도 나를 놓지 않아요.|Amor, ch’a nullo amato amar perdona, mi prese del costui piacer sì forte, che, come vedi, ancor non m’abbandona.⟧⟫ ⟦사랑이 우리를 하나의 죽음으로 이끌었어요.|Amor condusse noi ad una morte.⟧ 그리고 그들의 목숨을 끊은 자는 카이나, 피붙이를 죽인 자들이 갇힐 지옥 밑바닥이 기다린다고 했다. 두 사람은 한 집안의 인척이었다.",
+   "added": [
+    "그렇게 빼앗긴 방식이 아직도 그녀를 괴롭힌다고 했다."
+   ],
+   "basis": [
+    "그렇게 빼앗긴 방식이 아직도 그녀를 괴롭힌다고 했다.… — 원전 'che mi fu tolta; e ’l modo ancor m’offende.' (지옥편 제5곡 102행)"
+   ],
+   "why": "‘빼앗긴 몸’ 다음에 그 방식이 아직도 아프다는 원작의 반 줄이 빠져 있었다."
+  },
+  {
+   "ch": 2,
+   "p": 4,
+   "old": "단테는 고개를 숙이고 오래 들지 못했다. ⟦“아, 얼마나 많은 달콤한 생각이, 얼마나 큰 그리움이 이들을 이 고통의 길로 이끌었나!”|«Oh lasso, quanti dolci pensier, quanto disio menò costoro al doloroso passo!»⟧ 그는 여자를 프란체스카라고 이름으로 부르며, 달콤한 한숨의 시절에 사랑이 어떻게 서로의 마음을 알게 했는지 물었다.",
+   "new": "단테는 고개를 숙이고 오래 들지 못했다. ⟦“무슨 생각을 하느냐?”|«Che pense?»⟧ 시인이 묻고서야 그가 입을 열었다. ⟦“아, 얼마나 많은 달콤한 생각이, 얼마나 큰 그리움이 이들을 이 고통의 길로 이끌었나!”|«Oh lasso, quanti dolci pensier, quanto disio menò costoro al doloroso passo!»⟧ 그리고 그는 다시 두 사람 쪽으로 돌아섰다. 그는 여자를 프란체스카라고 이름으로 부르며, 달콤한 한숨의 시절에 사랑이 어떻게 서로의 마음을 알게 했는지 물었다. 그녀의 괴로움이 슬프고 가여워 눈물이 난다는 말과 함께였다.",
+   "added": [
+    "⟦“무슨 생각을 하느냐?”|«Che pense?»⟧ 시인이 묻고서야 그가 입을 열었다.",
+    "그리고 그는 다시 두 사람 쪽으로 돌아섰다.",
+    "그녀의 괴로움이 슬프고 가여워 눈물이 난다는 말과 함께였다."
+   ],
+   "basis": [
+    "⟦“무슨 생각을 하느냐?”|«Che pense?»⟧ 시… — 원전 'china’ il viso, e tanto il tenni basso, fin che ’l poeta mi disse: «Che pense?». Quando rispuosi, cominciai' (지옥편 제5곡 110~112행)",
+    "그리고 그는 다시 두 사람 쪽으로 돌아섰다.… — 원전 'Poi mi rivolsi a loro e parla’ io' (지옥편 제5곡 115행)",
+    "그녀의 괴로움이 슬프고 가여워 눈물이 난다는 말과 함께… — 원전 'Francesca, i tuoi martìri a lagrimar mi fanno tristo e pio.' (지옥편 제5곡 116~117행)"
+   ],
+   "why": "단테가 고개를 숙인 뒤 어떻게 말을 다시 꺼내는지, 왜 프란체스카에게 묻는지(그녀의 괴로움에 대한 연민)가 빠졌다."
+  },
+  {
+   "ch": 2,
+   "p": 5,
+   "old": "⟪⟦“비참 속에서 행복했던 때를 떠올리는 것보다 더 큰 고통은 없어요.”|Nessun maggior dolore che ricordarsi del tempo felice nella miseria⟧⟫ 그래도 그녀는 울면서 말했다. 어느 날 둘이 기사 랜슬롯의 사랑 이야기를 읽고 있었다고. 몇 번이나 눈이 마주쳤고 얼굴빛이 바랬지만, 그들을 무너뜨린 것은 한 대목이었다. 그리던 미소에 그 이름난 연인이 입 맞추는 대목을 읽었을 때, ⟦이 사람이, 나와 영영 떨어지지 않을 이 사람이 온몸을 떨며 내 입에 입 맞췄어요.|questi, che mai da me non fia diviso, la bocca mi basciò tutto tremante.⟧ ⟦그 책과 그것을 쓴 이가 우리의 갈레오토였어요. 그날 우리는 더는 읽지 못했어요.|Galeotto fu ’l libro e chi lo scrisse: quel giorno più non vi leggemmo avante⟧",
+   "new": "⟪⟦“비참 속에서 행복했던 때를 떠올리는 것보다 더 큰 고통은 없어요.”|Nessun maggior dolore che ricordarsi del tempo felice nella miseria⟧⟫ 단테의 스승도 그것을 잘 안다고 했다. 그래도 그녀는 울면서 말했다. 어느 날 둘이 기사 랜슬롯의 사랑 이야기를 읽고 있었다고. 몇 번이나 눈이 마주쳤고 얼굴빛이 바랬지만, 그들을 무너뜨린 것은 한 대목이었다. 그리던 미소에 그 이름난 연인이 입 맞추는 대목을 읽었을 때, ⟦이 사람이, 나와 영영 떨어지지 않을 이 사람이 온몸을 떨며 내 입에 입 맞췄어요.|questi, che mai da me non fia diviso, la bocca mi basciò tutto tremante.⟧ ⟦그 책과 그것을 쓴 이가 우리의 갈레오토였어요. 그날 우리는 더는 읽지 못했어요.|Galeotto fu ’l libro e chi lo scrisse: quel giorno più non vi leggemmo avante⟧",
+   "added": [
+    "단테의 스승도 그것을 잘 안다고 했다."
+   ],
+   "basis": [
+    "단테의 스승도 그것을 잘 안다고 했다.… — 원전 'e ciò sa ’l tuo dottore.' (지옥편 제5곡 123행)"
+   ],
+   "why": "‘행복했던 때를 떠올리는 고통’을 단테의 스승도 안다는 원작의 반 줄을 이어, 림보의 베르길리우스와 겹쳐 읽히게 했다."
+  }
+ ]
+}

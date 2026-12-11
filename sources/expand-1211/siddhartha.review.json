@@ -1,0 +1,164 @@
+{
+ "id": "siddhartha",
+ "verdicts": [
+  {
+   "ch": 0,
+   "p": 0,
+   "verdict": "fix",
+   "problems": [
+    "‘망고 숲에서 아이들과 놀 때’는 원문의 나열(망고 숲에서, 아이들 놀이에서…)을 ‘망고 숲에서 놀았다’로 합쳐 버림 → 쉼표로 나눔"
+   ],
+   "new": "⟦집의 그늘에서, 강가 나룻배 곁의 햇볕 속에서, 살나무 숲의 그늘에서, 무화과나무의 그늘에서 싯다르타는 자랐다. 브라만의 잘생긴 아들, 어린 매. 그는 벗이자 역시 브라만의 아들인 고빈다와 함께 자랐다.|Im Schatten des Hauses, in der Sonne des Flußufers bei den Booten, im Schatten des Salwaldes, im Schatten des Feigenbaumes wuchs Siddhartha auf, der schöne Sohn des Brahmanen, der junge Falke, zusammen mit Govinda, seinem Freunde, dem Brahmanensohn.⟧ 강가에서 멱을 감고 제물을 바칠 때면 햇볕이 그의 환한 어깨를 그을렸고, 망고 숲에서, 아이들과 놀 때, 어머니의 노래를 들을 때, 학자인 아버지에게 배울 때면 그늘이 그의 검은 눈으로 흘러들었다. 그는 일찍부터 현자들의 이야기 자리에 끼었고, 고빈다와 함께 말로 겨루는 법과 명상하는 법을 익혔다. ⟦그는 이미 말 가운데 말인 옴을 소리 없이 말할 줄 알았다.|Schon verstand er, lautlos das Om zu sprechen, das Wort der Worte⟧ 제 존재의 안쪽에 부서지지 않는 것, 온 우주와 하나인 아트만이 있음도 이미 알았다."
+  },
+  {
+   "ch": 0,
+   "p": 1,
+   "verdict": "fix",
+   "problems": [
+    "더한 마지막 문장(‘아버지와 어머니의 사랑도… 채워 주지는 못하리라’)은 바로 다음 문단(p2) 앞에 놓이는 인용 카드(q, qAt 2)와 같은 문장이라 겹침 → 뺌"
+   ],
+   "new": "아버지는 아들에게서 위대한 현자이자 사제가 자라는 것을 보았다. 어머니는 그가 걷고 앉고 일어서는 모습을, 흠잡을 데 없는 예법으로 자신에게 인사하는 모습을 볼 때마다 가슴이 벅찼다. 그가 환한 이마로 골목을 지나가면 젊은 브라만의 딸들 마음이 설렜다. 누구보다 그를 사랑한 고빈다는 벗으로, 길동무로, 그의 그림자로 그를 따르고 싶어 했다. 이 벗은 게으른 제관도, 무리에 섞인 착하고 어리석은 양도 되지 않으리라는 것을 고빈다는 알았다. 그 자신도 그런 브라만은 되고 싶지 않았다. ⟦그렇게 모두가 싯다르타를 사랑했다. 그는 모두에게 기쁨을 주었고, 모두의 즐거움이었다.|So liebten den Siddhartha alle. Allen schuf er Freude, allen war er zur Lust.⟧ ⟪⟦그러나 싯다르타 자신은 스스로에게 기쁨을 주지 못했고, 스스로의 즐거움이 되지 못했다.|Er aber, Siddhartha, schuf sich nicht Freude, er war sich nicht zur Lust.⟧⟫ 무화과 정원의 장밋빛 길을 거닐 때도, 망고 숲 깊은 그늘에서 제물을 바칠 때도 그의 가슴에는 기쁨이 없었다. 강물에서, 밤하늘의 별에서, 제물의 연기와 리그베다의 시구에서 꿈과 쉼 없는 생각이 그에게 흘러들었다. 아버지와 스승들이 지혜의 가장 좋은 것을 기다리는 그의 그릇에 이미 다 부어 주었음을 그는 어렴풋이 느끼기 시작했다. ⟦그런데 그릇은 차지 않았고, 정신은 흡족하지 않았고, 영혼은 고요하지 않았고, 마음은 가라앉지 않았다.|und das Gefäß war nicht voll, der Geist war nicht begnügt, die Seele war nicht ruhig, das Herz nicht gestillt.⟧"
+  },
+  {
+   "ch": 0,
+   "p": 2,
+   "verdict": "fix",
+   "problems": [
+    "‘누구보다 존귀한 아버지조차 그랬다’는 바로 앞 ‘아버지도 스승도 가리켜 주지 못했다’를 되풀이해 어색함. 원문은 ‘많은 존귀한 브라만을 알았고, 그 가운데 으뜸이 아버지’ → 원문대로 고침"
+   ],
+   "new": "⟦목욕재계는 좋았다. 그러나 그것은 물이었다. 물은 죄를 씻어 내지 못했고, 정신의 목마름을 낫게 하지 못했고, 마음의 두려움을 풀어 주지 못했다.|Die Waschungen waren gut, aber sie waren Wasser, sie wuschen nicht Sünde ab, sie heilten nicht Geistesdurst, sie lösten nicht Herzensangst.⟧ 제사도, 신들을 부르는 일도 훌륭했다. 그러나 그것이 전부일까? 신들 또한 너나 나처럼 빚어져 시간에 매인, 사라질 것들이 아닐까? 브라만들과 그들의 거룩한 책은 끝없이 많은 것을 알았다. 그러나 누구나 제 안에 지닌 아트만에 이르는 길은 아버지도 스승도 가리켜 주지 못했다. 싯다르타가 아는 존귀한 브라만들 가운데 으뜸은 아버지였다. 아버지의 삶은 깨끗했고 말은 지혜로웠다. 그러나 그 역시 거룩한 샘에서 거듭 목을 축여야 하는 목마른 사람이 아니었을까? 흠 없는 그가 어째서 날마다 다시 죄를 씻어야 했을까? ⟪⟦그것을 찾아야 했다. 자기 자신 안에 있는 근원의 샘을. 그것을 제 것으로 가져야 했다! 그 밖의 모든 것은 찾아 헤맴이었고, 에움길이었고, 길 잃음이었다.|Ihn mußte man finden, den Urquell im eigenen Ich, ihn mußte man zu eigen haben! Alles andre war Suchen, war Umweg, war Verirrung.⟧⟫"
+  },
+  {
+   "ch": 0,
+   "p": 3,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 0,
+   "p": 4,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 0,
+   "p": 5,
+   "verdict": "fix",
+   "problems": [
+    "작업자가 밝힌 대로 새벽 문답의 ‘무엇을 기다리느냐?/아버지께서 아십니다’를 건너뛰고 곧장 ‘언제까지 서 있겠느냐’로 감. 순서는 맞지만 아버지가 같은 물음을 되풀이하는 대목이 빠져 ‘다시 물었다’로 되살림(표시 없는 문장, 원문 순서대로)"
+   ],
+   "new": "밤의 마지막 시간에 아버지가 방으로 들어섰다. 거기 선 젊은이가 그의 눈에는 커다랗고 낯선 사람처럼 보였다. 무엇을 기다리느냐고 아버지가 다시 묻자, 아들은 또 아버지께서 아신다고 답했다. 해가 뜨고 한낮이 되고 저녁이 될 때까지 그렇게 서서 기다릴 테냐는 물음에도 아들은 서서 기다리겠다고 했다. ⟦“너는 지칠 것이다, 싯다르타.” “지칠 것입니다.” “너는 잠들 것이다, 싯다르타.” “잠들지 않을 것입니다.” “너는 죽을 것이다, 싯다르타.” “죽을 것입니다.” “아비 말을 따르느니 차라리 죽겠다는 것이냐?” “싯다르타는 언제나 아버지 말씀을 따랐습니다.” “그럼 뜻을 접겠느냐?” “싯다르타는 아버지께서 하라시는 대로 하겠습니다.”|„Du wirst müde werden, Siddhartha.“ „Ich werde müde werden.“ „Du wirst einschlafen, Siddhartha.“ „Ich werde nicht einschlafen.“ „Du wirst sterben, Siddhartha.“ „Ich werde sterben.“ „Und willst lieber sterben, als deinem Vater gehorchen?“ „Siddhartha hat immer seinem Vater gehorcht.“ „So willst du dein Vorhaben aufgeben?“ „Siddhartha wird tun, was sein Vater ihm sagen wird.“⟧ 첫 햇살이 방 안으로 들었다. 아들의 무릎은 가늘게 떨렸지만 얼굴에는 떨림이 없었다. ⟪!⟦그때 아버지는 알았다. 싯다르타는 이미 지금 그의 곁에도 고향에도 머물러 있지 않다는 것을, 이미 지금 그를 떠났다는 것을.|Da erkannte der Vater, daß Siddhartha schon jetzt nicht mehr bei ihm und in der Heimat weile, daß er ihn schon jetzt verlassen habe.⟧⟫"
+  },
+  {
+   "ch": 0,
+   "p": 6,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 1,
+   "p": 0,
+   "verdict": "fix",
+   "problems": [
+    "‘상주’는 한국 장례의 상주(맏상제)라 원문 Leidtragende(상을 당한 이들)와 다름 → ‘상을 당한 이들’",
+    "‘자기 자신에게서 죽어 더는 ‘나’가 아니게 되는 것’은 다음 문단(p1) 앞 인용 카드(q, qAt 1: Von sich selbst wegsterben…)와 겹침 → 뺌"
+   ],
+   "new": "⟦그날 저녁 그들은 고행자들, 깡마른 사마나들을 따라잡아 길동무가 되고 순종하겠다고 청했다. 그들은 받아들여졌다.|Am Abend dieses Tages holten sie die Asketen ein, die dürren Samanas, und boten ihnen Begleitschaft und Gehorsam an. Sie wurden angenommen.⟧ 싯다르타는 옷을 가난한 브라만에게 주고 허리 가리개와 흙빛 겉옷만 걸쳤다. 하루에 한 번만 먹었다. 익힌 것은 입에 대지 않았다. ⟦그는 열닷새를 굶었다. 스무여드레를 굶었다.|Er fastete fünfzehn Tage. Er fastete acht und zwanzig Tage.⟧ 허벅지와 뺨에서 살이 빠졌다. 커진 눈에서는 뜨거운 꿈이 일렁였고, 말라 가는 손가락에는 손톱이 길게 자랐으며, 턱에는 거칠고 뻣뻣한 수염이 돋았다. 곱게 차려입은 사람들의 도시를 지날 때면 그의 입가에 경멸이 스쳤다. 장사꾼이 흥정하고, 상을 당한 이들이 죽은 이를 두고 울고, 어머니가 아이에게 젖을 물리는 모습도 그의 눈에는 모두 거짓이었고, 감춰진 채 썩어 가는 것이었다. ⟦세상은 쓴맛이었다. 삶은 고통이었다.|Bitter schmeckte die Welt. Qual war das Leben.⟧ ⟪⟦싯다르타 앞에는 목표가 하나, 오직 하나 있었다. 비워지는 것. 목마름을 비우고, 바람을 비우고, 꿈을 비우고, 기쁨과 괴로움을 비우는 것.|Ein Ziel stand vor Siddhartha, ein einziges: leer werden, leer von Durst, leer von Wunsch, leer von Traum, leer von Freude und Leid.⟧⟫ 모든 ‘나’를 이겨 내고 마음속 욕망이 다 잠잠해지면, 그때 가장 깊은 것, 더는 ‘나’가 아닌 큰 비밀이 깨어날 터였다."
+  },
+  {
+   "ch": 1,
+   "p": 1,
+   "verdict": "fix",
+   "problems": [
+    "‘얼어 가는 어깨… 더는 떨지 않을 때까지’: 원문 frierende/nicht mehr froren은 ‘시린/더는 시리지 않을’(추위를 느낌)이고 허리(Hüften)도 있음 → 고침",
+    "‘모래 둔덕’: 원문 Sandufer는 모래 강가(물가) → 고침. ‘누워 있으면’(습관처럼 읽힘) → 앞 왜가리 문장처럼 한 번의 일로"
+   ],
+   "new": "그는 뙤약볕 아래, 아픔도 목마름도 느끼지 않게 될 때까지 서 있었다. 비 오는 철에는 머리에서 흘러내린 물이 시린 어깨와 허리와 다리를 적셨지만, 그는 어깨와 다리가 더는 시리지 않을 때까지 서 있었다. 숨을 멈추는 법, 심장의 박동을 줄이는 법을 배웠다. 가장 나이 많은 사마나에게서 새 규율대로 자아를 비우고 침잠하는 법도 배웠다. 왜가리 한 마리가 대숲 위를 날았을 때는 ⟦싯다르타는 그 왜가리를 제 영혼 안으로 받아들여 숲과 산 위를 날았다. 왜가리가 되어 물고기를 먹고, 왜가리의 굶주림을 굶주리고, 왜가리의 울음으로 말하고, 왜가리의 죽음을 죽었다.|und Siddhartha nahm den Reiher in seine Seele auf, flog über Wald und Gebirg, war Reiher, fraß Fische, hungerte Reiherhunger, sprach Reihergekrächz, starb Reihertod.⟧ 모래 강가에 죽은 자칼 한 마리가 누워 있을 때는 그의 영혼이 그 주검 속으로 들어가 부풀고 썩고, 하이에나에게 찢기고, 뼈가 되고 먼지가 되어 들판으로 흩날렸다. 그는 짐승이 되고 돌과 나무와 물이 되었다. ⟪⟦그러나 그 길들이 자아에서 벗어나는 길이었다 해도, 그 끝은 언제나 자아로 되돌아왔다.|Aber ob auch die Wege vom Ich hinwegführten, ihr Ende führte doch immer zum Ich zurück.⟧⟫ 곁에서는 그림자 같은 고빈다가 같은 길을 걸었다."
+  },
+  {
+   "ch": 1,
+   "p": 2,
+   "verdict": "fix",
+   "problems": [
+    "‘숲을 나와’는 이 대목 원문(Zuweilen gingen sie zu zweien durch die Dörfer)에 없음 → 뺌",
+    "‘웃으며’ → 원문 mit Lächeln ‘미소 지으며’; ‘해탈에서 멀다’ → 원문은 ‘지혜와 해탈에서’"
+   ],
+   "new": "두 사람은 수행에 필요한 말 말고는 서로 거의 말이 없었다. 이따금 둘이서 마을들을 돌며 자신들과 스승들이 먹을 것을 빌었다. 탁발을 가던 길에 싯다르타가 말했다. 여기서 배운 것은 더 빨리, 더 쉽게 배울 수도 있었다고. 홍등가 주막에서 마부와 노름꾼들 틈에 섞여서도 배웠을 거라고. 숨을 멈추는 법이나 굶주림과 아픔을 견디는 법을 그런 데서 어떻게 배우느냐고 고빈다가 되묻자, 싯다르타는 혼잣말처럼 나직이 말했다. ⟦“침잠이란 무엇인가? 몸을 떠난다는 것은 무엇인가? 단식이란 무엇인가? 숨을 멈춘다는 것은 무엇인가? 그것은 자아로부터의 도피다. ‘나’로 있다는 고통에서 잠깐 빠져나오는 것이고, 삶의 아픔과 무의미를 잠깐 마비시키는 것이다.”|Was ist Versenkung? Was ist Verlassen des Körpers? Was ist Fasten? Was ist Anhalten des Atems? Es ist Flucht vor dem Ich, es ist ein kurzes Entrinnen aus der Qual des Ichseins, es ist eine kurze Betäubung gegen den Schmerz und die Unsinnigkeit des Lebens.⟧ 소 모는 사람도 주막에서 쌀술 몇 사발을 마시고 잠들면 똑같은 것을 얻는다는 것이었다. 술꾼은 깨어나면 모든 것이 그대로이고 조금도 지혜로워지지 않는다고 고빈다가 맞서자, 싯다르타는 미소 지으며 술꾼이 되어 본 적이 없어 모르겠다고 했다. 다만 자신이 수행에서 얻는 것도 짧은 마비뿐이고, 어머니 배 속의 아이였을 때만큼이나 지혜와 해탈에서 멀다는 것은 안다고."
+  },
+  {
+   "ch": 1,
+   "p": 3,
+   "verdict": "fix",
+   "problems": [
+    "순서: ‘그러고는 반은 슬프고 반은 비웃는 목소리로’가 싯다르타의 ‘열반에 이르지 못할 것’ 말 바로 뒤에 붙어, 그 사이 고빈다의 첫 항변(‘그 많은 브라만·사마나 가운데 아무도 길 중의 길을 찾지 못하겠느냐’)이 사라지고 싯다르타가 제 말에 이어 떠날 뜻을 밝힌 것처럼 읽힘 → 고빈다의 첫 항변을 되살리고 그 대답으로 고침",
+    "말한 사람: 고빈다의 ‘나선’ 문장 바로 뒤의 기존 문장 ‘가장 나이 많은 스승은 … 이르지 못할 것이라고 했다’가 고빈다의 말로 읽힘 → ‘그 말에 싯다르타가 대꾸했다’를 넣어 화자를 밝힘",
+    "‘브라만과 사마나의 거룩함’ → 원문은 기도의 거룩함, 브라만 계급의 존엄(Ehrwürdigkeit des Brahmanenstandes), 사마나의 거룩함"
+   ],
+   "new": "또 어느 날 그가 물었다. ⟦“우리는 혹시 원을 그리며 돌고 있는 것은 아닐까. 윤회의 고리에서 벗어나려 했던 우리가?”|Oder gehen wir nicht vielleicht im Kreise – wir, die wir doch dem Kreislauf zu entrinnen dachten?⟧ 고빈다는 우리가 원을 도는 것이 아니라 위로 오르고 있다고, 그 원은 나선이어서 벌써 여러 계단을 올랐다고 했다. 그 말에 싯다르타가 대꾸했다. 가장 나이 많은 스승은 예순쯤 되도록 열반에 이르지 못했고, 우리도 그만큼 늙도록 굶고 명상해도 이르지 못할 것이라고 했다. 그 많은 학식 있는 브라만과 거룩한 사마나 가운데 어찌 아무도 길 중의 길을 찾지 못하겠느냐고 고빈다가 맞서자, 싯다르타는 슬픔과 비웃음이 반씩 섞인 나직한 목소리로, 머지않아 이 사마나의 길을 떠나겠다고 했다. 해마다 브라만들에게 묻고 거룩한 베다에 묻고 경건한 사마나들에게 물었지만, 코뿔새나 침팬지에게 물었어도 마찬가지였을지 모른다고. ⟦“오랜 시간이 걸렸고 아직 다 끝나지도 않았지만, 고빈다, 나는 이것을 배웠다. 사람은 아무것도 배울 수 없다는 것을!”|Lange Zeit habe ich gebraucht und bin noch nicht damit zu Ende, um dies zu lernen, o Govinda: daß man nichts lernen kann!⟧ ⟪!⟦“오 나의 벗이여, 앎은 오직 하나뿐이다. 그것은 어디에나 있고, 그것이 아트만이며, 내 안에도 네 안에도 모든 존재 안에도 있다. 그래서 나는 믿기 시작한다. 이 앎에는 알려는 마음, 배움보다 더 고약한 적이 없다고.”|Es gibt, o mein Freund, nur ein Wissen, das ist überall, das ist Atman, das ist in mir und in dir und in jedem Wesen. Und so beginne ich zu glauben dies Wissen hat keinen ärgeren Feind als das Wissenwollen, als das Lernen.⟧⟫ 고빈다는 길에 멈춰 서서, 그런 말로 벗을 두렵게 하지 말라고 했다. 배움이란 게 없다면 기도의 거룩함은, 브라만 계급의 존엄은, 사마나의 거룩함은 어찌 되겠느냐고. 싯다르타는 고개를 숙인 채 서서 그 말을 끝까지 생각했다. 우리가 거룩하다고 여긴 것 가운데 무엇이 남을까? 그는 고개를 저었다."
+  },
+  {
+   "ch": 1,
+   "p": 4,
+   "verdict": "fix",
+   "problems": [
+    "‘편안한 삶으로 돌아섰다’: 원문 zu Wohlleben und Weltlust(넉넉한 살림과 세상의 즐거움)보다 약하게 옮김 → 고침"
+   ],
+   "new": "사마나들 곁에서 세 해 가까이 지냈을 무렵 소문 하나가 닿았다. ⟦고타마라 불리는 한 사람, 고귀한 이, 붓다가 나타났다고 했다. 그는 자기 안에서 세상의 괴로움을 이겨 내고 거듭 태어남의 바퀴를 멈춰 세웠다고 했다.|Einer sei erschienen, Gotama genannt, der Erhabene, der Buddha, der habe in sich das Leid der Welt überwunden und das Rad der Wiedergeburten zum Stehen gebracht.⟧ 그는 가진 것도 집도 아내도 없이 노란 옷을 입고 제자들과 함께 나라를 떠돌며 가르치는데, 브라만들과 왕족들이 그 앞에 몸을 굽혀 제자가 된다고 했다. 기적을 행했다는 찬탄도, 호사스럽게 산다는 비방도 함께 돌았다. 사마나들 가운데 가장 나이 많은 이는 그 붓다가 한때 숲에서 고행하다가 넉넉한 살림과 세상의 즐거움으로 돌아섰다고 들었기에 그를 대수롭지 않게 여겼다. 어느 날 마을에 다녀온 고빈다가, 한 브라만의 집에서 붓다를 제 눈으로 보고 가르침을 들었다는 브라만의 아들을 만났다고 전했다. 고빈다는 가서 그분의 입에서 가르침을 듣자고 했다. 싯다르타는 고빈다가 예순, 일흔이 되도록 사마나들 곁에 남을 줄 알았는데 벗의 마음을 너무 몰랐다고 놀렸다. 고빈다는 머지않아 사마나의 길을 떠나겠다고 한 것은 너 아니었느냐고 되받았다. 싯다르타는 가르침과 배움에 지쳤고 스승들의 말을 믿는 마음도 작아졌으나, 들을 준비는 되어 있다고 했다. ⟦“그 가르침의 가장 좋은 열매는 우리가 벌써 맛보았다고 나는 마음속으로 믿는다.”|obschon ich im Herzen glaube, daß wir die beste Frucht jener Lehre schon gekostet haben.⟧ 고빈다가 의아해하자 그가 덧붙였다. ⟦“우리가 벌써 고타마 덕분에 얻은 그 열매란, 그가 우리를 사마나들에게서 불러낸다는 것이다!”|Diese Frucht aber, die wir schon jetzt dem Gotama verdanken, besteht darin, daß er uns von den Samanas hinwegruft!⟧"
+  },
+  {
+   "ch": 1,
+   "p": 5,
+   "verdict": "fix",
+   "problems": [
+    "작업자가 밝힌 ‘길에서 고빈다의 말’ 합치기는 원문 순서(작별 → Unterwegs 고빈다: 늙은 사마나를 홀리기는 어렵다, 남았더라면 물 위를 걸었을 것)와 말한 사람이 그대로라 문제없음",
+    "속삭임의 간접화법에 ‘내가’가 섞이고 ‘여기서’는 원문 bei ihm(그에게서)와 다름 → 고침"
+   ],
+   "new": "그날 싯다르타는 제자에게 어울리는 공손함으로 가장 나이 많은 사마나에게 떠나겠다는 뜻을 알렸다. 가장 나이 많은 스승은 두 젊은이가 떠나려는 데 화가 나 거친 욕을 했다. 고빈다가 놀라 어쩔 줄 모르자, 싯다르타는 그의 귀에 입을 대고, 자기가 노인에게서 무언가 배웠다는 걸 이제 보여 주겠다고 속삭였다. 싯다르타는 스승 앞에 바짝 다가서서 온 마음을 모아 노인의 눈길을 붙잡았다. 노인은 말을 잃고 두 팔을 늘어뜨리더니, 여러 번 절하며 더듬더듬 여행 인사를 건넸다. 두 젊은이도 절로 답하고 인사하며 떠났다. 길에서, 늙은 사마나를 홀리기란 몹시 어려운 일인데 거기 남았더라면 곧 물 위를 걷는 법도 배웠을 것이라고 고빈다가 감탄했다. ⟦“나는 물 위를 걷고 싶지 않다.” 싯다르타가 말했다. “그런 재주는 늙은 사마나들이나 만족하라지!”|„Ich begehre nicht, auf dem Wasser zu gehen“, sagte Siddhartha. „Mögen alte Samanas mit solchen Künsten sich zufrieden geben!“⟧"
+  },
+  {
+   "ch": 2,
+   "p": 0,
+   "verdict": "fix",
+   "problems": [
+    "순서(p1과 함께): 작업자가 p1 첫머리에 넣은 고빈다의 말 ‘오늘 그분의 입에서 가르침을 듣게 될 것’과 싯다르타의 무응답은 원문에서 ‘이제껏 이토록 공경하고 사랑한 사람이 없었다’(이 문단 끝 ⟪⟫)보다 앞선 일 → 원문 순서대로 이 문단의 ⟪⟫ 앞으로 옮기고, 원문의 연결(그래도 그는 그 사람이 손가락 끝 몸짓까지 참되고 거룩하다고 보았다)을 짧게 넣음",
+    "여인은 싯다르타가 물은 뒤에야 알려 줌 → ‘싯다르타가 묻자’",
+    "문단이 길어져 밤에 도착한 장면(오가는 사람들·소리 없이 쉴 곳 찾음)을 한 문장으로 줄임"
+   ],
+   "new": "⟦사바티에서는 아이들까지도 고귀한 붓다의 이름을 알았다.|In der Stadt Savathi kannte jedes Kind den Namen des Erhabenen Buddha⟧ 집집마다 고타마의 제자들이 말없이 내미는 바리때를 채워 줄 채비가 되어 있었다. 도시 가까이에는 고타마가 즐겨 머무는 제타바나 숲이 있었다. 한 부유한 상인이 그와 제자들에게 바친 숲이었다. 사바티에 닿자 첫 집에서 한 여인이 두 사람에게 먹을 것을 내주었고, 싯다르타가 묻자 고귀한 이가 그 숲에 머문다고 알려 주었다. 두 사람은 밤에 숲에 닿아 아침까지 쉬었다. 해가 뜨자 노란 옷의 승려들이 숲길마다 거닐거나 나무 아래 앉아 있었다. 벌 떼처럼 사람들로 붐비는 그늘진 숲은 마치 도시 같았다. 붓다도 아침이면 몸소 탁발을 다녔다. ⟦싯다르타는 그를 보았고, 마치 어떤 신이 가리켜 주기라도 한 듯 곧바로 알아보았다.|Siddhartha sah ihn, und er erkannte ihn alsbald, als hätte ihm ein Gott ihn gezeigt.⟧ 바리때를 든, 노란 옷의 수수한 사람이었다. 수백 명의 승려와 다를 것 없어 보였지만 고빈다도 곧 알아보았다. ⟦붓다는 겸손하게, 생각에 잠겨 제 길을 걸었다. 고요한 얼굴은 기쁘지도 슬프지도 않았고, 안쪽을 향해 조용히 미소 짓는 듯했다.|Der Buddha ging seines Weges bescheiden und in Gedanken versunken, sein stilles Gesicht war weder fröhlich noch traurig, es schien leise nach innen zu lächeln.⟧ 가만히 늘어뜨린 손의 손가락 하나하나까지 평화를 말했다. ⟦“오늘 우리는 그분의 입에서 가르침을 듣게 될 거야.” 고빈다가 말했다.|„Heute werden wir die Lehre aus seinem Munde vernehmen,“ sagte Govinda.⟧ 싯다르타는 대답하지 않았다. 남의 입을 거쳐서나마 그 가르침을 이미 여러 번 들었기에, 새로운 것을 배우리라 믿지 않았다. 그러나 그가 보기에 이 사람은 손가락 끝의 몸짓까지 참되었다. 이 사람은 거룩했다. ⟪⟦싯다르타는 이제껏 어떤 사람도 이토록 공경한 적이 없었고, 어떤 사람도 이 사람만큼 사랑한 적이 없었다.|Nie hatte Siddhartha einen Menschen so verehrt, nie hatte er einen Menschen so geliebt wie diesen.⟧⟫"
+  },
+  {
+   "ch": 2,
+   "p": 1,
+   "verdict": "fix",
+   "problems": [
+    "순서: 고빈다의 말과 싯다르타의 무응답은 원문에서 앞 문단 끝 ⟪Nie hatte…⟫보다 먼저 있는 일 → p0으로 옮기고 여기서는 뺌. 나머지(도시까지 따라갔다 굶으며 돌아옴, 밤까지 이어진 목소리, ‘내일 너를 떠나겠다’)는 원문과 맞음"
+   ],
+   "new": "두 사람은 붓다를 따라 도시까지 갔다가 말없이 돌아왔다. 그날은 먹지 않기로 했던 것이다. 저녁에 두 사람은 붓다의 가르침을 들었다. ⟦고타마는 괴로움에 대하여, 괴로움이 어디서 오는가에 대하여, 괴로움을 없애는 길에 대하여 가르쳤다.|Gotama lehrte die Lehre vom Leiden, von der Herkunft des Leidens, vom Weg zur Aufhebung des Leidens.⟧ 네 가지 근본 진리와 여덟 겹의 길이었다. 밤이 되도록 그 고요하고 맑은 목소리가 별 하늘처럼 듣는 이들 위에 떠 있었다. 말씀이 끝나자 수줍음 많은 고빈다가 앞으로 나섰다. ⟦“저도 고귀하신 분과 그 가르침에 귀의합니다.”|„Auch ich nehme meine Zuflucht zum Erhabenen und zu seiner Lehre,“⟧ 너도 해탈의 길을 가지 않겠느냐고 그가 묻자, 싯다르타는 벗의 어깨에 손을 얹었다. ⟦“이 길을 끝까지 가기를! 해탈을 찾기를!”|Mögest du diesen Weg zu Ende gehen! Mögest du Erlösung finden!⟧ ⟦그 순간 고빈다는 벗이 자기를 떠났음을 알았고, 울기 시작했다.|In diesem Augenblick erkannte Govinda, daß sein Freund ihn verlassen habe, und er begann zu weinen.⟧ 싯다르타는 다정하게 일렀다. 이제 너는 붓다의 사마나가 되었으니 고향과 부모도, 벗과의 우정도 내려놓은 것이라고. 그리고 내일 너를 떠나겠다고 했다."
+  },
+  {
+   "ch": 2,
+   "p": 2,
+   "verdict": "fix",
+   "problems": [
+    "‘이른 새벽 … 노란 옷을 입혔고’ 바로 뒤의 기존 ‘이튿날 아침’이 하루 더 지난 것처럼 읽힘 → 새벽 일과 아침 일을 ‘싯다르타는 생각에 잠겨 숲을 거닐었다’(원문)로 이어 같은 아침임을 보임",
+    "‘한 늙은 승려’ → 원문 einer seiner ältesten Mönche(붓다의 가장 오래된 제자 가운데 한 사람); 옷을 입힌 것은 부른 목적(um … anzulegen)이라 ‘입히려고 불러 모았다’, 행렬은 새내기 승려들의 행렬"
+   ],
+   "new": "두 벗은 밤늦도록 숲을 거닐었다. 이 가르침에서 무슨 흠을 보았느냐고 고빈다가 거듭 졸랐지만, 싯다르타는 고귀한 분의 가르침은 아주 좋다며 그때마다 물리쳤다. 이른 새벽, 붓다의 가장 오래된 제자 가운데 한 사람이 새로 귀의한 이들에게 노란 옷을 입히려고 그들을 불러 모았다. 고빈다는 어린 날의 벗을 한 번 더 껴안고 새내기 승려들의 행렬에 섞였다. 싯다르타는 생각에 잠겨 숲을 거닐었다. 이튿날 아침 숲에서 고타마와 마주친 싯다르타는 말씀드려도 되겠느냐고 청했다. 붓다는 말없이 고개를 끄덕였다. 싯다르타는 벗은 여기 남고 자신은 다시 순례를 떠난다고 먼저 밝혔다. 당신의 가르침은 세계를 원인과 결과로 엮인, 어디서도 끊기지 않는 사슬로 보여 주는데, 해탈을 말하는 바로 그 한 군데에서 이어짐이 끊긴다고 그는 말했다. 붓다는 움직임 없이 조용히 듣고 나서, 그토록 깊이 생각한 것은 잘한 일이라고 했다. 다만 고타마는 의견의 덤불과 말다툼을 조심하라고 답했다. ⟦“그러나 그대가 내게서 들은 가르침은 하나의 의견이 아니며, 그 목표는 알고 싶어 하는 이들에게 세계를 설명해 주는 것이 아니오. 그 목표는 다른 데 있소. 그 목표는 괴로움에서 벗어나는 것이오.”|Die Lehre aber, die du von mir gehört hast, ist nicht eine Meinung, und ihr Ziel ist nicht, die Welt für Wißbegierige zu erklären. Ihr Ziel ist ein anderes; ihr Ziel ist Erlösung vom Leiden.⟧"
+  },
+  {
+   "ch": 2,
+   "p": 3,
+   "verdict": "ok",
+   "problems": []
+  },
+  {
+   "ch": 2,
+   "p": 5,
+   "verdict": "fix",
+   "problems": [
+    "앞의 두 문장(‘자기 안 가장 깊은 곳까지 들어간 사람만이 저렇게 걷는다. 나도 내 안 가장 깊은 곳으로…’)은 바로 이 문단 앞에 놓이는 인용 카드(q, qAt 5: So wahrlich blickt…)와 같은 문장이라 겹치고, 첫 문장(‘본 적이 없다’)만 남기면 카드 뒤에 와서 원문 순서가 뒤집힘 → 첫 덧붙임 통째로 뺌. 둘째 덧붙임(Keine Lehre mehr…)은 원문 순서대로라 둠"
+   ],
+   "new": "⟦한 사람을 보았다, 싯다르타는 생각했다. 내가 눈을 내리깔아야 했던 단 한 사람을. 이제 다른 누구 앞에서도 눈을 내리깔지 않으리라.|Einen Menschen sah ich, dachte Siddhartha, einen einzigen, vor dem ich meine Augen niederschlagen mußte. Vor keinem andern mehr will ich meine Augen niederschlagen⟧ 이 사람의 가르침도 나를 꾀지 못했으니, 이제 어떤 가르침도 나를 꾀지 못하리라. ⟪!⟦붓다는 내게서 빼앗았다, 싯다르타는 생각했다. 그는 빼앗았고, 그보다 더 많이 주었다. 그는 내 벗을 빼앗았다. 나를 믿던 벗, 이제는 그를 믿는 벗, 내 그림자였으나 이제는 고타마의 그림자인 벗을. 그러나 그는 내게 싯다르타를, 나 자신을 선물했다.|Beraubt hat mich der Buddha, dachte Siddhartha, beraubt hat er mich, und mehr noch hat er mich beschenkt. Beraubt hat er mich meines Freundes, dessen, der an mich glaubte und der nun an ihn glaubt, der mein Schatten war und nun Gotamas Schatten ist. Geschenkt aber hat er mir Siddhartha, mich selbst.⟧⟫"
+  }
+ ]
+}
