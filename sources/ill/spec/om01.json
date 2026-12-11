@@ -1,0 +1,122 @@
+[
+ {
+  "id": "om0100",
+  "at": 0,
+  "to": 0,
+  "alt": "멕시코 만류의 넓은 바다, 빈 작은 배로 혼자 노를 저어 돌아오는 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The open Gulf Stream in the afternoon, wide and empty. Far off, the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, alone, rows a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks toward the shore; the boat is empty of fish. Draw only what is named; no other people, no other boats unless named. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0101",
+  "at": 1,
+  "to": 1,
+  "alt": "배를 끌어 올린 바닷가에서 돛대와 낚시 도구를 함께 날라 가는 노인과 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Late afternoon on a small Cuban fishing beach below a low bank: the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, and the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes carry the gear up from a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks hauled up on the sand. The old man carries the wooden mast on his shoulder with the sail furled around it, the sail patched with pale flour sacks. The boy carries a wooden box of coiled brown fishing lines, a gaff and a harpoon. No other people. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0102",
+  "at": 2,
+  "to": 2,
+  "alt": "목덜미의 깊은 주름과 오래된 흉터가 팬 두 손, 바다 빛 눈의 노인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A close view, from the chest up, of the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, seen in three-quarter profile against the bright sea; deep wrinkles on the back of his neck, his two scarred hands resting on a coiled line in his lap. Plain, weathered, not handsome.",
+  "check": ""
+ },
+ {
+  "id": "om0103",
+  "at": 3,
+  "to": 3,
+  "alt": "물가 둑을 오르며 이야기하는 소년과 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A sandy path climbing a low bank up from the water where a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks is hauled up. the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes walks beside the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, talking up to him as they climb. Draw only what is named; no other people, no other boats unless named. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0104",
+  "at": 4,
+  "to": 4,
+  "alt": "바닷가 가게 테라스, 널빤지에 눕힌 청새치를 비틀거리며 나르는 어부들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A plain open-air waterfront bar terrace of a poor Cuban fishing village in sunlight, a few rough tables. On the shore below, two pairs of fishermen stagger along, carrying a big dressed marlin laid full length across two planks toward a fish house. At one table sit the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, and the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes with two glasses of beer. A few other fishermen sit at the tables. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0105",
+  "at": 5,
+  "to": 5,
+  "alt": "테라스에서 잔을 쥐고 오래전 일을 생각하는 노인과 곁의 소년",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "At a rough table on a sunny waterfront terrace, the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, holds his glass of beer and looks away, thinking of long ago; the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes sits beside him, turned toward him. The harbour behind. Draw only what is named; no other people, no other boats unless named. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0106",
+  "at": 6,
+  "to": 6,
+  "alt": "기억 속 장면: 작은 배 위에서 날뛰는 큰 고기와, 젖은 낚싯줄 뭉치가 놓인 뱃머리로 던져진 어린 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A memory, painted in a darker, hazier key: in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks at sea, a big fish thrashes and slaps its tail across the planks, a broken wooden thwart; a younger, strong fisherman raises a club like chopping a tree; a small five-year-old boy crouches in the bow among wet coiled lines. Little colour, no gore. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0107",
+  "at": 7,
+  "to": 8,
+  "alt": "테라스에서 미끼 이야기를 나누는 소년과, 희망이 되살아나는 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "On the sunny waterfront terrace, the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, sits upright looking out to the sea with quiet confidence while the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes leans toward him, speaking. A gentle breeze moves the water; in the distance a few fishing skiffs are drawn up. Draw only what is named; no other people, no other boats unless named. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]

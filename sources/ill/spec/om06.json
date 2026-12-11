@@ -1,0 +1,92 @@
+[
+ {
+  "id": "om0600",
+  "at": 0,
+  "to": 0,
+  "alt": "팽팽한 낚싯줄 위에 내려앉은 지친 작은 새",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning on the open sea: a very tired small warbler perches on the taut fishing line just beyond the stern of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks; the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, looks at it. Calm sea. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0601",
+  "at": 1,
+  "to": 1,
+  "alt": "뱃머리 나무에 펼쳐 놓은 다랑어 살과, 줄 위에서 갈고리처럼 오그라든 노인의 왼손",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "In the bow of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks: six wedge-shaped strips of dark red raw tuna laid out on the wood; the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, looks with disgust at his cramped left hand, its fingers drawn up like a claw on the heavy line, a knife in his right hand. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0602",
+  "at": 2,
+  "to": 2,
+  "alt": "무역풍을 앞둔 구름, 바다 위 하늘에 새겨졌다 흐려지는 들오리 떼",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The wide open sea under a high September sky: white cumulus clouds building up, thin cirrus above; a flight of wild ducks crosses the sky low over the water. Far below, a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks with the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, very small. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0603",
+  "at": 3,
+  "to": 4,
+  "alt": "배 앞 바다를 뚫고 솟아오른 거대한 청새치",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The sea bulges ahead of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks and the fish comes out: a huge marlin, longer than the skiff, its head and back dark purple, wide light lavender stripes on its silver sides, a long tapering sword-like bill as long as a baseball bat, a great scythe-shaped tail, purple pectoral fins spread wide like wings, rising its full length out of the water, water pouring from its sides, bright in the sun. In the skiff, the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, holds the racing line with both hands. No other fish. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0605",
+  "at": 5,
+  "to": 6,
+  "alt": "쥐가 풀린 손을 주무르며 기도를 외는 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Afternoon at sea, a small sea rising with the east wind. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, leans against the bow of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, the line over his shoulders, working the fingers of his left hand, his lips moving in prayer. No other boats. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0607",
+  "at": 7,
+  "to": 8,
+  "alt": "기억 속 장면: 석유등 아래 파란 나무 벽의 선술집, 탁자 위로 손을 맞잡고 팔씨름하는 두 사내",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A memory: a tavern on the docks at night, walls of wood painted bright blue, kerosene lamps throwing big shadows. At a table with a chalk line, two strong men, elbows on the table and forearms straight up, hands gripped tight, arm-wrestle: a young strong Cuban fisherman and a huge black dockworker. Betting men sit on high chairs against the wall watching. Faces plain, a few strokes. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "om0500",
+  "at": 0,
+  "to": 0,
+  "alt": "숙어진 초록 막대, 엄지와 검지 사이로 줄을 살며시 쥔 노인의 손",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A close view in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks: the old man's scarred hand holds a fishing line softly between thumb and forefinger; beside it a small green stick on the gunwale has dipped sharply. Dark blue water below. Only the hands and forearm of the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes show.",
+  "check": ""
+ },
+ {
+  "id": "om0501",
+  "at": 1,
+  "to": 1,
+  "alt": "두 손으로 줄을 챈 노인, 북서쪽으로 끌려가기 시작한 배",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, braced in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, leaning back hard, both hands on a taut fishing line that slants down into the sea; the boat being drawn slowly across the calm water. Noon light. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0502",
+  "at": 2,
+  "to": 2,
+  "alt": "육지가 보이지 않는 먼바다, 줄을 어깨에 걸고 뱃머리에 버틴 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "An old fisherman alone in a small wooden rowing skiff far out on the open Gulf Stream, no land in sight. He sits braced in the bow, a taut fishing line running from across his shoulders, padded by an old sack, slanting down into the dark blue water ahead of the boat. He wears a straw hat pushed hard down and a faded patched shirt; thin and gaunt. The un-stepped mast and furled patched sail lie along the boat. Calm sea, high white clouds, afternoon. No other boats, no fish visible. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0503",
+  "at": 3,
+  "to": 3,
+  "alt": "밤바다, 어깨에 자루를 두르고 줄을 받친 노인과, 배 곁에서 숨을 내뿜는 돌고래 두 마리",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night on the open sea under stars. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits braced against the bow of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, an old sack around his neck and over his shoulders under the taut line, which slants into the dark water. Near the boat two porpoises roll at the surface. No moon. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0504",
+  "at": 4,
+  "to": 5,
+  "alt": "기억 속 장면: 배 옆으로 높이 뛰어올라 암컷을 찾는 수컷 청새치",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A memory, painted in a darker, hazier key: beside a small skiff at sea, a male marlin leaps high into the air, his lavender pectoral fins spread wide and wide lavender stripes showing, to see where the female is. In the boat a fisherman and a boy, small and seen from behind. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om0506",
+  "at": 6,
+  "to": 6,
+  "alt": "동틀 녘, 오른쪽 어깨 위로 떠오르는 해와 줄을 등에 걸고 버틴 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Dawn on the open sea, no land anywhere. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits braced in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks with the taut line across his back, the first light rising on his right side; a small cut under one eye. Yellow gulf weed caught on the line where it enters the water. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]
