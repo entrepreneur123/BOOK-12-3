@@ -703,7 +703,8 @@ function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||(!b.co
  /* 플레이리스트 표지 '@3' = 3장의 첫 그림 */
  (b.playlists||[]).forEach(p=>{if(/^@\d+$/.test(p.cover||''))p.cover=(b.ch[+p.cover.slice(1)-1]||b.ch[0]).img||null})}
 IDS.forEach(id=>picsOf(BOOKS[id]));
-function setBook(id){if(B&&B.id===id)return;B=BOOKS[id]||BOOKS[IDS[0]];picsOf(B);PAGES=pagesOf(B);SC=B.scene;TR=B.tracks||{};loadedCh=-1;
+function setBook(id){if(B&&B.id===id)return;if(B&&Music.on)Player.stop();   /* 다른 책으로 옮기면 앞 책의 음악은 멈춘다 */
+ B=BOOKS[id]||BOOKS[IDS[0]];picsOf(B);PAGES=pagesOf(B);SC=B.scene;TR=B.tracks||{};loadedCh=-1;
  cur=Math.min(store.get(kk('pos'),0),PAGES.length-1);visited=new Set(store.get(kk('visited'),[]));
  $('#rback').href='#book-'+B.id;store.set('last',B.id);$('#oDe').firstChild.textContent=B.langName+' 원문 함께 보기'}
 /* 목록용 작은 그림. 그림이 없는 장은 장 번호와 제목만 */
@@ -1528,6 +1529,8 @@ async function route(){
   if(i!==cur||wasHidden||loadedCh<0){const same=i===store.get(kk('pos'),-1);openAt(i,same?store.get(kk('pf'),0):0)}
   if(wasHidden)scroller.focus({preventScroll:true});
  }else{if(!wasHidden){SWAP.forEach(clearTimeout);SWAP.clear();TOK++;wiReset()}   /* 리더를 떠나면 남은 그림 전환 예약을 버린다(다른 책으로 가면 PAGES가 바뀜) */
+  /* 책을 덮으면(리더를 떠나 책 소개·책을 덮으며·홈 등으로 가면) 음악과 환경음도 함께 멈춘다(2026-12-11 사용자: “책 덮으면 노래도 꺼지게”). 음악은 리더(표지 = 0쪽 포함)에서만 켤 수 있다 */
+  if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'))Player.stop();
   motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='오래된 문장'}
  Player.ui();
 }
