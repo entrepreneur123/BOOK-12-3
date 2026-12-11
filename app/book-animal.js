@@ -3288,143 +3288,135 @@ window.BOOK = {
   {
    "t": "#211c13",
    "fx": "",
-   "bgm": "larka"
+   "bgm": "af_shey"
   },
   {
    "t": "#211a13",
    "fx": "",
-   "bgm": "lark"
+   "bgm": "af_salut"
   },
   {
    "t": "#211b14",
    "fx": "",
-   "bgm": "larka"
+   "bgm": "af_laud"
   },
   {
    "t": "#211b13",
    "fx": "",
-   "bgm": "larkc"
+   "bgm": "af_shey"
   },
   {
    "t": "#211b13",
    "fx": "",
-   "bgm": "larka"
+   "bgm": "af_nell"
   },
   {
    "t": "#211b13",
    "fx": "",
-   "bgm": "lv18a"
+   "bgm": "af_h8m"
   },
   {
    "t": "#1b1d1f",
    "fx": "",
-   "bgm": "k421a"
+   "bgm": "af_h8s"
   },
   {
    "t": "#1f1d19",
    "fx": "",
-   "bgm": "lv18b"
+   "bgm": "af_past"
   },
   {
    "t": "#1e1b18",
    "fx": "",
-   "bgm": "lv18d"
+   "bgm": "af_h8s"
   },
   {
    "t": "#1c1c1d",
    "fx": "",
-   "bgm": "k465a"
+   "bgm": "af_pomp"
   },
   {
    "t": "#211a13",
    "fx": "",
-   "bgm": "k465b"
+   "bgm": "af_salut"
   },
   {
    "t": "#171b22",
    "fx": "",
-   "bgm": "larkc"
+   "bgm": "af_laud"
   }
  ],
  "tracks": {
-  "larka": {
-   "t": "현악 사중주 「종달새」 1악장 알레그로 모데라토",
-   "by": "하이든",
-   "perf": "Musopen String Quartet",
-   "src": "music/larka.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_shey": {
+   "t": "「셰퍼즈 헤이」(영국 모리스 춤곡 편곡)",
+   "by": "그레인저",
+   "perf": "Victor Concert Orchestra(1915년 녹음)",
+   "src": "music/af_shey.mp4",
+   "url": "https://archive.org/details/loc-jukebox-15382-shepherd-s-hey",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "lark": {
-   "t": "현악 사중주 「종달새」 2악장 아다지오 칸타빌레",
-   "by": "하이든",
-   "perf": "Musopen String Quartet",
-   "src": "music/lark.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_laud": {
+   "t": "모리스 춤 「로더넘 번치스」",
+   "by": "영국 민요",
+   "perf": "Victor Band(1912년 녹음)",
+   "src": "music/af_laud.mp4",
+   "url": "https://archive.org/details/loc-jukebox-260194-morris-dance-laudnum-bunches",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "larkc": {
-   "t": "현악 사중주 「종달새」 3악장 미뉴에트: 알레그레토",
-   "by": "하이든",
-   "perf": "Musopen String Quartet",
-   "src": "music/larkc.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_h8m": {
+   "t": "「헨리 8세」 중 모리스 춤",
+   "by": "저먼",
+   "perf": "Regimental Band of H.M. Scots Guards(1914년 녹음)",
+   "src": "music/af_h8m.mp4",
+   "url": "https://archive.org/details/loc-jukebox-747841-morris-dance-henry-viii-morris-dance",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "lv18a": {
-   "t": "현악 사중주 6번 내림나장조 1악장 알레그로 콘 브리오",
-   "by": "베토벤",
-   "perf": "Musopen String Quartet",
-   "src": "music/lv18a.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_h8s": {
+   "t": "「헨리 8세」 중 양치기의 춤",
+   "by": "저먼",
+   "perf": "Regimental Band of H.M. Scots Guards(1914년 녹음)",
+   "src": "music/af_h8s.mp4",
+   "url": "https://archive.org/details/loc-jukebox-747840-shepherd-s-dance-henry-viii-shepherd-s-dance",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "lv18b": {
-   "t": "현악 사중주 6번 내림나장조 2악장 아다지오 마 논 트로포",
-   "by": "베토벤",
-   "perf": "Musopen String Quartet",
-   "src": "music/lv18b.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_nell": {
+   "t": "「넬 귄」 중 시골 춤",
+   "by": "저먼",
+   "perf": "Victor Military Band(1916년 녹음)",
+   "src": "music/af_nell.mp4",
+   "url": "https://archive.org/details/loc-jukebox-16403-country-dance-from-nell-gwyn",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "lv18d": {
-   "t": "현악 사중주 6번 4악장 「라 말린코니아(우울)」",
-   "by": "베토벤",
-   "perf": "Musopen String Quartet",
-   "src": "music/lv18d.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_past": {
+   "t": "목가풍 춤",
+   "by": "저먼",
+   "perf": "Conway's Band(1916년 녹음)",
+   "src": "music/af_past.mp4",
+   "url": "https://archive.org/details/loc-jukebox-18685-pastoral-dance",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "k421a": {
-   "t": "현악 사중주 15번 라단조 1악장 알레그로 모데라토",
-   "by": "모차르트",
-   "perf": "Musopen String Quartet",
-   "src": "music/k421a.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_salut": {
+   "t": "「사랑의 인사」",
+   "by": "엘가",
+   "perf": "파블로 카살스(첼로)·관현악 반주(1915년 녹음)",
+   "src": "music/af_salut.mp4",
+   "url": "https://archive.org/details/salut-d-amour",
+   "lic": "퍼블릭 도메인(CC0 1.0)"
   },
-  "k465a": {
-   "t": "현악 사중주 19번 「불협화음」 1악장 아다지오–알레그로",
-   "by": "모차르트",
-   "perf": "Musopen String Quartet",
-   "src": "music/k465a.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "k465b": {
-   "t": "현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레",
-   "by": "모차르트",
-   "perf": "Musopen String Quartet",
-   "src": "music/k465b.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  "af_pomp": {
+   "t": "「위풍당당 행진곡」",
+   "by": "엘가",
+   "perf": "Prince's Band(1910년 녹음)",
+   "src": "music/af_pomp.mp4",
+   "url": "https://archive.org/details/loc-jukebox-762373-pomp-and-circumstance-march",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   }
  },
  "playlists": [
   {
    "id": "scene",
    "t": "장면 따라 듣기",
-   "d": "장이 바뀌면 곡도 바뀌어요. 하이든의 「종달새」 사중주와 베토벤·모차르트의 현악 사중주.",
+   "d": "장이 바뀌면 곡도 바뀌어요. 그레인저·저먼·엘가의 영국 춤곡과 소품, 영국 민요 모리스 춤을 1910년대 녹음으로.",
    "cover": "@1"
   }
  ],
