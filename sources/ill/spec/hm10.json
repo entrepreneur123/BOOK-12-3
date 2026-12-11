@@ -1,0 +1,94 @@
+[
+ {
+  "id": "hm1000",
+  "at": 0,
+  "to": 0,
+  "alt": "왕에게 간밤의 일을 털어놓는 왕비",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle room by night. Queen Gertrude (a queen in middle age, in a long gown with a crown) speaks urgently to King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), who listens grimly with his hand clenched.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1001",
+  "at": 1,
+  "to": 2,
+  "alt": "병사들에게 둘러싸여 왕 앞에 끌려온 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle room. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands before King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), guarded by two soldiers and two young courtiers in plain good clothes, answering with a mocking half-smile.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1003",
+  "at": 3,
+  "to": 3,
+  "alt": "홀로 남아 봉인된 편지를 쥐고 서 있는 왕",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room, empty now. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) stands alone holding a sealed letter with a wax seal, looking after the door through which Hamlet left. No writing visible.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1004",
+  "at": 4,
+  "to": 4,
+  "alt": "덴마크의 들판을 행군하는 노르웨이 군대, 대장에게 묻는 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A wide open plain in Denmark under a grey sky. A column of soldiers with spears and banners marches into the distance. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), in a travelling cloak, speaks with an army captain by the roadside; two young courtiers wait behind.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "hm1005",
+  "at": 5,
+  "to": 5,
+  "alt": "지나가는 군대를 바라보며 홀로 선 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same plain. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands alone on a low rise, watching the long column of soldiers disappear over the horizon. Wind in the grass. No other people near him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ }
+]

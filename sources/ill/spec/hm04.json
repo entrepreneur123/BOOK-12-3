@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hm0400",
+  "at": 0,
+  "to": 1,
+  "alt": "성의 외딴 구석, 햄릿에게 처음으로 입을 여는 갑옷 차림의 유령",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A remote corner of the castle ramparts at night, rough stone and darkness. the Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) faces Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and speaks; Hamlet listens transfixed. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0402",
+  "at": 2,
+  "to": 3,
+  "alt": "정원에서 낮잠 든 왕, 그 귀에 독을 붓는 그림자 같은 형상 — 유령이 들려주는 그날의 장면",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A walled castle orchard on a quiet afternoon, seen as a dim memory. A king lies asleep on a grassy bank under a tree; a dark, indistinct figure seen from behind bends over him, tipping a small vial towards his ear. No faces shown. Muted, dreamlike tones.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0404",
+  "at": 4,
+  "to": 4,
+  "alt": "유령이 떠난 뒤 홀로 무릎 꿇고 수첩에 무언가 적는 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The remote rampart just before dawn, a faint glow-worm in the grass. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, down on one knee, writing in a small notebook pressed against the stone. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0405",
+  "at": 5,
+  "to": 6,
+  "alt": "칼 손잡이 위에 손을 얹고 맹세하는 호레이쇼와 마셀러스, 칼을 내민 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The rampart at dawn. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds out his sword with the cross-shaped hilt upward; Horatio (a plain young scholar in a simple dark gown, no ornaments) and a sentry in a cloak lay their hands on the hilt, swearing, looking down at the ground in alarm.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]
