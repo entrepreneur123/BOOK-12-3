@@ -1,0 +1,178 @@
+[
+ {
+  "id": "af1100",
+  "at": 0,
+  "to": 0,
+  "alt": "여러 해가 흐른 농장, 늙은 클로버와 희끗해진 벤저민",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Many years later, a quiet paddock. Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face, now an old stout mare, stiff in the joints, grazes slowly; beside her Benjamin, an old grey donkey with a long muzzle, his muzzle a little greyer. In the distance a very heavy, mature black Berkshire boar walks past the farmhouse with a pig grown very fat beside him. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1101",
+  "at": 1,
+  "to": 1,
+  "alt": "마침내 완성된 풍차, 곡식 자루를 실어 내는 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A completed round stone windmill with four sails stands on the knoll. Below it horses load sacks of flour onto a cart; a pig stands by watching. The animals look thin. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1102",
+  "at": 2,
+  "to": 2,
+  "alt": "배고픈 저녁, 들판의 동물들과 깃대 위의 초록 깃발",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "An evening field with sparse grass: thin horses, cows and sheep graze; Benjamin, an old grey donkey with a long muzzle stands a little apart, looking at the ground. Beyond them the green flag flies from its flagstaff by the farmhouse. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1103",
+  "at": 3,
+  "to": 3,
+  "alt": "겁에 질린 클로버의 울음, 마당에서 뒷다리로 걷는 돼지 한 마리",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A pleasant evening in the farmyard. Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stands frozen, head flung up, neighing in terror. Across the yard a fat pink-and-white pig walks upright on his hind legs, a little awkwardly but perfectly balanced. Other animals come running into the yard and stop dead. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1104",
+  "at": 4,
+  "to": 4,
+  "alt": "뒷다리로 줄지어 나오는 돼지들, 채찍을 든 나폴레옹, 매애거리는 양들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard: out of the farmhouse door comes a long file of pigs, all walking upright on their hind legs; last of all comes Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face, walking majestically upright, carrying a whip in his trotter, with huge dogs bounding round him and a black cockerel. At the side a flock of sheep bleat with mouths wide open. The other animals stand silent. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1105",
+  "at": 5,
+  "to": 5,
+  "alt": "벤저민의 갈기를 살며시 끌어 헛간 끝으로 데려가는 늙은 클로버",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening. Old Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face gently pulls at the mane of Benjamin, an old grey donkey with a long muzzle with her teeth, leading him round to the tarred black end wall of the big barn. No other animals. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1106",
+  "at": 6,
+  "to": 6,
+  "alt": "이제 한 줄만 남은 헛간 끝 벽",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The tarred black end wall of the big barn, almost bare, with only a single short double line of white painted marks in the middle (not readable). Old Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face and Benjamin, an old grey donkey with a long muzzle stand small before it, looking up. Dusk. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1107",
+  "at": 7,
+  "to": 7,
+  "alt": "존스 씨의 옷을 입고 파이프를 문 채 정원을 거니는 나폴레옹",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmhouse garden in summer. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face, walking upright on his hind legs, wears a black coat, ratcatcher breeches and leather leggings and has a pipe in his mouth; beside him a large sow, also upright, wears an old-fashioned watered silk dress. A pig on the lawn holds a whip. The other animals look on from beyond the fence. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1108",
+  "at": 8,
+  "to": 8,
+  "alt": "창 너머의 긴 식탁, 잔을 든 필킹턴과 돼지들과 농부들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening, seen from the dark garden through a lit farmhouse window: inside, round a long table sit half a dozen farmers in tweed and half a dozen pigs in coats, playing cards; at the head sits a big black pig; Mr. Pilkington, an easy-going English gentleman farmer in country tweeds stands up with a mug in his hand. Outside, the heads of a horse, a donkey and a few animals peer in at the window from the dark. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1109",
+  "at": 9,
+  "to": 9,
+  "alt": "창으로 이 얼굴 저 얼굴을 살피는 클로버의 흐릿한 눈",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night. From outside in the dark garden, old Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face and other animals press close to a lit farmhouse window, looking in; inside, faces of men and pigs round the table blur together in the lamplight. Seen from behind the animals. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1110",
+  "at": 10,
+  "to": 10,
+  "alt": "다시 창으로 달려온 동물들, 안에서는 누가 누구인지 알 수 없는 말다툼",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night in the farmhouse garden. The animals stand still outside the lit window, seen from behind; inside, a row of figures — men and pigs — stand shouting angrily round the table, two playing cards on the cloth, and they all look alike. Dark slate-blue night sky. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

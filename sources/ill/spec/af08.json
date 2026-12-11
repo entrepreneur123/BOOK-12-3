@@ -1,0 +1,130 @@
+[
+ {
+  "id": "af0800",
+  "at": 0,
+  "to": 0,
+  "alt": "모래를 채우고 곡식으로 덮은 곳간 통들, 그것을 흘끗 보고 가는 윔퍼",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Winter. Inside a plain store-shed, a row of tall wooden bins apparently filled to the brim with meal and grain. Mr. Whymper, a sly-looking little man with side whiskers in a dark suit walks past them in his dark suit, glancing at the bins, a pig at his side. Through the open door, snow and the windmill walls being rebuilt on the knoll. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0801",
+  "at": 1,
+  "to": 1,
+  "alt": "서까래로 날아올라 알을 낳는 암탉들, 바닥에 깨진 달걀",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside a plain hen-house in early spring: many hens perch high up on the rafters, and below them on the floor lie broken eggs smashed on the boards. A pig stands in the doorway with two huge wolf-like dogs in brass-studded collars. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0802",
+  "at": 2,
+  "to": 2,
+  "alt": "개들을 거느리고 땅에 코를 대고 킁킁거리며 농장을 도는 나폴레옹",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Early spring on the farm. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face walks slowly round the farm buildings with his snout to the ground, sniffing, attended by several huge wolf-like dogs in brass-studded collars; the other animals watch from a distance, frightened. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0803",
+  "at": 3,
+  "to": 3,
+  "alt": "어리둥절해 앞발을 접고 엎드린 복서, 그 앞에서 설명하는 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard in spring. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose lies down with his forehoofs tucked under him, his eyes shut, as if thinking hard. Before him Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes stands talking, glancing sideways with his small eyes; two huge dogs sit behind Squealer. A few other animals listen. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0804",
+  "at": 4,
+  "to": 4,
+  "alt": "개들에 둘러싸인 나폴레옹 앞에 말없이 웅크린 동물들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A grim grey afternoon in the farmyard. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face stands on all fours on a low mound, nine huge wolf-like dogs in brass-studded collars round him, growling. In front of him the animals — horses, cows, sheep, hens — crouch silently on the ground, their heads lowered in fear. Grey empty sky. No blood, no wounds. Wide view, the figures not too large in the picture.",
+  "check": "처형은 그리지 않음: 개들에 둘러싸인 나폴레옹 앞에 웅크린 동물들만"
+ },
+ {
+  "id": "af0805",
+  "at": 5,
+  "to": 5,
+  "alt": "반쯤 지은 풍차 곁 둔덕에 한데 모여 엎드린 동물들, 홀로 채석장으로 가는 복서",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A small grassy knoll beside a half-built round stone windmill tower. Horses, cows, sheep, hens and a goat lie huddled close together on the grass for comfort. At the side Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose walks away alone down the slope towards a pale quarry. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0806",
+  "at": 6,
+  "to": 6,
+  "alt": "둔덕에서 내려다본 봄 저녁의 농장, 눈물이 고인 클로버",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A clear spring evening seen from a grassy knoll: below lies the whole farm — the long pasture, the hayfield, the spinney, the drinking pool, the ploughed fields with young green wheat, the red roofs of the farm buildings — the grass and hedges gilded by low level light (no sun disc). In the foreground Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stands looking down the hillside with sad eyes, a few animals lying near her. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0807",
+  "at": 7,
+  "to": 7,
+  "alt": "둔덕에서 노래하는 동물들에게 개 두 마리를 데리고 다가오는 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening on the grassy knoll by the half-built windmill. Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stands with her head raised as if singing, the animals round her lying together. Up the slope comes Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes, attended by two huge wolf-like dogs in brass-studded collars. Muriel, a white goat turns her head towards him. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

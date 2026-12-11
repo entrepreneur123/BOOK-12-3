@@ -1,0 +1,290 @@
+[
+ {
+  "id": "af0300",
+  "at": 0,
+  "to": 0,
+  "alt": "3월 초, 과수원 아래쪽 끝에 새로 생긴 메이저 영감의 무덤",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Early March on the farm: a fresh mound of earth, a grave, at the foot of an orchard of bare leafless apple trees, under a pale cold sky. A few farm animals — two cart-horses, some pigs, a cow — stand quietly at a distance looking at it. No people. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0301",
+  "at": 1,
+  "to": 1,
+  "alt": "존스 씨가 팔려고 키우던 젊은 수퇘지 둘, 나폴레옹과 스노볼",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "In a farmyard pig-pen in spring, two young boars stand side by side: Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face, large and heavy, standing still and looking out sideways; and Snowball, a lively, quick, lean young white boar, lighter and livelier, turning his head as if talking. Straw, a wooden pen fence, a little sky. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0302",
+  "at": 2,
+  "to": 2,
+  "alt": "이쪽저쪽 깡충거리며 꼬리를 흔들고 말하는 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "In the farmyard: Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes skips from side to side and whisks his tail as he talks eagerly to a few sheep and hens who stand around him listening. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0303",
+  "at": 3,
+  "to": 3,
+  "alt": "존스 씨가 잠든 밤, 헛간 비밀 모임에서 동물들을 가르치는 돼지 셋",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the barn at night by a single dim lantern: three pigs — Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face, Snowball, a lively, quick, lean young white boar and Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes — stand on the straw platform teaching, and the other animals sit before them, some attentive, some dozing (cows, sheep, hens, a donkey, two big cart-horses). Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0304",
+  "at": 4,
+  "to": 4,
+  "alt": "스노볼에게 설탕과 리본을 묻는 몰리",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "In the farmyard: Mollie, a pretty white mare with red ribbons plaited into her white mane bends her head down to Snowball, a lively, quick, lean young white boar, who stands firmly and answers her. A few bunches of hay nearby. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0305",
+  "at": 5,
+  "to": 5,
+  "alt": "횃대 위에서 부리로 구름 너머 하늘을 가리키며 얼음사탕 산을 이야기하는 까마귀 모지스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A farmyard in daytime: Moses, a tame black raven perches on a post and points his beak up towards the clouds, talking; below him a few animals, a sheep, a hen, a young pig, look up at him; behind, a wide pale sky with a few soft clouds. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0306",
+  "at": 6,
+  "to": 6,
+  "alt": "헛간 모임에서 동물들에게 돼지들의 말을 전하는 복서와 클로버",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the barn at night by lantern light: Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose and Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stand among the smaller animals, sheep, hens and ducks, bending their great heads down to them as if explaining something simply. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0307",
+  "at": 7,
+  "to": 7,
+  "alt": "부엌의 윈저 의자에 늘어져 신문을 보며 술을 마시는 존스 씨, 맥주에 적신 빵을 받아먹는 모지스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A shabby farmhouse kitchen: Mr. Jones, a heavy middle-aged English farmer in shirt-sleeves and waistcoat lounges in a wooden Windsor chair reading a newspaper, a jug of beer and a glass beside him, holding out a crust of bread to Moses, a tame black raven perched on the chair back. Through the window, weedy fields and a broken hedge. Wide view, the figures not too large in the picture.",
+  "check": "부엌 바닥에 누운 개(원문에 없는 동물) — 한도가 남으면 다시"
+ },
+ {
+  "id": "af0308",
+  "at": 8,
+  "to": 8,
+  "alt": "굶주린 동물들이 곳간 문을 부수고 먹이를 먹는데, 채찍을 든 존스와 일꾼들이 들이닥친다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening inside a farm store-shed: the door has been broken in; cows, horses, pigs and sheep crowd round the bins helping themselves to the feed; in the doorway Mr. Jones, a heavy middle-aged English farmer in shirt-sleeves and waistcoat and four farm-hands rush in with raised whips. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0309",
+  "at": 9,
+  "to": 9,
+  "alt": "한꺼번에 들고일어난 동물들에게 쫓겨 수레길로 달아나는 존스와 일꾼들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening on a farm cart-track leading to the main road: Mr. Jones, a heavy middle-aged English farmer in shirt-sleeves and waistcoat and four farm-hands run away in full flight, looking back in fright; behind them a crowd of farm animals chases them — two big cart-horses, cows with lowered horns, pigs, sheep, dogs. At an upstairs window of the farmhouse in the distance a woman looks out; a black raven flies off after her. Wide view, the figures not too large in the picture.",
+  "check": "저녁 하늘에 해 원반과 길 표지판이 보임(원문에 없음) — 한도가 남으면 다시"
+ },
+ {
+  "id": "af0310",
+  "at": 10,
+  "to": 10,
+  "alt": "큰길로 난 다섯 가로대 대문을 닫는 동물들, 마구실에서 꺼내 우물에 던지는 재갈과 사슬",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard at evening: animals carry bits, nose-rings, dog-chains and knives out of a broken-open harness-room and throw them down an old stone well; in the background the five-barred gate to the road stands shut. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0311",
+  "at": 11,
+  "to": 11,
+  "alt": "채찍이 불길에 타오르자 기뻐 날뛰는 동물들, 밀짚모자를 불에 던지는 복서",
+  "tr": "fade",
+  "fx": "embers:47,58",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A rubbish fire burning in the farmyard at dusk; reins, halters, blinkers, nose-bags and whips are going up in flames. The animals caper with joy around it. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose flings a small straw hat onto the fire with his teeth. Snowball, a lively, quick, lean young white boar stands near the fire. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0312",
+  "at": 12,
+  "to": 12,
+  "alt": "반란 이튿날 맑은 아침, 둔덕 꼭대기에서 뛰놀고 이슬 속을 뒹구는 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Early summer morning on an English farm. On top of a small grassy knoll in the pasture, a crowd of farm animals leap and gambol for joy and roll in the dewy grass: Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose, Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face, a few pigs, cows, sheep, a white goat, an old grey donkey, hens and ducks. Below them the whole farm spreads out: ploughland, hayfield, orchard, a pond, a small wood, farm buildings with red roofs in the distance. Wide view, the figures not too large in the picture.",
+  "check": "견본 B_picturebook_af0312(먼 마을의 교회 첨탑이 원문에 없음) → 새로 그림"
+ },
+ {
+  "id": "af0313",
+  "at": 13,
+  "to": 13,
+  "alt": "농가 침실 거울 앞에서 파란 리본을 어깨에 대 보는 몰리",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A Victorian farmhouse bedroom with a feather bed, a dressing-table and a large looking-glass. Mollie, a pretty white mare with red ribbons plaited into her white mane stands before the glass holding a piece of blue ribbon against her shoulder with her mouth, admiring herself. In the doorway behind, a few other animals look in. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0314",
+  "at": 14,
+  "to": 14,
+  "alt": "큰길로 난 대문 가로대에 앞발로 붓을 쥐고 새 이름을 쓰는 스노볼",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Morning at a wooden five-barred gate opening onto a country road. Snowball, a lively, quick, lean young white boar stands up against the gate, holding a paint-brush between the two knuckles of his trotter, painting a new name in white over the top bar; the lettering is only rough white brush-strokes, not readable. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face stands by with pots of black and white paint; other animals watch. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0315",
+  "at": 15,
+  "to": 15,
+  "alt": "큰 헛간 끝 벽에 사다리를 세우고 계명을 쓰는 스노볼, 아래에서 페인트 통을 받쳐 든 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The tarred black end wall of a big barn. A ladder leans against it; Snowball, a lively, quick, lean young white boar is up the ladder painting great white letters, with Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes a few rungs below holding the paint-pot. The writing is only rows of rough white brush-strokes, not readable. Animals gather below watching. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0316",
+  "at": 16,
+  "to": 16,
+  "alt": "흰 글씨로 일곱 계명이 쓰인 검은 헛간 벽 앞에 모여 선 동물들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The tarred black end wall of the big barn with seven lines of large white painted writing (rough white strokes, not readable). In front of it the farm animals stand and look up, nodding: horses, cows, sheep, pigs, a goat, a donkey, hens. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0317",
+  "at": 17,
+  "to": 17,
+  "alt": "거품 이는 우유 다섯 양동이 앞을 막아선 나폴레옹, 건초밭으로 내려가는 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard on a summer morning: five wooden buckets of frothing creamy milk stand on the ground; Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face places himself in front of the buckets. The other animals turn away and troop down towards the hayfield, a few looking back at the milk. Three cows nearby. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

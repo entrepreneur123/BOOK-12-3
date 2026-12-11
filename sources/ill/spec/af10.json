@@ -1,0 +1,146 @@
+[
+ {
+  "id": "af1000",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁 마구간, 약초를 씹어 복서의 발굽에 붙여 주는 클로버",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening inside a plain stable. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose stands with one hoof raised; Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face bends down and presses a poultice of chewed green herbs onto his split hoof. A lantern hangs on a nail. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1001",
+  "at": 1,
+  "to": 1,
+  "alt": "추운 겨울 마당, 숫자를 읽어 주는 스퀼러와 여윈 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A bitter winter day in the farmyard with patches of snow. Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes, plump, stands reading from a long strip of paper (no writing visible) to a group of thin, hungry-looking animals — horses, cows, sheep, hens — who listen. Two big dogs sit by Squealer. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1002",
+  "at": 2,
+  "to": 2,
+  "alt": "‘자발적 시위’, 꼬리에 초록 리본을 단 돼지들이 앞장선 행진",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A procession round the farm on a spring day: pigs march at the head with small green ribbons tied to their tails, then horses, cows, sheep and poultry in formation; a black cockerel struts in front; huge dogs walk beside; the green flag flies on its flagstaff and a puff of smoke rises from a gun fired near it. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1003",
+  "at": 3,
+  "to": 3,
+  "alt": "그루터기에 올라앉아 하늘의 먹구름을 가리키는 까마귀 모지스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Midsummer. Moses, a tame black raven perches on a tree stump, one wing spread, pointing his beak up at a large dark cloud in the sky; around him a few horses, sheep and hens listen. A pig in the background carries a small bucket of beer to him. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1004",
+  "at": 4,
+  "to": 4,
+  "alt": "해 질 무렵, 짐수레 끌채 사이에 쓰러진 복서와 달려오는 동물들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A late summer evening on the hillside track near a half-built round stone windmill. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose lies on his side between the shafts of a loaded stone cart, his neck stretched out, unable to raise his head. Horses, sheep and hens hurry up the slope towards him. Wide view, the figures not too large in the picture.",
+  "check": "쓰러진 복서: 피는 그리지 않음"
+ },
+ {
+  "id": "af1005",
+  "at": 5,
+  "to": 5,
+  "alt": "복서 곁에 무릎 꿇은 클로버와 꼬리로 파리를 쫓아 주는 벤저민",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside a plain stable with clean straw. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose lies on the straw, weak. Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face kneels at his side. Benjamin, an old grey donkey with a long muzzle lies down close beside him, silently swishing flies off him with his long tail. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1006",
+  "at": 6,
+  "to": 6,
+  "alt": "마당의 덮개 짐차, 발굽으로 땅을 구르며 소리치는 벤저민",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Midday in the farmyard: a large closed horse-van drawn by two horses stands in the yard, with lettering painted on its side shown only as illegible marks; a sly-looking man in a low-crowned bowler hat sits on the driver's seat. Around the van the animals crowd; Benjamin, an old grey donkey with a long muzzle stamps the ground with his small hoofs, braying. The stable door behind stands open and empty. Wide view, the figures not too large in the picture.",
+  "check": "짐차 옆 글자는 생성기가 가짜 글자를 그려 inpaint로 지움(벤저민이 읽는 문구는 본문에만)"
+ },
+ {
+  "id": "af1007",
+  "at": 7,
+  "to": 7,
+  "alt": "다섯 가로대 대문을 빠져나가는 짐차, 뒤쫓는 클로버, 뒷창의 복서 얼굴",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A country lane: the closed horse-van drawn by two horses goes out through a five-barred gate at a smart trot. In the small window at the back of the van shows a horse's face with a white stripe down the nose. Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face gallops behind trying to catch up, other animals running after her. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af1008",
+  "at": 8,
+  "to": 8,
+  "alt": "앞발로 눈물을 훔치며 복서의 마지막 말을 전하는 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard. Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes stands before the gathered animals, lifting one trotter to wipe a tear from his eye as he speaks. The animals — Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face, horses, cows, sheep, hens — listen quietly. Two dogs sit beside Squealer. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

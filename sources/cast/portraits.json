@@ -874,5 +874,148 @@
     1008
    ]
   }
+ ],
+ "animal": [
+  {
+   "n": "존스 씨",
+   "img": "img/cast/af00.webp",
+   "from": "af0307",
+   "crop": [
+    340,
+    130,
+    220
+   ]
+  },
+  {
+   "n": "메이저 영감",
+   "img": "img/cast/af01.webp",
+   "from": "af0107",
+   "crop": [
+    510,
+    90,
+    230
+   ]
+  },
+  {
+   "n": "복서",
+   "img": "img/cast/af02.webp",
+   "from": "af0905",
+   "crop": [
+    530,
+    270,
+    260
+   ]
+  },
+  {
+   "n": "클로버",
+   "img": "img/cast/af03.webp",
+   "from": "af0806",
+   "crop": [
+    310,
+    250,
+    240
+   ]
+  },
+  {
+   "n": "뮤리엘",
+   "img": "img/cast/af04.webp",
+   "from": "af0900",
+   "crop": [
+    700,
+    360,
+    210
+   ]
+  },
+  {
+   "n": "벤저민",
+   "img": "img/cast/af05.webp",
+   "from": "af0402",
+   "crop": [
+    120,
+    380,
+    240
+   ]
+  },
+  {
+   "n": "몰리",
+   "img": "img/cast/af06.webp",
+   "from": "af0313",
+   "crop": [
+    830,
+    130,
+    240
+   ]
+  },
+  {
+   "n": "모지스",
+   "img": "img/cast/af07.webp",
+   "from": "af1003",
+   "crop": [
+    680,
+    220,
+    200
+   ]
+  },
+  {
+   "n": "나폴레옹",
+   "img": "img/cast/af08.webp",
+   "from": "af0703",
+   "crop": [
+    470,
+    350,
+    230
+   ]
+  },
+  {
+   "n": "스노볼",
+   "img": "img/cast/af09.webp",
+   "from": "af0602",
+   "crop": [
+    470,
+    280,
+    230
+   ]
+  },
+  {
+   "n": "스퀼러",
+   "img": "img/cast/af10.webp",
+   "from": "af0905",
+   "crop": [
+    650,
+    500,
+    200
+   ]
+  },
+  {
+   "n": "필킹턴",
+   "img": "img/cast/af11.webp",
+   "gen": "Figma generate_image, 화풍 B 머리·어깨(원문 외모 묘사 없음: 느긋한 신사 농부, 낚시·사냥)",
+   "post": "scripts/medium_animal.py",
+   "crop": "가운데 정사각"
+  },
+  {
+   "n": "프레더릭",
+   "img": "img/cast/af12.webp",
+   "gen": "Figma generate_image, 화풍 B 머리·어깨(원문 외모 묘사 없음: 억세고 약삭빠른 농부, 흥정에 모짊)",
+   "post": "scripts/medium_animal.py",
+   "crop": "가운데 정사각"
+  },
+  {
+   "n": "윔퍼",
+   "img": "img/cast/af13.webp",
+   "from": "af0703",
+   "crop": [
+    190,
+    140,
+    200
+   ]
+  },
+  {
+   "n": "미니무스",
+   "img": "img/cast/af14.webp",
+   "gen": "Figma generate_image, 화풍 B 머리·어깨(원문 외모 묘사 없음: 보통 돼지)",
+   "post": "scripts/medium_animal.py",
+   "crop": "가운데 정사각"
+  }
  ]
 }

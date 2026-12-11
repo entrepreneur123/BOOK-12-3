@@ -4,7 +4,7 @@
  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
  "tracks": {
   "k465a": {
-   "book": "demian",
+   "book": "demian, animal",
    "file": "app/music/k465a.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-01-AdagioAllegro.flac",
    "md5": "4721178e102fa958a707be17022725ab",
@@ -17,7 +17,7 @@
    }
   },
   "k465b": {
-   "book": "demian, ningen",
+   "book": "demian, ningen, animal",
    "file": "app/music/k465b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-02-AndanteCantabile.flac",
    "md5": "aeb7b56170ee6a8d4edc09921436fbee",
@@ -30,7 +30,7 @@
    }
   },
   "k421a": {
-   "book": "demian, ningen",
+   "book": "demian, ningen, animal",
    "file": "app/music/k421a.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.15inDMinorK421/WolfgangAmadeusMozart-StringQuartetNo.15InDMinorK421-01-AllegroModerato.flac",
    "md5": "f8d9a23a9297d85a94e909ca03833fc6",
@@ -95,7 +95,7 @@
    }
   },
   "lv18b": {
-   "book": "demian",
+   "book": "demian, animal",
    "file": "app/music/lv18b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.flac",
    "md5": "c889a41fe87dcc9161f2ce92da0cc497",
@@ -108,7 +108,7 @@
    }
   },
   "lv18d": {
-   "book": "demian, ningen",
+   "book": "demian, ningen, animal",
    "file": "app/music/lv18d.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-04-adagioLaMalinconia.flac",
    "md5": "9e12fc9bb2a2164e098ac6323244d2ec",
@@ -116,7 +116,7 @@
    "length_s": 492.52
   },
   "lark": {
-   "book": "demian",
+   "book": "demian, animal",
    "file": "app/music/lark.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-02-AdagioCantabile.flac",
    "md5": "64225ebff29595de4f6fe31874b75d97",
@@ -226,7 +226,7 @@
    "length_s": 517.83
   },
   "larka": {
-   "book": "siddhartha",
+   "book": "siddhartha, animal",
    "file": "app/music/larka.mp4",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-01-AllegroModerato.flac",
    "md5": "72a09d0670c4c949692874f9c743f7d3",
@@ -235,7 +235,7 @@
    "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
   },
   "larkc": {
-   "book": "siddhartha",
+   "book": "siddhartha, animal",
    "file": "app/music/larkc.mp4",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-03-MenuettoAllegretto.flac",
    "md5": "3b66ce47e4ce71edd6f893927c827644",
@@ -244,7 +244,7 @@
    "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
   },
   "lv18a": {
-   "book": "siddhartha",
+   "book": "siddhartha, animal",
    "file": "app/music/lv18a.mp4",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-01-AllegroConBrio.flac",
    "md5": "cc91efc27463ae473bfa47e8f783bf74",

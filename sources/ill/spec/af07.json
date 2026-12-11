@@ -1,0 +1,114 @@
+[
+ {
+  "id": "af0700",
+  "at": 0,
+  "to": 0,
+  "alt": "밧줄로 큰 바위를 채석장 비탈 위로 끌어올리는 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A limestone quarry on the farm in summer. Cows, horses and sheep all together haul on ropes tied round a huge boulder, dragging it with desperate slowness up the slope to the top edge of the quarry; at the bottom lie broken stones. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0701",
+  "at": 1,
+  "to": 1,
+  "alt": "미끄러지는 바위를 밧줄에 몸을 버텨 멈춰 세운 복서",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Close on the quarry slope: Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose strains against a rope tied round a slipping boulder, his breath coming fast, the tips of his hoofs clawing at the ground, his great sides matted with sweat; Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stands near him. Other animals behind let go of the rope in fright. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0702",
+  "at": 2,
+  "to": 2,
+  "alt": "어느 일요일, 이웃 농장들과 거래하겠다고 발표하는 나폴레옹, 불안한 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A Sunday morning in the big barn: Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face on the platform announces something, his dogs round him; the animals listen with uneasy faces; in front four young pigs half rise, then are silenced by the growling dogs. Sheep at the side. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0703",
+  "at": 3,
+  "to": 3,
+  "alt": "두 발로 선 변호사 윔퍼에게 네 발로 선 나폴레옹이 지시를 내린다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A Monday morning in the farmyard. Mr. Whymper, a sly-looking little man with side whiskers in a dark suit stands on two legs holding his hat and a notebook (no writing visible), listening, while Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face stands on all fours before him giving orders. Behind them at a distance the other animals watch warily. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0704",
+  "at": 4,
+  "to": 4,
+  "alt": "헛간 끝 벽 앞에서 넷째 계명을 읽는 뮤리엘과 클로버",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The tarred black end wall of the big barn with rows of white painted marks (not readable). Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stands before it, head bent, with Muriel, a white goat beside her reading. Behind them, Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes passes by attended by two large dogs. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0705",
+  "at": 5,
+  "to": 5,
+  "alt": "추수 달빛 아래 반쯤 지은 풍차에 혼자 돌을 나르는 복서",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night under a big round harvest moon. On a small knoll stands a half-built round stone windmill tower, its walls only halfway up. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose works alone, dragging a load of broken stone to it on a sledge. No other animals. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0706",
+  "at": 6,
+  "to": 6,
+  "alt": "폭풍 뒤 아침, 무너진 풍차 앞에서 땅 냄새를 맡는 나폴레옹",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A grey November morning after a gale: on the knoll the half-built windmill lies in ruins, its stones scattered all around; the flagstaff lies blown down and an elm tree lies uprooted at the foot of the orchard. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face paces among the stones snuffing at the ground, his tail rigid; the other animals stand gazing mournfully at the wreck. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "af0600",
+  "at": 0,
+  "to": 0,
+  "alt": "윌링던 저편 술집 앞, 멋진 마차에 매여 사내에게 코를 맡긴 몰리",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Outside a country public-house (no sign lettering). Mollie, a pretty white mare with red ribbons plaited into her white mane stands between the shafts of a smart little two-wheeled dogcart painted red and black. A fat red-faced man in check breeches and gaiters strokes her nose and feeds her sugar; her coat is newly clipped and she wears a scarlet ribbon round her forelock. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0601",
+  "at": 1,
+  "to": 1,
+  "alt": "한겨울 헛간 회의, 연설하는 스노볼과 끼어들어 매애거리는 양들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A bitter January day; inside the big barn the animals hold a meeting. Snowball, a lively, quick, lean young white boar stands speaking eagerly on the straw platform; a flock of sheep bleat loudly, interrupting him; Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face sits among the animals, quiet, near the sheep. Frost on the window. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0602",
+  "at": 2,
+  "to": 2,
+  "alt": "부화기 헛간 바닥에 분필로 풍차 설계도를 그리는 스노볼, 곁눈질로 들여다보는 나폴레옹",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "An old shed with a smooth wooden floor covered with a huge complicated chalk drawing of cranks, cogwheels and a windmill (just lines, no lettering), with books held open by stones. Snowball, a lively, quick, lean young white boar stands among the drawings holding a piece of chalk in his trotter. In the doorway Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face looks at the plans out of the corner of his eye. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0603",
+  "at": 3,
+  "to": 3,
+  "alt": "두 패로 갈린 동물들, 어느 편에도 서지 않은 벤저민",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard: the animals are divided into two groups facing each other — one gathered round Snowball, a lively, quick, lean young white boar, the other round Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face. Between them, apart from both, Benjamin, an old grey donkey with a long muzzle stands alone looking at the ground. In the distance a small grassy knoll, the highest point of the farm. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0604",
+  "at": 4,
+  "to": 4,
+  "alt": "높은 낑낑 소리에 헛간으로 뛰어든 놋쇠 징 목걸이의 거대한 개 아홉 마리",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the big barn during a Sunday meeting: through the open door bound nine huge fierce wolf-like dogs wearing brass-studded collars, rushing towards Snowball, a lively, quick, lean young white boar, who leaps from his place. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face stands to one side. The other animals shrink back in fear. Wide view, the figures not too large in the picture.",
+  "check": "12-11 다시 그림: 첫 그림에서 스노볼이 뒷다리로 섬(두 발 걷기는 11장에만) → 네 발로 달아나게"
+ },
+ {
+  "id": "af0605",
+  "at": 5,
+  "to": 5,
+  "alt": "긴 목초지를 가로질러 달아나 산울타리 구멍으로 빠져나가는 스노볼",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A long green pasture sloping down to a hedge and the road. Snowball, a lively, quick, lean young white boar races across it as fast as a pig can run, with several huge wolf-like dogs in brass-studded collars close on his heels; he is just slipping through a hole in the hedge. At the top of the pasture the other animals crowd in the barn doorway watching. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0606",
+  "at": 6,
+  "to": 6,
+  "alt": "높은 단에 올라선 나폴레옹과 그를 둘러싼 개들, 일어섰다가 다시 앉는 어린 돼지 넷",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the big barn. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face stands on the raised straw platform where old Major used to speak, nine huge dogs in brass-studded collars sitting round him growling. In the front row four young pigs who had jumped up sink back down in fear; behind them the sheep bleat and the other animals sit silent. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0607",
+  "at": 7,
+  "to": 7,
+  "alt": "깃대 밑 그루터기 위에 놓인 메이저 영감의 해골, 그 앞을 줄지어 지나는 동물들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A Sunday morning in early spring in the farmhouse garden: at the foot of the flagstaff, beside an old shotgun, an old boar's bleached skull sits on a tree stump. The animals file past it in a slow line towards the barn: horses, cows, sheep, hens. Three dogs stand watching. The green flag flies above. Wide view, the figures not too large in the picture.",
+  "check": "12-11 다시 그림: 첫 그림의 해골이 뿔 달린 소 해골 → 엄니 있는 돼지 해골로"
+ }
+]

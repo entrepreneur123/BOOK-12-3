@@ -1,0 +1,130 @@
+[
+ {
+  "id": "af0200",
+  "at": 0,
+  "to": 0,
+  "alt": "뒷다리로 앉아 연설을 듣던 쥐 네 마리, 개들에게 들켜 구멍으로 달아난다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the barn by lantern light, at floor level near the wall: four large rats which had been sitting up on their hind legs listening now dash for their holes in the wooden wall, as three farm dogs suddenly catch sight of them and spring forward. In the background the old white boar on his straw platform raises one trotter. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0201",
+  "at": 1,
+  "to": 1,
+  "alt": "표결하는 동물들, 그 앞의 개 세 마리와 고양이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the barn by lantern light: the assembled animals during a vote — cows, sheep, pigs, horses all looking towards the platform where old Major, a stout, majestic old white Middle White boar with a short upturned snout and long uncut tusks lies; in the front, apart from the rest, the three farm dogs and a tabby cat sit together. No people. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0202",
+  "at": 2,
+  "to": 2,
+  "alt": "늙은 메이저가 짚 위에서 마지막 당부를 한다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Close view: old Major, a stout, majestic old white Middle White boar with a short upturned snout and long uncut tusks, old and heavy, lying on his bed of straw under a lantern in the dark barn, speaking slowly and gravely, one trotter lifted a little. Only straw, planks and lantern light around him.",
+  "check": "메이저의 입꼬리가 웃는 듯 보임 — 한도가 남으면 다시"
+ },
+ {
+  "id": "af0203",
+  "at": 3,
+  "to": 3,
+  "alt": "메이저가 꿈에 본, 인간이 사라진 잉글랜드의 들판",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A dream vision of the English countryside with no human beings in it: open green fields, hedges and copses under a wide pale sky, with farm animals — horses, cows, sheep, pigs — grazing freely wherever they like, no fences, no carts, no people, no buildings in the near distance. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0204",
+  "at": 4,
+  "to": 4,
+  "alt": "목을 들고 쉰 목소리로 「잉글랜드의 짐승들」을 부르는 메이저",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the barn by lantern light. old Major, a stout, majestic old white Middle White boar with a short upturned snout and long uncut tusks on his straw platform lifts his head and sings, his mouth open; in front of him the animals listen spellbound, some pigs and sheep, a big cart-horse. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0205",
+  "at": 5,
+  "to": 5,
+  "alt": "노래 속 장면: 녹슬어 풀밭에 버려진 재갈과 박차와 채찍",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A picture of the song's vision: in bright open green English fields under a clear sky, a horse's bit, a pair of spurs, a nose-ring, a coiled harness and a broken whip lie rusting in the grass; in the distance a few horses and cows graze free. No people. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0206",
+  "at": 6,
+  "to": 6,
+  "alt": "소와 개와 양과 말과 오리가 한목소리로 노래하는 헛간",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The whole barn at night by lantern light in wild excitement, every animal singing at once: cows lowing with heads raised, dogs whining, sheep bleating, two big cart-horses whinnying, ducks quacking, pigs in front, hens and pigeons above. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0207",
+  "at": 7,
+  "to": 7,
+  "alt": "여우가 든 줄 알고 침실 창에서 어둠 속으로 총을 쏘는 존스 씨",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night. Mr. Jones, a heavy middle-aged English farmer in shirt-sleeves and waistcoat in his nightshirt leans out of an upstairs bedroom window of the farmhouse and fires a shotgun into the darkness towards the dark barn across the yard. A small flash at the muzzle. No other people. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]
