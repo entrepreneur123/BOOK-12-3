@@ -1,0 +1,41 @@
+{
+ "note": "민음사 세계문학전집 묶음 기록(조율 세션이 고침). 묶음마다 책 세션 셋, 다 끝나면 보관하고 다음 묶음.",
+ "coordinator": "session_01CHbyErNmgenJn9ugKbneQu",
+ "skipped": [
+  {
+   "n": 61,
+   "t": "설국",
+   "a": "가와바타 야스나리",
+   "why": "1972년 사망, 한국에서 2042년 말까지 보호"
+  }
+ ],
+ "batches": [
+  {
+   "no": 1,
+   "started": "2026-12-11",
+   "books": [
+    {
+     "id": "oldman",
+     "t": "노인과 바다",
+     "session": "session_01CHbyEuj2vdE3Y1Xn77jdaQ",
+     "status": "working",
+     "n": 278
+    },
+    {
+     "id": "animal",
+     "t": "동물농장",
+     "session": "session_01CHbyEso6gjK2rQznjkAaR3",
+     "status": "working",
+     "n": 5
+    },
+    {
+     "id": "n1984",
+     "t": "1984",
+     "session": "session_01CHbyEqJQDzwbC4g2T73J1S",
+     "status": "working",
+     "n": 77
+    }
+   ]
+  }
+ ]
+}
