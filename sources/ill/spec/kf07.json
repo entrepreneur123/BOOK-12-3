@@ -1,0 +1,59 @@
+[
+ {
+  "id": "kf0700",
+  "at": 0,
+  "to": 0,
+  "alt": "깨진 약병이 흩어진 바닥, 병을 한 아름 안고 달려가는 누이의 뒷모습",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room: on the floor a broken medicine bottle and a spreading puddle; Grete (a slender girl of seventeen in a plain dark dress of about 1912) runs away toward a side room with her arms full of small bottles, seen from behind, slamming the door with her foot. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0701",
+  "at": 1,
+  "to": 2,
+  "alt": "현관에 들어선 아버지, 금단추 달린 빳빳한 푸른 은행 사환 제복",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The entrance hall: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), cap in hand, has just come in; Grete (a slender girl of seventeen in a plain dark dress of about 1912) presses her face against his chest. He looks past her into the flat with a set jaw. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0703",
+  "at": 3,
+  "to": 4,
+  "alt": "찬장 과일 그릇에서 꺼낸 작고 빨간 사과를 던지는 아버지, 바닥을 구르는 사과들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), his pockets bulging, throws small red apples one after another toward the lower edge of the picture; several little red apples roll and knock together on the floor. Behind him a sideboard with an empty fruit bowl, and a doorway where Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) in her white petticoat rushes in with loose skirts slipping down, Grete (a slender girl of seventeen in a plain dark dress of about 1912) screaming behind her. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet; the target is outside the picture.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

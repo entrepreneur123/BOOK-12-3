@@ -1,0 +1,97 @@
+[
+ {
+  "id": "kf1100",
+  "at": 0,
+  "to": 0,
+  "alt": "눈보라 치는 밤, 털외투를 입고 왕진 가방을 든 채 마당에 서 있는 늙은 의사와 말 없는 가벼운 마차",
+  "tr": "dark",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A snowstorm at night in a farmyard: the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) stands still beside a light, high-wheeled two-wheeled carriage that has no horse, snow piling on him. Dark. Only the doctor.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "kf1101",
+  "at": 1,
+  "to": 1,
+  "alt": "등불을 든 하녀와 의사, 부서질 듯 낡은 돼지우리 문틈으로 흐린 등불과 온기가 새어 나온다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A snowy farmyard at night: Rosa (a young servant girl in a plain dress and apron) with a lantern and the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) beside a low, broken-down old pigsty whose rickety door swings open; inside a dim stable lantern hangs on a rope, and the groom (a strange man with an open, blue-eyed face, in rough stable clothes) crawls out on all fours. Snow falling.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1102",
+  "at": 2,
+  "to": 3,
+  "alt": "좁은 문구멍을 비집고 나와 김을 뿜으며 우뚝 선 말 두 마리",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A snowy farmyard at night lit by a lantern: two huge, strong-flanked horses with well-shaped heads, steaming in the cold have squeezed out of a low pigsty door and now stand tall, their bodies steaming; the groom (a strange man with an open, blue-eyed face, in rough stable clothes) stands between them; Rosa (a young servant girl in a plain dress and apron) hurries away toward the house holding her cheek; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) watches. Snow falling.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1104",
+  "at": 4,
+  "to": 4,
+  "alt": "눈 속으로 물살에 휩쓸리듯 끌려가는 마차, 뒤에 남은 불 꺼진 집",
+  "tr": "dark",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A snowy night: a light carriage drawn by two huge, strong-flanked horses with well-shaped heads, steaming in the cold is torn away into the swirling snow like wood in a current, the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) in it; behind, a small house with all its windows dark and its door broken open. No other people visible.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "kf1105",
+  "at": 5,
+  "to": 5,
+  "alt": "달빛 아래 조용히 선 말들과 환자의 집, 마차에서 내려지는 의사",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Moonlight on snow in front of a poor farmhouse: two huge, strong-flanked horses with well-shaped heads, steaming in the cold stand calm; the boy's parents and his sister, peasants of about 1912 in plain clothes, help the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) down from the carriage. The snow has stopped.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "id": "kf1200",
+  "at": 0,
+  "to": 1,
+  "alt": "연기 나는 화덕이 있는 좁은 병실, 창마다 머리를 들이민 말 두 마리",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A cramped peasant sickroom by candlelight with a smoking stove: the boy (a thin youth without a shirt, sitting up from under a feather quilt) in a bed under a feather quilt; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) stands at the bedside with his bag open; at each of the two small windows a horse's head has pushed in from outside, looking at the patient; the parents stand bent forward. ",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1202",
+  "at": 2,
+  "to": 2,
+  "alt": "피에 젖은 수건을 흔드는 누이, 가방을 닫으려다 멈칫하는 의사",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The sickroom by candlelight: the patient's sister, a peasant girl, waves a towel stained dark; the mother bites her lips in tears; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) pauses with his hand on his bag and looks back at the bed, where the boy (a thin youth without a shirt, sitting up from under a feather quilt) lies smiling faintly under the quilt. No wound is shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1203",
+  "at": 3,
+  "to": 3,
+  "alt": "집 앞에서 교사를 앞세우고 노래하는 학교 합창단, 달빛",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Outside the farmhouse in moonlight and snow: a school choir of village children with their teacher at the front stands singing a very simple tune; the open door of the house glows with candlelight. ",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1204",
+  "at": 4,
+  "to": 4,
+  "alt": "구름이 달을 가린 밤, 창문 구멍에 그림자처럼 흔들리는 말들의 머리",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dark sickroom at night: clouds cover the moon; the shadowy heads of two horses sway in the window openings; a bed by the wall where an old bearded man and a thin youth lie side by side under one quilt, their faces turned away. ",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1205",
+  "at": 5,
+  "to": 6,
+  "alt": "눈의 황무지를 늙은이처럼 느릿느릿 지나가는 말과 마차, 마차 뒤에 매달린 털외투",
+  "tr": "dark",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A vast snowy waste at night under a dark sky: two huge, strong-flanked horses with well-shaped heads, steaming in the cold plod slowly like old men, loosely harnessed, the carriage straying behind with a fur coat hanging from a hook at its back trailing in the snow; the old bearded doctor, unclothed, seen from behind and far away, small in the snow, his fur coat trailing from the back of the cart. Far behind, tiny figures of children by a lit house.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ }
+]
