@@ -1,0 +1,18 @@
+{
+ "_note": "『동물농장』 삽화 인물(동물) 고정 묘사. 원문 근거만 쓰고, 원문에 없는 털빛은 그림이 같아 보이도록 한 번 정해 되풀이한다(정한 것은 'chosen'). 프롬프트에 글자 그대로 넣는다.",
+ "boxer": {"en": "Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose", "src": "enormous beast, nearly eighteen hands high (I) / A white stripe down his nose (I) / his long black tail (VII) / vast hairy hoofs (I)", "chosen": "dark-brown coat"},
+ "clover": {"en": "Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face", "src": "a stout motherly mare approaching middle life (I) / vast hairy hoofs (I)", "chosen": "chestnut coat"},
+ "major": {"en": "old Major, a stout, majestic old white Middle White boar with a short upturned snout and long uncut tusks", "src": "the prize Middle White boar … twelve years old … rather stout … majestic-looking … his tushes had never been cut (I)"},
+ "napoleon": {"en": "Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face", "src": "a large, rather fierce-looking Berkshire boar (II)", "chosen": "Berkshire breed markings (black with white points)"},
+ "snowball": {"en": "Snowball, a lively, quick, lean young white boar", "src": "more vivacious … quicker in speech and more inventive (II); fifteen stone (IV)", "chosen": "white coat"},
+ "squealer": {"en": "Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes", "src": "a small fat pig … very round cheeks, twinkling eyes, nimble movements (II); later so fat that he could with difficulty see out of his eyes (X)", "chosen": "pink-and-white"},
+ "benjamin": {"en": "Benjamin, an old grey donkey with a long muzzle", "src": "the donkey … the oldest animal on the farm (I); his long muzzle (VIII); greyer about the muzzle (X)", "chosen": "grey coat"},
+ "muriel": {"en": "Muriel, a white goat", "src": "Muriel, the white goat (I)"},
+ "mollie": {"en": "Mollie, a pretty white mare with red ribbons plaited into her white mane", "src": "the foolish, pretty white mare … red ribbons it was plaited with (I)"},
+ "moses": {"en": "Moses, a tame black raven", "src": "the tame raven (I) / flap his black wings (IX)"},
+ "dogs": {"en": "nine huge fierce wolf-like dogs wearing brass-studded collars", "src": "nine enormous dogs wearing brass-studded collars … as fierce-looking as wolves (V)"},
+ "jones": {"en": "Mr. Jones, a heavy middle-aged English farmer in shirt-sleeves and waistcoat", "src": "Mr. Jones … too drunk (I)", "chosen": "clothes"},
+ "pilkington": {"en": "Mr. Pilkington, an easy-going English gentleman farmer in country tweeds", "src": "an easy-going gentleman farmer (IV); his various chins (X)", "chosen": "tweeds"},
+ "frederick": {"en": "Mr. Frederick, a tough, shrewd-looking English farmer", "src": "a tough, shrewd man (IV)"},
+ "whymper": {"en": "Mr. Whymper, a sly-looking little man with side whiskers in a dark suit", "src": "a sly-looking little man with side whiskers, a solicitor (VI)", "chosen": "dark suit"}
+}

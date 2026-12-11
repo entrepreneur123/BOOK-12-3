@@ -1,0 +1,110 @@
+[
+ {
+  "id": "ne0700",
+  "at": 0,
+  "to": 0,
+  "alt": "밝은 복도에서 팔걸이 붕대를 한 채 넘어진 검은 머리 여자를 일으켜 주는 윈스턴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long, brightly lit ministry corridor. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist), her right arm in a sling the colour of her overalls, has fallen almost flat on the floor; Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) bends to help her up, holding out his hand. A telescreen on the wall.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0701",
+  "at": 1,
+  "to": 1,
+  "alt": "승리 광장, 포로를 실은 트럭 행렬을 구경하는 군중 속에 어깨를 맞대고 앞만 보는 두 사람",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A great London square in the evening: an enormous fluted column with a statue too high and far to see; stone lions at its base. A crowd jams the pavement as a convoy of lorries rolls past carrying squatting prisoners guarded by soldiers. In the front of the crowd Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) and Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist) stand shoulder to shoulder, both staring straight ahead.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0702",
+  "at": 2,
+  "to": 2,
+  "alt": "얼룩진 빛과 그늘의 숲길, 블루벨이 안개처럼 깔린 땅에서 꽃을 꺾는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A lane through a spring wood on a sunny afternoon, dappled light and shade, pools of gold where the boughs part; the ground under the trees misty with bluebells. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) kneels picking a bunch of bluebells.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0703",
+  "at": 3,
+  "to": 3,
+  "alt": "어린 물푸레나무로 둘러싸인 작은 풀밭, 진홍 띠를 나뭇가지에 던지고 초콜릿을 반으로 가르는 줄리아",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tiny grassy knoll completely shut in by tall thin ash saplings, sunlight. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) has flung a narrow scarlet sash onto a bough and breaks a small slab of chocolate in silver paper in half, offering a piece to Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls).",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0704",
+  "at": 4,
+  "to": 4,
+  "alt": "숲 가장자리 개암나무 그늘에서 바라본 금빛 목초지와 느릅나무, 나뭇가지에서 노래하는 개똥지빠귀",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the shade of hazel bushes at the edge of a wood: an old close-bitten pasture in sunshine with a footpath and molehills, a ragged hedge of elms beyond. In the foreground, on a bough at eye level, a speckled thrush sings with its breast swelled. Two figures stand in the shadow, small and dark, seen from behind.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0705",
+  "at": 5,
+  "to": 5,
+  "alt": "풀밭에서 손바닥을 베고 잠든 줄리아와 그 곁에 앉아 내려다보는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same tiny grassy clearing among ash saplings, hot afternoon sun, fallen bluebells. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) lies asleep on her side, cheek pillowed on her hand, her overalls drawn over her; Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits beside her looking down at her freckled face.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

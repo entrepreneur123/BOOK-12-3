@@ -1,0 +1,110 @@
+[
+ {
+  "id": "ne0800",
+  "at": 0,
+  "to": 0,
+  "alt": "허물어진 교회 종탑 꼭대기의 작은 방, 화살 구멍 창 아래 먼지 바닥에 앉은 두 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small square chamber at the top of a ruined church tower, hot and stagnant, the dusty floor littered with twigs and pigeon droppings, narrow arrow-slit windows with bright sky. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) and Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sit on the floor against the wall, talking.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0801",
+  "at": 1,
+  "to": 1,
+  "alt": "모슬린 커튼 너머 햇빛 든 마당, 빨래통과 빨랫줄 사이에서 기저귀를 널며 노래하는 여자",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Seen from a window with a muslin curtain: a sunny little courtyard below. a monstrous prole woman of about fifty, solid as a pillar, with brawny red forearms and a sacking apron strapped about her middle pegs square white cloths on a clothes line between a washtub and the line, singing, pegs in her mouth. June evening sun.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0802",
+  "at": 2,
+  "to": 2,
+  "alt": "저녁 햇살이 든 방, 벽 아래 구멍에서 코를 내민 쥐를 향해 신발을 던지는 줄리아와 눈을 감은 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The small old room above the shop in yellow evening light falling across the foot of the big mahogany bed. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) throws a shoe with a boyish jerk towards a corner where a small dark rat pokes its nose from a hole in the wainscoting. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits on the bed with his eyes tightly shut.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0803",
+  "at": 3,
+  "to": 3,
+  "alt": "어두워지는 방, 침대 위에서 산호가 든 유리 문진을 들여다보는 두 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk in the old room above the shop. On the bed Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) holds the glass paperweight with the pink coral at its heart up towards the window light, gazing into it; Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) leans against his shoulder. The glass clock, the gateleg table in shadow.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0804",
+  "at": 4,
+  "to": 4,
+  "alt": "더운 여름, 열린 창 아래 침대에 누운 두 사람이 있는 가게 위의 방",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A hot summer afternoon in the old room above the shop: the window wide open over chimney-pots, a stripped mahogany bed, the clock on the mantelpiece, the paperweight on the gateleg table. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) and Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) lie side by side resting on the bed, seen from across the room, small, simple flat shapes.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0805",
+  "at": 5,
+  "to": 5,
+  "alt": "침대에서 졸고 있는 줄리아 곁에서 손짓하며 이야기하는 윈스턴",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The old room above the shop, late afternoon. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) lies dozing on the bed, eyes closed. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits on the edge of the bed talking earnestly, one hand raised. The glass paperweight on the table beside them.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

@@ -1,4 +1,4 @@
-/* 『싯다르타』 원고 데이터 — 한 책 = 한 파일. 그림: 장면 삽화 71장+표지(sources/siddhartha-ill.json), 음악: 퍼블릭 도메인 현악 사중주(sources/music.json)
+/* 『싯다르타』 원고 데이터 — 한 책 = 한 파일. 그림: 장면 삽화 71장+표지(sources/siddhartha-ill.json), 음악: 퍼블릭 도메인 녹음 — 바흐 「골드베르크 변주곡」·스메타나 「블타바」·그리그 ‘아침’(sources/music.json, 12-11 책마다 다른 곡으로 바꿈)
    ⟦한국어|원문⟧ : 헤세의 원문(1922, Project Gutenberg #2499)을 옮긴 문장. 원문은 scripts/verify_quotes.py로 대조 검증.
    ⟪…⟫ 핵심 문장, ⟪!…⟫ 반전 문장(⟦⟧ 단위를 통째로 감쌈).
    표시 없는 문장 : 원작 장면을 줄여 다시 쓴 부분(원작에 없는 사건·대사는 넣지 않음).
@@ -275,25 +275,19 @@ after:{
   '판단 없이 끝까지 들어 준 사람이 내게도 있었나요? 나는 누구에게 그런 사람인가요?'
  ]
 },
-scene:[{t:'#16201c',fx:'dust:warm',bgm:'lark'},{t:'#1d1a14',fx:'dust:warm',bgm:'larka'},{t:'#1a1c16',fx:'dust:warm',bgm:'k421a'},{t:'#201c12',fx:'dust:warm',bgm:'k465b'},{t:'#141c22',fx:'dust:cool',bgm:'lv18a'},{t:'#221519',fx:'dust:warm',bgm:'k465c'},{t:'#1f1a12',fx:'dust:warm',bgm:'larkc'},{t:'#1c1418',fx:'dust:warm',bgm:'lv18d'},{t:'#12201f',fx:'dust:cool',bgm:'lark'},{t:'#13211c',fx:'dust:warm',bgm:'men3'},{t:'#1b1b16',fx:'dust:warm',bgm:'k421b'},{t:'#101e22',fx:'dust:cool',bgm:'lv18b'},{t:'#1a1d18',fx:'dust:warm',bgm:'suk'}],
+scene:[{t:'#16201c',fx:'dust:warm',bgm:'sd_aria'},{t:'#1d1a14',fx:'dust:warm',bgm:'sd_morning'},{t:'#1a1c16',fx:'dust:warm',bgm:'sd_gold25'},{t:'#201c12',fx:'dust:warm',bgm:'sd_aria'},{t:'#141c22',fx:'dust:cool',bgm:'sd_morning'},{t:'#221519',fx:'dust:warm',bgm:'sd_gold13'},{t:'#1f1a12',fx:'dust:warm',bgm:'sd_gold13'},{t:'#1c1418',fx:'dust:warm',bgm:'sd_gold25'},{t:'#12201f',fx:'dust:cool',bgm:'sd_vltava'},{t:'#13211c',fx:'dust:warm',bgm:'sd_vltava'},{t:'#1b1b16',fx:'dust:warm',bgm:'sd_gold25'},{t:'#101e22',fx:'dust:cool',bgm:'sd_vltava'},{t:'#1a1d18',fx:'dust:warm',bgm:'sd_goldac'}],
 tracks:{
- larka:{t:"현악 사중주 「종달새」 1악장 알레그로 모데라토",by:'하이든',perf:'Musopen String Quartet',src:'music/larka.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k421a:{t:"현악 사중주 15번 라단조 1악장 알레그로 모데라토",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k465b:{t:"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- lv18a:{t:"현악 사중주 6번 내림나장조 1악장 알레그로 콘 브리오",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k465c:{t:"현악 사중주 19번 「불협화음」 3악장 미뉴에트: 알레그레토",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465c.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- larkc:{t:"현악 사중주 「종달새」 3악장 미뉴에트: 알레그레토",by:'하이든',perf:'Musopen String Quartet',src:'music/larkc.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- lv18d:{t:"현악 사중주 6번 4악장 「라 말린코니아(우울)」",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18d.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- lark:{t:"현악 사중주 「종달새」 2악장 아다지오 칸타빌레",by:'하이든',perf:'Musopen String Quartet',src:'music/lark.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- men3:{t:"현악 사중주 6번 바단조 3악장 아다지오",by:'멘델스존',perf:'Musopen String Quartet',src:'music/men3.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k421b:{t:"현악 사중주 15번 라단조 2악장 안단테",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- lv18b:{t:"현악 사중주 6번 내림나장조 2악장 아다지오 마 논 트로포",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- suk:{t:"옛 체코 코랄 「성 바츨라프」에 의한 명상",by:'수크',perf:'Musopen String Quartet',src:'music/suk.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+ sd_aria:{"t": "「골드베르크 변주곡」 BWV 988 아리아", "by": "바흐", "perf": "Shelley Katz", "src": "music/sd_aria.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ sd_gold13:{"t": "「골드베르크 변주곡」 BWV 988 제13변주", "by": "바흐", "perf": "Shelley Katz", "src": "music/sd_gold13.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ sd_gold25:{"t": "「골드베르크 변주곡」 BWV 988 제25변주", "by": "바흐", "perf": "Shelley Katz", "src": "music/sd_gold25.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ sd_goldac:{"t": "「골드베르크 변주곡」 BWV 988 아리아 다 카포", "by": "바흐", "perf": "Shelley Katz", "src": "music/sd_goldac.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ sd_vltava:{"t": "「나의 조국」 중 「블타바(몰다우)」", "by": "스메타나", "perf": "Czech National Symphony Orchestra", "src": "music/sd_vltava.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ sd_morning:{"t": "「페르 귄트」 모음곡 1번 Op.46 중 ‘아침’", "by": "그리그", "perf": "Czech National Symphony Orchestra", "src": "music/sd_morning.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"}
 },
 playlists:[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 헤세가 독일어로 쓴 소설이라, 인도 음악을 흉내 내지 않고 독일어권 유럽의 현악 사중주로 골랐어요. 하이든·모차르트·베토벤·멘델스존·수크의 열두 곡.',cover:'@1'},
- {id:'river',t:'강가의 느린 악장',d:'노래하듯 느린 악장만 모았어요. 뱃사공의 오두막, 카말라의 마지막 밤, 강물에 귀 기울이는 두 노인.',cover:'@9',tracks:['lark','k465b','men3','lv18b','k421b','suk']},
- {id:'road',t:'길 위의 현악',d:'걸음을 재촉하는 빠른 악장들. 집을 떠나는 새벽, 사마나의 숲, 도시와 카말라의 정원.',cover:'@4',tracks:['larka','k421a','lv18a','k465c','larkc','lv18d']}
+ {"id": "scene", "t": "장면 따라 듣기", "d": "장이 바뀌면 곡도 바뀌어요. 인도 음악을 흉내 내지 않고, 강물을 그린 스메타나 「블타바」, 그리그 「페르 귄트」의 ‘아침’, 바흐 「골드베르크 변주곡」에서 골랐어요.", "cover": "@1"},
+ {"id": "river", "t": "강물 곁에서", "d": "강가의 장들에 맞춘 곡. 「블타바」는 두 샘에서 시작한 물줄기가 큰 강이 되어 프라하를 지나 흘러가는 모습을 그린 곡이에요.", "cover": "@9", "tracks": ["sd_vltava", "sd_morning"]},
+ {"id": "aria", "t": "아리아로 돌아오다", "d": "바흐 「골드베르크 변주곡」은 처음의 아리아가 서른 개의 변주를 지나 마지막에 그대로 다시 돌아와요.", "cover": "@12", "tracks": ["sd_aria", "sd_gold13", "sd_gold25", "sd_goldac"]}
 ],
 authorShort:'헤세',
 banner:'img/sd0902.webp',feature:9,

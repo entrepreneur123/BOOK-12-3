@@ -1,0 +1,97 @@
+[
+ {
+  "id": "ne0900",
+  "at": 0,
+  "to": 0,
+  "alt": "진리부 긴 복도, 텔레스크린 바로 아래에서 작은 수첩에 주소를 적어 건네는 오브라이언",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long ministry corridor. Right beneath a telescreen on the wall, O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) writes in a small leather-covered notebook with a gold ink-pencil, about to tear out the page for Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), who stands beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0901",
+  "at": 1,
+  "to": 1,
+  "alt": "흰 홑이불 침대가 반쯤 찬 어두운 방, 아이를 감싸 안은 어머니와 문으로 달아나는 소년",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A memory: a dark, close little room half filled by a bed with a white counterpane, a gas ring in the fender. On the bed Winston's mother (a tall, statuesque, silent woman with slow movements and magnificent fair hair) draws her arm round a tiny, thin child of two or three and presses it to her breast. In the doorway a ragged boy of about ten runs out, clutching something in his hand. Dim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0902",
+  "at": 2,
+  "to": 2,
+  "alt": "어둑한 가게 위의 방 침대에서 마주 보고 이야기하는 두 사람",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The old room above the shop in dim light. Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) and Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) lie on the big mahogany bed facing each other, talking quietly. The glass clock on the mantelpiece.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0903",
+  "at": 3,
+  "to": 3,
+  "alt": "초록 갓 등잔이 있는 길고 부드러운 조명의 방, 벽 스위치를 눌러 텔레스크린을 끄는 오브라이언과 서 있는 두 사람",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long, softly lit, rich room with a dark-blue carpet; at the far end a writing table under a green-shaded lamp with heaps of papers. O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) stands at the wall pressing a switch beside a telescreen that has gone dark. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) and Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) stand side by side on the carpet facing him.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0904",
+  "at": 4,
+  "to": 5,
+  "alt": "둥근 탁자에 놓인 검붉은 포도주 병과 잔, 오브라이언과 두 사람과 흰 재킷의 하인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "In the same softly lit rich room, at a small round table: a decanter of dark-red wine glowing like a ruby, glasses. O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) sits holding his glass; Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) and Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) sit opposite; a small dark-haired man-servant in a white jacket sits with them, expressionless.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

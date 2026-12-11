@@ -1,0 +1,127 @@
+[
+ {
+  "id": "ne0100",
+  "at": 0,
+  "to": 0,
+  "alt": "4월의 맑고 차가운 날, 바람에 날리는 먼지 속에 턱을 가슴에 묻고 승리 맨션 유리문으로 들어서는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bright, cold April afternoon in a shabby London street. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), chin tucked into his chest against a vile wind, slips quickly through the glass doors of a drab old block of flats; a swirl of gritty dust and torn paper blows in after him. Harsh pale-blue sky. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "ne0101",
+  "at": 1,
+  "to": 1,
+  "alt": "계단참 벽의 거대한 포스터 아래로, 발목을 짚으며 일곱 층 계단을 천천히 오르는 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare stairwell of a run-down block of flats, landing after landing. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) climbs the stairs slowly, resting a hand on the rail. On the wall of the landing opposite the lift shaft hangs a very large weathered poster of a man's face seen from far off and at an angle, so faded and torn that it shows only a vague dark face shape with no recognisable features. Dim daylight.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0102",
+  "at": 2,
+  "to": 2,
+  "alt": "흐린 거울 같은 금속판 텔레스크린이 박힌 오른쪽 벽 앞에서 스위치를 돌려 소리를 줄이는 윈스턴",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside a small drab flat. On the right-hand wall is set an oblong metal plaque like a dulled mirror (a telescreen), blank. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) stands beside it turning a small switch on the wall. A bare table, a window. Cold light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0103",
+  "at": 3,
+  "to": 4,
+  "alt": "닫힌 창가에서 바람 부는 거리, 버팀목을 댄 낡은 집들, 멀리 흰 피라미드를 내다보는 윈스턴의 뒷모습",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "(sample B_linocut_street_raw)",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "견본 B_linocut_street_raw"
+ },
+ {
+  "id": "ne0105",
+  "at": 5,
+  "to": 5,
+  "alt": "지저분한 지붕들 위로 하얗게 층층이 솟은 거대한 피라미드, 진리부",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A wide view over grimy London roofs, chimney-pots and bombed gaps. Rising far above them stands an enormous pyramid of glittering white concrete, built terrace after terrace, 300 metres high, with its white face bare. Harsh pale-blue sky. No people, no lettering.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0106",
+  "at": 6,
+  "to": 8,
+  "alt": "텔레스크린 옆 벽감의 작은 탁자에 앉아 대리석 무늬 표지의 두툼한 공책에 펜으로 쓰는 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "(sample B_linocut_diary_raw)",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "견본 B_linocut_diary_raw"
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "_note": "『동물농장』 after.facts·intro·readings의 사실 근거 (2026-12-11 확인).",
+ "written": {"claim": "1943년 11월~1944년 2월에 씀", "evidence": ["원전 끝의 날짜 'November 1943-February 1944' (Gutenberg Australia #0100011)", "https://en.wikipedia.org/wiki/Animal_Farm : 'Orwell wrote the book between November 1943 and February 1944'"]},
+ "published": {"claim": "1945년 8월 17일 런던 Secker & Warburg", "evidence": ["https://en.wikipedia.org/wiki/Animal_Farm infobox 'Published 17 August 1945 (Secker and Warburg, London, England)'"]},
+ "rejected": {"claim": "빅터 골란츠를 비롯한 여러 출판사가 거절", "evidence": ["https://en.wikipedia.org/wiki/Animal_Farm : 'The manuscript was initially rejected by several British and American publishers, including one of Orwell's own, Victor Gollancz'"]},
+ "ukrainian_preface": {"claim": "1947년 우크라이나어판 서문: 짐말을 채찍질하는 아이, 소련 신화 파괴", "evidence": ["https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/preface-to-the-ukrainian-edition-of-animal-farm/ : 'I saw a little boy, perhaps ten years old, driving a huge cart-horse along a narrow path, whipping it whenever it tried to turn. It struck me that if only such animals became aware of their strength we should have no power over them' / 'for the past ten years I have been convinced that the destruction of the Soviet myth was essential if we wanted a revival of the Socialist movement.' / 원문은 사라지고 우크라이나어에서 되옮긴 글만 남음(같은 페이지)"]},
+ "subtitle": {"claim": "원제 Animal Farm: A Fairy Story, 1946년 미국판에서 부제 뺌", "evidence": ["https://en.wikipedia.org/wiki/Animal_Farm : 'The original title of the novel was Animal Farm: A Fairy Story.' / 'American publishers dropped the subtitle when it was published in 1946.'"]}
+}

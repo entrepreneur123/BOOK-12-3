@@ -53,7 +53,7 @@ def clean(sc):
 
 def prompt(row, variant=None):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
-    book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman'}[row['id'][:2]]
+    book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman', 'ne': 'n1984', 'af': 'animal'}[row['id'][:2]]
     variant = variant or st[book].get('_use', 'F')   # 책마다 고른 화풍(styles-v2.json의 _use), 없으면 F
     return st[book][variant] + '\n\nScene: ' + row['scene']
 

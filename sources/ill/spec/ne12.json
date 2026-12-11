@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ne1200",
+  "at": 0,
+  "to": 0,
+  "alt": "흰 방에서 주머니에 한 손을 넣고 천천히 걸으며 말하는 오브라이언",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare high white room near the top of a great building. O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) strolls slowly across it with one hand in the pocket of his black overalls, speaking. Cold even light, long shadow on the floor.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1201",
+  "at": 1,
+  "to": 1,
+  "alt": "세 면 거울 앞에 선, 등이 굽고 잿빛이 된 해골 같은 사람의 뒷모습",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare white room; at the far end a tall three-sided mirror. Before it stands a bowed, grey-coloured, skeleton-thin bald man in a few filthy yellowish rags, seen from behind; in the mirror only a dim grey reflection of the same figure, the face lost in shadow. A small stool beside a bed.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1202",
+  "at": 2,
+  "to": 2,
+  "alt": "조금 나은 감방의 나무 침상에 등을 기대고 무릎 위 석판에 연필로 쓰는 윈스턴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A plain prison cell with a plank bed, a pillow and a stool, under steady white light. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), fuller in the face and bald, in clean blue overalls, sits on the plank bed with his back against the wall writing on a small white slate on his knees with a stump of pencil (no readable letters).",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1203",
+  "at": 3,
+  "to": 3,
+  "alt": "땅속 깊은 방, 녹색 천을 덮은 작은 탁자 둘과 머리 받침이 달린 빈 의자, 멀리 탁자 위의 철망 상자",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A large room deep underground, dim at the edges: an empty heavy chair with straps and a head pad fixed to it, facing two small tables covered in green baize, one near and one far by the door. On the far table sits a closed oblong wire cage with a handle, its contents lost in shadow. A shut steel door. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]
