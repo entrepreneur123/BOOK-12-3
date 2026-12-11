@@ -1664,123 +1664,99 @@ window.BOOK={
  "scene": [
   {
    "t": "#1e3340",
-   "bgm": "am2"
+   "bgm": "om_br2b"
   },
   {
    "t": "#1e3340",
-   "bgm": "am2"
+   "bgm": "om_br2b"
   },
   {
    "t": "#2b2620",
-   "bgm": "romanza"
+   "bgm": "om_br2c"
   },
   {
    "t": "#1a2430",
-   "bgm": "am1"
+   "bgm": "om_heb"
   },
   {
    "t": "#183247",
-   "bgm": "am1"
+   "bgm": "om_heb"
   },
   {
    "t": "#16283a",
-   "bgm": "lv18b"
+   "bgm": "om_sco3"
   },
   {
    "t": "#1b3344",
-   "bgm": "dumka"
+   "bgm": "om_sco4"
   },
   {
    "t": "#121a26",
-   "bgm": "noct"
+   "bgm": "om_sco3"
   },
   {
    "t": "#1d3240",
-   "bgm": "am4"
+   "bgm": "om_sco4"
   },
   {
    "t": "#202c33",
-   "bgm": "bor1d"
+   "bgm": "om_heb"
   },
   {
    "t": "#141a22",
-   "bgm": "pat4"
+   "bgm": "om_ero2"
   },
   {
    "t": "#2a2a26",
-   "bgm": "am2"
+   "bgm": "om_br2b"
   }
  ],
  "tracks": {
-  "am1": {
-   "t": "현악 사중주 12번 「아메리카」 1악장 알레그로 마 논 트로포",
-   "by": "드보르자크",
-   "perf": "Musopen String Quartet",
-   "src": "music/am1.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "am2": {
-   "t": "현악 사중주 12번 「아메리카」 2악장 렌토",
-   "by": "드보르자크",
-   "perf": "Musopen String Quartet",
-   "src": "music/am2.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "am4": {
-   "t": "현악 사중주 12번 「아메리카」 4악장 피날레: 비바체 마 논 트로포",
-   "by": "드보르자크",
-   "perf": "Musopen String Quartet",
-   "src": "music/am4.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "romanza": {
-   "t": "현악 사중주 10번 내림마장조 3악장 로망스",
-   "by": "드보르자크",
-   "perf": "Musopen String Quartet",
-   "src": "music/romanza.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "lv18b": {
-   "t": "현악 사중주 6번 내림나장조 2악장 아다지오 마 논 트로포",
-   "by": "베토벤",
-   "perf": "Musopen String Quartet",
-   "src": "music/lv18b.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "dumka": {
-   "t": "현악 사중주 10번 내림마장조 2악장 「둠카」",
-   "by": "드보르자크",
-   "perf": "Musopen String Quartet",
-   "src": "music/dumka.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "noct": {
-   "t": "현악 사중주 2번 라장조 3악장 「녹턴」",
-   "by": "보로딘",
-   "perf": "Musopen String Quartet",
-   "src": "music/noct.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "bor1d": {
-   "t": "현악 사중주 1번 가장조 4악장 안단테 - 알레그로 리솔루토",
-   "by": "보로딘",
-   "perf": "Musopen String Quartet",
-   "src": "music/bor1d.mp4",
-   "url": "https://archive.org/details/MusopenCollectionAsFlac",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
-  },
-  "pat4": {
-   "t": "교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소",
-   "by": "차이콥스키",
+  "om_br2b": {
+   "t": "교향곡 2번 라장조 Op.73 2악장 아다지오 논 트로포",
+   "by": "브람스",
    "perf": "Czech National Symphony Orchestra",
-   "src": "music/pat4.mp4",
+   "src": "music/om_br2b.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "om_br2c": {
+   "t": "교향곡 2번 라장조 Op.73 3악장 알레그레토 그라치오소",
+   "by": "브람스",
+   "perf": "Czech National Symphony Orchestra",
+   "src": "music/om_br2c.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "om_heb": {
+   "t": "「헤브리디스」 서곡(핑갈의 동굴) Op.26",
+   "by": "멘델스존",
+   "perf": "Czech National Symphony Orchestra",
+   "src": "music/om_heb.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "om_sco3": {
+   "t": "교향곡 3번 가단조 「스코틀랜드」 Op.56 3악장 아다지오",
+   "by": "멘델스존",
+   "perf": "Czech National Symphony Orchestra",
+   "src": "music/om_sco3.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "om_sco4": {
+   "t": "교향곡 3번 가단조 「스코틀랜드」 Op.56 4악장 알레그로 비바치시모",
+   "by": "멘델스존",
+   "perf": "Czech National Symphony Orchestra",
+   "src": "music/om_sco4.mp4",
+   "url": "https://archive.org/details/MusopenCollectionAsFlac",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
+  },
+  "om_ero2": {
+   "t": "교향곡 3번 내림마장조 「영웅」 Op.55 2악장 장송 행진곡",
+   "by": "베토벤",
+   "perf": "Czech National Symphony Orchestra",
+   "src": "music/om_ero2.mp4",
    "url": "https://archive.org/details/MusopenCollectionAsFlac",
    "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"
   }
@@ -1789,7 +1765,7 @@ window.BOOK={
   {
    "id": "scene",
    "t": "장면 따라 듣기",
-   "d": "장이 바뀌면 곡도 바뀌어요. 바다의 고요와 사흘의 싸움에 맞춘 현악 사중주와 관현악 아홉 곡.",
+   "d": "장이 바뀌면 곡도 바뀌어요. 바다를 그린 멘델스존의 「헤브리디스」 서곡과 교향곡, 브람스와 베토벤의 느린 악장 여섯 곡.",
    "cover": "@6"
   }
  ],
@@ -1797,6 +1773,6 @@ window.BOOK={
  "feature": 6,
  "art": "그림: 본문 장면에 맞춰 AI 이미지 생성기로 그린 뒤 윈슬로 호머의 후기 바다 유화처럼 마감한 삽화",
  "artNote": "그림은 사람이 그린 것이 아니라, 본문 장면에 맞춰 AI 이미지 생성기로 그리고 윈슬로 호머(1836~1910)의 후기 바다 유화 같은 물성으로 마감한 것입니다. 실제 옛 그림이 아닙니다.",
- "plSub": "실제 연주 녹음(현악 사중주·관현악), 장면에 맞춰"
+ "plSub": "실제 연주 녹음(관현악), 장면에 맞춰"
 };
 (window.BOOKS=window.BOOKS||{})[window.BOOK.id]=window.BOOK;
