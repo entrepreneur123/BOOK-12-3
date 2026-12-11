@@ -1,0 +1,92 @@
+[
+ {
+  "id": "om1100",
+  "at": 0,
+  "to": 0,
+  "alt": "아침, 오두막 문간에서 잠든 노인의 두 손을 보고 우는 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning, strong wind outside. Inside a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair and a place on the dirt floor to cook with charcoal, the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes sleeps face down on newspapers on the bed, arms out straight, palms up; his hands are raw and cut. the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes stands in the open doorway, crying. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om1101",
+  "at": 1,
+  "to": 1,
+  "alt": "배 곁에 모인 어부들, 바지를 걷고 물에 들어가 줄로 뼈대 길이를 재는 어부",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning in the little harbour, windy. Several fishermen stand around a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks on the shingle looking at the great skeleton lashed beside it; one fisherman with his trousers rolled up stands in the water measuring the skeleton with a length of line. the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes on the road above, calling down. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om1102",
+  "at": 2,
+  "to": 2,
+  "alt": "테라스에서 커피 깡통을 받으며 다시 울음을 터뜨리는 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The waterfront terrace on a windy morning. the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes stands at the counter receiving a hot can of coffee from the proprietor, a middle-aged Cuban man in a plain shirt; the boy is crying. Draw only what is named; no other people, no other boats unless named. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om1103",
+  "at": 3,
+  "to": 5,
+  "alt": "잠에서 깬 노인에게 커피를 따라 주는 소년",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Inside a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair and a place on the dirt floor to cook with charcoal, morning light. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes lies on the bed, just woken; the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes sits beside him pouring coffee from a can into a glass and handing it to him. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om1106",
+  "at": 6,
+  "to": 6,
+  "alt": "항구 물결 속 빈 깡통 사이에서 흔들리는 길고 하얀 등뼈와 큰 꼬리, 그것을 가리키는 관광객",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Afternoon at the waterfront terrace, east wind, heavy sea outside the harbour entrance. A tourist woman in 1950s summer clothes and her male companion look down from the terrace rail and point at the water, where among empty beer cans a great long white backbone with a huge tail lifts and swings with the tide; a waiter stands by them. Wide view, the figures fairly small in the space.",
+  "check": ""
+ },
+ {
+  "id": "om1107",
+  "at": 7,
+  "to": 7,
+  "alt": "다시 엎드려 잠든 노인과 곁에 앉아 지켜보는 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Afternoon light through the open door of a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair and a place on the dirt floor to cook with charcoal. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes sleeps face down on the bed again; the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes sits by him on the chair, watching him. Quiet. Wide view, the figures fairly small in the space.",
+  "check": ""
+ }
+]

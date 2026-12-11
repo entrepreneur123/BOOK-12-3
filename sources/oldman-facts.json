@@ -1,0 +1,80 @@
+{
+ "_note": "『노인과 바다』 after.facts·intro·풀이의 바깥 사실 출처(2026-12-11 확인, 하위 작업자가 웹에서 읽고 세션이 대조). 원작 안의 사실은 원문 단락 번호로 근거를 삼았다.",
+ "facts": [
+  {
+   "fact": "1952년 9월 1일 자 『라이프』에 전문 게재, 같은 달 스크리브너스에서 책 출간",
+   "src": [
+    "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea",
+    "https://bestsellers.lib.virginia.edu/submissions/12.html",
+    "https://kirkusreviews.com/book-reviews/ernest-hemingway/the-old-man-and-the-sea/"
+   ],
+   "note": "책 출간일은 자료마다 9월 1·8·12일로 달라 ‘같은 달’로만 썼다."
+  },
+  {
+   "fact": "그 『라이프』가 이틀 만에 약 530만 부",
+   "src": [
+    "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea (Meyers 1985, Reynolds 1999, Baker 1988 인용)"
+   ],
+   "note": "감사받은 수치가 아니어서 ‘전기 작가들은 … 적는다’로 썼다."
+  },
+  {
+   "fact": "1953년 퓰리처상 소설 부문",
+   "src": [
+    "https://www.pulitzer.org/sites/default/files/content/2016/pulitzer100fictionbookmark.pdf",
+    "https://blogs.loc.gov/loc/2023/11/eavesdropping-on-ernest-hemingway-at-finca-viga/"
+   ]
+  },
+  {
+   "fact": "1954년 노벨 문학상 선정 이유: for his mastery of the art of narrative, most recently demonstrated in The Old Man and the Sea, and for the influence that he has exerted on contemporary style",
+   "src": [
+    "https://www.nobelprize.org/prizes/literature/1954/summary/"
+   ]
+  },
+  {
+   "fact": "노벨상 메달을 쿠바 가톨릭교회에 맡겨 엘코브레 성당에 둠, 1986년 도난 뒤 회수, 비공개",
+   "src": [
+    "https://lithub.com/back-in-1986-the-castros-helped-retrieve-hemingways-stolen-nobel-prize"
+   ],
+   "note": "맡긴 해는 자료가 갈려 쓰지 않았다."
+  },
+  {
+   "fact": "코브레의 자비의 성모, 1916년 베네딕토 15세가 쿠바의 수호성인으로 선포",
+   "src": [
+    "https://en.wikipedia.org/wiki/Our_Lady_of_Charity"
+   ]
+  },
+  {
+   "fact": "헌사 TO CHARLIE SCRIBNER AND TO MAX PERKINS(원문), 퍼킨스 1947년 사망, 찰스 스크리브너 3세 1952년 2월 사망",
+   "src": [
+    "원문 Faded Page #20141070",
+    "https://en.wikipedia.org/wiki/Charles_Scribner_III",
+    "Britannica: Maxwell Perkins"
+   ]
+  },
+  {
+   "fact": "조 디마지오: 아버지 주세페는 어부, 오른쪽 발뒤꿈치 뼈 돌기로 1948년 11월 수술·1949년 시즌 초 결장",
+   "src": [
+    "https://sabr.org/bioproj/person/joe-dimaggio",
+    "https://sabr.org/gamesproj/game/june-28-1949-joe-dimaggio-returns-to-yankees-after-missing-first-65-games/"
+   ]
+  },
+  {
+   "fact": "살라오(salado): 아메리카 스페인어에서 ‘운이 없는’",
+   "src": [
+    "https://dle.rae.es/salado (6번 뜻, Am.)"
+   ]
+  },
+  {
+   "fact": "마코상어(청상아리)의 쿠바 이름 dientuso, 헤밍웨이 표기 dentuso",
+   "src": [
+    "revistaschilenas.uchile.cl (쿠바 북서 해안 표본 기록)"
+   ]
+  },
+  {
+   "fact": "1 패덤 = 6피트 = 1.8288m",
+   "src": [
+    "단위 환산"
+   ]
+  }
+ ]
+}

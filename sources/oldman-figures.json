@@ -1,0 +1,9 @@
+{
+ "_note": "『노인과 바다』 인물·사물 고정 묘사(원문에 있는 것만). 삽화 프롬프트에 글자 그대로 되풀이한다. 근거는 원문 단락 번호(Faded Page #20141070 본문을 빈 줄로 나눈 순서, 0부터).",
+ "santiago": {"en": "the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes", "src": "[1] thin and gaunt, wrinkles, blotches, scars · [82] shirt patched so many times · barefooted"},
+ "santiago_sea": {"en": "wearing a straw hat pushed down on his head", "src": "[232] straw hat (바다에서만)"},
+ "boy": {"en": "the boy, barefoot, in a plain shirt and trousers; his face painted plainly in a few strokes", "src": "[162] bare-footed on the coral rocks; 나이·외모 묘사는 원문에 없음"},
+ "skiff": {"en": "a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks", "src": "[0] skiff, sail patched with flour sacks"},
+ "marlin": {"en": "a huge marlin, longer than the skiff, its head and back dark purple, wide light lavender stripes on its silver sides, a long tapering sword-like bill as long as a baseball bat, a great scythe-shaped tail, purple pectoral fins spread wide like wings", "src": "[313] [314] [335] [432]"},
+ "shack": {"en": "a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair and a place on the dirt floor to cook with charcoal", "src": "[52]"}
+}
