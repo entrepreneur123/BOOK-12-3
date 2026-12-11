@@ -7,9 +7,11 @@
  },
  {
   "t": "영국에서 먼저 나온 책",
-  "claim": "영국·캐나다판 1884-12-10 Chatto & Windus, 미국판 1885-02-18 Charles L. Webster and Company",
+  "claim": "영국·캐나다판 1884-12-10 Chatto & Windus, 미국판 1885-02-18 Charles L. Webster and Company · 찰스 L. 웹스터 앤드 컴퍼니는 트웨인(새뮤얼 클레먼스)이 1884년 뉴욕에 세운 출판사",
   "url": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn",
-  "quote": "first published in the United Kingdom in December 1884 and in the United States in February 1885 (Publisher: Chatto & Windus / Charles L. Webster And Company)"
+  "quote": "first published in the United Kingdom in December 1884 and in the United States in February 1885 (Publisher: Chatto & Windus / Charles L. Webster And Company)",
+  "url2": "https://en.wikipedia.org/wiki/Charles_L._Webster_and_Company",
+  "quote2": "Samuel Clemens founded Charles L. Webster and Company in 1884. / The first two American publications of the firm, Adventures of Huckleberry Finn (1885) …"
  },
  {
   "t": "‘쓰레기’라 불린 책",
