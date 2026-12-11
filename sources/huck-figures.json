@@ -1,0 +1,43 @@
+{
+ "_note": "『허클베리 핀의 모험』 삽화 인물 고정 묘사. 원문 근거만 쓰고(src: 원작 장), 원문에 없는 머리색·옷 빛깔은 그림이 같아 보이도록 한 번 정해 되풀이한다(정한 것은 'chosen'). 프롬프트에 글자 그대로 넣는다. 짐은 당시 캐리커처식 과장 없이 존엄 있는 어른으로(조율 지침).",
+ "huck": {
+  "en": "Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers",
+  "src": "Buck looked about as old as me—thirteen or fourteen (XVII) / my clothes got to be all rags and dirt (VI)",
+  "chosen": "untidy light-brown hair; shirt and trousers. From chapter IX on he may wear 'a boy's old speckled straw hat' (IX) when outdoors on the river"
+ },
+ "huck_town": {
+  "en": "Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers",
+  "src": "She put me in them new clothes again, and I couldn't do nothing but sweat and sweat, and feel all cramped up (I)"
+ },
+ "jim": {
+  "en": "Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured",
+  "src": "Miss Watson's Jim (VIII) / Ef you's got hairy arms en a hairy breas' (VIII)",
+  "chosen": "coarse plain work shirt and worn trousers (no hat)"
+ },
+ "pap": {
+  "en": "Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in",
+  "src": "He was most fifty … His hair was long and tangled and greasy … It was all black, no gray; so was his long, mixed-up whiskers … a fish-belly white … his clothes—just rags … the boot on that foot was busted, and two of his toes stuck through … an old black slouch with the top caved in (V)"
+ },
+ "widow": {
+  "en": "the Widow Douglas, a kindly, neatly dressed middle-aged lady in a plain dark dress",
+  "src": "The Widow Douglas she took me for her son (I)",
+  "chosen": "middle-aged, plain dark dress (age not given in the text)"
+ },
+ "watson": {
+  "en": "Miss Watson, a rather thin, stiff old maid in a plain dark dress, wearing spectacles",
+  "src": "Miss Watson, a tolerable slim old maid, with goggles on (I)"
+ },
+ "tom": {
+  "en": "Tom Sawyer, a lively white boy of about Huck's age, plainly dressed",
+  "src": "(no physical description in this book)",
+  "chosen": "plain jacket and trousers"
+ },
+ "king": {
+  "en": "the king, a man of about seventy with a bald head and very grey whiskers, in an old battered-up slouch hat, a greasy blue woollen shirt and ragged old blue jeans trousers stuffed into his boot-tops, with home-knit braces",
+  "src": "about seventy or upwards, and had a bald head and very gray whiskers. He had an old battered-up slouch hat on, and a greasy blue woollen shirt, and ragged old blue jeans britches stuffed into his boot-tops, and home-knit galluses (XIX)"
+ },
+ "duke": {
+  "en": "the duke, a shabby man of about thirty, dressed about as poorly as the old man",
+  "src": "The other fellow was about thirty, and dressed about as ornery (XIX)"
+ }
+}
