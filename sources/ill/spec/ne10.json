@@ -1,0 +1,97 @@
+[
+ {
+  "id": "ne1000",
+  "at": 0,
+  "to": 0,
+  "alt": "증오 주간 밤의 광장, 조명 아래 진홍 깃발과 포스터를 찢는 군중, 연단의 연설자",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A London square at night during a great rally, floodlit: white faces and scarlet banners, a crowd of thousands. On a high platform a small orator grips a microphone, one hand clawing the air. In the crowd people tear posters and banners from the walls and trample them. Searchlight beams; no lettering.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1001",
+  "at": 1,
+  "to": 2,
+  "alt": "낡은 안락의자에서 제목 없는 검은 책을 읽는 윈스턴, 기름 난로 위 냄비, 침대에서 잠든 줄리아",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Evening in the old room above the shop: Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits in the shabby armchair reading a heavy black book with no title on its plain cover; on the fender a little oilstove with a saucepan. Behind him Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) lies asleep on the big bed, one dark lock across her eyes. A yellow ray of sinking sun across the pillow.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1003",
+  "at": 3,
+  "to": 3,
+  "alt": "굴뚝 사이 맑게 씻긴 하늘 아래 마당에서 기저귀를 너는 여자를 창가에서 내려다보는 두 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the window of the old room, looking down into the yard: the flagstones wet, the sky between the chimney-pots fresh and pale. a monstrous prole woman of about fifty, solid as a pillar, with brawny red forearms and a sacking apron strapped about her middle marches between washtub and line pegging out diapers. At the window, seen from behind, Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) and Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls) stand side by side looking down.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1004",
+  "at": 4,
+  "to": 4,
+  "alt": "깨진 문진에서 굴러 나온 작은 분홍 산호 조각과 그 둘레의 검은 군화들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of a worn floor mat in lamplight: shards of a broken glass paperweight on a hearth-stone, and a tiny crinkle of pink coral rolled across the mat. Around it stand heavy black iron-shod boots of several men, only their boots and trouser legs in view. A fallen picture frame lies face down.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1005",
+  "at": 5,
+  "to": 5,
+  "alt": "검은 제복의 사내들 사이로 들어선 검은 머리에 안경 없는 차가운 얼굴의 사내, 채링턴 씨",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The old room above the shop, now full of solid men in black uniforms with truncheons. In the doorway enters a straight-backed, alert, cold-faced man of about thirty-five with black hair and no spectacles, in an old black velvet jacket; the men become more subdued. In the foreground, seen from behind, Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) stands with his hands behind his head.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

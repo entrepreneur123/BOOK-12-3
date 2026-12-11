@@ -1,0 +1,14 @@
+{
+ "_doc": "『1984』 after.facts·after.readings·intro에 쓴 사실의 근거. 영어 위키백과 「Nineteen Eighty-Four」, 「George Orwell」 문서(2026-12-11 확인, 그 문서가 인용한 Bowker 2003, Lynskey 2019, Shelden 1991). 원문 구절을 그대로 옮겨 둔다.",
+ "url": ["https://en.wikipedia.org/wiki/Nineteen_Eighty-Four", "https://en.wikipedia.org/wiki/George_Orwell"],
+ "facts": [
+  {"id":"pub","ko":"1949년 6월 8일 세커 앤드 워버그에서 나왔고, 오웰이 완성한 마지막 책이다.","en":"It was published on 8 June 1949 by Secker & Warburg as Orwell's ninth and final completed book."},
+  {"id":"death","ko":"오웰은 1950년 1월 21일 세상을 떠났다.","en":"Eric Arthur Blair (25 June 1903 – 21 January 1950) ... who wrote under the pen name of George Orwell."},
+  {"id":"jura","ko":"주라섬의 외딴 농가 반힐, 전기도 온수도 없는 집에서 썼다.","en":"Barnhill, a remote farmhouse on the island that his family owned, with no electricity or hot water. Here Orwell intermittently drafted and finished Nineteen Eighty-Four."},
+  {"id":"typing","ko":"결핵을 앓던 그는 열과 기침 속에서 하루 4,000단어쯤씩 직접 타자로 옮겼다.","en":"a chronic and infectious case of tuberculosis ... An impatient Orwell retyped it himself at a rate of roughly 4,000 words a day during bouts of fever and bloody coughing fits."},
+  {"id":"title","ko":"『유럽의 마지막 인간』과 『1984』 사이에서 망설였고 워버그가 뒤의 것을 권했다.","en":"Shortly before completion of the second draft, Orwell vacillated between two titles: The Last Man in Europe, an early title, and Nineteen Eighty-Four. Warburg suggested the latter"},
+  {"id":"blurb","ko":"‘연애가 섞인 스릴러’라는 광고 문구를 거절했다.","en":"he rejected their proposed blurb that portrayed it as \"a thriller mixed up with a love story\"."},
+  {"id":"bomc","ko":"부록과 골드스타인의 책 대목을 뺀 판을 내자는 미국 책 클럽의 제안을 거절했다.","en":"He also refused a proposal from the American Book of the Month Club to release an edition without the appendix and chapter on Goldstein's book"},
+  {"id":"terms","ko":"빅 브라더·이중사고·사상경찰·사상죄·신어 같은 말이 이 책에서 나와 널리 쓰인다.","en":"many terms used in it have entered common usage, including \"Big Brother\", \"doublethink\", \"Thought Police\", \"thoughtcrime\", and \"Newspeak\""}
+ ]
+}

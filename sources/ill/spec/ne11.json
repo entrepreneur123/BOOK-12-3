@@ -1,0 +1,92 @@
+[
+ {
+  "id": "ne1100",
+  "at": 0,
+  "to": 0,
+  "alt": "창 없는 흰 사기 벽의 감방, 벽을 따라 놓인 좁은 의자에 손을 무릎에 얹고 앉은 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A high-ceilinged windowless prison cell with walls of glittering white porcelain bricks, flooded with cold light from no visible lamp. A narrow bench runs round the walls; a telescreen in each wall. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), thinner, sits very still on the bench with his hands crossed on his knee.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1101",
+  "at": 1,
+  "to": 1,
+  "alt": "열린 강철 문으로 들어서는 오브라이언과 그 뒤 곤봉을 든 간수",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The white porcelain cell: the steel door stands open; O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) walks in, calm, and behind him a broad-chested guard in black uniform holding a long black truncheon. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), seen from behind, has risen from the bench. Glaring white light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1102",
+  "at": 2,
+  "to": 2,
+  "alt": "흰 벽의 철망 구멍 앞, 사진 쪼가리가 더운 바람에 날려 불꽃 속으로 사라진다",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of a white wall with a large oblong slit covered by a wire grating, its flap lifted; a slip of newspaper whirls away into it towards a small flash of flame. A large hand in a black sleeve holds the grating. Cold white light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1103",
+  "at": 3,
+  "to": 3,
+  "alt": "눈부신 흰 빛 속, 엄지를 감춘 채 손가락 네 개를 들어 보이는 큰 손",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Against a glaring white light, a large man's left hand held up with the thumb hidden, showing four fingers, its back to the viewer. Behind it, out of focus in flat colour, the edge of a pair of spectacles and black overalls. Nothing else.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne1104",
+  "at": 4,
+  "to": 4,
+  "alt": "흰 방에서 침대 곁에 서서 안경을 고쳐 쓰며 낮게 말하는 오브라이언",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare white room with a strong light. O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) stands beside a high narrow bed, resettling his spectacles, his heavy face tired and lined, speaking quietly downwards. Only the edge of the bed and a blanket are visible at the bottom of the frame.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

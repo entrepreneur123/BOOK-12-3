@@ -1,0 +1,97 @@
+[
+ {
+  "id": "ne0500",
+  "at": 0,
+  "to": 0,
+  "alt": "큰 기차역 근처 어두운 뒷골목, 희미한 가로등 아래 문간에 선 여자의 그림자",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dark, narrow side street near a big railway station, at night. A single street lamp gives hardly any light. Far down, near a doorway in a wall, stands the dim silhouette of a woman. No one else. Deep blacks and one pale patch of lamplight.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0501",
+  "at": 1,
+  "to": 1,
+  "alt": "시장 골목의 노점을 둘러싼 여자들, 양철 냄비 하나를 서로 잡아당기는 두 여자",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A crowded street market in a poor London quarter. Two or three dozen prole women in shawls and aprons crowd round a stall with tin saucepans; in front, two stout women tug at the same small saucepan from both sides. Brick houses, cobbles.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0502",
+  "at": 2,
+  "to": 2,
+  "alt": "텅 빈 밤나무 카페, 진 잔을 앞에 두고 말없이 앉은 세 노인과 시작하지 않은 체스판",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "An almost empty café in the afternoon, a slanting ray of light across dusty tables. At one table sit three old, broken-looking men, motionless and silent, glasses of gin in front of them; beside them a chessboard with the pieces set out but no game begun. A big grey telescreen on the wall. No lettering.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0503",
+  "at": 3,
+  "to": 3,
+  "alt": "칸막이 책상에서 오려 낸 신문 조각 위에 다른 종이를 덮고 얼굴을 굳힌 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), wearing spectacles, sits very still at his office cubicle desk, one sheet of paper laid over another, a scribbling pad on his knee; beside him the wire-grated slit of the memory hole in the wall. Cold light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0504",
+  "at": 4,
+  "to": 5,
+  "alt": "등불 아래 벽감에서 아이들 역사책을 펼쳐 놓고 일기를 쓰는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Night lamp light in the small flat's alcove. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits writing in his thick marbled-covered book; beside it lies a thin children's school book, open, its picture page facing away. Ink bottle, dip pen. Deep shadows.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

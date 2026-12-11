@@ -1,0 +1,115 @@
+[
+ {
+  "id": "ne0600",
+  "at": 0,
+  "to": 0,
+  "alt": "자갈 깔린 빈민가 골목, 웅덩이와 맨발의 아이들, 문간에서 팔짱 낀 여자들 사이를 걷는 파란 작업복의 윈스턴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A brown, cobbled slum street of little two-storey brick houses with battered doorways opening straight on the pavement, puddles of filthy water between the cobbles, a few windows boarded up. Ragged barefoot children play in a puddle; two big women with brick-red forearms folded across their aprons stand at a doorway. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) walks through, the only blue overalls in the street. Balmy April evening light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0601",
+  "at": 1,
+  "to": 2,
+  "alt": "선술집 창가 탁자에서 하얀 콧수염이 뻗친 노인에게 맥주를 사 주고 이야기를 듣는 윈스턴",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A dingy little prole pub, dusty windows, a darts board at the far end, a stout barman. At a deal table under the window sit a very old, bent man with white moustaches bristling forward like a prawn's, holding a glass of dark beer, and Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls). Two thick beer glasses.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0603",
+  "at": 3,
+  "to": 3,
+  "alt": "잡동사니 가득한 고물상, 등잔을 든 노인 앞에서 산호가 든 둥근 유리 문진을 집어 든 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tiny, dark junk shop crammed with dusty picture frames, trays of nuts and bolts, broken penknives, tarnished watches. Mr Charrington (a frail, bowed old shopkeeper of about sixty-three with a long nose, thick spectacles, almost white hair and bushy black eyebrows, in an old black velvet jacket) stands by a hanging oil lamp. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) holds up a heavy hemisphere of glass, soft as rainwater, with a small pink coral at its heart, gleaming in the lamplight.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0604",
+  "at": 4,
+  "to": 4,
+  "alt": "고물상 위층 방, 큰 마호가니 침대와 벽난로 앞 안락의자, 선반 위 유리 시계, 등잔 든 노인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small old room above a shop, lit by an oil lamp: an enormous mahogany bed under the window, a deep shabby armchair drawn up to the fireplace, an old-fashioned glass clock on the mantelpiece, a small gateleg table, a framed old engraving of a church on the wall. Mr Charrington (a frail, bowed old shopkeeper of about sixty-three with a long nose, thick spectacles, almost white hair and bushy black eyebrows, in an old black velvet jacket) holds the lamp; Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) looks round. A window onto chimney-pots. No telescreen.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0605",
+  "at": 5,
+  "to": 5,
+  "alt": "가게를 나선 윈스턴 앞, 열 걸음 거리 길에서 그를 똑바로 보고 지나가는 검은 머리 여자",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk in a narrow street of dark little shops. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) has just stepped out of a junk-shop doorway (three discoloured metal balls hanging above it). Coming down the pavement towards him, ten metres away, Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist) looks him straight in the face as she walks quickly past.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0606",
+  "at": 6,
+  "to": 6,
+  "alt": "밤, 벽감에서 진 잔 옆에 동전을 손에 든 채 굳어 있는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in the small flat. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits at the table in the alcove, a teacup of gin beside the closed marbled book, holding a small coin up in his fingers and staring at it. Dim light, long shadows, the telescreen plaque on the wall.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

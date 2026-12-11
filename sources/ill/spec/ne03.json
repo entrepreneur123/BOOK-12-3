@@ -1,0 +1,143 @@
+[
+ {
+  "id": "ne0300",
+  "at": 0,
+  "to": 0,
+  "alt": "문을 열자 복도에 서 있는 빛바랜 얼굴의 파슨스 부인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dim corridor of a decaying block of flats, flaking plaster. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) holds his door half open; outside stands Mrs Parsons (a colourless, crushed-looking woman of about thirty with wispy hair and a lined, greyish face).",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0301",
+  "at": 1,
+  "to": 1,
+  "alt": "스파이단 제복의 사내아이가 장난감 권총을 겨누고 누이가 나무 조각으로 흉내 내자 두 손을 든 윈스턴",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A battered, untidy living room: hockey sticks, boxing gloves and a burst football on the floor, scarlet banners on the wall. A tough-looking boy of nine and his sister of about seven, both in blue shorts, grey shirts and red neckerchiefs, point a toy pistol and a stick of wood at Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), who holds up his hands. Mrs Parsons (a colourless, crushed-looking woman of about thirty with wispy hair and a lined, greyish face) stands behind, frightened.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0302",
+  "at": 2,
+  "to": 3,
+  "alt": "창가에서 손바닥 위 25센트 동전을 내려다보는 윈스턴, 창밖으로 요새의 총안 같은 진리부의 창들",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) stands at the window of his small flat, his back half turned, looking down at a small coin in his open palm. Outside, far off, the huge white pyramid of the ministry, its myriad small windows dark like the loopholes of a fortress. Afternoon light gone flat.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0304",
+  "at": 4,
+  "to": 4,
+  "alt": "벽감에서 다시 펜을 적셔 일기를 쓰는 윈스턴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "",
+  "check": "벽감에서 일기를 쓰는 같은 장면(ne0106) 다시 씀",
+  "w": 1280,
+  "h": 853,
+  "img": "ne0106"
+ },
+ {
+  "id": "ne0305",
+  "at": 5,
+  "to": 5,
+  "alt": "가라앉는 배의 선실, 어두워지는 초록 물속에서 아기를 안고 그를 올려다보는 어머니",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dream: far below, through darkening green water, the saloon of a sinking ship. In it sits Winston's mother (a tall, statuesque, silent woman with slow movements and magnificent fair hair), holding a tiny baby girl in her arms, both looking upward. High above, at the top edge, a small figure of a man stands in light and air. Deep green and black.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0306",
+  "at": 6,
+  "to": 6,
+  "alt": "여름 저녁 금빛으로 물든 오래된 목초지와 느릅나무 울타리, 멀리서 옷을 벗어 던지는 검은 머리 여자",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dream landscape: a summer evening, slanting sun gilding an old close-bitten pasture with a footpath and molehills; across the field a ragged hedge of elm trees, their leaves stirring in dense masses. Far off in the middle of the field, a small dark-haired young woman seen from behind flings her garment aside with one sweeping movement of her arm; she is a tiny distant figure in simple flat shapes, no detail of the body.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0307",
+  "at": 7,
+  "to": 9,
+  "alt": "아침 일곱 시 십오 분, 텔레스크린 속 여자 강사를 따라 러닝셔츠 차림으로 팔을 굽혔다 펴는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ],
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Early morning in the small drab flat. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), wearing only a dingy grey singlet and shorts, does stiff exercises, arms bent and stretching, facing the wall telescreen, on which a small scrawny but muscular woman instructor in a tunic and gym shoes raises her arms. Cold grey light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

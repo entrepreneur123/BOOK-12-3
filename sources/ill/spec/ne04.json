@@ -1,0 +1,107 @@
+[
+ {
+  "id": "ne0400",
+  "at": 0,
+  "to": 1,
+  "alt": "받아쓰기 기계와 기송관, 철망 덮은 기억 구멍이 있는 칸막이 책상에서 쪽지를 펴는 안경 쓴 윈스턴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A tiny office cubicle in a windowless hall. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), wearing spectacles, sits at a desk unrolling small cylinders of paper. On the desk a speakwrite with a mouthpiece; to the right a small pneumatic tube opening, to the left a larger one; in the side wall within arm's reach a large oblong slit covered by a wire grating (the memory hole). Cold electric light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0402",
+  "at": 2,
+  "to": 3,
+  "alt": "칸막이 방이 두 줄로 늘어선 창 없는 긴 홀, 서류 바스락거림 속에 일하는 사람들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A long windowless hall with a double row of small cubicles, each with a man or woman in blue overalls murmuring into a speakwrite, papers everywhere. Cold even electric light, low ceiling. No lettering.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0404",
+  "at": 4,
+  "to": 5,
+  "alt": "천장 낮은 지하 구내식당, 쇠 탁자에 마주 앉아 이야기하는 큰 눈의 작은 사내 사임과 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A crowded, low-ceilinged underground canteen with grimy walls and metal tables. At a metal-topped table under a telescreen sit Syme (a tiny man, smaller than Winston, with dark hair and large protuberant eyes, in blue overalls), leaning forward eagerly as he talks, and Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), with metal trays of pinkish-grey stew between them.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0406",
+  "at": 6,
+  "to": 6,
+  "alt": "땀에 젖은 뚱뚱한 파슨스가 식탁 옆에서 수첩에 돈을 적는다",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same crowded underground canteen. Parsons (a tubby, middle-sized man of thirty-five with fair hair and a froglike pink face, in blue overalls), sweating, leans over the metal table writing in a small notebook, while Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) hands him two creased banknotes. Grimy walls, a telescreen above.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0407",
+  "at": 7,
+  "to": 7,
+  "alt": "옆 탁자에서 몸을 반쯤 돌려 곁눈으로 윈스턴을 보는 검은 머리 여자",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the crowded underground canteen, at the next table, Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist) has half turned and looks sidelong at Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), who sits rigid with his cigarette held carefully on the table edge.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]
