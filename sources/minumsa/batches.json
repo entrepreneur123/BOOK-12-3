@@ -49,19 +49,22 @@
      "id": "hamlet",
      "t": "햄릿",
      "n": 3,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEshcnpZ1oeMDaxA3J5"
     },
     {
      "id": "kafka",
      "t": "변신, 시골의사",
      "n": 4,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEuyx79CU8M3Rnum2Dq"
     },
     {
      "id": "huck",
      "t": "허클베리 핀의 모험",
      "n": 6,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEupWLKbTNrRwGsKzvH"
     }
    ]
   }

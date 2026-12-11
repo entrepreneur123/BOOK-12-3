@@ -30,7 +30,7 @@ async function getJSON(env, key, ttl) {
   return v;
 }
 const curTTL = (env) => (env.CUR_TTL != null ? +env.CUR_TTL : 30000);   // current.json은 30초마다 다시 본다(배포·되돌리기 반영)
-const current = async (env) => (await getJSON(env, 'current.json', curTTL(env)))?.rel;
+const current = async (env) => (await getJSON(env, env.CURRENT || 'current.json', curTTL(env)))?.rel;   // 미리보기(--qa)는 CURRENT=current-qa.json
 const release = (env, rel) => getJSON(env, `releases/${rel}.json`, -1);   // 배포·책 목록·색인은 이름에 버전이 있어 바뀌지 않는다
 const paths = (env, rel) => getJSON(env, `paths/${rel}.json`, -1);
 
@@ -165,10 +165,15 @@ export default {
     const url = new URL(req.url);
     const allow = new Set(String(env.ALLOW || 'KR').split(',').map((s) => s.trim().toUpperCase()).filter(Boolean));
     const country = (req.cf && req.cf.country) || '';
-    if (!allow.has('*') && !allow.has(country)) {
+    // 점검 열쇠: 배포 스크립트가 만든 비밀값 QA_KEY를 머리(X-QA-Key)에 실은 요청만 나라 제한을 건너뛴다(해외에 있는 작업 환경에서 운영 점검)
+    const qa = !!env.QA_KEY && env.QA_KEY.length >= 32 && same(req.headers.get('X-QA-Key') || '', env.QA_KEY);
+    if (!qa && !allow.has('*') && !allow.has(country)) {
       return url.pathname.startsWith('/api/') || url.pathname.startsWith('/f/')
         ? json({ error: 'region' }, 451)
         : new Response(BLOCKED, { status: 451, headers: { 'Content-Type': TYPES.html, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+    }
+    if (url.pathname.startsWith('/api/') && !globalThis.BOOK_IDS) {
+      try { const r = await release(env, await current(env)); if (r) globalThis.BOOK_IDS = new Set(r.books.map((b) => b.id)); } catch {}
     }
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       return url.pathname.startsWith('/api/') && typeof api === 'function' ? api(req, env, url) : text('method', 405, { Allow: 'GET, HEAD' });

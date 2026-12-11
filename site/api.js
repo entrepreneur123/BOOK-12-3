@@ -2,7 +2,8 @@
 // scripts/deploy_site.py가 이 파일과 site/server.js를 이어 붙여 Pages의 _worker.js 하나로 올린다(나라 제한은 server.js가 먼저 맡는다).
 /* ---- 독자 후기 API(D1: env.DB). 로그인 없이: 기기마다 만든 임의 토큰(X-Dev)을 소금과 함께 해시해 '내 글'을 가린다.
    IP는 해시로만 남기고(도배·공감 부풀리기 막기), 글은 평문으로 저장해 화면에서 이스케이프한다. 서로 다른 주소에서 신고 3번이면 숨긴다. ---- */
-const BOOKS = new Set(['demian', 'gatsby', 'siddhartha', 'ningen']);
+const BOOKS = new Set(['demian', 'gatsby', 'siddhartha', 'ningen']);  // 예전 기본값. 서버가 globalThis.BOOK_IDS(지금 배포의 책 전부)를 채우면 그것을 쓴다
+const bookOk = (b) => typeof b === 'string' && (globalThis.BOOK_IDS || BOOKS).has(b);
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
 const H = async (salt, s) => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(salt + '|' + s))).slice(0, 32);
@@ -17,7 +18,7 @@ async function api(req, env, url) {
   const path = url.pathname.slice(5);
   if (req.method === 'GET' && path === 'reviews') {
     const book = url.searchParams.get('book');
-    if (!BOOKS.has(book)) return J({ error: 'book' }, 400);
+    if (!bookOk(book)) return J({ error: 'book' }, 400);
     const order = url.searchParams.get('sort') === 'top' ? 'likes DESC, created DESC' : 'created DESC';
     const { results: rows } = await db.prepare(`SELECT id,nick,body,stars,likes,replies,created,dev FROM reviews WHERE book=? AND hidden=0 ORDER BY ${order} LIMIT 100`).bind(book).all();
     const st = await db.prepare('SELECT COUNT(*) n, AVG(CASE WHEN stars>0 THEN stars END) avg, SUM(CASE WHEN stars>0 THEN 1 ELSE 0 END) rated FROM reviews WHERE book=? AND hidden=0').bind(book).first();
@@ -49,7 +50,7 @@ async function api(req, env, url) {
   };
   const nick = clean(b.nick, 16) || '익명의 독자';
   if (path === 'reviews') {
-    if (!BOOKS.has(b.book)) return J({ error: 'book' }, 400);
+    if (!bookOk(b.book)) return J({ error: 'book' }, 400);
     const body = clean(b.body, 1000), stars = Math.max(0, Math.min(5, Math.round(+b.stars || 0)));
     if (body.length < 2) return J({ error: 'short' }, 400);
     if (await tooMany()) return J({ error: 'slow' }, 429);
