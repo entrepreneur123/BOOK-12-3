@@ -260,6 +260,24 @@ def r2_put(key, path, tries=6):
     raise SystemExit(f'R2 올리기 실패 {key}: {err}')
 
 
+def shared_qa_key(qa_file):
+    """점검 열쇠는 세션마다 새로 만들면 서로의 열쇠를 무효로 만든다 → R2의 _qa/key(서버가 내주지 않는 곳)에 하나만 두고 모두 같이 쓴다."""
+    req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/_qa/key', headers={'Authorization': 'Bearer proxy-injected'})
+    try:
+        with urllib.request.urlopen(req, context=ctx, timeout=60) as r:
+            k = r.read().decode().strip()
+        if re.fullmatch(r'[0-9a-f]{48}', k):
+            return k
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise SystemExit(f'점검 열쇠 읽기 실패: {e}')
+    k = open(qa_file).read().strip() if os.path.exists(qa_file) else secrets.token_hex(24)
+    os.makedirs(os.path.dirname(qa_file), exist_ok=True)
+    open(qa_file, 'w').write(k)
+    r2_put('_qa/key', qa_file)
+    return k
+
+
 def main_r2():
     guard()
     if BRANCH == 'main' and not DRY:
@@ -303,7 +321,7 @@ def main_r2():
             up(kp)
     cur_key = 'current.json' if BRANCH == 'main' else 'current-qa.json'
     qa_file = f'{R}/build/qa_key'
-    qa_key = open(qa_file).read().strip() if os.path.exists(qa_file) else secrets.token_hex(24)
+    qa_key = shared_qa_key(qa_file)
     proj = call('GET', f'/pages/projects/{PROJECT}')
     cfg = {}
     for env in ('production', 'preview'):

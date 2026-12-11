@@ -1,0 +1,26 @@
+{
+ "_note": "『변신 · 시골 의사』 after.facts·intro·그림 원칙의 근거(2026-12-11 확인). 원문 인용은 해당 주소에서 그대로 옮김.",
+ "cover_letter": {
+  "claim": "1915년 10월 25일 카프카가 쿠르트 볼프 출판사(G. H. Meyer 앞)에 보낸 편지: 오트마르 슈타르케의 표지에 곤충 자체를 그리지 말 것, 대신 부모와 지배인이 닫힌 문 앞에 있는 장면이나 불 켜진 방의 부모와 누이, 활짝 열린 캄캄한 옆방 문 같은 장면을 제안.",
+  "quote_de": "Das Insekt selbst kann nicht gezeichnet werden. Es kann aber nicht einmal von der Ferne aus gezeigt werden. … die Eltern und der Prokurist vor der geschlossenen Tür oder noch besser die Eltern und die Schwester im beleuchteten Zimmer, während die Tür zum ganz finsteren Nebenzimmer offensteht.",
+  "sources": ["https://homepage.univie.ac.at/werner.haas/1915/kw15-028.htm (»Prag, am 25. Oktober 1915«, »Franz Kafka an den Kurt Wolff Verlag (G. H. Meyer)«)", "https://www.christies.com.cn/en/lot/lot-2033965 (letter of October 25, 1915)"],
+  "used_for": "after.facts[0], 그림 원칙(벌레를 정면으로 그리지 않음)"
+ },
+ "cover_image": {
+  "claim": "첫 책 표지(오트마르 슈타르케)는 반쯤 열린 어두운 문 앞에서 두 손으로 얼굴을 가린 남자를 그림. 벌레는 없음.",
+  "sources": ["https://www.reclam.de/data/media/015815_RLU_Kafka_Die_Verwandlung_Probekapitel.pdf (»das verhüllte Gesicht der Figur in der Mitte und das Dunkel der halboffenen Tür«, 표지 사진 »Umschlag der ersten Buchausgabe 1916 von Ottomar Starke«)"]
+ },
+ "verwandlung_dates": {
+  "claim": "1912년 11~12월 집필, 1915년 10월 『Die weißen Blätter』에 처음 실림, 같은 해 12월 쿠르트 볼프 출판사 ‘최후의 심판일(Der jüngste Tag)’ 총서 22/23권(판권·표지는 1916)으로 책 출간.",
+  "sources": ["https://res.cloudinary.com/suhrkamp/image/upload/v1747044928/Franz_Kafka_Zeittafel.pdf (Suhrkamp 연보: »Die Verwandlung erscheint in der Monatsschrift Die weißen Blätter und im Dezember in Der jüngste Tag.«)", "de.wikisource Franz Kafka (»Nov./Dez. 1912«)", "de.wikipedia Die Verwandlung (Die Weißen Blätter Jg. 2 (1915), H. 10 (Oktober))"]
+ },
+ "landarzt": {
+  "claim": "단편집 『Ein Landarzt. Kleine Erzählungen』은 1920년 쿠르트 볼프 출판사에서 나옴(판권 1919), 헌사 »Meinem Vater«. 「시골 의사」는 1916/17년 겨울 무렵 프라하 연금술사 골목의 작은 집에서 쓴 단편들 가운데 하나.",
+  "sources": ["Suhrkamp 연보(위): »1920 Der Band Ein Landarzt erscheint im Kurt Wolff Verlag (mit Impressum 1919)«", "https://www.gutenberg.org/ebooks/21989 (»Copyright 1919 by Kurt Wolff Verlag«, 헌사 »Meinem Vater«)"]
+ },
+ "life": {
+  "claim": "1908년부터 1922년 조기 퇴직까지 프라하의 ‘보헤미아 왕국 노동자 산재보험국’에서 일함. 1924년 6월 3일 빈 근교 키어링의 호프만 박사 요양원에서 사망(결핵이 후두로 번짐).",
+  "sources": ["Suhrkamp 연보(위)", "https://www.uni-muenster.de/Geschichte/SWG-Online/sozialstaat/kafka.htm"]
+ },
+ "rights": "카프카 1924년 사망 → 한국·EU·미국 모두 저작권 만료(원작). 번역은 이 앱에서 직접 함."
+}

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "kf0800",
+  "at": 0,
+  "to": 1,
+  "alt": "저녁마다 열린 문 너머로 보이는 불 켜진 식탁, 어두운 방에서 바라본 거실",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "View from inside a dark bedroom through an open door into a lamp-lit living room: the family table glowing with light in the distance. The bedroom foreground is in deep shadow. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0802",
+  "at": 2,
+  "to": 2,
+  "alt": "제복 차림으로 의자에서 조는 아버지, 등불 쪽으로 몸을 굽혀 바느질하는 어머니, 공부하는 누이",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room by lamplight: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), his uniform stained, dozes fully dressed in an armchair; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) bends close to the lamp sewing fine white linen; Grete (a slender girl of seventeen in a plain dark dress of about 1912) writes in a notebook learning shorthand. Quiet evening.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0803",
+  "at": 3,
+  "to": 3,
+  "alt": "아침에 찾아와 가장 힘든 집안일을 하는 크고 뼈대 굵은 파출부",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The kitchen of the flat in the morning: the charwoman (a huge, bony old widow with white hair fluttering round her head) carries a heavy bucket of water. Only the charwoman.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0804",
+  "at": 4,
+  "to": 4,
+  "alt": "뺨을 맞대고 앉은 어머니와 누이, 그레고르의 방을 가리키는 손",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room late in the evening: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress of about 1912) sit close together cheek to cheek at the table, their work laid aside; the mother points toward a half-open dark door. Lamplight. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0805",
+  "at": 5,
+  "to": 5,
+  "alt": "문간에서 빼꼼 들여다보며 부르는 파출부",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A doorway into a dark, dusty bedroom: the charwoman (a huge, bony old widow with white hair fluttering round her head) leans in, holding the door ajar, calling out with a broad grin. Streaks of dirt run along the walls. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0806",
+  "at": 6,
+  "to": 6,
+  "alt": "잡동사니와 재 상자, 쓰레기 상자가 쌓인 어두운 방",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, now turned into a storeroom: unwanted furniture, boxes, an ash bin and a rubbish bin piled up everywhere, dust balls on the floor, the window dim. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

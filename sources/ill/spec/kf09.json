@@ -1,0 +1,116 @@
+[
+ {
+  "id": "kf0900",
+  "at": 0,
+  "to": 0,
+  "alt": "식탁 윗자리에 앉아 저녁을 먹는 수염 난 세 하숙인, 고기 접시를 내오는 어머니와 누이",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room in the evening: three serious gentlemen with full beards, in dark suits sit at the head of the dining table with napkins tucked in; the middle one cuts a piece of meat on the serving dish to test it. Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) brings the platter of meat and Grete (a slender girl of seventeen in a plain dark dress of about 1912) a dish of steaming potatoes. Lamplight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0901",
+  "at": 1,
+  "to": 2,
+  "alt": "거실에서 악보대 앞에 서서 바이올린을 켜는 누이, 창가로 물러나 시가를 피우는 하숙인들",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room: Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) plays the violin at a music stand, her head tilted to one side, following the notes sadly and attentively; Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) leans against the door with his hand between two buttons of his coat; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) sits apart in a corner; by the window three serious gentlemen with full beards, in dark suits stand with their heads lowered, blowing cigar smoke up toward the ceiling. Lamplight. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0903",
+  "at": 3,
+  "to": 3,
+  "alt": "집게손가락으로 바닥 쪽을 가리키는 가운데 신사, 멎은 바이올린",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room: the middle one of three serious gentlemen with full beards, in dark suits points with his forefinger at something low on the floor outside the picture; Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) has stopped playing, violin and bow hanging; Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) hurries to block the lodgers' view with spread arms. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0904",
+  "at": 4,
+  "to": 4,
+  "alt": "식탁을 손으로 치며 말하는 누이, 의자에 앉은 아버지와 숨이 가쁜 어머니",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room after the lodgers have gone: Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) strikes the table with her hand as she speaks, tears on her face; Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) sits slumped in his armchair turning his cap among the dirty plates; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) coughs into her hand, the violin fallen from her lap to the floor. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0905",
+  "at": 5,
+  "to": 5,
+  "alt": "다급히 닫혀 잠기는 방문, 문 앞에서 열쇠를 돌리는 누이",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room side of a bedroom door: Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) has just slammed the door shut and turns the key in the lock, leaning on it, looking back toward her parents. The other side of the door is not shown. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0906",
+  "at": 6,
+  "to": 6,
+  "alt": "새벽, 창밖이 밝아 오기 시작하는 어두운 방",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Before dawn in the cluttered dark room: the first grey light begins to show in the window; the floor is in deep shadow among boxes and dust. A distant church tower is faintly seen through the window. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "_doc": "『변신 · 시골 의사』 인물 고정 묘사(생성 프롬프트에 글자 그대로 되풀이). 원작에 있는 외모만 쓰고, 없는 것은 1912년 무렵의 수수한 옷차림으로만 둔다. 그레고르의 벌레 모습은 그리지 않는다(카프카의 1915년 10월 25일 편지, sources/kafka-facts.json): 닫힌 문, 문틈의 어둠, 소파를 덮은 홑이불, 가족의 얼굴로 대신한다. 근거 V = 변신 본문, L = 시골 의사 본문의 원문 문장.",
+ "gregor_absent": {"en": "Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet", "src": "Kafka an Kurt Wolff Verlag, 25.10.1915: »Das Insekt selbst kann nicht gezeichnet werden.«"},
+ "room": {"en": "Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors", "src": "V »Musterkollektion von Tuchwaren«, »Bild … Dame … Pelzhut … Pelzboa … Pelzmuff«, »Weckuhr … auf dem Kasten«, Kanapee, Schreibtisch, drei Türen"},
+ "mother": {"en": "Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912)", "src": "V »an Asthma litt«, Röcke"},
+ "mother_night": {"en": "Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts)", "src": "V »mit von der Nacht her noch aufgelösten, hoch sich sträubenden Haaren«"},
+ "father_old": {"en": "Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown)", "src": "V »im Schlafrock«, »viel Fett angesetzt«, »das sonst zerzauste weiße Haar«"},
+ "father_uniform": {"en": "Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting)", "src": "V L1237-1243"},
+ "grete": {"en": "Grete (a slender girl of seventeen in a plain dark dress of about 1912)", "src": "V »mit ihren siebzehn Jahren«"},
+ "grete_late": {"en": "Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar)", "src": "V »ihren Hals … frei ohne Band oder Kragen«"},
+ "clerk": {"en": "the chief clerk (a gentleman in a dark overcoat and patent-leather boots)", "src": "V »Lackstiefel«, »Hut und Überzieher«"},
+ "anna": {"en": "a young maid in an apron", "src": "V »Anna«"},
+ "charwoman": {"en": "the charwoman (a huge, bony old widow with white hair fluttering round her head)", "src": "V »eine riesige knochige Bedienerin mit weißem, den Kopf umflatterndem Haar«, »alte Witwe«"},
+ "charwoman_hat": {"en": "the charwoman (a huge, bony old widow with white hair, wearing a hat with a small upright ostrich feather)", "src": "V »Die fast aufrechte kleine Straußfeder auf ihrem Hut«"},
+ "lodgers": {"en": "three serious gentlemen with full beards, in dark suits", "src": "V »alle drei hatten Vollbärte«"},
+ "doctor": {"en": "the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag)", "src": "L »in den Pelz gepackt, die Instrumententasche in der Hand«, »unter meinem nassen Bart«, »alter Landarzt«"},
+ "doctor_naked": {"en": "the old bearded doctor, unclothed, seen from behind and far away, small in the snow, his fur coat trailing from the back of the cart", "src": "L »Nackt … Mein Pelz hängt hinten am Wagen«"},
+ "groom": {"en": "the groom (a strange man with an open, blue-eyed face, in rough stable clothes)", "src": "L »zeigte sein offenes blauäugiges Gesicht«"},
+ "rosa": {"en": "Rosa (a young servant girl in a plain dress and apron)", "src": "L »das Dienstmädchen«, »dieses schöne Mädchen«"},
+ "boy": {"en": "the boy (a thin youth without a shirt, sitting up from under a feather quilt)", "src": "L »Mager … ohne Hemd hebt sich der Junge unter dem Federbett«"},
+ "horses": {"en": "two huge, strong-flanked horses with well-shaped heads, steaming in the cold", "src": "L »zwei Pferde, mächtige flankenstarke Tiere … die wohlgeformten Köpfe … mit dicht ausdampfendem Körper«"}
+}

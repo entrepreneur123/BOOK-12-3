@@ -1,0 +1,46 @@
+{
+ "_note": "『햄릿』 after.facts·gloss 근거(12-11 확인). 본문·인물·풀이의 극 내용은 원전(Gutenberg #1524)에서 확인.",
+ "facts": [
+  {
+   "t": "세 가지 옛 판본",
+   "src": [
+    "https://www.britannica.com/topic/Hamlet-by-Shakespeare",
+    "https://www.folger.edu/explore/shakespeares-works/hamlet/an-introduction-to-this-text/",
+    "https://en.wikipedia.org/wiki/Hamlet"
+   ],
+   "claim": "Q1 1603, Q2 1604(일부 1605), F1 1623; 저마다 다른 판에 없는 대사"
+  },
+  {
+   "t": "가장 긴 희곡",
+   "src": [
+    "https://en.wikipedia.org/wiki/Hamlet"
+   ],
+   "claim": "셰익스피어의 가장 긴 희곡, 줄이지 않으면 4시간 가까이"
+  },
+  {
+   "t": "덴마크의 옛 이야기",
+   "src": [
+    "https://www.britannica.com/topic/Hamlet-by-Shakespeare"
+   ],
+   "claim": "삭소 그라마티쿠스 『덴마크인의 사적』 암레트 이야기가 뿌리, 셰익스피어는 뒤의 각색(벨포레 등)을 거쳐 접했다는 것이 통설"
+  },
+  {
+   "t": "실제 엘시노어",
+   "src": [
+    "https://whc.unesco.org/en/list/696/"
+   ],
+   "claim": "헬싱외르의 크론보르 성, 『햄릿』의 엘시노어로 알려짐, 2000년 세계유산"
+  }
+ ],
+ "gloss": {
+  "율리우스": "카이사르 암살(기원전 44년) — 일반 사전",
+  "구세주의 탄생을 기리는 철": "원전 1막 1장 마셀러스의 대사",
+  "태양신과 반인반수": "원전 Hyperion to a satyr",
+  "네메아의 사자": "그리스 신화(헤라클레스의 첫 과업)",
+  "종부성사": "원전 unanel'd",
+  "인류 최초의 저주": "원전 the primal eldest curse(창세기 카인)",
+  "참새 한 마리": "원전 special providence in the fall of a sparrow(마태오 복음 10장)",
+  "운향": "원전 herb of grace o' Sundays",
+  "수녀원": "원전 Get thee to a nunnery. Why wouldst thou be a breeder of sinners?"
+ }
+}

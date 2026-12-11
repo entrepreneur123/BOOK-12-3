@@ -1,0 +1,97 @@
+[
+ {
+  "id": "kf1000",
+  "at": 0,
+  "to": 1,
+  "alt": "이른 아침, 긴 빗자루를 든 채 문간에서 침실 쪽으로 외치는 파출부",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early morning in the hallway: the charwoman (a huge, bony old widow with white hair fluttering round her head) with a long broom in her hand calls loudly through an open bedroom door into the darkness; beyond it, in a dark bedroom, an old couple sit up in their bed in nightclothes, startled. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1002",
+  "at": 2,
+  "to": 2,
+  "alt": "활짝 연 창으로 삼월 말의 아침 빛이 드는 방, 창가의 파출부",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The cluttered room in early morning: the charwoman (a huge, bony old widow with white hair fluttering round her head) has thrown the window wide open and fresh late-March air and pale sunlight come in; the floor in the foreground is out of the picture. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1003",
+  "at": 3,
+  "to": 3,
+  "alt": "계단을 내려가는 세 하숙인을 난간에서 내려다보는 잠자 가족, 고기 쟁반을 인 푸줏간 직공",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tall stairwell seen from the top landing: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) with Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) on one arm and Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) on the other leans on the banister watching three serious gentlemen with full beards, in dark suits in hats walk slowly down the long stairs; a butcher's boy with a tray on his head climbs up proudly past them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1004",
+  "at": 4,
+  "to": 4,
+  "alt": "식탁에 앉아 결근 편지를 쓰는 세 식구, 문간에 선 깃털 모자의 파출부",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room in morning light: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) sit at the table writing letters; at the door stands the charwoman (a huge, bony old widow with white hair, wearing a hat with a small upright ostrich feather), smiling as if she had great news. ",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf1005",
+  "at": 5,
+  "to": 6,
+  "alt": "따뜻한 햇살이 가득한 빈 전차 칸, 기지개를 켜는 딸과 그를 바라보는 부모",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside an old electric tramcar of about 1912 riding out of the city into the open country in warm spring sunshine: the car is empty except for Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar); the daughter has stood up first and stretches her young body, while her parents look at her. Sunlit fields through the windows.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]
