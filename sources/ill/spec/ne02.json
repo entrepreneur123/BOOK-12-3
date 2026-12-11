@@ -1,0 +1,138 @@
+[
+ {
+  "id": "ne0200",
+  "at": 0,
+  "to": 0,
+  "alt": "기록국 홀 한가운데로 의자를 끌어 모으는 사람들 사이로 들어서는, 진홍 띠를 두른 검은 머리 여자",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long windowless office hall with rows of small cubicles. Office workers in blue overalls drag chairs into rows in the centre, facing a very large blank telescreen at the end of the hall. Through a side door comes Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist). Cold electric light.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0201",
+  "at": 1,
+  "to": 1,
+  "alt": "검은 작업복 차림으로 안경을 콧등에 다시 얹으며 의자 줄에 앉는 오브라이언",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the same office hall, among rows of chairs facing a big blank telescreen, O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) is resettling his spectacles on his nose as he takes a chair. A few office workers in blue overalls sit nearby.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0202",
+  "at": 2,
+  "to": 3,
+  "alt": "큰 텔레스크린을 향해 일어나 소리치는 사람들, 화면으로 무거운 사전을 던지는 검은 머리 여자",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "The Two Minutes Hate: in the office hall, office workers in blue overalls leap up from their chairs, shouting and shaking fists at a very large telescreen that shows only a crude grey flickering blur and rows of marching soldiers. In the row behind, Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist) flings a heavy book at the screen. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) among them, kicking the rung of his chair.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0204",
+  "at": 4,
+  "to": 4,
+  "alt": "환하게 빛나는 화면을 향해 두 팔을 뻗는 작은 모래빛 머리 여자와 낮게 읊조리는 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same office hall: the huge telescreen at the end is a blank white glare. In the foreground a small sandy-haired woman in blue overalls leans over the chair in front of her, stretching both arms towards the screen. The rows of people behind her sway and chant with their mouths open. No lettering.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0205",
+  "at": 5,
+  "to": 5,
+  "alt": "일어서서 안경을 고쳐 쓰는 오브라이언과 몇 자리 건너에서 그와 눈이 마주친 윈스턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same office hall after the Hate, people standing among the chairs. O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls) has stood up and is putting his spectacles back on, his eyes turned towards Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls), who stands a couple of places away looking back at him. Other people blurred in flat colour.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0206",
+  "at": 6,
+  "to": 7,
+  "alt": "벽감의 탁자에서 반쪽을 크고 반듯한 대문자로 채운 공책을 내려다보는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Night lamp light in the small drab flat. Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) sits at a small table in a shallow alcove, staring down at a thick book with creamy pages: half a page is covered with large neat capital letters in rows (shown only as abstract ink strokes, not readable). An old dip pen, an ink bottle, a bottle of gin.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "ne0208",
+  "at": 8,
+  "to": 8,
+  "alt": "문을 두드리는 소리에 몸을 일으켜 무거운 걸음으로 문 쪽으로 가는 윈스턴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The small drab flat, seen from the alcove: Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls) has risen from the table and walks heavily towards the closed front door of the flat. The door is plain and shut. Long shadows. The telescreen plaque on the wall.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

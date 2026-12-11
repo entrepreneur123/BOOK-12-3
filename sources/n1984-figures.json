@@ -1,0 +1,51 @@
+{
+ "_doc": "『1984』 인물 고정 묘사(생성 프롬프트에 글자 그대로 되풀이). 근거는 원전 줄 번호(1-1 = 1부 1장).",
+ "winston": {
+  "en": "Winston (a small, frail, thin man of thirty-nine with very fair hair and a reddish, roughened face, in plain blue overalls)",
+  "src": "1-1 L19, L31-35"
+ },
+ "julia": {
+  "en": "Julia (a bold-looking young woman of about twenty-seven with thick short dark hair, a freckled face and swift athletic movements, in plain blue overalls with a narrow scarlet sash wound several times round the waist)",
+  "src": "1-1 L270-274; 2-2 short dark hair"
+ },
+ "julia_nosash": {
+  "en": "Julia (a bold-looking young woman of about twenty-seven with thick short dark hair and a freckled face, in plain blue overalls)",
+  "src": "2-2 sash flung onto a bough"
+ },
+ "obrien": {
+  "en": "O'Brien (a large, burly man with a thick neck and a coarse, humorous, brutal face, wearing spectacles and black overalls)",
+  "src": "1-1 L290-299"
+ },
+ "charrington": {
+  "en": "Mr Charrington (a frail, bowed old shopkeeper of about sixty-three with a long nose, thick spectacles, almost white hair and bushy black eyebrows, in an old black velvet jacket)",
+  "src": "1-8 L410-430"
+ },
+ "charrington_tp": {
+  "en": "a straight-backed, alert, cold-faced man of about thirty-five with black hair and no spectacles, in an old black velvet jacket",
+  "src": "2-10 L216-236"
+ },
+ "parsons": {
+  "en": "Parsons (a tubby, middle-sized man of thirty-five with fair hair and a froglike pink face, in blue overalls)",
+  "src": "1-5 L257-260"
+ },
+ "mrsparsons": {
+  "en": "Mrs Parsons (a colourless, crushed-looking woman of about thirty with wispy hair and a lined, greyish face)",
+  "src": "1-2 L12-24"
+ },
+ "syme": {
+  "en": "Syme (a tiny man, smaller than Winston, with dark hair and large protuberant eyes, in blue overalls)",
+  "src": "1-5 L20-22"
+ },
+ "mother": {
+  "en": "Winston's mother (a tall, statuesque, silent woman with slow movements and magnificent fair hair)",
+  "src": "1-3 L8-9"
+ },
+ "prolewoman": {
+  "en": "a monstrous prole woman of about fifty, solid as a pillar, with brawny red forearms and a sacking apron strapped about her middle",
+  "src": "2-4 L35-45; 2-10"
+ },
+ "bbposter": {
+  "en": "a very large weathered poster of a man's face seen from far off and at an angle, so faded and torn that it shows only a vague dark face shape with no recognisable features",
+  "src": "1-1 L11-23 (실존 인물을 닮지 않게 바랜 형태로만)"
+ }
+}
