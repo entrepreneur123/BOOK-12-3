@@ -24,7 +24,7 @@ PROJECT = 'oraedoen-munjang'
 REVIEWS_DB = 'a0c47e31-2fb6-4eb7-9b24-e1caf7afebd9'  # oraedoen-munjang-db(후기, schema.sql)
 DBS = {'FILES': 'oraedoen-munjang-files', 'MUSIC': 'oraedoen-munjang-music'}  # 무리의 첫 데이터베이스. 둘째부터 이름 뒤에 -2, -3 …
 LIMIT = 470_000_000  # 데이터베이스 하나에 채울 한도(무료 500MB, 여유를 둔다)
-MAX_SHARDS = 6       # 무리마다 데이터베이스 수 상한(계정 무료 한도 10개 안에서: 후기 1 + FILES·MUSIC)
+MAX_SHARDS = 4       # 무리마다 데이터베이스 수 상한(계정 무료 한도 10개 안에서: 후기 1 + FILES 4 + MUSIC 4 = 9)
 CHUNK = 1_000_000
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = f'{R}/app'
