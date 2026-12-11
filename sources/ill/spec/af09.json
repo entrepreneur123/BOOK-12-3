@@ -1,0 +1,130 @@
+[
+ {
+  "id": "af0900",
+  "at": 0,
+  "to": 0,
+  "alt": "헛간 끝 벽의 계명을 읽어 주는 뮤리엘, 곁의 클로버, 고개를 돌린 벤저민",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The tarred black end wall of the big barn with rows of white painted marks (not readable). Muriel, a white goat stands before it looking up at the marks; Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face stands beside her listening; Benjamin, an old grey donkey with a long muzzle stands a little apart with his back half turned, refusing to look. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0901",
+  "at": 1,
+  "to": 1,
+  "alt": "검은 수탉을 앞세우고 개들에 둘러싸여 마당을 지나는 나폴레옹",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face walks across the yard, surrounded by huge wolf-like dogs in brass-studded collars, while a black cockerel marches ahead of him crowing like a trumpeter. Cows drinking at a pool and other animals stop to watch. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0902",
+  "at": 2,
+  "to": 2,
+  "alt": "사기 접시에 쌓인 지폐 곁 짚 위에 누운 나폴레옹, 코를 내밀어 냄새 맡는 복서",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the big barn: Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face lies on a bed of straw on the platform beside a china dish piled with crisp white banknotes (no printing visible). Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose bends his great head and puts out his nose to sniff at the notes. Other animals file past slowly. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0903",
+  "at": 3,
+  "to": 3,
+  "alt": "총을 든 프레더릭 일당이 들판을 건너오고, 동물들은 농장 건물로 피한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Early morning: across a field a group of about fifteen men advance towards the farm, half a dozen of them carrying guns, with Mr. Frederick, a tough, shrewd-looking English farmer at their head. On a small knoll behind them stands a finished round stone windmill. In the foreground horses, cows, sheep and hens run back towards the farm buildings. A pigeon flies overhead. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0904",
+  "at": 4,
+  "to": 4,
+  "alt": "풍차가 있던 자리에 걸린 시커먼 연기, 땅에 엎드린 동물들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A great cloud of heavy black smoke hangs over the small knoll where the windmill stood; broken stones lie scattered. In the foreground the farm animals lie flat on their bellies on the ground, faces hidden; Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face alone stands upright on four legs looking at the smoke. Far off, small men are running. No flames, no blood. Wide view, the figures not too large in the picture.",
+  "check": "폭파 순간: 무너진 풍차 잔해 위 검은 연기(불꽃·피 없음)"
+ },
+ {
+  "id": "af0905",
+  "at": 5,
+  "to": 5,
+  "alt": "무릎에서 피를 흘리는 복서와 꼬리를 흔들며 다가오는 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The pasture after the battle: Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose stands with his head lowered, a cut on his knee and a split hoof. Before him Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes skips up, whisking his tail, looking pleased. In the distance, by the flagstaff, a puff of white smoke from a gun fired in salute. A few wounded sheep and cows lie on the grass. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0906",
+  "at": 6,
+  "to": 6,
+  "alt": "존스 씨의 낡은 중산모를 쓰고 한밤의 마당을 질주하는 나폴레옹",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night, half past nine, in the farmyard under a dark slate-blue sky. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face, wearing an old battered bowler hat on his head, gallops round the yard on four legs; behind him the back door of the farmhouse stands open with lamplight inside. No other animals. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0907",
+  "at": 7,
+  "to": 7,
+  "alt": "달밤, 헛간 벽 밑의 부러진 사다리와 쓰러진 스퀼러, 등불과 페인트 통",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A moonlit night. At the foot of the tarred black end wall of the big barn lies a ladder broken in two pieces; Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes sprawls stunned on the ground beside it; near at hand a lantern, a paint-brush and an overturned pot of white paint. Benjamin, an old grey donkey with a long muzzle stands nearby nodding his muzzle. A few dogs circle Squealer. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

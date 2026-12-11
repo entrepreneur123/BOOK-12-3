@@ -4,7 +4,7 @@
  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
  "tracks": {
   "k465a": {
-   "book": "demian",
+   "book": "demian, animal",
    "file": "app/music/k465a.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-01-AdagioAllegro.flac",
    "md5": "4721178e102fa958a707be17022725ab",
@@ -17,7 +17,7 @@
    }
   },
   "k465b": {
-   "book": "demian, ningen",
+   "book": "demian, ningen, animal",
    "file": "app/music/k465b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.19inCMajorK465/WolfgangAmadeusMozart-StringQuartetNo.19InCK465Dissonance-02-AndanteCantabile.flac",
    "md5": "aeb7b56170ee6a8d4edc09921436fbee",
@@ -30,7 +30,7 @@
    }
   },
   "k421a": {
-   "book": "demian, ningen",
+   "book": "demian, ningen, animal",
    "file": "app/music/k421a.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_StringQuartetNo.15inDMinorK421/WolfgangAmadeusMozart-StringQuartetNo.15InDMinorK421-01-AllegroModerato.flac",
    "md5": "f8d9a23a9297d85a94e909ca03833fc6",
@@ -95,7 +95,7 @@
    }
   },
   "lv18b": {
-   "book": "demian",
+   "book": "demian, animal",
    "file": "app/music/lv18b.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-02-AdagioMaNonTroppo.flac",
    "md5": "c889a41fe87dcc9161f2ce92da0cc497",
@@ -108,7 +108,7 @@
    }
   },
   "lv18d": {
-   "book": "demian, ningen",
+   "book": "demian, ningen, animal",
    "file": "app/music/lv18d.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-04-adagioLaMalinconia.flac",
    "md5": "9e12fc9bb2a2164e098ac6323244d2ec",
@@ -116,7 +116,7 @@
    "length_s": 492.52
   },
   "lark": {
-   "book": "demian",
+   "book": "demian, animal",
    "file": "app/music/lark.mp4 (저장소 밖: 배포 폴더·아티팩트에만)",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-02-AdagioCantabile.flac",
    "md5": "64225ebff29595de4f6fe31874b75d97",
@@ -226,7 +226,7 @@
    "length_s": 517.83
   },
   "larka": {
-   "book": "siddhartha",
+   "book": "siddhartha, animal",
    "file": "app/music/larka.mp4",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-01-AllegroModerato.flac",
    "md5": "72a09d0670c4c949692874f9c743f7d3",
@@ -235,7 +235,7 @@
    "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
   },
   "larkc": {
-   "book": "siddhartha",
+   "book": "siddhartha, animal",
    "file": "app/music/larkc.mp4",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Haydn_StringQuartetInDMajorOp.64/JosephHaydn-StringQuartetInDOp.645H363Lark-03-MenuettoAllegretto.flac",
    "md5": "3b66ce47e4ce71edd6f893927c827644",
@@ -244,7 +244,7 @@
    "processed": "앞뒤 무음 -55 dB 다듬기, loudnorm 2회(통합 -20.0 LUFS 측정, TP -1), 0.4초 페이드 인, AAC 128k 44.1kHz, faststart"
   },
   "lv18a": {
-   "book": "siddhartha",
+   "book": "siddhartha, animal",
    "file": "app/music/lv18a.mp4",
    "source": "https://archive.org/download/MusopenCollectionAsFlac/Beethoven_StringQuartetNo.6inBFlatMajorOp.18/LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-01-AllegroConBrio.flac",
    "md5": "cc91efc27463ae473bfa47e8f783bf74",
@@ -852,10 +852,99 @@
    "out_length_s": 924.31,
    "out_bytes": 14999293,
    "processed": "앞뒤 무음 -55 dB 다듬기 → 선형 이득 +0.8 dB로 통합 -20 LUFS(실피크가 넘칠 곳만 alimiter -1.3 dBFS) → 0.4초 페이드 인 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "af_shey": {
+   "book": "animal",
+   "file": "app/music/af_shey.mp4",
+   "source": "https://archive.org/download/loc-jukebox-15382-shepherd-s-hey/jukebox-15382_shepherd-s-hey.mp3",
+   "md5": "ce96864831ccdd11a895d023509f7900",
+   "title": "「셰퍼즈 헤이」(영국 모리스 춤곡 편곡)",
+   "by": "그레인저",
+   "perf": "Victor Concert Orchestra(1915년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "d040c1d1de54f889f8ee25f60ea9bc94"
+  },
+  "af_laud": {
+   "book": "animal",
+   "file": "app/music/af_laud.mp4",
+   "source": "https://archive.org/download/loc-jukebox-260194-morris-dance-laudnum-bunches/jukebox-260194_morris-dance-laudnum-bunches.mp3",
+   "md5": "2c8f76d54e7ca945b8752ac6cceb6862",
+   "title": "모리스 춤 「로더넘 번치스」",
+   "by": "영국 민요",
+   "perf": "Victor Band(1912년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "7a695ee899da6d783ab0e3ca0ceff3ff"
+  },
+  "af_h8m": {
+   "book": "animal",
+   "file": "app/music/af_h8m.mp4",
+   "source": "https://archive.org/download/loc-jukebox-747841-morris-dance-henry-viii-morris-dance/jukebox-747841_morris-dance-henry-viii-morris-dance.mp3",
+   "md5": "881156892c208383a0797aee1f0daea5",
+   "title": "「헨리 8세」 중 모리스 춤",
+   "by": "저먼",
+   "perf": "Regimental Band of H.M. Scots Guards(1914년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "503a11740ac2434baf63908742ae2734"
+  },
+  "af_h8s": {
+   "book": "animal",
+   "file": "app/music/af_h8s.mp4",
+   "source": "https://archive.org/download/loc-jukebox-747840-shepherd-s-dance-henry-viii-shepherd-s-dance/jukebox-747840_shepherd-s-dance-henry-viii-shepherd-s-dance.mp3",
+   "md5": "54db17a16e991b2b2bd58de6ae564610",
+   "title": "「헨리 8세」 중 양치기의 춤",
+   "by": "저먼",
+   "perf": "Regimental Band of H.M. Scots Guards(1914년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "463737f749351e070d6e6f6fe57bd1c9"
+  },
+  "af_nell": {
+   "book": "animal",
+   "file": "app/music/af_nell.mp4",
+   "source": "https://archive.org/download/loc-jukebox-16403-country-dance-from-nell-gwyn/jukebox-16403_country-dance-from-nell-gwyn.mp3",
+   "md5": "4d5a74c3e657da1acfaa5f9c53d647ae",
+   "title": "「넬 귄」 중 시골 춤",
+   "by": "저먼",
+   "perf": "Victor Military Band(1916년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "f2ea481ff1d9681d42b1fe30cfdafabb"
+  },
+  "af_past": {
+   "book": "animal",
+   "file": "app/music/af_past.mp4",
+   "source": "https://archive.org/download/loc-jukebox-18685-pastoral-dance/jukebox-18685_pastoral-dance.mp3",
+   "md5": "e3e3a731838d3003ad3fa6850657203a",
+   "title": "목가풍 춤",
+   "by": "저먼",
+   "perf": "Conway's Band(1916년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "312c1ef4021291633244c3edb5860f74"
+  },
+  "af_salut": {
+   "book": "animal",
+   "file": "app/music/af_salut.mp4",
+   "source": "https://archive.org/download/salut-d-amour/Salut d'Amour.flac",
+   "md5": "db58e18246fff750d5f551bebb47b0aa",
+   "title": "「사랑의 인사」",
+   "by": "엘가",
+   "perf": "파블로 카살스(첼로)·관현악 반주(1915년 녹음)",
+   "license": "퍼블릭 도메인(CC0 1.0)",
+   "md5_out": "03a9cfe9c5e085a17cad15aaafd120f8"
+  },
+  "af_pomp": {
+   "book": "animal",
+   "file": "app/music/af_pomp.mp4",
+   "source": "https://archive.org/download/loc-jukebox-762373-pomp-and-circumstance-march/jukebox-762373_pomp-and-circumstance-march.mp3",
+   "md5": "c0e217417d4971e32cb4e5e4779f1145",
+   "title": "「위풍당당 행진곡」",
+   "by": "엘가",
+   "perf": "Prince's Band(1910년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "38f94fc38ebedcdef0a083465c3a1fa4"
   }
  },
  "_commedia": "신곡(2026-12-06): 새 녹음 없이 이미 처리한 13곡을 다시 씀(k465a·k421a·men3·men2·lv18d·men4·pat4·lark·k421b·k465b·lv18b·bor1b·suk). 이탈리아 14세기 음악의 퍼블릭 도메인 실연 녹음을 저장소에서 찾지 못해, 지옥편은 단조·느린 악장, 연옥·천국편은 느리고 밝은 악장으로 장면 분위기에 맞춤. 곡 출처·md5는 위 각 항목.",
  "_oldman": "노인과 바다(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 바다·인내·고요에 맞춰 멘델스존 「헤브리디스」 서곡과 「스코틀랜드」 교향곡 3·4악장, 브람스 교향곡 2번 2·3악장, 베토벤 「영웅」 2악장(장송 행진곡). 모두 Musopen Kickstarter 녹음(Czech National Symphony Orchestra, PD Mark 1.0). 쿠바·미국 맥락의 근거를 지어내지 않고 장면 분위기로 골랐다(마을=브람스, 바다로 나감·상어=헤브리디스, 바다의 밤=스코틀랜드 아다지오, 싸움=스코틀랜드 피날레, 지고 돌아오는 밤=장송 행진곡). 조율 권고 후보 확인(12-11): 드뷔시 「바다」는 archive.org geniesduclassique_vol3no14에 PD Mark로 올라 있으나 1991년 상업 CD 음반이라 녹음 저작권이 남아 있을 가능성이 커 쓰지 않음. 고트샬크는 미국 의회도서관 내셔널 주크박스의 1912년 어쿠스틱 녹음(PD Mark)뿐인데 카리브 작품이 아니고 음질이 낮아 쓰지 않음. 이그나시오 세르반테스 「쿠바 춤곡」은 PD 표시 녹음을 찾지 못함.",
  "_n1984": "1984(2026-12-11, 음악 지침 PLAYBOOK 11절 ⑭에 따라 다른 책과 겹치지 않는 곡으로): 홀스트 「행성」(1914~16 작곡, 홀스트 1934년 사망)의 네 악장. 녹음은 작곡가 자신이 지휘한 1926년 컬럼비아 전기 녹음(퍼블릭 도메인 표시). 같은 곡의 1981년 녹음(CC0 표시)은 개인이 올린 상업 음반으로 보여 쓰지 않았다.",
- "_1211": "12-11 사용자 “책마다 똑같은 클래식 돌려막기 말고 컨셉에 맞춰”: 싯다르타(sd_*)·인간 실격(nn_*)·신곡(dc_*)·개츠비(gb_*)에 새 곡을 넣고, 데미안의 현악 사중주·죄와 벌의 러시아 곡과 겹치던 곡을 뺐다. 지금 책끼리 같은 곡은 죄와 벌 1·2권(한 작품)뿐."
+ "_1211": "12-11 사용자 “책마다 똑같은 클래식 돌려막기 말고 컨셉에 맞춰”: 싯다르타(sd_*)·인간 실격(nn_*)·신곡(dc_*)·개츠비(gb_*)에 새 곡을 넣고, 데미안의 현악 사중주·죄와 벌의 러시아 곡과 겹치던 곡을 뺐다. 지금 책끼리 같은 곡은 죄와 벌 1·2권(한 작품)뿐.",
+ "_animal": "동물농장(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 영국 시골·민요·전원에 맞춰 그레인저 「셰퍼즈 헤이」, 영국 민요 모리스 춤 「로더넘 번치스」, 에드워드 저먼(1936년 사망)의 「헨리 8세」 춤곡 둘과 「넬 귄」 시골 춤·목가풍 춤, 엘가(1934년 사망) 「사랑의 인사」(카살스 1915, CC0)와 「위풍당당 행진곡」. 녹음은 1910~1916년 미국 음반(의회도서관 내셔널 주크박스 디지털화, archive.org 사본 Public Domain Mark 1.0). 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1(저먼 「헨리 8세」 두 곡은 실피크가 0 dBFS를 넘어 리미터 추가), 0.4초 페이드 인, AAC 128k 44.1 kHz faststart. 원본 md5는 archive.org 값과 대조해 일치. 본 윌리엄스·홀스트 「세인트 폴 모음곡」은 퍼블릭 도메인 녹음을 찾지 못함."
 }
