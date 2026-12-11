@@ -315,30 +315,33 @@ window.BOOK.scene=[
  {t:'#1b2633',fx:'glint:55,15',bgm:'am2',m:[['ripple',.5,.15,.5,.12,.0015,1.2],['sway',.12,.38,.1,.12,.003,.9],['sway',.92,.5,.08,.12,.003,1],['drift',.72,.17,.08,.05,.003,.6],['sway',.5,.9,.5,.1,.003,1.1]]},
  {t:'#16201f',bgm:'dumka',m:[['light',.28,.27,.03,.04,0,1.6,1.2],['ripple',.5,.7,.5,.3,.0016,1],['ripple',.28,.45,.06,.15,.002,1.3],['drift',.5,.15,.5,.15,.004,.8]]},
  {t:'#1a1a1a',fx:'dust:cool',bgm:'am3',amb:'wind',m:[['drift',.38,.2,.25,.2,.008,1.2],['drift',.62,.38,.1,.1,.006,1.4]]},
- {t:'#2a2418',fx:'flecks',bgm:'am4',m:[['sway',.5,.1,.5,.1,.003,.8],['sway',.45,.75,.25,.15,.002,1.6],['sway',.62,.52,.2,.14,.0022,2.1],['sway',.3,.55,.14,.12,.002,1.9],['breathe',.5,.62,.08,.1,.0025,1.4],['light',.4,.45,.3,.2,0,.6,.25]]},
+ {t:'#2a2418',fx:'flecks',bgm:'gb_entertainer',m:[['sway',.5,.1,.5,.1,.003,.8],['sway',.45,.75,.25,.15,.002,1.6],['sway',.62,.52,.2,.14,.0022,2.1],['sway',.3,.55,.14,.12,.002,1.9],['breathe',.5,.62,.08,.1,.0025,1.4],['light',.4,.45,.3,.2,0,.6,.25]]},
  {t:'#1d1a1e',fx:'dust:warm',bgm:'romanza'},
- {t:'#1a2418',fx:'dust:warm',bgm:'noct',amb:'rain',m:[['sway',.5,.25,.5,.25,.004,.9],['sway',.35,.6,.2,.15,.003,1.1],['ripple',.75,.8,.25,.18,.002,1.4]]},
- {t:'#1f1d1a',bgm:'am1',amb:'wind',m:[['ripple',.5,.6,.5,.15,.0018,1.1],['sway',.67,.3,.07,.18,.002,.7],['drift',.33,.23,.05,.08,.006,1.2],['drift',.5,.1,.5,.1,.004,.6]]},
- {t:'#1f1c14',fx:'dust:warm',bgm:'bor1b',m:[['drift',.6,.7,.35,.25,.0025,1.6],['sway',.15,.2,.15,.2,.004,.9],['sway',.9,.4,.1,.15,.004,1],['sway',.2,.45,.08,.08,.003,1.2],['breathe',.43,.47,.05,.07,.003,1.2]]},
+ {t:'#1a2418',fx:'dust:warm',bgm:'gb_solace',amb:'rain',m:[['sway',.5,.25,.5,.25,.004,.9],['sway',.35,.6,.2,.15,.003,1.1],['ripple',.75,.8,.25,.18,.002,1.4]]},
+ {t:'#1f1d1a',bgm:'gb_froglegs',amb:'wind',m:[['ripple',.5,.6,.5,.15,.0018,1.1],['sway',.67,.3,.07,.18,.002,.7],['drift',.33,.23,.05,.08,.006,1.2],['drift',.5,.1,.5,.1,.004,.6]]},
+ {t:'#1f1c14',fx:'dust:warm',bgm:'am1',m:[['drift',.6,.7,.35,.25,.0025,1.6],['sway',.15,.2,.15,.2,.004,.9],['sway',.9,.4,.1,.15,.004,1],['sway',.2,.45,.08,.08,.003,1.2],['breathe',.43,.47,.05,.07,.003,1.2]]},
  {t:'#18202a',fx:'petals',bgm:'am2'},
  {t:'#1c1f24',fx:'dust:cool',bgm:'am2',m:[['sway',.5,.52,.5,.06,.0025,1.2],['sway',.1,.78,.05,.05,.004,1.4],['sway',.29,.78,.04,.05,.004,1.3],['sway',.72,.85,.05,.05,.004,1.2],['drift',.5,.25,.5,.25,.005,.7]]}
 ];
-/* ---- 음악: 저작권이 끝난 실제 연주 녹음(현악 사중주). 출처·처리는 book-demian.js의 설명과 같다(sources/music.json) ----
+/* ---- 음악: 저작권이 끝난 실제 연주 녹음(드보르자크 현악 사중주, 조플린·제임스 스콧 래그타임 피아노 롤). 출처·처리는 sources/music.json ----
    개츠비는 드보르자크가 미국에서 쓴 「아메리카」 사중주(1893)를 중심에: 초록 불빛의 장면마다 2악장 렌토가 돌아온다. */
 window.BOOK.tracks={
- am1:{t:"현악 사중주 12번 「아메리카」 1악장 알레그로 마 논 트로포",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am1.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- am2:{t:"현악 사중주 12번 「아메리카」 2악장 렌토",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am2.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- am3:{t:"현악 사중주 12번 「아메리카」 3악장 몰토 비바체",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am3.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- am4:{t:"현악 사중주 12번 「아메리카」 4악장 피날레: 비바체 마 논 트로포",by:'드보르자크',perf:'Musopen String Quartet',src:'music/am4.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- dumka:{t:"현악 사중주 10번 내림마장조 2악장 「둠카」",by:'드보르자크',perf:'Musopen String Quartet',src:'music/dumka.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- romanza:{t:"현악 사중주 10번 내림마장조 3악장 로망스",by:'드보르자크',perf:'Musopen String Quartet',src:'music/romanza.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- noct:{t:"현악 사중주 2번 3악장 「녹턴」",by:'보로딘',perf:'Musopen String Quartet',src:'music/noct.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- bor1b:{t:"현악 사중주 1번 2악장 안단테 콘 모토",by:'보로딘',perf:'Musopen String Quartet',src:'music/bor1b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+ am1:{"t": "현악 사중주 12번 「아메리카」 1악장 알레그로 마 논 트로포", "by": "드보르자크", "perf": "Musopen String Quartet", "src": "music/am1.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ am2:{"t": "현악 사중주 12번 「아메리카」 2악장 렌토", "by": "드보르자크", "perf": "Musopen String Quartet", "src": "music/am2.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ am3:{"t": "현악 사중주 12번 「아메리카」 3악장 몰토 비바체", "by": "드보르자크", "perf": "Musopen String Quartet", "src": "music/am3.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ am4:{"t": "현악 사중주 12번 「아메리카」 4악장 피날레: 비바체 마 논 트로포", "by": "드보르자크", "perf": "Musopen String Quartet", "src": "music/am4.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dumka:{"t": "현악 사중주 10번 내림마장조 2악장 「둠카」", "by": "드보르자크", "perf": "Musopen String Quartet", "src": "music/dumka.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ romanza:{"t": "현악 사중주 10번 내림마장조 3악장 로망스", "by": "드보르자크", "perf": "Musopen String Quartet", "src": "music/romanza.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ gb_entertainer:{"t": "「디 엔터테이너」(1902, 자동 피아노 롤)", "by": "스콧 조플린", "perf": "자동 피아노 롤 재생 녹음", "src": "music/gb_entertainer.mp4", "url": "https://freemusicarchive.org/music/Scott_Joplin/Frog_Legs_Ragtime_Era_Favorites/04_-_scott_joplin_-_the_entertainer/", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ gb_origrags:{"t": "「오리지널 래그스」(1899, 자동 피아노 롤)", "by": "스콧 조플린", "perf": "자동 피아노 롤 재생 녹음", "src": "music/gb_origrags.mp4", "url": "https://freemusicarchive.org/music/Scott_Joplin/Frog_Legs_Ragtime_Era_Favorites/09_-_scott_joplin_-_original_rags/", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ gb_froglegs:{"t": "「프로그 레그스 래그」(1906, 자동 피아노 롤)", "by": "제임스 스콧", "perf": "자동 피아노 롤 재생 녹음", "src": "music/gb_froglegs.mp4", "url": "https://freemusicarchive.org/music/James_Scott/Frog_Legs_Ragtime_Era_Favorites/01_-_james_scott_-_frog_legs_rag/", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ gb_solace:{"t": "「솔라스 — 멕시코 세레나데」(1909)", "by": "스콧 조플린", "perf": "업라이트 피아노 연주(archive.org 올린이)", "src": "music/gb_solace.mp4", "url": "https://archive.org/details/Solace_201812", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"}
 };
 window.BOOK.playlists=[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 드보르자크와 보로딘의 현악 사중주 여덟 곡.',cover:'@1'},
- {id:'america',t:'「아메리카」 사중주 전곡',d:'드보르자크가 1893년 여름, 아이오와의 작은 마을 스필빌에서 휴가를 보내며 쓴 곡. 사흘 만에 스케치하고 열사흘 만에 완성했다.',cover:'@5',tracks:['am1','am2','am3','am4']},
- {id:'night',t:'밤의 현악',d:'초록 불빛을 바라보는 밤에. 보로딘이 아내에게 바친 사중주의 「녹턴」과 드보르자크의 느린 악장들.',cover:'@6',tracks:['am2','noct','romanza','bor1b']}
+ {"id": "scene", "t": "장면 따라 듣기", "d": "장이 바뀌면 곡도 바뀌어요. 드보르자크가 미국에서 쓴 현악 사중주와, 개츠비의 파티에는 1900년 무렵 미국의 래그타임 피아노.", "cover": "@1"},
+ {"id": "america", "t": "「아메리카」 사중주 전곡", "d": "드보르자크가 1893년 여름, 아이오와의 작은 마을 스필빌에서 휴가를 보내며 쓴 곡. 사흘 만에 스케치하고 열사흘 만에 완성했다.", "cover": "@5", "tracks": ["am1", "am2", "am3", "am4"]},
+ {"id": "night", "t": "밤의 음악", "d": "초록 불빛을 바라보는 밤에. 드보르자크의 느린 악장들과 조플린의 느린 세레나데 「솔라스」.", "cover": "@6", "tracks": ["am2", "romanza", "dumka", "gb_solace"]},
+ {"id": "rag", "t": "파티의 래그타임", "d": "스콧 조플린과 제임스 스콧의 래그타임. 자동 피아노에 피아노 롤을 걸어 재생한 소리를 녹음했어요.", "cover": "@3", "tracks": ["gb_entertainer", "gb_origrags", "gb_froglegs"]}
 ];
 /* 풀이: 본문에서 처음 나오는 곳을 누르면 뜻·시대 배경·건너뛴 이야기가 나온다. 편집부 풀이, 근거(원문 줄 번호 등)는 sources/gatsby-gloss.json */
 window.BOOK.gloss=[

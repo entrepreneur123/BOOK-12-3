@@ -12,7 +12,8 @@
    0.5
   ],
   "scene": "A close view in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks: the old man's scarred hand holds a fishing line softly between thumb and forefinger; beside it a small green stick on the gunwale has dipped sharply. Dark blue water below. Only the hands and forearm of the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes show.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om0501",
@@ -27,7 +28,8 @@
    0.5
   ],
   "scene": "the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, braced in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, leaning back hard, both hands on a taut fishing line that slants down into the sea; the boat being drawn slowly across the calm water. Noon light. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om0502",
@@ -38,11 +40,12 @@
   "fx": "",
   "amb": "",
   "f": [
-   0.5,
-   0.5
+   0.4,
+   0.358
   ],
   "scene": "An old fisherman alone in a small wooden rowing skiff far out on the open Gulf Stream, no land in sight. He sits braced in the bow, a taut fishing line running from across his shoulders, padded by an old sack, slanting down into the dark blue water ahead of the boat. He wears a straw hat pushed hard down and a faded patched shirt; thin and gaunt. The un-stepped mast and furled patched sail lie along the boat. Calm sea, high white clouds, afternoon. No other boats, no fish visible. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om0503",
@@ -57,7 +60,8 @@
    0.5
   ],
   "scene": "Night on the open sea under stars. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits braced against the bow of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, an old sack around his neck and over his shoulders under the taut line, which slants into the dark water. Near the boat two porpoises roll at the surface. No moon. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om0504",
@@ -72,7 +76,13 @@
    0.5
   ],
   "scene": "A memory, painted in a darker, hazier key: beside a small skiff at sea, a male marlin leaps high into the air, his lavender pectoral fins spread wide and wide lavender stripes showing, to see where the female is. In the boat a fisherman and a boy, small and seen from behind. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": [
+   [
+    0.62,
+    0.88
+   ]
+  ]
  },
  {
   "id": "om0506",
@@ -83,10 +93,11 @@
   "fx": "",
   "amb": "",
   "f": [
-   0.5,
-   0.5
+   0.33,
+   0.341
   ],
   "scene": "Dawn on the open sea, no land anywhere. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits braced in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks with the taut line across his back, the first light rising on his right side; a small cut under one eye. Yellow gulf weed caught on the line where it enters the water. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  }
 ]

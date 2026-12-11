@@ -251,18 +251,26 @@ after:{
   '마지막 문장 ‘그는 빅 브라더를 사랑했다’를 읽었을 때 어떤 기분이 들었나요?']
 },
 scene:[
- {t:'#20252a',fx:'',bgm:'d784b'},
- {t:'#1e2328',fx:'',bgm:'d784b'},{t:'#22201f',fx:'',bgm:'k421a'},{t:'#1d2226',fx:'',bgm:'d958b'},{t:'#1f2224',fx:'',bgm:'k421a'},
- {t:'#1c1f22',fx:'',bgm:'d784b'},{t:'#231f1c',fx:'',bgm:'d959b'},{t:'#1d241e',fx:'',bgm:'k465b'},{t:'#241f1d',fx:'',bgm:'k465b'},
- {t:'#1e1d22',fx:'',bgm:'d959b'},{t:'#211e1c',fx:'',bgm:'d958b'},{t:'#1b1d20',fx:'',bgm:'pat4'},{t:'#18191b',fx:'',bgm:'pat4'},{t:'#1f1d1a',fx:'',bgm:'d784b'}
+ {t:'#20252a',fx:'',bgm:'hol_neptune'},
+ {t:'#1e2328',fx:'',bgm:'hol_saturn'},
+ {t:'#22201f',fx:'',bgm:'hol_mars'},
+ {t:'#1d2226',fx:'',bgm:'hol_neptune'},
+ {t:'#1f2224',fx:'',bgm:'hol_saturn'},
+ {t:'#1c1f22',fx:'',bgm:'hol_neptune'},
+ {t:'#231f1c',fx:'',bgm:'hol_saturn'},
+ {t:'#1d241e',fx:'',bgm:'hol_venus'},
+ {t:'#241f1d',fx:'',bgm:'hol_venus'},
+ {t:'#1e1d22',fx:'',bgm:'hol_neptune'},
+ {t:'#211e1c',fx:'',bgm:'hol_mars'},
+ {t:'#1b1d20',fx:'',bgm:'hol_saturn'},
+ {t:'#18191b',fx:'',bgm:'hol_mars'},
+ {t:'#1f1d1a',fx:'',bgm:'hol_neptune'}
 ],
 tracks:{
- d784b:{t:"피아노 소나타 가단조 D.784 2악장 안단테",by:'슈베르트',perf:'Paul Pitman',src:'music/d784b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- d958b:{t:"피아노 소나타 다단조 D.958 2악장 아다지오",by:'슈베르트',perf:'Paul Pitman',src:'music/d958b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- d959b:{t:"피아노 소나타 가장조 D.959 2악장 안단티노",by:'슈베르트',perf:'Paul Pitman',src:'music/d959b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k421a:{t:"현악 사중주 15번 라단조 1악장 알레그로 모데라토",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k465b:{t:"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- pat4:{t:"교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소",by:'차이콥스키',perf:'Czech National Symphony Orchestra',src:'music/pat4.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+ hol_mars:{t:"「행성」 중 「화성, 전쟁을 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_mars.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ hol_venus:{t:"「행성」 중 「금성, 평화를 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_venus.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ hol_saturn:{t:"「행성」 중 「토성, 노년을 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_saturn.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ hol_neptune:{t:"「행성」 중 「해왕성, 신비로운 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_neptune.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
 },
 playlists:[{id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요.',cover:'@1'}],
 
