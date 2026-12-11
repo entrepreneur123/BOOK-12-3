@@ -15,3 +15,8 @@
 8. **파일 경계**: 자기 접두어 파일만(SESSIONS 7절). `app/index.html`에는 자기 `<script src="book-<id>.js">` 한 줄만. 화면 문제는 고치지 말고 조율에 `send_message`. 함께 쓰는 기록은 자기 항목만 더한다. CLAUDE.md 3절 저작권 줄·PLAYBOOK 10절 현황표에 자기 줄.
 9. **git·배포**: 가지 `claude/intelligent-curie-pu0twe`(SESSIONS 2·3절). 푸시 전 `git fetch origin claude/intelligent-curie-pu0twe && git merge --no-edit FETCH_HEAD`, 강제 푸시·리베이스 금지, 글꼴 충돌은 `subset_fonts.py` 다시. 배포는 `python3 scripts/deploy_site.py`(작업 전 `curl -s https://api.cloudflare.com/client/v4/accounts`로 계정이 `book` 하나뿐인지 확인, gridclash면 멈춤). 장 단위로 묶어서 배포(한 달 500번 한도를 세 세션이 나눔).
 10. **사용자에게 묻지 않는다**(사용자는 결과만 본다). 막히면 조율에 알린다. 다 끝나면(글·그림·초상·음악·네 기기 점검·배포·현황표) 조율(`session_01CHbyErNmgenJn9ugKbneQu`)에 `send_message`로 **한국어 요약**: 쪽수·인용 수·불일치·독립 검수 지적 수와 반영, 화풍과 이유, 그림 수, 곡, 기기 점검 결과, 남은 점(숨기지 말 것). 중간에 글을 먼저 배포했을 때도 한 줄 알린다.
+
+### 2차 묶음부터 덧붙임(12-11 조율)
+- **그림 한도 차례**: 12-12(UTC)의 Figma 한도는 1차 묶음(1984 약 50장·노인과 바다 5장)이 먼저 쓴다. 2차 세 세션은 그날 **견본(책마다 4장 이내)만**, 본 그림은 12-13 00:10 UTC부터 하루 약 25장씩 나눠 쓴다. 그때까지 글·검수·음악·인물·풀이를 끝내 두고 글을 먼저 배포해도 된다.
+- **음악 용량**: 파일 저장소가 12-11부터 R2(객체 저장소)로 옮겨 가는 중이다. 책 하나 음악은 5~6곡, 곡마다 4분 안팎으로 다듬어 **책 전체 음악 30MB 이내**(지금 책들은 24~73MB라 큼). 처리 기준(-20 LUFS 등)은 그대로.
+- **배포**: `python3 scripts/deploy_site.py` 사용법은 그대로(속은 R2로 바뀔 수 있음). 배포 스크립트·`site/`는 조율만 고친다. 배포가 실패하면 고치려 하지 말고 조율에 알린다.
