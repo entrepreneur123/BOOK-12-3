@@ -874,5 +874,80 @@
     1008
    ]
   }
+ ],
+ "oldman": [
+  {
+   "n": "산티아고",
+   "img": "img/cast/om00.webp",
+   "from": "om0102",
+   "crop": [
+    352,
+    0,
+    380
+   ]
+  },
+  {
+   "n": "마놀린",
+   "img": "img/cast/om01.webp",
+   "from": "om1103",
+   "crop": [
+    436,
+    256,
+    190
+   ]
+  },
+  {
+   "n": "마르틴",
+   "img": "img/cast/om02.webp",
+   "gen": "om_martin",
+   "post": "scripts/medium_oldman.py --width 1024",
+   "crop": [
+    152,
+    40,
+    720
+   ]
+  },
+  {
+   "n": "페리코",
+   "img": "img/cast/om03.webp",
+   "gen": "om_perico",
+   "post": "scripts/medium_oldman.py --width 1024",
+   "crop": [
+    152,
+    30,
+    720
+   ]
+  },
+  {
+   "n": "큰 고기",
+   "img": "img/cast/om04.webp",
+   "from": "om0603",
+   "crop": [
+    790,
+    40,
+    420
+   ]
+  },
+  {
+   "n": "시엔푸에고스의 사내",
+   "img": "img/cast/om05.webp",
+   "from": "om0607",
+   "crop": [
+    706,
+    263,
+    170
+   ]
+  },
+  {
+   "n": "페드리코",
+   "img": "img/cast/om06.webp",
+   "gen": "om_pedrico",
+   "post": "scripts/medium_oldman.py --width 1024",
+   "crop": [
+    152,
+    40,
+    720
+   ]
+  }
  ]
 }
