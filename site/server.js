@@ -88,6 +88,7 @@ async function serveFile(req, env, path) {
 
 export default {
   async fetch(req, env) {
+    globalThis.BOOK_IDS ||= new Set(Object.keys(MANIFEST.files).map((p) => (/^book-([\w-]+)\.js$/.exec(p) || [])[1]).filter(Boolean));
     const url = new URL(req.url);
     const allow = new Set(String(env.ALLOW || 'KR').split(',').map((s) => s.trim().toUpperCase()).filter(Boolean));
     const country = (req.cf && req.cf.country) || '';

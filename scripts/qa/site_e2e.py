@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""운영(또는 --qa 미리보기) 사이트를 실제로 받아 app/ 원본과 바이트 비교한다(R2 판).
+나라 제한(한국만)은 build/qa_key(deploy_site.py가 만든 비밀값)를 X-QA-Key 머리에 실어 건너뛴다.
+  python3 scripts/qa/site_e2e.py [--qa] [--sample N]   # 기본: 모든 파일"""
+import hashlib, json, os, random, ssl, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+BASE = 'https://qa.oraedoen-munjang.pages.dev' if '--qa' in sys.argv else 'https://oraedoen-munjang.pages.dev'
+KEY = open(f'{R}/build/qa_key').read().strip()
+ctx = ssl.create_default_context(cafile='/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
+def get(path, extra=None):
+    req = urllib.request.Request(BASE + path, headers={'X-QA-Key': KEY, 'User-Agent': 'oraedoen-qa', **(extra or {})})
+    try:
+        with urllib.request.urlopen(req, context=ctx, timeout=120) as r:
+            return r.status, dict(r.headers), r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, dict(e.headers), e.read()
+st, h, b = get('/api/release'); rel = json.loads(b)
+print('release', rel['rel'], len(rel['books']), '권', st)
+pmap = json.loads(open(f'{R}/build/r2/paths/{rel["rel"]}.json').read())
+items = list(pmap.items())
+if '--sample' in sys.argv:
+    random.seed(1); items = random.sample(items, int(sys.argv[sys.argv.index('--sample') + 1]))
+bad = []
+def one(it):
+    p, (k, size) = it
+    st, h, b = get('/' + urllib.request.quote(p))
+    src = open(f'{R}/app/{p}', 'rb').read()
+    if st != 200 or hashlib.sha256(b).digest() != hashlib.sha256(src).digest():
+        bad.append((p, st, len(b), len(src)))
+    return len(b)
+with ThreadPoolExecutor(8) as ex:
+    n = sum(ex.map(one, items))
+print(f'파일 {len(items)}개 {n / 1e6:.0f}MB 비교: 다름 {len(bad)}', bad[:5])
+checks = []
+st, h, _ = get('/'); checks.append(('index no-cache+CSP', st == 200 and 'no-cache' in h.get('Cache-Control', '') and 'Content-Security-Policy' in h))
+k = next(v[0] for p, v in pmap.items() if p.startswith('music/'))
+st, h, b = get('/' + k, {'Range': 'bytes=0-99'}); checks.append(('range 206', st == 206 and len(b) == 100))
+st, h, _ = get('/' + k); checks.append(('f/ immutable', 'immutable' in h.get('Cache-Control', '')))
+req = urllib.request.Request(BASE + '/', headers={'User-Agent': 'oraedoen-qa'})
+try: urllib.request.urlopen(req, context=ctx, timeout=60); geo = 200
+except urllib.error.HTTPError as e: geo = e.code
+checks.append(('geo without key → 451', geo == 451))
+st, h, b = get('/api/reviews?book=' + rel['books'][-1]['id']); checks.append((f'reviews API for {rel["books"][-1]["id"]}', st == 200))
+for c in checks: print('PASS' if c[1] else 'FAIL', c[0])
+sys.exit(1 if bad or not all(c[1] for c in checks) else 0)

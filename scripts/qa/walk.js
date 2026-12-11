@@ -3,7 +3,7 @@
 const {chromium,devices}=require('playwright');
 const [book,dev,shot]=process.argv.slice(2);
 (async()=>{const b=await chromium.launch();const c=dev==='phone'?{...devices['iPhone 13']}:dev==='ipad'?{viewport:{width:820,height:1180}}:{viewport:{width:1440,height:900},deviceScaleFactor:1};
-const p=await (await b.newContext(c)).newPage();const errs=[];
+if(process.env.QA_KEY)c.extraHTTPHeaders={'X-QA-Key':process.env.QA_KEY};const p=await (await b.newContext(c)).newPage();const errs=[];
 p.on('pageerror',e=>errs.push('PE '+e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text()+' '+(m.location().url||''))});
 p.on('response',r=>{if(r.status()>=400)errs.push(r.status()+' '+r.url())});
 await p.goto((process.env.BASE||'http://127.0.0.1:8803')+'/index.html#read-'+book+'-0');await p.waitForTimeout(1200);
