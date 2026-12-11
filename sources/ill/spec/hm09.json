@@ -1,0 +1,128 @@
+[
+ {
+  "id": "hm0900",
+  "at": 0,
+  "to": 0,
+  "alt": "어두운 방에서 홀로 무릎 꿇고 기도하는 왕",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dim private room of the castle with a small altar and a single candle. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) kneels alone with clasped hands, head bowed. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0901",
+  "at": 1,
+  "to": 1,
+  "alt": "기도하는 왕의 등 뒤에서 칼을 반쯤 뽑았다 멈춘 햄릿",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same dim room. King Claudius kneels with his back turned; in the doorway behind him Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands with his sword half drawn, hesitating.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0902",
+  "at": 2,
+  "to": 2,
+  "alt": "왕비의 방, 어머니를 붙잡아 앉히는 햄릿, 커다란 휘장",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The queen's private chamber with a great tapestry on one wall and a candle on a table. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) takes Queen Gertrude (a queen in middle age, in a long gown with a crown) by the arm and makes her sit; she looks frightened.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0903",
+  "at": 3,
+  "to": 3,
+  "alt": "휘장 너머로 칼을 찌른 햄릿, 놀라 비명을 지르는 왕비",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The queen's chamber. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) has thrust his sword through the hanging tapestry; Queen Gertrude (a queen in middle age, in a long gown with a crown) cries out with her hands to her face. Behind the tapestry only a dark shape is seen sagging; no blood shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0904",
+  "at": 4,
+  "to": 4,
+  "alt": "두 개의 초상을 어머니 눈앞에 들이미는 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The queen's chamber by candlelight. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds up two small painted portrait miniatures side by side before Queen Gertrude (a queen in middle age, in a long gown with a crown), who turns her face away.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0905",
+  "at": 5,
+  "to": 5,
+  "alt": "아들에게만 보이는 유령, 허공을 보는 아들을 두려워하는 왕비",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The queen's chamber. the Ghost of the dead king (a tall pale figure in the plain clothes he wore in life, no armour, no helmet, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) stands by the door, seen only by Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), who stares at it; Queen Gertrude (a queen in middle age, in a long gown with a crown) looks at her son, not at the ghost, in fear.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0906",
+  "at": 6,
+  "to": 6,
+  "alt": "촛불 앞에서 어머니와 마지막으로 이야기하는 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The queen's chamber, the candle burning low. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) kneels by Queen Gertrude (a queen in middle age, in a long gown with a crown), who sits weeping with her hand on her heart.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

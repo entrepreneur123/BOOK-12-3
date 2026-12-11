@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hm0500",
+  "at": 0,
+  "to": 1,
+  "alt": "바느질하다 놀라 일어선 오필리아 앞에, 단추가 풀리고 모자도 없이 창백하게 선 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small chamber with a sewing frame. Ophelia (a young girl with long loose hair in a plain pale gown) has risen from her sewing in fright; Hamlet (a young prince of about thirty in black, his doublet unbuttoned, no hat, his stockings fallen down to his ankles, pale as his shirt) holds her by the wrist at arm's length and stares at her face. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0502",
+  "at": 2,
+  "to": 2,
+  "alt": "왕과 왕비 앞에 고개 숙여 인사하는 햄릿의 옛 친구 두 사람",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A room of the castle. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown) receive two young courtiers in plain good clothes who bow low before them.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0503",
+  "at": 3,
+  "to": 4,
+  "alt": "왕과 왕비 앞에서 편지를 펼쳐 읽어 주는 폴로니어스",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room. Polonius (an old counsellor with a grey beard and a long dark gown) holds up an unfolded letter and reads from it with self-important gestures to King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown), who listen. The letter shows no legible writing.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0505",
+  "at": 5,
+  "to": 5,
+  "alt": "책을 읽으며 복도를 걷는 햄릿과, 그에게 말을 거는 폴로니어스",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long castle gallery. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) walks slowly reading a book, not looking up; Polonius (an old counsellor with a grey beard and a long dark gown) approaches him with a sideways, prying look.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

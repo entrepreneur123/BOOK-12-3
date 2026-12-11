@@ -29,9 +29,14 @@ SUBS = [
 # 요즘 영화·게임 그림 쪽으로 끌고 가는 낱말
 STRIP = []   # 1판의 빛·구도 표현은 사용자가 만족한 부분이라 그대로 둔다
 
-def scenes():
-    rows = {}
-    for f in sorted(glob.glob(os.path.join(SPEC, '*.json'))):
+def scenes(prefix=None):
+    # prefix(그림 접두어 두 글자, 예: 'kf')를 주면 그 책의 명세 파일만 읽는다.
+    # 옛 데미안·개츠비의 *_pending.json은 본 명세와 id가 겹친다 → 같은 id는 본 명세(pending 아닌 파일)가 이기고 멈추지 않는다(12-11).
+    rows, src = {}, {}
+    files = sorted(glob.glob(os.path.join(SPEC, '*.json')), key=lambda f: ('_pending' not in f, f))
+    for f in files:
+        if prefix and not os.path.basename(f).startswith(prefix) and os.path.basename(f) != 'extra_scenes.json':
+            continue
         d = json.load(open(f, encoding='utf-8'))
         if isinstance(d, dict): d = d.get('pending', [])
         extra = os.path.basename(f) == 'extra_scenes.json'
@@ -39,8 +44,10 @@ def scenes():
             sc = (x.get('scene') or x.get('prompt') or '').strip()
             if len(sc) < 40 or sc.startswith('(Existing picture'):
                 continue
-            if x['id'] in rows and not extra:
-                raise SystemExit('중복 id ' + x['id'])
+            pend = '_pending' in os.path.basename(f)
+            if x['id'] in rows and not extra and not pend and '_pending' not in src[x['id']]:
+                print(f"경고: 중복 id {x['id']} ({src[x['id']]} → {os.path.basename(f)}, 뒤의 것을 씀)", file=sys.stderr)
+            src[x['id']] = os.path.basename(f)
             rows[x['id']] = {k: x[k] for k in ('id', 'at', 'to', 'alt', 'tr') if k in x} | {
                 'cover': bool(x.get('cover')), 'fx1': x.get('fx', ''), 'scene': clean(sc)}
     return [rows[k] for k in sorted(rows)]
@@ -53,12 +60,12 @@ def clean(sc):
 
 def prompt(row, variant=None):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
-    book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman', 'ne': 'n1984', 'af': 'animal', 'hf': 'huck', 'kf': 'kafka'}[row['id'][:2]]
+    book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman', 'ne': 'n1984', 'af': 'animal', 'hf': 'huck', 'kf': 'kafka', 'hm': 'hamlet'}[row['id'][:2]]
     variant = variant or st[book].get('_use', 'F')   # 책마다 고른 화풍(styles-v2.json의 _use), 없으면 F
     return st[book][variant] + '\n\nScene: ' + row['scene']
 
 if __name__ == '__main__':
-    rows = scenes()
+    rows = scenes(sys.argv[1][:2] if len(sys.argv) > 1 else None)
     if len(sys.argv) > 1:
         r = next(x for x in rows if x['id'] == sys.argv[1])
         print(prompt(r, sys.argv[2] if len(sys.argv) > 2 else None))

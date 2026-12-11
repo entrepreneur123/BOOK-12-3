@@ -1,0 +1,110 @@
+[
+ {
+  "id": "hm1100",
+  "at": 0,
+  "to": 0,
+  "alt": "머리에 지푸라기를 꽂고 노래하는 오필리아, 놀란 왕비",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle room. Ophelia (a young girl with long loose hair in a pale gown, straws and wild flowers tangled in her hair, holding flowers) sings with a vacant look; Queen Gertrude (a queen in middle age, in a long gown with a crown) watches her in distress.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1101",
+  "at": 1,
+  "to": 2,
+  "alt": "부서진 문으로 칼을 들고 뛰어든 레어티스, 맞서는 왕",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle room with its door broken in. Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), sword drawn, confronts King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), who stands calm; Queen Gertrude (a queen in middle age, in a long gown with a crown) clutches Laertes' arm. Angry people crowd at the doorway behind.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1103",
+  "at": 3,
+  "to": 3,
+  "alt": "꽃을 하나씩 나눠 주는 오필리아, 넋을 잃은 오빠 레어티스",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room. Ophelia (a young girl with long loose hair in a pale gown, straws and wild flowers tangled in her hair, holding flowers) holds out a sprig of rosemary to her brother Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), who stares at her in anguish; flowers scattered at her feet.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1104",
+  "at": 4,
+  "to": 4,
+  "alt": "뱃사람에게서 햄릿의 편지를 받는 호레이쇼",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A plain castle room. Horatio (a plain young scholar in a simple dark gown, no ornaments) reads a letter while two rough sailors in sea clothes wait. No writing visible.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1105",
+  "at": 5,
+  "to": 5,
+  "alt": "촛불 아래 레어티스와 은밀히 계책을 꾸미는 왕",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dim castle room by candlelight. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) leans close to Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), speaking low; a sword lies on the table between them.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm1106",
+  "at": 6,
+  "to": 6,
+  "alt": "시냇가에 비스듬히 선 버드나무와 물 위에 떠 흘러가는 들꽃 화관",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A quiet brook in a green meadow. A willow tree leans over the glassy stream, its pale leaves reflected in the water. A garland of wild flowers floats on the water by the bank. No person in the picture.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

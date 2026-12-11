@@ -1,0 +1,111 @@
+[
+ {
+  "id": "hm0300",
+  "at": 0,
+  "to": 1,
+  "alt": "폴로니어스의 집, 여행 차림의 레어티스가 누이동생 오필리아에게 작별하며 당부한다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A modest room in the house of a court official, travelling chests by the door. Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) holds the hands of his sister Ophelia (a young girl with long loose hair in a plain pale gown), speaking earnestly; she listens with lowered eyes.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0302",
+  "at": 2,
+  "to": 2,
+  "alt": "떠나는 아들의 머리에 손을 얹고 교훈을 이르는 늙은 폴로니어스",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room. Polonius (an old counsellor with a grey beard and a long dark gown) lays his hand on the head of his son Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), who bows his head; Ophelia (a young girl with long loose hair in a plain pale gown) stands back by the wall.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0303",
+  "at": 3,
+  "to": 3,
+  "alt": "오빠가 떠난 뒤 아버지 앞에서 고개를 숙이고 명령을 듣는 오필리아",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room, the chests gone. Polonius (an old counsellor with a grey beard and a long dark gown) stands raising a finger sternly; Ophelia (a young girl with long loose hair in a plain pale gown) stands before him with her head bowed, hands clasped. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0304",
+  "at": 4,
+  "to": 4,
+  "alt": "추운 밤 망루에서 성안의 술잔치 쪽을 내려다보는 햄릿과 호레이쇼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; icy wind. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), his cloak blown by the wind, and Horatio (a plain young scholar in a simple dark gown, no ornaments) stand at the parapet looking down at the lit windows of the castle hall below, where a feast is going on. A puff of cannon smoke drifts from a tower. A sentry in a cloak stands behind them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "hm0305",
+  "at": 5,
+  "to": 5,
+  "alt": "망루에 나타난 유령 앞에서 외치는 햄릿, 유령이 손짓한다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; the Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) stands at the far end of the battlement and beckons with one gauntleted hand. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) faces it, staggering forward with arms raised; Horatio (a plain young scholar in a simple dark gown, no ornaments) behind him.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0306",
+  "at": 6,
+  "to": 6,
+  "alt": "붙잡는 친구들을 뿌리치고 유령을 따라 어둠 속으로 가는 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) tears himself free from Horatio (a plain young scholar in a simple dark gown, no ornaments) and a sentry in a cloak who try to hold him back, and follows the pale armoured Ghost into the darkness along the wall above the sea cliffs.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]
