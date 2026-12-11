@@ -1,0 +1,345 @@
+{
+ "id": "demian",
+ "chapters": [
+  0,
+  1,
+  2
+ ],
+ "edits": [
+  {
+   "ch": 0,
+   "p": 4,
+   "old": "⟦진짜로 살아 있는 인간이란 무엇인가. 지금 세상은 그것을 어느 때보다 모른다. 그래서 하나하나가 자연의 귀하고 단 한 번뿐인 시도인 사람들을 무더기로 쏘아 죽이기도 한다.|Was das ist, ein wirklicher lebender Mensch, das weiß man heute allerdings weniger als jemals, und man schießt denn auch die Menschen, deren jeder ein kostbarer, einmaliger Versuch der Natur ist, zu Mengen tot.⟧ ⟦오늘날 인간이 무엇인지 아는 이는 드물다. 많은 이가 그것을 느끼고, 그래서 더 편히 죽는다. 이 이야기를 다 쓰고 나면 나 또한 더 편히 죽을 것이다.|Wenige wissen heute, was der Mensch ist. Viele fühlen es, und sterben darum leichter, wie ich leichter sterben werde, wenn ich diese Geschichte fertiggeschrieben habe.⟧",
+   "new": "⟦진짜로 살아 있는 인간이란 무엇인가. 지금 세상은 그것을 어느 때보다 모른다. 그래서 하나하나가 자연의 귀하고 단 한 번뿐인 시도인 사람들을 무더기로 쏘아 죽이기도 한다.|Was das ist, ein wirklicher lebender Mensch, das weiß man heute allerdings weniger als jemals, und man schießt denn auch die Menschen, deren jeder ein kostbarer, einmaliger Versuch der Natur ist, zu Mengen tot.⟧ ⟦우리가 단 한 번뿐인 인간보다 더한 무엇이 아니라면, 그래서 정말로 총알 한 방에 우리 하나하나를 세상에서 송두리째 지워 버릴 수 있다면, 이야기를 들려주는 일은 더는 아무 뜻이 없을 것이다.|Wären wir nicht noch mehr als einmalige Menschen, könnte man jeden von uns wirklich mit einer Flintenkugel ganz und gar aus der Welt schaffen, so hätte es keinen Sinn mehr, Geschichten zu erzählen.⟧ ⟦오늘날 인간이 무엇인지 아는 이는 드물다. 많은 이가 그것을 느끼고, 그래서 더 편히 죽는다. 이 이야기를 다 쓰고 나면 나 또한 더 편히 죽을 것이다.|Wenige wissen heute, was der Mensch ist. Viele fühlen es, und sterben darum leichter, wie ich leichter sterben werde, wenn ich diese Geschichte fertiggeschrieben habe.⟧",
+   "added": [
+    "⟦우리가 단 한 번뿐인 인간보다 더한 무엇이 아니라면, 그래서 정말로 총알 한 방에 우리 하나하나를 세상에서 송두리째 지워 버릴 수 있다면, 이야기를 들려주는 일은 더는 아무 뜻이 없을 것이다.|Wären wir nicht noch mehr als einmalige Menschen, könnte man jeden von uns wirklich mit einer Flintenkugel ganz und gar aus der Welt schaffen, so hätte es keinen Sinn mehr, Geschichten zu erzählen.⟧"
+   ],
+   "basis": [
+    "원전 원문 'Wären wir nicht noch mehr als einmalige Menschen, könnte man jeden von uns wirklich mit einer Flintenkugel ganz und gar aus der Welt schaffen, so hätte es keinen Sinn mehr, Geschichten zu erzählen.' (원작 머리말) — 원문 그대로 옮김(⟦⟧), 원작에서 ‘zu Mengen tot.’ 바로 다음 문장"
+   ],
+   "why": "‘사람들을 무더기로 쏘아 죽인다’가 무슨 뜻인지, 왜 그 말 끝에 ‘이야기’가 나오는지 이어지지 않는다. 원작은 바로 다음 문장에서 총알과 이야기하기의 뜻을 잇는다."
+  },
+  {
+   "ch": 0,
+   "p": 6,
+   "old": "⟪⟦모든 사람의 삶은 자기 자신에게로 가는 길이다. 하나의 길을 찾아가는 시도이며, 오솔길의 암시다.|Das Leben jedes Menschen ist ein Weg zu sich selber hin, der Versuch eines Weges, die Andeutung eines Pfades.⟧⟫ ⟦일찍이 그 누구도 온전히 그 자신이었던 적은 없다. 그럼에도 누구나 그렇게 되려고 애쓴다. 어떤 이는 흐릿하게, 어떤 이는 좀 더 밝게, 저마다 할 수 있는 만큼.|Kein Mensch ist jemals ganz und gar er selbst gewesen; jeder strebt dennoch, es zu werden, einer dumpf, einer lichter, jeder wie er kann.⟧ ⟦누구나 태어날 때의 흔적을, 태고의 점액과 알껍데기를 끝까지 지니고 간다.|Jeder trägt Reste von seiner Geburt, Schleim und Eischalen einer Urwelt, bis zum Ende mit sich hin.⟧ ⟦어떤 이는 끝내 인간이 되지 못하고 개구리로, 도마뱀으로, 개미로 남는다.|Mancher wird niemals Mensch, bleibt Frosch, bleibt Eidechse, bleibt Ameise.⟧ ⟦우리 모두의 근원은 같다. 어머니들이 같고, 우리는 모두 같은 심연에서 나왔다. 그러나 저마다, 깊은 곳에서 던져진 하나의 시도로서, 자기만의 목표를 향해 애쓴다.|Uns allen sind die Herkünfte gemeinsam, die Mütter, wir alle kommen aus demselben Schlunde; aber jeder strebt, ein Versuch und Wurf aus den Tiefen, seinem eigenen Ziele zu.⟧ ⟦우리는 서로를 이해할 수 있다. 그러나 해석할 수 있는 것은 저마다 자기 자신뿐이다.|Wir können einander verstehen; aber deuten kann jeder nur sich selbst.⟧",
+   "new": "⟪⟦모든 사람의 삶은 자기 자신에게로 가는 길이다. 하나의 길을 찾아가는 시도이며, 오솔길의 암시다.|Das Leben jedes Menschen ist ein Weg zu sich selber hin, der Versuch eines Weges, die Andeutung eines Pfades.⟧⟫ ⟦일찍이 그 누구도 온전히 그 자신이었던 적은 없다. 그럼에도 누구나 그렇게 되려고 애쓴다. 어떤 이는 흐릿하게, 어떤 이는 좀 더 밝게, 저마다 할 수 있는 만큼.|Kein Mensch ist jemals ganz und gar er selbst gewesen; jeder strebt dennoch, es zu werden, einer dumpf, einer lichter, jeder wie er kann.⟧ ⟦누구나 태어날 때의 흔적을, 태고의 점액과 알껍데기를 끝까지 지니고 간다.|Jeder trägt Reste von seiner Geburt, Schleim und Eischalen einer Urwelt, bis zum Ende mit sich hin.⟧ ⟦어떤 이는 끝내 인간이 되지 못하고 개구리로, 도마뱀으로, 개미로 남는다.|Mancher wird niemals Mensch, bleibt Frosch, bleibt Eidechse, bleibt Ameise.⟧ ⟦어떤 이는 위는 사람이고 아래는 물고기다. 그래도 누구나 인간을 향해 자연이 한 번 던져 본 것이다.|Mancher ist oben Mensch und unten Fisch. Aber jeder ist ein Wurf der Natur nach dem Menschen hin.⟧ ⟦우리 모두의 근원은 같다. 어머니들이 같고, 우리는 모두 같은 심연에서 나왔다. 그러나 저마다, 깊은 곳에서 던져진 하나의 시도로서, 자기만의 목표를 향해 애쓴다.|Uns allen sind die Herkünfte gemeinsam, die Mütter, wir alle kommen aus demselben Schlunde; aber jeder strebt, ein Versuch und Wurf aus den Tiefen, seinem eigenen Ziele zu.⟧ ⟦우리는 서로를 이해할 수 있다. 그러나 해석할 수 있는 것은 저마다 자기 자신뿐이다.|Wir können einander verstehen; aber deuten kann jeder nur sich selbst.⟧",
+   "added": [
+    "⟦어떤 이는 위는 사람이고 아래는 물고기다. 그래도 누구나 인간을 향해 자연이 한 번 던져 본 것이다.|Mancher ist oben Mensch und unten Fisch. Aber jeder ist ein Wurf der Natur nach dem Menschen hin.⟧"
+   ],
+   "basis": [
+    "원전 원문 'Mancher ist oben Mensch und unten Fisch. Aber jeder ist ein Wurf der Natur nach dem Menschen hin.' (원작 머리말) — 원문 그대로 옮김(⟦⟧), 원작에서 ‘bleibt Ameise.’ 바로 다음"
+   ],
+   "why": "개구리·도마뱀·개미로 남는다는 말 뒤에 원작은 ‘그래도 누구나 인간을 향한 시도’라는 반대쪽 말을 붙인다. 그것이 빠져 비관으로만 읽힌다."
+  },
+  {
+   "ch": 0,
+   "p": 7,
+   "old": "⟪⟦그러므로 모든 사람의 이야기는 중요하고, 영원하고, 신성하다.|Darum ist jedes Menschen Geschichte wichtig, ewig, göttlich,⟧⟫ 살아서 자연의 뜻을 이루어 가는 한, 사람은 누구나 경이롭고 눈여겨볼 만하다.",
+   "new": "⟪⟦그러므로 모든 사람의 이야기는 중요하고, 영원하고, 신성하다.|Darum ist jedes Menschen Geschichte wichtig, ewig, göttlich,⟧⟫ 살아서 자연의 뜻을 이루어 가는 한, 사람은 누구나 경이롭고 눈여겨볼 만하다. 누구 안에서나 정신이 모습을 얻었고, 누구 안에서나 피조물이 괴로워하며, 누구 안에서나 한 구원자가 십자가에 못 박힌다.",
+   "added": [
+    "누구 안에서나 정신이 모습을 얻었고, 누구 안에서나 피조물이 괴로워하며, 누구 안에서나 한 구원자가 십자가에 못 박힌다."
+   ],
+   "basis": [
+    "원전 원문 'In jedem ist der Geist Gestalt geworden, in jedem leidet die Kreatur, in jedem wird ein Erlöser gekreuzigt.' (원작 머리말) — ‘jeder Aufmerksamkeit würdig.’ 바로 다음 문장을 옮김"
+   ],
+   "why": "‘신성하다’가 갑자기 나온다. 원작은 같은 문장 끝에서 왜 신성한지(누구 안에서나 정신이 모습을 얻고 구원자가 못 박힌다)를 말한다."
+  },
+  {
+   "ch": 0,
+   "p": 8,
+   "old": "⟦나는 내 이야기를, 열 살에서 열한 살 무렵, 우리 작은 도시의 라틴어 학교에 다니던 때 겪은 한 사건으로 시작한다.|Ich beginne meine Geschichte mit einem Erlebnisse der Zeit, wo ich etwa zehn bis elf Jahre alt war und in die Lateinschule unseres Städtchens ging.⟧",
+   "new": "⟦나는 내 이야기를, 열 살에서 열한 살 무렵, 우리 작은 도시의 라틴어 학교에 다니던 때 겪은 한 사건으로 시작한다.|Ich beginne meine Geschichte mit einem Erlebnisse der Zeit, wo ich etwa zehn bis elf Jahre alt war und in die Lateinschule unseres Städtchens ging.⟧ 읍장의 아들과 산림 감독관의 아들이 나와 같은 반이었고, 이따금 우리 집에 놀러 왔다. 거친 녀석들이었지만 그래도 좋은 세계, 허락된 세계에 속한 아이들이었다.",
+   "added": [
+    "읍장의 아들과 산림 감독관의 아들이 나와 같은 반이었고, 이따금 우리 집에 놀러 왔다.",
+    "거친 녀석들이었지만 그래도 좋은 세계, 허락된 세계에 속한 아이들이었다."
+   ],
+   "basis": [
+    "원전 원문 'Ich ging in die Lateinschule, der Sohn des Bürgermeisters und des Oberförsters waren in meiner Klasse und kamen zuweilen zu mir,' (원작 제1장 「두 세계」)",
+    "원전 원문 'wilde Buben und dennoch Angehörige der guten, erlaubten Welt.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "라틴어 학교가 어떤 아이들이 다니는 곳인지(좋은 집안, 허락된 세계) 모르면, 3장에서 국민학교 아이 크로머가 왜 ‘나’를 미워하는지 이어지지 않는다."
+  },
+  {
+   "ch": 1,
+   "p": 0,
+   "old": "그 시절을 떠올리면 많은 것이 향기가 되어 밀려온다. 어둑한 골목과 환한 골목, 집들과 탑, 시계 치는 소리, 따뜻하고 비좁은 방, 토끼와 하녀들의 냄새, 집에서 쓰는 약과 말린 과일의 냄새. ⟪⟦두 세계가 거기서 뒤섞여 흘렀다. 두 개의 극에서 낮과 밤이 왔다.|Zwei Welten liefen dort durcheinander, von zwei Polen her kamen Tag und Nacht.⟧⟫",
+   "new": "그 시절을 떠올리면 많은 것이 향기가 되어 밀려온다. 그것들은 아릿한 아픔으로, 또 기분 좋은 전율로 나를 안에서부터 건드린다. 어둑한 골목과 환한 골목, 집들과 탑, 시계 치는 소리, 따뜻하고 비좁은 방, 토끼와 하녀들의 냄새, 집에서 쓰는 약과 말린 과일의 냄새. 사람들의 얼굴도 떠오른다. 살림의 온기로 가득한 방들과, 비밀과 유령에 대한 깊은 두려움으로 가득한 방들도. ⟪⟦두 세계가 거기서 뒤섞여 흘렀다. 두 개의 극에서 낮과 밤이 왔다.|Zwei Welten liefen dort durcheinander, von zwei Polen her kamen Tag und Nacht.⟧⟫",
+   "added": [
+    "그것들은 아릿한 아픔으로, 또 기분 좋은 전율로 나를 안에서부터 건드린다.",
+    "사람들의 얼굴도 떠오른다.",
+    "살림의 온기로 가득한 방들과, 비밀과 유령에 대한 깊은 두려움으로 가득한 방들도."
+   ],
+   "basis": [
+    "원전 원문 'Viel duftet mir da entgegen und rührt mich von innen mit Weh und mit wohligen Schauern an,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Uhrschläge und Menschengesichter,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Stuben voll Wohnlichkeit und warmem Behagen, Stuben voll Geheimnis und tiefer Gespensterfurcht.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "냄새와 사물만 나열되어 이것이 어른이 된 화자의 회상이라는 감정의 결이 약하다. 원작은 그 기억이 아픔과 전율로 화자를 건드린다고 말하고, 사람들의 얼굴과 두 종류의 방(아늑한 방, 유령이 서린 방)을 짝지어 ‘두 세계’를 미리 보여 준다."
+  },
+  {
+   "ch": 1,
+   "p": 1,
+   "old": "⟦한 세계는 아버지의 집이었다. 아니, 그보다 더 좁아서, 사실은 내 부모님만을 품고 있었다. 그 세계는 대부분 내게 낯익었다. 그 이름은 어머니와 아버지였고, 사랑과 엄격함, 본보기와 학교였다.|Die eine Welt war das Vaterhaus, aber sie war sogar noch enger, sie umfaßte eigentlich nur meine Eltern. Diese Welt war mir großenteils wohlbekannt, sie hieß Mutter und Vater, sie hieß Liebe und Strenge, Vorbild und Schule.⟧ ⟦그 세계에는 은은한 광채와 맑음과 정갈함이 있었다. 부드럽고 다정한 말, 씻은 손, 깨끗한 옷, 단정한 예절이 거기 있었다. 그곳에서는 아침 찬송을 불렀고, 성탄절을 지켰다.|Zu dieser Welt gehörte milder Glanz, Klarheit und Sauberkeit, hier waren sanfte freundliche Reden, gewaschene Hände, reine Kleider, gute Sitten daheim. Hier wurde der Morgenchoral gesungen, hier wurde Weihnacht gefeiert.⟧",
+   "new": "⟦한 세계는 아버지의 집이었다. 아니, 그보다 더 좁아서, 사실은 내 부모님만을 품고 있었다. 그 세계는 대부분 내게 낯익었다. 그 이름은 어머니와 아버지였고, 사랑과 엄격함, 본보기와 학교였다.|Die eine Welt war das Vaterhaus, aber sie war sogar noch enger, sie umfaßte eigentlich nur meine Eltern. Diese Welt war mir großenteils wohlbekannt, sie hieß Mutter und Vater, sie hieß Liebe und Strenge, Vorbild und Schule.⟧ ⟦그 세계에는 은은한 광채와 맑음과 정갈함이 있었다. 부드럽고 다정한 말, 씻은 손, 깨끗한 옷, 단정한 예절이 거기 있었다. 그곳에서는 아침 찬송을 불렀고, 성탄절을 지켰다.|Zu dieser Welt gehörte milder Glanz, Klarheit und Sauberkeit, hier waren sanfte freundliche Reden, gewaschene Hände, reine Kleider, gute Sitten daheim. Hier wurde der Morgenchoral gesungen, hier wurde Weihnacht gefeiert.⟧ ⟦이 세계에는 앞날로 곧게 이어지는 선과 길이 있었다. 의무와 죄, 양심의 가책과 고해, 용서와 좋은 결심, 사랑과 공경, 성경 말씀과 지혜가 있었다.|In dieser Welt gab es gerade Linien und Wege, die in die Zukunft führten, es gab Pflicht und Schuld, schlechtes Gewissen und Beichte, Verzeihung und gute Vorsätze, Liebe und Verehrung, Bibelwort und Weisheit.⟧ 우리의 앞날은 이 세계에 속해야 했고, 그러니 맑고 정갈하고 아름답고 질서 있어야 했다.",
+   "added": [
+    "⟦이 세계에는 앞날로 곧게 이어지는 선과 길이 있었다. 의무와 죄, 양심의 가책과 고해, 용서와 좋은 결심, 사랑과 공경, 성경 말씀과 지혜가 있었다.|In dieser Welt gab es gerade Linien und Wege, die in die Zukunft führten, es gab Pflicht und Schuld, schlechtes Gewissen und Beichte, Verzeihung und gute Vorsätze, Liebe und Verehrung, Bibelwort und Weisheit.⟧",
+    "우리의 앞날은 이 세계에 속해야 했고, 그러니 맑고 정갈하고 아름답고 질서 있어야 했다."
+   ],
+   "basis": [
+    "원전 원문 'In dieser Welt gab es gerade Linien und Wege, die in die Zukunft führten, es gab Pflicht und Schuld, schlechtes Gewissen und Beichte, Verzeihung und gute Vorsätze, Liebe und Verehrung, Bibelwort und Weisheit.' (원작 제1장 「두 세계」) — 원문 그대로 옮김(⟦⟧)",
+    "원전 원문 'Zu dieser Welt mußte unsre Zukunft gehören, so mußte sie klar und reinlich, schön und geordnet sein.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "‘밝은 세계’가 어떤 집인지(경건한 개신교 가정, 고해·성경·용서, 아이의 앞날까지 정해 둔 세계) 원작이 이어서 말하는 대목이 빠져, 뒤에서 ‘죄’·‘양심’·‘아버지의 거룩함’이 왜 그렇게 무거운지 와닿지 않는다."
+  },
+  {
+   "ch": 1,
+   "p": 2,
+   "old": "⟦그런데 다른 세계는 바로 우리 집 한가운데서 벌써 시작되었고, 완전히 달랐다. 냄새가 달랐고, 말이 달랐고, 다른 것을 약속하고 다른 것을 요구했다.|Die andere Welt indessen begann schon mitten in unsrem eigenen Hause und war völlig anders, roch anders, sprach anders, versprach und forderte andres.⟧ 하녀들과 떠돌이 직공들, 유령 이야기와 추문. 도살장과 감옥, 술주정뱅이와 악다구니 쓰는 아낙들, 새끼 낳는 암소와 쓰러진 말, 강도와 살인과 자살 이야기. 무시무시하고, 유혹적이고, 섬뜩하고, 수수께끼 같은 것들이 알록달록한 홍수처럼 밀려들었다.",
+   "new": "⟦그런데 다른 세계는 바로 우리 집 한가운데서 벌써 시작되었고, 완전히 달랐다. 냄새가 달랐고, 말이 달랐고, 다른 것을 약속하고 다른 것을 요구했다.|Die andere Welt indessen begann schon mitten in unsrem eigenen Hause und war völlig anders, roch anders, sprach anders, versprach und forderte andres.⟧ 하녀들과 떠돌이 직공들, 유령 이야기와 추문. 도살장과 감옥, 술주정뱅이와 악다구니 쓰는 아낙들, 새끼 낳는 암소와 쓰러진 말, 강도와 살인과 자살 이야기. 무시무시하고, 유혹적이고, 섬뜩하고, 수수께끼 같은 것들이 알록달록한 홍수처럼 밀려들었다. 그런 것들이 다 바로 옆 골목에, 바로 옆집에 있었다. 순경과 부랑자가 돌아다녔고, 술 취한 사내들이 아내를 때렸고, 저녁이면 공장에서 젊은 처녀들이 무리 지어 쏟아져 나왔다. 늙은 여자들은 사람을 홀려 병들게 할 수 있었고, 숲에는 도둑들이 살았고, 불을 지른 자들이 헌병에게 붙잡혔다.",
+   "added": [
+    "그런 것들이 다 바로 옆 골목에, 바로 옆집에 있었다.",
+    "순경과 부랑자가 돌아다녔고, 술 취한 사내들이 아내를 때렸고, 저녁이면 공장에서 젊은 처녀들이 무리 지어 쏟아져 나왔다.",
+    "늙은 여자들은 사람을 홀려 병들게 할 수 있었고, 숲에는 도둑들이 살았고, 불을 지른 자들이 헌병에게 붙잡혔다."
+   ],
+   "basis": [
+    "원전 원문 'Alle diese schönen und grauenhaften, wilden und grausamen Sachen gab es ringsum, in der nächsten Gasse, im nächsten Haus,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Polizeidiener und Landstreicher liefen herum, Betrunkene schlugen ihre Weiber, Knäuel von jungen Mädchen quollen abends aus Fabriken,' (원작 제1장 「두 세계」)",
+    "원전 원문 'alte Frauen konnten einen bezaubern und krank machen, Räuber wohnten im Wald, Brandstifter wurden von Landjägern gefangen' (원작 제1장 「두 세계」)"
+   ],
+   "why": "‘다른 세계’가 이야기 속 낱말 목록으로만 남아 이 작은 도시가 어떤 곳인지(바로 옆 골목, 공장, 순경과 부랑자) 그려지지 않는다."
+  },
+  {
+   "ch": 1,
+   "p": 3,
+   "old": "⟦어디서나 이 두 번째의 격렬한 세계가 솟구치고 향기를 풍겼다. 어디서나, 다만 어머니와 아버지가 계신 우리 방들만 빼고. 그리고 그것은 아주 좋은 일이었다.|überall quoll und duftete diese zweite, heftige Welt, überall, nur nicht in unsern Zimmern, wo Mutter und Vater waren. Und das war sehr gut.⟧ 시끄럽고 요란하고 음침하고 난폭한 것들이 있어도, ⟦어머니에게로 한달음에 뛰어들기만 하면 벗어날 수 있었다.|dem man doch mit einem Sprung zur Mutter entfliehen konnte.⟧",
+   "new": "⟦어디서나 이 두 번째의 격렬한 세계가 솟구치고 향기를 풍겼다. 어디서나, 다만 어머니와 아버지가 계신 우리 방들만 빼고. 그리고 그것은 아주 좋은 일이었다.|überall quoll und duftete diese zweite, heftige Welt, überall, nur nicht in unsern Zimmern, wo Mutter und Vater waren. Und das war sehr gut.⟧ 여기 우리 곁에 평화와 질서와 고요가, 의무와 떳떳한 양심이, 용서와 사랑이 있다는 것은 근사했다. 그리고 저 다른 모든 것도 있다는 것 역시 근사했다. 시끄럽고 요란하고 음침하고 난폭한 것들이 있어도, ⟦어머니에게로 한달음에 뛰어들기만 하면 벗어날 수 있었다.|dem man doch mit einem Sprung zur Mutter entfliehen konnte.⟧",
+   "added": [
+    "여기 우리 곁에 평화와 질서와 고요가, 의무와 떳떳한 양심이, 용서와 사랑이 있다는 것은 근사했다.",
+    "그리고 저 다른 모든 것도 있다는 것 역시 근사했다."
+   ],
+   "basis": [
+    "원전 원문 'Es war wunderbar, daß es hier bei uns Frieden, Ordnung und Ruhe gab, Pflicht und gutes Gewissen, Verzeihung und Liebe' (원작 제1장 「두 세계」)",
+    "원전 원문 'und wunderbar, daß es auch alles das andere gab, alles das Laute und Grelle, Düstere und Gewaltsame,' (원작 제1장 「두 세계」)"
+   ],
+   "why": "‘그것은 아주 좋은 일이었다’ 다음이 바로 ‘시끄러운 것들이 있어도’로 넘어가 무엇이 좋았는지가 빠진다. 원작은 두 세계가 다 있다는 것이 아이에게 근사했다고 말한다."
+  },
+  {
+   "ch": 1,
+   "p": 4,
+   "old": "⟦그리고 가장 기묘한 것은 두 세계가 얼마나 서로 맞닿아 있었는가, 얼마나 가까이 붙어 있었는가 하는 것이었다!|Und das Seltsamste war, wie die beiden Welten aneinander grenzten, wie nah sie beisammen waren!⟧ 우리 집 하녀 리나가 그랬다. 저녁 예배 때 거실 문가에 앉아, 씻은 두 손을 반듯하게 편 앞치마 위에 얹고 맑은 목소리로 찬송을 따라 부를 때 그녀는 온전히 아버지와 어머니의 것, 밝고 옳은 쪽의 것이었다. 그러나 곧이어 부엌이나 장작 헛간에서 머리 없는 난쟁이 이야기를 들려줄 때, 그녀는 다른 사람이 되었다. 비밀에 둘러싸인, 저쪽 세계의 사람. ⟪⟦모든 것이 그랬다. 무엇보다 나 자신이 그랬다.|Und so war es mit allem, am meisten mit mir selber.⟧⟫",
+   "new": "⟦그리고 가장 기묘한 것은 두 세계가 얼마나 서로 맞닿아 있었는가, 얼마나 가까이 붙어 있었는가 하는 것이었다!|Und das Seltsamste war, wie die beiden Welten aneinander grenzten, wie nah sie beisammen waren!⟧ 우리 집 하녀 리나가 그랬다. 저녁 예배 때 거실 문가에 앉아, 씻은 두 손을 반듯하게 편 앞치마 위에 얹고 맑은 목소리로 찬송을 따라 부를 때 그녀는 온전히 아버지와 어머니의 것, 밝고 옳은 쪽의 것이었다. 그러나 곧이어 부엌이나 장작 헛간에서 머리 없는 난쟁이 이야기를 들려줄 때, 그녀는 다른 사람이 되었다. 비밀에 둘러싸인, 저쪽 세계의 사람. 정육점 작은 가게에서 이웃 아낙들과 말다툼을 벌일 때도 그랬다. ⟪⟦모든 것이 그랬다. 무엇보다 나 자신이 그랬다.|Und so war es mit allem, am meisten mit mir selber.⟧⟫",
+   "added": [
+    "정육점 작은 가게에서 이웃 아낙들과 말다툼을 벌일 때도 그랬다."
+   ],
+   "basis": [
+    "원전 원문 'oder wenn sie beim Metzger im kleinen Laden mit den Nachbarweibern Streit hatte, dann war sie eine andre, gehörte zur andern Welt,' (원작 제1장 「두 세계」)"
+   ],
+   "why": "리나가 ‘다른 세계’ 사람이 되는 모습이 유령 이야기 하나뿐이라, 원작의 생활 장면(정육점에서 이웃 아낙들과 다툼)을 더해 한 사람 안의 두 얼굴을 구체적으로 보여 준다."
+  },
+  {
+   "ch": 1,
+   "p": 5,
+   "old": "⟦물론 나는 밝고 옳은 세계에 속해 있었다. 나는 부모님의 아이였다. 그러나 내가 눈과 귀를 돌리는 곳마다 어디에나 다른 세계가 있었고, 나 역시 그 다른 세계 속에서 살고 있었다.|Gewiß, ich gehörte zur hellen und richtigen Welt, ich war meiner Eltern Kind, aber wohin ich Auge und Ohr richtete, überall war das andere da, und ich lebte auch im andern,⟧ 그곳에 발을 들일 때마다 어김없이 양심이 찔리고 겁이 났는데도.",
+   "new": "⟦물론 나는 밝고 옳은 세계에 속해 있었다. 나는 부모님의 아이였다. 그러나 내가 눈과 귀를 돌리는 곳마다 어디에나 다른 세계가 있었고, 나 역시 그 다른 세계 속에서 살고 있었다.|Gewiß, ich gehörte zur hellen und richtigen Welt, ich war meiner Eltern Kind, aber wohin ich Auge und Ohr richtete, überall war das andere da, und ich lebte auch im andern,⟧ 그곳에 발을 들일 때마다 어김없이 양심이 찔리고 겁이 났는데도. 누이들도 밝은 세계에 속해 있었다. 내가 보기에 누이들은 본바탕부터 아버지 어머니에게 더 가까웠고, 나보다 착하고 얌전하고 흠이 적었다. 누이들에게도 모난 데는 있었지만 깊지 않았다. 내게는 어두운 세계가 훨씬 가까이 있었다. 그래서 누이들과 다투고 나면 양심 앞에서 나쁜 쪽은 언제나 나였다. 허락된 놀이를 하다가도 나는 누이들이 감당 못 할 만큼 격해지곤 했고, 화가 치밀면 하면서도 못된 줄 아는 말과 짓을 했다.",
+   "added": [
+    "누이들도 밝은 세계에 속해 있었다.",
+    "내가 보기에 누이들은 본바탕부터 아버지 어머니에게 더 가까웠고, 나보다 착하고 얌전하고 흠이 적었다.",
+    "누이들에게도 모난 데는 있었지만 깊지 않았다.",
+    "내게는 어두운 세계가 훨씬 가까이 있었다.",
+    "그래서 누이들과 다투고 나면 양심 앞에서 나쁜 쪽은 언제나 나였다.",
+    "허락된 놀이를 하다가도 나는 누이들이 감당 못 할 만큼 격해지곤 했고, 화가 치밀면 하면서도 못된 줄 아는 말과 짓을 했다."
+   ],
+   "basis": [
+    "원전 원문 'Meine Schwestern gehörten ebenfalls zur hellen Welt.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Sie waren, wie mir oft schien, im Wesen näher bei Vater und Mutter, sie waren besser, gesitteter, fehlerloser als ich.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Sie hatten Mängel, sie hatten Unarten, aber mir schien, das ging nicht sehr tief,' (원작 제1장 「두 세계」)",
+    "원전 원문 'das war nicht wie bei mir, wo die Berührung mit dem Bösen oft so schwer und peinigend wurde, wo die dunkle Welt viel näher stand.' (원작 제1장 「두 세계」)",
+    "원전 원문 'und wenn man mit ihnen Streit gehabt hatte, war man nachher vor dem eigenen Gewissen immer der Schlechte, der Anstifter,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Oft war ich beim Spiel, bei guten, harmlosen, erlaubten Spielen, von einer Leidenschaft und Heftigkeit, die den Schwestern zu viel wurde, ... und wenn dann der Zorn über mich kam, war ich schrecklich und tat und sagte Dinge, deren Verworfenheit ich, noch während ich sie tat und sagte, tief und brennend empfand.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "‘나’의 식구가 부모뿐인 것처럼 보인다. 원작은 여기서 누이들을 소개하고, 누이들과 달리 ‘나’는 어두운 세계에 가깝고 성미가 격하다고 말한다. 4장 ‘두 누이’, 5장 ‘네 누이를 데려오라’가 처음 듣는 말이 되지 않게 한다."
+  },
+  {
+   "ch": 1,
+   "p": 6,
+   "old": "⟦때로는 금지된 세계에서 사는 것이 가장 좋기까지 했다. 밝은 쪽으로 돌아가는 일은, 그것이 아무리 필요하고 좋은 일이라 해도, 덜 아름답고 더 따분하고 더 황량한 곳으로 돌아가는 것과 거의 같았다.|Ich lebte sogar zuzeiten am allerliebsten in der verbotenen Welt, und oft war die Heimkehr ins Helle -- so notwendig und gut sie sein mochte -- fast wie eine Rückkehr ins weniger Schöne, ins Langweiligere und Ödere.⟧",
+   "new": "⟦때로는 금지된 세계에서 사는 것이 가장 좋기까지 했다. 밝은 쪽으로 돌아가는 일은, 그것이 아무리 필요하고 좋은 일이라 해도, 덜 아름답고 더 따분하고 더 황량한 곳으로 돌아가는 것과 거의 같았다.|Ich lebte sogar zuzeiten am allerliebsten in der verbotenen Welt, und oft war die Heimkehr ins Helle -- so notwendig und gut sie sein mochte -- fast wie eine Rückkehr ins weniger Schöne, ins Langweiligere und Ödere.⟧ 이따금 나는 알았다. 내 삶의 목표는 아버지와 어머니처럼 밝고 깨끗하고 반듯해지는 것이라고. 그러나 거기까지 가는 길은 멀었고, 그 길은 줄곧 어두운 세계 곁을, 그 한가운데를 지나갔다. 나는 탕자 이야기를 빠져들어 읽었다. 아버지에게로 돌아오는 대목은 늘 후련하고 장했지만, 더 끌리는 쪽은 길 잃은 자들 사이에서 벌어지는 대목이었다. 악마라면 저 아래 거리에서, 장터나 술집에서는 얼마든지 떠올릴 수 있었다. 그러나 우리 집 안에서는 결코 아니었다.",
+   "added": [
+    "이따금 나는 알았다. 내 삶의 목표는 아버지와 어머니처럼 밝고 깨끗하고 반듯해지는 것이라고.",
+    "그러나 거기까지 가는 길은 멀었고, 그 길은 줄곧 어두운 세계 곁을, 그 한가운데를 지나갔다.",
+    "나는 탕자 이야기를 빠져들어 읽었다.",
+    "아버지에게로 돌아오는 대목은 늘 후련하고 장했지만, 더 끌리는 쪽은 길 잃은 자들 사이에서 벌어지는 대목이었다.",
+    "악마라면 저 아래 거리에서, 장터나 술집에서는 얼마든지 떠올릴 수 있었다.",
+    "그러나 우리 집 안에서는 결코 아니었다."
+   ],
+   "basis": [
+    "원전 원문 'Manchmal wußte ich: mein Ziel im Leben war, so wie mein Vater und meine Mutter zu werden, so hell und rein, so überlegen und geordnet;' (원작 제1장 「두 세계」)",
+    "원전 원문 'aber bis dahin war der Weg weit, ... und der Weg führte immerzu an der anderen, dunkleren Welt vorbei, durch sie hindurch,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Es gab Geschichten von verlorenen Söhnen, denen es so gegangen war, ich hatte sie mit Leidenschaft gelesen.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Da war stets die Heimkehr zum Vater und zum Guten so erlösend und großartig, ... und dennoch war der Teil der Geschichte, der unter den Bösen und Verlorenen spielte, weitaus der lockendere,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Wenn ich mir den Teufel vorstellte, so konnte ich ihn mir ganz gut auf der Straße unten denken, verkleidet oder offen, oder auf dem Jahrmarkt, oder in einem Wirtshaus,' (원작 제1장 「두 세계」)",
+    "원전 원문 'aber niemals bei uns daheim.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "금지된 세계가 좋았다는 말에서 장이 끝나, 아이가 무엇을 바라고 무엇을 두려워했는지가 빠진다. 원작의 목표(부모처럼 되기), 탕자 이야기(5장 ‘탕자의 귀향’의 밑그림), 악마는 집 밖에만 있다는 믿음(바로 다음 장에서 크로머가 집 안까지 밀고 들어온다)을 더한다."
+  },
+  {
+   "ch": 2,
+   "p": 0,
+   "old": "어느 한가한 오후, 열 살을 갓 넘긴 나는 이웃 아이 둘과 쏘다니고 있었다. 거기에 덩치 큰 아이 하나가 끼어들었다. ⟦열세 살쯤 된, 억세고 거친 아이. 국민학교에 다니는, 재단사의 아들이었다. 그 아이의 아버지는 술꾼이었고 온 집안이 평판이 나빴다.|ein kräftiger und roher Junge von etwa dreizehn Jahren, ein Volksschüler, der Sohn eines Schneiders. Sein Vater war ein Trinker und die ganze Familie stand in schlechtem Ruf.⟧ 프란츠 크로머. 나는 그 아이가 무서웠다.",
+   "new": "나는 라틴어 학교에 다녔지만, 우리가 평소 깔보던 이웃의 국민학교 아이들과도 가깝게 지냈다. 누이들과는 나누지 못할 비밀도 골목의 가장 못된 아이들과는 오히려 나눌 수 있었다. 그 가운데 한 아이 이야기로 시작해야 한다. 어느 한가한 오후, 열 살을 갓 넘긴 나는 이웃 아이 둘과 쏘다니고 있었다. 거기에 덩치 큰 아이 하나가 끼어들었다. ⟦열세 살쯤 된, 억세고 거친 아이. 국민학교에 다니는, 재단사의 아들이었다. 그 아이의 아버지는 술꾼이었고 온 집안이 평판이 나빴다.|ein kräftiger und roher Junge von etwa dreizehn Jahren, ein Volksschüler, der Sohn eines Schneiders. Sein Vater war ein Trinker und die ganze Familie stand in schlechtem Ruf.⟧ 프란츠 크로머. 나는 그 아이가 무서웠다. 그가 우리 틈에 끼는 것이 달갑지 않았다. 그는 벌써 어른처럼 굴며 공장 젊은이들의 걸음걸이와 말투를 흉내 냈다. 내가 주눅 든 것은 아버지가 금할 어울림이라서가 아니라 프란츠 그 자신 때문이었다. 그가 나를 다른 아이들과 똑같이 대해 주는 것만도 고마웠다.",
+   "added": [
+    "나는 라틴어 학교에 다녔지만, 우리가 평소 깔보던 이웃의 국민학교 아이들과도 가깝게 지냈다.",
+    "누이들과는 나누지 못할 비밀도 골목의 가장 못된 아이들과는 오히려 나눌 수 있었다.",
+    "그 가운데 한 아이 이야기로 시작해야 한다.",
+    "그가 우리 틈에 끼는 것이 달갑지 않았다.",
+    "그는 벌써 어른처럼 굴며 공장 젊은이들의 걸음걸이와 말투를 흉내 냈다.",
+    "내가 주눅 든 것은 아버지가 금할 어울림이라서가 아니라 프란츠 그 자신 때문이었다.",
+    "그가 나를 다른 아이들과 똑같이 대해 주는 것만도 고마웠다."
+   ],
+   "basis": [
+    "원전 원문 'Trotzdem hatte ich nahe Beziehungen zu Nachbarsknaben, Schülern der Volksschule, die wir sonst verachteten.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Es gab Geheimnisse, die ich mit den verworfensten Gassenbuben weit eher teilen konnte als mit meinen Schwestern.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Mit einem von ihnen muß ich meine Erzählung beginnen.' (원작 제1장 「두 세계」)",
+    "원전 원문 'ich hatte Furcht vor ihm, und es gefiel mir nicht, als er jetzt zu uns stieß.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Er hatte schon männliche Manieren und ahmte den Gang und die Redensarten der jungen Fabrikburschen nach.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Ich fühlte mich in seiner Gesellschaft sehr beklommen, nicht weil ich wußte, daß mein Vater mir diesen Umgang verbieten würde, wenn er davon wüßte, sondern aus Angst vor Franz selber.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Ich war froh, daß er mich nahm und behandelte wie die andern.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "라틴어 학교 아이가 왜 국민학교 아이들과 어울리는지, 크로머가 어떤 아이인지(어른 흉내, 공장 일꾼 말투) 빠져, 처음 보는 인물이 느닷없이 끼어든다."
+  },
+  {
+   "ch": 2,
+   "p": 1,
+   "old": "우리는 그의 지휘 아래 다리 옆 둑으로 내려가 첫 번째 아치 밑에 숨었다. 녹슨 철사 뭉치와 깨진 사금파리 사이로 물이 느릿느릿 흘렀다. 크로머가 앞니 빠진 틈으로 침을 뱉었다. 겨눈 곳에 정확히. 아이들은 저마다 무용담과 못된 장난을 늘어놓았다. 나만 입을 다물고 있었다. 그런데 바로 그 침묵 때문에 눈에 띌까 봐, 크로머의 분노가 내게 쏠릴까 봐 두려웠다.",
+   "new": "우리는 그의 지휘 아래 다리 옆 둑으로 내려가 첫 번째 아치 밑에 숨었다. 녹슨 철사 뭉치와 깨진 사금파리 사이로 물이 느릿느릿 흘렀다. 쓸 만한 것을 찾으면 그에게 보여야 했고, 납이나 놋쇠, 주석으로 된 것은 그가 모두 챙겼다. 그가 시키면 우리는 따랐다. 그와 어울린 건 처음인데도 오래된 관습처럼. 크로머가 앞니 빠진 틈으로 침을 뱉었다. 겨눈 곳에 정확히. 아이들은 저마다 무용담과 못된 장난을 늘어놓았다. 나만 입을 다물고 있었다. 그런데 바로 그 침묵 때문에 눈에 띌까 봐, 크로머의 분노가 내게 쏠릴까 봐 두려웠다. 두 친구는 처음부터 내게서 물러나 그의 편에 붙었다. 라틴어 학교 다니는 점잖은 집 도련님을 그가 좋아할 리 없었다.",
+   "added": [
+    "쓸 만한 것을 찾으면 그에게 보여야 했고, 납이나 놋쇠, 주석으로 된 것은 그가 모두 챙겼다.",
+    "그가 시키면 우리는 따랐다. 그와 어울린 건 처음인데도 오래된 관습처럼.",
+    "두 친구는 처음부터 내게서 물러나 그의 편에 붙었다.",
+    "라틴어 학교 다니는 점잖은 집 도련님을 그가 좋아할 리 없었다."
+   ],
+   "basis": [
+    "원전 원문 'wir mußten unter Franz Kromers Führung die Strecke absuchen und ihm zeigen, was wir fanden. ... Er hieß uns darauf achten, ob Sachen aus Blei, Messing oder Zinn darunter wären, die steckte er alle zu sich,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Er befahl, und wir gehorchten, es war, als sei das ein alter Brauch, obwohl ich das erstemal mit ihm zusammen war.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Meine beiden Kameraden waren von Anfang an von mir abgerückt und hatten sich zu ihm bekannt,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Als Lateinschüler und Herrensöhnchen konnte Franz mich unmöglich lieben,' (원작 제1장 「두 세계」)"
+   ],
+   "why": "다리 밑에서 무엇을 했는지, 왜 ‘나’ 혼자 겁을 먹는지(두 친구가 크로머 편으로 돌아섰고, 라틴어 학교 도련님이라 미움받을 처지) 원작의 까닭이 빠져 있다."
+  },
+  {
+   "ch": 2,
+   "p": 2,
+   "old": "⟦마침내 나는, 순전히 두려움 때문에, 나도 이야기를 하기 시작했다. 나는 내가 주인공인 커다란 도둑 이야기를 지어냈다.|Endlich begann ich, aus lauter Angst, auch zu erzählen. Ich erfand eine große Räubergeschichte, zu deren Helden ich mich machte.⟧ 에크 방앗간 옆 과수원에서 밤에 친구 하나와 사과를 한 자루 가득 훔쳤노라고. ⟦그것도 흔한 사과가 아니라 순전히 최상품 레네트와 골드파르메네, 제일 좋은 품종만으로.|und nicht etwa gewöhnliche, sondern lauter feinste Reinetten und Goldparmänen, die besten Sorten.⟧ 말하는 사이 나는 달아올랐고, 지어내는 일에 취해 버렸다.",
+   "new": "나는 그들 틈의 이방인이었고, 내 옷차림과 몸가짐이 그들에게는 눈엣가시라는 것을 느꼈다. 일이 터지면 그 두 아이는 나를 모른 체하고 내버릴 것이었다. ⟦마침내 나는, 순전히 두려움 때문에, 나도 이야기를 하기 시작했다. 나는 내가 주인공인 커다란 도둑 이야기를 지어냈다.|Endlich begann ich, aus lauter Angst, auch zu erzählen. Ich erfand eine große Räubergeschichte, zu deren Helden ich mich machte.⟧ 에크 방앗간 옆 과수원에서 밤에 친구 하나와 사과를 한 자루 가득 훔쳤노라고. ⟦그것도 흔한 사과가 아니라 순전히 최상품 레네트와 골드파르메네, 제일 좋은 품종만으로.|und nicht etwa gewöhnliche, sondern lauter feinste Reinetten und Goldparmänen, die besten Sorten.⟧ 눈앞의 위험을 피해 나는 이 이야기 속으로 달아났다. 지어내고 풀어 놓는 일이라면 익숙했다. 금방 멈췄다가 더 나쁜 일에 말려들까 봐, 나는 재주를 다 부렸다. 하나가 망을 보는 동안 다른 하나는 나무에 올라 사과를 떨어뜨렸는데, 자루가 너무 무거워 절반은 두고 왔다가 반 시간 뒤에 다시 가서 마저 가져왔노라고. 말하는 사이 나는 달아올랐고, 지어내는 일에 취해 버렸다.",
+   "added": [
+    "나는 그들 틈의 이방인이었고, 내 옷차림과 몸가짐이 그들에게는 눈엣가시라는 것을 느꼈다.",
+    "일이 터지면 그 두 아이는 나를 모른 체하고 내버릴 것이었다.",
+    "눈앞의 위험을 피해 나는 이 이야기 속으로 달아났다.",
+    "지어내고 풀어 놓는 일이라면 익숙했다.",
+    "금방 멈췄다가 더 나쁜 일에 말려들까 봐, 나는 재주를 다 부렸다.",
+    "하나가 망을 보는 동안 다른 하나는 나무에 올라 사과를 떨어뜨렸는데, 자루가 너무 무거워 절반은 두고 왔다가 반 시간 뒤에 다시 가서 마저 가져왔노라고."
+   ],
+   "basis": [
+    "원전 원문 'ich war ein Fremdling unter ihnen und fühlte, daß meine Kleidung und Art für sie herausfordernd sei.' (원작 제1장 「두 세계」)",
+    "원전 원문 'und die beiden andern, das fühlte ich wohl, würden mich, sobald es darauf ankäme, verleugnen und im Stich lassen.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Aus den Gefahren des Augenblicks flüchtete ich mich in diese Geschichte,' (원작 제1장 「두 세계」)",
+    "원전 원문 'das Erfinden und Erzählen war mir geläufig.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Um nur nicht gleich wieder aufzuhören und vielleicht in Schlimmeres verwickelt zu werden, ließ ich meine ganze Kunst glänzen.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Einer von uns, erzählte ich, hatte immer Schildwache stehen müssen, während der andre im Baum war und die Äpfel herunterwarf, und der Sack sei so schwer gewesen, daß wir ihn zuletzt wieder öffnen und die Hälfte zurücklassen mußten, aber wir kamen nach einer halben Stunde wieder und holten auch sie noch.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "‘나’가 왜 두려워 이야기를 지어내기 시작했는지(그들 틈의 이방인, 일이 터지면 버림받을 처지), 왜 그렇게까지 부풀렸는지(멈추면 더 나쁜 일에 말려들까 봐), 지어낸 이야기가 얼마나 구체적이었는지 원작의 세부가 빠져, 뒤의 ‘맹세’가 얼마나 무거운 거짓인지 덜 느껴진다."
+  },
+  {
+   "ch": 2,
+   "p": 3,
+   "old": "⟦프란츠 크로머는 반쯤 감은 눈으로 나를 꿰뚫어 보더니 위협하는 목소리로 물었다.|Franz Kromer aber sah mich aus halb zugekniffenen Augen durchdringend an und fragte mit drohender Stimme:⟧",
+   "new": "다 말하고 나서 나는 얼마쯤 감탄을 기대했다. 두 작은 아이는 말없이 기다렸다. ⟦프란츠 크로머는 반쯤 감은 눈으로 나를 꿰뚫어 보더니 위협하는 목소리로 물었다.|Franz Kromer aber sah mich aus halb zugekniffenen Augen durchdringend an und fragte mit drohender Stimme:⟧",
+   "added": [
+    "다 말하고 나서 나는 얼마쯤 감탄을 기대했다.",
+    "두 작은 아이는 말없이 기다렸다."
+   ],
+   "basis": [
+    "원전 원문 'Als ich fertig war, hoffte ich auf einigen Beifall,' (원작 제1장 「두 세계」)",
+    "원전 원문 'Die beiden Kleinern schwiegen abwartend,' (원작 제1장 「두 세계」)"
+   ],
+   "why": "이야기를 마친 뒤의 짧은 침묵(박수를 바랐으나 두 아이는 잠자코 기다림)이 빠져 크로머의 물음이 갑작스럽다."
+  },
+  {
+   "ch": 2,
+   "p": 12,
+   "old": "끝난 줄 알았다. 그러나 그는 우리 집 문 앞까지 따라왔다. 햇빛이 비치는 창, 어머니 방의 커튼, 묵직한 놋쇠 손잡이. ⟦오, 귀향이여! 오, 좋은, 축복받은 귀가여. 밝은 곳으로, 평화 속으로!|O Heimkehr! O gute, gesegnete Rückkunft nach Hause, ins Helle, in den Frieden!⟧ 나는 재빨리 문을 열고 미끄러져 들어갔다. ⟪!그 순간 크로머가 함께 밀고 들어왔다.⟫ 어둑하고 서늘한 타일 복도에서 그가 내 팔을 잡았다. 쇠처럼 단단한 손이었다.",
+   "new": "끝난 줄 알았다. 그가 곧 일어나 돌아가는 길에 오르자 나는 기뻤다. 다리 위에서 이제 집에 가야 한다고 쭈뼛쭈뼛 말하자, 그는 웃으며 서두를 것 없다고, 가는 길이 같다고 했다. 그러나 그는 우리 집 문 앞까지 따라왔다. 햇빛이 비치는 창, 어머니 방의 커튼, 묵직한 놋쇠 손잡이. 나는 깊이 숨을 내쉬었다. ⟦오, 귀향이여! 오, 좋은, 축복받은 귀가여. 밝은 곳으로, 평화 속으로!|O Heimkehr! O gute, gesegnete Rückkunft nach Hause, ins Helle, in den Frieden!⟧ 나는 재빨리 문을 열고 미끄러져 들어갔다. ⟪!그 순간 크로머가 함께 밀고 들어왔다.⟫ 어둑하고 서늘한 타일 복도에서 그가 내 팔을 잡았다. 쇠처럼 단단한 손이었다. ⟦“그렇게 서두를 거 없잖아, 너!”|»Nicht so pressieren, du!«⟧ 소리를 지르면 위층에서 누가 제때 내려와 나를 구해 줄까. 그렇게 따져 보다가 그만두었다.",
+   "added": [
+    "그가 곧 일어나 돌아가는 길에 오르자 나는 기뻤다.",
+    "다리 위에서 이제 집에 가야 한다고 쭈뼛쭈뼛 말하자, 그는 웃으며 서두를 것 없다고, 가는 길이 같다고 했다.",
+    "나는 깊이 숨을 내쉬었다.",
+    "⟦“그렇게 서두를 거 없잖아, 너!”|»Nicht so pressieren, du!«⟧",
+    "소리를 지르면 위층에서 누가 제때 내려와 나를 구해 줄까. 그렇게 따져 보다가 그만두었다."
+   ],
+   "basis": [
+    "원전 원문 'Ich dachte, damit sei es gut, und war froh, als er sich bald erhob und den Rückweg einschlug.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Als wir auf der Brücke waren, sagte ich schüchtern, ich müsse jetzt nach Hause. »Das wird nicht so pressieren,« lachte Franz, »wir haben ja den gleichen Weg.«' (원작 제1장 「두 세계」)",
+    "원전 원문 'da atmete ich tief auf.' (원작 제1장 「두 세계」)",
+    "원전 원문 'hielt mich am Arm und sagte leise: »Nicht so pressieren, du!«' (원작 제1장 「두 세계」) — 원문 그대로 옮김(⟦⟧)",
+    "원전 원문 'Wenn ich jetzt schreien würde, dachte ich, laut und heftig schreien, ob dann wohl schnell genug jemand von droben dasein würde, um mich zu retten? Aber ich gab es auf.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "다리 밑에서 집 앞까지 건너뛰어, 크로머가 왜 따라왔는지(가는 길이 같다며 놓아주지 않음), ‘나’가 왜 소리치지 않았는지 빠져 있다."
+  },
+  {
+   "ch": 2,
+   "p": 13,
+   "old": "과수원 주인이 사과 도둑을 알려 주는 사람에게 2마르크를 준다고 했다더라. 그는 낮게 속삭였다. 자기는 가난하니 2마르크를 벌 수 있으면 벌어야겠다고. 내가 맹세까지 한 그 도둑질을 일러바치겠다는 뜻이었다. 주머니를 다 뒤져도 아무것도 없었다. 나는 할머니에게서 물려받은 은시계를 꺼내 내밀었다. 고장 나서 가지도 않는 시계였다.",
+   "new": "그는 나를 바짝 끌어당겼다. 코앞에서 본 그의 눈은 못됐고, 웃음은 고약했다. 과수원 주인이 사과 도둑을 알려 주는 사람에게 2마르크를 준다고 했다더라. 그는 낮게 속삭였다. 자기는 가난하니 2마르크를 벌 수 있으면 벌어야겠다고. 내가 맹세까지 한 그 도둑질을 일러바치겠다는 뜻이었다. ⟦그는 다른 세계 사람이었다. 그에게 밀고는 죄가 아니었다.|Er war aus der andern Welt, für ihn war Verrat kein Verbrechen.⟧ 주머니를 다 뒤져도 아무것도 없었다. 나는 할머니에게서 물려받은 은시계를 꺼내 내밀었다. 고장 나서 가지도 않는 시계였다.",
+   "added": [
+    "그는 나를 바짝 끌어당겼다.",
+    "코앞에서 본 그의 눈은 못됐고, 웃음은 고약했다.",
+    "⟦그는 다른 세계 사람이었다. 그에게 밀고는 죄가 아니었다.|Er war aus der andern Welt, für ihn war Verrat kein Verbrechen.⟧"
+   ],
+   "basis": [
+    "원전 원문 'Franz hatte den Arm um mich geschlungen und zog mich nun ganz dicht zu sich heran, daß ich ihm aus nächster Nähe ins Gesicht sehen mußte.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Seine Augen waren böse, er lächelte schlimm, und sein Gesicht war voll Grausamkeit und Macht.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Er war aus der andern Welt, für ihn war Verrat kein Verbrechen.' (원작 제1장 「두 세계」) — 원문 그대로 옮김(⟦⟧)"
+   ],
+   "why": "크로머가 왜 거리낌 없이 일러바치려 하는지, 앞 장의 ‘두 세계’와 이 장면이 어떻게 이어지는지 빠져 있다. 원작은 그가 ‘다른 세계’ 사람이라 밀고를 죄로 여기지 않는다고 말한다."
+  },
+  {
+   "ch": 2,
+   "p": 14,
+   "old": "⟦“네 은이고 낡은 시계고, 나는 관심 없어!”|»Ich pfeife auf dein Silber und auf deine alte Uhr da!«⟧ 그가 바란 것은 돈이었다. 내일 학교가 끝나면 아래 시장으로 2마르크를 가져오라고, 안 가져오면 두고 보라고 했다. 용돈도 받지 못하던 내게 2마르크는 백 마르크, 천 마르크만큼이나 까마득한 돈이었다.",
+   "new": "그는 웃으며 그 큰 손으로 시계를 받았다. ⟦“네 은이고 낡은 시계고, 나는 관심 없어!”|»Ich pfeife auf dein Silber und auf deine alte Uhr da!«⟧ 그가 바란 것은 돈이었다. 인디언 책과 장난감 병정, 나침반을 다 주겠다고 해도 그는 침만 뱉었다. 내일 학교가 끝나면 아래 시장으로 2마르크를 가져오라고, 안 가져오면 두고 보라고 했다. 돈이 없다고 하자, 너희 집엔 돈이 넉넉하니 그건 네 일이라고 했다. 용돈도 받지 못하던 내게 2마르크는 백 마르크, 천 마르크만큼이나 까마득한 돈이었다. 가진 것이라곤 어머니 곁 저금통 속, 삼촌들이 다녀갈 때 생긴 동전 몇 닢뿐이었다.",
+   "added": [
+    "그는 웃으며 그 큰 손으로 시계를 받았다.",
+    "인디언 책과 장난감 병정, 나침반을 다 주겠다고 해도 그는 침만 뱉었다.",
+    "돈이 없다고 하자, 너희 집엔 돈이 넉넉하니 그건 네 일이라고 했다.",
+    "가진 것이라곤 어머니 곁 저금통 속, 삼촌들이 다녀갈 때 생긴 동전 몇 닢뿐이었다."
+   ],
+   "basis": [
+    "원전 원문 'Er lächelte und nahm die Uhr in seine große Hand.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Ich habe ein Indianerbuch, und Soldaten, und einen Kompaß. Ich will ihn dir holen.« Kromer zuckte nur mit dem kühnen, bösen Mund und spuckte auf den Boden.' (원작 제1장 「두 세계」)",
+    "원전 원문 '»Es ist Geld genug bei euch im Haus. Das ist deine Sache.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Es gab ein Sparkästlein, das bei meiner Mutter stand, da waren von Onkelbesuchen und solchen Anlässen her ein paar Zehn- und Fünfpfennigstücke drin. Sonst hatte ich nichts.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "시계를 내민 뒤 크로머의 반응이 곧장 대사로 넘어가고, 2마르크를 어디서 구하라는 것인지, ‘나’가 가진 것이 정말 얼마나 없는지(저금통의 동전 몇 닢), 크로머가 어떻게 떠났는지 빠져 있다. 다음 장의 저금통 장면이 갑작스럽지 않게 한다."
+  },
+  {
+   "ch": 2,
+   "p": 15,
+   "old": "⟪⟦우리 집 복도에서는 더 이상 평화와 안전의 냄새가 나지 않았다. 세상이 내 주위에서 무너져 내렸다.|Unsre Hausflur roch nicht mehr nach Frieden und Sicherheit, die Welt brach um mich zusammen.⟧⟫",
+   "new": "그는 한 번 더 침을 뱉고 그림자처럼 사라졌다. ⟪⟦우리 집 복도에서는 더 이상 평화와 안전의 냄새가 나지 않았다. 세상이 내 주위에서 무너져 내렸다.|Unsre Hausflur roch nicht mehr nach Frieden und Sicherheit, die Welt brach um mich zusammen.⟧⟫ 그가 나를 고발하면 아버지도 알게 되고, 어쩌면 경찰까지 올 터였다. 내가 정말로 훔치지 않았다는 건 아무 상관이 없었다. 나는 맹세까지 했다.",
+   "added": [
+    "그는 한 번 더 침을 뱉고 그림자처럼 사라졌다.",
+    "그가 나를 고발하면 아버지도 알게 되고, 어쩌면 경찰까지 올 터였다.",
+    "내가 정말로 훔치지 않았다는 건 아무 상관이 없었다.",
+    "나는 맹세까지 했다."
+   ],
+   "basis": [
+    "원전 원문 'Er schoß mir einen furchtbaren Blick ins Auge, spuckte nochmals aus und war wie ein Schatten verschwunden.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Er würde mich anzeigen, ich war ein Verbrecher, man würde es dem Vater sagen, vielleicht würde sogar die Polizei kommen.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Daß ich gar nicht gestohlen hatte, war ganz ohne Belang.' (원작 제1장 「두 세계」)",
+    "원전 원문 'Ich hatte außerdem geschworen.' (원작 제1장 「두 세계」)"
+   ],
+   "why": "크로머가 떠난 순간이 빠져 있고, 세상이 무너졌다는 말 뒤에 무엇이 두려운지(고발, 아버지, 경찰)와, 훔치지 않았는데도 왜 꼼짝 못 하는지(맹세했기 때문)가 빠져 있다. 장 제목 ‘맹세’의 무게가 여기서 분명해진다."
+  }
+ ]
+}
