@@ -1,0 +1,116 @@
+[
+ {
+  "id": "kf0600",
+  "at": 0,
+  "to": 0,
+  "alt": "창가로 밀어 둔 의자와 열린 안쪽 창문, 창밖은 잿빛 하늘과 땅이 섞인 황무지처럼 흐릿하다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: an armchair pushed against the window sill, the inner window left open; outside, everything is a blur in which grey sky and grey earth merge like a wasteland, the street barely to be guessed. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0601",
+  "at": 1,
+  "to": 1,
+  "alt": "소파 위로 늘어뜨린 홑이불, 그 아래는 완전히 가려져 있다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: the sofa entirely covered by a white bed sheet draped down to the floor in folds, so that whatever is underneath is completely hidden. A bowl on the floor. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0602",
+  "at": 2,
+  "to": 2,
+  "alt": "“그 애한테 가게 해 줘요” — 닫힌 문 앞에서 아버지와 누이에게 붙들린 어머니",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The hallway outside a closed bedroom door: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) struggles toward the door with outstretched arm, held back by Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) and Grete (a slender girl of seventeen in a plain dark dress of about 1912). Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0603",
+  "at": 3,
+  "to": 4,
+  "alt": "빈 벽 앞에서 무거운 장롱을 힘겹게 미는 어머니와 누이",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, the furniture half cleared: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress of about 1912) push a heavy old wardrobe chest across the floor, bent and straining; the walls behind them are bare; the sofa is covered with a white sheet. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0605",
+  "at": 5,
+  "to": 5,
+  "alt": "반쯤 비워진 방, 홀로 남은 낡은 책상",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, nearly emptied: an old worn writing desk stands alone in the middle of the bare floor, scratched from years of homework; marks on the floor where furniture stood; on the bare wall the small gilt-framed picture of the lady in furs. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0606",
+  "at": 6,
+  "to": 6,
+  "alt": "꽃무늬 벽지 위 금빛 액자 쪽을 보고 비명을 지르며 소파로 쓰러지는 어머니, 주먹을 치켜든 누이",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) falls with outstretched arms across the sheet-covered sofa in a faint; Grete (a slender girl of seventeen in a plain dark dress of about 1912) turns toward the flowered wallpaper with a raised fist and a fierce look. The wall and the picture they look at are out of frame. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

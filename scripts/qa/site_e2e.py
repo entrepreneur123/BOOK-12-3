@@ -6,7 +6,11 @@ import hashlib, json, os, random, ssl, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BASE = 'https://qa.oraedoen-munjang.pages.dev' if '--qa' in sys.argv else 'https://oraedoen-munjang.pages.dev'
-KEY = open(f'{R}/build/qa_key').read().strip()
+def _key():
+    # 배포 스크립트와 같은 곳(R2 _qa/key)에서 공용 점검 열쇠를 받는다(세션마다 같은 값)
+    sys.path.insert(0, f'{R}/scripts'); import deploy_site as d
+    k = d.shared_qa_key(f'{R}/build/qa_key'); open(f'{R}/build/qa_key', 'w').write(k); return k
+KEY = _key()
 ctx = ssl.create_default_context(cafile='/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
 def get(path, extra=None):
     req = urllib.request.Request(BASE + path, headers={'X-QA-Key': KEY, 'User-Agent': 'oraedoen-qa', **(extra or {})})
@@ -24,7 +28,10 @@ if '--sample' in sys.argv:
 bad = []
 def one(it):
     p, (k, size) = it
-    st, h, b = get('/' + urllib.request.quote(p))
+    for t in range(3):   # 배포 직후 몇십 초는 옛 배포가 답할 수 있다
+        st, h, b = get('/' + urllib.request.quote(p))
+        if st == 200: break
+        import time; time.sleep(10)
     src = open(f'{R}/app/{p}', 'rb').read()
     if st != 200 or hashlib.sha256(b).digest() != hashlib.sha256(src).digest():
         bad.append((p, st, len(b), len(src)))

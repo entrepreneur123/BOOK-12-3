@@ -1,0 +1,78 @@
+[
+ {
+  "id": "kf0400",
+  "at": 0,
+  "to": 0,
+  "alt": "비 내리는 창밖으로 보이는 길 건너 잿빛 병원 건물과, 아침 식탁, 벽의 소위 사진",
+  "tr": "fade",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Samsa living room: a breakfast table crowded with dishes, on the far wall a framed photograph of a young lieutenant with his hand on his sword, and through the window a long grey-black hospital building across the street with regular windows, big single raindrops falling. No people. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain"
+ },
+ {
+  "id": "kf0401",
+  "at": 1,
+  "to": 2,
+  "alt": "경련하는 어깨 너머로 돌아보며 계단 난간을 붙드는 지배인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The landing outside the flat: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) clings to the stair banister with both hands, looking back over his twitching shoulder with lips drawn back, about to flee down the stairs. His hat and overcoat are not on him. Only the clerk.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0403",
+  "at": 3,
+  "to": 3,
+  "alt": "엎어진 커피 주전자에서 양탄자로 쏟아지는 커피, 식탁 곁에서 놀라 물러서는 어머니",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room: Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts) has sat down on the edge of the laid breakfast table in fright, a large coffee pot knocked over beside her pouring coffee onto the carpet. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the mother.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0404",
+  "at": 4,
+  "to": 4,
+  "alt": "지팡이와 신문을 휘두르며 발을 구르는 아버지, 열린 창으로 바람이 들이쳐 커튼과 신문지가 날린다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room in a gust of wind: Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) stamps his feet and brandishes a walking stick in his right hand and a big newspaper in his left, driving something toward a half-open bedroom door (only darkness is visible in the doorway). Behind him Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts) leans far out of an open window with her face in her hands; curtains fly, newspapers sweep across the floor. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ }
+]
