@@ -1,0 +1,23 @@
+{
+ "_note": "『동물농장』 풀이(gloss) 근거. 본문 낱말은 원전 Gutenberg Australia #0100011의 해당 문장, 설명은 사전·백과(아래 주소)로 확인한 일반 사실만.",
+ "매너 농장": {"src": "Mr. Jones, of the Manor Farm", "ref": "manor = 장원(영주의 저택이 딸린 영지), Oxford/Merriam-Webster 'manor'"},
+ "미들화이트": {"src": "the prize Middle White boar", "ref": "https://en.wikipedia.org/wiki/Middle_White (영국의 흰 돼지 품종)"},
+ "18핸드": {"src": "nearly eighteen hands high", "ref": "https://en.wikipedia.org/wiki/Hand_(unit) (1 hand = 4 inches = 10.16 cm, 말 키는 어깨(기갑)까지)"},
+ "동무": {"src": "Comrades, you have heard already", "ref": "comrade 사전 뜻"},
+ "폐마 도살업자": {"src": "Jones will sell you to the knacker", "ref": "https://en.wikipedia.org/wiki/Knacker (늙거나 쓸모없어진 말을 도살·처리하는 업자)"},
+ "라 쿠카라차": {"src": "something between 'Clementine' and 'La Cucaracha'", "ref": "https://en.wikipedia.org/wiki/La_Cucaracha (스페인어권·멕시코 민요), https://en.wikipedia.org/wiki/Oh_My_Darling,_Clementine (미국 민요)"},
+ "6호 산탄": {"src": "a charge of number 6 shot", "ref": "https://en.wikipedia.org/wiki/Shotgun_shell (번호가 클수록 잔 알갱이, 작은 사냥감용)"},
+ "버크셔": {"src": "Berkshire boar, the only Berkshire on the farm", "ref": "https://en.wikipedia.org/wiki/Berkshire_pig (버크셔 지방 원산의 검은 돼지 품종)"},
+ "아마씨 깻묵": {"src": "lump sugar and linseed cake grew on the hedges", "ref": "linseed cake = 아마씨 기름을 짜고 남은 덩어리, 가축 사료 (https://en.wikipedia.org/wiki/Linseed_meal)"},
+ "한여름 축일 전날": {"src": "On Midsummer's Eve, which was a Saturday", "ref": "https://en.wikipedia.org/wiki/Midsummer (잉글랜드의 Midsummer Day = 6월 24일 성 요한 축일, 그 전날 밤이 Midsummer Eve)"},
+ "브뤼셀 카펫": {"src": "the Brussels carpet", "ref": "https://en.wikipedia.org/wiki/Brussels_carpet (고리 털 카펫, 브뤼셀에서 유래)"},
+ "빅토리아 여왕": {"src": "the lithograph of Queen Victoria", "ref": "재위 1837~1901 (63년)"},
+ "율리우스 카이사르": {"src": "an old book of Julius Caesar's campaigns", "ref": "『갈리아 전기』 등 직접 남긴 전쟁 기록"},
+ "신사 농부": {"src": "an easy-going gentleman farmer who spent most of his time in fishing or hunting", "ref": "gentleman farmer 사전 뜻 + 원문 묘사"},
+ "중산모": {"src": "wearing an old bowler hat of Mr. Jones's", "ref": "https://en.wikipedia.org/wiki/Bowler_hat"},
+ "자발적 시위": {"src": "Napoleon had commanded that once a week there should be held something called a Spontaneous Demonstration", "ref": "원문"},
+ "아교": {"src": "Horse Slaughterer and Glue Boiler", "ref": "아교 = 동물 가죽·뼈를 고아 만든 접착제(표준국어대사전)"},
+ "물결무늬 비단": {"src": "the watered silk dress", "ref": "https://en.wikipedia.org/wiki/Moire_(fabric)"},
+ "하급 계급": {"src": "we have our lower classes!", "ref": "원문 문맥"},
+ "스페이드 에이스": {"src": "Napoleon and Mr. Pilkington had each played an ace of spades simultaneously", "ref": "카드 한 벌(52장)에 한 장"}
+}
