@@ -1,0 +1,75 @@
+{
+ "_doc": "『파우스트 1·2』 인물·장소 고정 묘사(생성 프롬프트에 글자 그대로 되풀이). 원전(PG #2229)에 있는 외모만 쓰고, 없는 것은 16세기 독일의 수수한 옷차림으로 둔다. src = 원전 근거. 파우스트는 마녀의 약을 마시기 전(faust_old, 1~7장)과 뒤(faust_young, 8장~)를 나눈다. 메피스토펠레스는 5장 떠돌이 학생 차림, 6장부터 귀족 도련님 차림(6장 학생 장면만 파우스트의 긴 옷과 모자). 그레트헨의 어머니는 무대에 나오지 않으므로 그리지 않는다. 『파우스트 2』도 이 파일을 이어 쓴다.",
+ "faust_old": {
+  "en": "Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap)",
+  "src": "»bei meinem langen Bart«, »Ich bin zu alt, um nur zu spielen«, »Wohl dreißig Jahre mir vom Leibe?«, »gib mir deinen Rock und Mütze« / »in Fausts langem Kleide«"
+ },
+ "faust_young": {
+  "en": "Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side)",
+  "src": "마녀의 약으로 서른 해를 덜어 냄; 외모 묘사 없음 → 시대의 수수한 옷. 칼은 발렌틴 장면 »Heraus mit Eurem Flederwisch!«"
+ },
+ "mephisto_scholar": {
+  "en": "Mephistopheles disguised as a wandering scholar (a lean man with a sharp, mocking face, in a plain dark travelling student's coat)",
+  "src": "»gekleidet wie ein fahrender Scholastikus«"
+ },
+ "mephisto": {
+  "en": "Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot)",
+  "src": "»In rotem, goldverbrämtem Kleide, Das Mäntelchen von starrer Seide, Die Hahnenfeder auf dem Hut, Mit einem langen, spitzen Degen«, »Was hinkt der Kerl auf einem Fuß?«, »vorm roten Wams … die Hahnenfeder«"
+ },
+ "poodle": {
+  "en": "a black poodle",
+  "src": "»Siehst du den schwarzen Hund«, »Für einen Pudel«"
+ },
+ "wagner_night": {
+  "en": "Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a dressing gown and a nightcap, holding a lamp)",
+  "src": "»Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand«"
+ },
+ "wagner": {
+  "en": "Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap)",
+  "src": "나이·외모 묘사 없음 → 조수로서 수수한 학자 옷"
+ },
+ "gretchen": {
+  "en": "Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework)",
+  "src": "»Der Lippe Rot, der Wange Licht«, »Wie sie die Augen niederschlägt«, »ihre Zöpfe flechtend und aufbindend«, »Sie ist so garstig, ist so rauh!« (손, 4600), 하녀 없이 집안일(4633~)"
+ },
+ "marthe": {
+  "en": "Marthe Schwerdtlein, Gretchen's neighbour (a middle-aged townswoman in a plain dark dress and a white cap)",
+  "src": "외모 묘사 없음, 집 나간 남편이 있는 이웃(4189~) → 시대의 수수한 옷"
+ },
+ "valentin": {
+  "en": "Valentin, Gretchen's brother, a soldier (a sturdy young man with a beard, in a soldier's buff coat and boots, a sword at his side)",
+  "src": "»Valentin, Soldat, Gretchens Bruder«, »streiche lächelnd meinen Bart«"
+ },
+ "lieschen": {
+  "en": "Lieschen, a young townswoman carrying a water jug (plain dress, white apron)",
+  "src": "»Gretchen und Lieschen mit Krügen«"
+ },
+ "witch": {
+  "en": "the old witch of the kitchen (a gaunt old woman, wild grey hair, ragged dark clothes, holding a skimming ladle)",
+  "src": "»Gerippe! Scheusal du!«, »mit dem Schaumlöffel«"
+ },
+ "monkeys": {
+  "en": "long-tailed monkeys (a female skimming the cauldron, a male and young ones warming themselves by the fire)",
+  "src": "»Eine Meerkatze sitzt bei dem Kessel … Der Meerkater mit den Jungen sitzt darneben und wärmt sich«"
+ },
+ "earth_spirit": {
+  "en": "the Earth Spirit, a vast, indistinct, terrible presence shaped of reddish flame, no clear human body",
+  "src": "»Es zuckt eine rötliche Flamme, der Geist erscheint in der Flamme«, »Schreckliches Gesicht!«, »Flammenbildung«"
+ },
+ "study": {
+  "en": "Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair",
+  "src": "»In einem hochgewölbten, engen gotischen Zimmer … am Pulte«, »Bücherhauf, den Würme nagen, Staub bedeckt … Mit Gläsern, Büchsen rings umstellt, Mit Instrumenten vollgepfropft, Urväter Hausrat«, »Tiergeripp und Totenbein«, »Trüb durch gemalte Scheiben«, »hohler Schädel«"
+ },
+ "gretchen_room": {
+  "en": "Gretchen's small, clean room: a bed with a curtain, a leather armchair beside the bed, a clothes chest (wardrobe) that locks, a small mirror, a table with a cloth, sand strewn on the floor, a window",
+  "src": "»Ein kleines reinliches Zimmer«, »auf den ledernen Sessel am Bette«, »Er hebt einen Bettvorhang auf«, »Schrein«, »Den Teppich auf den Tisch … den Sand zu deinen Füßen«, »sie macht das Fenster auf«, »tritt vor den Spiegel«"
+ },
+ "zwinger": {
+  "en": "a narrow lane inside the town wall; in a niche of the wall a devotional image of the Sorrowful Mother (Mater dolorosa) with a sword in her heart, flower jugs in front of it",
+  "src": "»In der Mauerhöhle ein Andachtsbild der Mater dolorosa, Blumenkruge davor«, »Das Schwert im Herzen«"
+ },
+ "prison": {
+  "en": "a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp",
+  "src": "»vor einem eisernen Türchen«, »hinter dieser feuchten Mauer«, »Die Ketten klirren hört, das Stroh, das rauscht«, »mit einem Bund Schlüssel und einer Lampe«"
+ }
+}

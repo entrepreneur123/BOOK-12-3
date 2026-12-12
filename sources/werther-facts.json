@@ -1,0 +1,41 @@
+{
+ "_doc": "『젊은 베르테르의 슬픔』 after.facts·intro의 바깥 사실 근거(2026-12-12 웹 확인).",
+ "items": [
+  {
+   "fact": "1774년 지은이 이름 없이 처음 출간, 1787년 괴셴판 『괴테 저작집』 1권에 고친 판",
+   "src": [
+    "https://en.wikipedia.org/wiki/The_Sorrows_of_Young_Werther",
+    "https://sites.google.com/site/germanliterature/18th-century/goethe/goethe-prose-fiction/werther",
+    "Goethe's Schriften. Erster Band. Leipzig: Georg Joachim Göschen, 1787 (deutsche-digitale-bibliothek 목록)"
+   ]
+  },
+  {
+   "fact": "1772년 베츨라어, 샤를로테 부프와 약혼자 케스트너; 예루살렘이 1772년 10월 말 케스트너에게 빌린 권총으로 자살, 케스트너의 편지가 소설의 직접적 계기",
+   "src": [
+    "https://en.wikipedia.org/wiki/Karl_Wilhelm_Jerusalem",
+    "https://en.wikipedia.org/wiki/Jerusalemhaus",
+    "https://www.wetzlar.de/microsite/en/Discovering/jerusalemhaus.php"
+   ]
+  },
+  {
+   "fact": "필립스 1974 ‘베르테르 효과’; Niederkrotenthaler 외 2010 British Journal of Psychiatry 197:234-243 ‘파파게노 효과’(오스트리아 빈 의대)",
+   "src": [
+    "https://www.cambridge.org/core/journals/the-british-journal-of-psychiatry/article/role-of-media-reports-in-completed-and-prevented-suicide-werther-v-papageno-effects/DFF62CAE7A44147EE9CAB4DFB50B49F0",
+    "https://www.meduniwien.ac.at/web/en/about-us/news/detail/meduni-vienna-study-shows-prevention-of-suicides-due-to-media/"
+   ]
+  },
+  {
+   "fact": "괴테 1749년 8월 28일생 → 1774년 출간 때 스물다섯 살, 1832년 사망(전 세계 저작권 만료)",
+   "src": [
+    "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+   ]
+  },
+  {
+   "fact": "판본: PG #2407·#2408은 ‘Hamburger Ausgabe, Band 6’ 전자본으로, 1787년 판에만 있는 머슴 이야기(2부 9월 4일 편지, 엮은이 보고의 살인)가 들어 있음 → 1787년 개정판의 글. PG 오자: 10월 10일 ‘den Humor verdrängt’(괴테 원문 ‘den Homer’) — 본문은 인용하지 않고 ‘호메로스 대신 오시안’으로 옮김. ‘aus dem Diemste’, ‘[sten’ 같은 오자 구절은 인용하지 않음. 1부 앞의 엮은이 머리말은 이 전자본에 없어 쓰지 않음.",
+   "src": [
+    "https://www.gutenberg.org/ebooks/2407",
+    "https://www.gutenberg.org/ebooks/2408"
+   ]
+  }
+ ]
+}

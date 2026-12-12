@@ -1,0 +1,156 @@
+[
+ {
+  "id": "f10600",
+  "at": 0,
+  "to": 0,
+  "alt": "흐린 낮의 서재, 금테 붉은 옷에 수탉 깃털 모자를 쓰고 들어서는 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Through the door on the right enters Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot), sweeping off his hat with a flourish; at the desk on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) looks up wearily. Wide view. Draw only the people and things named here; no other people.",
+  "check": "6장부터 메피스토는 귀족 도련님 차림: »In rotem, goldverbrämtem Kleide, Das Mäntelchen von starrer Seide, Die Hahnenfeder auf dem Hut, Mit einem langen, spitzen Degen«. 날: 원전에 시각 없음 → 색유리로 흐린 낮빛(가정). 뿔·꼬리 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es klopft? Herein! Wer will mich wieder plagen?« »Ich bin’s.« »In rotem, goldverbrämtem Kleide, Das Mäntelchen von starrer Seide, Die Hahnenfeder auf dem Hut,«"
+ },
+ {
+  "id": "f10601",
+  "at": 1,
+  "to": 1,
+  "alt": "일어서서 삶을 저주하는 늙은 파우스트와 비스듬히 기대선 메피스토펠레스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.1,
+    0.18,
+    0.46,
+    0.85
+   ]
+  },
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Closer: on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands with one fist raised, cursing bitterly; on the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) leans against the desk with folded arms, amused. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "구도: 파우스트 왼쪽(말하는 사람), 메피스토 오른쪽. 갈색 즙 잔은 언급만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Entbehren sollst du! sollst entbehren!« »Und doch hat jemand einen braunen Saft, In jener Nacht, nicht ausgetrunken.« »Und Fluch vor allen der Geduld!«"
+ },
+ {
+  "id": "f10602",
+  "at": 2,
+  "to": 2,
+  "alt": "가슴에 손을 얹고 길동무가 되겠다고 청하는 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.65,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.52,
+    0.18,
+    0.9,
+    0.85
+   ]
+  },
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. On the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) bows with a hand on his chest, offering his service; on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) listens, unmoved, one hand on the desk. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "구도 그대로(파우스트 왼쪽, 메피스토 오른쪽). 저세상은 말뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bin ich dein Diener, bin dein Knecht!« »Aus dieser Erde quillen meine Freuden, Und diese Sonne scheinet meinen Leiden;«"
+ },
+ {
+  "id": "f10603",
+  "at": 3,
+  "to": 3,
+  "alt": "책상을 사이에 두고 손을 맞부딪쳐 내기를 맺는 파우스트와 메피스토펠레스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Across the corner of the desk Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) and Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) strike hands to seal the wager, Faust's face set and grim, Mephistopheles smiling. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Die Wette biet ich!« »Topp!« »Und Schlag auf Schlag!« → 손을 맞부딪침. 조종·멈춘 시계는 말뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Wette biet ich!« »Topp!« »Und Schlag auf Schlag! Werd’ ich zum Augenblicke sagen: Verweile doch! du bist so schön!«"
+ },
+ {
+  "id": "f10604",
+  "at": 4,
+  "to": 4,
+  "alt": "메피스토펠레스가 내민 작은 종이에 펜으로 서명하는 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. At the desk Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) bends to sign a small sheet of paper with a pen; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) holds the sheet flat with one finger, watching closely. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Ist doch ein jedes Blättchen gut.« »Du unterzeichnest dich mit einem Tröpfchen Blut.« 피·상처·핏방울은 그리지 않는다(서명하는 몸짓만). 종이에 읽히는 글씨 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Du unterzeichnest dich mit einem Tröpfchen Blut.« »Blut ist ein ganz besondrer Saft.« »Nur rastlos betätigt sich der Mann.«"
+ },
+ {
+  "id": "f10605",
+  "at": 5,
+  "to": 5,
+  "alt": "파우스트가 옆문으로 나가는 사이, 파우스트의 긴 옷과 모자를 걸치는 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. In the middle Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) is pulling on Faust's long dark scholar's gown over his red coat and setting the dark cap on his head; on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) goes out through a side door. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Komm, gib mir deinen Rock und Mütze« → 메피스토가 파우스트의 긴 옷과 모자를 걸침(붉은 옷은 깃에만 보이게). 학생은 아직 복도(그리지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Komm, gib mir deinen Rock und Mütze;« »Und rings umher liegt schöne grüne Weide.«"
+ },
+ {
+  "id": "f10606",
+  "at": 6,
+  "to": 6,
+  "alt": "파우스트의 긴 옷과 모자를 걸친 메피스토펠레스 앞에서 기념첩을 내미는 신입 학생",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {
+   "6": [
+    0.5,
+    0.15,
+    0.9,
+    0.85
+   ]
+  },
+  "scene": "Another day in the study: dull daylight coming in dimly through the painted window panes. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. At the desk on the right sits Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot), here wearing over his own clothes Faust's long dark scholar's gown and dark cap, buttoned so that only a little of the red coat shows at the collar, posing as a learned professor, writing a line into a small album; on the left a young student newly come to the town (a shy, eager youth in a plain dark student's coat, his cap in his hand) bows and holds the album out. Faust is not in the room. Wide view. Draw only the people and things named here; no other people.",
+  "check": "작업 지시: 6장 학생 장면의 메피스토는 고정 묘사(붉은 옷) 위에 파우스트의 긴 옷과 모자 »in Fausts langem Kleide«. 학생 외모는 원전에 없음 → 수수한 학생 옷. 기념첩: »Ich muß Euch noch mein Stammbuch überreichen«; 읽히는 글씨 금지. 문단 끝의 외투 비행은 다음 장에 맡기고 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich muß Euch noch mein Stammbuch überreichen,« »Grau, teurer Freund, ist alle Theorie, Und grün des Lebens goldner Baum.« »Wir sehn die kleine, dann die große Welt.«"
+ }
+]

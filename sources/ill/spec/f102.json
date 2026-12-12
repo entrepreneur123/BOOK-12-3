@@ -1,0 +1,135 @@
+[
+ {
+  "id": "f10200",
+  "at": 0,
+  "to": 0,
+  "alt": "달빛 드는 높은 궁륭의 고딕식 서재, 책상 앞 의자에서 뒤척이는 늙은 학자 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Night, full moonlight falling dimly through the painted window panes, a small oil lamp burning on the desk. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. In the middle ground Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) sits restlessly in his armchair at the tall desk, turned half away from the open books, one hand gripping the armrest. Wide view, Faust small among the towering books. Draw only the people and things named here; no other people.",
+  "check": "»In einem hochgewölbten, engen gotischen Zimmer Faust, unruhig auf seinem Sessel am Pulte.« 밤: 2문단에 보름달빛(»voller Mondenschein«), 책상의 흐린 등잔(»die trübe Lampe«). 해골·짐승 뼈는 장소 묘사대로 선반에 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In einem hochgewölbten, engen gotischen Zimmer Faust, unruhig auf seinem Sessel am Pulte.« »Habe nun, ach! Philosophie, Juristerei und Medizin, Und leider auch Theologie«"
+ },
+ {
+  "id": "f10201",
+  "at": 1,
+  "to": 1,
+  "alt": "책 더미 사이에서 일어서 책장을 등지고 선 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night, full moonlight falling dimly through the painted window panes, a small oil lamp burning on the desk. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Closer: Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) has risen from the chair and stands between the heaped books with his back to the shelves, his hands hanging empty, looking at nothing. A few old books lie open on the desk beside the lamp. Wide view, Faust fairly small. Draw only the people and things named here; no other people.",
+  "check": "1문단과 같은 밤·같은 방·같은 옷. 정령·마법은 아직 말뿐이므로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es möchte kein Hund so länger leben!« »Daß ich erkenne, was die Welt Im Innersten zusammenhält,«"
+ },
+ {
+  "id": "f10202",
+  "at": 2,
+  "to": 2,
+  "alt": "색유리 창 너머 보름달을 올려다보는 파우스트, 둥근 천장까지 쌓인 책과 해골",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.62,
+   0.42
+  ],
+  "shots": {},
+  "scene": "Night, full moonlight falling dimly through the painted window panes, a small oil lamp burning on the desk. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands at the tall window of painted glass panes and looks up at the full moon, which shows dim and blurred through the coloured glass; behind him the narrow room, books heaped to the vault, glass vessels, an animal skeleton and a skull on a shelf. Wide view, Faust small at the window. Draw only the people and things named here; no other people.",
+  "check": "보름달: »O sähst du, voller Mondenschein«. 빛은 색유리로 흐려진다: »Trüb durch gemalte Scheiben«. 산꼭대기·동굴·정령은 그의 바람일 뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»O sähst du, voller Mondenschein, Zum letztenmal auf meine Pein,« »Weh! steck ich in dem Kerker noch? Verfluchtes dumpfes Mauerloch, Wo selbst das liebe Himmelslicht Trüb durch gemalte Scheiben bricht!«"
+ },
+ {
+  "id": "f10203",
+  "at": 3,
+  "to": 3,
+  "alt": "책상에 펼친 낡은 책, 대우주의 표지가 희미하게 빛나는 쪽을 들여다보는 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Night, full moonlight falling dimly through the painted window panes, a small oil lamp burning on the desk. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. At the desk Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) bends over a large old handwritten book lying open; on the open page an ink diagram of the macrocosm — concentric circles, a few stars and fine connecting lines — glows faintly, lighting his face from below. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Er schlägt das Buch auf und erblickt das Zeichen des Makrokosmus.« 노스트라다무스의 책. 하늘의 힘·황금 두레박은 표지에서 본 환상 → 그리지 않는다(표지만 은은히 빛남). 표지에 글자·실제 기호를 쓰지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Von Nostradamus’ eigner Hand,« »(Er schlägt das Buch auf und erblickt das Zeichen des Makrokosmus.)« »Bin ich ein Gott? Mir wird so licht!«"
+ },
+ {
+  "id": "f10204",
+  "at": 4,
+  "to": 4,
+  "alt": "달이 구름에 가리고 등불이 꺼져 가는 서재, 붉은 불꽃 속에 나타난 땅의 정령과 얼굴을 돌린 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same night, but clouds have covered the moon: the painted window is now dark, the small lamp on the desk has shrunk to a dying glow. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. In the dark room a reddish flame flares up from the floor beside the desk, and in it appears the Earth Spirit, a vast, indistinct, terrible presence shaped of reddish flame, no clear human body. On the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) turns his face away, one arm raised against the glare, the open book in his other hand. Red light and deep shadow. Wide view. Draw only the people and things named here; no other people.",
+  "check": "전환: »Es wölkt sich über mir— Der Mond verbirgt sein Licht— Die Lampe schwindet!« → 달빛 없음, 등잔 거의 꺼짐. 정령은 »rötliche Flamme« 속의 불꽃 형체 — 뿔·날개·발톱 달린 악마로 그리지 말 것, 또렷한 사람 몸도 아님. 파우스트는 얼굴을 돌림(»Schreckliches Gesicht!«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es wölkt sich über mir— Der Mond verbirgt sein Licht— Die Lampe schwindet!« »(Er faßt das Buch und spricht das Zeichen des Geistes geheimnisvoll aus. Es zuckt eine rötliche Flamme, der Geist erscheint in der Flamme.)« »Schreckliches Gesicht!«"
+ },
+ {
+  "id": "f10205",
+  "at": 5,
+  "to": 5,
+  "alt": "붉은 불꽃의 형체 앞에서 버티고 선 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same dark night room, moon hidden, lamp almost out. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. the Earth Spirit, a vast, indistinct, terrible presence shaped of reddish flame, no clear human body towers over the desk, filling the upper half of the room with red flame. Before it, small, Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) now stands upright, facing the flame with clenched hands. Red light on his face, the rest of the room in deep shadow. Wide view. Draw only the people and things named here; no other people.",
+  "check": "4문단과 같은 어둠(달·등불 없음). 정령은 불꽃 모양 그대로(»Flammenbildung«). 파우스트의 옷·모자 그대로.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Soll ich dir, Flammenbildung, weichen? Ich bin’s, bin Faust, bin deinesgleichen!« »So schaff ich am laufenden Webstuhl der Zeit Und wirke der Gottheit lebendiges Kleid.«"
+ },
+ {
+  "id": "f10206",
+  "at": 6,
+  "to": 6,
+  "alt": "정령이 사라진 어두운 서재, 주저앉은 파우스트와 문틈의 등불 빛",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.6
+  ],
+  "shots": {},
+  "scene": "The same night room, now almost dark: the flame is gone, the moon still hidden, the lamp a dull ember. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) has sunk down beside his chair at the desk, his head bowed. On the right the heavy door, a thin line of yellow lamplight showing beneath it from the passage outside. Wide view, Faust small. Draw only the people and things named here; no other people.",
+  "check": "»(verschwindet)« / »FAUST (zusammenstürzend).«(주저앉음). 문 밖 불빛은 다음 장에 등잔을 들고 들어오는 바그너의 것(»Wagner … eine Lampe in der Hand«) — 바그너 자신은 아직 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Du gleichst dem Geist, den du begreifst, Nicht mir!« »Nicht dir? Wem denn? Ich Ebenbild der Gottheit! Und nicht einmal dir!«"
+ }
+]

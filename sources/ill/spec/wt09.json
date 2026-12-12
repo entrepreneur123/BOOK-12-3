@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wt0900",
+  "at": 0,
+  "to": 0,
+  "alt": "여름 저녁, 창밖 정원에서 로테의 허리를 안은 알베르트를 바라보는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer to autumn 1772. A summer evening 1772. Through a window, seen from behind Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig): in the garden Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) puts his arm around the waist of Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) (now his wife, a ring on her hand). Distant, gentle. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»wenn Albert sie um den schlanken Leib faßt«"
+ },
+ {
+  "id": "wt0901",
+  "at": 1,
+  "to": 1,
+  "alt": "보리수 아래, 사과를 건네는 수척한 어머니와 서 있는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer to autumn 1772. August 1772 under the Wahlheim lime trees. a young village woman, the schoolmaster's daughter, in a plain skirt, apron and kerchief, a small basket on her arm, looking downcast, offers a few apples to Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig); her eldest boy beside her. No baby. Draw only the people and things named here; no other people.",
+  "check": "막내 한스는 죽었음: 아기 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der älteste Junge lief mir entgegen« »sie bat mich, einige Äpfel anzunehmen«"
+ },
+ {
+  "id": "wt0902",
+  "at": 2,
+  "to": 2,
+  "alt": "이른 가을, 물든 나무 아래 길에서 머슴과 마주 선 베르테르",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer to autumn 1772. Early September, the leaves turning yellow and some trees already bare. On a country road towards another village Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) talks with a young farmhand of the 1770s in a coarse linen shirt, waistcoat and breeches, who looks sad and shy. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wie die Natur sich zum Herbste neigt ... Meine Blätter werden gelb« »Gestern traf ich ihn von ungefähr auf dem Wege nach einem andern Dorfe«"
+ },
+ {
+  "id": "wt0903",
+  "at": 3,
+  "to": 3,
+  "alt": "로테의 방, 어깨 위 카나리아와 얼굴을 돌린 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer to autumn 1772. September, Lotte's room with a mirror. A canary sits on the hand of Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) (a wedding ring on her finger); Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig), in a new blue tailcoat and yellow waistcoat, turns his face away. Only these two. Draw only the people and things named here; no other people.",
+  "check": "입맞춤 장면 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Kanarienvogel flog von dem Spiegel ihr auf die Schulter« »Ich kehrte das Gesicht weg« »einen machen lassen ganz wie den vorigen«"
+ },
+ {
+  "id": "wt0904",
+  "at": 4,
+  "to": 4,
+  "alt": "베어진 호두나무 그루터기만 남은 목사관 마당",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer to autumn 1772. September 1772. The parsonage yard of St.: where two tall walnut trees stood, only two fresh stumps and cut branches; the bench before the door empty; an old village schoolmaster stands by with Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig). Bare, bright. Draw only the people and things named here; no other people.",
+  "check": "호두나무는 반드시 베어진 상태.",
+  "w": 1280,
+  "h": 853,
+  "src": "»daß sie abgehauen worden« »Du kennst die Nußbäume, unter denen ich bei dem ehrlichen Pfarrer zu St... mit Lotten gesessen«"
+ },
+ {
+  "id": "wt0905",
+  "at": 5,
+  "to": 5,
+  "alt": "10월, 로테 집 옆방에서 홀로 앉은 베르테르와 반쯤 열린 문",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer to autumn 1772. October afternoon. A side room in Albert and Lotte's house: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits alone holding a pen, not writing; around him Lotte's clothes on a chair, Albert's papers, an inkwell; through the half-open door two women talking, only suggested. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich ging herein ins Nebenzimmer, ein Buch zu nehmen« »rings um mich Lottens Kleider und Alberts Skripturen und diese Möbeln ... sogar diesem Dintenfaß«"
+ }
+]
