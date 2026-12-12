@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm1000",
+  "at": 0,
+  "to": 0,
+  "alt": "너도밤나무 풀밭의 소풍, 햄릿 결투를 연습하는 빌헬름과 라에르테스, 덤불에서 오른 총연기",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same fine day late in the year, early afternoon. a large, gently sloping forest meadow on a height, surrounded and shaded by fine beech trees, a walled-in spring, and on the other side a far view through ravines and wooded ridges to villages and mills in the valleys, little towns on the plain and distant mountains; the players' carriages and horses at the edge, a small campfire. Pots stand by the small fire; the players sit in groups under the trees and bushes. In the middle of a ring of onlookers Wilhelm Meister dressed in his self-made 'Prince Harry' wanderer's costume (a short waistcoat with a short cloak thrown over it, long knitted breeches and laced boots, a handsome silk sash round his waist, no neckcloth but strips of muslin sewn to his shirt like a broad antique ruff-collar, Mariane's silk neckerchief loosely knotted beneath it, a round hat with a coloured ribbon and a large feather, his hair cut short) and Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) fence with rapiers, rehearsing the duel from Hamlet. At the edge of the meadow a puff of gun smoke rises from the nearest thicket, and a few armed men, small and indistinct, break out of the trees toward the grazing horses and the loaded carriages. Among the onlookers: Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels), Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp), Friedrich, Philine's blond serving boy (a lad of the 1770s in a white jacket, sometimes with a hairdresser's apron tied round him), Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s) (visibly pregnant). Wide landscape, all figures small. Only these people: Wilhelm, Laertes, Philine, Mignon, the Harper, Friedrich, Melina, Madame Melina, and a few small indistinct armed men at the far edge; no other people. Draw only the people and things named here; no other people.",
+  "check": "총에 맞는 순간·피·쓰러지는 모습 금지. 무장한 자들은 멀리 작게, 얼굴 없음. 모닥불(냄비)이 보이게. 빌헬름은 아직 다치기 전의 해리 왕자 차림.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Einige Töpfe standen beim Feuer, gruppenweise lagerte sich die Gesellschaft unter den Bäumen« »Wilhelm und Laertes griffen zu den Rapieren … Sie wollten den Zweikampf darstellen, in welchem Hamlet und sein Gegner ein so tragisches Ende nehmen … Man schloß einen Kreis um sie her« »Auf einmal aber fiel im nächsten Busche ein Schuß … bewaffnete Leute, die auf den Ort zudrangen, wo die Pferde nicht weit von den bepackten Kutschen ihr Futter einnahmen« (4권 5장)"
+ },
+ {
+  "id": "wm1001",
+  "at": 1,
+  "to": 1,
+  "alt": "텅 빈 풀밭, 필리네의 무릎을 베고 누운 다친 빌헬름과 그의 발치에서 우는 미뇽, 흩어진 상자들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Later the same afternoon, the beech meadow now deserted. Wilhelm Meister wounded (short-cropped hair, his head bandaged where a sabre blow split his hat, a bandage over the wound between his chest and left arm, his coat sleeve cut open, lying pale on the ground or on a litter, covered with a wide man's greatcoat) — at this moment not yet covered by any greatcoat, his wounds hastily bound with moss and a neckerchief — lies stretched out with his head in the lap of Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels), who sits on the grass with her back against her own trunk, still locked and undamaged, bending her face over his. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons kneels at his feet, her hair loose and dishevelled with only faint dark traces, weeping and clasping his feet. All around on the grass lie broken chests, split trunks, slashed travelling bags and scattered small belongings; the Harper's damaged harp, a few strings broken, leans against a beech trunk. Wide view of the empty meadow, the three figures small. Only these people: Wilhelm, Philine and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "피는 아주 옅게(상처를 그리지 않음). 외투는 아직 없음(다음 그림에서 아마존이 덮어 줌). 필리네의 트렁크는 멀쩡함. 하프는 나무에 기대 있고 노인은 없음. 다른 일행 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»fand er sich in Philinens Schoß … Sie saß auf dem Rasen« »Mignon kniete mit zerstreuten, blutigen Haaren an seinen Füßen und umfaßte sie mit vielen Tränen« »Nachher verband man ihn mit Schwamm und Moos, Philine hatte dazu ihr Halstuch hergegeben« »daß Philine mit dem Rücken gegen ihren Koffer saß, der noch ganz wohl verschlossen und unbeschädigt aussah« »zerbrochene Kasten, zerschlagene Koffer, zerschnittene Mantelsäcke« »Der Harfner hatte sein beschädigtes Instrument an einen Baum gelehnt« (4권 5장)"
+ },
+ {
+  "id": "wm1002",
+  "at": 2,
+  "to": 2,
+  "alt": "저녁 무렵 덤불 사이에서 백마를 타고 나타난 아마존과 뒤따르는 숙부·기사·경기병",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening coming on, soft fading light in the beech wood. Out of the bushes at the edge of the meadow rides the beautiful Amazon (a young noblewoman on a white horse, with gentle, noble, quiet, compassionate features, wrapped in a wide man's greatcoat borrowed against the cool evening air; when she takes it off, a fine slender figure in a riding dress), reining in beside the strange group on the grass; behind her among the trees come the Amazon's elderly uncle (a dry, serious old gentleman of the 1770s-80s in a travelling coat and hat), several gentlemen on horseback, grooms, servants and a troop of hussars; carriages slowly climb the slope behind them. On the grass Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) still holds the head of Wilhelm Meister wounded (short-cropped hair, his head bandaged where a sabre blow split his hat, a bandage over the wound between his chest and left arm, his coat sleeve cut open, lying pale on the ground or on a litter, covered with a wide man's greatcoat) in her lap; he gazes up at the rider. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons stands nearby. Wide landscape, the riders and the group small. Only these people: the Amazon, her uncle, a few gentlemen on horseback, grooms, servants and hussars, Philine, Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "아마존은 이름·문장 없음, 얼굴 작게·옆모습. 저녁빛은 은은하게(영화 같은 역광 테두리 금지). 외투는 아직 아마존이 걸치고 있음. 습격자 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»aus den Büschen, auf einem Schimmel reitend, ein Frauenzimmer …, die von einem ältlichen Herrn und einigen Kavalieren begleitet wurde; Reitknechte, Bedienten und ein Trupp Husaren folgten nach« »›Ist es Ihr Mann?‹ fragte sie Philinen« »Ein weiter Mannsüberrock … gegen die Einflüsse der kühlen Abendluft« (4권 6장)"
+ },
+ {
+  "id": "wm1003",
+  "at": 3,
+  "to": 3,
+  "alt": "외투를 벗어 다친 빌헬름에게 덮어 주는 아마존, 곁에서 상처를 보는 외과의",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same evening, cool fading light. On the meadow the beautiful Amazon (a young noblewoman on a white horse, with gentle, noble, quiet, compassionate features, wrapped in a wide man's greatcoat borrowed against the cool evening air; when she takes it off, a fine slender figure in a riding dress) has taken off the greatcoat and bends to lay a wide man's greatcoat gently over Wilhelm Meister wounded (short-cropped hair, his head bandaged where a sabre blow split his hat, a bandage over the wound between his chest and left arm, his coat sleeve cut open, lying pale on the ground or on a litter, covered with a wide man's greatcoat), whose left coat sleeve has just been cut open; the surgeon (a stocky man of the 1770s with rough manners but a light hand, carrying a small case and a leather bag of instruments) kneels at his side; the Amazon's elderly uncle (a dry, serious old gentleman of the 1770s-80s in a travelling coat and hat) stands drily a step away; Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) has risen and stands aside. In Wilhelm's dazed eyes a faint, soft brightness seems to spread round the lady — subtle and painterly, no halo ring, no rim light. Wide view, the figures small. Only these people: the Amazon, the surgeon, the uncle, Philine and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "빛은 빌헬름의 환각으로 은은하게만(후광 고리·역광 테두리 금지). 외과의가 총알을 빼는 순간·상처·피는 그리지 않음. 아마존 얼굴 작게·옆모습. 미뇽은 이 그림에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie zog sogleich den überrock aus … Sie trat näher herzu und legte den Rock sanft über ihn« »als sei ihr Haupt mit Strahlen umgeben und über ihr ganzes Bild verbreite sich nach und nach ein glänzendes Licht« »Der Chirurgus schnitt eben den linken ärmel auf« (4권 6장)"
+ },
+ {
+  "id": "wm1004",
+  "at": 4,
+  "to": 4,
+  "alt": "밤의 비좁은 마을 여관방, 붕대 감은 머리를 들고 손을 내미는 빌헬름과 아무도 잡지 않는 손, 트렁크에 앉아 호두를 까는 필리네",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night. The single small, overcrowded room of a village inn: some people lie on straw, others sit on benches, some are pressed behind the stove; the dim light of one candle. In a corner, on a table pushed against the wall, lies Wilhelm Meister wounded (short-cropped hair, his head bandaged where a sabre blow split his hat, a bandage over the wound between his chest and left arm, his coat sleeve cut open, lying pale on the ground or on a litter, covered with a wide man's greatcoat), the wide greatcoat over him; he raises his bandaged head and holds out his hand — no one takes it. Beside the table Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) sits on her own trunk, cracking nuts from her pocket. Facing him, sullen and ashamed: Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses), the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig); by the door the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) and Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons. Wide view, faces small. Only these people: Wilhelm, Philine, Melina, the old actor and his two daughters, the Pedant, the Harper and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "멜리나 부인(옆방에서 해산)·아기·라에르테스(위층 방)는 그리지 않음. 빌헬름의 내민 손을 아무도 잡지 않음. 촛불 하나는 원전에 없는 빛 — 어두운 실내로. 하프는 망가진 채.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die einzige, kleine Stube des Hauses war von Menschen vollgepfropft: einige lagen auf der Streue, andere hatten die Bänke eingenommen, einige sich hinter den Ofen gedrückt« »Er bereitete Wilhelmen einen Platz auf einem Tische, den er in eine Ecke schob; Philine ließ ihren Koffer danebenstellen und setzte sich drauf« »Er hielt seine Hand noch immer ausgestreckt, und niemand wollte sie fassen … Philine, auf ihrem Koffer sitzend, knackte Nüsse« (4권 7~8장)"
+ },
+ {
+  "id": "wm1005",
+  "at": 5,
+  "to": 5,
+  "alt": "목사관의 넓은 옛 침대에 기대앉은 빌헬름, 곁에서 함께 노래하는 팔을 건 미뇽과 하프 타는 노인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days later, quiet daylight. a village parsonage of the 1770s-80s where the wounded Wilhelm lies: a plain room with a wide old marriage bed. Wilhelm Meister wounded (short-cropped hair, his head bandaged where a sabre blow split his hat, a bandage over the wound between his chest and left arm, his coat sleeve cut open, lying pale on the ground or on a litter, covered with a wide man's greatcoat) sits propped up in the wide bed, the greatcoat over his knees, listening with longing. Beside the bed Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, her right arm in a sling, and the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) with his damaged harp (a few strings broken) sing together. Wide view of the plain room. Only these people: Wilhelm, Mignon and the Harper; no other people. Draw only the people and things named here; no other people.",
+  "check": "필리네는 이미 떠남(그리지 않음). 미뇽 오른팔 삼각건. 하프는 줄 몇 개 끊어진 채. 침대에 다른 사람 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ward ihm ein weites Ehebette … eingegeben« »daß ihr rechter Arm verrenkt sei … sie mußte den Arm in der Binde tragen« »Des andern Morgens brachte Mignon die Nachricht ans Bette, daß Philine in der Nacht abgereist sei« »das Lied, das eben in dieser Stunde Mignon und der Harfner als ein unregelmäßiges Duett … sangen: Nur wer die Sehnsucht kennt« (4권 9~11장)"
+ }
+]

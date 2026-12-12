@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm1200",
+  "at": 0,
+  "to": 0,
+  "alt": "제를로 집의 작은 음악회, 노래하는 미뇽·하프 타는 노인·바이올린 켜는 라에르테스, 검은 봉인 편지를 받은 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, candlelight. Serlo's drawing room during his weekly little house concert: Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons sings, the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) plays his harp, Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) plays the violin; Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered) listens in an armchair. In the foreground Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s, a white linen bandage round his right hand) stands still, holding a letter sealed with black wax, reading its few lines. Wide view of the room. Only these people: Mignon, the Harper, Laertes, Serlo and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지는 검은 봉인(글씨 읽히지 않게). 빌헬름 오른손에 흰 붕대. 아버지는 그리지 않음. 음악회 시각은 원전에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er hatte wöchentlich einmal Konzert, und nun hatte sich ihm durch Mignon, den Harfenspieler und Laertes, der auf der Violine nicht ungeschickt war, eine wunderliche kleine Hauskapelle gebildet« »brachte man Wilhelmen eines Tags einen schwarzgesiegelten Brief. Werners Petschaft« (5권 1장)"
+ },
+ {
+  "id": "wm1201",
+  "at": 1,
+  "to": 1,
+  "alt": "베르너의 긴 편지를 읽는 빌헬름, 탁자 위에 놓인 여행 일지",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Another day, daylight. Wilhelm's room in Serlo's house: a table by the window. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s, a white linen bandage round his right hand) sits reading a long letter of several sheets, uneasy; on the table lies a bound handwritten travel journal beside a few borrowed books. Wide view of the room. Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지·일지 글씨는 읽히지 않게. 베르너·누이·집은 그리지 않음(편지로만). 빛은 원전에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein Brief von Wernern, der ganz im entgegengesetzten Sinne geschrieben war« (5권 1~2장); 여행 일지 »Journal« (5권 2~3장)"
+ },
+ {
+  "id": "wm1202",
+  "at": 2,
+  "to": 2,
+  "alt": "밤, 촛불 아래 베르너에게 답장을 쓰는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, a single candle on the table. The same room. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s, a white linen bandage round his right hand) sits writing his reply with a quill, several sheets already covered, his face intent. Dark room around the small circle of candlelight. Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글씨는 읽히지 않게. 시각(밤)은 원전에 없음. 촛불은 작게(불꽃 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wilhelm … antwortete« »sich selbst, ganz wie ich da bin, auszubilden, das war dunkel von Jugend auf mein Wunsch« (5권 3장)"
+ },
+ {
+  "id": "wm1203",
+  "at": 3,
+  "to": 3,
+  "alt": "계약서에 지어낸 이름을 적는 빌헬름과 곁에서 그의 팔을 붙잡고 손을 끌어당기려는 미뇽",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime. Serlo's room: a table with contract papers (no legible writing), ink and quill. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s, a white linen bandage round his right hand) stands bent over the table signing, absent-minded; at his side Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons holds his arm and gently tries to draw his hand away from the paper. Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered) stands by, satisfied; behind them the old company waits: Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels), Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand), the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses), the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig). Wide view of the room. Only these people: Wilhelm, Mignon, Serlo, Melina, Philine, Laertes, the old actor and his two daughters, the Pedant; no other people. Draw only the people and things named here; no other people.",
+  "check": "숲속 아마존의 환상은 그리지 않음(서명하는 현재만). 계약서·이름 글씨는 읽히지 않게(무대 이름이 원전에 없음). 빌헬름은 아직 한 손에 붕대.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die ausgefertigten Kontrakte unterschrieben … als er seinen fingierten Namen unterzeichnete« »daß Mignon an seiner Seite stand, ihn am Arm hielt und ihm die Hand leise wegzuziehen versucht hatte« (5권 3장)"
+ },
+ {
+  "id": "wm1204",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁 책상 위에서 발견한 봉한 쪽지를 내려다보는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, the last light at the window and one candle. Wilhelm's room: on his desk lies a small folded note, sealed, addressed in a strange hand (no legible writing). Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), his hand now healed, stands just come in, looking down at it in surprise. The room around him quiet and dim. Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "쪽지 글씨·이름은 읽히지 않게. 유령은 그리지 않음. 손 붕대는 이 무렵엔 없는 것으로(원전은 ‘12장 앞부분까지’만 언급).",
+  "w": 1280,
+  "h": 853,
+  "src": "»als er unter der Adresse seines Theaternamens abends folgendes Billett mit wunderbaren Zügen versiegelt auf seinem Tische fand: … Wunder können wir nicht tun, aber etwas Wunderbares soll geschehen« (5권 6장)"
+ },
+ {
+  "id": "wm1205",
+  "at": 5,
+  "to": 5,
+  "alt": "「햄릿」 첫 공연, 성벽 위 겨울밤 무대에서 투구를 내린 갑옷의 유령 앞에 돌처럼 굳은 햄릿 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The night of the first performance of 'Hamlet'. The stage of Serlo's theatre showing the dark winter-night set of the castle battlements, lit by stage lamps; beyond the footlights the full house lies in deep shadow, only dark undefined shapes. Wilhelm Meister as Hamlet on stage (short-cropped hair, all in black costume, a black mantle, a white ruff at the neck, a buckle, a hat with a fine feather plume pressed low over his brow, stage make-up) has spun round and stands as if turned to stone. Toward him comes the Ghost of Hamlet's father on stage (a tall, noble figure in armour that looks heavy yet moves lightly with a soundless step, a helmet with the visor lowered, behind which only deep-set eyes beside a well-shaped nose can be glimpsed; at the end a light, grey, transparent gauze rising like vapour from the trap-door and drawing him down). Behind Hamlet an actor as Horatio in a dark cloak points toward the apparition. Wide view across the stage. Only these people: Wilhelm as Hamlet, the Ghost, an actor as Horatio, and the audience as dark undefined shapes beyond the footlights; no other people. Draw only the people and things named here; no other people.",
+  "check": "투구 속 얼굴은 절대 보이지 않음(그림자 속 눈자리만). 유령이 누구인지 암시하지 않음. 관객은 어두운 덩어리로만. 무대 이름 글자 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in der schauerlichen dramatischen Winternacht« »als Horatio ausrief: ›Seht her, es kommt!‹ Er fuhr mit Heftigkeit herum, und die edle, große Gestalt, der leise, unhörbare Tritt, die leichte Bewegung in der schwer scheinenden Rüstung … daß er wie versteinert dastand« »zwischen das niedergelassene Visier … nur tiefliegende Augen neben einer wohlgebildeten Nase« »ein leichter, grauer, durchsichtiger Flor« (5권 11장)"
+ }
+]

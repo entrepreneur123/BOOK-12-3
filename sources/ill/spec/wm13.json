@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm1300",
+  "at": 0,
+  "to": 0,
+  "alt": "공연이 끝난 밤 촛불 가득한 방의 잔치, 탬버린을 들고 마이나스처럼 식탁을 도는 미뇽과 트라이앵글 치는 펠릭스, 하프 타는 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late at night after the first performance. A room once used for painting, cleaned and set about with small stage decorations so that it looks half a garden, half a colonnade, blazing with many candles whose light glows through a haze of incense over a richly laid table. Round the table sit the players still in their stage costumes, among them Wilhelm Meister as Hamlet on stage (short-cropped hair, all in black costume, a black mantle, a white ruff at the neck, a buckle, a hat with a fine feather plume pressed low over his brow, stage make-up). Round the table storms Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons like a maenad, her hair flying, head thrown back, beating a tambourine with jingles; Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) strikes a triangle; the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) carries the heavy harp before him and plays. Wide view of the whole room. Only these people: Wilhelm as Hamlet, Mignon, Felix, the Harper, and the other players in stage costume round the table; no other people. Draw only the people and things named here; no other people.",
+  "check": "어둠 속 포옹·침대는 그리지 않음. 아이들은 단 포도주에 들뜸(술잔은 작게). 촛불이 많지만 불꽃 효과는 넣지 않음. 흰 망토의 두 사람은 이 그림에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»daß sie in ihren Theaterkleidern beisammen bleiben« »Ein Zimmer, worin man sonst zu malen pflegte … halb einem Garten, halb einem Säulengange ähnlich … von dem Glanz vieler Lichter … durch den Dampf des süßesten Räucherwerks« »Felix schlug den Triangel, Mignon das Tamburin, und der Alte hatte die schwere Harfe umgehangen« »raste, die Schellentrommel in der Hand, um den Tisch herum … einer Mänade ähnlich« (5권 12장)"
+ },
+ {
+  "id": "wm1301",
+  "at": 1,
+  "to": 1,
+  "alt": "이튿날 아침 빈 침대 위의 잿빛 천, 아침을 들고 와 엄숙하게 그를 바라보는 미뇽",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next morning, pale daylight. Wilhelm's room: the bed is empty, the covers thrown back; across it lies a grey gauze veil with words embroidered in black letters along its hem, the letters tiny and illegible. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), half dressed, stands looking down at the veil. In the doorway Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons has come in with his breakfast on a tray, standing tall and grave, looking him earnestly in the eye. Wide view of the room. Only these people: Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "침대에는 아무도 없음(빈 침대 위 천만). 수놓은 글씨는 읽히지 않는 작은 무늬로. 미뇽은 키가 자란 듯 꼿꼿함, 그를 만지지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»fand sein Bett leer« »der Schleier des Geistes, den er auf seinem Bette fand … ein grauer Flor, an dessen Saum er eine Schrift mit schwarzen Buchstaben gestickt sah« »trat Mignon herein und brachte ihm das Frühstück … Sie schien diese Nacht größer geworden zu sein … sah ihm sehr ernsthaft in die Augen« (5권 13장)"
+ },
+ {
+  "id": "wm1302",
+  "at": 2,
+  "to": 2,
+  "alt": "이튿날 밤 돌 나선 계단 아래 정원 아치 공간, 타오르는 짚단 곁에서 우는 펠릭스와 벽에 붙은 노인, 펠릭스를 일으키는 미뇽",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The following night. At the foot of a stone spiral staircase, a small vaulted passage leading out to the garden: great bundles of straw and brushwood piled there burn with bright flames, smoke rolling up under the vault. On the floor Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) lies crying; the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) stands pressed against the wall to one side, his head bowed; Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons stoops to lift Felix up; on the last steps Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), in light clothes, has stopped in horror. Wide view; the fire lights the scene. Only these people: Felix, the Harper, Mignon and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "칼은 그리지 않음(아이에게 칼을 겨누는 순간 금지; 미뇽이 이미 빼앗은 뒤). 펠릭스는 다치지 않음. 불은 짚과 나뭇단에서. 노인 수염·긴 옷 그대로.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Auf den letzten Stufen, die ins Gartengewölbe führten, blieb er mit Entsetzen stehen. Große Bündel Stroh und Reisholz … brannten mit heller Flamme; Felix lag am Boden und schrie; der Alte stand mit niedergesenktem Haupte seitwärts an der Wand« »die steinerne Wendeltreppe hinunter, die durch ein kleines Gartengewölbe in den Garten führte« (5권 13장)"
+ },
+ {
+  "id": "wm1303",
+  "at": 3,
+  "to": 3,
+  "alt": "불길이 붉게 비치는 정원, 정자 문턱에서 펠릭스를 무릎에 안고 살피는 빌헬름과 그의 손을 꼭 잡은 미뇽",
+  "tr": "slide",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "shots": {},
+  "scene": "The same night. A garden behind the house: on the threshold of a small distant garden-house Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) sits holding Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) on his lap, examining him by the red glare of the fire; Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons kneels beside him, declining his embrace, holding his hand tight. Beyond the garden two or three houses stand in full flame, their rafters and beams burning in rows like an illumination, the whole garden lit red. Wide view, the three figures small in the foreground. Only these people: Wilhelm, Felix and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "아이는 다친 데 없음. 미뇽은 안기지 않고 손만 꼭 잡음. 노인은 이 그림에 없음. 불타는 집은 멀리.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Auf der Schwelle eines entfernten Lusthäuschens fand er sie« »Wilhelm besah das Kind beim roten Schein der Flamme« »die es aber sanft ablehnte, ihn bei der Hand nahm und sie festhielt. ›Meister‹, sagte sie« »Zwei bis drei Häuser standen in vollen Flammen« (5권 13장)"
+ },
+ {
+  "id": "wm1304",
+  "at": 4,
+  "to": 4,
+  "alt": "비가 그친 저녁 찬바람 부는 거리를 외투 없이 일부러 천천히 걸어가는 아우렐리에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Some weeks later, an evening after rain: a very rough, cold wind blows through a street of the commercial city, wet cobbles shining, a dark cloudy sky. Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s) walks home slowly and deliberately, without a cloak, her face lifted to the cold air. Tall dark houses on either side; the street otherwise empty. Wide view, the lone figure small. Only these people: Aurelie alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "필리네와 붉은 군복 장교 장면 대신 아우렐리에의 마지막 걸음. 죽은 아우렐리에·병상은 그리지 않음. 비는 그침(빗줄기 없음), 바람만. 가마(Portechaise)·하녀 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Magd hatte versäumt, ihr den Mantel zu bringen, die Portechaise war nicht da; es hatte geregnet, und ein sehr rauher Wind zog durch die Straßen … sie ging vorsätzlich langsam und lobte die Kühlung« (5권 16장)"
+ },
+ {
+  "id": "wm1305",
+  "at": 5,
+  "to": 5,
+  "alt": "떠나는 짐을 꾸리는 빌헬름, 진주 목걸이를 받은 미뇽이 유령의 천을 그의 가방에 넣고, 곁에서 웃는 펠릭스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, Wilhelm's lodging, an open travelling bag on a chair. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons holds a string of pearls that was Mariane's in one hand, Mariane's fine silk neckerchief already hers, lying beside her; with the other hand she tucks a grey gauze veil with words embroidered in black letters along its hem (letters tiny and illegible) into his bag. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) packs, watching her; Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) plays merrily nearby; Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s), no longer pregnant, stands at the door. Wide view of the room. Only these people: Mignon, Wilhelm, Felix and Madame Melina; no other people. Draw only the people and things named here; no other people.",
+  "check": "입맞춤 장면이 아니라 짐 꾸리는 장면. 진주 목걸이는 이제 미뇽의 것. 마리아네의 목수건도 미뇽 곁(엷은 한 색). 유령 천의 글씨는 읽히지 않게. 멜리나 부인은 배가 부르지 않음, 아기 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mignon war beim Einpacken gegenwärtig und fragte ihn, ob er nach Süden oder nach Norden reise … Sie bat ihn um die Perlenschnur Marianens … das Halstuch hatte sie schon. Dagegen steckte sie ihm den Schleier des Geistes in den Mantelsack« »seine Frau versprach, auf die Kinder ein mütterliches Auge zu haben« »›Höre! bringe mir einen Vater mit.‹« (5권 16장)"
+ }
+]

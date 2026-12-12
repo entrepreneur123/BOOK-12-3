@@ -1,0 +1,97 @@
+[
+ {
+  "id": "wm0900",
+  "at": 0,
+  "to": 0,
+  "alt": "백작 부부가 떠난 아침, 큰 홀 창가에 팔을 괴고 빈 진영 터를 내다보는 라에르테스와 그에게 기댄 필리네",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early morning, the Count and Countess already gone; clear daylight. The great hall of the Count's castle, tall windows. Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) stands at a window, leaning on his arm, gazing out at the open field where a camp of tents stood until lately — now only trampled straw and dug cooking pits remain. Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) has slipped up behind him and leans on him, teasing. Wide view: the hall in the foreground, the empty field beyond. Only these people: Laertes and Philine; no other people. Draw only the people and things named here; no other people.",
+  "check": "들판에는 천막·병사가 없음(밟힌 짚과 화덕 구덩이만). 금화 주머니 장면은 그리지 않음. 라에르테스 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Laertes stand nachdenklich am Fenster und blickte, auf seinen Arm gestützt, in das Feld hinaus. Philine schlich über den großen Saal herbei, lehnte sich auf den Freund« »das zertretene Stroh und die eingegrabenen Kochlöcher« »der Graf und die Gräfin, die ganz früh abgereist waren« (4권 1장)"
+ },
+ {
+  "id": "wm0901",
+  "at": 1,
+  "to": 1,
+  "alt": "짐을 꾸리는 방, 빌헬름에게 매달린 미뇽과 눈물로 자기를 놓아 달라고 비는 하프 타는 노인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, daytime. A room in the old castle full of half-packed trunks, bundles and travelling bags. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons clings tightly to Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback); to one side the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) has drawn Wilhelm aside and pleads with tears in his eyes, his hands clasped; in the background Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s) grumbles over the trunks. Wide view of the cluttered room. Only these people: Wilhelm, Mignon, the Harper and Melina; no other people. Draw only the people and things named here; no other people.",
+  "check": "노인은 수염·긴 옷 그대로(깎지 않음). 미뇽은 사내아이 차림 그대로. 빌헬름은 아직 회색 옷(해리 왕자 차림은 다음 그림부터).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mignon hielt sich fest an Wilhelm und sagte …: ›Ich bin ein Knabe: ich will kein Mädchen sein!‹« »ging der Harfner mit Wilhelm beiseite, nahm von ihm Abschied und bat mit Tränen, ihn ja sogleich zu entlassen« (4권 1장)"
+ },
+ {
+  "id": "wm0902",
+  "at": 2,
+  "to": 2,
+  "alt": "작은 고장의 여관, 해리 왕자 차림의 빌헬름과 칼싸움·술로 들뜬 일행",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A few days later, daytime. The parlour of an inn in a small, well-to-do town. Wilhelm Meister dressed in his self-made 'Prince Harry' wanderer's costume (a short waistcoat with a short cloak thrown over it, long knitted breeches and laced boots, a handsome silk sash round his waist, no neckcloth but strips of muslin sewn to his shirt like a broad antique ruff-collar, Mariane's silk neckerchief loosely knotted beneath it, a round hat with a coloured ribbon and a large feather, his hair cut short) stands in the middle of the room in his new costume; around him the troupe in high spirits: Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) fencing in play, Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) laughing and admiring the costume, Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s) and the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses) at a table with wine bottles. Wide view of the parlour. Only these people: Wilhelm, Laertes, Philine, Melina, the old actor and his two daughters; no other people. Draw only the people and things named here; no other people.",
+  "check": "빌헬름은 이때부터 머리가 짧음. 주름 깃 아래 마리아네의 비단 목수건을 느슨하게 맴. 깃털 달린 둥근 모자. 백작 부부·성은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein Westchen, über das man im Notfall einen kurzen Mantel würfe … Lange, gestrickte Beinkleider und ein Paar Schnürstiefeln … eine schöne seidne Schärpe … einige Streifen Nesseltuch ans Hemde … Das schöne seidne Halstuch … Ein runder Hut mit einem bunten Bande und einer großen Feder« »seine schönen Haare …, die er … unbarmherzig abgeschnitten hatte« »Man focht, man tanzte … des leidlichen Weins« (4권 2장)"
+ },
+ {
+  "id": "wm0903",
+  "at": 3,
+  "to": 3,
+  "alt": "이튿날 같은 여관방, 햄릿 이야기를 들려주는 빌헬름과 둘러앉아 듣는 일행",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next day, the same inn parlour, daylight. Wilhelm Meister dressed in his self-made 'Prince Harry' wanderer's costume (a short waistcoat with a short cloak thrown over it, long knitted breeches and laced boots, a handsome silk sash round his waist, no neckcloth but strips of muslin sewn to his shirt like a broad antique ruff-collar, Mariane's silk neckerchief loosely knotted beneath it, a round hat with a coloured ribbon and a large feather, his hair cut short) speaks with animation, a small book in his hand; the troupe sits around listening: Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand), Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels), Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s) (visibly pregnant), the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses), the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig). Wide view, everyone small. Only these people: Wilhelm, Laertes, Philine, Melina, Madame Melina, the old actor and his two daughters, the Pedant; no other people. Draw only the people and things named here; no other people.",
+  "check": "멜리나 부인은 임신해 배가 부름. 책의 글씨는 읽히지 않게. 햄릿 장면 자체(왕자·유령)를 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»als sie des andern Tages wieder zusammenkamen« »Man gab der Schilderung lauten Beifall« (4권 3장)"
+ },
+ {
+  "id": "wm0904",
+  "at": 4,
+  "to": 4,
+  "alt": "좋은 날씨의 산길, 앞장선 빌헬름과 사냥칼을 차고 진주 목걸이 감은 모자를 쓴 미뇽, 너도밤나무 풀밭 너머 먼 골짜기",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A few days later, the second day of the journey, a fine clear day late in the year, toward noon. A road climbing up through a wooded mountainside; ahead it opens onto a large, gently sloping forest meadow on a height, surrounded and shaded by fine beech trees, a walled-in spring, and on the other side a far view through ravines and wooded ridges to villages and mills in the valleys, little towns on the plain and distant mountains; the players' carriages and horses at the edge, a small campfire. On foot ahead goes Wilhelm Meister dressed in his self-made 'Prince Harry' wanderer's costume (a short waistcoat with a short cloak thrown over it, long knitted breeches and laced boots, a handsome silk sash round his waist, no neckcloth but strips of muslin sewn to his shirt like a broad antique ruff-collar, Mariane's silk neckerchief loosely knotted beneath it, a round hat with a coloured ribbon and a large feather, his hair cut short), now with a large hunting knife on an embroidered shoulder strap and a pair of small pistols in his belt; beside him runs Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, proud of a large hunting knife on an embroidered shoulder strap at her shoulder, a string of pearls that was Mariane's wound round her hat; behind them Friedrich, Philine's blond serving boy (a lad of the 1770s in a white jacket, sometimes with a hairdresser's apron tied round him) carries Laertes's gun; Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) follows whistling; the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) walks with his long robe tucked up into his belt, leaning on a knotted staff, without his harp. Further back two carriages come slowly up the road. Wide landscape, the figures small. Only these people: Wilhelm, Mignon, Friedrich, Laertes, the Harper, and the drivers on two carriages far behind; no other people. Draw only the people and things named here; no other people.",
+  "check": "하프는 마차에 두고 옴(노인은 지팡이만). 미뇽의 모자에 진주 목걸이. 라에르테스의 엽총은 프리드리히가 듦. 계절은 원전에 ‘늦은 철’(späte Jahrszeit)과 ‘좋은 날씨’만 — 잎이 물들기 시작한 너도밤나무 정도로. 모닥불은 아직 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Man kaufte große Hirschfänger und hing sie an wohlgestickten Riemen über die Schultern. Wilhelm steckte noch überdies ein Paar Terzerole in den Gürtel« »Mignon lief gleichfalls nebenher, stolz auf den Hirschfänger … Um ihren Hut hatte sie die Perlenschnur gewunden« »Friedrich der Blonde trug die Flinte des Laertes … Sein langes Kleid war in den Gürtel gesteckt … auf einen knotigen Stab, sein Instrument war bei den Wagen zurückgeblieben« »an den schönen Buchen … eine eingefaßte Quelle … Dörfer und Mühlen in den Gründen« (4권 4장)"
+ }
+]

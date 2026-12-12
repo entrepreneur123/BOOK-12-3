@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm1100",
+  "at": 0,
+  "to": 0,
+  "alt": "큰 상업 도시 제를로의 집, 두 팔 벌려 빌헬름을 맞는 제를로와 문으로 들어오는 아우렐리에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime. A good drawing room in Serlo's house in a large commercial city. Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered) steps forward with open arms to greet Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s); at the door Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s) is just coming in. Wide view of the room. Only these people: Serlo, Wilhelm and Aurelie; no other people. Draw only the people and things named here; no other people.",
+  "check": "빌헬름은 상처가 덜 나은 채(붕대는 옷 속, 겉으로 보이지 않음), 짧은 머리. 멜리나 일행은 아직 오지 않음. 아우렐리에 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Serlo empfing ihn mit offenen Armen« »als ein Frauenzimmer in das Zimmer trat, das Gespräch unterbrach und ihm sogleich als Schwester Aurelia … vorgestellt ward« »einen entschiedenen Zug des Kummers … ihrem geistreichen Gesicht« (4권 13장)"
+ },
+ {
+  "id": "wm1101",
+  "at": 1,
+  "to": 1,
+  "alt": "촛불 켠 저녁, 제를로와 아우렐리에에게 햄릿을 그려 보이는 빌헬름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day toward evening, candles lit. Serlo's drawing room. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) speaks with animation, one hand lifted, a volume of Shakespeare open on the table; Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered) and Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s) sit listening. Wide view, faces small. Only these people: Wilhelm, Serlo and Aurelie; no other people. Draw only the people and things named here; no other people.",
+  "check": "떡갈나무·그릇 비유를 그림으로 그리지 않음. 유령·햄릿 무대를 그리지 않음. 시각(저녁)은 다음 장면의 별하늘에 맞춤 — 원전은 같은 날의 대화.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zum erstenmal seit langer Zeit fand sich Wilhelm wieder in seinem Elemente« »einen großen Sinn … eine große Tat auf eine Seele gelegt, die der Tat nicht gewachsen ist« (4권 13장)"
+ },
+ {
+  "id": "wm1102",
+  "at": 2,
+  "to": 2,
+  "alt": "별 뜬 창가에서 눈물 고인 채 빌헬름의 두 손을 잡은 아우렐리에, 문으로 필리네의 손을 잡고 들어오는 제를로",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, a clear starry sky. A side room off Serlo's drawing room; through the half-open door to the drawing room a few musicians with their instruments are glimpsed, small and dim. Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s) stands at the window under the starry sky, her eyes full of tears, holding both hands of Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s). In the other doorway Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered) enters, leading Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) by the hand. Wide view. Only these people: Aurelie, Wilhelm, Serlo, Philine, and a few small dim musicians in the next room; no other people. Draw only the people and things named here; no other people.",
+  "check": "별하늘은 창밖에만. 아우렐리에 얼굴 작게·옆모습. 필리네는 이 장면에서 얌전한 척하는 차림.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es waren Virtuosen, die sich bei Serlo gewöhnlich einmal die Woche zu einem kleinen Konzerte versammelten« »führte sie … in ein Seitenzimmer, und indem sie ans Fenster trat und den gestirnten Himmel anschaute« »sie faßte des Freundes beide Hände« »In diesem Augenblicke trat Serlo … herein und sehr unerwartet Philine, die er bei der Hand hielt« (4권 14장)"
+ },
+ {
+  "id": "wm1103",
+  "at": 3,
+  "to": 3,
+  "alt": "아우렐리에의 방, 바닥에서 장난감을 흩뜨리며 노는 펠릭스와 되찾은 단검의 칼날에 입 맞추는 아우렐리에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Some days later, daytime. Aurelie's room: a canapé, a dressing table, a linen cupboard. On the floor sits Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s), absorbed, throwing his toys about. Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s) stands by the dressing table holding up a bare, needle-sharp dagger and its sheath — the bare blade raised high, away from the child — and kisses the steel; near the door Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered), vexed, has thrown the empty sheath on the floor; Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) has stepped back, astonished. Wide view, faces small. Only these people: Felix, Aurelie, Serlo and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "칼은 아이 쪽을 향하지 않고 높이 들어 입 맞추는 모습. 펠릭스는 다툼을 모르고 놀고 있음. 펠릭스의 부모를 암시하지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»fand sie auf dem Kanapee liegen« »dem Knaben …, der vor ihr auf der Erde saß und allerlei Spielwerk durcheinanderwarf« »Aurelien mit einem bloßen Dolch in der Hand auf die Seite springen, indem Serlo die Scheide … verdrießlich auf den Boden warf« »›Ich habe ihn wieder!‹ rief Aurelie, indem sie die blanke Klinge in die Höhe hielt … indem sie den Stahl küßte« (4권 15~16장)"
+ },
+ {
+  "id": "wm1104",
+  "at": 4,
+  "to": 4,
+  "alt": "갈림길에 선 빌헬름, 손에 편지를 든 채 창밖 큰 상업 도시의 바쁜 거리를 내려다봄",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, grey-bright light. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands alone at the window of his room in Serlo's house, opened letters in his hand (writing not legible), lost in thought, looking down on a busy street of the large commercial city: tall merchants' houses, warehouses, bales and barrels, laden carts. Wide view; down in the street only a few tiny, indistinct carters with their carts. Only these people: Wilhelm, and a few tiny indistinct carters far below in the street; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글씨는 읽히지 않게. 비극의 뮤즈·장사 여인(어릴 적 시의 두 여인)은 그리지 않음 — 혼자 생각하는 장면. 빛은 원전에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die lebhafte Handelsstadt, in der er sich befand, gab ihm … den anschaulichsten Begriff eines großen Mittelpunktes« »›Da steh ich nun‹, sagte er zu sich selbst, ›abermals am Scheidewege zwischen den beiden Frauen, die mir in meiner Jugend erschienen‹« (4권 17~19장)"
+ },
+ {
+  "id": "wm1105",
+  "at": 5,
+  "to": 5,
+  "alt": "단검에 베인 빌헬름의 손을 흰 천으로 싸매는 아우렐리에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Another day, indoor light. Aurelie's room in Serlo's house: a resting couch, the linen cupboard standing open. Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s), now quiet and absorbed, bends over the right hand of Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) and binds the cut across his palm with white linen; in her other hand her handkerchief with only a small faint stain. The dagger is not to be seen (back in her pocket). Wide view of the room, the two figures modest in size. Only these people: Aurelie and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "단검이 손을 긋는 순간은 그리지 않음 — 싸매는 순간만. 피는 손수건의 작은 얼룩만. 다친 손은 오른손(figures 규칙). 칼자국 자리(엄지 아래 두툼한 곳~새끼손가락 쪽)는 천에 가려짐. 빛은 원전에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»riß den Dolch blitzgeschwind heraus und fuhr mit Spitze und Schneide ihm rasch über die Hand weg« »Sie nahm ihr Schnupftuch und umwickelte seine Hand« »Sie eilte nach ihrem Schranke, holte Leinwand … Der Schnitt ging durch den Ballen gerade unter dem Daumen, teilte die Lebenslinie und lief gegen den kleinen Finger aus« (4권 20장)"
+ }
+]

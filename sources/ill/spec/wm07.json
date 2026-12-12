@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm0700",
+  "at": 0,
+  "to": 0,
+  "alt": "어느 아침, 여관방 문간에서 치터를 타며 노래하는 미뇽과 노랫말을 받아 적는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A late morning in a little country town, soft daylight from one small window. Wilhelm's plain room at the inn where the players lodge: bare boards, a small table with paper, pen and ink. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons stands just inside the opened door, playing a zither (a small flat box-shaped stringed instrument held across her body, not a harp) and singing, solemn and grave, her sharp dark glance on him. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) sits at the table writing down the words of her song. Wide view of the room, the two figures modest in size. Only these people: Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "미뇽의 악기는 치터(작고 납작한 상자 모양 현악기) — 하프가 아님(하프는 노인의 것). 미뇽 옷은 6장 재단사 뒤의 회색 조끼·선원 바지·파란 장식. 빌헬름은 회색 옷. 종이의 글씨는 읽히지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»er unterschied bald die Töne einer Zither, und die Stimme … war Mignons Stimme. Wilhelm öffnete die Türe, das Kind trat herein und sang das Lied« »schrieb sie auf und übersetzte sie ins Deutsche« (3권 1장)"
+ },
+ {
+  "id": "wm0701",
+  "at": 1,
+  "to": 1,
+  "alt": "여관 위층 방, 배우들을 훈계하는 백작과 허리를 굽히는 현학자, 문간에서 백작 부인과 눈이 마주친 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midday, daylight from tall windows. An upstairs room of the country inn in the little town, plain panelled walls. the Count (a German nobleman of the 1770s-80s in a fine dark coat with embroidered waistcoat, a powdered wig, a commanding, instructive manner) stands before the assembled players, instructing them with a raised hand; before him the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig) makes an absurd, deep, cringing bow. Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s) bows to one side. the Countess (a young, beautiful, graceful noblewoman of the 1770s-80s with a modest, almost shy bearing and beautiful eyes, in an elegant silk gown, rings on her fingers) stands near the window. At the door Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) has just brought in Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback), and his eyes meet those of the Countess, already turned toward him. Wide view of the room; faces small. Only these people: the Count, the Countess, the Pedant, Melina, Philine and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "장면은 여관 위층 방 안(마차는 그리지 않음). 필리네는 아직 영국식 모자·비단 목수건을 받기 전(이 장면 뒤에 받음) → 집안 차림. 백작 부인 얼굴 작게·옆모습, 머리는 분을 뿌려 올린 머리. 현학자는 팔꿈치를 기운 낡은 저고리와 초라한 가발.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Unter diesen Worten gingen sie die Treppe hinauf« »eine hagre Figur … in einem abgetragenen, auf dem Ellbogen mit Fleckchen besetzten Rocke; eine kümmerliche Perücke« »Er trat ins Zimmer, und seine Augen begegneten sogleich den Augen der Gräfin, die auf ihn gerichtet waren« (3권 1장)"
+ },
+ {
+  "id": "wm0702",
+  "at": 2,
+  "to": 2,
+  "alt": "며칠 뒤, 혼자 남은 여관방 창가에서 ‘세 번 복되다’고 외치는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days later, daytime. Wilhelm alone in his plain room at the inn of the little town. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) stands at the open window, one hand lifted in rapture, gazing out over the steep roofs of the little town toward far hills under a wide sky. The room bare; the figure small against the window light. Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "혼자 있는 장면(남작·배우들 없음). 창밖 풍경은 지붕들과 먼 언덕만 — 성·배·바다를 그리지 않음(‘배’는 비유).",
+  "w": 1280,
+  "h": 853,
+  "src": "»rief, als er allein war, mit Entzücken aus: ›Dreimal glücklich sind diejenigen zu preisen, die ihre Geburt sogleich über die untern Stufen der Menschheit hinaushebt«« (3권 2장)"
+ },
+ {
+  "id": "wm0703",
+  "at": 3,
+  "to": 3,
+  "alt": "비 오는 밤, 빈 옛 성의 계단에 앉은 빌헬름과 그의 무릎에 누워 배고프다고 하는 미뇽, 창밖 멀리 불 밝힌 새 성",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night, heavy rain that has not stopped since afternoon, wind, no stars. Inside the Count's old rear castle, uninhabited for years: a large bare room with the remains of former splendour — a huge tiled stove, woven tapestries, an inlaid floor — but no table, no chair, no mirror. Wet trunks and travelling bags stand about as seats; one lantern left on the floor gives the only light. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback), soaked through, sits on a few stone steps; Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons lies across his knees looking up at him, hungry. Through a tall window with broken panes the rain is seen slanting down in the dark, and far off on a hill the Count's new palace on a hill, lit up on every storey so that one can count its windows, with lit side wings, kitchen fires glowing in an outbuilding, servants with candles on the main staircase; a village and its inn below. At the edges of the room a few soaked players huddle in the dark, small and indistinct. Only these people: Wilhelm, Mignon and a few indistinct soaked players in the dark; no other people. Draw only the people and things named here; no other people.",
+  "check": "비는 깨진 창 밖으로 보이게(빗줄기). 새 성은 멀리 언덕 위에서 모든 층이 밝음. 옛 성 안에는 탁자·의자·거울 없음. 필리네가 보낸 과자 접시는 아직 오지 않은 순간(그리지 않음). 빌헬름·미뇽 옷이 젖어 있음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein starker Regen« »der durch alle Stockwerke erleuchtete Palast des Grafen, der ihnen von einem Hügel entgegenglänzte« »kein Tisch, kein Stuhl, kein Spiegel« »Wilhelm hatte sich auf einige Stufen gesetzt, Mignon lag auf seinen Knien … ›Mich hungert!‹« »der Zug, der durch die zerbrochenen Fensterscheiben drang« (3권 3장)"
+ },
+ {
+  "id": "wm0704",
+  "at": 4,
+  "to": 4,
+  "alt": "이튿날 아침 옛 성의 홀, 백작 곁에서 빌헬름에게 말을 거는 야르노와 빌헬름에게 매달린 미뇽",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early the next morning, plain daylight through tall windows. The bare hall of the Count's old castle, old woven tapestries on the walls, damp trunks on the floor. the Count (a German nobleman of the 1770s-80s in a fine dark coat with embroidered waistcoat, a powdered wig, a commanding, instructive manner) has come with two servants; beside him Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) questions Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) keenly; Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons clings to Wilhelm's side. Wide view, the figures in the middle distance. Only these people: the Count, two servants, Jarno, Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "야르노는 군복을 입지 않음(장교로 보일 뿐). 백작 부인 방의 머리 손질 장면·지갑은 그리지 않음. 남작은 이 그림에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in aller Frühe der Graf selbst mit einigen Bedienten« »Ein Herr, der neben dem Grafen stand, den man für einen Offizier hielt, ob er gleich keine Uniform anhatte … Große, hellblaue Augen leuchteten unter einer hohen Stirne hervor« »Wilhelm …, an den sich Mignon anhing« (3권 4장)"
+ },
+ {
+  "id": "wm0705",
+  "at": 5,
+  "to": 5,
+  "alt": "옛 성의 방, 울며 빌헬름의 발치에 엎드려 ‘아버지, 무대에 서지 마세요’ 하는 미뇽",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Daytime, a plain bare room in the Count's old castle where the players lodge; through an open door the great hall beyond with a wooden stage frame being put up. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons has thrown herself weeping at the feet of Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback), clutching at him and looking up; he stands bending toward her, one hand held out, puzzled. Wide view, the room spare and quiet. Only these people: Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "달걀 춤 장면이 아니라 춤을 거부하며 우는 장면. 서막의 미네르바·흉상은 그리지 않음. 장소(방)는 원전에 적혀 있지 않음 — 옛 성으로 둠.",
+  "w": 1280,
+  "h": 853,
+  "src": "»als das Kind ihm … abschlug zu tanzen, versicherte, es sei nunmehr sein … bis es bitterlich zu weinen anfing, ihm zu Füßen fiel und rief: ›Lieber Vater! bleib auch du von den Brettern!‹« (3권 7장)"
+ }
+]

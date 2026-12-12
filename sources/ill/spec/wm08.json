@@ -1,0 +1,97 @@
+[
+ {
+  "id": "wm0800",
+  "at": 0,
+  "to": 0,
+  "alt": "촛불 밝힌 큰 홀의 공연, 맨 앞줄의 왕자와 장군들, 무대 위 빌헬름에게서 눈을 떼지 못하는 백작 부인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, the warm light of many candles and stage lamps. A great hall hung with woven tapestries of the previous century, a small wooden stage at one end with a simple painted country backdrop. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) plays on the little stage, turned a little toward the audience. In the front row sits the Prince (a German prince commanding an army in wartime, in a general's uniform of the 1770s-80s, surrounded by generals and staff officers), small; the Count beside him. A little apart the Countess (a young, beautiful, graceful noblewoman of the 1770s-80s with a modest, almost shy bearing and beautiful eyes, in an elegant silk gown, rings on her fingers) watches the stage and cannot take her eyes off Wilhelm. View from the side of the hall, the audience in the foreground in shadow. Only these people: Wilhelm on the stage, the Prince with his generals and staff officers, the Count and the Countess; no other people. Draw only the people and things named here; no other people.",
+  "check": "빌헬름의 무대 의상은 원전에 없음 → 회색 옷 그대로. 서막의 미네르바·왕자 흉상·투명 장식은 그리지 않음. 백작 부인 얼굴 작게·옆모습. 관객은 왕자 일행·백작·백작 부인만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in den großen, wohlerleuchteten und mit gewirkten Tapeten des vorigen Jahrhunderts ausgezierten Saal« »Sie konnte, wenn er auf dem Theater war, die Augen nicht von ihm abwenden, und er schien bald nur allein gegen sie gerichtet zu spielen« (3권 8장)"
+ },
+ {
+  "id": "wm0801",
+  "at": 1,
+  "to": 1,
+  "alt": "옛 성 뒤쪽 방에서 셰익스피어에 빠진 빌헬름, 곁의 미뇽과 하프 타는 노인, 문간의 프리드리히",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days later, daytime, light from a single window. A remote rear room of the Count's old castle, plain and quiet. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) sits utterly absorbed in a thick volume of Shakespeare, more volumes stacked on the table beside him. Quietly in the room: the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) sits on a stool with his harp resting; Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons sits on the floor near Wilhelm's chair; in the doorway stands Friedrich, Philine's blond serving boy (a lad of the 1770s in a white jacket, sometimes with a hairdresser's apron tied round him), newly taken in. Wide view of the room. Only these people: Wilhelm, the Harper, Mignon and Friedrich; no other people. Draw only the people and things named here; no other people.",
+  "check": "왕자와의 대화 장면은 그리지 않음(책 읽기 장면). 책의 글씨는 읽히지 않게. 프리드리히는 원전에서 가발장이 저고리를 입고 붙잡혔음 — 흰 저고리 그대로 둬도 됨. 하프는 온전함.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In einem der hintersten Zimmer verschlossen, wozu nur Mignon und dem Harfner der Zutritt gerne verstattet wurde, lebte und webte er in der Shakespearischen Welt« »er war nunmehr die dritte Person der wunderbaren Familie« (3권 8~9장)"
+ },
+ {
+  "id": "wm0802",
+  "at": 2,
+  "to": 2,
+  "alt": "백작의 실내복을 입고 등불 앞 안락의자에 앉은 빌헬름, 거울 속 문간에 촛불을 든 백작",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A day when the Count is away hunting; it has grown dark. The Count's cabinet in the palace: a great armchair, an Argand lamp burning on the table before it, a tall mirror on the wall. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) — his grey coat taken off, now wrapped in the Count's silk dressing-gown and wearing a cap with a red band — sits uneasily in the great armchair holding an open book. In the mirror the door behind him stands open: the Count (a German nobleman of the 1770s-80s in a fine dark coat with embroidered waistcoat, a powdered wig, a commanding, instructive manner), in shadow, stands motionless on the threshold with a candle in his hand. Only the lamp and the small candle light the room. Only these people: Wilhelm, and the Count seen in the doorway and in the mirror; no other people. Draw only the people and things named here; no other people.",
+  "check": "등불은 아르강 등(유리 굴뚝 달린 기름등), 백작은 촛불 하나. 백작은 그림자 속 문간에 꼼짝 않고 서 있음(얼굴 작게). 마리아네의 환영·백작 부인은 그리지 않음. 빌헬름은 실내복과 붉은 띠 모자.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in den seidnen Schlafrock des Grafen hineinschlüpfen, setzte ihm darauf die Mütze mit dem roten Bande auf … in den großen Sessel setzen und ein Buch nehmen, zündete die Argandische Lampe … an« »bei dem ersten verstohlnen Blick in den Spiegel den Grafen ganz deutlich erblickte, der mit einem Lichte in der Hand hereintrat« »unbeweglich in der Türe« (3권 10장)"
+ },
+ {
+  "id": "wm0803",
+  "at": 3,
+  "to": 3,
+  "alt": "야르노의 말에 상처 입고 돌아오는 길, 마중 나온 미뇽을 끌어안는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Daytime, out of doors in the grounds near the Count's old castle: a path between old walls and trees, the dark towers of the old castle behind. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback), wounded in heart, has stopped and holds Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons tightly in his arms; she ran to meet him and clings to him with all her strength. Wide view, the two small on the path. Only these people: Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "야르노와 말 탄 장교는 이미 떠난 뒤(그리지 않음). 수정 시계 비유는 그리지 않음. 장소는 원전에 ‘돌아오는 길’로만 나옴.",
+  "w": 1280,
+  "h": 853,
+  "src": "»nun brach er auf seinem Rückwege gegen sich selbst in Vorwürfe aus« »Er schloß Mignon, die ihm entgegenkam, in die Arme und rief aus: ›Nein, uns soll nichts trennen, du gutes kleines Geschöpf!‹« (3권 11장)"
+ },
+ {
+  "id": "wm0804",
+  "at": 4,
+  "to": 4,
+  "alt": "연회 전 백작 부인의 방, 반지를 받고 부인의 왼손에 입 맞추는 빌헬름과 오른손에 입 맞추는 필리네",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The day of the great banquet for the departing Prince, before the guests arrive. The Countess's room: a writing desk still standing open with a small ring box on it, a sofa. the Countess (a young, beautiful, graceful noblewoman of the 1770s-80s with a modest, almost shy bearing and beautiful eyes, in an elegant silk gown, rings on her fingers), today in a richer gown than usual, her hair dressed high, wearing all her jewels — bracelets, a necklace and a rich medallion on chains at her left side — sits on the sofa. Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels), wearing the English hat and silk neckerchief the Countess gave her, kneels at her right and kisses her right hand; Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) has dropped to his knees at her left and presses her left hand to his lips; in his other hand lies a ring showing under a crystal a little shield finely plaited from hair, set with stones. Wide view of the room. Only these people: the Countess, Philine and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "포옹 장면이 아니라 무릎 꿇고 손에 입 맞추는 순간. 팔찌 잠금쇠의 다이아몬드 머리글자는 아주 작게(글자로 읽히지 않게). 반지 속 머리카락 색은 정하지 않음. 백작 부인 얼굴 작게. 시각은 원전에 없음(연회 손님을 기다리는 때).",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Gräfin … ergriff ein Ringkästchen« »einen Ring heraus, der unter einem Kristall ein schön von Haaren geflochtenes Schild zeigte und mit Steinen besetzt war« »Philine ergriff die rechte Hand der Gräfin … Wilhelm stürzte auf seine Knie, faßte die linke« »ein reiches Medaillon …, das die Gräfin an kostbaren Ketten an der linken Seite trug« (3권 12장)"
+ }
+]

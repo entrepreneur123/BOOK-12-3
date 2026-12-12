@@ -356,5 +356,10 @@
    "src": "B2 K11 »auf der Harfe, die er vor sich genommen hatte«; B4 K5 »sein beschädigtes Instrument an einen Baum gelehnt«; B5 K15 »Die Harfe war mit verbrannt; man suchte eine andere«.",
    "rule": "6~9장 온전함. 10장 습격 뒤 망가짐(줄이 몇 개 끊어진 모습). 11~12장 다시 탐(고쳤는지 원전에 없음 → 온전하게). 13장 불 뒤엔 새 하프."
   }
+ },
+ "wilhelm_citizen_short": {
+  "en": "Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s)",
+  "src": "4권 2장에서 머리를 자름(»das Haar ward abgeschnitten«) 뒤, 5권까지 무대 밖에서는 수수한 시민 옷 — 명세 wm11~wm13이 이 문구를 씀",
+  "rule": "11~13장 무대 밖 장면. 11장 [5]에서 손을 손수건으로 싸맴, 12장 [0]~[3] 오른손에 흰 붕대, [4]부터 없음(원전은 ‘12장 앞부분까지’만 — 끊는 곳은 명세에서 정함). 무대 장면은 wilhelm_hamlet."
  }
 }
