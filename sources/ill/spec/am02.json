@@ -1,0 +1,299 @@
+[
+ {
+  "id": "am0200",
+  "at": 0,
+  "to": 0,
+  "alt": "베로네세의 거대한 「가나의 혼인 잔치」 앞 소파에 다시 앉은 뉴먼, ‘수집가’의 싹을 느끼다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Salon Carré again: an immense canvas of a crowded Venetian marriage-feast (Veronese's Marriage at Cana, rendered as a softened, simplified colour mass, no copied detail) fills the far wall; in its lower left corner a young male copyist with hair standing on end works at a tall easel copying a young woman in a gold headdress from the picture. In the foreground Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits on the round divan seen from behind and a little to the side, looking up at the feast. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.0,
+    0.15,
+    1.0,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am0201",
+  "at": 1,
+  "to": 1,
+  "alt": "흰 양산을 든 낯익은 신사에게 성큼성큼 다가가 손을 내미는 뉴먼",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the gallery Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat, carrying a white sun-umbrella lined with blue silk, strolls with the air of a stranger to the place (no guide-book, no opera-glass); Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat strides up to him from the right, laughing, holding out his hand; Tristram, puzzled, gives his hand. Old-master frames dim behind. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.12,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0202",
+  "at": 2,
+  "to": 2,
+  "alt": "양산으로 뉴먼을 쿡 찌르는 세인트루이스 시절 친구 트리스트럼",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Closer on the two men facing each other in the gallery: Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat prods Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat in the chest with the tip of his white blue-lined sun-umbrella, rosy and amused; Newman answers with a tranquil smile. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.45,
+    0.08,
+    0.88,
+    0.82
+   ]
+  }
+ },
+ {
+  "id": "am0203",
+  "at": 3,
+  "to": 3,
+  "alt": "원형 소파에 나란히 앉아 “난 그림엔 관심 없어, 진짜가 좋아!” 하는 트리스트럼",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat and Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sit side by side on the great round divan; Tristram waves his umbrella dismissively at the paintings around them, looking about for somewhere to smoke; Newman looks at him, amused. Gilt frames and skylight. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.25,
+    0.8,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am0204",
+  "at": 4,
+  "to": 4,
+  "alt": "팔레루아얄 안뜰 카페 앞 작은 탁자, 분수와 악단과 흰 모자의 유모들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The garden court of the Palais Royal in warm afternoon sun: at a little café table at the café door sit Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, hat pushed back, arms folded, long legs stretched out, and Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat with his white sun-umbrella across his knees; beyond them the great open quadrangle with a spouting fountain, a band playing under the trees, clusters of chairs beneath the lime-trees, buxom white-capped nurses on the benches with their babies, strolling people. The long arcaded palace façades enclose the garden. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.35,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am0205",
+  "at": 5,
+  "to": 5,
+  "alt": "한참 분수와 유모들을 바라보다가 “나는 일했어” 하고만 대답하는 뉴먼",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "View past Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat's shoulder and profile (left foreground) toward the plashing fountain, the white-capped nurses with their babies and the band beyond; he looks at them for a long moment before answering; Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat sits at the table edge. Easy, homely Parisian gaiety. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.0,
+    0.1,
+    0.45,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "am0206",
+  "at": 6,
+  "to": 6,
+  "alt": "신용이 바닥나 1달러도 없이 해 질 녘 낯선 도시 샌프란시스코에 들어서는 젊은 뉴먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Memory, about 1856: nightfall in early San Francisco — steep raw streets of wooden houses and a few brick buildings climbing a hill, masts in the bay below, the last light dying. Newman as a penniless young man in his twenties (lean, brown-haired, clean-shaved but for a young moustache, in a worn coat and soft hat, a small bundle in his hand) walks into the strange city alone, seen small from behind. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.35,
+    0.4,
+    0.6,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0207",
+  "at": 7,
+  "to": 7,
+  "alt": "메마르면서도 선량한 미소로 “자네 부인에게 날 소개해 주게!” 하는 뉴먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Back at the Palais Royal café table in afternoon sun: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat leans sideways on his chair with an elbow on its back, looking at Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat with a dry, perfectly good-natured smile; Tristram, offended, sits with his umbrella; the fountain and nurses blurred far behind. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.08,
+    0.12,
+    0.5,
+    0.78
+   ]
+  }
+ },
+ {
+  "id": "am0208",
+  "at": 8,
+  "to": 8,
+  "alt": "뉴욕의 지저분한 삯마차 안, 잠에서 깨어 하려던 일이 죽도록 싫어진 뉴먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Memory, New York, spring 1868, early morning: the inside of a hired hack a trifle dirtier than others, drab cushions with a greasy line along the top; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits up suddenly as if woken from a doze or reverie, staring ahead; through the small window the grey brick and iron-front buildings of lower Manhattan pass by. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.2,
+    0.15,
+    0.7,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0209",
+  "at": 9,
+  "to": 9,
+  "alt": "브루클린 나룻배로 건너가 롱아일랜드의 첫 푸른 잎을 바라보며 보낸 아침",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Memory, the same morning: a quiet country road on Long Island in early spring, the first green leaves on the trees, fields and a low farmhouse; the hack has stopped at the roadside and Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands beside it, hat in hand, looking at the young green with a new feeling. Fresh soft morning light. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.3,
+    0.3,
+    0.72,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am0210",
+  "at": 10,
+  "to": 10,
+  "alt": "가장 높은 산과 가장 푸른 호수를 보고 싶다는 뉴먼에게 일어서며 아내를 소개하겠다는 트리스트럼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Palais Royal café table again, late afternoon: Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat rises from his chair with his white umbrella, laughing and pointing at Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, who stays seated, one long arm opened wide as he names mountains, lakes, pictures and churches; around them the lime-trees and the fountain. Continuity (source II): the same brilliant warm May day as ch.1, afternoon. p0–p3 in the Salon Carré of the Louvre (skylight); Newman now wears his top hat out of doors and carries it indoors; Tom Tristram carries a white sun-umbrella lined with blue silk in every present-day picture (p1–p5, p7, p10). p4–p5, p7, p10: the garden court of the Palais Royal in afternoon sun — a little café table at the café door projecting into the great open quadrangle, fountains spouting, a band playing on a stand, clusters of chairs under the lime-trees, white-capped nurses on benches with babies, many people strolling; Newman has pushed his hat back, folded his arms and stretched his legs. p6, p8, p9 are Newman's memories (other places and years) — not Paris; Tristram does not appear in them.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.5,
+    0.08,
+    0.92,
+    0.9
+   ]
+  }
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "f21200",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 녘 직전, 바닷가 언덕의 짙은 보리수 아래 오두막 앞에 선 나그네와 문에서 나와 조용히 하라고 이르는 바우키스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Late afternoon, the sun low but not yet set. an old moss-grown brown cottage on a dune above the sea, under huge old dark linden trees, a small garden with a table, and a small chapel with a little bell. At the garden gate stands the wanderer (a man no longer young, in a plain, dusty travelling cloak), gazing at the house; from the cottage door steps Baucis (a very small, very old woman in a plain dark dress and a white kerchief), one finger raised for quiet. Wide view, the old lindens large over the small figures. Draw only the people and things named here; no other people.",
+  "check": "»die dunkeln Linden … In ihres Alters Kraft« / »Denn die Sonne scheidet bald«(해 지기 전). 필레몬은 안에서 잠 → 이 컷에 그리지 않는다. 폭풍·난파는 회상 → 그리지 않는다. 이 장 1~2문단도 같은 저녁빛(앞뒤 상태).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ja! sie sind's, die dunkeln Linden« »Schaun das grenzenlose Meer;« »(Mütterchen, sehr alt)«"
+ },
+ {
+  "id": "f21201",
+  "at": 1,
+  "to": 1,
+  "alt": "언덕 위 정원 식탁에 앉은 필레몬·바우키스·나그네, 아래로 펼쳐진 초원과 마을과 숲, 멀리 바다의 푸른 띠와 항구로 드는 돛",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Shortly before sunset, low golden light. The small garden on the dune top: Philemon (a very old man with white hair, in plain old peasant clothes), Baucis (a very small, very old woman in a plain dark dress and a white kerchief) and the wanderer (a man no longer young, in a plain, dusty travelling cloak) sit at a plain garden table under the old linden trees. Below them spreads new land: green meadows, villages, woods; far off only a thin blue strip of the sea, with a few sails making for a harbour. Wide view, the three small at one side. Draw only the people and things named here; no other people.",
+  "check": "»Eile nur, den Tisch zu decken« / »Grünend Wies' an Wiese, Anger, Garten, Dorf und Wald« / »des Meeres blauen Saum« / »Dort im Fernsten ziehen Segel, Suchen nächtlich sichern Port«. 둑 쌓는 일꾼은 말 속 → 그리지 않는다. 해 원반·노을 반사 상투 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Kluger Herren kühne Knechte Gruben Gräben, dämmten ein« »des Meeres blauen Saum«"
+ },
+ {
+  "id": "f21202",
+  "at": 2,
+  "to": 2,
+  "alt": "같은 정원 식탁, 바우키스가 손을 들어 진지하게 말하고 필레몬과 나그네가 듣는다, 뒤의 작은 예배당",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.06,
+    0.14,
+    0.44,
+    0.84
+   ]
+  },
+  "scene": "Sunset light, the same garden on the dune under the old dark linden trees: closer at the table, Baucis (a very small, very old woman in a plain dark dress and a white kerchief) speaks earnestly with one hand raised; Philemon (a very old man with white hair, in plain old peasant clothes) sits beside her, half turned to her; the wanderer (a man no longer young, in a plain, dusty travelling cloak) listens. Behind them the small chapel with its little bell. Wide view, the three fairly large. Draw only the people and things named here; no other people.",
+  "check": "밤의 작은 불꽃·신음은 바우키스의 회상 → 그리지 않는다. 끝에 셋이 예배당으로 감(»Letzten Sonnenblick zu schaun«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Menschenopfer mußten bluten, Nachts erscholl des Jammers Qual;« »Traue nicht dem Wasserboden, Halt auf deiner Höhe stand!«"
+ },
+ {
+  "id": "f21203",
+  "at": 3,
+  "to": 3,
+  "alt": "해 지는 궁전, 곧은 운하로 깃발 단 큰 배가 들어오고 탑 위 린케우스가 확성 나팔로 알리며, 정원의 늙은 파우스트가 멀리 언덕 종소리에 귀를 막는다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Sunset. Faust's palace on the new land: a broad formal garden, a long, straight canal, a tall watchtower. Along the straight canal a large ship with gay coloured pennants comes in, piled with chests, boxes and sacks; on its deck Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) and three rough fighting men: Raufebold (young, lightly armed, in gaudy colourful clothes), Habebald (a man in his prime, well armed, richly dressed) and Haltefest (elderly and grey, heavily armed, without a cloak). High on the tower Lynkeus the tower watchman (a lean, keen-eyed man in a plain tunic and cloak) calls out through a speaking-trumpet. In the garden in the foreground Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord) turns away with a hand pressed to his ear. Far off on a dune, tiny, the dark linden trees and a little chapel. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "»Palast. Weiter Ziergarten, großer gradgeführter Canal … Faust (im höchsten Alter wandelnd, nachdenkend)« ws1832 / »Die Sonne sinkt« / »Die bunten Wimpel« / »durch's Sprachrohr« / 종: »Das Glöckchen läutet auf der Düne«. 이 장부터 파우스트는 아주 늙음(앞뒤 상태). 스무 척 배는 말뿐 → 큰 배 한 척.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Verdammtes Läuten!« »Krieg, Handel und Piraterie, Dreieinig sind sie, nicht zu trennen.«"
+ },
+ {
+  "id": "f21204",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁 궁전 정원, 늙은 파우스트가 언덕의 보리수 쪽을 괴로운 얼굴로 가리키고 메피스토펠레스가 곁에서 듣는다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.06,
+    0.14,
+    0.44,
+    0.84
+   ]
+  },
+  "scene": "Evening, a clear evening sky. Faust's palace on the new land: a broad formal garden, a long, straight canal, a tall watchtower. In the garden Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord) at the left points with a trembling hand towards the far dune, where the dark linden trees and the little chapel stand small against the sky; at the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) listens with a shrug. Wide view, the two fairly large. Draw only the people and things named here; no other people.",
+  "check": "»heitern Abendhimmel«(메피스토의 말). 사내들은 짐을 옮기러 감 → 그리지 않는다. 망대·옮길 새 땅은 말뿐. 나봇의 포도밭도 말뿐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die wenig Bäume, nicht mein eigen, Verderben mir den Weltbesitz.« »So sind am härtsten wir gequält, Im Reichtum fühlend, was uns fehlt.«"
+ },
+ {
+  "id": "f21205",
+  "at": 5,
+  "to": 5,
+  "alt": "깊은 밤, 탑 위의 린케우스가 멀리 보리수 사이에서 불타는 오두막과 불티를 바라본다",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Deep night. On top of the palace watchtower in the foreground stands Lynkeus the tower watchman (a lean, keen-eyed man in a plain tunic and cloak), small, seen from behind, looking out. Far away across the dark, on the dune between two great linden trees, the moss-grown cottage is burning: sparks fly through the linden branches, the little chapel has fallen in under a burning branch, hollow tree trunks glow purple-red to their roots. Moon and stars dimmed by drifting smoke, the wind carrying the smoke towards the palace. Only the burning place far off; no people near the fire. Wide view. Draw only the people and things named here; no other people.",
+  "check": "민감 장면: 노부부·낯선 사람의 죽음은 보고로만 → 오두막 근처에 사람을 그리지 않는다. 불은 멀리서만. »Funkenblicke … Durch der Linden Doppelnacht« / »Flamme flammet, rot in Gluten Steht das schwarze Moosgestelle« / »Das Kapellchen bricht zusammen« / »Die Sterne bergen Blick und Schein … Ein Schauerwindchen fächelt's an«. 발코니의 파우스트·메피스토와 세 사내는 이 컷에서 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zum Sehen geboren, Zum Schauen bestellt« »Funkenblicke seh' ich sprühen Durch der Linden Doppelnacht« »Tausch wollt' ich, wollte keinen Raub.«"
+ }
+]

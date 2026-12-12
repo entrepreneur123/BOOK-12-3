@@ -1,0 +1,130 @@
+[
+ {
+  "id": "f21300",
+  "at": 0,
+  "to": 0,
+  "alt": "한밤중, 잠긴 궁전 문 앞에 선 잿빛 여인 넷, 구름이 흐르고 별이 사라진다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midnight. Before the closed, barred gate of Faust's palace stand four grey women, sisters (tall shapes wrapped entirely in long grey hooded cloth, no faces visible). Three of them are turning away towards where clouds drift across the sky and the last stars are going out; the fourth stays close to the gate, bending towards the keyhole. Wide view, the figures small, dark sky above. Draw only the people and things named here; no other people.",
+  "check": "»Mitternacht. Vier graue Weiber treten auf« ws1832 / »Es ziehen die Wolken, es schwinden die Sterne!« / »durchs Schlüsselloch«. 얼굴 없는 잿빛 형체로만. 죽음(형제)은 말뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Sorge, sie schleicht sich durchs Schlüsselloch ein.« »Da kommt er, der Bruder, da kommt er, der------Tod.«"
+ },
+ {
+  "id": "f21301",
+  "at": 1,
+  "to": 1,
+  "alt": "한밤중 궁전 안, 홀로 선 늙은 파우스트와 문간 그늘에 선 잿빛 형체",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.06,
+    0.12,
+    0.44,
+    0.84
+   ]
+  },
+  "scene": "Midnight, inside the palace: a high, dark, bare chamber, the faint light of a single candle. Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord) stands alone at the left, turned towards the door, listening; by the door at the right, half in shadow, stands Care (Sorge), one of the grey sisters (a tall shape wrapped entirely in long grey hooded cloth, no face visible). Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Faust (im Palast)« ws1832. 방의 모습은 원문에 없음 → 높고 어두운 방, 촛불 하나(가정). 근심은 »In verwandelter Gestalt« → 잿빛 형체, 얼굴 없음. 아직 눈멀기 전.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Stünd' ich, Natur, vor dir ein Mann allein, Da wär's der Mühe wert, ein Mensch zu sein.« »Die Frage fordert Ja!«"
+ },
+ {
+  "id": "f21302",
+  "at": 2,
+  "to": 2,
+  "alt": "같은 방, 늙은 파우스트가 가슴에 손을 얹고 꼿꼿이 맞서고 잿빛 근심이 그를 마주한다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.06,
+    0.12,
+    0.44,
+    0.84
+   ]
+  },
+  "scene": "Midnight, the same dark chamber, faint light of a single candle. Closer: Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord) stands upright at the left, one hand on his chest, speaking firmly; facing him at the right Care (Sorge), one of the grey sisters (a tall shape wrapped entirely in long grey hooded cloth, no face visible), tall and still. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Ich bin nur durch die Welt gerannt« — 파우스트 혼자 말하는 문단. 근심 얼굴 없음. 아직 눈멀기 전.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich bin nur durch die Welt gerannt;« »Er, unbefriedigt jeden Augenblick!«"
+ },
+ {
+  "id": "f21303",
+  "at": 3,
+  "to": 3,
+  "alt": "잿빛 근심이 돌아서며 파우스트에게 입김을 불고, 늙은 파우스트가 눈이 먼 채 손을 내밀어 휘청인다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midnight, the same dark chamber. Care (Sorge), one of the grey sisters (a tall shape wrapped entirely in long grey hooded cloth, no face visible) bends over Faust and breathes on his face as she turns to go; Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord), now blind, his eyes unseeing, groping forward with outstretched hands staggers back with his hands stretched out before him. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Sie haucht ihn an.)« / »Faust (erblindet)« ws1832 13808-13810. 이 컷부터 14장까지 파우스트는 눈멂(앞뒤 상태). 눈을 다치게 그리지 않는다(뜬 채 보지 못함).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Menschen sind im ganzen Leben blind, Nun, Fauste, werde du's am Ende!« »Allein im Innern leuchtet helles Licht«"
+ },
+ {
+  "id": "f21304",
+  "at": 4,
+  "to": 4,
+  "alt": "횃불 밝힌 궁전 앞마당, 감독 메피스토가 앞장서고 레무르들이 삽으로 길쭉한 구덩이를 파며, 눈먼 파우스트가 문설주를 더듬는다",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, torchlight. The great forecourt of the palace, lit by a few burning torches. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands at the front as overseer, pointing; the Lemures: shambling, rattling half-creatures patched together from bands, sinews and bones, drawn small and simply like little figures in an old engraving, not frightening dig a long, narrow rectangular pit in the turf with spades, a long measuring chain and some sharpened stakes lying beside it. At the palace doorway at the back Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord), now blind, his eyes unseeing, groping forward with outstretched hands gropes at the door-post. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "»Großer Vorhof des Palasts. Fackeln. Mephistopheles (als Aufseher voran)« / »Faust (aus dem Palaste tretend, tastet an den Thürpfosten)« ws1832. 레무르는 판화식으로 작게, 무섭지 않게(해골 공포 금지). 말뚝·측량 사슬·삽.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ihr schlotternden Lemuren, Aus Bändern, Sehnen und Gebein Geflickte Halbnaturen« »Aus dem Palast ins enge Haus« »Wie das Geklirr der Spaten mich ergetzt!«"
+ },
+ {
+  "id": "f21305",
+  "at": 5,
+  "to": 5,
+  "alt": "횃불 아래 앞마당, 뒤로 쓰러지는 눈먼 파우스트를 레무르들이 받아 모래 위에 눕히고 메피스토펠레스가 내려다본다",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night, torchlight, the same great forecourt of the palace by the long pit. Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord), now blind, his eyes unseeing, groping forward with outstretched hands sinks backwards, and the Lemures: shambling, rattling half-creatures patched together from bands, sinews and bones, drawn small and simply like little figures in an old engraving, not frightening catch him and lay him down on the sand; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands over them looking down, arms folded. Calm, no violence. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "»(Faust sinkt zurück, die Lemuren fassen ihn auf und legen ihn auf den Boden.)« ws1832 13980 / »der Greis hier liegt im Sand«. 시계·바늘은 비유 → 그리지 않는다. 장면은 조용히, 얼굴 고통 표현 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zum Augenblicke dürft' ich sagen: Verweile doch, du bist so schön!« »Die Zeit wird Herr, der Greis hier liegt im Sand.«"
+ }
+]

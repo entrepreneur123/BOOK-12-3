@@ -1,0 +1,196 @@
+[
+ {
+  "id": "f20200",
+  "at": 0,
+  "to": 0,
+  "alt": "나팔 소리 속에 옥좌에 오르는 황제와 그 오른쪽의 점성가, 화려한 신하들이 늘어선 옥좌의 방",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. Two trumpeters with long trumpets at the side. courtiers, men and women, splendidly dressed in old court fashion stand in rows along the hall. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) is mounting the throne, his mantle trailing behind him on the steps; at his right hand (on the left of the picture) stands the court astrologer (a grave man in a long dark robe). the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) wait in a group before the dais. In front, a young nobleman (a page-like youth in court dress) bows, reporting. Wide view, the whole hall. Draw only the people and things named here; no other people.",
+  "check": "»Staatsrat in Erwartung des Kaisers. Trompeten. Hofgesinde aller Art, prächtig gekleidet, tritt vor. Der Kaiser gelangt auf den Thron, zu seiner Rechten der Astrolog.« 시각은 원문에 없음 → 낮(가정). 옛 광대는 이미 메어 나감 → 그리지 않는다. 메피스토는 아직 없음(2문단부터). 나라·문장 깃발·글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich grüße die Getreuen, Lieben« »Allein wo ist der Narr geblieben?« »Gleich hinter deiner Mantelschleppe Stürzt' er zusammen auf der Treppe«"
+ },
+ {
+  "id": "f20201",
+  "at": 1,
+  "to": 1,
+  "alt": "문지기의 창을 지나 옥좌 앞에 무릎 꿇고 수수께끼를 내는 괴이한 차림의 메피스토펠레스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "1": [
+    0.36,
+    0.38,
+    0.62,
+    0.9
+   ]
+  },
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) sits on the throne, the court astrologer (a grave man in a long dark robe) at his right hand (left of the picture). On the lowest step before the throne kneels Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail), looking up slyly as he poses a riddle. Behind him at the doorway two guards still hold their halberds crossed, too late. courtiers, men and women, splendidly dressed in old court fashion on both sides stare and whisper. Draw only the people and things named here; no other people.",
+  "check": "»Gar köstlich ist er aufgeputzt, Doch fratzenhaft«, »Die Wache hält ihm an der Schwelle Kreuzweis die Hellebarden vor-- Da ist er doch«, »am Throne kniend«. 메피스토 옷: 광대 모자·방울은 원문에 없음 → 화려하지만 괴이한 궁정 차림. 뿔·꼬리 금지. 이 문단 끝에 황제의 왼쪽에 서며(1832 »stellt sich zur Linken«) 그 뒤 3~8문단은 그 자리.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gar köstlich ist er aufgeputzt, Doch fratzenhaft, daß jeder stutzt« »Was ist verwünscht und stets willkommen?«"
+ },
+ {
+  "id": "f20202",
+  "at": 2,
+  "to": 2,
+  "alt": "옥좌 앞에서 어지러운 나라 꼴을 아뢰는 재상, 황제의 왼쪽에 선 메피스토와 오른쪽의 점성가",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "2": [
+    0.38,
+    0.35,
+    0.6,
+    0.85
+   ]
+  },
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) on the throne looks weary; at his right (left of the picture) the court astrologer (a grave man in a long dark robe), at his left (right of the picture) Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail) stands with a thin smile. Before the dais the chancellor — one of the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) — steps forward and speaks gravely, one hand raised in complaint. The other officers wait behind him; courtiers, men and women, splendidly dressed in old court fashion along the walls. Draw only the people and things named here; no other people.",
+  "check": "재상의 아룀(»Die höchste Tugend, wie ein Heiligenschein … Gerechtigkeit!«). 약탈·판관·폭동은 말로만 → 그리지 않는다. 자리: 점성가 오른쪽, 메피스토 왼쪽(1832 지시). 앞 문단과 같은 방·같은 빛.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wer schaut hinab von diesem hohen Raum Ins weite Reich, ihm scheint's ein schwerer Traum« »Wenn alle schädigen, alle leiden, Geht selbst die Majestät zu Raub.«"
+ },
+ {
+  "id": "f20203",
+  "at": 3,
+  "to": 3,
+  "alt": "차례로 나서 군대와 금고와 살림의 곤궁을 아뢰는 군 사령관·재무관·궁내 대신",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) on the throne, chin on hand; the court astrologer (a grave man in a long dark robe) at his right, Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail) at his left. Before the dais three of the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) — the commander-in-chief, the treasurer and the lord steward — step forward one after another, spreading empty hands, shaking their heads. courtiers, men and women, splendidly dressed in old court fashion listen along the walls. Draw only the people and things named here; no other people.",
+  "check": "군 사령관·재무관·궁내 대신이 차례로 아룀(340-409). 용병·빈 금고·술 창고는 말로만 → 그리지 않는다. 돈·동전 그리지 않는다(아직 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wie tobt's in diesen wilden Tagen!« »Es liegt geplündert und verheert.« »Verpfändet ist der Pfühl im Bette«"
+ },
+ {
+  "id": "f20204",
+  "at": 4,
+  "to": 4,
+  "alt": "황제가 곁의 새 광대에게 묻고, 메피스토가 능청스럽게 대답하며 신하들이 수군대는 옥좌의 방",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.55,
+    0.15,
+    0.82,
+    0.7
+   ]
+  },
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. Closer on the dais: the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) turns on the throne to his left towards Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail), who stands beside him, one hand on his chest, answering with a smooth, innocent air. the court astrologer (a grave man in a long dark robe) on the other side. In the foreground courtiers, men and women, splendidly dressed in old court fashion lean together and whisper behind their hands. Draw only the people and things named here; no other people.",
+  "check": "»Sag, weißt du Narr nicht auch noch eine Not?« »Ich? Keineswegs.«, 웅성(»Das ist ein Schalk--Der's wohl versteht«). 메피스토는 황제의 왼쪽(화면 오른쪽). 금·광맥은 말로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sag, weißt du Narr nicht auch noch eine Not?« »Wo fehlt's nicht irgendwo auf dieser Welt? … Hier aber fehlt das Geld.«"
+ },
+ {
+  "id": "f20205",
+  "at": 5,
+  "to": 5,
+  "alt": "펄쩍 뛰며 손을 들어 막는 재상과, 지친 얼굴로 말을 자르는 옥좌의 황제",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "5": [
+    0.4,
+    0.08,
+    0.62,
+    0.55
+   ]
+  },
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. The chancellor — one of the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) — has stepped up angrily before the dais, both hands raised in protest, glaring at Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail), who looks down at him with mocking calm. On the throne the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) raises his sceptre impatiently to cut the talk short. the court astrologer (a grave man in a long dark robe) at the Emperor's right. Draw only the people and things named here; no other people.",
+  "check": "재상(»Natur und Geist--so spricht man nicht zu Christen«), 메피스토의 비꼼(468), 황제(»Es fehlt an Geld, nun gut, so schaff es denn.«). 화형·무신론자는 말로만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Natur ist Sünde, Geist ist Teufel« »Was ihr nicht münzt, das, meint ihr, gelte nicht.« »Es fehlt an Geld, nun gut, so schaff es denn.«"
+ },
+ {
+  "id": "f20206",
+  "at": 6,
+  "to": 6,
+  "alt": "메피스토가 곁에서 귓속말로 불러 주는 대로 별자리를 읊는 점성가, 미심쩍은 얼굴의 황제",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "6": [
+    0.3,
+    0.18,
+    0.62,
+    0.78
+   ]
+  },
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. Closer: the court astrologer (a grave man in a long dark robe) now stands before the throne, speaking with lifted hand as if reciting the stars; just behind his shoulder Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail) leans in and whispers the words into his ear. On the throne the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) listens, frowning, unconvinced. A few of the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) watch eagerly at the side. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »spricht, Mephistopheles bläs’t ein«, 웅성 »Der Tor bläst ein--Der Weise spricht«. 해=금·달=은은 말로만 → 해·달·금을 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Tor bläst ein--Der Weise spricht« »Ich höre doppelt, was er spricht, Und dennoch überzeugt's mich nicht.«"
+ },
+ {
+  "id": "f20207",
+  "at": 7,
+  "to": 7,
+  "alt": "칼과 홀을 내려놓으려 일어서는 황제, 다리와 발을 문지르며 떠드는 신하들, 홀로 비웃는 메피스토",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "7": [
+    0.34,
+    0.05,
+    0.66,
+    0.6
+   ]
+  },
+  "scene": "The throne hall of the imperial palace: a wide, high hall, the throne on a raised dais with a few steps, daylight from tall windows. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) has half risen from the throne, about to lay down his sword and sceptre on the seat, eager to dig. Around the hall courtiers, men and women, splendidly dressed in old court fashion and the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) fidget comically — one rubs his leg, one his arm, one bends to his big toe, one clutches his back. the court astrologer (a grave man in a long dark robe) raises a calming hand towards the Emperor. At the edge of the dais Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail) turns half away, smirking to himself. No digging, no gold shown. Draw only the people and things named here; no other people.",
+  "check": "근질거림(»Wenn es in allen Gliedern zwackt«, 563-568), 황제 »Schwert und Zepter«(570-576)를 내려놓으려 함, 점성가가 달램(621-630), 메피스토 혼잣말(649-651). 농부·금 단지·지하실은 말로만 → 그리지 않는다. 장면 끝 »Trompeten. Exeunt.«",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da liegt der Spielmann, liegt der Schatz!« »Wer Wunder hofft, der stärke seinen Glauben.« »Wenn sie den Stein der Weisen hätten, Der Weise mangelte dem Stein.«"
+ }
+]

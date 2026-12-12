@@ -1,0 +1,173 @@
+[
+ {
+  "id": "wm0100",
+  "at": 0,
+  "to": 0,
+  "alt": "늦은 밤, 촛불 아래 작은 탁자에 놓인 모슬린 선물과 창가에서 마차 소리를 기다리는 늙은 바르바라",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Late night (season not stated in the source), lit only by a few candles set out ceremonially. Mariane's room in a modest town lodging of the 1770s: a small table with a gift of fine muslin and half-unrolled coloured ribbons glowing in ceremonially lit candles, a bed behind curtains, a window to the street, a staircase outside the door. The fine muslin lies like a Christmas present on the little table, enlivened by the colours of new ribbons half unrolled beside it; next to it a smaller pile of plain cotton cloth, folded neckerchiefs and a little roll of coins wrapped in paper, and the broken seal of the parcel. At the dark window, old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) stands with her ear turned to the street, listening for carriage wheels. The room is otherwise empty and waiting. Only these people: Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "마리아네는 아직 극장에 있음 → 이 그림에 마리아네를 그리지 않는다. 노르베르크(보낸 사람)도 그리지 않는다. 선물은 모슬린+리본(마리아네 몫)과 무명·목수건·돈 두루마리(노파 몫). 촛불 몇 자루뿐(창밖은 어둠).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die alte Barbara trat einigemal ans Fenster und horchte, ob die Kutschen nicht rasseln wollten« »Das Nesseltuch, durch die Farbe der halbaufgerollten Bänder belebt, lag wie ein Christgeschenk auf dem Tischchen; die Stellung der Lichter erhöhte den Glanz der Gabe« (B1 K1)"
+ },
+ {
+  "id": "wm0101",
+  "at": 1,
+  "to": 1,
+  "alt": "꼬마 여장교 차림의 마리아네가 깃털 모자와 칼을 탁자에 던지고, 바르바라가 선물을 가리킨다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night in the same candlelit room. Mariane, a young actress with blond hair, dressed for the afterpiece as a young officer (a red uniform coat, a little white satin waistcoat, a plumed hat and a small sword) has just pushed past the old servant and strides restlessly across the room; her plumed hat and small sword lie where she has thrown them onto the table beside the muslin and ribbons. She turns her face away from the gifts, one hand raised in a vehement gesture. old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap), puzzled, points at the gifts on the table. The ceremonially lit candles glow; Mariane does not look at them. Mariane small, seen in profile. Only these people: Mariane and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "모자와 칼은 이미 탁자 위(머리에 모자 없음). 마리아네는 선물에서 얼굴을 돌린다. 얼굴은 작게·옆모습. 노르베르크는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Federhut und Degen auf den Tisch warf, unruhig auf und nieder ging und den feierlich angezündeten Lichtern keinen Blick gönnte« »Mariane, sich von den Geschenken wegwendend, mit Leidenschaft ausrief« (B1 K1)"
+ },
+ {
+  "id": "wm0102",
+  "at": 2,
+  "to": 2,
+  "alt": "군복을 벗기려 손을 뻗는 노파에게서 몸을 빼내는 마리아네",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night, same candlelit room. The quarrel has turned sharp: old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) is laughing aloud and reaching out to unbutton the red uniform coat, as if to put the girl back into long skirts. Mariane, a young actress with blond hair, dressed for the afterpiece as a young officer (a red uniform coat, a little white satin waistcoat, a plumed hat and a small sword) twists free from her hands, turning away, half laughing, half defiant. The hat and sword still lie on the table among the gifts. Lively, comic, no violence. Faces small. Only these people: Mariane and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘노파의 가슴께를 움켜쥔’ 순간이 아니라 노파가 군복을 벗기려다 마리아네가 몸을 빼는 순간(익살, 폭력 아님). 모자 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»sprang Mariane auf sie los und faßte sie bei der Brust. Die Alte lachte überlaut« »Die Alte hatte Hand an sie gelegt, Mariane riß sich los« (B1 K1)"
+ },
+ {
+  "id": "wm0103",
+  "at": 3,
+  "to": 3,
+  "alt": "방에 들어선 빌헬름이 붉은 군복의 마리아네를 끌어안고, 노파는 투덜거리며 물러난다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night, same candlelit room. The door has opened: Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) has just come in, still in his dark cloak, and catches in his arms Mariane, a young actress with blond hair, dressed for the afterpiece as a young officer (a red uniform coat, a little white satin waistcoat, a plumed hat and a small sword), who has flown to him; he presses the red uniform and the little white satin waistcoat to his breast. A warm, chaste embrace seen from the side, faces hardly visible. In the background old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) turns away grumbling towards another door. The gifts and candles on the little table. Only these people: Wilhelm, Mariane and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "포옹까지만. 빌헬름 얼굴 클로즈업 금지(옆·뒷모습). 마리아네 모자 없음. 붉은 군복+흰 공단 조끼.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wilhelm trat herein. Mit welcher Lebhaftigkeit flog sie ihm entgegen! mit welchem Entzücken umschlang er die rote Uniform! drückte er das weiße Atlaswestchen an seine Brust!« »Die Alte ging murrend beiseite« (B1 K1)"
+ },
+ {
+  "id": "wm0104",
+  "at": 4,
+  "to": 4,
+  "alt": "이튿날 아침, 꽃무늬 비단 벽지가 되풀이된 새집 방에서 어머니와 이야기하는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next morning, plain daylight. A room in the father's newly built merchant's house of the 1770s: walls hung with striped silk wallpaper whose little flowers, scrolls, baskets and figures repeat a hundred times, English furniture, everything new and costly. Wilhelm's mother (a German merchant's wife of the 1770s in a plain house dress, apron and white cap), middle-aged, stands by a table with a worried, conciliatory gesture; Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), without his cloak, stands facing her and gestures towards the patterned wall as he argues. Wide room, both figures small. Only these people: Wilhelm and his mother; no other people. Draw only the people and things named here; no other people.",
+  "check": "아버지는 이 장면에 없다(말로만). 벽지는 줄무늬 비단에 꽃·소용돌이·바구니·인물 무늬가 되풀이됨. 어머니는 중년.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Diese seidenen Tapeten, diese englischen Mobilien« »diese gestreiften Wände, diese hundertmal wiederholten Blumen, Schnörkel, Körbchen und Figuren … wie unser Theatervorhang« (B1 K2)"
+ },
+ {
+  "id": "wm0105",
+  "at": 5,
+  "to": 5,
+  "alt": "열두 해 전 크리스마스 밤, 문간에 솟은 인형극 무대 앞 작은 의자에 앉은 아이들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Memory of Christmas Eve twelve years earlier, in the new, still empty house, by candlelight. the children's puppet theatre built into a doorway between two rooms of a new merchant's house at Christmas: a portal rising in the doorway, a mysterious half-transparent curtain that rolls up, behind it a backdrop of a temple painted bright red; marionettes on wires — King Saul in a black velvet coat with a golden crown, Jonathan with a smooth chin in yellow-and-red clothes and a turban, the prophet Samuel with a little breastplate and a coat of shot taffeta, tiny David and huge Goliath; a cloth hanging below the stage; the children on little stools in front. The curtain has rolled up on the bright red temple: tiny David with shepherd's staff, shepherd's bag and sling stands before the huge Goliath, who is toppling like a log; King Saul in black velvet with his golden crown and Jonathan in yellow and red with his turban hang on their wires nearby. In front, seen from behind, young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools, all gazing up at the little stage. The puppeteers are hidden; no hands, no grown-ups visible. Only these people: the young Wilhelm and his little brothers and sisters; no other people. Draw only the people and things named here; no other people.",
+  "check": "회상(어린 빌헬름은 열 살 남짓, 뒷모습). 인형을 움직이는 사람·손은 보이지 않는다. 무대는 두 방 사이 문간에 세워짐. 신전 배경은 새빨강.",
+  "w": 1280,
+  "h": 853,
+  "src": "»vor einer Türe niedersetzen hieß, die aus einem andern Zimmer hereinging … Es baute sich ein Portal in die Höhe« »der Vorhang rollte in die Höhe und zeigte eine hochrot gemalte Aussicht in den Tempel« »der zwerggestaltete Sohn Isai mit Schäferstab, Hirtentasche und Schleuder« »fiel endlich wie ein Klotz« (B1 K2)"
+ },
+ {
+  "id": "wm0106",
+  "at": 6,
+  "to": 6,
+  "alt": "모두 잠든 밤, 외투를 두르고 아버지 집 정원으로 살며시 빠져나가는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Late at night, the whole household asleep; the merchant's house dark, not a lit window, only the faint glow of the night sky. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), wrapped in his dark cloak, slips softly out through the garden behind his father's house towards a small garden gate leading to the street. Seen from behind, small in the dark garden, bare paths and clipped shrubs in shadow. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "밤(달은 원전에 없음 → 달을 그리지 않고 희미한 밤하늘빛만). 집 창은 모두 어둡다. 뒷모습.",
+  "w": 1280,
+  "h": 853,
+  "src": "»schlich, wenn alles zu Bette war, in seinen Mantel gehüllt, sachte zu dem Garten hinaus und eilte … zu seiner Geliebten« (B1 K3)"
+ },
+ {
+  "id": "wm0107",
+  "at": 7,
+  "to": 7,
+  "alt": "냅킨을 풀자 엉킨 인형들이 드러나고, 마리아네가 철사로 요나단 인형을 놀린다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "One evening, candlelight, in Mariane's modest room (a small table, a curtained bed in shadow behind, a window to the street). A napkin lies untied on the table, showing a tangled heap of span-long marionettes on wires: King Saul in a black velvet coat with a golden crown, the prophet Samuel with a little breastplate and a coat of shot taffeta, tiny David, huge Goliath. Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) - in this scene, before Norberg's muslin has been made up, she does NOT yet wear the white negligee but a simple light-coloured house dress, laughing, holds Jonathan (a smooth-chinned puppet in yellow-and-red clothes and a turban) by his wires and makes him bow. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) sits beside her untangling the wires. old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap), disappointed, slips away to one side. Only these people: Mariane, Wilhelm and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "마리아네는 아직 흰 네글리제를 입지 않는다(처음 입는 것은 3장 [2]). 요나단만 손에, 사울 왕은 뻣뻣하게 탁자 위. 인형은 한 뼘 길이.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die aufgebundene Serviette einen verworrenen Haufen spannenlanger Puppen sehen ließ« »König Saul im schwarzen Samtrocke mit der goldenen Krone wollte Marianen gar nicht gefallen … Jonathan, sein glattes Kinn, sein gelb und rotes Kleid und der Turban … am Drahte hin und her zu drehen, ließ ihn Reverenzen machen« »Die Alte schlich verdrießlich beiseite« (B1 K3)"
+ },
+ {
+  "id": "wm0108",
+  "at": 8,
+  "to": 8,
+  "alt": "밤참이 차려진 탁자에 셋이 둘러앉고, 빌헬름이 기쁨에 취한 눈길로 마리아네를 본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night, later, candlelight. In Mariane's room a neatly laid little table with a cold supper and wine bottles, bought with Wilhelm's gold louis d'or. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) sits telling his story, turning a joyful, enraptured glance on Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) - in this scene, before Norberg's muslin has been made up, she does NOT yet wear the white negligee but a simple light-coloured house dress, who holds the Jonathan puppet in her lap. old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) sits with them at the table, eating and drinking; a heap of theatre costumes she had been altering lies on a chair. Warm, intimate, everyone small in a wide view of the room. Only these people: Wilhelm, Mariane and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "밤참은 노파가 사 온 것(굴·샴페인은 옆집 술집 이야기 → 그리지 않아도 됨). 노파도 함께 앉아 먹는다. 마리아네는 아직 네글리제 아님.",
+  "w": 1280,
+  "h": 853,
+  "src": "»reichte der Alten einen Louisdor hin« »stand ein artig bestellter Tisch mit einer wohlgeordneten Kollation vor den Liebenden. Die Alte mußte sich dazusetzen« »Ein freudetrunkner Blick, den er auf Marianen warf« (B1 K3)"
+ }
+]

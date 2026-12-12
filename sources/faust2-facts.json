@@ -1,0 +1,104 @@
+{
+ "_doc": "『파우스트 2』 after.facts·readings·intro의 바깥 사실 근거(2026-12-12, 쓴 사람이 아닌 확인 작업자가 웹 출처를 직접 읽어 확인). 원문 행은 관례 행 번호(Steuding 1900·Reclam 2001) 또는 PG #2230 줄.",
+ "facts": [
+  {
+   "n": 1,
+   "claim": "괴테는 1831년 여름에 제2부를 마쳤다(초판 목차: ‘1831년 여름에 완성’). 에커만에 따르면 그해 8월 제2부 전체가 묶여 완성된 채 놓여 있었다. 괴테는 원고를 봉인해 죽은 뒤에 내도록 했다고 전해지나, 1832년 1월에도 원고를 다시 꺼내 며느리 오틸리에와 읽었다. 괴테는 1832년 3월 22일 바이마르에서 세상을 떠났고, 같은 해 에커만과 리머가 엮어 코타 출판사에서 『괴테 저작집』 제41권 = 『유고 작품집』 제1권으로 출판했다.",
+   "confirmed": true,
+   "detail": "Erstdruck title page: \"Faust. Der Tragödie zweyter Theil in fünf Acten. (Vollendet im Sommer 1831.)\" / \"Goethe's Werke. Vollständige Ausgabe letzter Hand. Ein und vierzigster Band ... Stuttgart und Tübingen ... Cotta'schen Buchhandlung. 1832.\" / Eckermann 6.6.1831: \"im August der ganze zweite Teil geheftet und vollkommen fertig dalag\" / de.wikipedia: \"Goethe das Manuskript vor seinem Tod 1831 versiegeln lassen\"; en.wikipedia: \"sealing the manuscript (which was to be published after his death)\" ... \"published a year later by Eckermann and Friedrich Wilhelm Riemer in the first volume of Nachgelassene Werke\" / Klassik Stiftung Weimar: \"im Dezember 1831 angeblich versiegelte Werk noch im Januar 1832 vollständig vor\" / BSB-Katalog: \"Goethe's Werke ... 41 = Goethe's nachgelassene Werke ; Bd. 1\" / en.wikipedia Goethe: died \"22 March 1832\", Weimar",
+   "sources": [
+    "https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_zweiter_Teil",
+    "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/209",
+    "https://de.wikipedia.org/wiki/Faust._Der_Trag%C3%B6die_zweiter_Teil",
+    "https://en.wikipedia.org/wiki/Faust,_Part_Two",
+    "https://publikationen.klassik-stiftung.de/servlets/MCRFileNodeServlet/ksw_derivate_00001031/03_Faust_im_Pappelholzschrank_Klassisch_modern_Ausgabe_2025.pdf",
+    "https://www.deutsche-digitale-bibliothek.de/item/JUM37JBHJFSZRCW2LZWGD7L2R5YRLGSA?lang=en",
+    "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+   ]
+  },
+  {
+   "n": 2,
+   "claim": "제3막(헬레나 막)은 1827년 『헬레나. 고전적·낭만적 환영극. 파우스트의 막간극』이라는 제목으로, 코타 출판사의 『괴테 저작집. 결정판(Vollständige Ausgabe letzter Hand)』 제4권(229~307쪽)에 먼저 실렸다. 괴테는 이 막을 1800년 무렵 시작해 1826년에 마쳤다.",
+   "confirmed": true,
+   "detail": "de.wikipedia: \"1827, Helena. Klassisch-romantische Phantasmagorie. Zwischenspiel zu Faust in Band 4 der Taschenausgabe\" / Freies Deutsches Hochstift: \"In: Goethe's Werke. Vollständige Ausgabe letzter Hand. Band 4. Stuttgart und Tübingen: Cotta 1827, S. 229‒307.\" / \"Goethe began \"Helen\" (the third act of Faust II) around 1800 and completed it in 1826.\"",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Faust._Der_Trag%C3%B6die_zweiter_Teil",
+    "https://freies-deutsches-hochstift.de/en/mediaguide/romantik-ausstellung/2-obergeschoss/faustrezeption/helena-klassisch-romantische-phantasmagorie-zwischenspiel-zu-faust/"
+   ]
+  },
+  {
+   "n": 3,
+   "claim": "1827년 7월 5일 에커만과의 대화에서, 에커만이 「헬레나」에 바이런을 위한 사랑의 기념비를 세운 것이 옳았다고 하자 괴테는 ‘가장 새로운 시대의 시를 대표할 인물로 그(바이런) 말고는 쓸 수 없었다’고 답했다. 이 대화에 ‘오이포리온’이라는 이름은 나오지 않는다. 오이포리온(그의 죽음과 애도의 노래)이 바이런을 가리킨다는 것은 이 말에 근거한 해석이다(독일어 위키백과: 괴테가 존경한 동시대 시인 바이런에 대한 암시).",
+   "confirmed": true,
+   "detail": "Eckermann, \"Donnerstag, den 5. Juli 1827\": \"Sie haben ganz recht getan, ihm in der ›Helena‹ das unsterbliche Denkmal der Liebe zu setzen.\" — Goethe: \"Ich konnte als Repräsentanten der neuesten poetischen Zeit ... niemanden gebrauchen als ihn\" / de.wikipedia: \"(eine Anspielung auf den von Goethe verehrten Zeitgenossen und Dichterkollegen Lord Byron)\"",
+   "sources": [
+    "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/86",
+    "https://de.wikipedia.org/wiki/Faust._Der_Trag%C3%B6die_zweiter_Teil"
+   ]
+  },
+  {
+   "n": 4,
+   "claim": "필레몬과 바우키스는 오비디우스 『변신 이야기』 제8권(611~724행)에서 떠돌이로 변장한 유피테르와 메르쿠리우스를 홀로 대접한 가난한 노부부의 이름이다. 다만 괴테는 1831년 6월 6일 에커만에게 ‘내 필레몬과 바우키스는 옛날의 그 유명한 부부와 그 전설과는 아무 관계가 없다. 인물을 높이려고 그 이름만 주었다’고 말했다.",
+   "confirmed": true,
+   "detail": "en.wikipedia Baucis and Philemon: \"Ovid VIII, 611–724\"; gods Jupiter and Mercury; appear in \"the fifth act of Goethe's Faust II\" / Eckermann, Montag, 6. Juni 1831: \"hat mit jenem berühmten Paare des Altertums und der sich daran knüpfenden Sage nichts zu tun.\" \"Ich gab meinem Paare bloß jene Namen, um die Charaktere dadurch zu heben.\"",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+    "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/209"
+   ]
+  },
+  {
+   "n": 5,
+   "claim": "말러 교향곡 8번의 제2부는 『파우스트』 제2부 마지막 장면(제5막, 11844~12111행)의 글에 곡을 붙였고, 1910년 9월 12일 뮌헨(신 음악 축제관)에서 말러 자신의 지휘로 초연되었다.",
+   "confirmed": true,
+   "detail": "en.wikipedia: Part II is \"a setting of the words from the closing scene of Goethe's Faust\"; premiered 12 September 1910 in Munich / de.wikipedia: \"Der zweite Teil vertont ... die Schlussszene von Goethes Faust\"; \"am 12. September 1910 in München\"; text Faust II Akt V, V. 11844–12111",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Symphony_No._8_(Mahler)",
+    "https://de.wikipedia.org/wiki/8._Sinfonie_(Mahler)",
+    "https://en.wikipedia.org/wiki/Faust,_Part_Two"
+   ]
+  },
+  {
+   "n": 6,
+   "claim": "제1막 황제 궁정의 지폐 장면을 존 로의 지폐 실험(1719~1720년 프랑스)이나 프랑스 혁명기 아시냐의 인플레이션과 연결하는 것은 학자들의 해석이다(독일어 위키백과는 아시냐·토지 증권을, 경제학자 브로트베크는 괴테가 뷔슈의 글로 로의 실험을 알았을 것이라고 봄). 괴테 자신이 이 장면을 로나 아시냐와 직접 연결한 말은 확인하지 못했다. 1막을 화폐·인플레이션 이론으로 읽는 해석은 빈스방거가 널리 퍼뜨렸고, 지나친 단순화라는 비판도 있다.",
+   "confirmed": true,
+   "detail": "de.wikipedia: \"mit der Inflation des Papiergelds, den Assignaten und den Territorialmandaten\" / Brodbeck (econstor): \"Das Papiergeldexperiment von John Law in Frankreich (1719-1720) ... Goethe dürfte es aus den Schriften von Büsch gekannt haben.\" \"Goethes Faust II, genauer das erste Kapitel wurde vielfach als eine Geld- und Inflationstheorie gelesen.\" \"Vor allem Hans Christoph Binswanger hat zu dieser Deutung die Stichworte geliefert\" / FDH Textsammlung: chapter \"Die teuflische Erfindung des Papiergelds in Faust II\" with \"John Law (1671-1729)\". Goethe's own statement: not found.",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Faust._Der_Trag%C3%B6die_zweiter_Teil",
+    "https://www.econstor.eu/bitstream/10419/193030/1/wps-oek14.pdf",
+    "https://freies-deutsches-hochstift.de/assets/downloads/textsammlung-goethes-faust-und-das-geld.pdf"
+   ]
+  },
+  {
+   "n": 7,
+   "claim": "관례 행 번호로 제2부는 4613행(제1막 ‘우아한 곳’, 아리엘의 노래 ‘Wenn der Blüthen Frühlings-Regen’)에서 12111행(‘Zieht uns hinan.’)까지, 약 7,500행(7,499행)이다.",
+   "confirmed": true,
+   "detail": "Wikisource (Zeilenzählung nach Steuding 1900 = Reclam 2001): \"Wenn der Blüthen Frühlings-Regen / Ueber Alle schwebend sinkt, / 4615 Wenn der Felder grüner Segen\" ... \"12110 Das Ewig-Weibliche / Zieht uns hinan. Finis.\" / de.wikipedia Mahler 8: Faust II Akt V, V. 11844–12111",
+   "sources": [
+    "https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_zweiter_Teil",
+    "https://de.wikipedia.org/wiki/8._Sinfonie_(Mahler)"
+   ]
+  },
+  {
+   "n": 8,
+   "claim": "호문쿨루스는 라틴어로 ‘작은 사람’이라는 뜻이다. 연금술로 인공 인간을 만든다는 생각에서 왔고, 가장 이른 언급은 파라켈수스(『사물의 본성에 대하여』 De natura rerum, 1537)에 나온다. 『파우스트』 제2부에서는 파우스트의 옛 조수 바그너가 연금술로 만든다.",
+   "confirmed": true,
+   "detail": "en.wikipedia Homunculus: Latin for \"little person\"; Paracelsus De natura rerum (1537) earliest known mention: \"That the sperm of a man be putrefied by itself in a sealed cucurbit for forty days\"; Faust Part Two \"famously features an alchemically created homunculus\" / en.wikipedia Faust Part Two: \"an artificial human being created by Wagner, Faust's former famulus, by means of an alchemical process\"",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homunculus",
+    "https://en.wikipedia.org/wiki/Faust,_Part_Two",
+    "https://de.wikipedia.org/wiki/Faust._Der_Trag%C3%B6die_zweiter_Teil"
+   ]
+  },
+  {
+   "n": 9,
+   "claim": "‘고전적 발푸르기스의 밤’은 테살리아의 파르살로스 들판에서 시작한다. 이곳 근처에서 기원전 48년 8월 9일(로마 공화정 달력) 카이사르와 폼페이우스가 싸웠다. 첫 대사를 하는 테살리아의 마녀 에리크토는 루카누스의 서사시 『파르살리아』로 널리 알려진 인물이다.",
+   "confirmed": true,
+   "detail": "de.wikipedia: \"erscheint die thessalische Hexe Erichtho auf den Pharsalischen Feldern\" / en.wikipedia Erichtho: \"popularized by the Roman poet Lucan in his epic poem Pharsalia\"; \"appears in Part 2, Act 2, as the first character to speak in the Classical Walpurgisnacht scene\" / en.wikipedia Battle of Pharsalus: \"fought on 9 August 48 BC near Pharsalus in central Greece\", Caesar vs Pompey",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Faust._Der_Trag%C3%B6die_zweiter_Teil",
+    "https://en.wikipedia.org/wiki/Erichtho",
+    "https://en.wikipedia.org/wiki/Battle_of_Pharsalus"
+   ]
+  }
+ ]
+}

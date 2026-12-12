@@ -1,0 +1,151 @@
+[
+ {
+  "id": "f20600",
+  "at": 0,
+  "to": 0,
+  "alt": "변함없는 옛 서재, 커튼을 걷고 돌아보는 메피스토와 옛날식 침대에 정신을 잃고 누운 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Everything unchanged but older: the painted panes duller, more cobwebs in the corners, the ink dried up in its pot, the papers yellowed; on the desk an old quill pen. An old, shabby brown fur gown hangs on an old hook. Stepping out from behind a curtain, Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) lifts the curtain and looks back: behind it, stretched out unconscious on an old-fashioned bed, lies Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, bareheaded. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »Hochgewölbtes, enges, gothisches Zimmer, ehemals Faustens, unverändert«, »hinter einem Vorhang hervortretend. Indem er ihn aufhebt und zurücksieht, erblickt man Fausten hingestreckt auf einem altväterischen Bette«. 색유리 흐림·거미줄·잉크·종이(2699-2701), 깃펜(2703), 낡은 모피 »der alte Pelz am alten Haken«(갈색 2864). 피 한 방울은 그리지 않는다. 메피스토는 아직 모피를 입지 않음(1문단에서 입음), 옷은 궁정 차림 그대로(가정). 시각은 원문에 없음 → 색유리로 흐린 빛.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hier lieg, Unseliger! verführt Zu schwergelöstem Liebesbande!« »Allunverändert ist es« »Auch hängt der alte Pelz am alten Haken«"
+ },
+ {
+  "id": "f20601",
+  "at": 1,
+  "to": 1,
+  "alt": "갈색 모피를 걸치고 종 줄을 당기는 메피스토, 날아오르는 벌레 떼, 긴 복도에서 비틀거리며 오는 조수 니코데무스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.55,
+    0.3,
+    0.85,
+    0.85
+   ]
+  },
+  "scene": "Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Mephistopheles (a lean man with a sharp, sardonic face) wearing Faust's old, shabby, moth-eaten brown fur gown, which makes him look huge has shaken the old fur and a swarm of moths and insects flies up out of it, whirling around him; now he pulls hard on a bell-rope. Plaster trickles from the wall, the locked doors have sprung open; through an open door a long dark corridor is seen, and down it, staggering, comes Nikodemus, Wagner's young assistant (in a plain dark student's gown), gaping in fright at the huge figure in the fur. Draw only the people and things named here; no other people.",
+  "check": "벌레 합창(2720-), 모피를 털고 입음(ws1832 »Er schüttelt den herabgenommenen Pelz, Cicaden, Käfer und Farfarellen fahren heraus«), 종(»zieht die Glocke«), 계단·벽 흔들림·회반죽(2752-57), 문 열림(2758-59), 조수가 긴 어두운 복도를 비틀거리며 옴(ws1832 4088), »Ein Riese Steht in Faustens altem Vliese«. 파우스트는 커튼 뒤 → 이 그림에 없음. 바그너는 말로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Willkommen! willkommen, Du alter Patron!« »Ein Riese Steht in Faustens altem Vliese!«"
+ },
+ {
+  "id": "f20602",
+  "at": 2,
+  "to": 2,
+  "alt": "모피를 입고 앉은 메피스토 앞에 짧게 깎은 머리로 당당히 들어선 학사",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.55,
+    0.15,
+    0.85,
+    0.85
+   ]
+  },
+  "scene": "Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Mephistopheles (a lean man with a sharp, sardonic face) wearing Faust's old, shabby, moth-eaten brown fur gown, which makes him look huge sits in the old armchair by the desk, leaning back. Through the open door strides in the Baccalaureus, a brash young graduate (short-cropped hair, no curls, no lace collar, in a plain dark student's coat), chin up, full of himself, pointing a finger as he talks. Draw only the people and things named here; no other people.",
+  "check": "학사 등장 »Tor und Türe find' ich offen«, »Sitzt er noch im Pelz, dem braunen«, »Heut schau' ich Euch im Schwedenkopf«. 몇 해 전 신입생(1권 6장)과 같은 사람이지만 머리를 짧게 깎음·레이스 깃 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein anderer bin ich wieder da.« »Erfahrungswesen! Schaum und Dust!« »Hat einer dreißig Jahr vorüber, So ist er schon so gut wie tot.«"
+ },
+ {
+  "id": "f20603",
+  "at": 3,
+  "to": 3,
+  "alt": "거들먹거리며 나가는 학사의 뒷모습, 모피 입은 메피스토가 앞쪽(관객 쪽)으로 돌아서서 말함",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.25,
+    0.12,
+    0.6,
+    0.85
+   ]
+  },
+  "scene": "Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. In the background the Baccalaureus, a brash young graduate (short-cropped hair, no curls, no lace collar, in a plain dark student's coat) sweeps out through the door, seen from behind, head high. In the foreground Mephistopheles (a lean man with a sharp, sardonic face) wearing Faust's old, shabby, moth-eaten brown fur gown, which makes him look huge has risen and turned to face out of the picture towards the viewer, as an actor speaks to the audience, one eyebrow raised, a dry smile. Draw only the people and things named here; no other people.",
+  "check": "학사 퇴장(»Original, fahr hin in deiner Pracht!«), 1832 지시 »Zu dem jüngern Parterre das nicht applaudirt« → 메피스토가 그림 밖(관객)을 향함. 객석·관객은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Welt, sie war nicht, eh' ich sie erschuf« »Bedenkt: der Teufel, der ist alt, So werdet alt, ihn zu verstehen!«"
+ },
+ {
+  "id": "f20604",
+  "at": 4,
+  "to": 4,
+  "alt": "그을린 실험실의 화덕 곁에서 살아 있는 숯처럼 달아오른 플라스크를 지켜보는 바그너와 들어선 메피스토, 유리병 속 작은 빛",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.25,
+    0.15,
+    0.6,
+    0.8
+   ]
+  },
+  "scene": "A laboratory in the medieval manner: sprawling, unwieldy apparatus for fantastic purposes, soot-blackened walls, a hearth with a low glowing fire, glass flasks, retorts and tubes. At the hearth stands Wagner, now the foremost doctor of learning (a careful, earnest face blackened with soot from ear to nose, eyes red from blowing the fire, in a long dark scholar's gown), bending close over the innermost glass vessel, which glows like a living coal; inside it Homunculus, a tiny glowing figure inside a clear glass phial (a small shining shape of light, no face drawn) has just taken shape and stirs. Wagner holds the phial up with both hands, carefully, not too tight. Mephistopheles (a lean man with a sharp, sardonic face) wearing Faust's old, shabby, moth-eaten brown fur gown, which makes him look huge has stepped in from the door and peers at it over his shoulder. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »Laboratorium im Sinne des Mittelalters, weitläufige, unbehülfliche Apparate, zu phantastischen Zwecken. Wagner (am Herde)«, »berußten Mauern«, »wie lebendige Kohle«, 작은 사람(»Ein artig Männlein«), »Doch nicht zu fest, damit das Glas nicht springe«. 호문쿨루스 얼굴 그리지 않는다(빛나는 형체). 화덕 불은 낮게(효과 embers). 메피스토 모피는 앞 장면에서 이어짐(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es wird ein Mensch gemacht.« »Nun Väterchen! wie steht's? es war kein Scherz.« »Was künstlich ist, verlangt geschloßnen Raum.«"
+ },
+ {
+  "id": "f20605",
+  "at": 5,
+  "to": 5,
+  "alt": "열린 곁문 너머 누운 파우스트 위에 떠서 그를 비추는 빛나는 플라스크, 바라보는 메피스토와 바그너",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.1,
+    0.7,
+    0.75
+   ]
+  },
+  "scene": "A laboratory in the medieval manner: sprawling, unwieldy apparatus for fantastic purposes, soot-blackened walls, a hearth with a low glowing fire, glass flasks, retorts and tubes. A side door has opened onto a small chamber where Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, bareheaded lies asleep on a couch. Homunculus, a tiny glowing figure inside a clear glass phial (a small shining shape of light, no face drawn) — the phial has slipped out of Wagner's hands and hangs floating in the air above Faust, shining down on him. In the phial's light, like a faint dream picture over the sleeper, a woodland pool among trees with swans gliding on it, soft mist rising (bathing figures, if any, tiny and veiled in mist). At the door Mephistopheles (a lean man with a sharp, sardonic face) wearing Faust's old, shabby, moth-eaten brown fur gown, which makes him look huge points, and Wagner, now the foremost doctor of learning (a careful, earnest face blackened with soot from ear to nose, eyes red from blowing the fire, in a long dark scholar's gown) looks on anxiously. Draw only the people and things named here; no other people.",
+  "check": "1832 지시: 곁문을 가리킴·문이 열려 누운 파우스트(ws1832 4642·4648), 플라스크가 바그너 손에서 빠져나와 파우스트 위에 떠서 비춤(4652). 꿈(숲 맑은 물·여인들·백조·안개 3135-3152)은 흐린 환영으로만 — 벗은 몸 금지, 여왕·백조의 정사 묘사 금지(백조는 물 위에만). 파우스트 옷은 5장 사제 옷 그대로(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Schön umgeben! Klar Gewässer Im dichten Haine!« »Jetzt eben, wie ich schnell bedacht, Ist klassische Walpurgisnacht« »Am Ende hängen wir doch ab Von Kreaturen, die wir machten.«"
+ }
+]

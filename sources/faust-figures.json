@@ -71,5 +71,330 @@
  "prison": {
   "en": "a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp",
   "src": "»vor einem eisernen Türchen«, »hinter dieser feuchten Mauer«, »Die Ketten klirren hört, das Stroh, das rauscht«, »mit einem Bund Schlüssel und einer Lampe«"
- }
+ },
+ "faust_court": {
+  "en": "Faust, a man of about thirty (a short dark beard, an intent face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak, no ornaments)",
+  "src": "1832 Lustgarten 지시 »Faust, Mephistopheles (anständig, nicht auffallend, nach Sitte gekleidet; beide knien)«; 얼굴은 1권 faust_young"
+ },
+ "faust_priest": {
+  "en": "Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, a wreath of leaves on his head",
+  "src": "»Im Priesterkleid, bekränzt, ein Wundermann« (점성가, Rittersaal)"
+ },
+ "faust_robe": {
+  "en": "Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, bareheaded",
+  "src": "기사의 방 폭발 직후 메피스토가 메고 옴(»der Fausten auf die Schulter nimmt«) → 옷을 갈아입었다는 지시 없음, 사제 옷 그대로(가정). 화관은 폭발로 잃었다고 보고 뺌(가정)"
+ },
+ "mephisto_fool": {
+  "en": "Mephistopheles as the Emperor's new court fool (a lean man with a sharp, grotesque, mocking face, splendidly and richly dressed in gaudy court finery; no horns, no tail)",
+  "src": "»Gar köstlich ist er aufgeputzt, Doch fratzenhaft, daß jeder stutzt«, »der kühne Tor«; 광대 모자·방울은 원문에 없음"
+ },
+ "mephisto_court": {
+  "en": "Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak)",
+  "src": "1832 Lustgarten 지시 »anständig, nicht auffallend, nach Sitte gekleidet«"
+ },
+ "mephisto_pelz": {
+  "en": "Mephistopheles (a lean man with a sharp, sardonic face) wearing Faust's old, shabby, moth-eaten brown fur gown, which makes him look huge",
+  "src": "»der alte Pelz am alten Haken«, »Sitzt er noch im Pelz, dem braunen«, »Ein Riese Steht in Faustens altem Vliese«"
+ },
+ "phorkyads": {
+  "en": "the Phorkyads, ancient grey sisters (hideous, hunched, crouching close together, wrapped in grey rags, sharing a single eye and a single tooth)",
+  "src": "»Bei schwachem Licht, sich dreifach hingekauert«, »Euch dreien gnügt ein Auge, gnügt ein Zahn«"
+ },
+ "ariel": {
+  "en": "Ariel, a light, airy spirit (a small slender pale figure hovering in the air, half transparent, little facial detail)",
+  "src": "외모 묘사 없음, 정령들을 이끌며 하프 소리에 맞춰 노래(77-79) → 얼굴 없는 가벼운 형체"
+ },
+ "elves": {
+  "en": "small graceful elves, tiny pale hovering figures without facial detail",
+  "src": "»Geister-Kreis schwebend bewegt, anmutige kleine Gestalten«, »Kleiner Elfen Geistergröße«"
+ },
+ "kaiser": {
+  "en": "the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side)",
+  "src": "»Gleich hinter deiner Mantelschleppe«, »Schwert und Zepter« (573), 왕관 »die Krone sich zu holen« (666); 얼굴 묘사 없음"
+ },
+ "kaiser_pan": {
+  "en": "the Emperor masked as the great god Pan (a long false beard, a wreath on his head, his body wrapped round with resinous twigs)",
+  "src": "»Nun aber fällt sein Bart hinein!-- Wer mag das glatte Kinn wohl sein?«, »Entzündet Kranz und Haupt und Brust«, »In harzig Reis sich eingeschnürt«"
+ },
+ "astrolog": {
+  "en": "the court astrologer (a grave man in a long dark robe)",
+  "src": "외모 묘사 없음, 황제의 오른쪽(»zu seiner Rechten der Astrolog«) → 수수한 긴 옷"
+ },
+ "ministers": {
+  "en": "the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes)",
+  "src": "»Staatsrat in Erwartung des Kaisers«, KANZLER·HEERMEISTER·SCHATZMEISTER·MARSCHALK; 외모 묘사 없음"
+ },
+ "courtiers": {
+  "en": "courtiers, men and women, splendidly dressed in old court fashion",
+  "src": "»Hofgesinde aller Art, prächtig gekleidet«, Lustgarten »dessen Hofstaat, Männer und Frauen«"
+ },
+ "narr_old": {
+  "en": "the old court fool (a very fat man in a jester's motley)",
+  "src": "»Man trug hinweg das Fettgewicht«, »Zweibeiniger Schlauch«(1983); 광대(Narr)라는 직분에서 얼룩옷"
+ },
+ "herold": {
+  "en": "the herald (a man in a long court coat, holding a tall staff of office)",
+  "src": "»Des frommen Stabes«, »Bei meinem Stabe!«, »des Herolds Rute«; 문을 지킴 »Wach' ich ernstlich an der Pforte«"
+ },
+ "knabe": {
+  "en": "the boy charioteer (a half-grown, beautiful boy with flashing black eyes and night-black locks bound with a jewelled band, in a graceful gown flowing from his shoulders to his feet, with a purple hem and glittering trim)",
+  "src": "»Halbwüchsiger Knabe«, »Der Augen schwarzer Blitz, die Nacht der Locken, Erheitert von juwelnem Band!«, »Mit Purpursaum und Glitzertand«"
+ },
+ "plutus": {
+  "en": "Plutus, god of wealth (seated like a rich, mild king, a healthy round moon-face, a full mouth, blooming cheeks under a turban, in an ample pleated robe)",
+  "src": "»Das gesunde Mondgesicht, Ein voller Mund, erblühte Wangen, Die unterm Schmuck des Turbans prangen; Im Faltenkleid«"
+ },
+ "geiz": {
+  "en": "Avarice (an emaciated, starved-looking man in shabby clothes, crouching like a clown)",
+  "src": "»Gekauzt da hintendrauf Hanswurst, Doch abgezehrt von Hunger und Durst«, »Avaritia«"
+ },
+ "elephant_group": {
+  "en": "an elephant hung with bright-coloured carpets (long tusks, a snake-like trunk) carrying a tower on its back; on its neck sits Prudence, a slender, delicate woman guiding it with a thin rod; on the tower stands Victory, a radiant goddess with a pair of white wings; beside it walk two chained women, Fear, shrinking and trembling, and Hope, eager and looking ahead",
+  "src": "»Mit bunten Teppichen …, Ein Haupt mit langen Zähnen, Schlangenrüssel«, »Im Nacken sitzt ihm zierlich-zarte Frau, Mit feinem Stäbchen«, »Frau Viktoria. Mit ihrem weißen Flügelpaar«, »Zur Seite gehn gekettet edle Frauen, Die eine bang, die andre froh«, »turmbeladen«"
+ },
+ "zoilo": {
+  "en": "a misshapen, scowling dwarf (Zoilo-Thersites)",
+  "src": "ZOILO-THERSITES, 높은 것 낮추고 곧은 것 비틂(1120-21); 외모는 원문에 ‘Zwerggestalt’ 정도"
+ },
+ "paris": {
+  "en": "Paris, a ghostly apparition (a beautiful youth, fresh as a peach, with full lips, bare-chested with a cloth draped over his hips, half transparent like mist)",
+  "src": "»Ein schöner Jüngling«, »Wie eine Pfirsche frisch und voller Saft!«, »halb nackt«; 유령(Geister gehen in Dunst auf)"
+ },
+ "homunculus": {
+  "en": "Homunculus, a tiny glowing figure inside a clear glass phial (a small shining shape of light, no face drawn)",
+  "src": "»Ich seh' in zierlicher Gestalt Ein artig Männlein«, »Doch nicht zu fest, damit das Glas nicht springe«, »Ich leuchte vor«"
+ },
+ "wagner_lab": {
+  "en": "Wagner, now the foremost doctor of learning (a careful, earnest face blackened with soot from ear to nose, eyes red from blowing the fire, in a long dark scholar's gown)",
+  "src": "»Geschwärzt vom Ohre bis zur Nasen, Die Augen rot vom Feuerblasen«; 1권 wagner의 얼굴"
+ },
+ "nikodemus": {
+  "en": "Nikodemus, Wagner's young assistant (in a plain dark student's gown)",
+  "src": "FAMULUS, 이름 »Nikodemus«(2767); 외모 묘사 없음"
+ },
+ "baccalaureus": {
+  "en": "the Baccalaureus, a brash young graduate (short-cropped hair, no curls, no lace collar, in a plain dark student's coat)",
+  "src": "»Am Lockenkopf und Spitzenkragen … Heut schau' ich Euch im Schwedenkopf«"
+ },
+ "erichtho": {
+  "en": "Erichtho, the gloomy Thessalian witch (a tall woman in long dark robes)",
+  "src": "»Erichtho, ich, die düstere; Nicht so abscheulich, wie die leidigen Dichter mich … verlästern«"
+ },
+ "sphinxes": {
+  "en": "sphinxes, each with the head and breast of a woman and the body of a lion, lying calmly",
+  "src": "»Frauenbilder«, »Löwenfelle«, 위는 보기 좋고 아래는 짐승(3480-81)"
+ },
+ "chiron": {
+  "en": "Chiron, the wise centaur (a man's upper body joined to the body of a dazzling white horse)",
+  "src": "»Von blendend-weißem Pferd getragen«, »Der Philyra berühmter Sohn«, »Von Pferdes Hufe«, »Sitz' auf!«; 반인반마는 신화의 케이론(풀이) — 원문은 말 탄 이로도 읽힘"
+ },
+ "manto": {
+  "en": "Manto, the prophetess, daughter of Asclepius (a calm woman in a long pale ancient Greek robe)",
+  "src": "»Pfleg' ich bei Manto vorzutreten«, »Ich harre, mich umkreist die Zeit«; 외모 묘사 없음"
+ },
+ "thales": {
+  "en": "Thales, a Greek philosopher (a calm, grave man in a plain ancient Greek robe)",
+  "src": "외모 묘사 없음"
+ },
+ "anaxagoras": {
+  "en": "Anaxagoras, a Greek philosopher (an agitated, fiery man in a plain ancient Greek robe)",
+  "src": "외모 묘사 없음, 불의 힘을 믿음 »Feuerdunst«"
+ },
+ "helena_ghost": {
+  "en": "Helen, a ghostly apparition (a tall, well-shaped, majestic woman in a long, simple, pale ancient Greek robe, half transparent like mist)",
+  "src": "»Groß, wohlgestaltet, nur der Kopf zu klein«, »Majestätisch fein«; 머리·옷 묘사 없음 → 수수한 그리스 옷; 유령"
+ },
+ "mephisto_phorkyad": {
+  "en": "Mephistopheles in the borrowed likeness of a Phorkyad (a hideous, hunched, ancient grey figure wrapped in grey rags, one eye shut, a single tooth showing; seen in profile)",
+  "src": "»Der Dritten Bildnis mir zu überlassen«, 한 눈 감고 이 하나 드러냄(4664-65), »Des Chaos vielgeliebter Sohn!«"
+ },
+ "sirens": {
+  "en": "the Sirens, bird-women of Greek myth (women's heads and shoulders on bird bodies), resting about the cliffs, playing flutes and singing",
+  "src": "»Sirenen (auf den Klippen umher gelagert, flötend und singend)« ws1832; 새 몸의 여인은 그리스 신화의 통념(원전 외모 묘사 없음)"
+ },
+ "nereids_tritons": {
+  "en": "Nereids and Tritons, sea-maidens and sea-men of Greek myth rising from the waves, adorned with gold chains, crowns and jewels from sunken ships",
+  "src": "»Uns mit goldnen Ketten schmücken; Auch zu Kron' und Edelsteinen, Spang- und Gürtelschmuck« / »Schätze, scheiternd hier verschlungen«"
+ },
+ "nereus": {
+  "en": "Nereus, the old man of the sea (a grumpy, frowning old sea god with a long white beard and wet hair, in a plain pale cloak)",
+  "src": "»o Greis des Meers« / »Der widerwärtige Sauertopf« / »dem Griesgram«; 수염·옷은 가정"
+ },
+ "proteus_turtle": {
+  "en": "Proteus, the shape-changing sea god, in the form of a giant sea turtle",
+  "src": "»Proteus (in Gestalt einer Riesen-Schildkröte)« ws1832 8236"
+ },
+ "proteus_dolphin": {
+  "en": "Proteus changed into a great grey dolphin",
+  "src": "»Proteus-Delphin« / »Ich nehme dich auf meinen Rücken« / »(besteigt den Proteus-Delphin)« ws1832"
+ },
+ "galatea": {
+  "en": "Galatea, the loveliest daughter of Nereus, a young sea-goddess in a long pale robe, seated in a great scallop-shell chariot drawn over the waves by dolphins",
+  "src": "»Venus' Muschelwagen Kommt Galatee, die schönste« / »Delphine« / »Meiner Tochter Muschelfahrt«"
+ },
+ "helena": {
+  "en": "Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil)",
+  "src": "»Bewundert viel und viel gescholten, Helena« / »Schöngestalt«; 옷·너울: »Kleid und Schleier bleiben ihm in den Armen« ws1832 10677. 그 밖의 외모 없음"
+ },
+ "chorus": {
+  "en": "the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses)",
+  "src": "»die Locke Jugendlich wallet mir um die Schläfe« / »Uns, den Schwangleichen, Lang- Schön-Weißhalsigen«"
+ },
+ "panthalis": {
+  "en": "Panthalis, leader of the captive women (the eldest among them, in a simple ancient Greek dress)",
+  "src": "»Mir aber deucht, der ältesten« / »Panthalis, die Chorführerin« — 그 밖의 외모 없음"
+ },
+ "mephisto_phorkyas": {
+  "en": "Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor",
+  "src": "»verhülltes großes Weib« / »In hagrer Größe, hohlen, blutig-trüben Blicks, Seltsamer Bildung« / 끝의 지시 »richtet sich riesenhaft auf, tritt vor den Cothurnen herunter, lehnt Maske und Schleier zurück« ws1832"
+ },
+ "dwarfs": {
+  "en": "masked, squat, ball-round dark dwarf figures",
+  "src": "»vermummte Zwerggestalten« ws1832 / »du düstres, kugelrundes Ungetüm«"
+ },
+ "faust_knight": {
+  "en": "Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour)",
+  "src": "»in ritterlicher Hofkleidung des Mittelalters … langsam würdig herunter« ws1832 9225; 얼굴은 1권 faust_young"
+ },
+ "lynkeus": {
+  "en": "Lynkeus the tower watchman (a lean, keen-eyed man in a plain tunic and cloak)",
+  "src": "»Augenstrahl ist mir verliehen Wie dem Luchs« / »LYNKEUS DER TÜRMER«; 외모 묘사 없음"
+ },
+ "pages": {
+  "en": "a few boys (pages) in plain tunics",
+  "src": "소년들이 줄지어 내려와 계단·양탄자·덮개를 펼침(6240~ 합창, ws1832 지시)"
+ },
+ "euphorion_remains": {
+  "en": "Euphorion's flower-striped robe, his mantle and his golden lyre",
+  "src": "»Blumenstreifige Gewande … goldne Leier« / »Kleid, Mantel und Lyra bleiben liegen« ws1832 10597. 오이포리온의 몸은 그리지 않는다"
+ },
+ "emperor_armour": {
+  "en": "the Emperor in battle armour (a rich harness, a helmet decorated with a crest and a plume)",
+  "src": "»Nur als Soldat legt' ich den Harnisch an« / »Ist nicht der Helm mit Kamm und Busch geschmückt?« — 얼굴 묘사 없음(1막 키 emperor와 얼굴을 맞출 것)"
+ },
+ "commander": {
+  "en": "the commander-in-chief (an officer in armour holding a commander's baton)",
+  "src": "»Obergeneral« ws1832; 지휘봉을 내놓음 »Ich gebe meinen Stab zurück«; 외모 없음"
+ },
+ "ravens": {
+  "en": "two black ravens",
+  "src": "»Da kommen meine beiden Raben« / »Sie richten ihre schwarzen Segel«"
+ },
+ "three_men": {
+  "en": "three rough fighting men: Raufebold (young, lightly armed, in gaudy colourful clothes), Habebald (a man in his prime, well armed, richly dressed) and Haltefest (elderly and grey, heavily armed, without a cloak)",
+  "src": "ws1832 11446-11463 »Raufebold (jung, leicht bewaffnet, bunt gekleidet) … Habebald (männlich, wohl bewaffnet, reich gekleidet) … Haltefest (bejahrt, stark bewaffnet, ohne Gewand)«; 5막 »Die drei gewaltigen Gesellen«"
+ },
+ "archbishop": {
+  "en": "the Archbishop, who is also Arch-Chancellor of the realm (a churchman in a bishop's mitre and rich vestments)",
+  "src": "»ERZBISCHOF« / »ERZKANZLER« / »Der Kanzler ging hinweg, der Bischof ist geblieben« (1막 키 chancellor와 같은 사람일 수 있음)"
+ },
+ "wanderer": {
+  "en": "the wanderer (a man no longer young, in a plain, dusty travelling cloak)",
+  "src": "»Nach so langer Wanderschaft« / »des Jünglings Leben« — 젊을 때 구조됨, 그 밖의 외모 없음"
+ },
+ "baucis": {
+  "en": "Baucis (a very small, very old woman in a plain dark dress and a white kerchief)",
+  "src": "»Baucis (ein Mütterchen, sehr alt)« ws1832 12931; 옷은 가정"
+ },
+ "philemon": {
+  "en": "Philemon (a very old man with white hair, in plain old peasant clothes)",
+  "src": "»Alt schon jener Tage war« / »Langer Schlaf verleiht dem Greise«; 옷은 가정"
+ },
+ "faust_aged": {
+  "en": "Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord)",
+  "src": "»Faust (im höchsten Alter wandelnd, nachdenkend)« ws1832 13104 / »Der alte Herr« / »der Greis«; 흰 수염은 1권 긴 수염(»bei meinem langen Bart«)을 이어 늙힌 가정"
+ },
+ "faust_blind": {
+  "en": "Faust in extreme old age (a very old, frail, stooping man with a long white beard and a deeply lined face, in a long dark robe of a rich lord), now blind, his eyes unseeing, groping forward with outstretched hands",
+  "src": "»Faust (erblindet)« ws1832 13810 / »(aus dem Palaste tretend, tastet an den Thürpfosten)« 13887"
+ },
+ "faust_body": {
+  "en": "the body of Faust in extreme old age (a very old man with a long white beard), lying still on the ground in a plain hemp garment, eyes closed",
+  "src": "»in hänfnem Gewand« / »der Greis hier liegt im Sand«"
+ },
+ "grey_women": {
+  "en": "four grey women, sisters (tall shapes wrapped entirely in long grey hooded cloth, no faces visible)",
+  "src": "»Vier graue Weiber treten auf« ws1832 / »Ihr, graue Geschwister«"
+ },
+ "sorge": {
+  "en": "Care (Sorge), one of the grey sisters (a tall shape wrapped entirely in long grey hooded cloth, no face visible)",
+  "src": "»Ich heiße die Sorge« / »In verwandelter Gestalt« — 모습 서술 없음 → 잿빛 자매의 형체"
+ },
+ "lemures": {
+  "en": "the Lemures: shambling, rattling half-creatures patched together from bands, sinews and bones, drawn small and simply like little figures in an old engraving, not frightening",
+  "src": "»Ihr schlotternden Lemuren, Aus Bändern, Sehnen und Gebein Geflickte Halbnaturen« / »(mit neckischen Gebärden grabend)« ws1832"
+ },
+ "devils": {
+  "en": "devils of the old stage: fat-bellied ones with short straight horns, fiery red cheeks and short, thick, stiff necks, and tall lean ones with long crooked horns, arms held stiffly out, sharp claws",
+  "src": "»Herrn vom graden, Herrn vom krummen Horne« / »wanstige Schuften mit den Feuerbacken … Klotzartige, kurze, nie bewegte Nacken« / »Die Arme strack, die Klauen scharf«; 1832 지시: 뚱뚱한 쪽 짧고 곧은 뿔, 마른 쪽 길고 굽은 뿔"
+ },
+ "hellmouth": {
+  "en": "a hell-mouth like an old theatre stage prop: a huge painted monster's jaw opening from the left, gaping fangs, flames rising from its throat, and behind it a glimpse of a city of fire",
+  "src": "»Der gräuliche Höllenrachen thut sich links auf« ws1832 / »Eckzähne klaffen; dem Gewölb' des Schlundes Entquillt der Feuerstrom« / »die Flammenstadt«"
+ },
+ "angels": {
+  "en": "angels in long pleated white shirts, with serious, grave faces, one of them tall",
+  "src": "»Das lange Faltenhemd« / »Die Pfaffenmiene« / »Dich, langer Bursche«"
+ },
+ "anchorites": {
+  "en": "holy anchorites, hermit fathers in rough brown habits, scattered on ledges among the rocks high and low",
+  "src": "»Heilige Anachoreten (Gebirgauf vertheilt, gelagert zwischen Klüften)« ws1832 14470; 옷은 가정"
+ },
+ "blessed_boys": {
+  "en": "the blessed boys, small child-spirits born at midnight, floating together in a little morning cloud",
+  "src": "»Welch ein Morgenwölkchen schwebet« / »Knaben! Mitternachts Geborne« / »(um die höchsten Gipfel kreisend)«"
+ },
+ "faust_immortal": {
+  "en": "Faust's immortal part: a small, softly glowing human shape still wrapped like a chrysalis in flakes of light, without a face",
+  "src": "»Faustens Unsterbliches tragend« ws1832 / »Diesen im Puppenstand« / »Löset die Flocken los«"
+ },
+ "doctor_marianus": {
+  "en": "Doctor Marianus, a devout scholar-hermit in a plain habit",
+  "src": "»Doctor Marianus (in der höchsten, reinlichsten Zelle)« ws1832; 외모 없음"
+ },
+ "mater_gloriosa": {
+  "en": "the Mater Gloriosa, the Queen of Heaven, far off and small within a soft brightness in the blue sky, a wreath of stars about her, no clear features",
+  "src": "»Die Herrliche mitteninn Im Sternenkranze« / »im blauen, Ausgespannten Himmelszelt« / »Mater gloriosa (schwebt einher)«"
+ },
+ "penitents": {
+  "en": "the penitent women, gathered about her knees like light little clouds",
+  "src": "»Um sie verschlingen Sich leichte Wölkchen, Sind Büßerinnen«"
+ },
+ "gretchen_penitent": {
+  "en": "the penitent once called Gretchen (a young woman in a plain long pale robe, small, her face turned up), nestling close below the Queen of Heaven",
+  "src": "»Una Poenitentium (sonst Gretchen genannt. Sich anschmiegend)« ws1832; 1권 gretchen과 같은 사람이나 여기선 영혼 → 작게"
+ },
+ "aegean_bay": {
+  "en": "a rocky bay of the Aegean Sea at night: the moon standing still high at the zenith, moonlit trembling waves, dark cliffs around",
+  "src": "»Felsbuchten des Aegäischen Meers. Mond im Zenith verharrend.« ws1832 / »Deiner Nacht auf Zitterwogen«"
+ },
+ "sparta_palace": {
+  "en": "the palace of Menelaus at Sparta: an ancient Greek palace front of stone with high steps leading up to a great bronze double door between door-posts, under a bright high sun",
+  "src": "»Vor dem Palaste des Menelas zu Sparta« / »der ehrnen Pforte Flügel« / »Die hohen Stufen« / »hohe Sonne dieses Tags«"
+ },
+ "castle_court": {
+  "en": "the inner courtyard of a medieval castle: galleries, windows and doorways around, a throne on a dais with steps, a carpet and a canopy draped like clouds above it",
+  "src": "»Innerer Burghof« / Thron, Teppich, »Wolkenkränze bildend« (6248)"
+ },
+ "arcadia": {
+  "en": "Arcadia: a row of closed leafy bowers leaning against rock grottoes, a shady wood reaching up to the surrounding cliffs",
+  "src": "ws1832 9951 »Der Schauplatz verwandelt sich durchaus. An eine Reihe von Felsenhöhlen lehnen sich geschlossne Lauben. Schattiger Hain bis an die rings umgebende Felsensteile«"
+ },
+ "peak": {
+  "en": "a high mountain peak of jagged, strangely gaping rock pinnacles above a deep, empty solitude",
+  "src": "»Hochgebirg, starke zackige Felsen-Gipfel« ws1832 / »gräßlich gähnenden Gestein« / »Der Einsamkeiten tiefste«"
+ },
+ "hut": {
+  "en": "an old moss-grown brown cottage on a dune above the sea, under huge old dark linden trees, a small garden with a table, and a small chapel with a little bell",
+  "src": "»die dunkeln Linden, In ihres Alters Kraft« / »Gärtchen« / »Kapelle« / »Eures Glöckchens Silberlaut« / »Der Lindenraum, die braune Baute«"
+ },
+ "palace": {
+  "en": "Faust's palace on the new land: a broad formal garden, a long, straight canal, a tall watchtower",
+  "src": "»Palast. Weiter Ziergarten, großer gradgeführter Canal« ws1832 13099-13104"
+ },
+ "gorges": {
+  "en": "mountain gorges: a swaying forest of fir trees, heavy overhanging rocks, clutching roots, rushing water falling over the rocks, deep caves, a wilderness",
+  "src": "»Bergschluchten, Wald, Fels, Einöde« ws1832 / »Waldung, sie schwankt heran, Felsen, sie lasten dran, Wurzeln, sie klammern an«"
+ },
+ "_doc2": "『파우스트 2』(2026-12-12 글 세션) 인물·장소 추가. 원전 PG #2230(대사)·1832 초판 전사본(무대 지시)에 있는 외모만, 없는 것은 시대의 수수한 옷으로 둔 가정(각 src에 적음). 파우스트는 1~2막 젊은 모습(궁정 옷 faust_court·사제 옷 faust_priest/faust_robe), 3~4막 중세 기사 궁정 옷 faust_knight, 5막 아주 늙음 faust_aged·눈먼 faust_blind. 헬레나는 1막 환영 helena_ghost와 3막 helena. 메피스토펠레스는 2막 끝 포르키아스의 딸 모습 mephisto_phorkyad, 3막 노파 포르키아스 mephisto_phorkyas."
 }

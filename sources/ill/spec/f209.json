@@ -1,0 +1,130 @@
+[
+ {
+  "id": "f20900",
+  "at": 0,
+  "to": 0,
+  "alt": "한낮의 스파르타 궁전 앞, 높은 계단과 청동 문 앞에 선 헬레나와 그 뒤의 포로 여인들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Bright day. the palace of Menelaus at Sparta: an ancient Greek palace front of stone with high steps leading up to a great bronze double door between door-posts, under a bright high sun. At the foot of the steps stands Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil), just come up from the shore, looking up at the house of her father; behind her, in a loose group, the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses). Wide view, the palace front large, the figures small. Draw only the people and things named here; no other people.",
+  "check": "낮: »hohe Sonne dieses Tags«(5854, 9장 내내 낮 → 5문단에서 안개로 흐려짐). 청동 문 »der ehrnen Pforte Flügel«. 메넬라오스와 군사는 바닷가(말 속) → 그리지 않는다. 불타는 트로이도 말 속. 이 장의 포르키아스는 2문단부터.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bewundert viel und viel gescholten, Helena« »Komm' ich als Gattin? komm' ich eine Königin?« »Erobert bin ich; ob gefangen, weiß ich nicht!«"
+ },
+ {
+  "id": "f20901",
+  "at": 1,
+  "to": 1,
+  "alt": "헬레나가 홀로 궁전의 높은 계단을 천천히 오르고 여인들이 아래에서 올려다본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Bright day. the palace of Menelaus at Sparta: an ancient Greek palace front of stone with high steps leading up to a great bronze double door between door-posts, under a bright high sun. Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) climbs the high stone steps alone, slowly, halfway up, her back half turned to us; at the foot of the steps the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses) stand looking up after her. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Die hohen Stufen, die ich kindisch übersprang« → 계단 위 헬레나 혼자. 제사 도구(세발솥·칼)는 왕의 말 속 → 이 문단에서는 그리지 않는다. 청동 문은 아직 닫힘.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein wohlgeschliffnes Messer fehle nicht zuletzt;« »Die Füße tragen mich so mutig nicht empor Die hohen Stufen«"
+ },
+ {
+  "id": "f20902",
+  "at": 2,
+  "to": 2,
+  "alt": "열린 청동 문간에 너울 쓴 여위고 큰 노파 포르키아스가 빛 속으로 나서고, 놀라 계단을 되돌아 내려온 헬레나와 겁먹은 여인들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Bright day. the palace of Menelaus at Sparta: an ancient Greek palace front of stone with high steps leading up to a great bronze double door between door-posts, under a bright high sun, its bronze door now standing open. On the threshold between the door-posts Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor steps out into the sunlight. Lower on the steps Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) has hurried back down and looks round at the figure, startled; at the foot of the steps the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses) shrink back together. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Phorkyas (auf der Schwelle zwischen den Thürpfosten auftretend)« ws1832, »sie wagt sogar sich an's Licht hervor«. 포르키아스 얼굴은 너울로 가려 괴물처럼 과장하지 않는다(외눈·외이빨은 그리지 않음). 화덕·복도는 헬레나의 말 속 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In hagrer Größe, hohlen, blutig-trüben Blicks, Seltsamer Bildung« »Phorkyas (auf der Schwelle zwischen den Thürpfosten auftretend)«"
+ },
+ {
+  "id": "f20903",
+  "at": 3,
+  "to": 3,
+  "alt": "궁전 앞, 헬레나가 정신을 잃고 여인들의 팔에 쓰러지고, 포르키아스는 떨어져 서 있다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.06,
+    0.2,
+    0.42,
+    0.85
+   ]
+  },
+  "scene": "Bright day, before the palace steps: the palace of Menelaus at Sparta: an ancient Greek palace front of stone with high steps leading up to a great bronze double door between door-posts, under a bright high sun. At the left Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) sinks fainting into the arms of three of the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses), her head fallen back; Panthalis, leader of the captive women (the eldest among them, in a simple ancient Greek dress) stands between them and the right, one arm raised against Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor, who stands apart at the right, unmoved. Wide view, figures fairly large. Draw only the people and things named here; no other people.",
+  "check": "»(Sinkt dem Halbchor in die Arme.)« ws1832 8882. 앞서 포르키아스와 합창대가 말다툼 → 합창대장(판탈리스)이 포르키아스와 마주 섬. 이야기 속 영웅·손님·아킬레우스는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich schwinde hin und werde selbst mir ein Idol.« »(Sinkt dem Halbchor in die Arme.)«"
+ },
+ {
+  "id": "f20904",
+  "at": 4,
+  "to": 4,
+  "alt": "포르키아스가 손뼉을 치자 탈을 쓴 땅딸막한 것들이 금빛 뿔 제단과 도끼와 물동이를 차리고, 한가운데의 헬레나와 굳어 선 여인들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.6,
+    0.12,
+    0.94,
+    0.78
+   ]
+  },
+  "scene": "Bright day, before the palace: the palace of Menelaus at Sparta: an ancient Greek palace front of stone with high steps leading up to a great bronze double door between door-posts, under a bright high sun. Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) stands upright again in the middle. At the right Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor claps her hands and points at the queen. From the open door masked, squat, ball-round dark dwarf figures hurry out: they set down a portable altar with gilded horns, lay an axe gleaming across the silver rim of a basin, set down water jars and spread a carpet. At the left the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses) stand frozen. No blood, no one harmed. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Klatscht in die Hände; darauf erscheinen an der Pforte vermummte Zwerggestalten …)« ws1832 / »Dem Tragaltar, dem goldgehörnten« / »Das Beil, es liege blinkend über dem Silberrand« / »Die Wasserkrüge« / »den Teppich«. 처형·피 금지 — 도끼는 놓인 채로만. 헬레나는 정신을 차리고 섬(앞 문단의 혼절 뒤).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Königin, du bist gemeint!« »Und diese.« »Dem Tragaltar, dem goldgehörnten, gebet Platz«"
+ },
+ {
+  "id": "f20905",
+  "at": 5,
+  "to": 5,
+  "alt": "강에서 피어오른 안개가 백조들을 지우고, 잿빛·갈색 담장 앞으로 노파를 따라가는 헬레나와 여인들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The bright day turning dim. In a river valley near Sparta a mist rises from the river and drifts over the water, where a few white swans swimming are fading from sight; ahead, dark greyish-brown walls loom up out of the mist. Small in the mist, Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor goes ahead, followed by Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) and the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses). Wide view, figures very small, mostly mist. Draw only the people and things named here; no other people.",
+  "check": "»Nebel schwanken streifig empor Aus Eurotas' heil'ger Flut« / »Was es nicht heiterer Tag?« / »Dunkelgräulich, mauerbräunlich«. 메넬라오스의 군대는 나팔 소리뿐 → 그리지 않는다. 데이포보스 이야기도 말 속. 안개에 낮빛이 흐려짐(앞 문단의 맑은 낮에서 바뀜).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Alte, geh voran!« »Schwestern, ach! wir sind gefangen« »Dunkelgräulich, mauerbräunlich«"
+ }
+]

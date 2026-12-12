@@ -1,0 +1,192 @@
+[
+ {
+  "id": "wm0300",
+  "at": 0,
+  "to": 0,
+  "alt": "원고 더미를 뒤적이는 빌헬름의 방에 친구 베르너가 들어선다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, plain light. Wilhelm's room in his father's house: bed curtains drawn up in great folds and fastened with tassels like a throne canopy, a carpet in the middle of the floor and a finer one on the table, books and implements arranged like a Dutch still life, manuscripts. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) sits among his papers and books, sorting stitched manuscript booklets for his journey, one booklet in hand. Werner, Wilhelm's friend and future brother-in-law (a young German merchant of the 1770s, neat and sober in a plain brown coat, his own hair tied back) has just come in and stands by the door, teasing, one hand raised. Both small, side view. Only these people: Wilhelm and Werner; no other people. Draw only the people and things named here; no other people.",
+  "check": "원고 글씨는 읽을 수 없게. 둘 다 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er saß nun zu Hause, kramte unter seinen Papieren und rüstete sich zur Abreise« »Werner trat herein, und als er seinen Freund mit den bekannten Heften beschäftigt sah« (B1 K10)"
+ },
+ {
+  "id": "wm0301",
+  "at": 1,
+  "to": 1,
+  "alt": "두 아버지가 의논을 마치고, 불려 온 빌헬름에게 장삿길을 알린다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime. A room in old Meister's new house, everything solid and massive, heavy silver on a sideboard. Wilhelm's father (a prosperous German merchant of the 1770s, middle-aged, in a sober dark coat and a modest wig) and old Werner, Werner's father (an elderly German merchant of the 1770s in a plain, old-fashioned dark coat), sit at a table with papers and a list of debts, having decided. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) stands before them, just called in, hiding his joy at the news. All three small, side view. Only these people: the two fathers and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "베르너의 아버지(old Werner)는 figures에 키가 없어 수수하게 따로 묘사. 아들 베르너는 이 장면에 없다. 말은 아직 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eben heute die Versendung Wilhelms in Handelsangelegenheiten beschlossen« »Wilhelm wurde gerufen, und man machte ihm den Entschluß bekannt. Wer war froher als er« (B1 K11)"
+ },
+ {
+  "id": "wm0302",
+  "at": 2,
+  "to": 2,
+  "alt": "밤, 계단 위에서 새 흰 네글리제 차림으로 빌헬름을 맞는 마리아네",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night, the hour of the nightwatchman. On the narrow staircase of Mariane's lodging, lit by a single candle, Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) (here at last in the new white negligee, the first time she has worn Norberg's gift) comes down to meet Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), who climbs the stairs in his dark cloak. She embraces him on the step. Tender, chaste, faces small. Only these people: Mariane and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "⟪반전⟫ 문단: 흰 네글리제를 처음 입는 장면(노르베르크의 선물) — 1~2장에서는 입지 않았음. 포옹까지. 머리의 붉은 리본은 원전의 이 장면에 없음 → 넣지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Seine Geliebte kam ihm an der Treppe entgegen … In dem neuen weißen Negligè empfing sie ihn … So weihte sie das Geschenk des abwesenden Liebhabers in den Armen des gegenwärtigen ein« (B1 K11)"
+ },
+ {
+  "id": "wm0303",
+  "at": 3,
+  "to": 3,
+  "alt": "이튿날 아침, 커튼 친 침대 곁 의자에 앉아 우는 마리아네와 달래는 노파",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next morning, grey daylight through the curtained window of Mariane's room; the curtains of the bed behind are half drawn and the bed is empty. Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) sits huddled on a chair beside the bed, weeping into her hands. old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) sits close beside her, leaning in, talking persuasively. Faces small. Only these people: Mariane and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "침대 장면은 그리지 않음 → 마리아네는 침대 곁 의자에(침대는 비어 있음). 빌헬름의 꿈(언덕·늪)은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Den andern Morgen erwachte Mariane nur zu neuer Betrübnis … blieb im Bette und weinte. Die Alte setzte sich zu ihr« »stand auf, ließ sich ankleiden« (B1 K12)"
+ },
+ {
+  "id": "wm0304",
+  "at": 4,
+  "to": 4,
+  "alt": "길가 늙은 참나무 아래, 짚단 실은 농부 수레에 나란히 앉은 처녀와 사슬 찬 젊은이를 말 위에서 보는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early morning in open country: a road through fields, an old oak beside it. Under the oak a detachment of country militia rests on the grass with their muskets set down, wide long coats, big cuffs, shapeless hats. A peasant's cart has drawn up, surrounded by a few burgher guards, a stout town clerk on horseback in front. On bundles of straw in the cart sit Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s) and Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), his wrists in chains, gazing tenderly at each other; he lifts her hand to kiss it. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) watches from his horse at the roadside. Wide landscape, all figures small. Only these people: the young couple, Wilhelm, the militia men, the burgher guards and the town clerk; no other people. Draw only the people and things named here; no other people.",
+  "check": "사슬은 이 길 위 장면에만(관청 안에서는 문 앞에서 풀어 줌 B1 K14 직전). 폭력 없음. 빌헬름은 말을 탐(이때 받은 말).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Unter einer alten Eiche hielten sie stille, setzten ihre Flinten nieder und lagerten sich bequem auf dem Rasen« »die auf ein paar Bündeln Stroh beieinander saßen, sich zärtlich anblickten« »mit Ketten beschwert … indem er wiederholt seiner Geliebten die Hände küßte« (B1 K13)"
+ },
+ {
+  "id": "wm0305",
+  "at": 5,
+  "to": 5,
+  "alt": "관청의 빈 방에서 사슬을 푼 멜리나와 단둘이 이야기하는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening of the same day, failing daylight through a small window. A bare room in the district office (Amthaus): a desk with an inkpot, a bench. Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), his fetters now removed, sits dejected on the bench; Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) stands facing him, gesturing earnestly. Both small, side view. Only these people: Wilhelm and Melina; no other people. Draw only the people and things named here; no other people.",
+  "check": "멜리나의 사슬은 이미 풀림(B1 K13 »vor der Türe die Fesseln abgenommen«). 둘만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er erbat sich von dem Amtmanne die Erlaubnis, mit Melina allein zu reden« »Man sieht, daß Sie keiner gewesen sind« (B1 K13~14)"
+ },
+ {
+  "id": "wm0306",
+  "at": 6,
+  "to": 6,
+  "alt": "여행에서 돌아온 저녁, 소문을 들이대는 베르너와 흔들리는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, lamplight, in Wilhelm's room in his father's house (bed curtains drawn up in great folds with tassels). Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), just back from his ride, travel-worn, turns away with a hand on his chest, shaken but firm. Werner, Wilhelm's friend and future brother-in-law (a young German merchant of the 1770s, neat and sober in a plain brown coat, his own hair tied back) stands close, earnestly laying out his accusations, counting them on his fingers. Both small. Only these people: Wilhelm and Werner; no other people. Draw only the people and things named here; no other people.",
+  "check": "마리아네는 그리지 않는다(소문만). 빌헬름의 손짓은 단호한 반박.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Werner trug ihm noch denselbigen Abend alles, was er wußte, erst gelassen, dann mit dem dringenden Ernste … vor« »Du kennst das Mädchen nicht!« (B1 K15)"
+ },
+ {
+  "id": "wm0307",
+  "at": 7,
+  "to": 7,
+  "alt": "깊은 밤, 촛불 하나 켜 둔 책상에서 마리아네에게 긴 편지를 쓰는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Deep in the night, the household asleep. Wilhelm's room in his father's house: bed curtains drawn up in great folds and fastened with tassels like a throne canopy, a carpet in the middle of the floor and a finer one on the table, books and implements arranged like a Dutch still life, manuscripts, dark but for one candle on the table. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) sits writing a long letter, the quill moving, sheets covered with illegible writing; his eyes heavy with tiredness. Seen from the side and a little behind. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글씨는 읽을 수 없게. 촛불 하나.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Unter der lieben Hülle der Nacht … sitze ich und denke und schreibe an dich« »die Augen sind mir zwei-, dreimal zugefallen; es ist schon tief in der Nacht« (B1 K16)"
+ },
+ {
+  "id": "wm0308",
+  "at": 8,
+  "to": 8,
+  "alt": "밤 여관에서 펀치를 마시며 낯선 사람과 이야기하는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night. The parlour of a town inn, lamplight, a bowl of punch and two glasses on a plain table. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), his cloak over the chair, sits talking with a stranger of the 1770s, a travelling gentleman in a plain dark coat and hat, who leans back calmly, one hand lifted as he speaks. The stranger seen in profile, his face not in close-up. Only these people: Wilhelm and the stranger; no other people. Draw only the people and things named here; no other people.",
+  "check": "낯선 사람의 정체를 암시하지 않는다(특징 없는 수수한 신사). 그림 속 그림(병든 왕자)은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»begegnete ihm ein Unbekannter, der nach einem gewissen Gasthofe fragte … nötigte seinen Führer, hineinzutreten und ein Glas Punsch mit ihm zu trinken« »Das Gewebe dieser Welt ist aus Notwendigkeit und Zufall gebildet« (B1 K17)"
+ },
+ {
+  "id": "wm0309",
+  "at": 9,
+  "to": 9,
+  "alt": "새벽, 집에 돌아와 마리아네의 목수건을 입술에 대던 빌헬름의 손에서 작은 쪽지가 떨어진다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dawn after a sleepless night; cold early light, cocks crowing outside. Wilhelm's room in his father's house: bed curtains drawn up in great folds and fastened with tassels like a throne canopy, a carpet in the middle of the floor and a finer one on the table, books and implements arranged like a Dutch still life, manuscripts. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), still in his outdoor clothes, stands by the window; he has just drawn Mariane's fine silk neckerchief from the pocket of the coat he wore the evening before and raised it towards his lips - and a small folded note in a man's hand is slipping out of its folds, falling towards the floor. The writing on the note cannot be read. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "⟪반전⟫ 문단. 쪽지 글씨는 읽을 수 없게. 노르베르크·마리아네를 그리지 않는다. 밤 음악·문 앞 장면은 이 그림에 넣지 않음(새벽 집 안).",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Helle des Morgens und das Geschrei der Hähne« »nahm er das Halstuch aus der vorigen Tasche. Das Rauschen eines Zettels, der herausfiel, zog ihm das Tuch von den Lippen« (B1 K17)"
+ }
+]

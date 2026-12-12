@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm0400",
+  "at": 0,
+  "to": 0,
+  "alt": "쪽지를 읽은 아침, 무너진 빌헬름 앞에서 증거를 들이대는 베르너",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same grey morning. Wilhelm's room in his father's house: bed curtains drawn up in great folds and fastened with tassels like a throne canopy, a carpet in the middle of the floor and a finer one on the table, books and implements arranged like a Dutch still life, manuscripts. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night), still in the clothes of the night before, sits collapsed in a chair, pale, his head in his hand, the small folded note lying on the carpet. Werner, Wilhelm's friend and future brother-in-law (a young German merchant of the 1770s, neat and sober in a plain brown coat, his own hair tied back) stands over him, holding up papers as evidence, pressing him relentlessly. Cold, sober daylight. Both small. Only these people: Wilhelm and Werner; no other people. Draw only the people and things named here; no other people.",
+  "check": "쪽지를 읽은 바로 그 아침 → 아직 시민 옷(wilhelm_citizen). 회색 옷은 [1]부터. 병상은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Werner, aus Not sein Vertrauter, griff voll Eifer zu Feuer und Schwert … Die Gelegenheit war so glücklich, das Zeugnis so bei der Hand« »daß die Natur … ihn mit Krankheit anfiel« (B2 K1)"
+ },
+ {
+  "id": "wm0401",
+  "at": 1,
+  "to": 1,
+  "alt": "서늘한 저녁, 벽난로 앞에서 마리아네의 유품을 하나씩 불에 넣는 빌헬름",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Some time after his illness, a cool evening. Wilhelm's room in his father's house: bed curtains drawn up in great folds and fastened with tassels like a throne canopy, a carpet in the middle of the floor and a finer one on the table, books and implements arranged like a Dutch still life, manuscripts; a fire burns in the fireplace and is the main light. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) kneels before the fire with a small relic box open on the floor; dried flowers, little notes, ribbons going up in flame. Beside him on the floor, kept back from the fire, lie a string of pearls that was Mariane's Mariane's fine silk neckerchief, thin as gauze. A bundle of tied manuscripts waits at his side. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "불은 벽난로(원전 »Kaminfeuer«; figures _props.relics_burned의 ‘stove’ 대신). 진주 목걸이와 목수건은 불 밖에 남김. 회색 옷.",
+  "w": 1280,
+  "h": 853,
+  "src": "»hatte er daher an einem kühlen Abende ein Kaminfeuer angezündet und holte ein Reliquienkästchen hervor« »Jede vertrocknete Blume« »hatte noch eine Perlenschnur und ein flornes Halstuch übrig, als er sich entschloß, mit den dichterischen Versuchen seiner Jugend das abnehmende Feuer wieder aufzufrischen« (B2 K2)"
+ },
+ {
+  "id": "wm0402",
+  "at": 2,
+  "to": 2,
+  "alt": "두 번째 원고 꾸러미를 불에 던지는 빌헬름과 놀라 막으려는 베르너",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same evening, the same room. The flames leap high in the fireplace as the first packet of manuscripts burns. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) flings a second tied packet of papers into the fire. Werner, Wilhelm's friend and future brother-in-law (a young German merchant of the 1770s, neat and sober in a plain brown coat, his own hair tied back), just come in, reaches out too late to stop him, astonished. The fire throws strong flickering light on both. Only these people: Wilhelm and Werner; no other people. Draw only the people and things named here; no other people.",
+  "check": "원고 글씨는 읽을 수 없게. 진주 목걸이·목수건은 불 밖.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die zerteilten Hefte ins Feuer warf, die eben gewaltsam aufloderten, als Werner hereintrat, sich über die lebhafte Flamme verwunderte« »mit diesen Worten warf er das zweite Paket in das Feuer. Werner wollte ihn abhalten« (B2 K2)"
+ },
+ {
+  "id": "wm0403",
+  "at": 3,
+  "to": 3,
+  "alt": "남은 원고 위에 얼굴을 묻고 우는 빌헬름과 말없이 곁을 지키는 베르너",
+  "tr": "push",
+  "fx": "",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same evening, later; the fire in the fireplace has sunk to a low glow. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) has thrown himself forward at the table, his face buried on the remaining manuscripts, weeping. Werner, Wilhelm's friend and future brother-in-law (a young German merchant of the 1770s, neat and sober in a plain brown coat, his own hair tied back) stands silently beside him, at a loss, keeping him company. Dim, quiet. Only these people: Wilhelm and Werner; no other people. Draw only the people and things named here; no other people.",
+  "check": "불은 사그라든 상태(낮은 불빛). 베르너는 말없이 서 있음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»indem er sich mit dem Gesichte auf den Tisch warf und die übergebliebenen Papiere benetzte. Werner stand in der größten Verlegenheit dabei« »durch seine stille Gegenwart« (B2 K2)"
+ },
+ {
+  "id": "wm0404",
+  "at": 4,
+  "to": 4,
+  "alt": "산길 끝에서 지친 말을 타고, 햇빛 속 강가의 밝은 시골 소도시를 내려다보는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Years later, travelling; a bright sunny day after days of rain. From the last slope of the mountains, among overhanging rocks and a rushing stream, Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) sits on his tired horse with a travelling bag strapped behind the saddle, and looks down at a cheerful little country town lying in a beautiful fertile plain on a gentle river at the foot of the mountains. Wide landscape, the rider small, seen from behind. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "말은 지쳐 있음. 비 갠 뒤의 햇빛. 호흐도르프 헛간 무대는 이 그림에 넣지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»auf seinem Pferde, den Mantelsack hinter sich« »überhangende Felsen, rauschende Wasserbäche« »am Fuße des Gebirges in einer schönen und fruchtbaren Ebene, an einem sanften Flusse, im Sonnenscheine ein heiteres Landstädtchen« »seinem Pferde, das von dem schlimmen Wege sehr gelitten hatte« (B2 K3)"
+ },
+ {
+  "id": "wm0405",
+  "at": 5,
+  "to": 5,
+  "alt": "필리네의 방에서 분 망토를 두르고 앉은 빌헬름의 머리를 필리네가 손수 말아 준다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A very fine day, bright daylight, in Philine's room at the inn on the side of the market square. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) - his coat taken off - sits wrapped in her powdering mantle while Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) stands at his side curling his hair with quick, light hands, a bouquet of roses pressed to her breast. At the door Friedrich, Philine's blond serving boy (a lad of the 1770s in a white jacket, sometimes with a hairdresser's apron tied round him), in his hairdresser's apron, is being sent out, sulking. Only these people: Philine, Wilhelm and Friedrich; no other people. Draw only the people and things named here; no other people.",
+  "check": "빌헬름은 겉옷을 벗고 분 망토(Pudermantel)를 두름. 필리네 이마의 흉터는 작게. 작은 칼 손잡이 글귀(‘나를 생각해 주오’)는 그리지 않거나 읽을 수 없게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»nötigte Wilhelmen … seinen Rock auszuziehen, ihren Pudermantel anzulegen« »stieß ihn endlich ungeduldig hinweg und jagte ihn zur Türe hinaus. Nun übernahm sie selbst die Bemühung und kräuselte die Haare unsers Freundes« »Strauß und Busen« (B2 K4)"
+ }
+]

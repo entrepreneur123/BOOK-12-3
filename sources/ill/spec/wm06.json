@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm0600",
+  "at": 0,
+  "to": 0,
+  "alt": "강을 내려가는 배 위의 배우들, 강가에서 손짓하던 성직자 차림의 낯선 사람이 배에 오른다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A fine summer day. A river boat glides down the windings of a pleasant river between bushes, hills, gardens and vineyards. On the benches sit the players improvising a comedy: Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels), out of doors here bareheaded with the black mantilla over a light day dress, playing a Tyrolean girl; Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand); Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s); Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s); the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses); the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig); and Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback). The boatman has stopped at the bank, where a well-made man whose dress and venerable air make him look like a clergyman (a plain dark coat of the 1770s, a modest hat) steps aboard. Wide river landscape, everyone small. Only these people: these players, the boatman and the stranger; no other people. Draw only the people and things named here; no other people.",
+  "check": "낯선 사람의 정체를 암시하지 않는다. 미뇽·프리드리히는 배에 없다. 멜리나 부인은 아직 배가 부르지 않음. 필리네는 모자 없음(첫날 밀짚모자를 줘 버렸고 빌헬름이 새 모자를 사 주는 것은 이튿날).",
+  "w": 1280,
+  "h": 853,
+  "src": "»eine Wasserfahrt … die Krümmungen des angenehmen Flusses hinunterfahren« »zwischen angenehmen Büschen und Hügeln, zwischen Gärten und Weinbergen« »der Schiffer stillehielt, um … noch jemand einzunehmen, der am Ufer stand und gewinkt hatte. … Ein wohlgebildeter Mann … für einen Geistlichen« (B2 K9)"
+ },
+ {
+  "id": "wm0601",
+  "at": 1,
+  "to": 1,
+  "alt": "뭍에 내려 포도밭 사이 길을 걸으며 빌헬름과 이야기하는 낯선 사람",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same afternoon, sunny. A path along the riverbank between gardens and vineyards, the boat moored far behind. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) walks in earnest conversation beside a well-made man whose dress and venerable air make him look like a clergyman (a plain dark coat of the 1770s, a modest hat), who smiles slightly and raises a hand as he speaks. The rest of the party has drifted away out of sight. Both small, side view. Only these people: Wilhelm and the stranger; no other people. Draw only the people and things named here; no other people.",
+  "check": "낯선 사람은 얼굴 클로즈업 금지. 펀치 낭독회는 이 그림에 넣지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wilhelm geriet mit dem Geistlichen … auf dem Spaziergange bald in ein interessantes Gespräch« »Das Schicksal ist ein vornehmer, aber teurer Hofmeister« »Wie kommen Sie aufs Puppenspiel?« (B2 K9)"
+ },
+ {
+  "id": "wm0602",
+  "at": 2,
+  "to": 2,
+  "alt": "점심 식탁 곁 의자에 앉아 하프를 타며 노래하는 하프 타는 노인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next day at noon, daylight in the inn's dining room after the meal. the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) sits on a chair a little apart from the table, playing and singing, looking upward. Around the table: Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback), leaning forward, deeply moved; Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels); Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand); Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s), sullen; Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s); the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses); the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig). A glass of wine has been poured for the old man. Only these people: the harper and these players; no other people. Draw only the people and things named here; no other people.",
+  "check": "하프 타는 노인의 내력을 암시하지 않는다. 미뇽은 이 장면에 언급 없음 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»als der Wirt hereintrat und einen Harfenspieler anmeldete« »Sein kahler Scheitel war von wenig grauen Haaren umkränzt … ein langes dunkelbraunes Gewand« »Wilhelm enthielt sich kaum, ihm um den Hals zu fallen« (B2 K11)"
+ },
+ {
+  "id": "wm0603",
+  "at": 3,
+  "to": 3,
+  "alt": "여관 문간에 뿌리박힌 듯 선 빌헬름 곁을 보따리 멘 프리드리히가 지나 계단을 뛰어오른다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same afternoon, daylight, at the gate of the inn: a stone bench beside the door, the street outside. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) stands on the threshold as if rooted there, stiff with jealousy. Past him Friedrich, Philine's blond serving boy (a lad of the 1770s in a white jacket, sometimes with a hairdresser's apron tied round him), a bundle on his back, bounds up the inn's staircase, two steps at a time, looking upward joyfully. Only these people: Wilhelm and Friedrich; no other people. Draw only the people and things named here; no other people.",
+  "check": "필리네는 위층(보이지 않음). 질투로 굳은 빌헬름. 프리드리히는 미용 앞치마 없이 여행 보따리.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein junger Mensch mit einem Bündel auf dem Rücken kam eilig die Straße her … mit wenigen Sprüngen war er die Treppe hinauf, und Wilhelm blieb auf der Schwelle wie eingewurzelt stehen« (B2 K12)"
+ },
+ {
+  "id": "wm0604",
+  "at": 4,
+  "to": 4,
+  "alt": "외진 여관 다락방, 초라한 침대에 걸터앉아 하프를 타는 노인 곁에 앉은 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late afternoon turning to evening. a bare garret chamber under the roof of a poor inn in a remote corner of the little town: a wretched bed, the only furniture, lit by a small window under the eaves. the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp) sits on the wretched bed, playing the harp, tears on his face; Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) sits beside him on the straw mattress, his eyes wet, listening. Quiet, bare, poor. Only these people: the harper and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "가구는 초라한 침대 하나뿐. 노래 글귀를 그리지 않는다. 노인의 내력을 암시하지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»an ein schlechtes Wirtshaus in einem entfernten Winkel des Städtchens … bis auf den Boden« »Wer nie sein Brot mit Tränen aß« »dem Alten, der ein schlechtes Bette, den einzigen Hausrat dieser armseligen Wohnung, zu seinem Sitze« »setzte sich … zu ihm auf den Strohsack nieder« (B2 K13)"
+ },
+ {
+  "id": "wm0605",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁, 의자에 앉은 빌헬름이 긴 머리가 풀린 채 우는 미뇽을 꼭 끌어안는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, a single candle in Wilhelm's room at the inn. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) sits in an armchair holding Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons close in his arms; her long black braids have come undone and hang down, tears streaming from her closed eyes onto his breast. Tender, still; no convulsion shown. Through the closed door no one is seen. Only these people: Wilhelm and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "⟪반전⟫ 문단. 경련 장면은 그리지 않고 끌어안은 뒤의 순간. 문밖 하프 노인은 보이지 않음. 미뇽의 새 옷(회색+파란 호박단)은 원전에 ‘곧 짓겠다’고만 있어 이날 저녁 이미 입었는지 불명 → figures rule(재단사 뒤 mignon_sailor)을 따름.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er warf sich in einen Sessel« »Ihre langen Haare waren aufgegangen und hingen von der Weinenden nieder« »Mein Vater! … Ich bin dein Kind!« »Sanft fing vor der Türe die Harfe an zu klingen« (B2 K14)"
+ }
+]

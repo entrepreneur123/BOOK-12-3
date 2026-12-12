@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wm0500",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁, 필리네의 방 문가에서 오른손을 가슴에, 왼손을 이마에 대고 깊이 절하는 검은 머리 아이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening after the rope-dancers' show; through the window the market square lies empty, the wooden scaffold still standing. In Philine's room Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels) has just pulled the child in. At the threshold stands Mignon, a strange child of twelve or thirteen whom one cannot at first tell for boy or girl (a slender, well-built body, a brownish complexion under stage rouge, long black hair wound round her head in curls and braids, a sharp dark sidelong glance, a remarkably fine nose, a mouth held too tightly closed; in a short silk waistcoat with slashed Spanish sleeves and long close-fitting breeches with puffs), bowing deeply with her right hand on her breast and her left hand on her forehead, as if ready to slip out again. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) steps towards her, kindly. Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) watches from the window seat. Only these people: Philine, Mignon, Wilhelm and Laertes; no other people. Draw only the people and things named here; no other people.",
+  "check": "인사: 오른손은 가슴, 왼손은 이마. 미뇽의 내력·혈연을 암시하지 않는다. 미뇽은 분칠한 볼(아직 씻지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es blieb am Eingange stehen, eben als wenn es gleich wieder hinausschlüpfen wollte, legte die rechte Hand vor die Brust, die linke vor die Stirn und bückte sich tief« (B2 K4)"
+ },
+ {
+  "id": "wm0501",
+  "at": 1,
+  "to": 1,
+  "alt": "여관 문 앞 인파 속, 아이의 머리채를 잡은 줄타기 패 우두머리의 멱살을 움켜쥐는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next evening, late daylight, before the gate of Wilhelm's inn on the market square; beyond, the rope-dancers' scaffold with its tapestries. A crowd of townspeople has gathered. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) has burst through them and seized by the chest the master of the rope-dancing troupe (a coarse, burly showman of the 1770s with a whip-handle in his fist), who still clutches Mignon, a strange child of twelve or thirteen whom one cannot at first tell for boy or girl (a slender, well-built body, a brownish complexion under stage rouge, long black hair wound round her head in curls and braids, a sharp dark sidelong glance, a remarkably fine nose, a mouth held too tightly closed; in a short silk waistcoat with slashed Spanish sleeves and long close-fitting breeches with puffs) by her long black hair; his other fist, with the whip handle, is caught in mid-air, not striking. Mignon cowers, turning her face away. Bystanders reach in to hold the man's arms. Only these people: Wilhelm, the rope-dance master, Mignon and the crowd of townspeople; no other people. Draw only the people and things named here; no other people.",
+  "check": "매질이 닿는 순간·상처 금지: 채찍 자루를 쥔 손은 허공에서 멈춤. 빌헬름이 가슴팍을 움켜쥐는 순간. 우두머리 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»den Herrn der Seiltänzergesellschaft, der das interessante Kind bei den Haaren aus dem Hause zu schleppen bemüht war und mit einem Peitschenstiel« »Wilhelm fuhr wie ein Blitz auf den Mann zu und faßte ihn bei der Brust« (B2 K4)"
+ },
+ {
+  "id": "wm0502",
+  "at": 2,
+  "to": 2,
+  "alt": "여관 위층 넓은 홀, 펜싱 칼을 든 두 사람 앞에 다시 나타나 덤덤히 묻는 미뇽",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight, the day after the rope-dancers have left town. The wide upper hall of the inn. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) and Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand) have paused in their fencing practice, rapiers lowered. Before them stands Mignon, a strange child of twelve or thirteen whom one cannot at first tell for boy or girl (a slender, well-built body, a brownish complexion under stage rouge, long black hair wound round her head in curls and braids, a sharp dark sidelong glance, a remarkably fine nose, a mouth held too tightly closed; in a short silk waistcoat with slashed Spanish sleeves and long close-fitting breeches with puffs), returned, looking at them gravely and asking her dry question. Only these people: Wilhelm, Laertes and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "미뇽은 아직 줄타기 패의 옷(회색·파란 옷은 6장 재단사 뒤). 줄타기 패는 이미 떠남.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Des andern Tages, als die Seiltänzer mit großem Geräusch abgezogen waren, fand sich Mignon sogleich wieder ein … als Wilhelm und Laertes ihre Fechtübungen auf dem Saale fortsetzten« »Was hast du bezahlt?« »Ich will dienen« (B2 K5)"
+ },
+ {
+  "id": "wm0503",
+  "at": 3,
+  "to": 3,
+  "alt": "저당 잡힌 옛 극단의 낡은 무대 장치와 의상 창고를 둘러보는 멜리나와 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, light falling through a just-opened door into a dusty storeroom. Stacks of smeared painted stage flats; on poles and pegs hang Turkish and heathen costumes, old caricature coats for men and women, monks' cowls for magicians. Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s) gestures eagerly at the treasures; Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) stands among them, quietly moved. Only these people: Melina and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "멜리나 부인은 이 장면에 없다. 의상은 낡고 초라하게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Melina wollte die Sachen besehen und zog Wilhelmen mit sich … die geklecksten Dekorationen … türkische und heidnische Kleider, alte Karikaturröcke für Männer und Frauen, Kutten für Zauberer, Juden und Pfaffen« (B2 K6)"
+ },
+ {
+  "id": "wm0504",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁 산책길, 마리아네 이야기를 하다 손수건으로 눈물을 닦는 노배우와 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening after supper, a quiet lane at the edge of the little town, the light fading. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) walks beside the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), who has stopped and is wiping his eyes with a handkerchief drawn from his pocket. The two daughters are not here. Both small in the wide evening view. Only these people: Wilhelm and the old actor; no other people. Draw only the people and things named here; no other people.",
+  "check": "둘만의 산책(두 딸·현학자는 이 그림에 없음 → old_actor의 en 중 ‘두 딸’ 부분을 빼고 앞부분만 씀). 마리아네를 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nach Tische suchte Wilhelm mit dem Alten einen Spaziergang allein zu machen« »er ein Schnupftuch aus der Tasche nahm, um die Tränen zu trocknen« (B2 K7)"
+ },
+ {
+  "id": "wm0505",
+  "at": 5,
+  "to": 5,
+  "alt": "밤, 양탄자 네 귀퉁이의 촛불과 늘어놓은 달걀 사이에서 눈을 가리고 판당고를 추는 미뇽",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in Wilhelm's room at the inn, lit only by four candles standing on the four corners of a carpet spread on the floor. Mignon, a strange child of twelve or thirteen whom one cannot at first tell for boy or girl (a slender, well-built body, a brownish complexion under stage rouge, long black hair wound round her head in curls and braids, a sharp dark sidelong glance, a remarkably fine nose, a mouth held too tightly closed; in a short silk waistcoat with slashed Spanish sleeves and long close-fitting breeches with puffs), her rouge now washed off, dances blindfolded between eggs laid out in measured rows on the carpet, clicking castanets, half kneeling in a turn, touching none of the eggs; a small basket stands by. In the corner a house servant plays the violin. Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback) sits watching, utterly absorbed. Only these people: Mignon, Wilhelm and the violinist; no other people. Draw only the people and things named here; no other people.",
+  "check": "달걀은 하나도 깨지지 않음. 눈가리개. 촛불 넷(양탄자 네 귀퉁이). 미뇽은 아직 옛 옷.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie brachte darauf vier Lichter, stellte eins auf jeden Zipfel des Teppichs. Ein Körbchen mit Eiern« »rief einen Menschen herein, der im Hause aufwartete und die Violine spielte … sie verband sich die Augen … Kastagnetten« »Sie berührte keines« (B2 K8)"
+ }
+]

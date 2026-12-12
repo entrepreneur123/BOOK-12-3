@@ -1,0 +1,130 @@
+[
+ {
+  "id": "f21400",
+  "at": 0,
+  "to": 0,
+  "alt": "무덤가에 삼베옷의 파우스트가 누워 있고, 왼쪽에서 무대 장치 같은 지옥의 아가리가 불을 뿜으며, 메피스토가 뿔 달린 악마들을 부른다",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dark, before day, in the palace forecourt. Beside an open grave lies the body of Faust in extreme old age (a very old man with a long white beard), lying still on the ground in a plain hemp garment, eyes closed, small; the Lemures: shambling, rattling half-creatures patched together from bands, sinews and bones, drawn small and simply like little figures in an old engraving, not frightening stand by with spades. From the left opens a hell-mouth like an old theatre stage prop: a huge painted monster's jaw opening from the left, gaping fangs, flames rising from its throat, and behind it a glimpse of a city of fire. devils of the old stage: fat-bellied ones with short straight horns, fiery red cheeks and short, thick, stiff necks, and tall lean ones with long crooked horns, arms held stiffly out, sharp claws come tumbling out and take their places, the fat ones low by the grave, the tall ones with arms stretched up. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands at the centre making wild, theatrical conjuring gestures. Wide view, like an old stage scene, figures small. Draw only the people and things named here; no other people.",
+  "check": "»Grablegung«, »Phantastisch-flügelmännische Beschwörungs-Gebärden« / »Der gräuliche Höllenrachen thut sich links auf« ws1832. 지옥의 아가리는 무대 장치처럼(브리프). 피로 쓴 증서는 말뿐. 시각 원문에 없음 → 다음 문단의 ‘날빛’ 전이라 어둑하게(가정). 영혼(프시케)은 아직 나오지 않음 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Herrn vom graden, Herrn vom krummen Horne« »Eckzähne klaffen; dem Gewölb' des Schlundes Entquillt der Feuerstrom« »blutgeschriebnen Titel«"
+ },
+ {
+  "id": "f21401",
+  "at": 1,
+  "to": 1,
+  "alt": "위에서 빛과 함께 내려온 천사들이 장미를 뿌리고, 시들어 불꽃이 된 꽃잎에 악마들이 곤두박질쳐 지옥 아가리로 떨어지며 메피스토만 버티고 선다",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Daylight breaking from above over the grave in the palace forecourt. From a glory of light high at the top come angels in long pleated white shirts, with serious, grave faces, one of them tall, scattering roses, purple and green; the petals drift down, and where devils of the old stage: fat-bellied ones with short straight horns, fiery red cheeks and short, thick, stiff necks, and tall lean ones with long crooked horns, arms held stiffly out, sharp claws blow on them they shrivel brown and turn into small clear flames. The devils tumble head over heels, wheeling like cartwheels, back into a hell-mouth like an old theatre stage prop: a huge painted monster's jaw opening from the left, gaping fangs, flames rising from its throat, and behind it a glimpse of a city of fire at the left. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) alone stands his ground at the centre, shielding himself with an arm. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "»Rosen, ihr blendenden« / »Purpur und Grün« / »unwillkommnem Tag« / »Satane stehen auf den Köpfen, Die Plumpen schlagen Rad auf Rad Und stürzen ärschlings in die Hölle«. 파우스트의 몸은 무덤가 그대로 → 아주 작게 둘 수 있으나 이 컷에서는 생략(가정). 꽃잎 불꽃은 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sündern vergeben, Staub zu beleben;« »Rosen, ihr blendenden« »Ich aber bleib' auf meiner Stelle.«"
+ },
+ {
+  "id": "f21402",
+  "at": 2,
+  "to": 2,
+  "alt": "홀로 남은 메피스토의 목덜미에 작은 불이 붙고, 그는 무대를 가득 채운 천사들 가운데 키 큰 천사를 넋 놓고 바라본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.06,
+    0.18,
+    0.44,
+    0.86
+   ]
+  },
+  "scene": "Daylight, the palace forecourt. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands alone at the left front, small flames licking at the back of his neck and collar, gazing up, fascinated, at angels in long pleated white shirts, with serious, grave faces, one of them tall, who fill the space around and above him; the tall angel at the right has just turned away. Wide view, Mephistopheles fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Es klemmt wie Pech und Schwefel mir im Nacken« / »Dich, langer Bursche« / 천사들이 무대를 채우고 메피스토는 앞무대로 밀려남(ws1832). 종기(»Beul' an Beule«)는 그리지 않는다. 천사는 아이 같은 아기 천사가 아니라 긴 주름 옷의 진지한 얼굴.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich mag sie gerne sehn, die allerliebsten Jungen;« »Das lange Faltenhemd«"
+ },
+ {
+  "id": "f21403",
+  "at": 3,
+  "to": 3,
+  "alt": "천사들이 떠난 빈 무덤가에 홀로 남아 하늘을 올려다보는 메피스토, 높이 멀어지는 작은 빛들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.25,
+    0.3,
+    0.6,
+    0.9
+   ]
+  },
+  "scene": "Daylight, the palace forecourt. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands alone beside the open, empty grave, looking up with a sour face and empty hands; high in the pale sky, far off, a few small points of light rise away and vanish. Nobody else. Wide view, the figure small, much empty sky. Draw only the people and things named here; no other people.",
+  "check": "»Sind mit der Beute himmelwärts entflogen« → 천사들은 이미 멀리(작은 빛으로만). 파우스트의 몸은 원문에서 언급 없음 → 무덤만. ‘불멸하는 것’을 사람 모양으로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die hohe Seele, die sich mir verpfändet, Die haben sie mir pfiffig weggepascht.«"
+ },
+ {
+  "id": "f21404",
+  "at": 4,
+  "to": 4,
+  "alt": "아침 구름이 흐르는 산골짜기, 바위틈의 은자들과 조용히 거니는 사자들, 구름 속 복된 소년들, 높이 빛나는 작은 형체를 안고 오르는 천사들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Morning. mountain gorges: a swaying forest of fir trees, heavy overhanging rocks, clutching roots, rushing water falling over the rocks, deep caves, a wilderness. On ledges high and low, small, holy anchorites, hermit fathers in rough brown habits, scattered on ledges among the rocks high and low. Below by the water a few lions pace quietly. Through the swaying firs drifts the blessed boys, small child-spirits born at midnight, floating together in a little morning cloud. High above, angels in long pleated white shirts, with serious, grave faces, one of them tall float upward carrying Faust's immortal part: a small, softly glowing human shape still wrapped like a chrysalis in flakes of light, without a face. Wide view, a vertical sense of height, all figures small. Draw only the people and things named here; no other people.",
+  "check": "»Bergschluchten, Wald, Fels, Einöde. Heilige Anachoreten (Gebirgauf vertheilt …)« ws1832 / »Löwen, sie schleichen stumm-« / »Morgenwölkchen« / »Faustens Unsterbliches tragend«. 번개·폭포는 교부의 말 속 비유 → 번개 그리지 않는다(물줄기는 장소 묘사로). 영광의 성모는 다음 문단.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Waldung, sie schwankt heran« »Wer immer strebend sich bemüht, Den können wir erlösen.« »Diesen im Puppenstand«"
+ },
+ {
+  "id": "f21405",
+  "at": 5,
+  "to": 5,
+  "alt": "가장 높은 암자의 마리아 박사가 올려다보는 푸른 하늘 멀리, 별의 관을 쓴 영광의 성모가 빛 속에 떠 있고 둘레에 엷은 구름 같은 참회하는 여인들, 그 가운데 그레트헨",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.4
+  ],
+  "shots": {},
+  "scene": "The view opens out at the top of the mountain gorges. In the highest, cleanest little cell on the rock at the lower left kneels Doctor Marianus, a devout scholar-hermit in a plain habit, his face turned up. The blue sky spreads wide; far off and high floats the Mater Gloriosa, the Queen of Heaven, far off and small within a soft brightness in the blue sky, a wreath of stars about her, no clear features, and the penitent women, gathered about her knees like light little clouds; among them, nearer to her, the penitent once called Gretchen (a young woman in a plain long pale robe, small, her face turned up), nestling close below the Queen of Heaven. Wide view, the heavenly figures small and soft in the light. Draw only the people and things named here; no other people.",
+  "check": "»Hier ist die Aussicht frei« / »Doctor Marianus (in der höchsten, reinlichsten Zelle)« / »Mater gloriosa (schwebt einher)« / »Una Poenitentium (sonst Gretchen genannt. Sich anschmiegend)« ws1832. 브리프: 신의 형상은 멀리 빛 속에, 얼굴 묘사 없음. 금박·후광 상투 금지. 새로 온 영혼(파우스트)은 그레트헨의 말 속 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Herrliche mitteninn Im Sternenkranze« »Der früh Geliebte, Nicht mehr Getrübte, Er kommt zurück.« »Das Ewig-Weibliche Zieht uns hinan.«"
+ }
+]
