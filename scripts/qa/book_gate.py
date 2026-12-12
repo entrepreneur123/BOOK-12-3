@@ -8,14 +8,14 @@
   ① 사실: verify_quotes 불일치 0
   ② 친절한 초반(12-12): read_ease — 원문 옮김 전체 35%·앞 4분의 1(올림 n/4장) 30% 이하, 그 앞 장들의 분량이 장 몫의 1.3배 이상
   ③ 음악 권리(12-12, 유료 이용권·앱 판매 대비): 곡마다 근거가 있어야 한다
-       - 1925년까지 녹음·발매(perf에 연도, 미국 1923~46년 발매 녹음은 발매 후 100년 보호) 또는
+       - 올해-101년(2026년엔 1925년)까지 녹음·발매(perf에 연도, 미국 1923~46년 발매 녹음은 발매 후 100년 보호) 또는
        - 권리자가 직접 퍼블릭 도메인으로 내놓은 현대 녹음(Musopen·CC0, 또는 gate.json music_basis에 근거를 적은 것)
      그리고 sources/music.json에 출처·md5 기록, 다른 책과 같은 곡 금지(vol로 이어진 같은 작품의 권끼리는 허용)
   ④ 파일: site_check 없는 파일 0
 예외는 sources/qa/gate.json의 waive에 ‘책: [기준, 이유, 맡은 세션]’으로만 둔다(이유 없이는 안 됨, 고치면 지운다).
 하나라도 예외 없이 어기면 종료 코드 1(배포 거부).
 """
-import json, os, re, subprocess, sys
+import json, os, re, subprocess, sys, time
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, 'scripts', 'qa'))
@@ -27,7 +27,8 @@ for(const f of process.argv.slice(1)){const w={BOOKS:{}};vm.runInNewContext(fs.r
  for(const [id,b] of Object.entries(w.BOOKS)) out[id]={file:f,title:b.title,vol:b.vol||null,tracks:b.tracks||{},ch:b.ch.map(c=>c.p||[])};}
 process.stdout.write(JSON.stringify(out));
 """
-MAX_YEAR = 1925
+# 미국: 1923~46년 발매 녹음은 발매 후 100년(그해 말까지) 보호 → 올해-101년 발매까지 만료(2026년 1925, 2027년 1926)
+MAX_YEAR = time.gmtime().tm_year - 101
 
 
 def norm(s):
@@ -86,9 +87,9 @@ def main():
             elif re.search(r'musopen', src, re.I) or 'CC0' in src:
                 pass
             elif not years:
-                fail(bid, 'music', f'{k} 「{t.get("t")}」 녹음 연도가 없음(1925년까지 발매 확인 필요)')
+                fail(bid, 'music', f'{k} 「{t.get("t")}」 녹음 연도가 없음({MAX_YEAR}년까지 발매 확인 필요)')
             elif years[0] > MAX_YEAR:
-                fail(bid, 'music', f'{k} 「{t.get("t")}」 {years[0]}년 녹음 — 1925년까지 발매된 녹음만')
+                fail(bid, 'music', f'{k} 「{t.get("t")}」 {years[0]}년 녹음 — {MAX_YEAR}년까지 발매된 녹음만')
             if k not in music or not music[k].get('md5'):
                 fail(bid, 'music', f'{k} sources/music.json에 출처·md5 기록 없음')
             others = sorted(x for x in used[norm(t.get('by')) + '|' + norm(t.get('t'))] if fam[x] != fam[bid])
