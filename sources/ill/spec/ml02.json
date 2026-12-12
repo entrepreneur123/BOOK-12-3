@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ml0200",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 파리의 작은 방, 램프 아래 앉아 고향을 생각하며 쓰기 시작하는 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late at night, warm small light of an oil lamp, the window black. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs). Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) sits at the table under the lamp, a sheet of paper and pen before him, writing, seen from the side and behind. Draw only the people and things named here; no other people.",
+  "check": "2장 p7(새벽)과 같은 방·같은 밤: 램프, 같은 옷. 아직 트렁크·책 상자는 p7에서 보이게(여기선 없어도 됨).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn ich nach Hause denke, wo nun niemand mehr ist« (14); 밤새 씀 »Ich habe die ganze Nacht gesessen und geschrieben« (29)"
+ },
+ {
+  "id": "ml0201",
+  "at": 1,
+  "to": 1,
+  "alt": "여름 오후, 울스고르의 길고 오래된 저택 안 넓은 계단을 줄지어 오르는 하인·시녀·개들의 행렬",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, high summer, an afternoon with daylight still strong. Inside Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields): a broad old staircase, led by the steward,. A procession climbs it: men-servants in livery, maids, and many dogs (long thin Russian greyhounds, yellow dachshunds, a rough-haired hound) all following upward; the head of the procession has already turned out of sight at the top landing. Seen from below. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "시종장 본인은 그리지 않는다(죽어 가는 몸: 행렬의 머리는 계단 위로 이미 사라짐). 같은 여름날 오후가 p2까지 이어짐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das lange, alte Herrenhaus war zu klein für diesen Tod« »Dann ging es mit dem ganzen Zuge von Dienern, Jungfern und Hunden, die er immer um sich hatte, die Treppe hinauf und, unter Vorantritt des Haushofmeisters, in seiner hochseligen Mutter Sterbezimmer« (16)"
+ },
+ {
+  "id": "ml0202",
+  "at": 2,
+  "to": 2,
+  "alt": "커튼을 젖힌 옛 임종의 방에 쏟아진 여름 오후 빛, 금칠 창턱에 앞발을 얹은 그레이하운드와 안락의자의 닥스훈트들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same high-summer afternoon. A long-closed old lady's bedroom in Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields), its curtains just pulled back: strong summer-afternoon light falls on delicate old furniture. Two long thin Russian greyhounds (borzois) stand with their forepaws on the white-and-gold window sill, looking out into the courtyard; glove-yellow dachshunds sit in a wide silk armchair; a rough-haired, grumpy hound rubs its back on the edge of a gilt-legged table on which Sèvres cups tremble; rose petals flutter down from an opened book onto the floor. Two young servants stand gaping at the things. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "방 가운데 누운 시종장은 그리지 않는다(이 그림엔 없음). 개 종류·소품 그대로. 빛은 원문대로 억센 오후 빛(역광 테두리 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die großen, schmalen russischen Windhunde« »die schmalen Pfoten auf das weißgoldene Fensterbrett gestützt« »handschuhgelbe Dachshunde saßen ... in dem breiten, seidenen Polstersessel« »die Sèvrestassen zitterten« (17); »Rosenblätter heraustaumelten« (18); 빛 »das robuste Licht eines Sommernachmittags« (17 무렵, 본문 p2)"
+ },
+ {
+  "id": "ml0203",
+  "at": 3,
+  "to": 3,
+  "alt": "해가 저무는 방, 문틈으로 하나씩 빠져나가는 개들과 양탄자 위에 홀로 남아 앉은 털 뻣뻣한 사냥개",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same summer day at dusk; the room in Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields) darkens, while through the half-open door the white corridor outside is brighter than the room. The dogs slip out one by one through the gap of the door. Only the rough-haired, grumpy hound stays, sitting on the carpet in the middle of the room, one broad shaggy forepaw stretched out toward something beyond the lower edge of the picture. Two or three servants stand by the walls in shadow, looking toward the middle of the room. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "시종장의 몸·얼굴·손은 화면에 넣지 않는다(사냥개의 앞발이 화면 아래 끝 밖으로). 시간: 같은 날 저녁(앞 그림보다 어둡게).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Hunde hatten sich, da es langsam zu dämmern begann, einer nach dem anderen durch die Türspalte gezogen, nur der Harthaarige mit dem mürrischen Gesicht saß bei seinem Herrn« »in dem weißen Gang, der heller war als das Zimmer« »nach dem großen, dunkelnden Haufen in der Mitte« (21)"
+ },
+ {
+  "id": "ml0204",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁, 사람이 비운 저택의 방들: 파란 방에서 작은 응접실을 지나 큰 홀까지 열린 문들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, summer evening, dim light. An empty enfilade of rooms in Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields): a blue room, then through open double doors a small salon, then beyond it the great hall, all deserted, chairs pushed aside, candles not yet lit. No people, no dogs. Draw only the people and things named here; no other people.",
+  "check": "‘목소리’ 대목이라 사람 없이 빈 방들만. 말하는 사람이 보이면 안 된다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Verlangte, getragen zu werden, verlangte das blaue Zimmer, verlangte den kleinen Salon, verlangte den Saal« (23)"
+ },
+ {
+  "id": "ml0205",
+  "at": 5,
+  "to": 5,
+  "alt": "넓고 은빛인 덴마크의 여름밤, 마을 집 안에서 옷을 입은 채 등잔 둘레에 말없이 앉은 사람들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a wide, silvery Danish summer night outside the small windows (pale northern night sky). Inside a plain village farmhouse room, a peasant family fully dressed in the middle of the night sit silently round a small oil lamp on the table: a man, a woman, an old woman, two half-grown children. No one moves. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "원문 그대로 ‘천둥 칠 때처럼’ 옷을 입고 앉음. 울부짖는 소리는 그리지 않는다. 등잔불은 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»durch die weite, silberne, dänische Sommernacht« »so standen sie auf wie beim Gewitter, kleideten sich an und blieben ohne ein Wort um die Lampe sitzen« (24)"
+ },
+ {
+  "id": "ml0206",
+  "at": 6,
+  "to": 6,
+  "alt": "오래된 저택의 무대 같은 커다란 침대, 커튼이 열린 채 비어 있고 곁에 촛불 하나",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, an earlier age, an old manor bedchamber: a huge canopied bed like a stage, its heavy curtains drawn open, empty and neatly made; a single candle burns on a stand beside it; dim, quiet. No people, no animals. Draw only the people and things named here; no other people.",
+  "check": "‘무대 같은 침대’(원문)를 비어 있게만. 임종·노부인·가족을 그리지 않는다(민감 대목). 갑옷·임신부도 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»auf einem ungeheueren Bett, wie auf einer Schaubühne, vor der ganzen Familie, dem Gesinde und den Hunden« (27)"
+ },
+ {
+  "id": "ml0207",
+  "at": 7,
+  "to": 7,
+  "alt": "새벽, 밤새 쓴 뒤의 파리 방, 지쳐 앉은 말테 곁 한쪽에 놓인 트렁크 하나와 책 상자 하나",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, early dawn after a sleepless night: grey-blue light at the window, the oil lamp burnt low. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs): in one corner a single travelling trunk and one wooden crate of books. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) sits back from the table covered with written sheets, tired, seen from behind. Draw only the people and things named here; no other people.",
+  "check": "p0과 같은 방·같은 밤의 끝(램프 낮게). 트렁크·책 상자는 이후 파리 방 그림에 계속 둔다(figures 규칙).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich habe die ganze Nacht gesessen und geschrieben, und jetzt bin ich so gut müde« »mit einem Koffer und mit einer Bücherkiste« (29)"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "bv1000",
+  "at": 0,
+  "to": 0,
+  "alt": "화장대 앞에서 조각가처럼 공들여 손톱을 다듬는 엠마, 곁에 놓인 새 승마 채찍과 작은 인장",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A summer afternoon, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville, soft light through drawn muslin: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn sits at her dressing table filing her nails with the care of an engraver; on the table a little pot of cold cream, a small flask of patchouli scent and a lace handkerchief; laid beside them a fine new riding whip with a silver-gilt knob and a small engraved seal, presents waiting to be given. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘c’était pour lui qu’elle se limait les ongles avec un soin de ciseleur, et qu’il n’y avait jamais assez de cold-cream sur sa peau, ni de patchouli dans ses mouchoirs’(7505–7507), 선물 ‘une fort belle cravache qui se trouvait à Rouen dans un magasin de parapluies. M. Lheureux, la semaine d’après, la lui posa sur sa table’(7574–7576), ‘la cravache à pommeau de vermeil, Rodolphe avait reçu un cachet avec cette devise: Amor nel cor’(7626–7627). 인장의 글자는 그리지 않음. 계절(여름)은 정함. 향수병은 화장품일 뿐(13장 약병과 혼동되지 않게 작게).",
+  "s": []
+ },
+ {
+  "id": "bv1001",
+  "at": 1,
+  "to": 1,
+  "alt": "덧창에 매단 흰 종잇조각 신호, 위층 창가에서 내려다보는 엠마와 장터 지붕 모퉁이에 나타난 로돌프",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.62,
+   0.4
+  ],
+  "scene": "An afternoon in summer, Normandy in the 1830s–40s, on the square of Yonville: the doctor's house at Yonville, a white house with four green slatted shutters on the square, a back door onto a lane, and behind it a garden running down to the river, where at the end, by the water, stands a wooden arbour with a bench of rough poles, seen from the corner of the market hall; a small scrap of white paper is tied to one of the green slatted shutters of an upstairs window, and behind the glass stands Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, her eyes red. In the foreground, at the corner of the market hall under its tiled roof on wooden posts, Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn has just appeared and looks up. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Rodolphe at the lower left, the window with the white paper at the upper right.",
+  "check": "‘elle attacherait à la persienne un petit chiffon de papier blanc, afin que, si par hasard il se trouvait à Yonville, il accourût dans la ruelle, derrière la maison. Emma fit le signal; elle attendait depuis trois quarts d’heure, quand tout à coup elle aperçut Rodolphe au coin des halles’(7741–7745). 시어머니와의 다툼은 그리지 않음. 위층 방에서 울었음(7738–7739).",
+  "s": []
+ },
+ {
+  "id": "bv1002",
+  "at": 2,
+  "to": 2,
+  "alt": "한밤중 침실, 도자기 등불 아래 흰 천막 같은 요람을 들여다보는 샤를, 잠든 척하는 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The middle of the night, summer, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville: a porcelain night-light throws a trembling round patch of light on the ceiling; beside the big bed the closed curtains of a small cradle make a little white tent in the shadow. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, just home, in his shirtsleeves, stands looking at the cradle, listening to the child's light breathing, dreaming. In the bed Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, her eyes closed, pretends to sleep. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Quand il rentrait au milieu de la nuit, il n’osait pas la réveiller. La veilleuse de porcelaine arrondissait au plafond une clarté tremblante, et les rideaux fermés du petit berceau faisaient comme une hutte blanche qui se bombait dans l’ombre, au bord du lit. Charles les regardait. Il croyait entendre l’haleine légère de son enfant.’(7829–7834), 엠마는 잠든 척(원고). 등불만 → fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv1003",
+  "at": 3,
+  "to": 3,
+  "alt": "보랏빛으로 떠오른 둥근 달이 강물 위에 빛을 떨구는 밤, 강가 정원 끝에 선 흰 옷의 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A summer night, early September, Normandy in the 1830s–40s: at the bottom of the Bovarys' garden by the river at Yonville, the round moon, still purplish, rises low at the far end of the meadow between the branches of the poplars, half hidden by them, and lays on the river a broad patch of light broken into countless glints. Night shadows fill the foliage. Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn, small, has crossed to the far bank and walks away among the trees; on the near bank, among the bushes at the water's edge, Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn in a white dress stands looking after him, pale as a ghost in the dark. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The moon small and low, partly behind poplars.",
+  "check": "‘La lune, toute ronde et couleur de pourpre, se levait à ras de terre, au fond de la prairie. Elle montait vite entre les branches des peupliers, qui la cachaient de place en place … et alors, se ralentissant, elle laissa tomber sur la rivière une grande tache, qui faisait une infinité d’étoiles’(7963–7968), ‘se penchant au bord de l’eau entre des broussailles’(8043–8044), 로돌프가 강을 건너 흰 옷의 엠마가 어둠에 사라짐(원고 10장 3문단). 날짜: 떠나기로 한 9월 4일 월요일의 이틀 전(원고). 달 원반은 작게, 빛 번짐 없이.",
+  "s": []
+ },
+ {
+  "id": "bv1004",
+  "at": 4,
+  "to": 4,
+  "alt": "라 위셰트의 밤, 사슴 머리 아래 책상에서 비스킷 상자의 옛 편지들을 뒤적이며 이별 편지를 쓰는 로돌프",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Late at night in early September, Normandy in the 1830s–40s, in Rodolphe's study at La Huchette: a stag's head mounted as a trophy on the wall above a desk, one candle burning. Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn, his coat off, sits at the desk; open beside him an old tin biscuit box spilling letters from women, a small framed miniature portrait, dried flowers; before him a sheet of writing paper and a glass of water, into which he has dipped a finger to let a single drop fall on the ink. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Rodolphe s’assit brusquement à son bureau, sous la tête de cerf faisant trophée contre la muraille’(8078–8079), ‘une vieille boîte à biscuits de Reims où il enfermait d’habitude ses lettres de femmes, et il s’en échappa une odeur de poussière humide et de roses flétries … la miniature donnée par Emma’(8087–8094), ‘s’étant versé de l’eau dans un verre, Rodolphe y trempa son doigt et il laissa tomber de haut une grosse goutte, qui fit une tache pâle sur l’encre’(8210–8212). 편지 글자는 읽히지 않게. 촛불은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv1005",
+  "at": 5,
+  "to": 5,
+  "alt": "숨 막히게 뜨거운 다락방, 빗장을 연 지붕창으로 쏟아지는 빛, 편지를 쥔 채 뒷모습으로 선 엠마와 텅 빈 광장",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "scene": "Early afternoon in September, heavy heat, Normandy in the 1830s–40s, in the attic of the Bovarys' house: under the slates, dim, stuffy, rafters overhead; the little dormer window has just been unbolted and dazzling light leaps in. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn stands well inside the attic, seen from behind, a crumpled letter in her hand, looking out at the view: over the roofs the open country stretching away, and below, glimpsed, the empty village square with its glittering paving stones and motionless weathervanes. She stays back from the window. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Les ardoises laissaient tomber d’aplomb une chaleur lourde … elle se traîna jusqu’à la mansarde close, dont elle tira le verrou, et la lumière éblouissante jaillit d’un bond. En face, par-dessus les toits, la pleine campagne s’étalait à perte de vue. En bas, sous elle, la place du village était vide; les cailloux du trottoir scintillaient, les girouettes des maisons se tenaient immobiles; au coin de la rue … C’était Binet qui tournait.’(8263–8272). 오후 두 시쯤 바구니를 보냄(8220–8221). 민감 장면: 창가로 다가서거나 내려다보는 모습은 그리지 않고 방 안쪽 뒷모습만.",
+  "s": []
+ },
+ {
+  "id": "bv1006",
+  "at": 6,
+  "to": 6,
+  "alt": "해 질 녘 저녁 식탁, 살구 바구니를 내미는 샤를, 창밖 광장을 등불 단 푸른 이륜마차가 빠르게 지나간다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "Dusk in September, Normandy in the 1830s–40s, in the dining room of the Yonville house, a lamp on the table: Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, at dinner, holds out to Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn a basket of apricots, its leaves pulled off, for her to smell; she pushes it gently away. Behind her, through the window onto the square, a light blue two-wheeled gig with lit lanterns passes at a fast trot, its lanterns cutting the twilight. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. The window and the passing gig at the right.",
+  "check": "‘Et il tendit la corbeille, qu’elle repoussa doucement. — Sens donc: quelle odeur! … — J’étouffe!’(8341–8346), ‘il crachait dans sa main les noyaux des abricots’(8357–8358), ‘Tout à coup, un tilbury bleu passa au grand trot sur la place … Emma l’avait reconnu à la lueur des lanternes qui coupaient comme un éclair le crépuscule.’(8360–8367). 쓰러지는 모습·뇌열은 그리지 않음.",
+  "s": []
+ }
+]

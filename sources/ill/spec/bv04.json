@@ -1,0 +1,162 @@
+[
+ {
+  "id": "bv0400",
+  "at": 0,
+  "to": 0,
+  "alt": "토트의 집 뒤 길쭉한 정원, 해시계와 전나무 아래 기도서를 읽는 석고 신부상",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "About six o'clock on a spring evening, Normandy in the 1830s–40s, soft, fading light: the long, narrow garden behind the Tostes house, between two mud walls covered with espaliered apricot trees, a slate sundial on a masonry pedestal in the middle, four beds of thin wild roses, and at the far end under small fir trees a plaster statue of a priest reading his breviary, a thorn hedge beyond. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a travelling bonnet and shawl, just arrived, stands alone on the path looking at it all. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The plaster priest small at the far end, Emma at the lower left.",
+  "check": "‘M. et madame Charles arrivèrent à Tostes, vers six heures’(1196), 집 1207–1232(문 뒤 외투·마른 진흙 각반 1208–1210, 의학 사전 1220–1223), 정원 1233–1239. 봄(결혼 이틀 뒤). 이웃 구경꾼·하녀는 이 정원 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0401",
+  "at": 1,
+  "to": 1,
+  "alt": "부부 침실 책상 위, 물병에 꽂힌 흰 공단 리본의 오렌지꽃 꽃다발 — 다른 여자의 꽃다발",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.62,
+   0.5
+  ],
+  "scene": "Evening, spring, Normandy in the 1830s–40s, last daylight from the window: the Bovarys' bedroom at Tostes: a mahogany bed in an alcove with red drapery, a chest of drawers with a shell-covered box on it, a writing desk near the window; on the writing desk near the window, a bride's bouquet of orange blossom tied with white satin ribbons, standing in a carafe. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, still in her travelling clothes, sits in an armchair while her things are being unpacked around her, looking at the bouquet. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn is just reaching out to take it away. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. The bouquet at the right, near the window.",
+  "check": "‘la chambre conjugale, avait un lit d’acajou dans une alcôve à draperie rouge … sur le secrétaire, près de la fenêtre, il y avait, dans une carafe, un bouquet de fleurs d’oranger, noué par des rubans de satin blanc. C’était un bouquet de mariée, le bouquet de l’autre! Elle le regarda. Charles s’en aperçut, il le prit et l’alla porter au grenier, tandis qu’assise dans un fauteuil (on disposait ses affaires autour d’elle)’(1241–1248). 엠마 자신의 꽃다발은 상자 속(1249–1250)이라 보이지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0402",
+  "at": 2,
+  "to": 2,
+  "alt": "아침 햇빛 속 침실, 창 손잡이에 걸린 밀짚모자, 베개 위에서 엠마의 눈을 들여다보는 샤를",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Early morning in spring, Normandy in the 1830s–40s, in the Bovarys' bedroom at Tostes: daylight coming in at the window, a woman's straw hat hanging on the window catch. In the mahogany bed with red drapery, Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn in a nightshirt, propped on an elbow, looks closely into the eyes of Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, who lies on the pillow, just waking, in a white nightgown buttoned high, her black hair loosened. Calm, chaste, homely. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘la vue de son chapeau de paille accroché à l’espagnolette d’une fenêtre’(1264–1265), 아침 베개 위의 눈 ‘noirs à l’ombre et bleu foncé au grand jour’(1268–1273). 먼지 길 왕진은 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0403",
+  "at": 3,
+  "to": 3,
+  "alt": "엠마의 빗과 반지를 만지작거리는 샤를, 매달리는 아이를 밀어내듯 반쯤 웃으며 귀찮아하는 엠마",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning in spring, Normandy in the 1830s–40s, in the Bovarys' bedroom at Tostes: at a small dressing table with a mirror, Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn sits doing her hair; Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, standing behind her, keeps picking up her comb and her rings to toy with them, and she pushes him off half laughing, half annoyed, as one pushes away a clinging child. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "원고 4장 3문단 ‘그는 틈만 나면 그녀의 빗과 반지를 만지작거렸고 … 그녀는 매달리는 아이에게 하듯, 반쯤 웃으며 귀찮아하며 그를 밀어냈다’(1312–1317 ‘Il ne pouvait se retenir de toucher continuellement à son peigne, à ses bagues’). 팔에 입 맞추는 대목은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0404",
+  "at": 4,
+  "to": 4,
+  "alt": "수녀원 예배당의 미지근한 공기, 촛불과 제단 향기 속에 무릎 꿇은 열세 살 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Dim afternoon light in the chapel of an Ursuline convent school in Rouen, Normandy in the 1830s–40s: whitewashed walls, a plain altar with tall candles burning, the faint blue of incense smoke, a font of holy water. Emma Rouault as a convent schoolgirl of about thirteen to fifteen, slender, with smooth black hair parted in the middle and drawn back, dark eyes, in a plain dark convent-school dress with a white collar; her features plain and simply drawn kneels alone at a pew, her hands joined, gently lost in the mystical languor of the place. In the shadows at the side, a dark confessional. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Lorsqu’elle eut treize ans, son père l’amena lui-même à la ville, pour la mettre au couvent’(1338–1339), ‘dans la langueur mystique qui s’exhale des parfums de l’autel, de la fraîcheur des bénitiers et du rayonnement des cierges’(원고 인용), 고해(원고). 우르술라 수녀원(원고 2장 8문단). 『폴과 비르지니』·바다는 그리지 않음. 촛불만이라 fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0405",
+  "at": 5,
+  "to": 5,
+  "alt": "기숙사 밤, 숨겨 온 키프세이크 판화의 얇은 종이를 숨결로 들어 올리는 열다섯 살 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night in the convent dormitory, Normandy in the 1830s–40s: a row of narrow white beds, one small night-light. Emma Rouault as a convent schoolgirl of about thirteen to fifteen, slender, with smooth black hair parted in the middle and drawn back, dark eyes, in a plain dark convent-school dress with a white collar; her features plain and simply drawn, now about fifteen, in a white nightgown, sits up in her bed under the covers with a small illustrated keepsake album open on her knees, lifting with her breath the thin tissue paper over an engraving. The engraving itself shows only a vague little landscape. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "키프세이크 ‘on les lisait au dortoir’(1430–1432), ‘Elle frémissait, en soulevant de son haleine le papier de soie des gravures’(1437–1438), 늙은 처녀의 소설(원고 4장 5문단). 판화 속 그림은 작고 흐릿하게(글자 없음). 다른 기숙생은 잠들어 이불 속, 그리지 않아도 됨.",
+  "s": []
+ },
+ {
+  "id": "bv0406",
+  "at": 6,
+  "to": 6,
+  "alt": "어머니가 죽은 뒤 수녀원 방 작은 책상에서 집에 보낼 편지를 쓰는 엠마",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A grey day in the convent in Rouen, Normandy in the 1830s–40s: in a bare little room with a crucifix on the whitewashed wall, Emma Rouault as a convent schoolgirl of about thirteen to fifteen, slender, with smooth black hair parted in the middle and drawn back, dark eyes, in a plain dark convent-school dress with a white collar; her features plain and simply drawn, with a black mourning ribbon at her collar, sits at a small table writing a letter home with a quill, her face composed, inwardly pleased with her own melancholy. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Quand sa mère mourut, elle pleura beaucoup les premiers jours. Elle se fit faire un tableau funèbre avec les cheveux de la défunte, et, dans une lettre qu’elle envoyait aux Bertaux … elle demandait qu’on l’ensevelît plus tard dans le même tombeau’(1469–1473). 검은 상장 리본은 정함. 머리카락 그림은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0407",
+  "at": 7,
+  "to": 7,
+  "alt": "토트의 밤, 늦은 저녁을 먹으며 그날 만난 사람들을 늘어놓는 샤를, 마주 앉은 엠마의 지친 얼굴",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Ten o'clock at night, Normandy in the 1830s–40s, in the dining-sitting room of the doctor's house at Tostes: canary-yellow wallpaper, one candle on the table. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, his frock coat off, in his waistcoat, sits contentedly eating the leftovers of a stew and peeling his cheese, talking on and on; Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, who has served him because the maid has gone to bed, sits opposite with her chin on her hand, silent, looking away. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Il rentrait tard, à dix heures, minuit quelquefois. Alors il demandait à manger, et, comme la bonne était couchée, c’était Emma qui le servait. Il retirait sa redingote pour dîner plus à son aise. Il disait les uns après les autres tous les gens qu’il avait rencontrés … il mangeait le reste du miroton, épluchait son fromage’(1592–1598). 원고 4장 7문단 ‘샤를의 대화는 길가 보도처럼 밋밋했다’.",
+  "s": []
+ },
+ {
+  "id": "bv0408",
+  "at": 8,
+  "to": 8,
+  "alt": "달밤의 토트 정원, 정열적인 시를 읊는 엠마와 그 곁에서 여전히 차분한 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A moonlit summer night, Normandy in the 1830s–40s: the long, narrow garden behind the Tostes house, between two mud walls covered with espaliered apricot trees, a slate sundial on a masonry pedestal in the middle, four beds of thin wild roses, and at the far end under small fir trees a plaster statue of a priest reading his breviary, a thorn hedge beyond, silvery under the moon. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, a light shawl on her shoulders, stands by the sundial reciting passionate verses half aloud; Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in his frock coat, sits on a garden chair beside her, calm and unmoved. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Au clair de lune, dans le jardin, elle récitait tout ce qu’elle savait par cœur de rimes passionnées et lui chantait en soupirant des adagios mélancoliques’(1643–1645). ‘mais elle se trouvait ensuite aussi calme qu’auparavant, et Charles n’en paraissait ni plus amoureux ni plus remué’.",
+  "s": []
+ },
+ {
+  "id": "bv0409",
+  "at": 9,
+  "to": 9,
+  "alt": "반빌의 너도밤나무 숲가 풀밭, 그레이하운드 잘리가 맴도는 동안 양산 끝으로 잔디를 찌르는 엠마",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "scene": "A summer afternoon, Normandy in the 1830s–40s, at the edge of the beech wood of Banneville: an abandoned little pavilion at the corner of a wall, its three windows always shuttered, the shutters crumbling on rusty iron bars, foxgloves and wallflowers, nettles round big stones; beyond, a field of wheat with poppies at its edge. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a bonnet and light shawl, sits on the grass poking at the turf with the tip of her parasol. A slender Italian greyhound bitch runs in circles in the field, chasing yellow butterflies. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Elle allait jusqu’à la hêtraie de Banneville, près du pavillon abandonné qui fait l’angle du mur … les digitales et les ravenelles, les bouquets d’orties entourant les gros cailloux, et les plaques de lichen le long des trois fenêtres, dont les volets toujours clos s’égrenaient de pourriture, sur leurs barres de fer rouillées … sa levrette, qui faisait des cercles dans la campagne, jappait après les papillons jaunes … ou mordillait les coquelicots sur le bord d’une pièce de blé … assise sur le gazon, qu’elle fouillait à petits coups avec le bout de son ombrelle’(1664–1677). 잘리는 이탈리아 그레이하운드(원고). 후작의 초대(9월 말)는 그리지 않음.",
+  "s": []
+ }
+]

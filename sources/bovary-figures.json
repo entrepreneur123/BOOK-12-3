@@ -1,0 +1,397 @@
+{
+ "_note": "『마담 보바리』 인물·장소·소품 고정 묘사(2026-12-12, 명세 세션). 삽화 프롬프트(sources/ill/spec/bv*.json의 scene)에 en을 글자 그대로 되풀이한다. en=프롬프트에 붙이는 묘사, src=원전 근거(프랑스어 원문 인용, 행 번호는 Project Gutenberg #14155 원문 줄 번호), chosen=원전에 없어 같은 사람으로 보이게 정한 것. 얼굴은 모두 평범하고 단순하게(미화 금지). 연대는 원작이 숫자로 못 박지 않아 ‘1830~40년대 노르망디(7월 왕정)’ 옷차림으로 둔다. places = 반복 장소, props = 반복 소품과 그 상태 규칙(rule).",
+ "charles_child": {
+  "en": "Charles Bovary as a sturdy, rosy-cheeked country boy of about ten with strong hands and hair cut straight across his forehead, in a coarse shirt and worn breeches, barefoot; his features plain and simply drawn",
+  "src": "‘Il acquit de fortes mains, de belles couleurs’(322–323), ‘son père le laissait courir sans souliers’(292), 이마 위 일자 머리(131–132)",
+  "chosen": "옷(거친 셔츠·낡은 반바지)은 정함. 1장 4문단에만."
+ },
+ "charles_boy": {
+  "en": "Charles Bovary at fifteen, a tall, awkward country boy, taller than all the other pupils, his hair cut straight across his forehead like a village choirboy's, in a tight green cloth jacket with black buttons, too narrow at the armholes, red wrists showing below the cuffs, blue stockings, yellowish trousers hitched up high by braces, and heavy, badly polished hobnailed shoes; his features plain and simply drawn",
+  "src": "‘d’une quinzaine d’années environ, et plus haut de taille qu’aucun de nous tous. Il avait les cheveux coupés droit sur le front, comme un chantre de village … son habit-veste de drap vert à boutons noirs devait le gêner aux entournures … des poignets rouges … Ses jambes, en bas bleus, sortaient d’un pantalon jaunâtre très tiré par les bretelles … souliers forts, mal cirés, garnis de clous’(129–138)",
+  "chosen": "1장 0~3문단(중학교). 1장 5문단 신부 방(열두 살, 326)은 charles_child의 ‘about ten’을 ‘about twelve’로, 맨발 대신 ‘a coarse shirt and a plain jacket’으로 바꿔 씀."
+ },
+ "charles_student": {
+  "en": "Charles Bovary as a medical student of about eighteen in Rouen, tall and grown thin, with a long, mournful face and short hair, in a plain, worn dark frock coat and a loosely tied cravat; his features plain and simply drawn",
+  "src": "‘Il maigrit, sa taille s’allongea, et sa figure prit une sorte d’expression dolente’(398–399)",
+  "chosen": "옷은 정함(원전에 묘사 없음). 1장 6~7문단."
+ },
+ "charles": {
+  "en": "Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn",
+  "src": "구레나룻 ‘brossant ses favoris devant son miroir’(849), ‘ses deux grosses lèvres’(3847), ‘ses yeux, déjà petits … la bouffissure de ses pommettes … il commençait d’engraisser’(2350–2352), 집 문 뒤 ‘un manteau à petit collet … une casquette de cuir noir … houseaux encore couverts de boue sèche’(1208–1210), ‘des ongles sales et une barbe de trois jours’(로돌프의 눈, 5108–5109)",
+  "chosen": "머리 빛깔(갈색)은 원전에 없어 정함. 1장 8문단(첫 결혼)부터 14장 2문단까지. 왕진·바깥에서는 ‘a short-caped riding cloak, a black leather cap and muddy riding boots’를 더한다(1208–1210). 2부부터 조금 더 살찜(2350–2352)."
+ },
+ "charles_widower": {
+  "en": "Charles Bovary as a widower in his thirties, heavy-set, with a broad, mild face grown haggard, a long untrimmed beard and uncombed hair, in shabby, rumpled black mourning clothes; his features plain and simply drawn",
+  "src": "‘cet homme à barbe longue, couvert d’habits sordides, farouche’(14449–14450), 원고 14장 3문단 ‘수염이 자란 채’",
+  "chosen": "14장 3문단부터. 4문단 장날(8월)에도 같은 차림."
+ },
+ "emma_convent": {
+  "en": "Emma Rouault as a convent schoolgirl of about thirteen to fifteen, slender, with smooth black hair parted in the middle and drawn back, dark eyes, in a plain dark convent-school dress with a white collar; her features plain and simply drawn",
+  "src": "검은 머리·가운데 가르마(636–642), 열세 살에 수녀원(원고 4장 4문단, 원전 1부 6장)",
+  "chosen": "수녀원 교복(짙은 단색 옷·흰 깃)은 정함. 4장 4~6문단."
+ },
+ "emma_girl": {
+  "en": "Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn",
+  "src": "‘en robe de mérinos bleu garnie de trois volants’(570), ‘Ce qu’elle avait de beau, c’étaient les yeux; quoiqu’ils fussent bruns, ils semblaient noirs à cause des cils’(603–605), 손톱 ‘taillés en amande’ 손 ‘trop longue’(599–603), ‘lèvres charnues’(634), ‘Son cou sortait d’un col blanc, rabattu. Ses cheveux, dont les deux bandeaux noirs … séparés sur le milieu de la tête par une raie fine … laissant voir à peine le bout de l’oreille … en un chignon abondant’(636–643), ‘Ses pommettes étaient roses … un lorgnon d’écaille’(643–645)",
+  "chosen": "나이는 정함(원전에 숫자 없음). 2장 2~7문단, 3장. 3장 2~3문단(여름 오후)은 목수건 없이 어깨가 드러난 여름 옷(858–860 ‘elle n’avait point de fichu, on voyait sur ses épaules nues’) — 그 컷만 ‘in a light summer dress without a neckerchief’로 바꿈."
+ },
+ "emma_bride": {
+  "en": "Emma Rouault on her wedding day, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a long white wedding dress that trails a little on the ground, white gloves, and a wreath of orange blossom on her hair; her features plain and simply drawn",
+  "src": "‘La robe d’Emma, trop longue, traînait un peu par le bas … de ses doigts gantés’(1068–1070), 오렌지꽃 봉오리 꽃다발(2575), 14장 샤를의 지시 ‘souliers blancs, une couronne’(13638)",
+  "chosen": "드레스 빛깔(흰색)·화관 모양은 정함."
+ },
+ "emma": {
+  "en": "Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn",
+  "src": "머리·눈(636–643, 603–605), 눈 ‘noirs à l’ombre et bleu foncé au grand jour’(1272)",
+  "chosen": "옷은 정함(원전이 날마다 묘사하지 않음). 4장부터 12장까지 집 안·마을의 평상복. 바깥에서는 ‘a bonnet and a light shawl’을 더함."
+ },
+ "emma_ball": {
+  "en": "Emma Bovary at the ball, slender, with smooth black hair in bands swelling softly over the ears with a bluish sheen, a rose with false dewdrops trembling in the knot at the back, dark eyes, in a pale saffron-yellow ball gown trimmed with three bunches of small pompon roses mixed with green leaves, bare shoulders; her features plain and simply drawn",
+  "src": "‘Ses yeux noirs semblaient plus noirs. Ses bandeaux, doucement bombés vers les oreilles, luisaient d’un éclat bleu; une rose à son chignon tremblait sur une tige mobile, avec des gouttes d’eau factices au bout de ses feuilles. Elle avait une robe de safran pâle, relevée par trois bouquets de roses pompon mêlées de verdure.’(1879–1884)",
+  "chosen": "5장 2~3문단."
+ },
+ "emma_yellow": {
+  "en": "Emma Bovary, a slender young woman with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a yellow summer dress with four flounces, long in the waist and full in the skirt; her features plain and simply drawn",
+  "src": "‘sa robe (c’était une robe d’été à quatre volants, de couleur jaune, longue de taille, large de jupe)’(5043–5044)",
+  "chosen": "8장 1문단(로돌프가 처음 온 장날)."
+ },
+ "emma_riding": {
+  "en": "Emma Bovary in a riding habit: a long black cloth riding skirt held up at the train, a fitted black jacket, a man's tall hat with a long blue veil falling obliquely to her hips, black boots and white stockings, a riding crop in her hand; her features plain and simply drawn",
+  "src": "‘L’amazone la décida’(6244), ‘son grand voile bleu retomba’(6282), ‘entre ce drap noir et la bottine noire, la délicatesse de son bas blanc’(6322–6324), ‘son voile, qui de son chapeau d’homme descendait obliquement sur ses hanches’(6330–6331), ‘le pommeau de sa cravache’(6268)",
+  "chosen": "8장 7문단."
+ },
+ "emma_black": {
+  "en": "Emma Bovary, a slender woman in her late twenties with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a black dress and a black bonnet trimmed with jet beads, a black veil that can be lowered over her face; her features plain and simply drawn",
+  "src": "시아버지 상중의 ‘Sa robe noire’(10452–10453), ‘une femme en descendit qui marchait le voile baissé’(9950–9951), ‘sa robe noire avec sa capote à grains de jais’(12417)",
+  "chosen": "12장 3문단(시아버지 부고) 뒤부터 13장 끝까지 바깥 차림. 12장 0~2문단(부고 전)은 emma에 바깥 모자·숄."
+ },
+ "emma_sick": {
+  "en": "Emma Bovary lying in bed under a white coverlet, her black hair loose on the pillow, her face turned away or hidden by the bed-curtain so that it is not seen",
+  "src": "임종 장면(3부 8장). 원고 13장 7문단",
+  "chosen": "얼굴을 보이지 않는다(민감 장면 지침). 13장 7문단·14장 1문단에만, 멀리서."
+ },
+ "rouault": {
+  "en": "old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn",
+  "src": "‘C’était un gros petit homme de cinquante ans, à la peau blanche, à l’œil bleu, chauve sur le devant de la tête, et qui portait des boucles d’oreilles’(582–584)",
+  "chosen": "옷(파란 작업복)은 정함. 결혼식 날만 ‘a new silk hat and a black coat whose cuffs cover his hands to the nails’(1072–1074)."
+ },
+ "heloise": {
+  "en": "Héloïse, Charles's first wife, a widow of forty-five, ugly, dry and thin as a stick, with a pimpled face and long thin bony arms; her features plain and simply drawn",
+  "src": "‘quarante-cinq ans … Quoiqu’elle fût laide, sèche comme un cotret, et bourgeonnée comme un printemps’(원고 1장 8문단, 원전 1부 1장), ‘ses longs bras maigres’(480)",
+  "chosen": "밤에는 흰 잠자리 모자와 잠옷, 낮에는 짙은 단색 옷과 흰 모자(정함). 1장 8문단·2장 0·8~9문단."
+ },
+ "mere_bovary": {
+  "en": "Charles's mother, Madame Bovary senior, a stern, thin provincial woman of about fifty-five in a dark, plain dress and a white cap; her features plain and simply drawn",
+  "src": "원고 1장 4문단·4장 8문단·8장 0문단·10장 1문단·12장 6문단",
+  "chosen": "외모는 원전에 묘사가 없어 정함."
+ },
+ "nastasie": {
+  "en": "Nastasie, the Tostes maid, an old servant woman in a plain dress, an apron and a white cap; her features plain and simply drawn",
+  "src": "‘Nastasie descendit les marches en grelottant’(495–496), ‘La vieille bonne’(1203)",
+  "chosen": "옷은 정함."
+ },
+ "felicite": {
+  "en": "Félicité, the Bovarys' maid, a girl of fourteen to sixteen in a plain dress, an apron and a white cap; her features plain and simply drawn",
+  "src": "원고 5장 5문단 ‘열네 살 고아 펠리시테’",
+  "chosen": "옷은 정함."
+ },
+ "homais": {
+  "en": "Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn",
+  "src": "‘Un homme en pantoufles de peau verte, quelque peu marqué de petite vérole et coiffé d’un bonnet de velours à gland d’or … Sa figure n’exprimait rien que la satisfaction de soi-même’(2757–2760), ‘bonnet grec’(3003, 3688)",
+  "chosen": "나이·옷(짙은 프록코트)은 정함. 14장 5문단은 프록코트 가슴에 레지옹 도뇌르 붉은 리본."
+ },
+ "lefrancois": {
+  "en": "Madame Lefrançois, the widowed landlady of the Lion d'Or inn, a big woman with heavy shoulders and a red, perspiring face, in a dark dress, a white cap and a working apron, sleeves rolled up; her features plain and simply drawn",
+  "src": "‘madame veuve Lefrançois, la maîtresse de cette auberge … suait à grosses gouttes en remuant ses casseroles’(2738–2740), ‘en haussant ses grosses épaules’(2796)",
+  "chosen": "옷은 정함."
+ },
+ "binet": {
+  "en": "Binet, the tax collector, a thin man in a blue frock coat hanging straight down, a leather cap with its flaps tied on top, a bald forehead, a black cloth waistcoat, a horsehair stock, grey trousers and well-polished boots, a fringe of blond beard running along his jaw, a long dull face with small eyes and a hooked nose; his features plain and simply drawn",
+  "src": "‘vêtu d’une redingote bleue, tombant droit … autour de son corps maigre, et sa casquette de cuir, à pattes nouées par des cordons sur le sommet de sa tête … un front chauve … un gilet de drap noir, un col de crin, un pantalon gris … des bottes bien cirées … son collier blond … sa longue figure terne, dont les yeux étaient petits et le nez busqué’(2818–2827)",
+  "chosen": "9장 0문단(오리 사냥)은 무릎까지 버클 단 각반에 모자를 눈까지 눌러씀(6602–6603)."
+ },
+ "leon": {
+  "en": "Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn",
+  "src": "‘un jeune homme à chevelure blonde’(2989), 곧게 빗은 머리·긴 손톱(3566–3569), ‘son grand œil bleu’(3857), ‘ses yeux bleus’(9454)",
+  "chosen": "나이(스무 살 안팎)·옷은 정함. 6~8장."
+ },
+ "leon_rouen": {
+  "en": "Léon Dupuis, now a young man of about twenty-four, slim, more self-assured, with fair blond hair lightly curled, blue eyes, in a green coat, white trousers and varnished shoes; his features plain and simply drawn",
+  "src": "‘un pantalon blanc, des chaussettes fines, un habit vert … s’étant fait friser, se défrisa’(9645–9649), ‘sa chevelure frisée’(10736), 파리에서 세 해(원고 12장 0문단)",
+  "chosen": "11장 6문단(극장)부터 13장까지. 11장 6문단 극장 밤은 원전에 옷 묘사가 없어 같은 차림으로 둠."
+ },
+ "rodolphe": {
+  "en": "Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn",
+  "src": "‘un monsieur vêtu d’une redingote de velours vert. Il était ganté de gants jaunes, quoiqu’il fût chaussé de fortes guêtres’(4964–4966), ‘M. Rodolphe Boulanger avait trente-quatre ans; il était de tempérament brutal’(5103–5104), ‘il se mordait la moustache’(6345)",
+  "chosen": "머리 빛깔(짙은 갈색)은 정함. 승마 때는 같은 차림. 밤 정원에서는 ‘a large cloak’(6744). 13장 5문단 집에서는 프록코트 대신 짙은 실내복(정함)."
+ },
+ "lheureux": {
+  "en": "Monsieur Lheureux, the draper and moneylender, a middle-aged man with a fat, soft, beardless face tinted like weak liquorice water, white hair, small sharp black eyes, always standing half-bowed as if greeting or inviting, in a dark coat; his features plain and simply drawn",
+  "src": "‘Sa figure grasse, molle et sans barbe, semblait teinte par une décoction de réglisse claire, et sa chevelure blanche rendait plus vif encore l’éclat rude de ses petits yeux noirs … il se tenait toujours les reins à demi courbés, dans la position de quelqu’un qui salue ou qui invite’(3910–3917), ‘son chapeau garni d’un crêpe … un carton vert’(3919–3920)",
+  "chosen": "나이·옷은 정함."
+ },
+ "justin": {
+  "en": "Justin, the pharmacist's apprentice, a thin, timid boy of about fifteen, in shirtsleeves and a coarse sacking apron; his features plain and simply drawn",
+  "src": "‘dénouant vite sa serpillière’(7469), ‘Justin, en manches de chemise’(12972)",
+  "chosen": "나이는 정함."
+ },
+ "berthe_baby": {
+  "en": "Berthe, the Bovarys' baby daughter, asleep, swaddled in white",
+  "src": "6장 5문단에 태어남",
+  "chosen": ""
+ },
+ "berthe_toddler": {
+  "en": "little Berthe, a toddler of about two with chubby cheeks and big blue eyes, in a small dress and knitted bootees",
+  "src": "‘la petite Berthe … qui chancelait sur ses bottines de tricot … son gros œil bleu’(4437–4442)",
+  "chosen": "7장."
+ },
+ "berthe": {
+  "en": "little Berthe, a girl of about five to seven with fair hair and blue eyes, in a plain child's smock-dress",
+  "src": "‘son gros œil bleu’(4442); 14장 ‘ses brodequins sans lacet et l’emmanchure de ses blouses déchirée’(14267–14268)",
+  "chosen": "머리 빛깔은 정함. 11장 2문단에는 다섯 살 안팎, 14장에는 일곱 살 안팎(정함). 14장은 끈 없는 반장화·찢어진 작업복 소매."
+ },
+ "bournisien": {
+  "en": "the Abbé Bournisien, the parish priest, a broad-chested man with a red face and a bristly greying beard, in a worn black cassock shiny at the elbows and frayed at the hem, with grease and snuff stains down the buttons, and white bands; his features plain and simply drawn",
+  "src": "‘le lasting de sa soutane, luisante sous les coudes, effiloquée par le bas. Des taches de graisse et de tabac … sa poitrine large … son rabat … sa peau rouge … sa barbe grisonnante’(4280–4286)",
+  "chosen": ""
+ },
+ "hippolyte": {
+  "en": "Hippolyte, the stable boy of the Lion d'Or, a young man with a club foot, in a coarse smock and wooden sabots; his features plain and simply drawn",
+  "src": "‘Hippolyte, le garçon de l’auberge … tout en boitant de son pied bot’(5540–5541)",
+  "chosen": "옷은 정함. 수술·다리 상처는 그리지 않는다."
+ },
+ "guillaumin": {
+  "en": "Maître Guillaumin, the notary, a well-groomed middle-aged man in a dressing gown patterned with palms and a brown velvet skullcap set jauntily on one side; his features plain and simply drawn",
+  "src": "‘sa robe de chambre à palmes … sa toque de velours marron, prétentieusement posée sur le côté’(12437–12439)",
+  "chosen": ""
+ },
+ "catherine_leroux": {
+  "en": "Catherine Leroux, a small, timid old farm servant, shrunken in her poor clothes, in heavy wooden clogs, a long blue apron, a plain close-fitting cap and a red bodice whose sleeves show two long, knotted, work-hardened hands held half open, her thin face wrinkled like a withered apple, her pale gaze calm; her features plain and simply drawn",
+  "src": "‘une petite vieille femme de maintien craintif … de grosses galoches de bois … un grand tablier bleu. Son visage maigre, entouré d’un béguin sans bordure, était plus plissé de rides qu’une pomme de reinette flétrie, et des manches de sa camisole rouge dépassaient deux longues mains, à articulations noueuses … elles restaient entrouvertes’(5933–5944)",
+  "chosen": ""
+ },
+ "lieuvain": {
+  "en": "Monsieur Lieuvain, the government councillor, in a black official coat with the cross of the Legion of Honour, speaking on the platform; his features plain and simply drawn",
+  "src": "‘la croix d’honneur du Conseiller’(5950)",
+  "chosen": "옷은 정함."
+ },
+ "vicomte": {
+  "en": "the Viscount, a slender young nobleman in black evening dress, his white waistcoat cut very open as if moulded to his chest; his features plain and simply drawn",
+  "src": "‘un des valseurs, qu’on appelait familièrement vicomte, et dont le gilet très ouvert semblait moulé sur la poitrine’(1997–1998)",
+  "chosen": ""
+ },
+ "duc": {
+  "en": "the old Duc de Laverdière, a bent old man bowed over his full plate, his napkin tied behind his neck like a child's, red-rimmed eyes, a little pigtail of hair tied with a black ribbon; his features plain and simply drawn",
+  "src": "‘courbé sur son assiette remplie, et la serviette nouée dans le dos comme un enfant, un vieillard mangeait … Il avait les yeux éraillés et portait une petite queue enroulée d’un ruban noir’(1838–1841)",
+  "chosen": "소스 흘림은 그리지 않음(점잖게)."
+ },
+ "marquis": {
+  "en": "the Marquis d'Andervilliers, a tall, elderly nobleman in a dark coat; his features plain and simply drawn",
+  "src": "원고 5장 0문단",
+  "chosen": "외모는 정함."
+ },
+ "hivert": {
+  "en": "Hivert, the coachman of the Hirondelle, in a heavy coachman's cape, a pipe in his mouth and a whip in his hand; his features plain and simply drawn",
+  "src": "‘endossé sa limousine, allumé sa pipe et empoigné son fouet’(10657–10658)",
+  "chosen": ""
+ },
+ "lagardy": {
+  "en": "the tenor Lagardy as Edgardo, a vigorous singer with a splendid southern pallor, in a brown doublet, a lace ruff collar, soft boots flaring at the ankle with red spurs, a small chased dagger at his left thigh; his features plain and simply drawn",
+  "src": "‘Edgar-Lagardy parut. Il avait une de ces pâleurs splendides … Sa taille vigoureuse était prise dans un pourpoint de couleur brune; un petit poignard ciselé lui battait sur la cuisse gauche’(8992–8996), ‘brandissait son épée nue; sa collerette de guipure … les éperons vermeils de ses bottes molles, qui s’évasaient à la cheville’(9084–9088)",
+  "chosen": "11장 4~5문단. 웃으며 흰 이를 드러내는 표정(8997)은 그리지 않음(AI 티)."
+ },
+ "lucia_singer": {
+  "en": "the soprano singing Lucia, in a long white stage gown; her features plain and simply drawn",
+  "src": "원고 11장 4문단",
+  "chosen": "옷은 정함."
+ },
+ "hareng": {
+  "en": "Maître Hareng, the bailiff, a thin, sober man buttoned into a thin black coat, in a white cravat, writing in a notebook; his features plain and simply drawn",
+  "src": "‘maître Hareng, l’huissier, avec deux témoins’(12121–12122), ‘boutonné dans un mince habit noir, en cravate blanche’(12134)",
+  "chosen": ""
+ },
+ "rolet": {
+  "en": "Mother Rolet, the wet-nurse, a poor village woman in a patched dress and a cap; her features plain and simply drawn",
+  "src": "원고 6장 6문단",
+  "chosen": "외모는 정함."
+ },
+ "canivet": {
+  "en": "Doctor Canivet from Neufchâtel, a brisk, stout physician in a black coat; his features plain and simply drawn",
+  "src": "원고 9장 4문단·14장 0문단",
+  "chosen": "외모는 정함."
+ },
+ "lariviere": {
+  "en": "Doctor Larivière, a tall, grave elderly physician with a calm face, in a black coat; his features plain and simply drawn",
+  "src": "원고 13장 7문단(3부 8장)",
+  "chosen": "외모는 정함."
+ },
+ "blind_man": {
+  "en": "a ragged blind beggar of the road, a heap of rags over his shoulders and an old battered beaver hat pressed down over his face like a basin, so that his face is never seen, leaning on a stick",
+  "src": "‘un pauvre diable vagabondant avec son bâton … Un amas de guenilles lui recouvrait les épaules, et un vieux castor défoncé, s’arrondissant en cuvette, lui cachait la figure’(10852–10855)",
+  "chosen": "얼굴과 눈자리의 상처(10855–10861)는 절대 그리지 않는다: 늘 모자로 얼굴을 가리거나 뒷모습·먼 모습."
+ },
+ "proviseur": {
+  "en": "the headmaster, a stout man in a black frock coat; his features plain and simply drawn",
+  "src": "‘le Proviseur entra’(118)",
+  "chosen": "외모는 정함."
+ },
+ "girard": {
+  "en": "Girard, Rodolphe's ploughman, a heavy peasant in a new blue smock and big iron-shod clogs; his features plain and simply drawn",
+  "src": "‘Girard passa sa blouse neuve … ses grosses galoches ferrées’(8232–8234)",
+  "chosen": ""
+ },
+ "places": {
+  "bertaux": {
+   "en": "the Bertaux farm in the Pays de Caux: a well-kept Norman farmyard sloping uphill, planted with evenly spaced trees, a big steaming dunghill where hens, turkeys and five or six peacocks peck, long sheepfold, tall barn with walls smooth as a hand, a cart shed with two big carts and four ploughs, a pond with geese, the half-timbered farmhouse with its kitchen door",
+   "src": "‘un large fumier … parmi les poules et les dindons, picoraient dessus cinq ou six paons … La bergerie était longue, la grange était haute, à murs lisses comme la main … deux grandes charrettes et quatre charrues … La cour allait en montant; plantée d’arbres symétriquement espacés … près de la mare’(559–568)",
+   "chosen": "집의 목조 골조(half-timbered)는 노르망디 농가로 정함."
+  },
+  "bertaux_room": {
+   "en": "the ground-floor parlour of the Bertaux farmhouse: a big four-poster bed hung with printed calico showing Turks, a tall oak wardrobe facing the window, sacks of wheat standing upright in the corners, three stone steps up to the granary door, a green wall with flaking paint and, hung on a nail in the middle, a black-crayon drawing of a head of Minerva in a gilt frame",
+   "src": "‘au pied d’un grand lit à baldaquin revêtu d’une indienne à personnages représentant des Turcs … la haute armoire en bois de chêne, faisant face à la fenêtre. Par terre, dans les angles, étaient rangés, debout, des sacs de blé … trois marches de pierre … au milieu du mur dont la peinture verte s’écaillait sous le salpêtre, une tête de Minerve au crayon noir, encadrée de dorure’(612–623)",
+   "chosen": "그림 밑의 글자 ‘À mon cher papa’(623–624)는 그리지 않는다(글자 금지)."
+  },
+  "bertaux_kitchen": {
+   "en": "the big farm kitchen at the Bertaux: a wide open hearth with huge shovel, tongs and bellows polished like steel, little pots of uneven size, copper pans along the walls, a long table, a stone-flagged floor",
+   "src": "‘la cuisine, où flambait un grand feu … des petits pots de taille inégale … La pelle, les pincettes et le bec du soufflet, tous de proportion colossale, brillaient comme de l’acier poli … une abondante batterie de cuisine’(571–578)",
+   "chosen": ""
+  },
+  "tostes_house": {
+   "en": "the doctor's house at Tostes: a plain brick façade right on the road; inside, a narrow hall, a dining-sitting room with canary-yellow wallpaper, white calico curtains edged with red braid and a clock with a head of Hippocrates on the narrow mantelpiece; Charles's little consulting room with a deal bookcase full of uncut medical dictionaries",
+   "src": "‘La façade de briques était juste à l’alignement de la rue … Un papier jaune-serin … des rideaux de calicot blanc, bordés d’un galon rouge … une pendule à tête d’Hippocrate … le cabinet de Charles … Dictionnaire des sciences médicales, non coupés … bibliothèque en bois de sapin’(1207–1225)",
+   "chosen": ""
+  },
+  "tostes_garden": {
+   "en": "the long, narrow garden behind the Tostes house, between two mud walls covered with espaliered apricot trees, a slate sundial on a masonry pedestal in the middle, four beds of thin wild roses, and at the far end under small fir trees a plaster statue of a priest reading his breviary, a thorn hedge beyond",
+   "src": "‘Le jardin, plus long que large, allait, entre deux murs de bauge couverts d’abricots en espalier, jusqu’à une haie d’épines … un cadran solaire en ardoise, sur un piédestal de maçonnerie; quatre plates-bandes garnies d’églantiers maigres … Tout au fond, sous les sapinettes, un curé de plâtre lisait son bréviaire’(1233–1239)",
+   "chosen": "석고 신부상은 5장 6문단 뒤 이사 때 떨어져 깨짐(원전 2부 1장) — 4장에서는 온전함."
+  },
+  "tostes_bedroom": {
+   "en": "the Bovarys' bedroom at Tostes: a mahogany bed in an alcove with red drapery, a chest of drawers with a shell-covered box on it, a writing desk near the window",
+   "src": "‘la chambre conjugale, avait un lit d’acajou dans une alcôve à draperie rouge. Une boîte en coquillages décorait la commode; et, sur le secrétaire, près de la fenêtre’(1241–1243)",
+   "chosen": ""
+  },
+  "vaubyessard": {
+   "en": "the château of La Vaubyessard, a modern Italian-style house with two projecting wings and three flights of steps, at the foot of an immense lawn where a few cows graze among clumps of tall, widely spaced trees",
+   "src": "‘Le château, de construction moderne, à l’Italienne, avec deux ailes avançant et trois perrons, se déployait au bas d’une immense pelouse où paissaient quelques vaches, entre des bouquets de grands arbres espacés’(1760–1762)",
+   "chosen": ""
+  },
+  "yonville": {
+   "en": "the little market town of Yonville-l'Abbaye lying long and low along the bank of a small river at the bottom of a valley, meadows on the left bank, ploughed fields on the right, low hills, poplars, the church and the tiled roof of the market hall on its wooden posts in the square",
+   "src": "‘On l’aperçoit de loin, tout couché en long sur la rive, comme un gardeur de vaches qui fait la sieste au bord de l’eau’(2635–2637), 왼쪽 풀밭·오른쪽 밭(2605–2607), ‘Les halles, c’est-à-dire un toit de tuiles supporté par une vingtaine de poteaux’(2687–2688)",
+   "chosen": ""
+  },
+  "lion_dor": {
+   "en": "the Lion d'Or inn on the square at Yonville, over its big gate an old faded gilt lion with curly mane",
+   "src": "‘au-dessus de la grande porte de l’auberge, le vieux lion d’or, déteint par les pluies, montre toujours aux passants sa frisure de caniche’(2733–2735)",
+   "chosen": ""
+  },
+  "lion_kitchen": {
+   "en": "the big kitchen of the Lion d'Or: a long kitchen table with piles of plates and quarters of raw mutton, saucepans on the fire, a wide fireplace with a blazing wood fire, a goldfinch in a wicker cage hanging above it",
+   "src": "‘le bois flambait, la braise craquait, et, sur la longue table de la cuisine, parmi les quartiers de mouton cru, s’élevaient des piles d’assiettes’(2747–2749), ‘le chardonneret suspendu au-dessus de sa tête, dans une cage d’osier’(2761)",
+   "chosen": ""
+  },
+  "pharmacy": {
+   "en": "Homais's pharmacy facing the Lion d'Or across the square: a shop front with big red and green glass jars in the window, a long gilt signboard across the whole width, a counter with great brass scales, a glazed door at the back leading to the laboratory",
+   "src": "‘en face de l’auberge du Lion d’or, la pharmacie de M. Homais! … les bocaux rouges et verts qui embellissent sa devanture … l’enseigne, qui tient toute la largeur de la boutique … les grandes balances scellées sur le comptoir … une porte vitrée’(2694–2709)",
+   "chosen": "간판·벽보의 글자는 그리지 않는다(빈 간판)."
+  },
+  "yonville_house": {
+   "en": "the doctor's house at Yonville, a white house with four green slatted shutters on the square, a back door onto a lane, and behind it a garden running down to the river, where at the end, by the water, stands a wooden arbour with a bench of rough poles",
+   "src": "‘cette maison blanche avec ses quatre jalousies vertes’(4666–4667), ‘une porte sur l’Allée’(3120), ‘au bout du jardin, à côté de l’eau, une tonnelle’(3124–3125), ‘sur ce même banc de bâtons pourris’(6752)",
+   "chosen": ""
+  },
+  "salle": {
+   "en": "the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square",
+   "src": "‘la salle, longue pièce à plafond bas où il y avait, sur la cheminée, un polypier touffu s’étalant contre la glace. Assise dans son fauteuil, près de la fenêtre, elle voyait passer les gens du village sur le trottoir’(3675–3678)",
+   "chosen": ""
+  },
+  "hirondelle": {
+   "en": "the Hirondelle, the Yonville stagecoach: a yellow box carried on two huge wheels as high as its hood, small mud-spattered windows rattling in their frames, drawn by three horses, the first one in front of the other two",
+   "src": "‘C’était un coffre jaune porté par deux grandes roues qui, montant jusqu’à la hauteur de la bâche … Les petits carreaux de ses vasistas étroits … des taches de boue … attelée de trois chevaux, dont le premier en arbalète’(2930–2937)",
+   "chosen": ""
+  },
+  "huchette": {
+   "en": "the château of La Huchette on its hill above Yonville, a grey manor at the end of a courtyard lined with a double row of thick lime trees",
+   "src": "‘la cour d’honneur, que bordait un double rang de tilleuls touffus’(12754–12755)",
+   "chosen": ""
+  },
+  "rouen_cathedral": {
+   "en": "Rouen cathedral, its grey Gothic stone front with trefoiled pinnacles",
+   "src": "‘la lumière qui arrivait obliquement sur la cathédrale posait des miroitements à la cassure des pierres grises … autour des clochetons à trèfles’(9660–9663)",
+   "chosen": ""
+  }
+ },
+ "props": {
+  "casquette": {
+   "en": "an ugly new schoolboy's cap: egg-shaped, stiffened with whalebone, three round rolls at the base, then lozenges of velvet and rabbit fur divided by a red band, a cardboard polygon covered with braid embroidery on top, and a little tassel of gold threads hanging on a long thin cord; its peak shines",
+   "src": "‘Ovoïde et renflée de baleines, elle commençait par trois boudins circulaires; puis s’alternaient, séparés par une bande rouge, des losanges de velours et de poils de lapin … un polygone cartonné, couvert d’une broderie en soutache … un petit croisillon de fils d’or, en manière de gland. Elle était neuve; la visière brillait.’(159–166)",
+   "rule": "1장 1~2문단. 새것, 챙이 반짝임."
+  },
+  "blue_letter": {
+   "en": "a folded letter sealed with a small blue wax seal, wrapped in a rag",
+   "src": "‘une lettre enveloppée dans un chiffon’(499), ‘cachetée d’un petit cachet de cire bleue’(503)",
+   "rule": "2장 0문단."
+  },
+  "ombrelle": {
+   "en": "a parasol of shot silk the colour of a pigeon's throat",
+   "src": "‘L’ombrelle, de soie gorge de pigeon, que traversait le soleil’(700–701)",
+   "rule": "2장 7문단. 4장 9문단 반빌 숲에서도 양산(1677, 빛깔은 말하지 않음)."
+  },
+  "other_bouquet": {
+   "en": "a bride's bouquet of orange blossom tied with white satin ribbons, standing in a carafe",
+   "src": "‘dans une carafe, un bouquet de fleurs d’oranger, noué par des rubans de satin blanc. C’était un bouquet de mariée, le bouquet de l’autre!’(1244–1245)",
+   "rule": "4장 1문단: 엘로이즈의 것. 샤를이 다락으로 치움."
+  },
+  "emma_bouquet": {
+   "en": "Emma's own wedding bouquet of orange-blossom buds gone yellow with dust, on wire stems, with paper petals, little cardboard berries and satin ribbons edged with silver, fraying",
+   "src": "‘un fil de fer de son bouquet de mariage. Les boutons d’oranger étaient jaunes de poussière, et les rubans de satin, à liséré d’argent, s’effiloquaient … Les petites baies de carton … les fils d’archal … les corolles de papier’(2574–2581)",
+   "rule": "4장 1문단에는 상자(carton) 속에 싸여 보이지 않음(1249–1250). 5장 6문단에 불에 던짐 — 그 뒤로는 없다."
+  },
+  "cigar_case": {
+   "en": "a cigar case edged with green silk, with a coat of arms embroidered in the middle like a carriage door",
+   "src": "‘un porte-cigares tout bordé de soie verte et blasonné à son milieu comme la portière d’un carrosse’(2089–2090)",
+   "rule": "5장 4~5문단. 문장 안에 글자·알아볼 가문 표시 없음."
+  },
+  "satin_shoes": {
+   "en": "a pair of white satin dancing slippers whose soles are yellowed by the waxed floor",
+   "src": "원고 5장 4문단 ‘마룻바닥 밀랍에 밑창이 누렇게 물든 새틴 구두’(원전 1부 9장)",
+   "rule": ""
+  },
+  "green_box": {
+   "en": "a green cardboard box of goods",
+   "src": "‘un carton vert’(3920)",
+   "rule": "뢰르가 들고 다님."
+  },
+  "apricot_basket": {
+   "en": "a basket of apricots covered with vine leaves",
+   "src": "‘une corbeille d’abricots … sous des feuilles de vigne’(8221–8223)",
+   "rule": "10장 5~6문단: 편지는 잎 밑(5문단 전에는 보이지 않음). 6문단 저녁에는 잎을 걷어 낸 살구 바구니(8246 ‘arracha les feuilles’)."
+  },
+  "tilbury": {
+   "en": "a light blue two-wheeled gig with lit lanterns",
+   "src": "‘un tilbury bleu passa au grand trot sur la place’(8360), ‘à la lueur des lanternes’(8366)",
+   "rule": "10장 6문단."
+  },
+  "fiacre": {
+   "en": "a heavy hired cab with its blinds and little yellow cloth curtains drawn tight, old silvered lanterns, two sweating nags and a weary coachman on the box",
+   "src": "‘une voiture à stores tendus … plus close qu’un tombeau et ballottée comme un navire’(9939–9941), ‘les vieilles lanternes argentées, une main nue passa sous les petits rideaux de toile jaune’(9944–9945), ‘ses deux rosses tout en sueur’(9933)",
+   "rule": "12장 2문단."
+  },
+  "barometer": {
+   "en": "a gilt barometer hanging on the sitting-room wall",
+   "src": "‘la dorure du baromètre, sur qui frappait un rayon de soleil’(6129–6130), ‘le baromètre bondit de la muraille et s’écrasa par terre’(7448–7449)",
+   "rule": "8장 6문단·9장 4문단은 벽에 온전함, 9장 5문단에 떨어져 깨짐 — 그 뒤 거실 컷(11장 0문단, 12장 6문단)에는 그리지 않는다."
+  },
+  "plaster_cure": {
+   "en": "a plaster statue of a priest reading his breviary",
+   "src": "‘un curé de plâtre lisait son bréviaire’(1239), 이사 때 깨짐(3312–3314)",
+   "rule": "토트 정원(4장)에만. 용빌에는 없다."
+  },
+  "emma_hair_loose": {
+   "en": "Emma's black hair let down",
+   "src": "‘cette chevelure entière qui descendait jusqu’aux jarrets en déroulant ses anneaux noirs’(8700–8701)",
+   "rule": "엠마의 머리는 늘 가운데 가르마의 두 띠와 뒤 쪽 진 머리. 풀어 내린 것은 4장 2문단(아침 잠자리), 6장 5문단(출산 뒤), 11장 2문단(빗을 뺌), 13장 7문단(임종, 멀리)뿐."
+  }
+ }
+}

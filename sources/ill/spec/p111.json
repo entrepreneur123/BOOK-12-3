@@ -1,0 +1,173 @@
+[
+ {
+  "id": "p11100",
+  "at": 0,
+  "to": 0,
+  "alt": "극장 뒤 낡은 집의 어두운 계단, 마리에타의 ‘어머니’ 노파가 소식을 쏟아 놓고 파브리스가 계단을 내려온다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in Parma, the steep narrow stair of an old house behind the theatre, lit by a candle the old woman holds. Marietta's old 'mother' (an elderly woman of the travelling company in a dark shawl and cap) stands on the landing above, talking volubly and showing a torn blue shawl. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) goes down the stairs away from her, his face troubled and remorseful. Only these people: the old woman and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "마리에타는 이 그림에 없다. 질레티의 폭력은 찢어진 푸른 숄로만. 촛불(불 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»il lui a lancé deux fameux soufflets, et, ce qui est abominable, il lui a déchiré son châle bleu« (ch11)"
+ },
+ {
+  "id": "p11101",
+  "at": 1,
+  "to": 1,
+  "alt": "살롱을 근엄하게 서성이는 파브리스를 공작 부인이 처음 보는 사람처럼 바라본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon in the drawing room of the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind), sun through half-closed shutters. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) paces the room slowly and gravely, silent, hands clasped behind his back, like a Roman emperor. Gina, Duchess Sanseverina in deep mourning (a beautiful, vivid woman in her late thirties in a black silk high-waisted gown and black lace), seated, follows him with her eyes, struck by him, leaning forward. Through the window, small, a carriage is turning into the courtyard. Only these people: Fabrice and the Duchess; no other people. Draw only the people and things named here; no other people.",
+  "check": "포옹·입맞춤은 그리지 않는다(서성이는 순간). 마차는 작게(백작 도착 직전).",
+  "w": 1280,
+  "h": 853,
+  "src": "»c’était un homme grave et duquel il serait délicieux de se faire aimer« »Non, répondit-il de l’air d’un empereur romain, mais je voudrais être sage« »on entendit le bruit de la voiture du comte qui entrait dans la cour« (ch11)"
+ },
+ {
+  "id": "p11102",
+  "at": 2,
+  "to": 2,
+  "alt": "흥분한 얼굴로 들어선 모스카 백작이 대공이 서명한 쪽지 소식을 전하고, 파브리스가 담담히 인사한다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same drawing room a moment later. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast) has just come in, flushed and excited, holding up a small signed note (not readable); Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) bows to him with calm, aristocratic thanks; Gina, Duchess Sanseverina in deep mourning (a beautiful, vivid woman in her late thirties in a black silk high-waisted gown and black lace) stands by, a little flushed, recovering her composure. Only these people: Mosca, Fabrice and the Duchess; no other people. Draw only the people and things named here; no other people.",
+  "check": "쪽지 글자 금지. 대공·대주교 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ce sont là de vos coups, monsieur!« (ch11)"
+ },
+ {
+  "id": "p11103",
+  "at": 3,
+  "to": 3,
+  "alt": "아침 여섯 시 상귀냐 발굴터 옆 큰길, 엽총을 든 파브리스 앞으로 낡은 마차가 오고 키다리 질레티가 권총과 칼을 들고 뛰어내린다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A fine day, six in the morning, on the flat plain of the Po near the frontier. Beside the straight highway lie the excavations of Sanguigna: trenches cut into the earth, the stone foundations of an ancient temple, a few labourers with spades in the distance. On the road Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) stands with an old single-barrelled fowling-piece, a dead lark at his feet. A very dilapidated old carriage has stopped at a walk; in it Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl) and Marietta's old 'mother' (an elderly woman of the travelling company in a dark shawl and cap); Giletti (an actor and rope-dancer of a travelling company, absurdly tall and horribly thin, his face deeply pitted by smallpox, his eyes slightly crossed, in a shabby coat) has jumped down with a rusty pistol in one hand and a stage sword in the other, shouting. Only these people: Fabrice, Marietta, the old woman, Giletti, the carriage driver and the distant labourers; no other people. Draw only the people and things named here; no other people.",
+  "check": "권총은 아직 쏘지 않음, 칼은 무대용. 피·부상 금지. 마부는 마부석에 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»La journée était belle, il pouvait être six heures du matin: il avait emprunté un vieux fusil à un coup, il tira quelques alouettes« »la voiture fort délabrée« »tu n’es plus protégé ici par tes bas violets« (ch11)"
+ },
+ {
+  "id": "p11104",
+  "at": 4,
+  "to": 4,
+  "alt": "마차 문가, 창백한 마리에타가 사냥칼을 내밀며 “조심해!” 속삭이고 파브리스가 몸을 숙여 달린다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same morning on the road, close to the open door of the old carriage. Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl), very pale, leans out of the doorway and drops a hunting knife towards Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes), who is ducking low as he runs round the carriage, his hat fallen; behind the carriage, only a tall thin shadow falls across the dust. Only these people: Marietta and Fabrice (Giletti only as a shadow); no other people. Draw only the people and things named here; no other people.",
+  "check": "칼에 찔리는 순간·질레티가 쓰러지는 순간은 그리지 않는다. 피 금지. 질레티는 그림자만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Prends garde à toi; il te tuera. Tiens!« »A la douleur que je ressens au visage, il faut qu’il m’ait défiguré« (ch11)"
+ },
+ {
+  "id": "p11105",
+  "at": 5,
+  "to": 5,
+  "alt": "마차 창가, 노파가 작은 손거울을 내밀고 파브리스가 얼굴을 비춰 보며 눈과 이를 살핀다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A moment later, at the carriage window, seen from inside the carriage looking out: Marietta's old 'mother' (an elderly woman of the travelling company in a dark shawl and cap), with great composure, holds out from a green work-bag a little hand mirror the size of a palm; Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes), a bruise on his cheek and his shoulder torn, peers into it, touching his face. Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl) sits very pale in the corner. Far down the road, five or six small figures approach on foot. Only these people: the old woman, Fabrice, Marietta and the distant men on the road; no other people. Draw only the people and things named here; no other people.",
+  "check": "질레티의 몸·피는 화면에 없다(마차 반대편). 파브리스의 상처는 멍과 찢어진 어깨 천 정도.",
+  "w": 1280,
+  "h": 853,
+  "src": "»La vieille femme ouvrit d’un grand sang-froid un sac à ouvrage vert, et présenta à Fabrice un petit miroir à manche grand comme la main« »Les yeux sont sains, se disait-il« (ch11)"
+ },
+ {
+  "id": "p11106",
+  "at": 6,
+  "to": 6,
+  "alt": "카살마조레 배다리 끝 경찰 사무소, 못에 걸린 파이프와 모자 아래 서기가 여권을 노려보고 파브리스가 굳어 있다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Casalmaggiore, the end of the bridge of boats over the broad Po, inside the little police office: dirty walls studded with nails on which hang the clerks' pipes and greasy hats, a big deal desk. Behind it a clerk in grey stares hard at an open passport; before the desk Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) stands rigid, sweating, glancing at the door through which the river shows. Only these people: the clerk and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "여권 글자 금지. 도장 찍는 다른 직원은 다음 순간이라 그리지 않아도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ce bureau avait des murs sales garnis de clous auxquels les pipes et les chapeaux sales des employés étaient suspendus. Le grand bureau de sapin« »Tout vaut mieux que le Spielberg« »Bon voyage, monsieur« (ch11)"
+ },
+ {
+  "id": "p11107",
+  "at": 7,
+  "to": 7,
+  "alt": "카살마조레의 작은 식당, 수염 덥수룩한 옛 마부 루도비크와 여주인이 파브리스를 돕고, 파브리스가 눈물을 글썽인다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Casalmaggiore, a humble eating-shop on a poor street running down to the Po, midday. A plain table with an omelette and wine. Ludovic, once a coachman of the Duchess (a sturdy man of the people with a fortnight's beard, in a coarse torn shirt, short linen breeches once dyed black reaching barely to the knee, shoes and a battered hat) leans towards Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes); the stout kindly hostess holds out to Fabrice her husband's waistcoat and a little purse; Fabrice, moved, has tears in his eyes. Only these people: Ludovic, Fabrice and the hostess; no other people. Draw only the people and things named here; no other people.",
+  "check": "파브리스의 사제복 대신 시골 부자 평복으로 갈아입는 중(조끼). 남편은 그리지 않아도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il avait pour tout vêtement une grosse chemise déchirée et une culotte de toile, jadis teinte en noir« »j’ai tout simplement tué un homme qui voulait m’assassiner parce que je parlais à sa maîtresse« (ch11)"
+ },
+ {
+  "id": "p11108",
+  "at": 8,
+  "to": 8,
+  "alt": "해 질 녘 포강, 버드나무 섬 사이로 내려가는 작은 배에서 루도비크가 손수 지은 소네트를 읊는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dusk on the wide, slow river Po: low islands thick with willows and alders, still water reflecting a pale sky. A small boat glides close in under the willows, hiding; a boatman at the oars; Ludovic, once a coachman of the Duchess (a sturdy man of the people with a fortnight's beard, in a coarse torn shirt, short linen breeches once dyed black reaching barely to the knee, shoes and a battered hat) stands declaiming with one hand raised; Fabrice del Dongo at twenty-three dressed as a well-to-do country townsman (a tall, slender young man with chestnut hair, in a borrowed coarse shirt, a plain brown coat and waistcoat, breeches and a round hat, a bandage at one shoulder and a bruise on his cheek) sits listening, smiling despite his fever. Only these people: Ludovic, Fabrice and the boatman; no other people. Draw only the people and things named here; no other people.",
+  "check": "경찰 배는 그리지 않는다. 해 원반 금지. 파브리스는 사제복이 아닌 빌린 평복.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Quand on fut arrivé au lieu du repos dans un bois de vernes et de saules, bien touffu et bien frais« »Fortune! adieu, je ne serai jamais archevêque!« (ch11)"
+ }
+]

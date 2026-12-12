@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ml0400",
+  "at": 0,
+  "to": 0,
+  "alt": "기억 속 우르네클로스터의 옛 성: 탑 방들과 높이 매달린 발코니, 안뜰에 선 아버지와 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a dull grey day. Urnekloster, Count Brahe's old castle (an old Danish castle remembered in fragments: tower rooms, high-hung balconies, narrow round stairways, a long deep gallery of dark old portraits), seen from its courtyard: towers with high tower rooms, balconies hung high on the walls, a small door onto an unexpected terrace, old irregular masonry. Small in the courtyard below stand Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) and the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed), looking up. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "기억이 조각난 집 — 성 전체를 매끈하게 보여 주기보다 탑·발코니가 이어지지 않게. 계절은 원문에 없음(눈·꽃 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mein Vater hatte mich nach Urnekloster mitgenommen« »in dem alten Schlosse« »die Turmzimmer, die hoch aufgehängten Balkone, die unerwarteten Altane« (53)"
+ },
+ {
+  "id": "ml0401",
+  "at": 1,
+  "to": 1,
+  "alt": "저녁 일곱 시, 우르네클로스터의 높고 어두운 식당, 묵직한 촛대의 촛불 아래 긴 식탁에 앉은 사람들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, evening at seven, candlelight only. the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall). At the long table sit, small under the dark height: at the head, almost lost in a huge high-backed armchair, Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed); along one side the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) with, beside him, the old Major, a distant relative (an old, grey-haired man with a hard, sun-browned face marked by a few black powder spots, a dark old coat; face kept simple and undetailed); opposite them Mathilde Brahe, a distant cousin of Malte's mother (a woman of indefinite age, very stout, soft and heavy, poured carelessly into loose, light-coloured dresses, tired vague movements, eyes always moist; face kept simple and undetailed) and little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed); and opposite the boy, Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat). The boy stretches one leg under the table so that his foot just touches his father's knee. Draw only the people and things named here; no other people.",
+  "check": "이 장 식당 그림 공통: 창 없음, 촛불만, 천장은 어둠에 묻힘. 자리 배치 고정(위쪽 끝 백작, 소년 옆 소령, 그 맞은편 마틸데, 마틸데 옆 에리크, 소년 맞은편 아버지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»jeden Abend um sieben Uhr ... brannten die Kerzen in den schweren Armleuchtern« »mit seiner dunkelnden Höhe, mit seinen niemals ganz aufgeklärten Ecken« »bis ich mit dem Fuß das Knie meines Vaters berührte, der mir gegenübersaß« (54)"
+ },
+ {
+  "id": "ml0402",
+  "at": 2,
+  "to": 2,
+  "alt": "촛불 식탁, 소년 옆자리의 얼굴에 검은 얼룩이 박힌 늙은 소령과 맞은편의 뚱뚱하고 밝은 옷의 마틸데",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, evening, candlelight at the long table in the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall). Closer view: the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) sits next to the old Major, a distant relative (an old, grey-haired man with a hard, sun-browned face marked by a few black powder spots, a dark old coat; face kept simple and undetailed); across the table sits Mathilde Brahe, a distant cousin of Malte's mother (a woman of indefinite age, very stout, soft and heavy, poured carelessly into loose, light-coloured dresses, tired vague movements, eyes always moist; face kept simple and undetailed). The candles in heavy candlesticks between them. Draw only the people and things named here; no other people.",
+  "check": "자리 배치 p1과 같게. 연금술·시신 손질(하인들의 말)은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Oheim, welcher neben mir saß, war ein alter Mann, dessen hartes und verbranntes Gesicht einige schwarze Flecke zeigte« »Ihm gegenüber war der Platz des Fräuleins Mathilde Brahe« »in ihre losen, hellen Kleider« (55)"
+ },
+ {
+  "id": "ml0403",
+  "at": 3,
+  "to": 3,
+  "alt": "식탁 위쪽 끝 거대한 안락의자에 작게 파묻힌 외할아버지와 마틸데 옆의 창백한 소년 에리크",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, evening, candlelight in the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall). At the upper end of the long table, almost lost in a huge high-backed armchair, sits Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed). Along the side, next to Mathilde Brahe, a distant cousin of Malte's mother (a woman of indefinite age, very stout, soft and heavy, poured carelessly into loose, light-coloured dresses, tired vague movements, eyes always moist; face kept simple and undetailed), sits little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed), glancing toward the old man with his one moving eye. Draw only the people and things named here; no other people.",
+  "check": "백작은 ‘작게’가 핵심(거대한 의자). 흰 옷 아가씨·안나 소피는 그리지 않는다(이야기 속 사람).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Am oberen Ende der Tafel stand der ungeheure Lehnsessel meines Großvaters ... in dem der Greis nur einen geringen Raum einnahm« »Neben dieser Dame saß der kleine Sohn einer Cousine« »Blicke des Einverständnisses« (57–58)"
+ },
+ {
+  "id": "ml0404",
+  "at": 4,
+  "to": 4,
+  "alt": "마틸데가 없는 저녁, 빈자리에 접시를 내미는 거의 눈먼 늙은 하인과 문간에서 돌아서 손짓하는 소령",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, another evening, candlelight in the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall). Mathilde's place is empty. An old, almost blind servant in livery holds out a dish toward the empty chair. the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) bends over his plate, choking with suppressed laughter. Near the door at the back the old Major, a distant relative (an old, grey-haired man with a hard, sun-browned face marked by a few black powder spots, a dark old coat; face kept simple and undetailed) has turned round and beckons with his hand toward the boy and toward little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed). Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed) sits at the head in his huge armchair. Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) sits opposite the boy. Draw only the people and things named here; no other people.",
+  "check": "마틸데 없음(원문). 이 저녁(p4–p6)은 같은 저녁: 소령은 이 그림 뒤로 없다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Eines Abends fehlte nämlich Mathilde Brahe. Der alte, fast ganz erblindete Bediente hielt, als er zu ihrem Platze kam, dennoch die Schüssel anbietend hin« (62); »in der Tür nochmals umdrehte und dem kleinen Erik und ... auch mir winkende und nickende Zeichen machte« (63)"
+ },
+ {
+  "id": "ml0405",
+  "at": 5,
+  "to": 5,
+  "alt": "같은 저녁 후식 때, 어스름 속 문으로 들어와 천천히 지나가는 밝은 옷의 날씬한 부인, 그녀에게 걸어가다 백작에게 팔을 붙잡힌 아버지",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same evening at dessert, candlelight in the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall). From a door at the far back, in half-darkness, Christine Brahe (a slender woman in a long, light-coloured dress, walking slowly, step by step, like an invalid, calm and unheeding; painted as quietly and solidly as the living people, not transparent, no glow, no mist, nothing frightening; face small and undetailed) has come in and walks slowly past the table. A chair lies overturned. Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat), deathly pale, fists hanging down, had walked toward her and is now held back by the arm by Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed), who has risen from his armchair. the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) sits rigid at the table. In the opposite side wall little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed) stands at a door, holding it, bowing deeply. Draw only the people and things named here; no other people.",
+  "check": "마틸데·소령 없음. 크리스티네는 유령 연출 금지(살아 있는 사람과 똑같은 붓질, 빛·안개·투명 금지). 유리잔 하나가 떨림(그리지 않아도 됨).",
+  "w": 1280,
+  "h": 853,
+  "src": "»eine schlanke, hellgekleidete Dame und kam langsam auf uns zu« »der Lärm eines umstürzenden Stuhles« »meinen Vater, der aufgesprungen war und nun, totenbleich im Gesicht, mit herabhängenden geballten Händen« »meinen Vater beim Arme faßte« (64); »daß es der kleine Erik war, der mit einer tiefen Verbeugung diese Türe hinter der Fremden schloß« (65)"
+ },
+ {
+  "id": "ml0406",
+  "at": 6,
+  "to": 6,
+  "alt": "부인이 사라진 뒤, 식탁에 홀로 남아 앉은 소년과 흰 갈고리 같은 손가락으로 아버지의 팔을 쥔 채 가면 같은 웃음을 짓는 외할아버지",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same evening, candlelight in the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall), a moment later. the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) is the only one still sitting at the table, heavy in his chair. Standing near the head of the table, Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed) still grips the arm of Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) with his white claw-like fingers; the father's face is flushed red with anger. A wine glass on the table. The doors are closed; the lady is gone. Draw only the people and things named here; no other people.",
+  "check": "크리스티네 없음(이미 맞은편 문으로 사라짐), 에리크도 식탁에 없음(원문 ‘식탁에 남은 건 나 하나’). 마틸데·소령 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich war der einzige, der am Tische sitzengeblieben war« »Das Gesicht meines Vaters war jetzt zornig, voller Blut, aber der Großvater, dessen Finger wie eine weiße Kralle meines Vaters Arm umklammerten, lächelte sein maskenhaftes Lächeln« (66)"
+ },
+ {
+  "id": "ml0407",
+  "at": 7,
+  "to": 7,
+  "alt": "새벽, 침대 곁에 앉은 하얀 형체(마틸데)와 이불 밑에 머리를 묻은 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, towards morning, a cold grey half-light in a bedroom at Urnekloster, Count Brahe's old castle (an old Danish castle remembered in fragments: tower rooms, high-hung balconies, narrow round stairways, a long deep gallery of dark old portraits). the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) lies in bed with his head hidden under the blanket. Beside the bed sits a large soft white shape: Mathilde Brahe, a distant cousin of Malte's mother (a woman of indefinite age, very stout, soft and heavy, poured carelessly into loose, light-coloured dresses, tired vague movements, eyes always moist; face kept simple and undetailed), in a loose white night-wrap, leaning toward him to comfort him. Draw only the people and things named here; no other people.",
+  "check": "무섭게 그리지 않는다(원문: 곧 마틸데의 목소리임을 알고 안심). 크리스티네가 아님.",
+  "w": 1280,
+  "h": 853,
+  "src": "»gegen Morgen erwachte ich ... etwas Weißes, das an meinem Bette saß ... den Kopf unter die Decke zu stecken« »es war Fräulein Mathildes Stimme« (67)"
+ },
+ {
+  "id": "ml0408",
+  "at": 8,
+  "to": 8,
+  "alt": "마지막 저녁, 수선화 가득한 은 백조 곁 외할아버지의 가면 같은 얼굴, 크리스티네가 등 뒤를 지날 때 잔을 한 뼘 들어 올리는 아버지",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the last evening eight or nine weeks later, candlelight in the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall). On the table a large silver swan filled with narcissus; beside it the mask-like grey-smiling face of Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed), who raises his wine glass toward the father. Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) lifts his glass a handbreadth above the table as if it were very heavy, while Christine Brahe (a slender woman in a long, light-coloured dress, walking slowly, step by step, like an invalid, calm and unheeding; painted as quietly and solidly as the living people, not transparent, no glow, no mist, nothing frightening; face small and undetailed) passes slowly behind his chair. Next to the boy, the old Major, a distant relative (an old, grey-haired man with a hard, sun-browned face marked by a few black powder spots, a dark old coat; face kept simple and undetailed) has sunk forward, his grey head down on the table. the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) watches. Mathilde's chair is empty. Draw only the people and things named here; no other people.",
+  "check": "마틸데는 울부짖고 뛰쳐나간 뒤라 없음. 소령은 쓰러져 엎드린 모습만(얼굴·입 묘사 금지). 에리크는 원문에 없음 → 그리지 않음. 크리스티네 유령 연출 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wir hielten uns noch acht Wochen oder neun in diesem Hause auf« (69); »sein grauer Kopf lag auf dem Tische« (72); »links von dem großen silbernen Schwan, der mit Narzissen gefüllt war, die große Maske des Alten ... Er hob sein Weinglas meinem Vater zu« »nach seinem Glase griff und es wie etwas sehr Schweres eine Handbreit über den Tisch hob« (73)"
+ }
+]

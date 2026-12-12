@@ -1,0 +1,135 @@
+[
+ {
+  "id": "p11000",
+  "at": 0,
+  "to": 0,
+  "alt": "국경 가까운 큰길, 숲에서 뛰어내린 파브리스가 영국식 차림 하인이 끌던 마른 혈통 말의 고삐를 움켜쥔다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early morning on a highroad near the Swiss frontier, a wood of great chestnut trees on one side, mist lifting. a handsome young valet very neatly dressed in the English style (riding coat, top boots, round hat), riding a groom's horse at a walk and leading by the bridle a fine, rather thin thoroughbred. Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat), a pistol in his belt (not aimed), has jumped down from the bank and seized the bridle of the thoroughbred; with his other hand he holds out a coin to the startled valet, smiling. Only these people: Fabrice and the valet; no other people. Draw only the people and things named here; no other people.",
+  "check": "권총은 허리띠에(겨누지 않음). 하인을 쏘는 장면 금지. 말 두 필(하인이 탄 말, 끌던 혈통 말).",
+  "w": 1280,
+  "h": 853,
+  "src": "»un valet de chambre très proprement vêtu à l’anglaise, et monté sur un cheval de suite, qui s’avançait au petit pas en tenant en main un beau cheval de race« »je ne suis pas un voleur ordinaire, car je vais commencer par vous donner vingt francs« (ch9·ch10)"
+ },
+ {
+  "id": "p11001",
+  "at": 1,
+  "to": 1,
+  "alt": "말을 달리던 파브리스가 뒤따라오는 하인의 길에 동전 한 줌을 던지고, 하인이 그것을 줍는다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Later that morning on the empty white road winding south between fields and mulberry trees. In the foreground Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat), mounted on the thin thoroughbred, twists in the saddle laughing and flings a handful of silver coins onto the road; fifty paces behind, small, the valet in English-style clothes has reined in and leans down from his horse to pick them up. Only these people: Fabrice and the valet; no other people. Draw only the people and things named here; no other people.",
+  "check": "마조레 호수의 배는 그리지 않는다. 손수건 신호는 생략 가능.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il jeta sur la route une poignée de monnaie, et repartit. Il vit de loin le valet de chambre ramasser les pièces d’argent« »Voilà un homme vraiment raisonnable« (ch10)"
+ },
+ {
+  "id": "p11002",
+  "at": 2,
+  "to": 2,
+  "alt": "파르마 산세베리나 저택, 문지기와 하인들이 모두 깊은 상복 차림이고 상복의 공작 부인이 파브리스를 맞는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Parma, two days later, the entrance hall of the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind): the porter and the footmen stand in deep mourning, black crape on their sleeves. On the stairs Gina, Duchess Sanseverina in deep mourning (a beautiful, vivid woman in her late thirties in a black silk high-waisted gown and black lace) comes down to meet Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes), who stops in surprise, hat in hand. Only these people: the Duchess, Fabrice, the porter and two footmen; no other people. Draw only the people and things named here; no other people.",
+  "check": "공작(남편)의 시신·초상은 그리지 않는다. 라베르시 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fabrice trouva le portier et tous les domestiques du palais Sanseverina chargés des insignes du plus grand deuil« »Cet excellent homme qu’on appelait mon mari vient de mourir à Baden« (ch10)"
+ },
+ {
+  "id": "p11003",
+  "at": 3,
+  "to": 3,
+  "alt": "저택 살롱, 상복의 공작 부인 곁에서 모스카 백작이 파브리스에게 악마를 죽이는 편이 낫다고 말한다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening in the drawing room of the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind), lamps lit, black crape on a mirror. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast) stands by the mantelpiece speaking emphatically, one finger raised; Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) sits opposite, listening with a doubtful, earnest face; Gina, Duchess Sanseverina in deep mourning (a beautiful, vivid woman in her late thirties in a black silk high-waisted gown and black lace) sits on the sofa between them. Only these people: Mosca, Fabrice and the Duchess; no other people. Draw only the people and things named here; no other people.",
+  "check": "세 사람 얼굴 작게. 등불(불 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Il vaut mieux tuer le diable que si le diable vous tue« (ch10)"
+ },
+ {
+  "id": "p11004",
+  "at": 4,
+  "to": 4,
+  "alt": "옛날 이야기: 호수 위 배에서 델 동고 집안 조상 베스파시앵이 밀라노 공작이 봉한 편지를 뜯어 읽는다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An old family tale, set in the early sixteenth century on Lake Como, grey water under a pale sky. In a long open boat rowed by two oarsmen sits Vespasiano del Dongo, a learned nobleman of about 1500 in a dark gown and soft cap, breaking the seal of a short letter and reading it with a hard look; the far shore with a castle on a promontory. Only these people: Vespasiano and two oarsmen; no other people. Draw only the people and things named here; no other people.",
+  "check": "옛날 이야기 장면: 1500년 무렵 옷. 우물에 던지는 장면 금지. 편지 글자 금지. 모스카·파브리스는 이 그림에 없다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vespasien del Dongo part, mais en naviguant sur le lac, il se souvient d’un vieux conte grec, car il était savant; il ouvre la lettre de son bon maître« »De tous temps les vils Sancho Pança l’emporteront à la longue sur les sublimes don Quichotte« (ch10)"
+ },
+ {
+  "id": "p11005",
+  "at": 5,
+  "to": 5,
+  "alt": "살롱 창가, 블라네스의 예언이 떠오른 파브리스가 흠칫하며 생각에 잠기고 모스카가 흐뭇하게 바라본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same evening, a tall window of the drawing room in the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind), the dark garden beyond. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) stands at the window, suddenly grave, a hand on the curtain, his gaze far away. Behind him, by the lamp, Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast) looks at him with a pleased, fatherly smile. Only these people: Fabrice and Mosca; no other people. Draw only the people and things named here; no other people.",
+  "check": "감옥·하인을 상상 장면으로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Etait-ce là, se disait-il, cette prison dont je suis menacé? Est-ce le crime que je ne devais pas commettre?« »ce valet de chambre était si joli dans son habit à l’anglaise!« (ch10)"
+ },
+ {
+  "id": "p11006",
+  "at": 6,
+  "to": 6,
+  "alt": "대주교궁 서재, 란드리아니 대주교의 긴 이야기를 진지한 얼굴로 듣는 파브리스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The Archbishop's study in Parma, late evening, books and a crucifix, a single lamp. Archbishop Landriani of Parma (a timid, learned, honest old prelate with long white hair, in an archbishop's violet cassock and skullcap) talks at length from his armchair, gesturing kindly; Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) sits opposite with a serious, inward look, hands folded. Only these people: the Archbishop and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "말에서 떨어지는 하인의 피투성이 모습(상상)은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sa raison lui disait oui, mais son cœur ne pouvait s’accoutumer à l’image sanglante du beau jeune homme tombant de cheval défiguré« (ch10)"
+ }
+]

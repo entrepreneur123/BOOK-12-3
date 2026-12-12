@@ -1,0 +1,114 @@
+[
+ {
+  "id": "bv1100",
+  "at": 0,
+  "to": 0,
+  "alt": "거실 탁자에서 어음에 서명하는 샤를, 그 곁에 외투와 여행 가방 둘을 부려 놓고 허리를 굽힌 뢰르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A grey autumn day, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square. On the floor lie a new cloak, a travelling bag and two trunks just delivered. Monsieur Lheureux, the draper and moneylender, a middle-aged man with a fat, soft, beardless face tinted like weak liquorice water, white hair, small sharp black eyes, always standing half-bowed as if greeting or inviting, in a dark coat; his features plain and simply drawn stands half bowed at the table, his green box under his arm, watching Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, who sits signing a promissory note with a pen, looking worried. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘avait vite apporté le manteau, le sac de nuit, deux caisses au lieu d’une’(8516–8518), ‘souscrire un billet à six mois d’échéance’(8527), 1,000프랑을 빌린 어음(원고 11장 0문단). 엠마는 위층에서 앓고 있어 이 컷에 없음.",
+  "s": []
+ },
+ {
+  "id": "bv1101",
+  "at": 1,
+  "to": 1,
+  "alt": "덧창을 닫은 겨울 방, 고딕식 기도대에 무릎 꿇고 기도하는 창백한 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A hard winter afternoon, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville: the shutters on the garden side kept closed, only a thin grey light. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, thin and pale from her long illness, a shawl round her shoulders, kneels on a carved Gothic prie-dieu before a small crucifix, her hands joined, her face lifted, waiting for a joy that does not come. On a small table a few devotional books. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘elle se mettait à genoux sur son prie-Dieu gothique, elle adressait au Seigneur les mêmes paroles de suavité qu’elle murmurait jadis à son amant … mais aucune délectation ne descendait des cieux’(8656–8660), 신앙 서적(8636–8640), 정원 쪽 덧창을 닫음·겨울(원고 11장 1문단). 영성체 장면은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv1102",
+  "at": 2,
+  "to": 2,
+  "alt": "빗을 빼자 오금까지 풀려 내린 엠마의 검은 머리채, 문가에 말없이 서서 바라보는 견습생 쥐스탱",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "An afternoon in early spring, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, seated at her dressing table with her back half turned, has just pulled out her comb and shaken her head, and her whole black hair falls loose down her back to the backs of her knees in dark rolling coils. By the door, motionless and silent, stands Justin, the pharmacist's apprentice, a thin, timid boy of about fifteen, in shirtsleeves and a coarse sacking apron; his features plain and simply drawn, dazzled and frightened. On the floor two small children of the pharmacist and little Berthe, a girl of about five to seven with fair hair and blue eyes, in a plain child's smock-dress play with a picture alphabet book. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Les petits Homais aussi venaient la voir; Justin les accompagnait. Il montait avec eux dans la chambre, et il restait debout près de la porte, immobile, sans parler. Souvent même, madame Bovary, n’y prenant garde, se mettait à sa toilette. Elle commençait par retirer son peigne, en secouant sa tête d’un mouvement brusque; et, quand il aperçut la première fois cette chevelure entière qui descendait jusqu’aux jarrets en déroulant ses anneaux noirs’(8695–8701), ‘sous cette chemise de grosse toile’(8707), 베르트에게 글 가르치기(8674–8675). 봄 초(8721).",
+  "s": []
+ },
+ {
+  "id": "bv1103",
+  "at": 3,
+  "to": 3,
+  "alt": "루앙 극장 칸막이 좌석, 공작부인처럼 거리낌 없이 허리를 젖히고 앉은 엠마 곁의 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "scene": "Evening, Normandy in the 1830s–40s, in the Rouen theatre before the curtain rises: a box on the first tier, red velvet ledge, the great chandelier being lowered from the ceiling with its glittering facets, the candles of the orchestra being lit below, the pit and stalls full of small, indistinct heads. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in her best evening dress with a shawl, sits leaning back at her ease like a duchess; Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in his black coat, beside her, looking about. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Emma in the box at the left.",
+  "check": "‘quand elle fut assise dans sa loge, elle se cambra la taille avec une désinvolture de duchesse’(8944–8945), ‘les bougies de l’orchestre s’allumèrent; le lustre descendit du plafond, versant, avec le rayonnement de ses facettes, une gaieté subite dans la salle’(8958–8960). 아침 여덟 시 ‘제비’ 출발(원고)은 그리지 않음. 촛불·샹들리에 → fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv1104",
+  "at": 4,
+  "to": 4,
+  "alt": "막이 오른 무대, 참나무 그늘의 샘이 있는 숲속 갈림길 그림 앞에서 날개를 달라고 노래하는 흰 옷의 루치아",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "Evening in the Rouen theatre, Normandy in the 1830s–40s, seen from a box: the stage, its painted backdrop showing a crossroads in a wood with a fountain at the left shaded by an oak tree, painted trees; in the middle of the stage the soprano singing Lucia, in a long white stage gown; her features plain and simply drawn sings, arms raised as if asking for wings; at the right, the tenor Lagardy as Edgardo, a vigorous singer with a splendid southern pallor, in a brown doublet, a lace ruff collar, soft boots flaring at the ankle with red spurs, a small chased dagger at his left thigh; his features plain and simply drawn has just entered. Footlights along the front of the stage; the dark heads of the orchestra below. In the near foreground, dark against the stage, the edge of the box and the shoulder of Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘le rideau, se levant, découvrit un paysage. C’était le carrefour d’un bois, avec une fontaine, à gauche, ombragée par un chêne’(8966–8968), 월터 스콧(8973), 루치아·날개(원고 11장 4문단), ‘Tout à coup, Edgar-Lagardy parut’(8992), 외모 8994–8997. 무대 옷은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv1105",
+  "at": 5,
+  "to": 5,
+  "alt": "칼을 빼 들고 무대를 누비는 테너, 칸막이 좌석 문으로 숨을 몰아쉬며 돌아오는 샤를",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "Evening in the Rouen theatre, Normandy in the 1830s–40s: from the back of the box, past the shoulder of Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, who leans forward gripping the velvet ledge, the stage where the tenor Lagardy as Edgardo, a vigorous singer with a splendid southern pallor, in a brown doublet, a lace ruff collar, soft boots flaring at the ankle with red spurs, a small chased dagger at his left thigh; his features plain and simply drawn strides from side to side brandishing a naked sword, his lace ruff rising and falling with his breath. Behind her the box door has opened and Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn comes in out of breath, without the glass of drink he went for. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Charles at the left at the door, Emma at the centre, the stage beyond at the right.",
+  "check": "‘L’amoureux outragé brandissait son épée nue; sa collerette de guipure se levait par saccades, selon les mouvements de sa poitrine, et il allait de droite et de gauche, à grands pas’(9084–9087), 막간에 음료를 가지러 갔던 샤를이 숨 가쁘게 돌아옴 ‘— Devine un peu qui j’ai rencontré là-haut? M. Léon!’(9129). 엎지른 음료는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv1106",
+  "at": 6,
+  "to": 6,
+  "alt": "밤 항구, 카페 유리창 앞 노천 탁자에 둘러앉은 샤를·엠마·레옹, 돛대들 너머로 어둠",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Night in Rouen, Normandy in the 1830s–40s, warm: on the quay of the port, out in the open air in front of the lit glass front of a café, a little table with three chairs; Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn in her evening dress and shawl sits between Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn and Léon Dupuis, now a young man of about twenty-four, slim, more self-assured, with fair blond hair lightly curled, blue eyes, in a green coat, white trousers and varnished shoes; his features plain and simply drawn; glasses on the table. Behind them, in the dark, the masts and rigging of moored ships, barrels on the quay, a few lamps. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘et ils allèrent tous les trois s’asseoir sur le port, en plein air, devant le vitrage d’un café’(9206–9207), 레옹이 루앙에서 두 해를 지냄·라가르디 다음 공연(원고 11장 6문단), 대성당 종 열한 시 반(원고). 종소리는 그리지 않음(성당 건물 넣지 않음).",
+  "s": []
+ }
+]

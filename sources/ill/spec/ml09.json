@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml0900",
+  "at": 0,
+  "to": 0,
+  "alt": "어머니가 죽은 뒤의 겨울, 울스고르의 차가운 방 안락의자에 앉은 키 큰 할머니와 망토를 여며 주는 늙은 동반자",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the winter after Maman's death, a cold room at Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields), grey light, a smoking stove. Margarete Brigge, Malte's paternal grandmother (a tall, very old, unapproachable lady, upright, in dark old-fashioned clothes; face kept simple and undetailed) sits sunk in an armchair, far away inside herself; Sophie Oxe, the grandmother's companion (an ageing unmarried countess, plainly dressed; face kept simple and undetailed) bends to set her mantilla straight. Draw only the people and things named here; no other people.",
+  "check": "할머니의 죽음(봄이 가까울 무렵 도시의 밤, 유리처럼 차가운 몸)은 그리지 않는다. 동물 없음(원문: 동물은 곁에 못 옴).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Frau Margarete Brigge war immer schon ... eine hochgewachsene, unzugängliche Greisin« »eine alternde Komtesse Oxe« (210); »Die Zimmer waren kalt, die Öfen rauchten« (213); »Sie alterte übrigens rasch während des folgenden Winters. Im Gehen war sie immer noch hoch, aber im Sessel sank sie zusammen« »zu der Komtesse, die ihr die Mantille richtete« (214)"
+ },
+ {
+  "id": "ml0901",
+  "at": 1,
+  "to": 1,
+  "alt": "울스고르의 방, 하늘까지 곧게 올라가는 노래를 부르는 이모 아벨로네와 의자에 앉아 듣는 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the year after Maman's death, a plain room at Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields), daylight. Abelone, Maman's youngest sister (an unmarried Danish woman of the late nineteenth century, no longer a girl, simply dressed in a light-coloured dress, hair simply put up; face kept simple and undetailed) stands singing, upright, her voice going straight up; the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) sits on a chair across the room, listening, distrustful of music but held. Draw only the people and things named here; no other people.",
+  "check": "악기는 원문에 없음 → 그리지 않는다. 천사 비유 그림 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war in dem Jahr nach Mamans Tode, daß ich Abelone zuerst bemerkte« (217); »Übrigens hatte Abelone ein Gutes: sie sang« (218)"
+ },
+ {
+  "id": "ml0902",
+  "at": 2,
+  "to": 2,
+  "alt": "한여름, 마차가 울스고르 공원으로 꺾어 드는 길, 마차에서 내려 노란 금사슬나무 쪽으로 달려가는 소년과 그 아래 선 아벨로네",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, high summer, a bright day in the park of Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields). A carriage has turned in at the park gate and stops on the drive; the youth Malte (a slim Danish adolescent of the late nineteenth century, home for the summer holidays from the noble academy at Sorø, a plain dark jacket; face small and undetailed) has jumped down and runs along one of the paths toward a laburnum tree in full yellow bloom; under it stands Abelone, Maman's youngest sister (an unmarried Danish woman of the late nineteenth century, no longer a girl, simply dressed in a light-coloured dress, hair simply put up; face kept simple and undetailed). All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "포옹·입맞춤 금지(원문: 만남까지). 마부는 작게 뒷모습 정도.",
+  "w": 1280,
+  "h": 853,
+  "src": "»da der Wagen einbog in den Park, konnte ich es nicht lassen, auszusteigen« »Es war schon voller Sommer. Ich lief in einen der Wege hinein und auf einen Goldregen zu. Und da war Abelone« (222)"
+ },
+ {
+  "id": "ml0903",
+  "at": 3,
+  "to": 3,
+  "alt": "파리의 박물관 전시실, 붉은 꽃밭 바탕에 푸른 타원 섬이 떠 있는 벽걸이 융단 여섯 장 앞에 혼자 선 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a quiet museum room, soft daylight. On the walls hang six large old tapestries, all alike in their calm: on a restrained red ground full of flowers and small busy animals floats an oval blue island; on it always the same lady in different dress, sometimes a small maid beside her, a lion on the left and a bright unicorn on the right holding the same banners (three silver crescents on a blue band). In the first, the lady feeds a falcon on her gloved hand. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) stands alone before them, seen from behind. Draw only the people and things named here; no other people.",
+  "check": "아벨로네는 말테의 상상(»Ich bilde mir ein, du bist da«)이라 그리지 않는다. 융단은 실제 작품을 사진처럼 베끼지 않고 원문 묘사대로.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es giebt Teppiche hier, Abelone, Wandteppiche. Ich bilde mir ein, du bist da, sechs Teppiche sinds« »diese ovale blaue Insel, schwebend im zurückhaltend roten Grund, der blumig ist« »Links ein Löwe, und rechts, hell, das Einhorn; sie halten die gleichen Banner ... drei silberne Monde, steigend, in blauer Binde« (226); »Sie füttert den Falken« (227)"
+ },
+ {
+  "id": "ml0904",
+  "at": 4,
+  "to": 4,
+  "alt": "마지막 융단: 앉은 여인이 거울을 들어 무릎에 기댄 일각수에게 그 모습을 보여 주고, 사자가 둘레를 지킴",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Close view of the last tapestry: on the oval blue island over the red flowered ground, the lady sits holding a mirror; she inclines it toward the unicorn, which has risen up and rests its forelegs on her lap, seeing itself in the mirror; the lion looks round almost threateningly. Woven texture, flowers and small animals around. No visible lettering anywhere. Draw only the people and things named here; no other people.",
+  "check": "넷째 장의 글귀(‘A mon seul désir’)는 그림 속 글자 금지 원칙상 넣지 않거나 읽히지 않게. 융단 그림이지 살아 있는 장면이 아님(직조 결).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es ist ein Spiegel, was sie hält. Siehst du: sie zeigt dem Einhorn sein Bild« »das Tier bäumt sich geschmeichelt auf und steigt und stützt sich auf ihren Schooß« »Der Löwe sieht sich fast drohend um« (232)"
+ },
+ {
+  "id": "ml0905",
+  "at": 5,
+  "to": 5,
+  "alt": "융단 앞에서 공책을 꺼내 꽃이나 작은 짐승을 그리는 젊은 아가씨",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, the same museum room before the tapestries, soft daylight. A young girl of good family, plainly dressed, stands before a tapestry with a small notebook, drawing one of the woven flowers or a small animal. Seen from behind and to the side, face small. Draw only the people and things named here; no other people.",
+  "check": "원문은 ‘젊은 아가씨들’: 한두 사람만. 말테는 그리지 않아도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Junge Mädchen allerdings findet man zuweilen davor« »dann ziehen sie rasch ein Heft hervor und beginnen zu zeichnen, gleichviel was, eine von den Blumen oder ein kleines, vergnügtes Tier« (235)"
+ },
+ {
+  "id": "ml0906",
+  "at": 6,
+  "to": 6,
+  "alt": "잉에보르의 누런 칠 책상 서랍 앞, 나무 심에 감긴 레이스를 천천히 풀어내는 어머니와 어린 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, in childhood, Maman's room, a quiet hour. Before Ingeborg's small writing cabinet with one yellow-lacquered drawer open, Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) and the small boy Malte (a small Danish child of about six in the late nineteenth century, in the simple light, girlish house dress small boys then wore; face small and undetailed) sit together slowly unrolling fine old lace from a wooden roller hidden under the lace; tissue paper lies opened on the table. Draw only the people and things named here; no other people.",
+  "check": "7장 p1의 책상과 같은 물건(누런 옛 칠). 천국·여자들은 그리지 않는다(어머니의 말).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie hatte nämlich ein einziges von den Schubfächern in Ingeborgs Sekretär für sich« (240); »in der kleinen gelblackierten Lade« »das Seidenpapier« »Sie waren aufgewunden um eine Holzwelle ... Und nun wickelten wir sie langsam ab« (241)"
+ }
+]

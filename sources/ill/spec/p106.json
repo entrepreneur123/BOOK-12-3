@@ -1,0 +1,186 @@
+[
+ {
+  "id": "p10600",
+  "at": 0,
+  "to": 0,
+  "alt": "1815년 밀라노, 지나가 거울 앞에 멈춰 서서 웃고 그 뒤에서 막 돌아온 파브리스가 아들처럼 고모를 끌어안는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Milan, 1815, late afternoon in Gina's drawing room: a tall pier-glass between two windows, a sofa, flowers. Gina, Countess Pietranera at thirty-two (a beautiful, quick, vivid Milanese noblewoman in a simple dark high-waisted gown of 1815 and a light shawl) has paused before the mirror and smiles at her own reflection, thoughtful. Behind her, a step away, Fabrice del Dongo at seventeen in plain civilian clothes of 1815 (a pale, thin youth with chestnut hair, in a plain dark coat taken in for him, waistcoat, trousers and new boots, his arm healing), just back from France, holds out his arms to embrace her with a son's warm gratitude. The mirror shows only a soft blur of the room. Only these people: Gina and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "모스카는 아직 그리지 않는다. 거울 속 얼굴은 흐린 덩어리로만(반사 디테일 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»S’il eût parlé d’amour, elle l’eût aimé« (ch6)"
+ },
+ {
+  "id": "p10601",
+  "at": 1,
+  "to": 2,
+  "alt": "스칼라 극장의 칸막이 좌석, 분 바른 머리의 모스카 백작이 지나에게 소개되고 지나가 그 분을 놀린다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.3,
+    0.15,
+    0.85,
+    0.8
+   ]
+  },
+  "s": [
+   [
+    0.57,
+    0.48
+   ]
+  ],
+  "scene": "Evening at the Teatro alla Scala in Milan (tiers of dim boxes with red hangings around the lit stage, the audience talking in their boxes). Inside a box on the second tier, red hangings behind, the lit stage glowing beyond the parapet. Gina, Countess Pietranera at thirty-two (a beautiful, quick, vivid Milanese noblewoman in a simple dark high-waisted gown of 1815 and a light shawl) in a dark evening gown sits half turned, laughing, her fan raised, as she teases Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast), who stands beside her chair bowing slightly, amused and unpretentious, his powdered head inclined. Only these people: Gina and Count Mosca (the far audience only as dim shapes in other boxes); no other people. Draw only the people and things named here; no other people.",
+  "check": "2문단(세 번째 만남, 분 이야기)도 같은 그림: 상자는 두 사람의 머리~가슴. 무대 위 배우는 그리지 않는다(빛만). 얼굴은 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mosca pouvait avoir quarante ou quarante-cinq ans; il avait de grands traits, aucun vestige d’importance, et un air simple et gai« »Pourquoi donc, comte, portez-vous de la poudre?« »C’est que je n’ai rien volé dans cette Espagne, et qu’il faut vivre« (ch6)"
+ },
+ {
+  "id": "p10603",
+  "at": 3,
+  "to": 3,
+  "alt": "한밤 파르마 궁의 침실, 촛대를 든 모스카가 침대 밑을 살피고 권총을 쥔 대공이 겁에 질려 서 있다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in the palace of Parma, the Prince's vast bedchamber: a huge canopied bed, a parquet floor, tall shuttered windows, a single candelabrum. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast), summoned from his sleep, a coat thrown over his shirt, kneels and lifts the bed valance with a candlestick in his hand, peering beneath. Behind him stands Ranuce-Ernest IV, Prince of Parma (a tall, somewhat heavy sovereign with faded-blond hair, moustaches and enormous whiskers, a small nose, an intelligent, firm bearing, in a uniform with a broad yellow sash of his order) in a dressing gown instead of his uniform, a pair of pistols in his hands, tense and frightened. Only these people: Mosca and the Prince; no other people. Draw only the people and things named here; no other people.",
+  "check": "침대 밑에는 아무도 없다. 처형·교수대는 그리지 않는다. 촛불만(불 효과 없음). 대공은 실내복.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Si une feuille du parquet vient à crier, il saute sur ses pistolets et croit à un libéral caché sous son lit. Aussitôt toutes les sonnettes du château sont en mouvement, et un aide de camp va réveiller le comte Mosca« (ch6)"
+ },
+ {
+  "id": "p10604",
+  "at": 4,
+  "to": 4,
+  "alt": "스칼라 극장 계단, 지나의 좌석으로 내려가려던 마흔다섯 살 장관이 멈춰 서서 웃음을 터뜨린다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next evening at the Teatro alla Scala in Milan (tiers of dim boxes with red hangings around the lit stage, the audience talking in their boxes): a dim corridor and narrow stone stair behind the boxes, a wall lamp. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast), a pair of opera glasses in his hand, has stopped halfway down the steps and bursts out laughing at himself, one hand on the banister. Through a half-open box door below, a slice of the glowing auditorium. Only these people: Count Mosca; no other people. Draw only the people and things named here; no other people.",
+  "check": "지나는 이 그림에 없다(그는 내려가지 않고 멈춤). 벽 등불 하나.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Il rentra au théâtre et eut l’idée de louer une loge au troisième rang« »c’est un mouvement de timidité véritable! voilà bien vingt-cinq ans que pareille aventure ne m’est arrivée« (ch6)"
+ },
+ {
+  "id": "p10605",
+  "at": 5,
+  "to": 5,
+  "alt": "코모 호숫가 집의 창가, 지나가 모스카에게서 온 꽃다발 곁에서 편지를 읽으며 망설인다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer of 1815, a villa room on the shore of Lake Como, a tall window open on the blue lake and wooded hills. Gina, Countess Pietranera at thirty-two (a beautiful, quick, vivid Milanese noblewoman in a simple dark high-waisted gown of 1815 and a light shawl) sits at a little table reading a letter, a large bouquet of fresh flowers in a vase beside her and several more letters, tied with ribbon, in her lap; her face is pensive, undecided. Only these people: Gina; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글자 읽히지 않게. 모스카·산세베리나 공작은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»j’ai vu tomber tant de choses que j’avais crues éternelles!« »j’aime mieux vivre dans un quatrième étage avec vous que de continuer seul cette grande existence« (ch6)"
+ },
+ {
+  "id": "p10606",
+  "at": 6,
+  "to": 6,
+  "alt": "파르마 궁정, 새 공작 부인 지나가 열대 식물 화분 사이에서 대공비와 식물학 이야기를 나누고, 라베르시 후작 부인이 멀리서 노려본다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Parma, three months later, a formal reception in the ducal palace of Parma (gilded state rooms in an old-fashioned etiquette, velvet chairs, tall mirrors and candelabra). In the foreground Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl), newly presented, sits beside the Princess Clara-Paolina, reigning princess of Parma (a shy, unhappy, stiffly dressed lady of the court in a formal gown, among potted tropical plants), both bending over a potted tropical plant as they talk botany; the Princess listens with shy pleasure. Further back, standing among a few ladies of the court, the Marchesa Raversi (a tall, mannish lady of the court with very black hair, rouged cheeks and diamonds worn even in daytime) watches them coldly. Only these people: the Duchess, the Princess, the Marchesa Raversi and a few court ladies; no other people. Draw only the people and things named here; no other people.",
+  "check": "대공은 없다. 라베르시는 뒤에 작게. 화분은 열대 식물 몇 개(온실은 아님).",
+  "w": 1280,
+  "h": 853,
+  "src": "»La princesse était réellement savante en ce genre; elle avait de fort belles serres avec force plantes des tropiques« »grande virago aux cheveux fort noirs« (ch6)"
+ },
+ {
+  "id": "p10607",
+  "at": 7,
+  "to": 7,
+  "alt": "공작 부인이 책상에서 이름 칸이 빈 감형장에 그 죄수의 이름을 적어 넣고, 창밖 멀리 성채의 큰 탑이 보인다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Parma, a bright morning in the Duchess's study in the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind): a writing desk by a tall window. Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl) bends over the desk and, with a quill, fills in a name on an official document with a large wax seal and an empty blank space; the writing is not readable. Through the window, far off beyond the roofs and trees, rises the citadel of Parma (a grim fortress whose immense tower, about a hundred and eighty feet high, can be seen from far off across the great plain, rising above the trees at the edge of the town), its huge round tower modelled on Hadrian's mausoleum. Only these people: the Duchess; no other people. Draw only the people and things named here; no other people.",
+  "check": "탑 안·죄수는 그리지 않는다(2부 장면과 겹치지 않게 멀리 바깥만). 문서 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»dont la grosse tour a cent quatre-vingts pieds de haut et s’aperçoit de si loin. Cette tour, bâtie sur le modèle du mausolée d’Adrien« »La duchesse rencontra sur l’esplanade de la grosse tour un pauvre libéral prisonnier« »Toujours est un grand mot« (ch6)"
+ },
+ {
+  "id": "p10608",
+  "at": 8,
+  "to": 8,
+  "alt": "피아첸차 여관 방, 파브리스가 고모 앞에서 “나는 사랑에 빠질 수조차 없어요!” 하고 털어놓는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Piacenza, an inn room with a window on a quiet street, afternoon. Fabrice del Dongo at seventeen in plain civilian clothes of 1815 (a pale, thin youth with chestnut hair, in a plain dark coat taken in for him, waistcoat, trousers and new boots, his arm healing) paces before Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl), who sits listening with a fond, worried smile, her travelling cloak thrown over a chair; on the table a packet of passports and a purse she has brought. Only these people: Fabrice and the Duchess; no other people. Draw only the people and things named here; no other people.",
+  "check": "파브리스는 아직 평복(나폴리 신학원으로 떠나기 전). 모스카 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Elle envoya un courrier à son neveu, et lui donna rendez-vous à Plaisance« »je ne puis pas même être amoureux!« »Il sera temps d’avoir de l’esprit quand tu seras évêque« (ch6)"
+ },
+ {
+  "id": "p10609",
+  "at": 9,
+  "to": 9,
+  "alt": "비 오고 추운 목요일 밤, 공작 부인의 저택 계단에서 대공을 배웅하는 공작 부인이 얼굴을 붉힌다",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A rainy, cold Thursday night in Parma. At the foot of the grand staircase of the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind), the great doors stand open on the courtyard where rain is falling hard in the light of two carriage lamps on a waiting carriage. Ranuce-Ernest IV, Prince of Parma (a tall, somewhat heavy sovereign with faded-blond hair, moustaches and enormous whiskers, a small nose, an intelligent, firm bearing, in a uniform with a broad yellow sash of his order), in uniform with his yellow sash, a cloak over one shoulder, turns back with a cold, haughty look; Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl), who has escorted him down, stands a step above, blushing. Only these people: the Prince and the Duchess (a footman holding the carriage door small in the courtyard); no other people. Draw only the people and things named here; no other people.",
+  "check": "비가 문밖 마당에 실제로 보임. 대공비는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Apparemment que je suis le maître d’aller où il me plaît« »on revenait des campagnes environnantes pour assister à ses jeudis« (ch6)"
+ }
+]

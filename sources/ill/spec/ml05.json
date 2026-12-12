@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml0500",
+  "at": 0,
+  "to": 0,
+  "alt": "낮, 국립 도서관의 큰 열람실, 책에 고개를 묻은 수많은 사람들 사이에서 시집을 읽는 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, carnival season in late winter, daytime. The great reading room of the Bibliothèque Nationale: long rows of reading tables under high skylights, some three hundred readers bent deep over their books, motionless, their heads like those of sleepers. Among them Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) sits reading a slim book of poems, seen from behind and to the side. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "5장 계절: 사육제(Fasching) 무렵 늦겨울. 읽는 사람들 얼굴 묘사 금지(잠든 사람의 머리칼처럼).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bibliothèque Nationale« (74); »Es sind viele Leute im Saal ... sein Haar ist wie das Haar eines Schlafenden« »Es sind jetzt vielleicht dreihundert Leute im Saale« »Es ist ja Fasching« (75)"
+ },
+ {
+  "id": "ml0501",
+  "at": 1,
+  "to": 1,
+  "alt": "진열창 앞, 오그린 손에서 낡고 긴 연필을 천천히 밀어내 보이는 작은 잿빛 여자와 진열품을 보는 척하는 말테",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late winter, a grey daytime street. Before a shop window stand side by side a small grey old woman in grey rags and Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed). The woman slowly pushes an old, long pencil out of her closed, bad hands, showing it to him; he pretends to look at the goods in the window. Seen from slightly behind, both faces small. Draw only the people and things named here; no other people.",
+  "check": "원문 »eine Viertelstunde lang vor einem Schaufenster an meiner Seite«. 여자의 눈(진물) 묘사는 하지 않는다. 진열창 안 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»jene graue, kleine Frau ... vor einem Schaufenster an meiner Seite zu stehen, während sie mir einen alten, langen Bleistift zeigte, der unendlich langsam aus ihren schlechten, geschlossenen Händen sich herausschob. Ich tat, als betrachtete ich die ausgelegten Sachen« (75)"
+ },
+ {
+  "id": "ml0502",
+  "at": 2,
+  "to": 2,
+  "alt": "센 거리의 손님 없는 작은 헌책방, 책 가득한 진열창 안에서 책을 읽는 주인과 그 앞에 앉은 개",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late winter, a quiet grey day in the rue de Seine. A small second-hand bookshop with an overfilled shop window; nobody goes in. Through the glass the old bookseller sits reading, untroubled, and a dog sits before him in good humour; a cat walks along the rows of book spines. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) passes outside on the pavement, small, looking in. Draw only the people and things named here; no other people.",
+  "check": "말테가 바라는 모습(원문). 산속 시인의 집은 그리지 않는다(말테의 상상). 간판 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»an kleinen Läden vorbei in der rue de Seine ... kleine Buchantiquare ... mit überfüllten Schaufenstern. Nie tritt jemand bei ihnen ein ... so sitzen sie, sitzen und lesen ... haben einen Hund, der vor ihnen sitzt, gut aufgelegt, oder eine Katze ... die Bücherreihen entlang streicht« (78); »mir so ein volles Schaufenster zu kaufen und mich mit einem Hund dahinterzusetzen für zwanzig Jahre« (79)"
+ },
+ {
+  "id": "ml0503",
+  "at": 3,
+  "to": 3,
+  "alt": "낮, 헐린 집 자리의 빈터, 타르 칠 기둥에 받쳐 선 이웃집의 드러난 벽에 층마다 남은 벽지와 방의 흔적",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late winter, a dull grey day. A demolition site where houses have been torn down from top to bottom: a high neighbouring house still stands, propped by a whole scaffold of long tarred poles rammed slanting between the rubble and its bared wall. The wall shows the inside of the vanished rooms, storey above storey: wallpapers still clinging (a blue gone mouldy green, faded yellows), the stumps of floors and ceilings, a rusty open drain channel crawling down, grey dusty traces of old gas pipes. At the far edge of the rubble Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) turns away to go, small. Draw only the people and things named here; no other people.",
+  "check": "방의 ‘끈질긴 삶’은 벽면의 흔적으로만. 사람은 말테 하나(멀리, 돌아서는 모습).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Häuser, die man abgebrochen hatte von oben bis unten« »ein ganzes Gerüst von langen, geteerten Mastbäumen war schräg zwischen den Grund des Schuttplatzes und die bloßgelegte Mauer gerammt« »Man sah in den verschiedenen Stockwerken Zimmerwände, an denen noch die Tapeten klebten, da und dort den Ansatz des Fußbodens oder der Decke« »die offene, rostfleckige Rinne der Abortröhre« (82)"
+ },
+ {
+  "id": "ml0504",
+  "at": 4,
+  "to": 4,
+  "alt": "사육제 저녁, 작은 식당의 늘 앉는 탁자에 검은 겨울 외투와 모직 목도리 차림으로 꼼짝 않고 앉은 남자, 문간의 말테",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a carnival evening in late winter, yellow gaslight in a small crémerie. At a table sits a man motionless in a thick black winter overcoat and a woollen scarf, a grey face behind smoke-grey spectacles, an untouched plate before him. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed), hungry and exhausted, stands near the door, about to rush out again; through the glass of the door the crowded carnival street is a blur of lights. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "남자는 죽은 사람처럼 그리지 않는다(앉아 있는 손님). 사육제 군중은 문유리 너머 흐린 불빛으로만, 색종이·가면 강조 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er wartete in der kleinen Crémerie, wo ich zwei Spiegeleier essen wollte« »Denn es war Fasching und Abend« (83); 남자의 차림 »Er saß da in einem dicken, schwarzen Wintermantel, und sein graues, gespanntes Gesicht hing tief in ein wollenes Halstuch« »beschlagene, rauchgraue Brillengläser« (84)"
+ },
+ {
+  "id": "ml0505",
+  "at": 5,
+  "to": 5,
+  "alt": "살페트리에르 병원, 흐린 초록빛 유리창 넷이 난 길고 어두운 복도의 나무 의자에 어깨를 맞대고 기다리는 사람들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late winter, one o'clock in the afternoon at the Salpêtrière hospital. A long, dark, corridor-like room: on one side four windows of dull greenish frosted glass, each separated by a broad black partition; along them runs a wooden bench on which people sit shoulder to shoulder in an endless row, waiting: poor people, workmen, a man with his head wrapped in bandages, a child hugging its thin legs on the bench. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) walks up and down before them. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "상처·피 금지(붕대는 깨끗하게, 머리 전체를 감은 모양만). ‘옷 입힌 시신 같은 덩어리’는 그리지 않는다. 의사·조수도 이 그림엔 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich sollte um ein Uhr in der Salpêtrère sein« »in einen langen, dunklen, gangartigen Raum, der auf der einen Seite vier Fenster aus mattem, grünlichem Glase hatte, eines vom anderen durch eine breite, schwarze Zwischenwand getrennt. Davor lief eine Holzbank hin ... auf dieser Bank saßen sie, die mich kannten, und warteten« »die langen magern Beine hatte es zu sich auf die Bank gezogen« (96)"
+ },
+ {
+  "id": "ml0506",
+  "at": 6,
+  "to": 6,
+  "alt": "저녁, 낯선 동네의 끝없는 담장을 따라 난 대로, 지나치게 환한 전차가 지나가고 길을 잃은 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late winter evening, dusk turning to night, in an unfamiliar quarter. A boulevard running along endless high walls; an electric tram rushes by, too brightly lit, its destination board unreadable. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) walks alone along the wall, lost, seen from behind. Draw only the people and things named here; no other people.",
+  "check": "병원 안·소리 장면은 그리지 않음. 전차 행선판 글자 읽히지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war Abend, und ich verirrte mich in der fremden Gegend und ging Boulevards mit endlosen Mauern« »Elektrische Bahnen rasten manchmal überhell« (101)"
+ }
+]

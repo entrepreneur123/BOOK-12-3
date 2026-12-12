@@ -1,0 +1,173 @@
+[
+ {
+  "id": "p10700",
+  "at": 0,
+  "to": 0,
+  "alt": "1821년, 몬시뇰이 된 파브리스가 파르마 산조반니 성당의 종증조부 대주교의 무덤 앞에 무릎 꿇고 기도한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Parma, 1821, morning. A dim side chapel of the church of San Giovanni in Parma (a dim chapel with the tomb of an archbishop of the del Dongo family and a cardinal's marble statue kneeling on its tomb): the marble tomb of an archbishop of the del Dongo family, its inscription unreadable. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) kneels on the marble floor before it in prayer, his hat beside him. A shaft of cool light from a high window. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "비문 글자 금지. 고모 방문은 다음 컷. 혼자.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Eh bien! es-tu contente de moi?« »malgré son âge, on pouvait dire de lui qu’il ne connaissait point l’amour; il n’en était que plus aimé« (ch7)"
+ },
+ {
+  "id": "p10701",
+  "at": 1,
+  "to": 1,
+  "alt": "공작 부인의 살롱, 기품 있는 사내가 된 파브리스를 모스카가 좋게 보다가 공작 부인의 낯선 눈빛에 멈칫한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon in the drawing room of the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind), silk-hung walls, tall windows. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) stands at ease, poised and reserved. Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl) sits looking up at him with shining eyes. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast), now nearer fifty, has just come in; he stops by the door, his friendly smile fading as he looks not at the young man but at the Duchess. Only these people: Fabrice, the Duchess and Count Mosca; no other people. Draw only the people and things named here; no other people.",
+  "check": "얼굴은 작게, 모스카의 시선 방향이 핵심(공작 부인 쪽).",
+  "w": 1280,
+  "h": 853,
+  "src": "»C’était un diamant qui n’avait rien perdu à être poli« »le comte avait atteint la cinquantaine« (ch7)"
+ },
+ {
+  "id": "p10702",
+  "at": 2,
+  "to": 2,
+  "alt": "대공의 접견실, 대공이 떠보는 질문을 던지고 몬시뇰 파브리스가 흔들림 없이 답한다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The Prince's audience chamber in the ducal palace of Parma (gilded state rooms in an old-fashioned etiquette, velvet chairs, tall mirrors and candelabra), afternoon light through tall windows, gilded panelling. Ranuce-Ernest IV, Prince of Parma (a tall, somewhat heavy sovereign with faded-blond hair, moustaches and enormous whiskers, a small nose, an intelligent, firm bearing, in a uniform with a broad yellow sash of his order), in uniform with the broad yellow sash, sits in an armchair, leaning forward with a sly, probing look. Before him stands Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes), upright and composed, answering with grave deference. Only these people: the Prince and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "시종·근위병 없음. 두 사람 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Le prince vit entrer un grand jeune homme, que, sans ses bas violets, il eût pris pour quelque jeune officier« »Il avait des goûts vifs, il avait de l’esprit, mais il avait la foi« (ch7)"
+ },
+ {
+  "id": "p10703",
+  "at": 3,
+  "to": 3,
+  "alt": "대주교궁 대기실, 늙은 란드리아니 대주교가 사십오 분을 기다린 보랏빛 양말의 손님을 알아보고 절망한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The Archbishop's palace in Parma, a plain antechamber with benches along whitewashed walls and an old clock. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) rises from a bench where he has waited three quarters of an hour. In the inner doorway Archbishop Landriani of Parma (a timid, learned, honest old prelate with long white hair, in an archbishop's violet cassock and skullcap) has just seen the violet stockings and throws up his hands in dismay. A deaf old manservant stands behind, bewildered. Only these people: Fabrice, the Archbishop and the old manservant; no other people. Draw only the people and things named here; no other people.",
+  "check": "시계 숫자 읽히지 않게. 보랏빛 양말이 보이도록.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il aperçut les bas violets et entendit le nom Fabrice del Dongo« »Un del Dongo attendre dans mon antichambre!« (ch7)"
+ },
+ {
+  "id": "p10704",
+  "at": 4,
+  "to": 4,
+  "alt": "대공이 집무실에서 글 모르는 병사 카를로네에게 익명의 편지를 받아쓰게 한다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The Prince's private cabinet in the ducal palace of Parma (gilded state rooms in an old-fashioned etiquette, velvet chairs, tall mirrors and candelabra), noon, shutters half closed. Ranuce-Ernest IV, Prince of Parma (a tall, somewhat heavy sovereign with faded-blond hair, moustaches and enormous whiskers, a small nose, an intelligent, firm bearing, in a uniform with a broad yellow sash of his order), in uniform, paces with his hands behind his back, dictating. At a small table sits Carlone, a burly common soldier of the Prince's guard in a plain uniform, laboriously writing with a quill, tongue between his teeth; the letter is not readable. Only these people: the Prince and the soldier Carlone; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글자 금지. 모스카는 없다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Il avait dans sa garde un simple soldat qui supportait le vin d’une admirable façon« »Cet heureux mortel n’a, dit-on, que vingt-trois ans« (ch7)"
+ },
+ {
+  "id": "p10705",
+  "at": 5,
+  "to": 5,
+  "alt": "불 꺼진 그림 회랑, 모스카 백작이 어둠 속을 세 시간째 서성인다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in the great picture gallery of the palace in Parma, no lights at all: only faint blue moonlight from tall windows falling across the parquet and the dim gilded frames of large old paintings whose subjects are lost in shadow. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast), alone, walks to and fro like a man beside himself, a crumpled letter in his hand. Only these people: Count Mosca; no other people. Draw only the people and things named here; no other people.",
+  "check": "촛불·등불 없음(»sans lumières«). 그림 속 인물·글자를 알아볼 수 있게 그리지 않는다(어두운 액자만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»courut s’enfermer dans la grande galerie de tableaux. Là enfin il put se livrer à toute sa fureur; là il passa la soirée sans lumières à se promener au hasard« »Cette phrase est du prince« (ch7)"
+ },
+ {
+  "id": "p10706",
+  "at": 6,
+  "to": 6,
+  "alt": "자정, 공작 부인과 파브리스가 웃으며 이야기하는 방 문가에서 모스카가 단검 손잡이를 움켜쥐고 서 있다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midnight in a small salon of the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind), lit by a single lamp on a table. In the lamplight Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl) and Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) sit close together talking and laughing, absorbed, not looking up. In the shadow near the door stands Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast), rigid, his hand clenched on the hilt of a dagger half hidden in his coat, its point catching the lamplight. Only these people: the Duchess, Fabrice and Count Mosca; no other people. Draw only the people and things named here; no other people.",
+  "check": "단검은 칼집·코트 안에서 끝만 빛남(겨누는 동작 금지). 등불 하나(불 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Le poignarder là devant elle, et me tuer après?« »la main serrée convulsivement autour du manche de son poignard« »Il faut éviter le sang« (ch7)"
+ },
+ {
+  "id": "p10707",
+  "at": 7,
+  "to": 7,
+  "alt": "한 시간 뒤의 작은 방, 모스카가 금화를 보이며 겁먹은 하녀 셰키나를 다그친다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The next day, a small plain room in a house in Parma. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast) has entered unexpectedly and stands over Chékina, the Duchess's favourite young maid (a young Italian lady's maid of the 1820s in a plain dress, apron and cap), who shrinks back against the wall, frightened; on the table between them lies a little heap of gold coins. Only these people: Mosca and Chékina; no other people. Draw only the people and things named here; no other people.",
+  "check": "하녀의 약혼자(시종)는 그리지 않는다. 위협은 말로만(손대지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»une jeune fille nommée Chékina, l’une des femmes de chambre de la duchesse et sa favorite« »non, pas encore, mais il baise souvent les mains de Madame, en riant il est vrai, mais avec transport« (ch7)"
+ },
+ {
+  "id": "p10708",
+  "at": 8,
+  "to": 8,
+  "alt": "해 질 녘 파르마 거리, 궁정과 대주교궁을 오가던 파브리스가 웃음을 잃고 혼자 걷는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Parma, a few days later, evening light on a quiet arcaded street of ochre houses, long shadows, a church dome beyond. Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) walks alone under the arcade, head bowed, thoughtful and unhappy. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "행인 없음. 해 원반 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Elle croira que je manque d’amour pour elle, tandis que c’est l’amour qui manque en moi« (ch7)"
+ }
+]

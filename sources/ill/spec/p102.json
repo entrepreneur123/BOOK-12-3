@@ -1,0 +1,192 @@
+[
+ {
+  "id": "p10200",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 그리안타 종탑 꼭대기 판자 오두막에서 늙은 블라네스 신부가 마분지 망원경으로 별을 본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "shots": {},
+  "scene": "Night, a clear starry sky over Lake Como. the ancient bell tower of the little church of Grianta (a tall square stone campanile above a small village square, a long narrow window on its second storey, at the top a plank-built cage that serves the old priest as an observatory, with great bells below it) seen from below and a little to the side; at its top, in the plank-built cage open to the sky, the Abbé Blanès, parish priest of Grianta (a very old, thin village priest of over eighty in a worn black cassock, sitting in his wooden armchair) leans to a long telescope made of a cardboard tube pointed at the stars, papers and playing cards scribbled with figures on a shelf beside him. Below, the dark village roofs and the faint pale lake. Only these people: the Abbé Blanès; no other people. Draw only the people and things named here; no other people.",
+  "check": "신부는 작게(종탑 꼭대기). 별은 둔한 점 몇 개. 아이 파브리스는 이 그림에 없다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il n’avait d’autre instrument qu’une longue lunette à tuyau de carton« »Que sais-je de plus sur un cheval, disait-il à Fabrice, depuis qu’on m’a appris qu’en latin il s’appelle equus?« (ch2)"
+ },
+ {
+  "id": "p10201",
+  "at": 1,
+  "to": 1,
+  "alt": "새벽 전 어둠, 호숫가에서 꼬마 대장 파브리스와 마을 아이들이 작은 열쇠로 배의 자물쇠를 연다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Pitch-dark, stormy night an hour before dawn on the shore of Lake Como near Grianta. Fishing boats chained to iron rings on a stone landing. Fabrice del Dongo as a boy of eleven or twelve at Grianta (a slight, pale Lombard boy with chestnut hair, in a plain short country jacket and breeches), the ringleader, kneels at a padlock with a little key while four or five village boys of Grianta and Cadenabbia in ragged shirts crowd close, one holding the boat steady; the lake beyond is black and choppy, wind pulling at their shirts, heavy cloud. On the left a crow flaps away low over the water. Only these people: Fabrice and the village boys; no other people. Draw only the people and things named here; no other people.",
+  "check": "까마귀는 화면 왼쪽으로 난다(나쁜 징조). 신부는 물가에 없다. 비는 원문에 없음(바람·구름만). 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ces enfants s’étaient procuré quelques petites clefs, et quand la nuit était bien noire, ils essayaient d’ouvrir les cadenas« »On choisissait les temps d’orage; et, pour ces parties hasardeuses, on s’embarquait le matin, une heure avant l’aube« (ch2)"
+ },
+ {
+  "id": "p10202",
+  "at": 2,
+  "to": 2,
+  "alt": "1814년, 오스트리아군이 밀라노로 돌아오는 것을 수놓은 예복의 델 동고 후작이 발코니에서 흐뭇하게 내려다본다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Milan, spring of 1814, daytime. From a balcony of a palazzo the Marquis del Dongo (a stiff, grave Milanese nobleman with powdered hair, in an old-fashioned embroidered chamberlain's coat hung with the plaques and ribbons of his orders) looks down with grave satisfaction on a long column of Austrian infantry in white coats marching back into the city along the street below, small and orderly. Behind him, in the room, the windows are hung with dark curtains. Only these people: the Marquis and the distant Austrian soldiers; no other people. Draw only the people and things named here; no other people.",
+  "check": "프리나의 죽음(우산 형벌)·피에트라네라의 결투는 그리지 않는다. 오스트리아 보병은 흰 군복(1814년 관습).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Enfin, après quatorze années d’attente, il eut cette joie inexprimable de voir les troupes autrichiennes rentrer dans Milan« (ch2)"
+ },
+ {
+  "id": "p10203",
+  "at": 3,
+  "to": 3,
+  "alt": "꼭대기 층 작은 방, 상복의 지나가 뜯지 않은 청혼 편지를 하인에게 돌려보낸다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Milan, autumn of 1814, a grey afternoon. Two small rooms high up under the roof of a town house: bare walls, a narrow window with a view of roofs, a few good pieces of furniture left. Gina, the widowed Countess Pietranera at thirty-one (a beautiful, vivid Milanese noblewoman in a plain black high-waisted mourning gown of 1814) stands erect by the table and hands back to an elderly servant a sealed letter, unopened, its seal intact. Proud, calm, poor. Only these people: Gina and the elderly servant; no other people. Draw only the people and things named here; no other people.",
+  "check": "리메르카티는 그리지 않는다. 편지는 봉인이 그대로. 하인을 모두 내보냈으므로 이 하인은 편지를 가져온 남의 집 하인(나이 든 남자, 수수한 옷).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Figurez-vous que vous ne m’avez jamais connue« »Ce courage ridicule qu’on appelle résignation … n’était point à l’usage de la comtesse« (ch2)"
+ },
+ {
+  "id": "p10204",
+  "at": 4,
+  "to": 4,
+  "alt": "코모 호수 위 작은 배에서 상복의 지나와 소년 파브리스가 나무 사이 마을 종탑과 눈 덮인 알프스를 바라본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Late summer of 1814, a calm golden evening on Lake Como seen from the shore near Grianta and Cadenabbia (a long deep-blue lake between steep wooded hills with chestnut and wild cherry trees, little villages and church towers half hidden in the trees, and beyond the hills the snow-covered peaks of the Alps). A small rowing boat glides close to the shore; in it Gina, the widowed Countess Pietranera at thirty-one (a beautiful, vivid Milanese noblewoman in a plain black high-waisted mourning gown of 1814) sits in the stern, her face lifted towards a little church tower half hidden among chestnut trees on the hillside, as if listening to its bell; beside her Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots) rests on the oars. A boatman rows. Only these people: Gina, Fabrice and the boatman; no other people. Draw only the people and things named here; no other people.",
+  "check": "후작 부인과의 포옹(문단 앞부분)은 그리지 않고 호수 산책만. 종소리는 그림에 표시하지 않음. 해 원반·노을 반사 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»La vie s’enfuit, ne te montre donc point si difficile envers le bonheur qui se présente, hâte-toi de jouir« (ch2)"
+ },
+ {
+  "id": "p10205",
+  "at": 5,
+  "to": 5,
+  "alt": "폭풍 치는 호수, 지나가 배에서 바위로 뛰다 물에 빠지고 파브리스가 뒤따라 뛰어든다",
+  "tr": "push",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A sudden storm on Lake Como in autumn of 1814: dark sky, gusts sweeping down from the mountain gorges, the lake whipped into white-crested waves. In the middle of the lake a bare rock no bigger than a small room. Gina, the widowed Countess Pietranera at thirty-one (a beautiful, vivid Milanese noblewoman in a plain black high-waisted mourning gown of 1814), her black dress soaked, has just fallen into the water between the rock and a tossing boat; Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots) leaps from the boat after her. Two boatmen cling to the oars. Seen from a little distance, figures small against the waves. Only these people: Gina, Fabrice and two boatmen; no other people. Draw only the people and things named here; no other people.",
+  "check": "비는 원문에 없음(바람·천둥·파도). 얼굴 작게. 익사·공포보다 활기. 아스카니오 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»La comtesse voulut débarquer au milieu de l’ouragan et des coups de tonnerre; elle prétendait que, placée sur un rocher isolé au milieu du lac, et grand comme une petite chambre, elle aurait un spectacle singulier« (ch2)"
+ },
+ {
+  "id": "p10206",
+  "at": 6,
+  "to": 6,
+  "alt": "1815년 3월 8일 새벽, 고모의 방에서 지나가 속옷장 깊이 숨겼던 진주 지갑을 파브리스에게 건넨다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Grianta castle, 8 March 1815, six in the morning, grey early light through a tall window over the lake. Gina's bedroom: a linen cupboard standing open. Gina, the widowed Countess Pietranera at thirty-one (a beautiful, vivid Milanese noblewoman in a plain black high-waisted mourning gown of 1814), a shawl over her black dress, tears on her cheeks, presses a small purse embroidered with pearls into the hands of Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots), who stands dressed for the road, eager. Only these people: Gina and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "새벽(촛불 없음). 후작은 다른 방 — 그리지 않는다. 지갑은 작게, 진주 몇 알.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Je pars, lui dit-il, je vais rejoindre l’Empereur« »une petite bourse ornée de perles; c’était tout ce qu’elle possédait au monde« (ch2)"
+ },
+ {
+  "id": "p10207",
+  "at": 7,
+  "to": 7,
+  "alt": "숲속 큰 샘가, 어머니가 심은 어린 마로니에에 돋은 작은 새잎을 파브리스가 들여다본다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early March 1815, a cool spring morning in the family forest two leagues from Grianta. Beside a great stone fountain basin stands a young horse-chestnut tree planted by his mother the winter he was born, beside the great fountain in the family forest, a slim sapling about the height of a man, on whose twigs the first small, pretty leaves have just opened. Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots) bends towards it, delighted, one hand lifting a twig. Bare trees around, thin grass. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "나무는 어린 묘목(9장에서는 큰 나무). 독수리는 그리지 않는다(전날 저녁 일). 바지(기압계 장수)도 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»tu sais ce jeune marronnier que ma mère, l’hiver de ma naissance, planta elle-même au bord de la grande fontaine dans notre forêt« »il avait des feuilles, de jolies petites feuilles déjà assez grandes!« (ch2)"
+ },
+ {
+  "id": "p10208",
+  "at": 8,
+  "to": 8,
+  "alt": "파리 튈르리 궁 마당의 아침 열병식, 군중 뒤편에서 파브리스가 발돋움하지만 황제는 보이지 않는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris, spring of 1815, a morning review in the great courtyard of the Tuileries palace: long ranks of French troops drawn up in the distance before the palace front, bayonets glinting dully. In the foreground, at the back of a crowd of Parisian onlookers, Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots) stands on tiptoe, straining to see over hats and shoulders. Only these people: the distant ranks of soldiers, the onlookers and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "황제(나폴레옹)는 그리지 않는다. 파브리스는 뒷모습 위주.",
+  "w": 1280,
+  "h": 853,
+  "src": "»A Paris, tous les matins, il allait dans la cour du château des Tuileries assister aux revues passées par Napoléon; mais jamais il ne put approcher de l’Empereur« »Là commencèrent les malheurs de Fabrice« (ch2)"
+ },
+ {
+  "id": "p10209",
+  "at": 9,
+  "to": 9,
+  "alt": "장대비 속 시골길, 죽은 경기병의 옷을 입은 파브리스가 농부에게서 볼품없는 말을 산다",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Belgium, 17 June 1815, midday under pouring rain. A muddy country lane between wet hedges and a farm gate. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), soaked, hands coins to a Flemish peasant in a smock and broad hat who holds the halter of a poor, bony horse; a hussar's sabre under Fabrice's arm. Grey sky, rain streaking, puddles. Only these people: Fabrice and the peasant; no other people. Draw only the people and things named here; no other people.",
+  "check": "비가 실제로 보임. 간수의 아내·감옥은 그리지 않는다. 말은 볼품없는 말(»rosse«). 제복 색을 지어내지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sur le midi, la pluie à verse continuant toujours, Fabrice entendit le bruit du canon« »on était à la veille de la bataille de Waterloo« (ch2)"
+ }
+]

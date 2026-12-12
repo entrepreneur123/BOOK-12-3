@@ -1,0 +1,114 @@
+[
+ {
+  "id": "bv0600",
+  "at": 0,
+  "to": 0,
+  "alt": "강가에 길게 드러누운 용빌라베, 물가에서 낮잠 자는 소치기 같은 골짜기 바닥의 읍",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.62
+  ],
+  "scene": "A mild grey day in early spring, Normandy in the 1830s–40s, seen from the top of a low hill road: the little market town of Yonville-l'Abbaye lying long and low along the bank of a small river at the bottom of a valley, meadows on the left bank, ploughed fields on the right, low hills, poplars, the church and the tiled roof of the market hall on its wooden posts in the square; a road at the foot of the slope crosses a bridge and runs straight between young aspens to the first houses; the low thatched houses with dark timbered plaster walls in yards full of scattered sheds and trees; far off, oak woods and a hillside streaked with long rust-red stripes. No people. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The village a long low line in the lower third.",
+  "check": "‘au fond d’une vallée qu’arrose la Rieule’(2598), ‘tout ce qui est à gauche est en herbage, tout ce qui est à droite est en labour’(2605–2607), ‘les chênes de la forêt d’Argueil, avec les escarpements de la côte Saint-Jean, rayés du haut en bas par de longues traînées rouges’(2616–2618), ‘On l’aperçoit de loin, tout couché en long sur la rive, comme un gardeur de vaches qui fait la sieste au bord de l’eau. Au bas de la côte, après le pont, commence une chaussée plantée de jeunes trembles’(2635–2638), 초가지붕·검은 목재 회벽(2643–2649). 이른 봄은 부부가 3월에 옴(2584)에서 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0601",
+  "at": 1,
+  "to": 1,
+  "alt": "황금사자 여관 부엌, 냄비를 젓는 르프랑수아 부인과 벽난로 앞에서 등을 덥히며 훈수를 두는 약제사 오메",
+  "tr": "fade",
+  "fx": "embers:80,58",
+  "amb": "fire",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "scene": "Early evening in March, Normandy in the 1830s–40s: the big kitchen of the Lion d'Or: a long kitchen table with piles of plates and quarters of raw mutton, saucepans on the fire, a wide fireplace with a blazing wood fire, a goldfinch in a wicker cage hanging above it. Madame Lefrançois, the widowed landlady of the Lion d'Or inn, a big woman with heavy shoulders and a red, perspiring face, in a dark dress, a white cap and a working apron, sleeves rolled up; her features plain and simply drawn sweats as she stirs her saucepans. Standing with his back to the blazing fireplace, warming himself, Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn talks and advises, perfectly pleased with himself, the goldfinch in its wicker cage hanging above his head. A servant girl hurries past with carafes. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Homais at the fireplace on the right.",
+  "check": "‘madame veuve Lefrançois, la maîtresse de cette auberge, était si fort affairée, qu’elle suait à grosses gouttes en remuant ses casseroles’(2738–2740), ‘le bois flambait, la braise craquait’(2747), ‘Un homme en pantoufles de peau verte … se chauffait le dos contre la cheminée … aussi calme dans la vie que le chardonneret suspendu au-dessus de sa tête, dans une cage d’osier’(2757–2762), 하녀 아르테미즈(2764). 비네·신부는 이 컷에 넣지 않음. 벽난로 불 → embers.",
+  "s": []
+ },
+ {
+  "id": "bv0602",
+  "at": 2,
+  "to": 2,
+  "alt": "황금사자 여관 문 앞에 멈춰 선 노란 승합마차 ‘제비’, 맨 먼저 내리는 엠마와 뒤따르는 뢰르",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Nightfall in March, Normandy in the 1830s–40s, on the square of Yonville in front of the Lion d'Or inn on the square at Yonville, over its big gate an old faded gilt lion with curly mane: the Hirondelle, the Yonville stagecoach: a yellow box carried on two huge wheels as high as its hood, small mud-spattered windows rattling in their frames, drawn by three horses, the first one in front of the other two has just stopped at the inn door, a lantern hanging at its side. Hivert, the coachman of the Hirondelle, in a heavy coachman's cape, a pipe in his mouth and a whip in his hand; his features plain and simply drawn on his box. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a travelling bonnet and shawl, her eyes red from crying, steps down first; behind her Félicité, the Bovarys' maid, a girl of fourteen to sixteen in a plain dress, an apron and a white cap; her features plain and simply drawn and Monsieur Lheureux, the draper and moneylender, a middle-aged man with a fat, soft, beardless face tinted like weak liquorice water, white hair, small sharp black eyes, always standing half-bowed as if greeting or inviting, in a dark coat; his features plain and simply drawn, who leans toward her as if consoling her. A few townspeople, small, at the edge of the square. No dog. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘l’Hirondelle enfin s’arrêta devant la porte. C’était un coffre jaune porté par deux grandes roues’(2928–2930), ‘Emma descendit la première, puis Félicité, M. Lheureux, une nourrice’(2970–2971), ‘Emma avait pleuré, s’était emportée … M. Lheureux, marchand d’étoffes, qui se trouvait avec elle dans la voiture, avait essayé de la consoler’(2954–2956). 그레이하운드는 달아나 없음 → 개를 그리지 않음. 시각: ‘aux dernières lueurs du crépuscule’(2866) 뒤에 도착(2928).",
+  "s": []
+ },
+ {
+  "id": "bv0603",
+  "at": 3,
+  "to": 3,
+  "alt": "여관 부엌 벽난로에 검은 반장화 신은 발을 내밀어 녹이는 엠마, 맞은편에서 말없이 바라보는 금발 청년 레옹",
+  "tr": "push",
+  "fx": "embers:50,62",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Evening in March, Normandy in the 1830s–40s, in the kitchen of the Lion d'Or by the wide fireplace, where a leg of mutton turns on the spit over a bright wood fire: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn holds her skirt up to the ankle with two fingertips and stretches toward the flame one foot in a black ankle boot; the firelight shines through her dress and on her face, her eyes blinking. On the other side of the fireplace Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn looks at her in silence. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them. The fire at the centre, Emma at the left, Léon at the right.",
+  "check": "‘Madame Bovary, quand elle fut dans la cuisine, s’approcha de la cheminée. Du bout de ses deux doigts, elle prit sa robe à la hauteur du genou … elle tendit à la flamme, par-dessus le gigot qui tournait, son pied chaussé d’une bottine noire. Le feu l’éclairait en entier’(2978–2984), ‘De l’autre côté de la cheminée, un jeune homme à chevelure blonde la regardait silencieusement’(2989–2990). 저녁상 대화는 그리지 않음. 벽난로 불 → embers.",
+  "s": []
+ },
+ {
+  "id": "bv0604",
+  "at": 4,
+  "to": 4,
+  "alt": "커튼 없는 새집 침실, 흩어진 가구 너머 달빛 속에 김을 올리는 안개 낀 풀밭",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "scene": "Late at night in March, Normandy in the 1830s–40s, in the upstairs bedroom of the doctor's new house at Yonville: bare new walls, a pale whitish light coming through curtainless windows; through them the tops of trees and, farther, the meadow half drowned in mist, smoking in the moonlight along the course of the river. In the middle of the room furniture lies in a heap: drawers of a chest, bottles, curtain rods, gilt poles, mattresses on chairs, basins on the floor. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in her travelling shawl, stands alone at the window, seen from behind. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Emma, dès le vestibule, sentit tomber sur ses épaules, comme un linge humide, le froid du plâtre. Les murs étaient neufs … Dans la chambre, au premier, un jour blanchâtre passait par les fenêtres sans rideaux. On entrevoyait des cimes d’arbres, et plus loin la prairie, à demi noyée dans le brouillard, qui fumait au clair de lune … il y avait des tiroirs de commode, des bouteilles, des tringles, des bâtons dorés avec des matelas sur des chaises et des cuvettes sur le parquet’(3214–3224). 마구간지기의 등불 배웅(원고)은 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0605",
+  "at": 5,
+  "to": 5,
+  "alt": "일요일 해 뜰 녘의 침실, 고개를 벽 쪽으로 돌린 엠마와 갓난아기를 안고 선 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "About six o'clock on a Sunday morning, at sunrise, Normandy in the 1830s–40s, the first pale light in the Bovarys' bedroom at Yonville: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn lies in bed exhausted, her face turned away toward the wall, her black hair loose on the pillow. At the foot of the bed Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in his shirtsleeves, holds Berthe, the Bovarys' baby daughter, asleep, swaddled in white and looks toward his wife. A quiet, modest scene; nothing of the birth itself is shown. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Elle accoucha un dimanche, vers six heures, au soleil levant. — C’est une fille! dit Charles. Elle tourna la tête et s’évanouit.’(3355–3357). 출산 자체·피는 그리지 않음. 아기를 안은 샤를은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0606",
+  "at": 6,
+  "to": 6,
+  "alt": "한여름 정오의 강가 오솔길, 양산을 든 엠마와 레옹이 정원 담장 아래를 나란히 걸어 돌아온다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.6
+  ],
+  "scene": "A hot summer noon, Normandy in the 1830s–40s, under a hard blue sky: a path along the little river at Yonville; on one side the backs of garden walls of brick topped with broken glass, wallflowers growing in the cracks, honeysuckle and clematis hanging over, little flights of steps going down to the water; the clear cold river with long weeds bending in the current, old pollarded willows; beyond, the empty meadow. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a bonnet, holds an open parasol and with its edge brushes the faded flowers on the wall as she passes; beside her walks Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn, a bundle of papers under his arm. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The two figures at the left of centre on the path.",
+  "check": "‘Il était midi; les maisons avaient leurs volets fermés, et les toits d’ardoises, qui reluisaient sous la lumière âpre du ciel bleu’(3445–3446), ‘M. Léon sortit d’une porte voisine avec une liasse de papiers sous son bras’(3451–3452), ‘Ils s’en revinrent à Yonville en suivant le bord de l’eau … les murs des jardins, qui avaient un escalier de quelques marches descendant à la rivière … de grandes herbes minces … les vieux saules ébranchés … la prairie semblait vide’(3571–3585), ‘Les murs des jardins, garnis à leur chaperon de morceaux de bouteilles … des ravenelles … du bord de son ombrelle déployée’(3588–3593). 유모 집·롤레 부인은 이 컷에 넣지 않음.",
+  "s": []
+ }
+]
