@@ -361,83 +361,87 @@
   },
   "hol_mars": {
    "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 10월 30일 녹음(매트릭스 AX197-98), Columbia L 1528, 1924년 2월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
    "file": "app/music/hol_mars.mp4",
    "movement": "화성, 전쟁을 가져오는 자",
    "cut_s": [
     0,
-    368.6
-   ],
-   "out": {
-    "lufs": -20.1,
-    "true_peak_dbtp": -1.3
-   },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
-  },
-  "hol_venus": {
-   "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
-   "file": "app/music/hol_venus.mp4",
-   "movement": "금성, 평화를 가져오는 자",
-   "cut_s": [
-    370.1,
-    809.0
+    385.5
    ],
    "out": {
     "lufs": -19.9,
-    "true_peak_dbtp": -2.5
+    "sample_peak_dbfs": -4.5
    },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
   },
-  "hol_saturn": {
+  "hol_venus": {
    "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
-   "file": "app/music/hol_saturn.mp4",
-   "movement": "토성, 노년을 가져오는 자",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 8월 23일 녹음(매트릭스 AX136-37), Columbia L 1499, 1923년 11월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
+   "file": "app/music/hol_venus.mp4",
+   "movement": "금성, 평화를 가져오는 자",
    "cut_s": [
-    1445.0,
-    1869.5
+    385.5,
+    863.0
    ],
    "out": {
     "lufs": -20.0,
-    "true_peak_dbtp": -2.4
+    "sample_peak_dbfs": -4.3
    },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
+  },
+  "hol_saturn": {
+   "book": "n1984",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 10월 30일 녹음(매트릭스 AX199-200), Columbia L 1532, 1924년 3월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
+   "file": "app/music/hol_saturn.mp4",
+   "movement": "토성, 노년을 가져오는 자",
+   "cut_s": [
+    1520.5,
+    1965.0
+   ],
+   "out": {
+    "lufs": -19.9,
+    "sample_peak_dbfs": -4.5
+   },
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
   },
   "hol_neptune": {
    "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 11월 6일 녹음(매트릭스 AX205-6, 여성 합창), Columbia L 1542, 1924년 4월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
    "file": "app/music/hol_neptune.mp4",
    "movement": "해왕성, 신비로운 자",
    "cut_s": [
-    2276.3,
-    2569.0
+    2336.0,
+    2690.4
    ],
    "out": {
-    "lufs": -20.2,
-    "true_peak_dbtp": -1.5
+    "lufs": -20.1,
+    "sample_peak_dbfs": -4.2
    },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
   },
   "sd_aria": {
    "book": "siddhartha",
