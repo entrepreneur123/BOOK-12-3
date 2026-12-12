@@ -1,0 +1,34 @@
+{
+ "_note": "『마담 보바리』 책 소개·책을 덮으며의 바깥 사실 출처(2026-12-12, 쓴 사람이 아닌 하위 작업자가 웹으로 확인).",
+ "flaubert_life": {
+  "claim": "1821년 루앙에서 태어나 1880년 크루아세에서 세상을 떠남",
+  "src": "https://fr.wikipedia.org/wiki/Gustave_Flaubert",
+  "quote": "né à Rouen le 12 décembre 1821 … mort à Croisset, lieu-dit de la commune de Canteleu, le 8 mai 1880"
+ },
+ "publication": {
+  "claim": "1856년 『르뷔 드 파리』 연재, 1857년 책",
+  "src": "https://fr.wikipedia.org/wiki/Madame_Bovary",
+  "quote": "publié dans la Revue de Paris du 1er octobre au 15 décembre 1856 … édité en deux volumes le 15 avril 1857 chez Michel Lévy frères"
+ },
+ "trial": {
+  "claim": "1857년 초 공중도덕과 종교를 해쳤다는 혐의로 재판, 2월 무죄",
+  "src": [
+   "https://fr.wikisource.org/wiki/Madame_Bovary/Procès_intenté_à_l’auteur/Jugement",
+   "https://fr.wikipedia.org/wiki/Madame_Bovary"
+  ],
+  "quote": "Le tribunal les acquitte de la prévention portée contre eux (7 février); « outrage à la morale publique et religieuse et aux bonnes mœurs »",
+  "note": "심리 날짜는 1월 29일·31일로 출처가 갈려 본문에 날짜를 쓰지 않음"
+ },
+ "senard": {
+  "claim": "세나르가 그 재판의 변호인",
+  "src": "https://fr.wikipedia.org/wiki/Jules_Senard",
+  "quote": "En 1857, il défend Gustave Flaubert et Léon Laurent-Pichat",
+  "dedication": "원전 헌사: «En passant par votre magnifique plaidoirie, mon œuvre a acquis pour moi-même comme une autorité imprévue» … «Paris, 12 avril 1857»"
+ },
+ "bouilhet": {
+  "claim": "루이 부예는 플로베르의 오랜 친구인 시인",
+  "src": "https://fr.wikipedia.org/wiki/Louis_Bouilhet",
+  "quote": "Poète, dramaturge … son condisciple puis ami intime Gustave Flaubert",
+  "dedication": "원전: «À Louis Bouilhet»"
+ }
+}
