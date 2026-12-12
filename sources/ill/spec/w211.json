@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w21100",
+  "at": 0,
+  "to": 0,
+  "alt": "나탈리에의 집 정원, 덤불에서 걸어 나오는 쾌활한 금발 청년 프리드리히와 놀라는 빌헬름, 편지를 든 로타리오와 일행",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day as Mignon's death, the garden of Natalie's house (time of day not stated). Out of a nearby shrubbery steps Friedrich, Natalie's youngest brother, once Philine's serving boy (a pleasant, cheerful young man with blond hair, in a gentleman's travelling coat of the 1780s), laughing and bowing; Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) starts in astonishment; Lothario, Natalie's elder brother (a well-made nobleman of the 1780s in boots and a plain frock-coat, fully recovered from his wound, with the calm air of a man who knows what he has to do) holds an opened letter; Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s), Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) and the Abbé (a cleric of uncertain origin who is taken for a French clergyman, in a plain black clerical coat and white bands of the 1780s) stand together on the garden path, turning toward the newcomer. Wide view of the garden. Only these people: Friedrich, Wilhelm, Lothario, Natalie, Therese, Jarno, the Abbé; no other people. Draw only the people and things named here; no other people.",
+  "check": "심부름꾼(화려한 제복)은 이미 물러감 — 그리지 않음. 편지 서명 글씨 금지. 상복 근거는 원전에 없음 — 검은 상복으로 바꾸지 않음. 미뇽은 이 그림에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»›Getroffen, schöne und weise Schwester!‹ rief jemand aus einem nahen Busche, und zugleich trat ein angenehmer, heiterer junger Mann hervor; Wilhelm konnte sich kaum eines Schreies enthalten … ›unser blonder Schelm‹« »Lothario, der den Brief gelesen hatte« (B8 K6)"
+ },
+ {
+  "id": "w21101",
+  "at": 1,
+  "to": 1,
+  "alt": "빌헬름의 방 창가에서 필리네의 분칼을 집어 들고 웃는 프리드리히, 당황한 빌헬름",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, Wilhelm's room in Natalie's house. At the window Friedrich, Natalie's youngest brother, once Philine's serving boy (a pleasant, cheerful young man with blond hair, in a gentleman's travelling coat of the 1780s) has picked up a small powder-knife lying on the sill and holds it up, laughing, teasing; Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) turns away, embarrassed. Medium view. Only these people: Friedrich, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "분칼의 새긴 글귀(Gedenke mein)는 읽히지 않게. 필리네·붉은 장교는 그리지 않음(말로만). 칼날이 아니라 작은 분 바르는 칼.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Kaum war Friedrich auf Wilhelms Zimmer gekommen, als er im Fenster ein Pudermesser liegen fand mit der Inschrift: ›Gedenke mein‹« (B8 K6)"
+ },
+ {
+  "id": "w21102",
+  "at": 2,
+  "to": 2,
+  "alt": "나들이 길, 들판에서 빌헬름에게 증거 서류를 건네는 야르노",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days later, an outing in the pleasant countryside round Natalie's house (time of day not stated). Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) holds out a bundle of papers to Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s), who does not take them eagerly but raises an open hand, renouncing. Open landscape view, two figures in the middle ground. Only these people: Jarno, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "아베의 이야기(테레제 출생)는 그리지 않음. 서류 글씨 읽히지 않게. 말·마차 없음(도보로 둠).",
+  "w": 1280,
+  "h": 853,
+  "src": "»auch bot die Gegend so manche Reize dar, daß man sich gern darin teils einzeln, teils zusammen, zu Pferde, zu Wagen oder zu Fuße umsah. Jarno richtete bei einer solchen Gelegenheit seinen Auftrag an Wilhelmen aus, legte ihm die Papiere vor« »Ihre Neigung ist mir entwendet« (B8 K6)"
+ },
+ {
+  "id": "w21103",
+  "at": 3,
+  "to": 3,
+  "alt": "함께 앉은 나탈리에와 빌헬름에게 아메리카로 건너간다고 말하는 야르노",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Another day, time not stated; a sitting room in Natalie's house. Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) and Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) sit together; Jarno, thoughtful, leans forward and speaks; Wilhelm smiles in disbelief; Natalie listens quietly. Medium view. Only these people: Natalie, Jarno, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "지도·지구의·배를 그리지 않음(말로만). 리디에·프리드리히·아베는 이 그림에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Einst saßen Natalie, Jarno und Wilhelm zusammen … ›Sie werden mich nicht lange mehr sehen, denn ich bin im Begriff, nach Amerika überzuschiffen.‹« (B8 K7)"
+ },
+ {
+  "id": "w21104",
+  "at": 4,
+  "to": 4,
+  "alt": "홀로 남아 창가에 기대 마음을 마주하는 빌헬름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Time of day not stated; a quiet room in Natalie's house. Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) stands alone by a window, one hand pressed to his brow, deep in thought, admitting to himself what he feels. Through the window only the garden trees. Medium view, a single figure. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "지난 사랑들(마리아네·필리네·아우렐리에·테레제)은 그리지 않음 — 생각 속. 나탈리에도 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»›Ja‹, sagte er zu sich selbst, indem er sich allein fand, ›gestehe dir nur, du liebst sie‹« »ängstlich ist es, immer zu suchen, aber viel ängstlicher, gefunden zu haben und verlassen zu müssen« (B8 K7)"
+ },
+ {
+  "id": "w21105",
+  "at": 5,
+  "to": 5,
+  "alt": "모두 잠든 밤, 할아버지의 옛 조각상과 흉상 사이 계단참을 홀로 서성이는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night; the whole house asleep. the entrance of Natalie's house at night: a broad, gentle staircase lit by a hanging, dazzling lantern, dividing in two where it turns at the top, marble statues and busts set on pedestals and in niches, among them a Muse with a restored arm and newly set-in pieces of drapery; through an open door, the anteroom wall with the large old painting of the sick king's son: a young prince lying ill in bed, his crowned, bearded father grieving at the foot of the bed, a beautiful modest young woman entering, a physician beside them, small and dim. Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) wanders alone among his grandfather's old statues and busts, pausing before one as if he could neither grasp nor leave it. Faint night light (the source names no lamp). Wide, quiet view. Only these people: Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "밤 근거 »Wenn alles schlief, ging er in dem Hause hin und her«. 펠릭스 장난감·후작 도착은 같은 문단이지만 이 그림에는 넣지 않음. 유령처럼 흐리게 그리지 않음(비유). 그림 속 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn alles schlief, ging er in dem Hause hin und her. Die Gegenwart der alten, bekannten Kunstwerke zog ihn an und stieß ihn ab … Diese Kunstwerke, die sein Vater verkauft hatte« (B8 K7)"
+ }
+]
