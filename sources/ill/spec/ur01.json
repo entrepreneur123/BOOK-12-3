@@ -1,0 +1,192 @@
+[
+ {
+  "id": "ur0100",
+  "at": 0,
+  "to": 0,
+  "alt": "작은 집과 뜰 앞에서 싸구려 시가를 문 중개상 요제프 기벤라트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Ordinary daylight, no season named. In front of {{father}}'s small house with a tiny garden in {{town}}, {{father}} stands with a cheap cigar, a plain, self-satisfied citizen. Props: cigar; no books. Only him. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein kleines Wohnhaus mit Gärtchen« »Er rauchte zur Arbeit billige Zigarren« »eine breite, gesunde Figur«"
+ },
+ {
+  "id": "ur0101",
+  "at": 1,
+  "to": 1,
+  "alt": "다른 아이들 사이를 섬세하고 외따로 걷는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Daylight in a lane of the old town {{town}}. A few ordinary schoolboys of about fourteen loiter together; apart from them walks {{hans}} (state: school days before the exam, plain school clothes), his serious eyes and fine bearing setting him off. Only Hans and these few boys. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»wie fein und abgesondert er zwischen den andern herumlief« »die ernsthaften Augen und die gescheite Stirn und das Feine im Gang«"
+ },
+ {
+  "id": "ur0102",
+  "at": 2,
+  "to": 2,
+  "alt": "검푸른 전나무 산 사이 좁은 골짜기의 오래된 작은 마을",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Wide landscape, clear day. {{town}} seen from the slope above: the old little town in its narrow, deeply cut valley, the river {{river}} winding through, blue-black fir-covered mountains close around. Tiny, no recognizable figures. No people. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das kleine Schwarzwaldnest« »das alte Nest, das in seinen acht bis neun Jahrhunderten« »die nahen, blauschwarzen Tannenberge« (1장) »In dem engen, tief eingeschnittenen und gewundenen Flußtal« (2장)"
+ },
+ {
+  "id": "ur0103",
+  "at": 3,
+  "to": 3,
+  "alt": "밤늦게 램프 아래 그리스어·라틴어 책을 붙든 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Late night, around eleven or twelve; light only from one oil lamp. {{hans}} (state: overtired, pale, bluish rings under the eyes, plain shirt and waistcoat) sits at a small table bent over Greek and Latin books, dictionaries and slips of vocabulary. In the dark doorway behind, {{father}}, half in shadow, looks on with satisfied pride. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»am spätern Abend bei traulichem Lampenlicht zu Hause« »bis elf, bis zwölf und gelegentlich noch darüber« »Der Vater grollte ein wenig über den maßlosen Ölverbrauch, sah dies Studieren aber doch mit wohlgefälligem Stolze an«"
+ },
+ {
+  "id": "ur0104",
+  "at": 4,
+  "to": 4,
+  "alt": "여윈 팔을 늘어뜨린 지친 한스, 뒤에서 그를 두고 이야기하는 교장과 담임",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Daylight in a low old schoolroom. Foreground: {{hans}} (state: last week before the exam, delicate face, deep-set restless eyes, thin arms and hands hanging with a tired grace, plain school clothes). Behind him, by the door, {{rektor}} talks with {{klassenlehrer}}, both looking towards the boy. Only these three. Draw only the people and things named here; no other people.",
+  "check": "원작의 ‘보티첼리’ 비유는 화풍 지시가 아님(르네상스풍으로 그리지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»tiefliegende, unruhige Augen mit trüber Glut« »die ohnehin dünnen und hageren Arme und Hände hingen mit einer müden Grazie herab« »sagte der Klassenlehrer einmal zum Rektor«"
+ },
+ {
+  "id": "ur0105",
+  "at": 5,
+  "to": 5,
+  "alt": "늦은 오후 뜨거운 햇빛, 보리수와 두 샘이 있는 장터 광장을 걷는 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Hot late-afternoon sunlight, summer heat. {{hans}} (state: plain school clothes, no books, a little headache) steps out of the schoolhouse onto the market square of {{town}}: the big lindens on the church hill glowing dully, both big fountains splashing and glinting, the old town hall, an irregular line of roofs and close blue-black fir mountains looking over them. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die großen Kirchberglinden glänzten matt im heißen Sonnenlicht des Spätnachmittags« »auf dem Marktplatz plätscherten und blinkten beide großen Brunnen« »über die unregelmäßige Linie der Dächerflucht schauten die nahen, blauschwarzen Tannenberge herein« »am alten Rathaus vorüber«"
+ },
+ {
+  "id": "ur0106",
+  "at": 6,
+  "to": 6,
+  "alt": "옛 다리 난간에 앉아 호수처럼 고요한 초록 강을 내려다보는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Late afternoon, warm, a few light clouds mirrored in the water. {{hans}} (state: plain school clothes, no fishing rod) sits on the broad parapet of the old bridge of {{town}}, beside the small Gothic bridge chapel, looking down at {{river}}: deep, green and still as a lake, pointed willow branches hanging into the water, the weir and the mill a little way off. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»setzte sich schließlich auf die breite Brüstung« »die kleine gotische Brückenkapelle« »wo der Fluß tief, grün und still wie ein See stand und wo die gebogenen, spitzen Weidenäste bis ins Wasser hinabhingen« »ein paar helle Wolken spiegelten sich undeutlich in der grünen Fläche«"
+ },
+ {
+  "id": "ur0107",
+  "at": 7,
+  "to": 7,
+  "alt": "다리 곁에서 한스의 어깨를 붙잡는 구두장이 플라이크",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Late afternoon, near the old bridge of {{town}}. {{flaig}} (state: Sunday-plain street clothes and his cap, no apron) has just laid a strong hand on the shoulder of {{hans}} (state: plain school clothes), who turns, startled; Flaig looks at him kindly and with concern. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»als eine kräftige Hand ihn an der Schulter faßte und eine freundliche Männerstimme ihn anredete« »wie besorgt und gütig ihn dieser von oben beschaute«"
+ },
+ {
+  "id": "ur0108",
+  "at": 8,
+  "to": 8,
+  "alt": "비탈진 뜰, 해 질 녘 손도끼로 옛 토끼장을 부수는 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Evening, the sun close to the mountain rim, cloud shadows running over the valley. In the small sloping garden behind the house: a rotten old garden shed with an empty plank rabbit hutch; {{hans}} (state: plain school clothes, thin arms) swings a small hatchet and smashes the hutch, laths flying apart, bent nails. A collapsed little rockery in the wall corner. At an upper window of the house, small, {{father}} leans out calling. Only these two. Draw only the people and things named here; no other people.",
+  "check": "물레바퀴는 이미 울타리 너머로 던져 화면에 없음. 아우구스트는 기억 속 인물이라 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in den kleinen, abschüssigen Garten« »ein morsches, längst nicht mehr benutztes Gartenhäuschen« »die Tropfsteingruppe in der Mauerecke war zusammengefallen« »die Sonne stand schon nahe am Bergrand« »holte er aus der Remise das Handbeil ... hieb den Kaninchenstall in hundert Stücke« »rief der Vater vom Fenster her«"
+ },
+ {
+  "id": "ur0109",
+  "at": 9,
+  "to": 9,
+  "alt": "양조장 곁에 매인 뗏목의 버들가지 더미에 누운 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Early evening before supper, warm. Upstream along the bank of {{river}}, near the brewery, two log rafts lie tied up; {{hans}} (state: plain school clothes, tired) lies on his back on a heap of willow branches on the loose floating logs, eyes half closed, dreaming. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Draußen in der Nähe der Brauerei standen zwei Flöße angebunden« »Er sprang auf die losen, schwimmenden Stämme hinüber, legte sich auf einen Weidenhaufen« »Müd und verdrossen kam er zum Nachtessen heim«"
+ }
+]

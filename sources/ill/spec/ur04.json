@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ur0400",
+  "at": 0,
+  "to": 0,
+  "alt": "9월 낮, 숲 언덕 사이 마울브론 수도원의 고요한 앞마당과 ‘낙원’ 현관의 교회",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Early autumn, a mild September day, soft daylight. {{maulbronn}} The wide square lies still and empty, the trees' shadows on the ground. No people. Draw only the things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»zwischen waldigen Hügeln und kleinen stillen Seen das große Zisterzienserkloster Maulbronn« »auf einen weiten und sehr stillen Platz. Ein Brunnen läuft dort« »Paradies genannt« »Der weite Vorplatz liegt still und leer und spielt im Schlaf mit den Schatten seiner Bäume« »durch die milde Septemberluft«"
+ },
+ {
+  "id": "ur0401",
+  "at": 1,
+  "to": 1,
+  "alt": "입학 날, 벽장이 늘어선 복도에서 어머니들과 짐을 푸는 소년들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same September day, daylight from tall monastery windows. A long monastery corridor lined with numbered built-in wall cupboards; trunks and baskets standing about. {{seminarists}} kneel on the floor with their mothers unpacking: shirts being folded, books stacked, boots and slippers set in rows, tin washbasins with scratched names. Mothers (women of about 1900 in long dark skirts and high-necked blouses) smooth out clothes; a plump comfortable woman sits on a high trunk; a few fathers in dark suits stand by, one looking at his pocket watch. {{hans}} {{hans_seminar}} stands a little apart watching the mothers. Draw only the people and things named here; no other people.",
+  "check": "한스의 어머니는 없다(원문: 어머니 없음). 한스 곁에 여자를 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In den großen, mit Wandschränken eingefaßten Korridoren ... standen Kisten und Körbe umher« »Söhne und Eltern knieten auspackend am Boden« »Stiefel und Pantoffeln in Reihen gestellt. ... Blecherne Waschbecken mit eingekratzten Namen« »sahen oft nach ihren Taschenuhren« »Eine dicke, behagliche Frau saß auf einer hohen Kiste« »er konnte doch eine große Zahl von fremden Müttern beobachten«"
+ },
+ {
+  "id": "ur0402",
+  "at": 2,
+  "to": 2,
+  "alt": "다 정리한 짐 곁에서 엄숙한 말을 늘어놓는 아버지와 말없는 한스, 창밖의 회랑",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day. By a deep window of the corridor: {{father}} in his best town suit speaks solemnly; {{hans}} {{hans_seminar}} listens silently, eyes lowered, embarrassed. Behind them through the window below lies the quiet old cloister with Gothic arches. A little to the side a pastor in a black frock coat stands smiling with amusement. The cupboard already neatly packed. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er war früher damit fertig als die meisten andern« »förderte eine kleine Blütenlese von weihevollen Redensarten zutage, die Hans verwundert und still entgegennahm, bis er einen danebenstehenden Pfarrer über die väterliche Rede belustigt lächeln sah« »schaute bald mit beklommener Neugierde durch die Fenster in den stillen Kreuzgang hinab«"
+ },
+ {
+  "id": "ur0403",
+  "at": 3,
+  "to": 3,
+  "alt": "첫날 밤, 헬라스 침실에 잠든 소년들과 창으로 드는 반달빛, 회랑 샘에 떨리는 달빛",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night, before midnight, a pale half moon; the ceiling oil lantern already extinguished. {{hellas}} Ten boys asleep in the narrow beds, cheeks pressed into striped pillows, linen blankets; one boy two beds away lies with the blanket pulled over his head. A few yellowish streaks and patches of moonlight fall through the three windows. Through the windows: old pointed roofs, towers and pinnacles under the half moon, its light trembling pale-gold in the great stone basin of the cloister fountain. Draw only the people and things named here; no other people.",
+  "check": "한스는 잠든 아이들 가운데 하나(구분하지 않아도 됨).",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein Viertel nach zehn Uhr vom Famulus gelöscht« »dort lag einer und weinte, den Teppich über den Kopf gezogen« »die Wange ins gestreifte Kissen gedrückt« »stieg ein blasser halber Mond herauf« »zitterte bleichgolden in der großen, edlen Schale des Kreuzgangbrunnens« »Ein paar gelbliche Streifen und Lichtflecke fielen auch durch die drei Fenster in den Schlafsaal der Stube Hellas«"
+ },
+ {
+  "id": "ur0404",
+  "at": 4,
+  "to": 4,
+  "alt": "이튿날 기도실의 입학식, 원장과 악수하며 받아들여지는 신학생",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next day, daylight in the high old oratorium of the monastery. Teachers stand in black frock coats. {{ephorus}} shakes hands with one boy who has stepped out in front of the rows. The other {{seminarists}} sit thoughtfully bent forward in rows of chairs; behind them the parents: mothers looking on smiling, fathers sitting upright, serious. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Am folgenden Tage fand der feierliche Aufnahmeakt im Oratorium statt. Die Lehrer standen in Gehröcken da, der Ephorus hielt eine Ansprache« »Die Mütter schauten sinnend und lächelnd auf ihre Söhne, die Väter hielten sich aufrecht« »trat vor die Reihen und ward vom Ephorus mit einem Handschlag aufgenommen«"
+ },
+ {
+  "id": "ur0405",
+  "at": 5,
+  "to": 5,
+  "alt": "헬라스 공부방, 바이올린을 끼고 떠드는 하일너와 반듯하게 앉은 하르트너",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, the Hellas study room: desks with numbered bookshelves, inkwells, standing lamps. {{heilner}} talks lively and gestures, a fine violin under his arm. At his desk sits {{hartner}}, upright and composed. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er redete viel und lebhaft, besaß eine schöne Violine« »Otto Hartner ... Er war breit und stattlich gewachsen und gut gekleidet« »sein numeriertes Büchergestell«"
+ },
+ {
+  "id": "ur0406",
+  "at": 6,
+  "to": 6,
+  "alt": "엄지로 귀를 막고 문법책에 파묻힌 루치우스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, the Hellas study room. {{lucius}} sits alone at his desk bent over a grammar book, both thumbs stopping his ears, calm and stubborn. Behind him, out of focus in plain paint, a few {{seminarists}} chatting idly. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»saß er still und gelassen über einer Grammatik, hatte die Ohren mit den Daumen zugestopft und lernte drauf los« »während die anderen sich langweilten, plauderten«"
+ },
+ {
+  "id": "ur0407",
+  "at": 7,
+  "to": 7,
+  "alt": "책상 앞에 홀로 앉아, 짝지어 가는 동기들을 바라보는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "In the Hellas study room. {{hans}} {{hans_seminar}} sits alone at his desk with an open book, looking up shyly towards two other {{seminarists}} who go off together, talking as friends, at the doorway. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»So blieb er fleißig am Pult verharren, litt aber Neid und Sehnsucht, wenn er andere sich ihrer Freundschaft freuen sah« »Wie ein schüchternes Mädchen blieb er sitzen und wartete«"
+ }
+]

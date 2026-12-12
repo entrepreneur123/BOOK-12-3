@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ur0900",
+  "at": 0,
+  "to": 0,
+  "alt": "한여름 저녁 강가, 물고기를 바라보는 한스와 멀리 감독관 집 앞의 자란 에마 게슬러",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "High summer, a year after the state examination, early evening, warm low light. The riverbank upstream of the town; {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] stands alone at the water's edge looking at dark fish swimming silently. A little way off along the path, the small house of Inspektor Geßler; before it {{emma_gessler}} [state: grown tall, angular movements, an unchildlike modern pinned-up hairstyle, a long skirt]. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Inzwischen war die heiße Jahreszeit gekommen« »folgte mit heißen Augen den Bewegungen der dunkeln, lautlos schwimmenden Fische« »an dem kleinen Haus des Inspektors Geßler« »trug eine unkindliche, moderne Frisur ... Auch die langen Kleider«"
+ },
+ {
+  "id": "ur0901",
+  "at": 1,
+  "to": 1,
+  "alt": "기억 속 어린 날의 뜰, 손수 만든 작은 물방아와 옛이야기 책",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A remembered childhood summer, bright morning. The small garden behind the Giebenrath house: {{hans_child}} [little Hans at about eight to ten, a slight, plainly dressed small-town boy] kneels by a small home-made water-driven hammer mill turning in a little channel; a book of fairy tales lies open on the grass. Only the child. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»da hatte er im Gärtchen eine selberverfertigte Hammermühle laufen gehabt« »Bücher mit Märchen«"
+ },
+ {
+  "id": "ur0902",
+  "at": 2,
+  "to": 2,
+  "alt": "우듬지가 잘린 나무 밑동에서 돋아난 연한 새순들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The narrator's image from the text: summer light; a tree whose crown has been cut off, a tall bare stump, with fresh, fast-growing green shoots sprouting near its roots. No people. Draw only the people and things named here; no other people.",
+  "check": "원문의 비유를 그린 컷. 사람 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn ein Baum entgipfelt wird, treibt er gern in Wurzelnähe neue Sprossen hervor« »es wird nie wieder ein Baum daraus«"
+ },
+ {
+  "id": "ur0903",
+  "at": 3,
+  "to": 3,
+  "alt": "돌다리 곁 기벤라트 집 모퉁이, 밝은 게르버 골목과 어둡고 가파른 팔켄 골목",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer daylight. The old stone bridge over the river; beside it the Giebenrath house on a corner. To one side the long, broad, bright Gerbergasse: a single row of solid burghers' houses and half-timbered gables, across the street a wall with wooden railings and the river below. To the other side the short, steep, narrow Falken alley climbing uphill in perpetual dusk: crooked dark houses with stained crumbling plaster, overhanging gables, patched doors, laundry hanging on poles and lines before every window. No people. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»nahe bei der alten steinernen Brücke und bildete die Ecke zwischen zwei sehr verschiedenartigen Gassen« »jenseits der Straße lief am Fuße einer mit Balkenbrüstungen versehenen Mauer der Fluß« »schiefe finstere Häuser mit fleckigem und bröckelndem Verputz« »Menge Wäsche aufgehängt«"
+ },
+ {
+  "id": "ur0904",
+  "at": 4,
+  "to": 4,
+  "alt": "기억 속, 남몰래 강가에서 손수 만든 낚싯대로 낚시하는 어린 한스와 지팡이 짚은 레히텐하일",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A remembered childhood day, soft daylight, a hidden spot on the riverbank under bushes. {{hans_child}} [little Hans at about eight to ten, a slight, plainly dressed small-town boy] and {{rechtenheil}} sit side by side holding home-made fishing rods with horsehair lines; Rechtenheil's walking stick lies beside him. Only the two boys. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Weil sein eines Bein viel zu kurz war, mußte er beständig am Stock gehen« »sie angelten aber trotzdem heimlich an versteckten Orten« »Ruten schneiden, Roßhaar flechten«"
+ },
+ {
+  "id": "ur0905",
+  "at": 5,
+  "to": 5,
+  "alt": "기억 속, 기벤라트 집 모퉁이 경계석에 앉아 격언을 늘어놓는 흰머리의 포르슈와 어린 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A remembered childhood afternoon at the corner of the Giebenrath house by the stone bridge. {{porsch}} sits on the stone corner post (Prellstein), slightly tipsy, one finger raised as he preaches a proverb; {{hans_child}} [little Hans at about eight to ten, a slight, plainly dressed small-town boy] stands before him listening. Only the two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»saß er gern auf dem Prellstein an der Ecke des Giebenrathschen Hauses« »der immer Manschetten trug, auch wenn er barfuß ging« »sein schneeweißes Haar« »Hans Giebenrath junior, mein teurer Sohn«"
+ },
+ {
+  "id": "ur0906",
+  "at": 6,
+  "to": 6,
+  "alt": "어스름한 팔켄 골목, 수줍게 인사하는 한스와 그를 알아보지 못하는 더 늙은 포르슈",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer, the narrow Falken alley in its old dusk; dark stairwells, crooked doors. {{porsch}} [state: now even older] sits before a doorway and answers with a mocking bleat; {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] stands before him, greeting shyly. Only the two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein paarmal suchte Hans den »Falken« wieder auf. Er fand daselbst die alte Dämmerung« »Der Mechaniker Porsch war noch älter geworden und kannte Hans nicht mehr und antwortete auf seinen schüchternen Gruß nur mit einem höhnischen Meckern«"
+ },
+ {
+  "id": "ur0907",
+  "at": 7,
+  "to": 7,
+  "alt": "해 질 녘 무두질 공장 뒤뜰, 담장 벤치에서 감자를 깎으며 이야기하는 리제와 귀 기울이는 아이들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer dusk, the back yard of the big old tannery: tanning pits, tall narrow roofed racks for drying tan-bark cakes, a high yard wall with the river murmuring behind it. On the bench along the wall sits {{liese}}, a basket of potatoes before her, peeling with a small knife and telling a story; a few small children crouch quietly around her listening. Seen from the dark doorway. Great peace. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Richtig saß auf der Mauerbank die Liese, hatte einen Korb Erdäpfel zum Schälen vor und ein paar horchende Kinder um sich herum« »Lohgruben und die schmal überdachten, hohen Gerüste zum Trocknen der Lohkäse« »außer dem schwachen Rauschen des Flusses, der hinter der Hofmauer vorüberzog«"
+ },
+ {
+  "id": "ur0908",
+  "at": 8,
+  "to": 8,
+  "alt": "무두질 공장의 어두운 문간에 서서 뜰을 바라보다 돌아서는 한스의 뒷모습",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dusk deepening. From inside the dark passage of the tannery: {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] seen from behind, standing in the dark doorway, looking out toward the dim yard where an old woman sits with children far off, about to turn away. Only these. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hans blieb in der dunklen Türe stehen und lauschte hinüber« »dann ging er leise durch den schwarzen Öhrn zurück und nach Hause«"
+ }
+]

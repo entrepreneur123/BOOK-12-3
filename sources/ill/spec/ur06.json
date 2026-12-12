@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ur0600",
+  "at": 0,
+  "to": 0,
+  "alt": "겨울 낮, 헬라스 공부방에서 루치우스 곁에 조용히 앉은 힌딩거",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A January day, pale winter light in the Hellas study room. {{hindinger}} sits quietly at his desk next to {{lucius}}, his desk neighbour. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Als Pultnachbar des sparsamen Kammervirtuosen Lucius« »ein bescheidenes blondes Männlein« »einen Ruhepunkt im oft erregten Leben der Stube«"
+ },
+ {
+  "id": "ur0601",
+  "at": 1,
+  "to": 1,
+  "alt": "1월, 들판 너머 갈대에 둘러싸인 얇게 언 작은 호수, 멀리 스케이트 타는 연못",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A bitterly cold January day, low sun. A small lake beyond the fields, only thinly frozen because of its warm springs, rushes and reeds along the shore, the ice grey and thin near the bank. Far off, beyond a field, another pond (the Roßweiher) with tiny skating figures. No figure on or near the thin ice. Draw only the people and things named here; no other people.",
+  "check": "사고는 그리지 않는다(빈 얼음판만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»die nach dem Roßweiher hinauszogen« »geriet an einen anderen kleinen See, der seiner wärmeren und stärkeren Quellen wegen nur schwach überfroren war. Er trat durchs Schilf hinüber.«"
+ },
+ {
+  "id": "ur0602",
+  "at": 2,
+  "to": 2,
+  "alt": "오후 4시 강의실, 낮은 목소리로 알리는 원장과 꼼짝 않는 학생들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Four o'clock on a winter afternoon, low light through the classroom windows. {{ephorus}} stands before the benches speaking quietly; the {{seminarists}} sit motionless, looking at him. Near the door a young tutor (repetent) in a dark coat. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Um vier Uhr trat der Repetent ohne anzuklopfen in den Hörsaal« »»Stille!« gebot der Ephorus, und die Schüler saßen regungslos in den Bänken« »fuhr er leise fort«"
+ },
+ {
+  "id": "ur0603",
+  "at": 3,
+  "to": 3,
+  "alt": "짙은 땅거미, 눈 덮인 갈대밭의 덮인 들것과 밧줄·장대를 든 사람들, 겁먹은 신학생들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Deep dusk on a bitterly cold winter day, the sun already gone below the forest edge. Snowy reeds at the edge of a frozen lake; a stretcher covered completely with a cloth (nothing of the body visible); a few men from the little town with ropes, laths and poles; the {{seminarists}} stand about like shy birds, rubbing their blue, stiff fingers. Draw only the people and things named here; no other people.",
+  "check": "주검은 보이지 않게 천으로 덮는다. 원문에 눈이 내린다는 말은 없음(쌓인 눈만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vom Städtchen stießen ein paar Männer mit Seilen, Latten und Stangen zu dem eiligen Zuge. Es war bitter kalt« »in den verschneiten Binsen auf eine Trage gelegt wurde, war schon tiefe Dämmerung. Die Seminaristen standen wie scheue Vögel ängstlich umher ... rieben sich ihre blauen, steif gewordenen Finger.«"
+ },
+ {
+  "id": "ur0604",
+  "at": 4,
+  "to": 4,
+  "alt": "언 들판의 행렬 속, 하일너의 손을 잡으려는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dusk over frozen snowfields; far ahead a small procession carries the covered stretcher. Among the freezing group of {{seminarists}}, {{hans}} {{hans_seminar}} walks next to {{heilner}}; Hans reaches for Heilner's hand, Heilner pulls it away and turns his pale face aside. Tears on Hans's frost-blue cheeks. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»schritt Hans Giebenrath zufällig neben seinem gewesenen Freunde Heilner« »griff in plötzlicher Regung nach des andern Hand. Heilner entzog sie ihm unwillig und blickte beleidigt beiseite« »Träne um Träne über die frostblauen Backen«"
+ },
+ {
+  "id": "ur0605",
+  "at": 5,
+  "to": 5,
+  "alt": "눈 덮인 묘지, 홀로 선 마른 재단사와 찬송가를 부르는 신학생들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A grey winter day at the churchyard behind a low wall, white land around. {{hindinger_father}}, now wearing his top hat, stands alone in the snow with bowed head, sad and frozen. A little apart the {{seminarists}} sing a chorale, a music teacher in a dark coat beating time with his hand; most of the boys look at the lonely little tailor. Draw only the people and things named here; no other people.",
+  "check": "관을 내리는 모습·무덤 안은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»übers weiße Land der niedern Kirchhofmauer entgegen. Während am Grabe die Seminaristen einen Choral sangen ... sondern auf die einsame, windige Gestalt des kleinen Schneidermeisters, welcher traurig und verfroren im Schnee stand und mit gesenktem Kopf« »setzte er seinen phantastisch geschweiften Zylinder auf«"
+ },
+ {
+  "id": "ur0606",
+  "at": 6,
+  "to": 6,
+  "alt": "헬라스 방, 원장과 함께 온 힌딩거의 아버지가 나선 루치우스의 손을 잡는다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Later the same day, the Hellas study room. {{ephorus}} stands in the doorway with {{hindinger_father}}, who holds the hand of {{lucius}}, who has stepped forward; the other {{seminarists}}, among them {{hartner}} and {{hans}} {{hans_seminar}}, stand silent. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Später kam der Ephorus mit Hindingers Vater auf die Stube Hellas« »Dann kam aber Lucius hervor und Hindinger nahm seine Hand, hielt sie eine kleine Weile fest, wußte aber nichts zu sagen«"
+ },
+ {
+  "id": "ur0607",
+  "at": 7,
+  "to": 7,
+  "alt": "병실, 침대 곁에 의자를 놓고 앉아 벽을 향해 돌아누운 하일너의 손을 잡은 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, winter light in the monastery sickroom; a cup of tea on the bedside table. {{heilner}} lies in bed, turned unwillingly towards the wall; {{hans}} {{hans_seminar}} has carried a chair to the bed and sits holding Heilner's hand firmly. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Acht Tage nach dem Begräbnis ... besuchte ihn Hans. Er grüßte schüchtern, trug einen Stuhl ans Bett, setzte sich und griff nach der Hand des Kranken, der sich unwillig gegen die Wand kehrte« »mußte heißen Tee schlucken«"
+ },
+ {
+  "id": "ur0608",
+  "at": 8,
+  "to": 8,
+  "alt": "눈을 뜨고 한스의 손을 마주 쥐는 하일너",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same sickroom, closer view. {{heilner}} has opened his eyes and returns the pressure of the hand of {{hans}} {{hans_seminar}}; the two boys' hands clasped on the blanket. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da erwiderte Heilner den Druck seiner Hand und schlug die Augen auf.«"
+ }
+]
