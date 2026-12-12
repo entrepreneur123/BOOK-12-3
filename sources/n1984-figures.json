@@ -47,5 +47,17 @@
  "bbposter": {
   "en": "a very large weathered poster of a man's face seen from far off and at an angle, so faded and torn that it shows only a vague dark face shape with no recognisable features",
   "src": "1-1 L11-23 (실존 인물을 닮지 않게 바랜 형태로만)"
+ },
+ "katharine": {
+  "en": "Katharine (a tall, fair-haired young woman, very straight, with a bold, aquiline face, in plain blue overalls, bareheaded)",
+  "src": "1-6 L103-104"
+ },
+ "ampleforth": {
+  "en": "Ampleforth (a mild, dreamy, ineffectual poet with very hairy ears, in blue overalls)",
+  "src": "1-4 L153-154, 2-1 L252"
+ },
+ "goldstein_screen": {
+  "en": "a telescreen showing a flickering, broken image of an old man's head with a great fuzzy aureole of white hair; no clear face, features lost in interference lines (the book: 'great fuzzy aureole of white hair')",
+  "src": "1-1 L341"
  }
 }

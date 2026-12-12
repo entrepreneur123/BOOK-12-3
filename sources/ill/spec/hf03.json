@@ -1,0 +1,146 @@
+[
+ {
+  "id": "hf0300",
+  "at": 0,
+  "to": 0,
+  "alt": "촛불 켠 방에 떡하니 앉아 있는 팹, 열린 창문",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night, Huck's small upstairs bedroom, a candle just set down. In a chair sits Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, his eyes shining through his hair; the window behind him is up. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers stands just inside the door, looking at him. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf0301",
+  "at": 1,
+  "to": 1,
+  "alt": "헉의 손에서 책을 후려쳐 날려 보내는 팹",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The same small bedroom by candlelight. Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, sitting forward, has just knocked the book out of Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers's hands with a whack of his own hand, and the book flies across the room. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf0302",
+  "at": 2,
+  "to": 2,
+  "alt": "새 판사 집, 깨끗한 새 옷을 입고 손을 내미는 팹과 울며 손을 잡는 사람들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening in the new judge's house. Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, but now dressed up clean and nice in new clothes, stands and holds out his hand. The new judge, a plainly dressed gentleman, his wife and a few other ladies and gentlemen shake it one after another, crying. Wide view, the figures not too large in the picture.",
+  "check": "팹 고정 묘사 중 누더기·터진 장화·모자는 이 장면과 맞지 않아 뺌(원작: dressed him up clean and nice). 새 판사 부부 외모는 원문에 없음."
+ },
+ {
+  "id": "hf0303",
+  "at": 3,
+  "to": 3,
+  "alt": "일리노이 쪽 빽빽한 숲속 낡은 통나무 오두막, 강가에서 편히 누워 낚시하는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime on the woody Illinois shore of the river. In timber so thick you could hardly find it stands an old log hut with no other houses near. On the bank below it, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, his clothes now all rags and dirt, lies back comfortably with a fishing line out in the water. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0304",
+  "at": 4,
+  "to": 4,
+  "alt": "어두운 오두막 탁자 밑에서 말 담요를 들추고 손잡이 없는 톱으로 통나무를 써는 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the dim log cabin. Behind the table an old horse-blanket is nailed against the logs at the far end. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers has crawled under the table, raised the blanket, and is sawing at the big bottom log with an old rusty wood-saw that has no handle. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf0305",
+  "at": 5,
+  "to": 5,
+  "alt": "물건을 실은 작은 배 뱃머리에 앉아 떠날 궁리를 하는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime on the wooded river bank below the cabin. A skiff is pulled up at the water's edge with a sack and a jug still in it. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sits on the bow of the skiff to rest, thinking it all over. The river beyond left almost bare. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0306",
+  "at": 6,
+  "to": 6,
+  "alt": "저녁 짓는 헉 곁에서 술단지를 들고 정부를 욕하는 팹",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening inside the log cabin, lit by a candle. Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in sits with a jug, ranting with one arm raised, while Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, a little way off, is busy cooking supper. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf0307",
+  "at": 7,
+  "to": 7,
+  "alt": "밤, 촛불 하나 켠 오두막, 뒤돌아 몸을 반쯤 일으키고 고개를 기울여 귀 기울이는 팹",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Late at night inside the log cabin, one candle burning low. Across the room, seen from behind, Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in has raised himself part way up from his blankets on the floor and listens with his head to one side. In the near corner Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, just woken, lies very still, watching. Nothing else happens in the picture. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 섬망으로 날뛰는 모습·칼은 그리지 않고, 뒤돌아 귀 기울이는 고요한 순간만."
+ },
+ {
+  "id": "hf0308",
+  "at": 8,
+  "to": 8,
+  "alt": "문에 기대 조는 팹을 멀리 두고, 순무 통 위에 총을 걸친 채 그 뒤에 앉은 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night inside the log cabin, still and slow. Far across the room Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in sits slumped asleep with his back against the door. In the foreground, seen from behind, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sits behind a turnip barrel with the gun laid across it, waiting for him to stir. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

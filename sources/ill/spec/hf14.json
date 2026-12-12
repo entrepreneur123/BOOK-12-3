@@ -1,0 +1,114 @@
+[
+ {
+  "id": "hf1400",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 오두막 뒤 작은 헛간 안에서 식탁용 칼로 땅을 파는 톰과 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night inside a small plank lean-to built against the back of a little hut by the ash-hopper, very dim, a little pile of fox-fire on the ground for light. Tom Sawyer, a lively white boy of about Huck's age, plainly dressed and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers kneel side by side, digging into the earth floor with table knives, tired, their hands blistered. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf1401",
+  "at": 1,
+  "to": 1,
+  "alt": "숲속 숯불에 긴 손잡이 놋쇠 냄비를 얹어 파이를 굽는 톰과 헉",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Forenoon, away down in the woods. Tom Sawyer, a lively white boy of about Huck's age, plainly dressed and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers stand back about five feet from a small bed of coals, holding the long wooden handle of a brass warming-pan set in the coals, with hot embers heaped on its lid; a little smoke rises. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf1402",
+  "at": 2,
+  "to": 2,
+  "alt": "밤 섬에 숨긴 뗏목, 붕대 감은 다리로 누운 톰 곁에서 단호히 말하는 짐과 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night at the island where the raft is hidden. Tom Sawyer, a lively white boy of about Huck's age, plainly dressed lies inside the opening of the little plank wigwam, his leg bound up with strips of cloth. Beside him Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured kneels upright and speaks firmly, refusing to leave without a doctor, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers listens. No wound is visible. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "총상은 보이지 않게 붕대만."
+ },
+ {
+  "id": "hf1403",
+  "at": 3,
+  "to": 3,
+  "alt": "새벽, 창 밖에서 본 샐리 아줌마: 거의 꺼진 촛불 곁에서 잿빛 머리를 손에 괸 채 잠들다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Dawn. Seen from outside the front of the farmhouse, through a window: Aunt Sally, a woman of about forty-five or fifty, her old grey head resting on her hand, sits asleep in a chair facing the road, her candle beside her most burnt out. Outside below the window, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers stands looking up at her. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf1404",
+  "at": 4,
+  "to": 4,
+  "alt": "작은 통나무 오두막 안 사슬에 묶여 조용히 앉은 짐, 문간에서 농부들에게 짐을 두둔하는 늙은 의사",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime at a little log hut on the farm. Inside, Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured sits quietly on the floor, chained, saying nothing, his head held steady. At the open door the old doctor, an old man, plainly dressed, turns and speaks earnestly to a group of farmers, plainly dressed, who stand listening. Wide view, the figures not too large in the picture.",
+  "check": "의사·농부들의 외모는 원문에 없음. 짐은 원작대로 자기 옷(put his own clothes on him)."
+ },
+ {
+  "id": "hf1405",
+  "at": 5,
+  "to": 5,
+  "alt": "침대에서 벌떡 일어나 외치는 톰, 놀란 샐리 아줌마와 헉, 문간에 선 폴리 이모",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A sick-room in the farmhouse. Tom Sawyer, a lively white boy of about Huck's age, plainly dressed sits bolt upright in bed, exclaiming, one arm flung out. Aunt Sally, a woman of about forty-five or fifty, plainly dressed, stands by the bed startled, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers stands near. In the doorway stands Tom's Aunt Polly, an old lady in spectacles, plainly dressed, looking across at Tom over her spectacles. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "폴리 이모의 안경은 원작 42장(over her spectacles)."
+ },
+ {
+  "id": "hf1406",
+  "at": 6,
+  "to": 6,
+  "alt": "환자 방, 침대에 기댄 톰과 헉 곁에서 풀려난 짐이 엄숙하게 말한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The sick-room, by day. Tom Sawyer, a lively white boy of about Huck's age, plainly dressed sits propped up in bed. Beside the bed, free of his chains, Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured sits and speaks solemnly to Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, who listens. A calm, quiet room. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ }
+]
