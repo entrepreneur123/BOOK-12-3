@@ -2342,6 +2342,74 @@
    "out_bytes": 2225956,
    "md5_out": "87cb1bd6e3cafc5ed59cc2837e0e3475",
    "processed": "앞뒤 무음 -55 dB 다듬기(잘라 낼 무음 없음) → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "ct_granvia": {
+   "book": "catalonia",
+   "file": "app/music/ct_granvia.mp4",
+   "source": "https://archive.org/download/loc-jukebox-262008-la-gran-v-a-potpourri/jukebox-262008_la-gran-v-a-potpourri.mp3",
+   "md5": "5dcd4b09904ce22ea90ab5459120f3d8",
+   "title": "사르수엘라 「라 그란 비아」 접속곡",
+   "by": "페데리코 추에카(1846~1908)·호아킨 발베르데(1846~1910)",
+   "perf": "오레스테 베셀라 지휘 베셀라 이탈리아 악단, 1912년 11월 5일 녹음(빅터 68535, 매트릭스 C-12576/3)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0(2026-12-12 확인), 원본 md5가 archive.org API 값과 일치. loc.gov 항목 jukebox-262008: Victor 68535, Matrix/Take C-12576/3, audio_type Instrumental, recording_date 1912-11-05. archive.org 사본 설명: Sound recording first published 1912 (Music Modernization Act). → 1925년 이전 발매.",
+   "lufs": -20.1,
+   "tp": -2.5,
+   "out_length_s": 206.7,
+   "out_bytes": 3350274,
+   "md5_out": "e4c3ecb07eaa9d7e8f32b547bce641c0",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.79, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "ct_jota": {
+   "book": "catalonia",
+   "file": "app/music/ct_jota.mp4",
+   "source": "https://archive.org/download/loc-jukebox-713099-zaragoza-zaragoza-jota-aragonesa/jukebox-713099_zaragoza-zaragoza-jota-aragonesa.mp3",
+   "md5": "82416291a5b0a27c8c6d446d93b5f044",
+   "title": "「사라고사, 사라고사」(아라곤 호타)",
+   "by": "작곡자 표기 없음(loc.gov 기여자 목록에 작곡자 없음; 루이스 카사스 로메로는 지휘)",
+   "perf": "루이스 카사스 로메로 지휘 쿠바 보병 군악대(Infantry Band of Havana), 1917년 발매(컬럼비아 A2090, 매트릭스 48245/1)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0(2026-12-12 확인), 원본 md5가 archive.org API 값과 일치. loc.gov 항목 jukebox-713099: Columbia A2090, Matrix/Take 48245/1, audio_type Instrumental, 기여자 Casas Romero, Luis -- Conductor / Banda de Infantería de Cuba. archive.org 사본 설명: Sound recording first published 1917. → 1925년 이전 발매.",
+   "lufs": -20.1,
+   "tp": -1.5,
+   "out_length_s": 199.2,
+   "out_bytes": 3201779,
+   "md5_out": "d51bc4cb460154fb761d5c6a641cbc12",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.79, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "ct_gitanos": {
+   "book": "catalonia",
+   "file": "app/music/ct_gitanos.mp4",
+   "source": "https://archive.org/download/loc-jukebox-422359-gypsy-airs/jukebox-422359_gypsy-airs.mp3",
+   "md5": "e11a254de0138edcdaf0ba4d23705d76",
+   "title": "「치고이너바이젠」 1부",
+   "by": "파블로 데 사라사테(1844~1908)",
+   "perf": "하워드 라타이(바이올린)·빅터 오케스트라, 1908년 2월 12일 녹음(빅터 31701, 매트릭스 C-5070)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0(2026-12-12 확인), 원본 md5가 archive.org API 값과 일치. loc.gov 항목 jukebox-422359: Victor 31701, Matrix/Take C-5070/00, other_title Zigeunerweisen / Part 1, summary Violin solo, with orchestra, recording_date 1908-02-12. archive.org 사본 설명: Sound recording first published 1908. → 1925년 이전 발매.",
+   "lufs": -20.3,
+   "tp": -1.4,
+   "out_length_s": 220.5,
+   "out_bytes": 3560671,
+   "md5_out": "27fbd56bace62a34afaefe6798d0dd8e",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.79, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "ct_goyescas": {
+   "book": "catalonia",
+   "file": "app/music/ct_goyescas.mp4",
+   "source": "https://archive.org/download/loc-jukebox-18375-goyescas-intermezzo/jukebox-18375_goyescas-intermezzo.mp3",
+   "md5": "bc15f1ee23f58e1f6d75b436b4a69392",
+   "title": "「고예스카스」 간주곡",
+   "by": "엔리케 그라나도스(1867~1916)",
+   "perf": "프랭크 W. 매키 지휘·편곡 매키 오케스트라, 1916년 6월 27일 녹음(빅터 35574, 매트릭스 C-17938/3)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0(2026-12-12 확인), 원본 md5가 archive.org API 값과 일치. loc.gov 항목 jukebox-18375: Victor 35574, Matrix/Take C-17938/3, audio_type Instrumental, recording_date 1916-06-27. archive.org 사본 설명: Sound recording first published 1916. → 1925년 이전 발매.",
+   "lufs": -20.0,
+   "tp": -3.6,
+   "out_length_s": 220.7,
+   "out_bytes": 3571486,
+   "md5_out": "2e9b5b94578df8505d79463240b55f96",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.79, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
   }
  },
  "_commedia": "신곡(2026-12-06): 새 녹음 없이 이미 처리한 13곡을 다시 씀(k465a·k421a·men3·men2·lv18d·men4·pat4·lark·k421b·k465b·lv18b·bor1b·suk). 이탈리아 14세기 음악의 퍼블릭 도메인 실연 녹음을 저장소에서 찾지 못해, 지옥편은 단조·느린 악장, 연옥·천국편은 느리고 밝은 악장으로 장면 분위기에 맞춤. 곡 출처·md5는 위 각 항목.",
@@ -2459,5 +2527,15 @@
    "wm_figaro": "모차르트 「피가로의 결혼」(1786)은 소설과 같은 1780~90년대, 귀족의 영지를 무대로 한 극장 음악 → 로타리오의 성과 영지, 탑의 사람들이 빌헬름을 둘러싸는 장면."
   },
   "size": "새 두 곡 5,937,566 바이트. 1권 다섯 곡 14,681,734 바이트와 합쳐 두 권 음악 약 20.6MB(30MB 이하)."
+ },
+ "_catalonia": {
+  "note": "『카탈로니아 찬가』(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 스페인 기악 4곡, 모두 미 의회도서관 내셔널 주크박스 디지털화 음반의 archive.org 사본(licenseurl Public Domain Mark 1.0), 1908~1917년 발매(loc.gov 항목의 음반 번호·‘first published’ 연도로 확인). 합계 약 13.7MB.",
+  "why": {
+   "ct_granvia": "마드리드 사르수엘라(1886)의 거리 장면 접속곡을 관악대로 → 혁명의 바르셀로나(1장·9장).",
+   "ct_jota": "호타는 아라곤의 춤곡이고 곡 이름이 사라고사 → 사라고사를 마주한 아라곤 전선(2~4장).",
+   "ct_gitanos": "스페인 바이올리니스트 사라사테의 곡(헝가리 선율을 씀) → 긴장의 장(정치 해설·보루 습격·5월 시가전·탄압).",
+   "ct_goyescas": "레리다(카탈루냐) 태생 그라나도스의 오페라 간주곡 → 지루한 전선의 봄·부상·마지막 장."
+  },
+  "not_found": "알베니스·타레가·팔랴는 1925년까지 발매된 퍼블릭 도메인 표시(의회도서관 사본) 기악 녹음을 찾지 못함(Great 78 사본은 라이선스 표시가 없어 쓰지 않음). 발베르데 「로스 크로탈로스」·「알레그리아스」(컬럼비아 1917)는 레뷔 『The Land of Joy』의 곡이라 작곡자(아버지·아들 발베르데)가 불확실해 뺌. 「리에고 찬가」는 기여자 표기가 맞지 않아 뺌."
  }
 }
