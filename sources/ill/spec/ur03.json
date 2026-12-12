@@ -1,0 +1,192 @@
+[
+ {
+  "id": "ur0300",
+  "at": 0,
+  "to": 0,
+  "alt": "이른 아침 기찻길 둑, 메뚜기를 잡는 한스 곁을 느긋하게 지나는 기차",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. First morning of the summer holidays, early, clear, a gentian-blue sky over the hills. On the upper railway embankment above {{town}}, {{hans}} (state: summer shirt and trousers, boots, a round tin box in his hand) catches grasshoppers in the grass; a small train with open windows and few passengers climbs slowly past, trailing a long white plume of smoke. Tall yellow mullein along the forest edge. Only Hans (passengers tiny, indistinct). Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Über den Bergen ein enzianblauer Himmel« »Am oberen Bahndamm machte er halt, zog eine runde Blechschachtel aus der Hosentasche und begann fleißig Heuschrecken zu fangen« »mit lauter offenen Fenstern und wenig Passagieren, eine lange, fröhliche Fahne von Rauch und Dampf« »wolligen, gelbblühenden, majestätischen Königskerzen«"
+ },
+ {
+  "id": "ur0301",
+  "at": 1,
+  "to": 1,
+  "alt": "버드나무에 기댄 한스의 낚싯줄 끝에서 은빛으로 튀어 달아나는 물고기",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Morning, sunny, at the deepest pool of {{river}} behind the gardens. {{hans}} (state: summer shirt, cheeks flushed, new fishing rod, grasshopper tin beside him) leans against a willow trunk; at the end of his line a broad silvery-white fish with red belly fins whirls over the surface and breaks away. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»zum Gaulsgumpen, der tiefsten Stelle des Flusses« »an einen Weidenstamm gelehnt« »am breiten, weißgelblich schimmernden Leib ... an dem schönen, fleischroten Ansatz der Bauchflossen« »wirbelte angstvoll über die Wasserfläche und entkam« »seine Backen waren gerötet«"
+ },
+ {
+  "id": "ur0302",
+  "at": 2,
+  "to": 2,
+  "alt": "한낮, 장화를 벗고 물에 발을 담근 한스와 물뿌리개 속 물고기들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Hot midday. The foam at the upper weir shines snow-white, warm air trembles over the water, a few small, dazzling white clouds stand over the hill. {{hans}} (state: boots off beside him, bare feet dangling in the water, hands in his trouser pockets) sits on the bank; the line hangs over a willow branch into the water; next to him a large watering can with the caught fish. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»der Schaum am obern Wehr leuchtete schneeweiß« »sah man über dem Muckberg ein paar handgroße, blendende Wölkchen stehen« »Er ließ die Schnur über einen Zweig der Weide hinweg ins Wasser hängen« »Hans zog die Stiefel aus und ließ die Füße ins Wasser hängen« »in einer großen Gießkanne« »steckte beide Hände in die Hosentaschen«"
+ },
+ {
+  "id": "ur0303",
+  "at": 3,
+  "to": 3,
+  "alt": "해 질 녘 검게 고요한 다리 밑 강, 손낚시를 쥔 한스와 하늘에 선 교회탑",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Dusk: the water lies black and still under the bridge, a light already burning in the lower mill, the sky still bright; out of the darkening town of {{town}} only the church tower and the castle roof rise black and sharp. {{hans}} (state: summer shirt) stands at the water holding a simple hand line without rod or float; a dark fish leaps. Warm wind. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das Wasser lag schwarz und still unter der Brücke, in der untern Mühle war schon Licht« »Aus dem ganzen dunkelnden Städtchen stieg nur der Kirchturm und das Schloßdach schwarz und scharf in die helle Höhe« »nur eine ganz einfache Handangel« »im Flusse sprang alle Augenblicke ein dunkler Fisch«"
+ },
+ {
+  "id": "ur0304",
+  "at": 4,
+  "to": 4,
+  "alt": "새 책이 가득한 목사의 서재, 가죽 소파에 앉은 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Morning. The pastor's study: shelves of new, neatly lacquered and gilt book backs, journal folders, a standing desk and a large desk strewn with papers; no flowers. {{hans}} (state: summer clothes, neat) sits for the first time on the small leather sofa between the standing desk and the window; {{pfarrer}} (state: frock coat) talks to him in a friendly way. Only these two. Draw only the people and things named here; no other people.",
+  "check": "2장의 장면 구분(* * *) 뒤 첫 그림이라 dark.",
+  "w": 1280,
+  "h": 853,
+  "src": "»fast lauter neue, sauber lackierte und vergoldete Rücken« »samt Zeitschriftenmappen, Stehpult und großem, blätterbestreutem Schreibtisch« »Zum erstenmal saß Hans auf dem kleinen Ledersofa zwischen Stehpult und Fenster«"
+ },
+ {
+  "id": "ur0305",
+  "at": 5,
+  "to": 5,
+  "alt": "가죽 냄새 나는 작업장 창가 세 발 의자의 플라이크와 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Afternoon. In the shoemaker's workshop by the window, {{flaig}} (state: work clothes and leather apron, cap pushed far back on his neck, big brooding forehead drawn into thick furrows) sits on a three-legged stool, sighing; {{hans}} (state: summer clothes, a little tired) stands before him. Pieces of leather on the bench. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»der am Fenster seiner Werkstatt auf dem Dreibein saß« »Der Schuster schob die Mütze weit ins Genick und zog seine große Grüblerstirn zu dicken Falten zusammen. Er seufzte schwer.«"
+ },
+ {
+  "id": "ur0306",
+  "at": 6,
+  "to": 6,
+  "alt": "검은 실내복의 목사와 그리스어 누가복음을 펼친 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Late afternoon in the same study, among the gilt book backs. {{pfarrer}} (state: light black house jacket instead of the frock coat) leans over a Greek text of the Gospel of Luke that {{hans}} (state: summer clothes, absorbed, eager) holds open; a lexicon and a grammar beside them. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»vertauschte den Gehrock mit einer leichten schwarzen Hausjacke, gab dem Schüler eine griechische Textausgabe des Lukasevangeliums in die Hand« »Er bekam ein Lexikon und eine Grammatik geliehen«"
+ },
+ {
+  "id": "ur0307",
+  "at": 7,
+  "to": 7,
+  "alt": "저녁, 한스의 방에서 의자에 앉아 가는 수염을 쓰다듬는 교장",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Evening, in {{hans}}'s small room at home. {{rektor}} sits on a chair, stroking his thin beard, speaking earnestly; {{hans}} (state: summer clothes, thin) sits at his table with the Gospel of Luke open before him. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Eines Abends erschien der Herr Rektor persönlich im Hause Giebenrath« »fand den Knaben am Evangelium Lucä sitzen« »strich sich den dünnen Bart und setzte sich auf einen Stuhl«"
+ },
+ {
+  "id": "ur0308",
+  "at": 8,
+  "to": 8,
+  "alt": "초가을 하늘이 비친 강가에 건성으로 앉은 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Last week of the holidays, early autumn, a light-blue early-autumn sky reflected in {{river}}. {{hans}} (state: thinner, headache, sitting listlessly, his rod lying slack beside him) sits on the bank without attention. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er hatte viel Kopfweh und saß ohne rechte Aufmerksamkeit am Ufer des Flusses, der nun einen lichtblauen Frühherbsthimmel spiegelte«"
+ },
+ {
+  "id": "ur0309",
+  "at": 9,
+  "to": 9,
+  "alt": "저녁, 무릎에 아이를 하나씩 앉힌 플라이크에게 손을 내미는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Evening, the window open. In the shoemaker's living room {{flaig}} (state: home clothes, no cap) sits at the window with a small child on each knee; {{hans}} (state: thin arms, thin face, summer clothes) shyly lays his hand in Flaig's hard, broad right hand. Only these four. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»der Meister saß am Fenster seiner Wohnstube, ein kleines Kind auf jedem Knie. Trotz des offen stehenden Fensters durchdrang der Geruch von Leder und Wichse die ganze Wohnung. Befangen legte Hans seine Hand in die harte, breite Rechte des Meisters.«"
+ }
+]
