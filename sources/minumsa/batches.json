@@ -77,19 +77,22 @@
      "id": "heart",
      "t": "암흑의 핵심",
      "n": 7,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEsq3mDAw8KcYNWchHX"
     },
     {
      "id": "mann",
      "t": "토니오 크뢰거, 트리스탄, 베니스에서의 죽음",
      "n": 8,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEuyByFNnX9MbggNNgb"
     },
     {
      "id": "hawthorne",
      "t": "너새니얼 호손 단편선",
      "n": 14,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw"
     }
    ]
   }
