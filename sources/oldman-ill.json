@@ -205,16 +205,16 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.69,
-    0.224
+    0.6,
+    0.45
    ],
    "s": [],
    "live": [],
    "w": 1280,
    "h": 853,
    "uuid": "",
-   "scene": "Inside a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair and a place on the dirt floor to cook with charcoal. On the brown leaf wall hang two small coloured religious pictures, one of the Sacred Heart of Jesus and one of the Virgin; a shelf in the corner with a folded clean shirt. Late daylight through the open door. The mast with its furled sail leans against the wall. No people. Wide view, the figures fairly small in the space.",
-   "check": "숯 자리에 냄비가 그려짐(본문 다음 문단은 ‘노란 밥 한 솥도 없었다’) — 한도가 풀리면 빈 숯 자리로 다시",
+   "scene": "Inside a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair. On the dirt floor a small bare ring of old cold charcoal ashes where one cooks: empty, nothing on it, no pot, no pan, no food anywhere. On the brown leaf wall hang two small coloured religious pictures, one of the Sacred Heart of Jesus and one of the Virgin; a shelf in the corner with a folded clean shirt. Late daylight through the open door. The mast with its furled sail leans against the wall. No people. Wide view.",
+   "check": "",
    "amb": ""
   },
   {
@@ -488,21 +488,21 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.323,
-    0.376
+    0.34,
+    0.28
    ],
    "s": [
     [
-     0.323,
-     0.396
+     0.34,
+     0.37
     ]
    ],
    "live": [],
    "w": 1280,
    "h": 853,
    "uuid": "",
-   "scene": "First grey light over the open ocean. Flying fish skim out of the water on stiff wings; a few small delicate dark terns fly low over the sea, searching. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, rowing a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, small in the scene. Wide view, the figures fairly small in the space.",
-   "check": "제비갈매기가 흰 갈매기처럼 그려짐 — 다시 그릴 후보",
+   "scene": "First grey light over the open ocean. Flying fish skim out of the water on stiff outstretched wings; three or four small, slender, sooty dark-brown terns with narrow pointed wings and forked tails fly low over the waves, searching (dark birds, not white gulls). the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, bareheaded, rowing a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, small in the scene. Wide view, the figures fairly small in the space.",
+   "check": "",
    "amb": ""
   },
   {
@@ -1023,15 +1023,15 @@
    "fx": "",
    "f": [
     0.5,
-    0.5
+    0.4
    ],
    "s": [],
    "live": [],
    "w": 1280,
    "h": 853,
    "uuid": "",
-   "scene": "Night at sea, very dark, a tunnel of clouds. A great fish bursts out of the black water in a huge splash beside the line, only a shape against the sky; in a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, is pulled down flat onto the bow, the line racing out through his hands. Wide view, the figures fairly small in the space.",
-   "check": "노인이 뱃전에 가려 보이지 않음(엎어진 자세로 볼 수 있음) — 다시 그릴 후보",
+   "scene": "Night at sea, very dark, a tunnel of clouds with a little starlight. A great fish bursts out of the black water in a huge splash some way off beside the taut line, only a dark shape against the sky. In the foreground a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, seen from slightly above so the inside of the boat is visible: the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, is pulled down flat, face-down onto the planks of the bow, his back, arms and bare head clearly visible, the line racing out over his shoulder through his hands. Wide view.",
+   "check": "",
    "amb": ""
   },
   {
@@ -1090,16 +1090,16 @@
    "tr": "push",
    "fx": "",
    "f": [
-    0.5,
-    0.5
+    0.6,
+    0.2
    ],
    "s": [],
    "live": [],
    "w": 1280,
    "h": 853,
    "uuid": "",
-   "scene": "Bright midmorning: under the clear dark blue water a long dark shadow passes beneath a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks; thirty yards off, a huge pale lavender scythe-shaped tail rises above the water, higher than a scythe blade. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, stares from the boat. Two grey sucking fish near the shadow. Wide view, the figures fairly small in the space.",
-   "check": "꼬리가 고래 꼬리처럼 보임 — 다시 그릴 후보",
+   "scene": "Bright midmorning: under the clear dark blue water a long dark shadow of a huge fish passes beneath a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks; thirty yards off, the tall slender tail of a giant marlin stands straight up out of the water: a thin, sharply forked crescent shaped like two curved scythe blades pointing up and back, very pale lavender, taller than a man (a billfish tail, not a whale's flat flukes). the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, stares from the boat. Two grey sucking fish near the shadow. Wide view, the figures fairly small in the space.",
+   "check": "",
    "amb": ""
   },
   {
@@ -1195,16 +1195,16 @@
    "tr": "fade",
    "fx": "",
    "f": [
-    0.741,
-    0.385
+    0.6,
+    0.33
    ],
    "s": [],
    "live": [],
    "w": 1280,
    "h": 853,
    "uuid": "",
-   "scene": "Early afternoon, the trade wind rising, high cumulus clouds. a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks sails with its patched sail drawing, the great silver marlin lashed alongside, its tail standing up at the stern; the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, half lies in the stern with the tiller under his arm. Wide view, the figures fairly small in the space.",
-   "check": "뱃전의 고기가 배보다 작게 그려짐(본문은 배보다 큼) — 다시 그릴 후보",
+   "scene": "Early afternoon, the trade wind rising, high cumulus clouds. a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks sails with its patched sail drawing; lashed alongside it, its body touching the side of the boat, lies an enormous silver marlin that is clearly LONGER than the whole boat: its long spear-bill sticks out well past the bow and its tall forked tail stands up well past the stern. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, half lies in the stern with the tiller under his arm. Wide view, the whole boat and fish in frame.",
+   "check": "",
    "amb": ""
   },
   {
