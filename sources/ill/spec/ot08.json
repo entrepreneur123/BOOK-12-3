@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ot0800",
+  "at": 0,
+  "to": 0,
+  "alt": "정원에서 오셀로의 이마에 손수건을 대려는 데스데모나, 땅에 떨어지는 손수건",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The walled garden of the castle in Cyprus: gravel paths, low clipped hedges, a few cypress and lemon trees, a stone bench in bright afternoon light. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat reaches up to bind Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side's brow with a small square handkerchief of fine white linen embroidered with little red strawberries and green leaves; he gently pushes her hand away and the handkerchief is falling to the gravel between them; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar waits a few steps behind. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.3): the walled garden of the castle, the same day, bright afternoon before the dinner Othello is giving to the islanders ('the generous islanders By you invited, do attend your presence'). The handkerchief: paragraph 0 Desdemona holds it to bind his brow and it falls ('He puts the handkerchief from him, and she drops it'); paragraph 1 Emilia picks it up and Iago snatches it from her ('Snatching it'); paragraph 2 Iago alone with it in his hand; paragraphs 3–5 it is hidden in Iago's doublet and must not be visible. Paragraph 5: Othello kneels, then Iago kneels beside him ('Kneels'; 'Do not rise yet.').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot0801",
+  "at": 1,
+  "to": 1,
+  "alt": "손수건을 주워 든 에밀리아와 그것을 낚아채는 이아고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same garden, the path empty where the couple stood. Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar holds out a small square handkerchief of fine white linen embroidered with little red strawberries and green leaves; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip snatches it from her fingers with a quick hand; Emilia looks at him, uneasy. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.3): the walled garden of the castle, the same day, bright afternoon before the dinner Othello is giving to the islanders ('the generous islanders By you invited, do attend your presence'). The handkerchief: paragraph 0 Desdemona holds it to bind his brow and it falls ('He puts the handkerchief from him, and she drops it'); paragraph 1 Emilia picks it up and Iago snatches it from her ('Snatching it'); paragraph 2 Iago alone with it in his hand; paragraphs 3–5 it is hidden in Iago's doublet and must not be visible. Paragraph 5: Othello kneels, then Iago kneels beside him ('Kneels'; 'Do not rise yet.').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0802",
+  "at": 2,
+  "to": 2,
+  "alt": "홀로 손수건을 들어 바라보는 이아고, 멀리 돌아오는 오셀로",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.62,
+   0.42
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The garden. In the foreground Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip holds up a small square handkerchief of fine white linen embroidered with little red strawberries and green leaves and looks at it, thinking; far down the path Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side is walking back towards him, small, head bowed. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.3): the walled garden of the castle, the same day, bright afternoon before the dinner Othello is giving to the islanders ('the generous islanders By you invited, do attend your presence'). The handkerchief: paragraph 0 Desdemona holds it to bind his brow and it falls ('He puts the handkerchief from him, and she drops it'); paragraph 1 Emilia picks it up and Iago snatches it from her ('Snatching it'); paragraph 2 Iago alone with it in his hand; paragraphs 3–5 it is hidden in Iago's doublet and must not be visible. Paragraph 5: Othello kneels, then Iago kneels beside him ('Kneels'; 'Do not rise yet.').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.4,
+    0.1,
+    0.85,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "ot0803",
+  "at": 3,
+  "to": 3,
+  "alt": "정원에서 이마를 짚고 괴로워하는 오셀로, 거리를 두고 선 이아고",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.47,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The garden in strong afternoon light. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side stands in torment, one hand pressed to his forehead, the other clenched, his whole body turned away; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands a few steps off, hands spread as if wounded by his anger. The handkerchief is not visible. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.3): the walled garden of the castle, the same day, bright afternoon before the dinner Othello is giving to the islanders ('the generous islanders By you invited, do attend your presence'). The handkerchief: paragraph 0 Desdemona holds it to bind his brow and it falls ('He puts the handkerchief from him, and she drops it'); paragraph 1 Emilia picks it up and Iago snatches it from her ('Snatching it'); paragraph 2 Iago alone with it in his hand; paragraphs 3–5 it is hidden in Iago's doublet and must not be visible. Paragraph 5: Othello kneels, then Iago kneels beside him ('Kneels'; 'Do not rise yet.').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.05,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0804",
+  "at": 4,
+  "to": 4,
+  "alt": "돌의자에 앉은 오셀로에게 몸을 숙여 이야기하는 이아고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The garden, by the stone bench. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side sits on the bench, leaning forward, listening with dread; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip bends towards him and speaks quietly, as if reluctantly confiding. The handkerchief is not visible. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.3): the walled garden of the castle, the same day, bright afternoon before the dinner Othello is giving to the islanders ('the generous islanders By you invited, do attend your presence'). The handkerchief: paragraph 0 Desdemona holds it to bind his brow and it falls ('He puts the handkerchief from him, and she drops it'); paragraph 1 Emilia picks it up and Iago snatches it from her ('Snatching it'); paragraph 2 Iago alone with it in his hand; paragraphs 3–5 it is hidden in Iago's doublet and must not be visible. Paragraph 5: Othello kneels, then Iago kneels beside him ('Kneels'; 'Do not rise yet.').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0805",
+  "at": 5,
+  "to": 5,
+  "alt": "정원 자갈길 위 나란히 무릎 꿇고 맹세하는 오셀로와 이아고",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The garden under a wide afternoon sky. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side kneels on the gravel with his hand raised in a solemn vow, his face set; beside him Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip kneels too, his hand on his heart. Only these two men; the castle wall behind. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.3): the walled garden of the castle, the same day, bright afternoon before the dinner Othello is giving to the islanders ('the generous islanders By you invited, do attend your presence'). The handkerchief: paragraph 0 Desdemona holds it to bind his brow and it falls ('He puts the handkerchief from him, and she drops it'); paragraph 1 Emilia picks it up and Iago snatches it from her ('Snatching it'); paragraph 2 Iago alone with it in his hand; paragraphs 3–5 it is hidden in Iago's doublet and must not be visible. Paragraph 5: Othello kneels, then Iago kneels beside him ('Kneels'; 'Do not rise yet.').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.1,
+    0.85,
+    0.95
+   ]
+  }
+ }
+]

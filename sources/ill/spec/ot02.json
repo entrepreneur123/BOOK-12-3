@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ot0200",
+  "at": 0,
+  "to": 0,
+  "alt": "창가의 브라반쇼가 아래의 로더리고를 내려다보며 꾸짖는 한밤",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in Venice, the front of Brabantio's tall palace by the canal. At an upper window Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a white nightshirt and a white linen nightcap, holding the shutter of an upper window, scolding down; below in the street Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword looks up and answers him, hat in hand; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip keeps back in the deep shadow of a doorway, barely visible. Dark, still canal. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot0201",
+  "at": 1,
+  "to": 1,
+  "alt": "문간 그늘에서 소리치는 이아고, 창가에서 몸을 내민 브라반쇼",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.48
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same night. Seen from below: Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip half hidden in the doorway shadow, shouting up with a coarse grin, his face unclear in the darkness; above him Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a white nightshirt and a white linen nightcap, holding the shutter of an upper window leans out of the window, gripping the shutter, outraged. Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword at the side, explaining earnestly. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.05,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0202",
+  "at": 2,
+  "to": 2,
+  "alt": "초를 든 손이 창에 비치는 저택과 어둠 속으로 빠져나가는 이아고",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.35,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The palace front: the upper window now glows with the small yellow light of a taper as the household wakes, a servant's hand holding it; in the foreground Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip slips away along the canal into the dark, glancing back over his shoulder; Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword stays waiting at the door. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.05,
+    0.1,
+    0.65,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0203",
+  "at": 3,
+  "to": 3,
+  "alt": "횃불 든 하인들과 함께 거리로 나온 검은 의관의 브라반쇼와 로더리고",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.45,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The street before the palace, now lit by flaring torches held by three servants. Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a long black senator's gown thrown on over his nightshirt and a small round black cap, distraught, grips Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword by the arm and questions him; servants with torches and a few drawn weapons gather behind. Smoky orange torchlight on the stone, the dark canal. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.1,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0204",
+  "at": 4,
+  "to": 4,
+  "alt": "다른 거리, 횃불 든 수행원들 사이에 담담히 선 오셀로와 곁의 이아고",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Another narrow street in Venice at night. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side stands calm and upright in the light of torches carried by two attendants; beside him Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip speaks with a look of loyal concern. Plain stone walls, dark windows. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.25,
+    0.05,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0205",
+  "at": 5,
+  "to": 5,
+  "alt": "저편에서 다가오는 횃불들을 바라보며 물러서지 않는 오셀로",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.33,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same street at night. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side, unhurried, turns to face a cluster of torches approaching from the far end of the street; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip at his shoulder gestures him to go indoors. The approaching torches reveal Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword and a few officers of the Venetian state in plain dark doublets and hose. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.05,
+    0.05,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0206",
+  "at": 6,
+  "to": 6,
+  "alt": "양쪽 횃불 아래 칼을 뽑은 사람들 사이에서 손을 들어 말리는 오셀로",
+  "tr": "slide",
+  "fx": "embers",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The street at night crowded with torches on both sides: on the right Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a long black senator's gown thrown on over his nightshirt and a small round black cap with Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword and officers of the Venetian state in plain dark doublets and hose carrying torches and drawn swords; on the left Othello's attendants with swords half drawn; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip steps towards Roderigo. In the middle Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side raises one open hand, calm, commanding them to put up their swords. The blades catch the torchlight; no one is struck. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.3,
+    0.05,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0207",
+  "at": 7,
+  "to": 7,
+  "alt": "오셀로에게 손가락질하며 고발하는 브라반쇼, 횃불 아래 공작에게 향하는 무리",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same torch-lit street. Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a long black senator's gown thrown on over his nightshirt and a small round black cap points an accusing finger at Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side, his face twisted with grief and anger; Othello stands still and dignified, sword sheathed. Officers of the Venetian state in plain dark doublets and hose with torches wait to lead them away to the Duke; Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword behind the old man. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1–I.2): the same night in Venice. Brabantio at his upper window in his nightclothes until he calls for light ('Give me a taper! Call up all my people!'); then down in the street in his gown with servants and torches ('Enter Brabantio with Servants and torches'; 'put on your gown'). In another street Othello, Iago and attendants carry torches ('Enter Othello, Iago and Attendants with torches'); Cassio comes with officers and torches ('Enter Cassio and Officers with torches'); Brabantio and Roderigo come with officers 'with torches and weapons'; swords are drawn but no one is hurt ('Keep up your bright swords, for the dew will rust them'). Desdemona is not present (she is at the Sagittary).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.15,
+    0.05,
+    0.85,
+    0.95
+   ]
+  }
+ }
+]

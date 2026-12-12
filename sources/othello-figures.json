@@ -1,0 +1,193 @@
+{
+ "_note": "『오셀로』(Shakespeare, Othello, the Moor of Venice, 1603~04 무렵; 원문 Project Gutenberg #1531, 앱 13장) 삽화 고정 묘사(그림 세션용, 접두어 ot). en을 프롬프트에 글자 그대로 넣는다(옷차림은 상태 키를 이어 붙임: othello+othello_dress/_night, desdemona+desdemona_dress/_travel/_night, iago+iago_dress/_shirt, cassio+cassio_dress(+cassio_wounded), brabantio+_window/_gown/_home, emilia+emilia_dress). src는 원작 근거(괄호 안은 막·장), chosen은 원작에 없어 같은 사람으로 보이게 한 번 정한 것. 오셀로는 베네치아를 섬기는 위엄 있는 흑인 장군으로, 이아고·로더리고·브라반쇼의 비하하는 말(‘thick-lips’ 등)은 인물 묘사가 아니다: 생김새를 과장하거나 희화하지 않고, 이국적 의상(터번·귀걸이·장신구)도 입히지 않는다. 모든 얼굴은 단순하게(사진 같지 않게), 실제 배우·초상을 닮게 그리지 않는다. 편지·종이·깃발에 글자 없음. 폭력(이아고의 칼, 오셀로가 데스데모나를 때리는 장면, 데스데모나·에밀리아·로더리고·오셀로의 죽음)은 그리지 않고 뒤의 정적·그늘·거리로만, 피 없음. 손수건의 장별 위치는 handkerchief.chosen.",
+ "othello": {
+  "en": "Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated",
+  "src": "the Moor (I.1, passim) / I fetch my life and being From men of royal siege (I.2) / For since these arms of mine had seven years’ pith, Till now some nine moons wasted, they have us’d Their dearest action in the tented field (I.3) / the young affects In me defunct (I.3) / for I am declin’d Into the vale of years,—yet that’s not much— (III.3) / Haply, for I am black (III.3) / For Christian shame, put by this barbarous brawl (II.3) / Valiant Othello (I.3)",
+  "chosen": "Age about fifty from ‘declin’d Into the vale of years’ and ‘the young affects In me defunct’ (the play gives no number). Grey at the temples and a short beard chosen neutrally. Iago’s and Roderigo’s insults (‘thick-lips’ I.1, ‘sooty bosom’ I.2) are a slanderer’s words, NOT a description: his features are drawn naturally and with dignity, never exaggerated. No turban, no earrings, no ‘exotic’ robes or jewellery: he is a Christian general of the Venetian state and dresses as one (see othello_dress)."
+ },
+ "othello_dress": {
+  "en": "in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side",
+  "src": "Keep up your bright swords, for the dew will rust them (I.2) / Valiant Othello, we must straight employ you (I.3) / Behold, I have a weapon. A better never did itself sustain Upon a soldier’s thigh (V.2)",
+  "chosen": "The play does not describe his clothes. Plain Venetian dress of c.1570 (the Venetian rule of Cyprus ended in 1571), black wool chosen for gravity and to read clearly. The same clothes throughout so he is always recognisable; in the bedchamber (13장) without the cloak."
+ },
+ "othello_night": {
+  "en": "in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak",
+  "src": "Enter Othello (V.2, the bedchamber at night) / Behold, I have a weapon (V.2)",
+  "chosen": "13장 only: the same clothes without the cloak; whether he carries a sword is left to each scene (he is disarmed in 문단 5)."
+ },
+ "desdemona": {
+  "en": "Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty",
+  "src": "A maiden never bold (I.3) / the gentle Desdemona (I.2) / The divine Desdemona (II.1) / that whiter skin of hers than snow, And smooth as monumental alabaster (V.2) / O my fair warrior! (II.1) / So opposite to marriage, that she shunn’d The wealthy curled darlings of our nation (I.2)",
+  "chosen": "Age not stated; ‘a maid so tender, fair, and happy’ (I.2) → about twenty. Fair skin from V.2. Hair colour and style chosen neutrally."
+ },
+ "desdemona_dress": {
+  "en": "her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat",
+  "src": "(no description in the play)",
+  "chosen": "Colour chosen so she reads clearly against Othello’s black. The same gown in Venice and Cyprus by day."
+ },
+ "desdemona_travel": {
+  "en": "with a long dark grey travelling cloak over her gown",
+  "src": "Enter Desdemona, Iago, Roderigo, and Emilia (II.1, after the sea voyage)",
+  "chosen": "Only for the landing at Cyprus (5장 문단 1–3)."
+ },
+ "desdemona_night": {
+  "en": "in a plain white linen nightgown, her light brown hair unpinned and loose down her back",
+  "src": "Prithee, unpin me (IV.3) / Shall I go fetch your night-gown? (IV.3) / Desdemona in bed asleep (V.2)",
+  "chosen": "11장 문단 4–5 (being unpinned, still partly in her gown) and 13장 (in bed)."
+ },
+ "iago": {
+  "en": "Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain",
+  "src": "I have looked upon the world for four times seven years (I.3) / his Moorship’s ancient (I.1) / honest Iago (passim) / I am not what I am (I.1)",
+  "chosen": "Age 28 from ‘four times seven years’. He must look trustworthy — everyone calls him honest — so no villain’s scowl, no pointed beard, no black costume. Hair and beard chosen."
+ },
+ "iago_dress": {
+  "en": "in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip",
+  "src": "I have rubb’d this young quat almost to the sense (V.1; sword: ‘Iago rushes from his post, cuts Cassio behind in the leg’)",
+  "chosen": "Plain soldier’s dress chosen."
+ },
+ "iago_shirt": {
+  "en": "in white shirt-sleeves without his jerkin",
+  "src": "Enter Iago with a light (V.1) / Here’s one comes in his shirt, with light and weapons (V.1) / I’ll bind it with my shirt (V.1)",
+  "chosen": "12장 문단 3–4 and 13장 (the same night)."
+ },
+ "cassio": {
+  "en": "Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply",
+  "src": "One Michael Cassio, a Florentine (I.1) / Cassio’s a proper man (I.3) / the knave is handsome, young (II.1) / A Florentine more kind and honest (III.1)",
+  "chosen": "Age about twenty-five, hair chosen; clean-shaven to set him apart from Iago."
+ },
+ "cassio_dress": {
+  "en": "in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword",
+  "src": "He hath a daily beauty in his life (V.1) / my coat is better than thou know’st (V.1)",
+  "chosen": "Colour chosen. The ‘coat’ that saves him in V.1 is this doublet (no armour drawn)."
+ },
+ "cassio_wounded": {
+  "en": "his leg bound below the knee with a strip of white linen, seated in a plain wooden carrying chair",
+  "src": "cuts Cassio behind in the leg (V.1) / I’ll bind it with my shirt (V.1) / O, for a chair (V.1) / Cassio carried in a chair (V.2)",
+  "chosen": "Which leg is not said. No blood is drawn, only the white binding."
+ },
+ "roderigo": {
+  "en": "Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature",
+  "src": "RODERIGO, a Venetian Gentleman (dramatis personae) / That thou, Iago, who hast had my purse, As if the strings were thine (I.1) / I’ll sell all my land (I.3) / My money is almost spent (II.3)",
+  "chosen": "Appearance chosen. Iago tells him to change his looks with an ‘usurped beard’ (I.3), but the play never shows that he does, so he is drawn the same in Cyprus."
+ },
+ "roderigo_dress": {
+  "en": "in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword",
+  "src": "(no description in the play)",
+  "chosen": "Showy colours chosen to mark the rich, vain young man."
+ },
+ "brabantio": {
+  "en": "Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright",
+  "src": "this old man’s daughter (I.3) / Signior Brabantio (I.1) / you have lost half your soul (I.1) / a voice potential As double as the duke’s (I.2)",
+  "chosen": "‘Old man’ from I.3; white beard and hair chosen."
+ },
+ "brabantio_window": {
+  "en": "in a white nightshirt and a white linen nightcap, holding the shutter of an upper window",
+  "src": "Brabantio appears above at a window (I.1) / for shame put on your gown (I.1)",
+  "chosen": "He has just been woken; nightshirt and cap chosen."
+ },
+ "brabantio_gown": {
+  "en": "in a long black senator's gown thrown on over his nightshirt and a small round black cap",
+  "src": "for shame put on your gown (I.1) / Enter Brabantio with Servants and torches (I.1)",
+  "chosen": "From the moment he comes down into the street (2장 문단 3) to the council chamber (3–4장) — the same night, he has only put on his gown."
+ },
+ "brabantio_home": {
+  "en": "in a long black senator's gown and a small round black cap",
+  "src": "Her father lov’d me, oft invited me (I.3)",
+  "chosen": "Only for the remembered evenings in his house (3장 문단 5): his ordinary senator's dress, no nightshirt."
+ },
+ "duke": {
+  "en": "the Duke of Venice, an elderly grey-bearded man in a long mantle of dull gold brocade and the stiff peaked cap of the Venetian doge",
+  "src": "The Duke and Senators sitting at a table; Officers attending (I.3)",
+  "chosen": "The ‘Duke of Venice’ is the doge; the corno cap is his ordinary period dress. Face, beard chosen."
+ },
+ "senators": {
+  "en": "Venetian senators, grave elderly and middle-aged men in long black and dark crimson robes",
+  "src": "Most potent, grave, and reverend signiors (I.3) / FIRST SENATOR. (I.3, speech prefix)",
+  "chosen": "Two to four senators are enough; robes chosen."
+ },
+ "officers": {
+  "en": "officers of the Venetian state in plain dark doublets and hose",
+  "src": "Officers attending (I.3) / Officers with torches and weapons (I.2)",
+  "chosen": "No badges, no insignia."
+ },
+ "emilia": {
+  "en": "Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply",
+  "src": "let thy wife attend on her (I.3) / Enter Desdemona, Iago, Roderigo, and Emilia (II.1) / I will be hang’d, if some eternal villain (IV.2)",
+  "chosen": "Age and looks chosen (the play gives none)."
+ },
+ "emilia_dress": {
+  "en": "in a plain dark-blue wool gown with a white linen collar",
+  "src": "(no description in the play)",
+  "chosen": "Plain colour chosen so she is never mistaken for Desdemona."
+ },
+ "montano": {
+  "en": "Montano, the Venetian governor of Cyprus before Othello's arrival, a weathered, clean-shaven, grey-haired man of about fifty-five in a dark green doublet with a steel gorget at the throat and a sword",
+  "src": "MONTANO, Othello’s predecessor in the government of Cyprus (dramatis personae) / ’Tis a worthy governor (II.1) / I bleed still, I am hurt to the death (II.3)",
+  "chosen": "Age, clothes and gorget chosen (a soldier-governor of a fortress island)."
+ },
+ "bianca": {
+  "en": "Bianca, a young woman in love with Cassio, with thick black hair pinned up under a thin white shawl and a plain, spirited face drawn simply, in a plain russet-brown wool gown",
+  "src": "BIANCA, Mistress to Cassio (dramatis personae) / What, keep a week away? Seven days and nights? (III.4) / There, give it your hobby-horse (IV.1)",
+  "chosen": "Looks and modest dress chosen; she is never drawn as a figure of shame."
+ },
+ "lodovico": {
+  "en": "Lodovico, a Venetian nobleman and envoy, Desdemona's kinsman, a tall man of about forty with a short brown beard, in a black velvet travelling cloak, a black doublet and a flat black velvet cap",
+  "src": "LODOVICO, Kinsman to Brabantio (dramatis personae) / good cousin Lodovico (IV.1) / This Lodovico is a proper man (IV.3)",
+  "chosen": "Age, beard and dress chosen."
+ },
+ "gratiano": {
+  "en": "Gratiano, Brabantio's brother and Desdemona's uncle, an old grey-bearded Venetian gentleman in a long dark-brown gown",
+  "src": "GRATIANO, Brother to Brabantio (dramatis personae) / I scarce did know you, uncle (V.2)",
+  "chosen": "Age and gown chosen (brother of an old man)."
+ },
+ "handkerchief": {
+  "en": "a small square handkerchief of fine white linen embroidered with little red strawberries and green leaves",
+  "src": "Spotted with strawberries in your wife’s hand? (III.3) / I’ll have the work ta’en out (III.3) / There’s magic in the web of it (III.4) / I like the work well (III.4)",
+  "chosen": "The play says only ‘spotted with strawberries’ and that it is embroidered (‘the work’). White linen ground chosen. Where it is in each chapter: 8장 문단 0 Desdemona holds it, it falls to the ground; 문단 1 Emilia picks it up and gives it to Iago (he snatches it); 문단 2 in Iago’s hand; after that hidden (in Iago’s keeping, then dropped in Cassio’s lodging off-stage); 9장 Desdemona does NOT have it (문단 0–3); 문단 5 Cassio gives it to Bianca; 10장 문단 3 Bianca throws it at Cassio (‘There, give it your hobby-horse’); 13장 it is only spoken of — it is not in the bedchamber, do not draw it there."
+ },
+ "venice_street": {
+  "en": "a narrow stone street in Venice at night beside a dark canal, tall plain palace fronts with shuttered windows",
+  "src": "This is Venice. My house is not a grange (I.1) / a gondolier (I.1) / Venice. A street (I.1)",
+  "chosen": "Canal chosen from ‘This is Venice’ and the gondolier; no lettering, no lit shop signs."
+ },
+ "council_chamber": {
+  "en": "a Venetian council chamber at night: a long table covered with a dark red cloth and lit by candles, plain dark wood-panelled walls, tall dark windows",
+  "src": "Venice. A council chamber. The Duke and Senators sitting at a table; Officers attending (I.3)",
+  "chosen": "Candles assumed (night). No paintings with figures, no inscriptions; papers on the table blank."
+ },
+ "cyprus_port": {
+  "en": "a stone platform above the harbour of a fortified Cypriot seaport, a rocky cape, the old stone castle on the height behind",
+  "src": "A seaport in Cyprus. A Platform (II.1) / What from the cape can you discern at sea? (II.1) / Come, let us to the castle (II.1)",
+  "chosen": "Layout chosen."
+ },
+ "castle_hall": {
+  "en": "the great hall of the castle in Cyprus at night: thick whitewashed stone walls, a heavy wooden table, candles in iron sconces",
+  "src": "A Hall in the Castle (II.3) / Come, lieutenant, I have a stoup of (II.3)",
+  "chosen": "Candles in sconces assumed (night revels)."
+ },
+ "castle_front": {
+  "en": "the open stone forecourt before the castle in Cyprus, the arched gateway, sun-bleached walls and a stone buttress",
+  "src": "Cyprus. Before the Castle (III.1, III.4, IV.1)",
+  "chosen": "Layout chosen; the buttress is where Othello hides in IV.1 (‘Othello withdraws’)."
+ },
+ "castle_garden": {
+  "en": "the walled garden of the castle in Cyprus: gravel paths, low clipped hedges, a few cypress and lemon trees, a stone bench",
+  "src": "Cyprus. The Garden of the Castle (III.3)",
+  "chosen": "Plants chosen (Mediterranean)."
+ },
+ "castle_room": {
+  "en": "a plain room in the castle in Cyprus: whitewashed stone walls, a small deep window, a wooden chair and a chest",
+  "src": "Cyprus. A Room in the Castle (IV.2) / Another Room in the Castle (IV.3)",
+  "chosen": "Furnishings chosen."
+ },
+ "bedchamber": {
+  "en": "the bedchamber in the castle: a large bed with dark green curtains on its posts, made up with plain white linen wedding sheets, a small table beside it with one candle burning in a brass candlestick, stone walls in deep shadow",
+  "src": "A Bedchamber in the castle. Desdemona in bed asleep; a light burning (V.2) / Lay on my bed my wedding sheets (IV.2) / I have laid those sheets you bade me on the bed (IV.3) / let me the curtains draw (V.2)",
+  "chosen": "‘A light’ is drawn as one candle (the app text says 등불 하나); the curtain colour chosen. The candle burns through the whole chapter: ‘Put out the light’ is spoken, but the play does not say he puts it out, so it is never shown being put out."
+ },
+ "cyprus_street": {
+  "en": "a narrow street of Cyprus at midnight between shuttered houses, a closed shop with a wooden stall-board jutting out from its front",
+  "src": "Cyprus. A Street (V.1) / Here, stand behind this bulk (V.1) / between twelve and one (IV.2)",
+  "chosen": "‘Bulk’ = the projecting stall-board of a shop. No moon is mentioned: dark night, faint starlight."
+ }
+}

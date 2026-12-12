@@ -1,0 +1,191 @@
+[
+ {
+  "id": "ot1300",
+  "at": 0,
+  "to": 0,
+  "alt": "촛불 하나가 타는 침실, 잠든 데스데모나 곁에 선 오셀로",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The bedchamber in the castle: a large bed with dark green curtains on its posts, made up with plain white linen wedding sheets, a small table beside it with one candle burning in a brass candlestick, stone walls in deep shadow. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, in a plain white linen nightgown, her light brown hair unpinned and loose down her back lies asleep in the bed, peaceful, her face turned to the candle; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak stands beside the bed looking down at her, one hand lifted towards the candle flame, unmoving. Deep stillness. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot1301",
+  "at": 1,
+  "to": 1,
+  "alt": "잠에서 깨어 몸을 일으킨 데스데모나와 침대 곁의 오셀로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same bedchamber by the single candle. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, in a plain white linen nightgown, her light brown hair unpinned and loose down her back has woken and half sits up against the pillows, frightened, looking at Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak, who stands at the foot of the bed in shadow, rigid. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot1302",
+  "at": 2,
+  "to": 2,
+  "alt": "휘장이 닫힌 침대와 홀로 타는 촛불, 등을 보인 채 고개 숙인 오셀로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The bedchamber: the green curtains of the bed are now drawn closed; the single candle burns steadily on the table; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak stands with his back to us beside the closed bed, head bowed, motionless. Nothing behind the curtains is visible. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.05,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1303",
+  "at": 3,
+  "to": 3,
+  "alt": "휘장을 젖히고 무릎 꿇은 에밀리아, 그녀를 막아선 오셀로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.48,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The bedchamber by candlelight, the door open. Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar kneels at the bedside and pulls back one curtain, crying out; only a still hand on the white sheet is visible inside, the rest hidden by the curtain; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak stands behind her, grim. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1304",
+  "at": 4,
+  "to": 4,
+  "alt": "문가의 몬타노와 그라시아노 앞에서 이아고를 고발하는 에밀리아",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The bedchamber by candlelight, the bed curtains closed. Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar turns on Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in white shirt-sleeves without his jerkin, pointing at him, accusing; Iago draws back, his face suddenly hard; in the doorway Montano, the Venetian governor of Cyprus before Othello's arrival, a weathered, clean-shaven, grey-haired man of about fifty-five in a dark green doublet with a steel gorget at the throat and a sword and Gratiano, Brabantio's brother and Desdemona's uncle, an old grey-bearded Venetian gentleman in a long dark-brown gown stare; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak stands by the bed, stunned. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1305",
+  "at": 5,
+  "to": 5,
+  "alt": "의자에 실려 온 카시오, 붙잡힌 이아고, 칼을 빼앗기고 선 오셀로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The crowded bedchamber by candlelight, the bed curtains closed. Lodovico, a Venetian nobleman and envoy, Desdemona's kinsman, a tall man of about forty with a short brown beard, in a black velvet travelling cloak, a black doublet and a flat black velvet cap and Montano, the Venetian governor of Cyprus before Othello's arrival, a weathered, clean-shaven, grey-haired man of about fifty-five in a dark green doublet with a steel gorget at the throat and a sword have come in; Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword, his leg bound below the knee with a strip of white linen, seated in a plain wooden carrying chair; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in white shirt-sleeves without his jerkin, disarmed, is held by two officers of the Venetian state in plain dark doublets and hose, silent, his mouth shut; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, without his cloak stands empty-handed, his sword taken from him, looking at Cassio. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1306",
+  "at": 6,
+  "to": 6,
+  "alt": "닫힌 휘장 앞, 오셀로의 마지막 말을 듣는 사람들, 침대를 가리게 하는 로도비코",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The bedchamber, the candle burnt low. The bed's green curtains are being drawn fully closed by an officer at Lodovico, a Venetian nobleman and envoy, Desdemona's kinsman, a tall man of about forty with a short brown beard, in a black velvet travelling cloak, a black doublet and a flat black velvet cap's command; nothing on the bed is visible; Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword, his leg bound below the knee with a strip of white linen, seated in a plain wooden carrying chair, his face full of grief; Gratiano, Brabantio's brother and Desdemona's uncle, an old grey-bearded Venetian gentleman in a long dark-brown gown bows his head; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in white shirt-sleeves without his jerkin is led out by officers of the Venetian state in plain dark doublets and hose. Othello himself is not shown. Quiet, heavy stillness. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.2): the bedchamber the same night ('Desdemona in bed asleep; a light burning'); one candle burns on the table throughout the chapter (it is never shown being put out); the wedding sheets are on the bed; the bed curtains are drawn after paragraph 2 ('let me the curtains draw'); the handkerchief is NOT in the room (it is only spoken of); Iago in shirt-sleeves as in the street; Cassio is carried in a chair ('Cassio carried in a chair'). The deaths are never shown: no blood, no wound, no weapon touching a body, no strangling or smothering; Desdemona's death is shown only as the still, closed bed in candlelight.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.1,
+    0.05,
+    0.9,
+    0.95
+   ]
+  }
+ }
+]

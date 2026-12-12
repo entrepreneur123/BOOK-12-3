@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ot0900",
+  "at": 0,
+  "to": 0,
+  "alt": "성 앞, 광대를 보내는 데스데모나와 곁의 에밀리아",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The open stone forecourt before the castle in Cyprus, the arched gateway, sun-bleached walls and a stone buttress in daylight. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat sends off a clown, a thin man in a plain motley of faded red and yellow patches with a soft cap, who bows as he goes; beside her Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar stands with lowered eyes. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.4): the forecourt before the castle, the same day, daylight; Desdemona does NOT have the handkerchief ('Where should I lose that handkerchief, Emilia?'); Othello asks for 'That which I gave you' — she cannot show it; the Clown only in paragraph 0 ('Enter Desdemona, Emilia and Clown'); in paragraph 5 Cassio gives Bianca the handkerchief ('Giving her Desdemona’s handkerchief') — he found it in his chamber ('I found it in my chamber').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot0901",
+  "at": 1,
+  "to": 1,
+  "alt": "데스데모나의 손을 잡고 들여다보는 오셀로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt before the castle. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side holds Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat's hand in both of his and looks down at it with a strange, searching face; Desdemona looks up at him, puzzled but smiling. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.4): the forecourt before the castle, the same day, daylight; Desdemona does NOT have the handkerchief ('Where should I lose that handkerchief, Emilia?'); Othello asks for 'That which I gave you' — she cannot show it; the Clown only in paragraph 0 ('Enter Desdemona, Emilia and Clown'); in paragraph 5 Cassio gives Bianca the handkerchief ('Giving her Desdemona’s handkerchief') — he found it in his chamber ('I found it in my chamber').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0902",
+  "at": 2,
+  "to": 2,
+  "alt": "손수건의 내력을 엄숙하게 들려주는 오셀로와 놀라 굳은 데스데모나",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view in the forecourt: Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side speaks with grave intensity, one hand raised; Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat listens, frightened, her hand at her throat; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar in the background, still. No handkerchief in anyone's hand. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.4): the forecourt before the castle, the same day, daylight; Desdemona does NOT have the handkerchief ('Where should I lose that handkerchief, Emilia?'); Othello asks for 'That which I gave you' — she cannot show it; the Clown only in paragraph 0 ('Enter Desdemona, Emilia and Clown'); in paragraph 5 Cassio gives Bianca the handkerchief ('Giving her Desdemona’s handkerchief') — he found it in his chamber ('I found it in my chamber').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.05,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ot0903",
+  "at": 3,
+  "to": 3,
+  "alt": "뒤돌아 성문 안으로 사라지는 오셀로, 남겨진 데스데모나와 에밀리아",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.42,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side strides away through the arched gateway into the castle, his back to us; Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat stands looking after him, bewildered; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar beside her, her face hard. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.4): the forecourt before the castle, the same day, daylight; Desdemona does NOT have the handkerchief ('Where should I lose that handkerchief, Emilia?'); Othello asks for 'That which I gave you' — she cannot show it; the Clown only in paragraph 0 ('Enter Desdemona, Emilia and Clown'); in paragraph 5 Cassio gives Bianca the handkerchief ('Giving her Desdemona’s handkerchief') — he found it in his chamber ('I found it in my chamber').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0904",
+  "at": 4,
+  "to": 4,
+  "alt": "이아고가 데려온 카시오에게 지금은 때가 아니라고 말하는 데스데모나",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt. Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword bows and pleads; Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat answers him gently but sadly, shaking her head; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands behind Cassio, watching; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar near her mistress. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.4): the forecourt before the castle, the same day, daylight; Desdemona does NOT have the handkerchief ('Where should I lose that handkerchief, Emilia?'); Othello asks for 'That which I gave you' — she cannot show it; the Clown only in paragraph 0 ('Enter Desdemona, Emilia and Clown'); in paragraph 5 Cassio gives Bianca the handkerchief ('Giving her Desdemona’s handkerchief') — he found it in his chamber ('I found it in my chamber').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0905",
+  "at": 5,
+  "to": 5,
+  "alt": "성 앞에서 비앙카에게 손수건을 건네는 카시오",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt before the castle, later the same day. Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword hands a small square handkerchief of fine white linen embroidered with little red strawberries and green leaves to Bianca, a young woman in love with Cassio, with thick black hair pinned up under a thin white shawl and a plain, spirited face drawn simply, in a plain russet-brown wool gown; she takes it with a suspicious, hurt look, holding it up between them. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source III.4): the forecourt before the castle, the same day, daylight; Desdemona does NOT have the handkerchief ('Where should I lose that handkerchief, Emilia?'); Othello asks for 'That which I gave you' — she cannot show it; the Clown only in paragraph 0 ('Enter Desdemona, Emilia and Clown'); in paragraph 5 Cassio gives Bianca the handkerchief ('Giving her Desdemona’s handkerchief') — he found it in his chamber ('I found it in my chamber').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ }
+]

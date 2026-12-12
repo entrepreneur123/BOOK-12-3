@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ot0100",
+  "at": 0,
+  "to": 0,
+  "alt": "한밤 베네치아 운하 옆 좁은 거리를 말다툼하며 걸어오는 로더리고와 이아고",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A narrow stone street in Venice at night beside a dark canal, tall plain palace fronts with shuttered windows; deep night, blue-black darkness, the water of the canal barely catching a little light. Walking towards us along the street, small in the wide view, two men arguing: on the left Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword, turned sulkily towards his companion; on the right Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip, his palms open as if protesting his innocence. The rest of the street empty. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot0101",
+  "at": 1,
+  "to": 1,
+  "alt": "어둠 속에서 손을 펴 보이며 자기 값어치를 말하는 이아고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.66,
+   0.47
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same night street by the canal, closer. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands with one hand flat on his chest, speaking with bitter pride, as if naming his own price; Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword listens, half turned away at the left edge. Darkness, only a faint cool light on their faces. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.4,
+    0.12,
+    0.92,
+    0.82
+   ]
+  }
+ },
+ {
+  "id": "ot0102",
+  "at": 2,
+  "to": 2,
+  "alt": "손가락을 꼽으며 ‘셈쟁이’ 카시오를 비웃는 이아고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.7,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same dark street. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip holds up one hand and counts mockingly on his fingers like a clerk doing sums, a scornful half-smile, sneering at an absent rival; Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword watches him. Nobody else. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.45,
+    0.1,
+    0.95,
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "ot0103",
+  "at": 3,
+  "to": 3,
+  "alt": "다리 난간에 기대어 속을 털어놓는 이아고와 맞장구치는 로더리고",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small stone bridge over the canal in the same night street. Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword leans on the parapet, frowning in sympathy; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands close beside him and speaks low, leaning in, one hand resting on the stone. Dark water below, the shuttered palace fronts beyond. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ot0104",
+  "at": 4,
+  "to": 4,
+  "alt": "얼굴 반쪽이 어둠에 묻힌 채 ‘나는 내가 아니다’라고 말하는 이아고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view in the dark street: Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip, his face half in deep shadow and half in faint cool light, looking straight out with a calm, unreadable expression; behind him the dim shape of Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword, small and out of focus in the darkness. Stillness. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.05,
+    0.75,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "ot0105",
+  "at": 5,
+  "to": 5,
+  "alt": "어두운 저택 앞에 이르러 위층 창을 올려다보는 두 남자",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Before a tall, dark Venetian palace (Brabantio's house) by the canal at night, every shutter closed. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip points up at an upper window and urges; Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword stands beside him looking up, about to shout. The house is silent, no light in any window. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0106",
+  "at": 6,
+  "to": 6,
+  "alt": "잠든 저택을 향해 두 손을 입에 대고 ‘도둑이야!’ 외치는 이아고와 로더리고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same dark house front. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip cups his hands to his mouth and shouts up at the windows with a show of alarm; Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword beside him shouts too, arms raised. The palace still dark, the canal still. Only these two men. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.2,
+    0.25,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0107",
+  "at": 7,
+  "to": 7,
+  "alt": "위층 창을 열고 내다보는 잠옷 차림의 늙은 브라반쇼, 아래 어둠 속의 두 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.55,
+   0.3
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Looking up at the palace front: at an upper window, just opened, Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a white nightshirt and a white linen nightcap, holding the shutter of an upper window, peering down into the dark street, startled and angry. Below in the darkness the small figures of Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword and Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip, Iago turned half away in shadow. No light but the faint night sky. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.1): Venice in the middle of the night ('At this odd-even and dull watch o’ the night'), dark and still; Roderigo and Iago on foot in the street below Brabantio's house; no torches or lights in the street ('Give me a taper!' comes only later); only these two men are present; Othello, Desdemona and Cassio are only talked about and must not appear; in paragraph 7 Brabantio is woken and shows himself above ('Brabantio appears above at a window').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.3,
+    0.05,
+    0.8,
+    0.55
+   ]
+  }
+ }
+]

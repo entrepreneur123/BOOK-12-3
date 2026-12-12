@@ -1,0 +1,137 @@
+[
+ {
+  "id": "ot1200",
+  "at": 0,
+  "to": 0,
+  "alt": "한밤 키프로스 거리, 가게 진열대 뒤에 칼을 뽑아 든 로더리고를 세우는 이아고",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A narrow street of Cyprus at midnight between shuttered houses, a closed shop with a wooden stall-board jutting out from its front, very dark, only faint starlight. Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword crouches behind the stall-board with his sword drawn, nervous; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip bends over him, pointing down the street, whispering instructions. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.1): a street in Cyprus at night between twelve and one ('fall out between twelve and one'), very dark, no moon mentioned; Roderigo waits behind a shop's projecting stall-board with his sword drawn ('Here, stand behind this bulk'; 'Wear thy good rapier bare'); Cassio is cut in the leg from behind ('cuts Cassio behind in the leg') and falls — no blood drawn; Othello passes far off and does not come near ('Enter Othello' ... 'Exit'); Iago returns in his shirt carrying a lantern ('Here’s one comes in his shirt, with light and weapons'); Lodovico and Gratiano keep back in the dark; a chair is brought ('A chair brought in'); Bianca comes, then Emilia.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot1201",
+  "at": 1,
+  "to": 1,
+  "alt": "어둠 속 조금 물러서서 셈하는 이아고",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.62,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same dark street. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands back in a doorway, half lost in shadow, arms folded, watching the stall where Roderigo hides; his face calm and calculating. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.1): a street in Cyprus at night between twelve and one ('fall out between twelve and one'), very dark, no moon mentioned; Roderigo waits behind a shop's projecting stall-board with his sword drawn ('Here, stand behind this bulk'; 'Wear thy good rapier bare'); Cassio is cut in the leg from behind ('cuts Cassio behind in the leg') and falls — no blood drawn; Othello passes far off and does not come near ('Enter Othello' ... 'Exit'); Iago returns in his shirt carrying a lantern ('Here’s one comes in his shirt, with light and weapons'); Lodovico and Gratiano keep back in the dark; a chair is brought ('A chair brought in'); Bianca comes, then Emilia.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.4,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot1202",
+  "at": 2,
+  "to": 2,
+  "alt": "어둠 속에 쓰러진 카시오, 멀리 지나가는 오셀로의 그림자",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.35,
+   0.65
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dark street, moments after. Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword has fallen on the cobbles and clutches his leg, calling for help; further off another man (Roderigo) lies groaning in the dark, only a dim shape; far down the street, small and indistinct, the figure of Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side stops and listens, then turns away. No blood. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.1): a street in Cyprus at night between twelve and one ('fall out between twelve and one'), very dark, no moon mentioned; Roderigo waits behind a shop's projecting stall-board with his sword drawn ('Here, stand behind this bulk'; 'Wear thy good rapier bare'); Cassio is cut in the leg from behind ('cuts Cassio behind in the leg') and falls — no blood drawn; Othello passes far off and does not come near ('Enter Othello' ... 'Exit'); Iago returns in his shirt carrying a lantern ('Here’s one comes in his shirt, with light and weapons'); Lodovico and Gratiano keep back in the dark; a chair is brought ('A chair brought in'); Bianca comes, then Emilia.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.1,
+    0.35,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1203",
+  "at": 3,
+  "to": 3,
+  "alt": "등불과 칼을 들고 나타난 셔츠 차림의 이아고, 어둠 속에서 주저하는 로도비코와 그라시아노",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dark street. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in white shirt-sleeves without his jerkin, a sword in his other hand, comes with a lantern in his raised hand, its small light the only light in the picture; at the edge of its glow Lodovico, a Venetian nobleman and envoy, Desdemona's kinsman, a tall man of about forty with a short brown beard, in a black velvet travelling cloak, a black doublet and a flat black velvet cap and Gratiano, Brabantio's brother and Desdemona's uncle, an old grey-bearded Venetian gentleman in a long dark-brown gown stand back, cautious; on the ground Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword lies, half lit. Roderigo is only a dark shape further off. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.1): a street in Cyprus at night between twelve and one ('fall out between twelve and one'), very dark, no moon mentioned; Roderigo waits behind a shop's projecting stall-board with his sword drawn ('Here, stand behind this bulk'; 'Wear thy good rapier bare'); Cassio is cut in the leg from behind ('cuts Cassio behind in the leg') and falls — no blood drawn; Othello passes far off and does not come near ('Enter Othello' ... 'Exit'); Iago returns in his shirt carrying a lantern ('Here’s one comes in his shirt, with light and weapons'); Lodovico and Gratiano keep back in the dark; a chair is brought ('A chair brought in'); Bianca comes, then Emilia.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.1,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1204",
+  "at": 4,
+  "to": 4,
+  "alt": "하얗게 질린 비앙카를 가리키는 이아고, 의자에 실려 가는 카시오, 어둠 속에서 달려오는 에밀리아",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.4,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The street in lantern light. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in white shirt-sleeves without his jerkin points at Bianca, a young woman in love with Cassio, with thick black hair pinned up under a thin white shawl and a plain, spirited face drawn simply, in a plain russet-brown wool gown, who stands pale and shaken, her hands at her mouth; Lodovico, a Venetian nobleman and envoy, Desdemona's kinsman, a tall man of about forty with a short brown beard, in a black velvet travelling cloak, a black doublet and a flat black velvet cap and Gratiano, Brabantio's brother and Desdemona's uncle, an old grey-bearded Venetian gentleman in a long dark-brown gown look on; at the right edge Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword, his leg bound below the knee with a strip of white linen, seated in a plain wooden carrying chair, is being carried away into the dark by two men, small and half lit; from the left darkness Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar hurries in. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source V.1): a street in Cyprus at night between twelve and one ('fall out between twelve and one'), very dark, no moon mentioned; Roderigo waits behind a shop's projecting stall-board with his sword drawn ('Here, stand behind this bulk'; 'Wear thy good rapier bare'); Cassio is cut in the leg from behind ('cuts Cassio behind in the leg') and falls — no blood drawn; Othello passes far off and does not come near ('Enter Othello' ... 'Exit'); Iago returns in his shirt carrying a lantern ('Here’s one comes in his shirt, with light and weapons'); Lodovico and Gratiano keep back in the dark; a chair is brought ('A chair brought in'); Bianca comes, then Emilia.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.1,
+    0.7,
+    0.95
+   ]
+  }
+ }
+]

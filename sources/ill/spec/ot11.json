@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ot1100",
+  "at": 0,
+  "to": 0,
+  "alt": "저물녘 성 안의 방, 에밀리아를 다그치는 오셀로",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A plain room in the castle in Cyprus: whitewashed stone walls, a small deep window, a wooden chair and a chest, early evening, the last dusk light in the deep window. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side questions Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar sternly; she answers boldly, her hand on her heart. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.2–IV.3): paragraphs 0–3 a room in the castle in the early evening before supper ('Hark, how these instruments summon to supper'), the light of dusk in the window; paragraphs 4–5 another room after supper, at night, lit by one candle (assumed), the bed made up with the wedding sheets ('I have laid those sheets you bade me on the bed'); Desdemona is being unpinned for bed ('Prithee, unpin me'); only Desdemona and Emilia in paragraphs 4–5. No lute or other instrument: she sings unaccompanied.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot1101",
+  "at": 1,
+  "to": 1,
+  "alt": "방 안에서 무릎 꿇은 데스데모나와 그 앞에 선 오셀로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room at dusk. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat kneels on the stone floor before Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side, looking up at him; he stands over her, tears on his face, turned half away. Only the two of them. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.2–IV.3): paragraphs 0–3 a room in the castle in the early evening before supper ('Hark, how these instruments summon to supper'), the light of dusk in the window; paragraphs 4–5 another room after supper, at night, lit by one candle (assumed), the bed made up with the wedding sheets ('I have laid those sheets you bade me on the bed'); Desdemona is being unpinned for bed ('Prithee, unpin me'); only Desdemona and Emilia in paragraphs 4–5. No lute or other instrument: she sings unaccompanied.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1102",
+  "at": 2,
+  "to": 2,
+  "alt": "이아고 앞에 무릎 꿇은 데스데모나, 분노한 에밀리아",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room at dusk. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat kneels before Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip, pleading; Iago bends as if to raise her, his face soothing; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar stands by, flushed with anger, her hands clenched. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.2–IV.3): paragraphs 0–3 a room in the castle in the early evening before supper ('Hark, how these instruments summon to supper'), the light of dusk in the window; paragraphs 4–5 another room after supper, at night, lit by one candle (assumed), the bed made up with the wedding sheets ('I have laid those sheets you bade me on the bed'); Desdemona is being unpinned for bed ('Prithee, unpin me'); only Desdemona and Emilia in paragraphs 4–5. No lute or other instrument: she sings unaccompanied.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.1,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1103",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 어스름 속 이아고에게 따지는 로더리고",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room, darker now. Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword confronts Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip, jabbing a finger; Iago answers coolly with a hand on Roderigo's shoulder, leaning in. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.2–IV.3): paragraphs 0–3 a room in the castle in the early evening before supper ('Hark, how these instruments summon to supper'), the light of dusk in the window; paragraphs 4–5 another room after supper, at night, lit by one candle (assumed), the bed made up with the wedding sheets ('I have laid those sheets you bade me on the bed'); Desdemona is being unpinned for bed ('Prithee, unpin me'); only Desdemona and Emilia in paragraphs 4–5. No lute or other instrument: she sings unaccompanied.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot1104",
+  "at": 4,
+  "to": 4,
+  "alt": "촛불 하나 켠 밤의 방, 혼례 홑이불을 깐 침대 곁에서 머리를 풀어 주는 에밀리아와 노래하는 데스데모나",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Another room in the castle at night after supper, lit by one candle on a small table; a bed made up with white linen wedding sheets. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat sits on a stool, partly unpinned for bed, her hair half loosened, singing softly with downcast eyes; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar stands behind her taking out the pins. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.2–IV.3): paragraphs 0–3 a room in the castle in the early evening before supper ('Hark, how these instruments summon to supper'), the light of dusk in the window; paragraphs 4–5 another room after supper, at night, lit by one candle (assumed), the bed made up with the wedding sheets ('I have laid those sheets you bade me on the bed'); Desdemona is being unpinned for bed ('Prithee, unpin me'); only Desdemona and Emilia in paragraphs 4–5. No lute or other instrument: she sings unaccompanied.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.1,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1105",
+  "at": 5,
+  "to": 5,
+  "alt": "촛불 곁 무릎 꿇고 기도하는 데스데모나, 문가에서 돌아보는 에밀리아",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.48,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same candle-lit room. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, in a plain white linen nightgown, her light brown hair unpinned and loose down her back kneels at the side of the bed with its white wedding sheets, hands folded in prayer; Emilia, Iago's wife and Desdemona's waiting-woman, a sturdy, quick-eyed Venetian woman of about thirty with dark hair under a plain white linen coif, a plain, lively face drawn simply, in a plain dark-blue wool gown with a white linen collar at the door, about to go, looks back at her. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.2–IV.3): paragraphs 0–3 a room in the castle in the early evening before supper ('Hark, how these instruments summon to supper'), the light of dusk in the window; paragraphs 4–5 another room after supper, at night, lit by one candle (assumed), the bed made up with the wedding sheets ('I have laid those sheets you bade me on the bed'); Desdemona is being unpinned for bed ('Prithee, unpin me'); only Desdemona and Emilia in paragraphs 4–5. No lute or other instrument: she sings unaccompanied.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ }
+]

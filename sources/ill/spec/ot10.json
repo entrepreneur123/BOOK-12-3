@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ot1000",
+  "at": 0,
+  "to": 0,
+  "alt": "성 앞, 오셀로 곁에 붙어 말을 흘리는 이아고와 흐트러지는 오셀로",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The open stone forecourt before the castle in Cyprus, the arched gateway, sun-bleached walls and a stone buttress in daylight. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip walks close at Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side's side, speaking softly; Othello staggers, one hand reaching out to the wall, his face distraught. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.1): the forecourt before the castle, daylight, before supper ('If you’ll come to supper tonight'); Othello falls in a fit in paragraph 0–1 ('Falls in a trance'); in paragraphs 2–3 Othello hides behind a buttress of the castle wall ('Othello withdraws') and watches from a distance; in paragraph 3 Bianca throws the handkerchief at Cassio ('There, give it your hobby-horse'); paragraph 5 a trumpet, Lodovico with Desdemona and attendants ('Enter Lodovico, Desdemona and Attendant'), Lodovico gives Othello a sealed packet ('Gives him a packet') whose paper is blank; the blow ('Striking her') is NOT shown — only its aftermath.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot1001",
+  "at": 1,
+  "to": 1,
+  "alt": "성벽 아래 쓰러진 오셀로를 내려다보는 이아고, 다가오는 카시오",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side lies senseless on the stone paving at the foot of the castle wall, his cloak spread; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands over him, looking down, cool and quiet; at the gateway Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword is just arriving. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.1): the forecourt before the castle, daylight, before supper ('If you’ll come to supper tonight'); Othello falls in a fit in paragraph 0–1 ('Falls in a trance'); in paragraphs 2–3 Othello hides behind a buttress of the castle wall ('Othello withdraws') and watches from a distance; in paragraph 3 Bianca throws the handkerchief at Cassio ('There, give it your hobby-horse'); paragraph 5 a trumpet, Lodovico with Desdemona and attendants ('Enter Lodovico, Desdemona and Attendant'), Lodovico gives Othello a sealed packet ('Gives him a packet') whose paper is blank; the blow ('Striking her') is NOT shown — only its aftermath.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.1,
+    0.25,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1002",
+  "at": 2,
+  "to": 2,
+  "alt": "버팀벽 뒤에 숨어 엿보는 오셀로, 앞마당에서 웃는 카시오와 이아고",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.48,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt. In the foreground, hidden behind a stone buttress of the castle wall, Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side watches with a tormented face; in the middle distance Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword laughs freely, head thrown back, while Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip talks to him in a low voice. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.1): the forecourt before the castle, daylight, before supper ('If you’ll come to supper tonight'); Othello falls in a fit in paragraph 0–1 ('Falls in a trance'); in paragraphs 2–3 Othello hides behind a buttress of the castle wall ('Othello withdraws') and watches from a distance; in paragraph 3 Bianca throws the handkerchief at Cassio ('There, give it your hobby-horse'); paragraph 5 a trumpet, Lodovico with Desdemona and attendants ('Enter Lodovico, Desdemona and Attendant'), Lodovico gives Othello a sealed packet ('Gives him a packet') whose paper is blank; the blow ('Striking her') is NOT shown — only its aftermath.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.05,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1003",
+  "at": 3,
+  "to": 3,
+  "alt": "카시오에게 손수건을 내던지는 비앙카, 버팀벽 뒤에서 알아보는 오셀로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.57,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt. Bianca, a young woman in love with Cassio, with thick black hair pinned up under a thin white shawl and a plain, spirited face drawn simply, in a plain russet-brown wool gown flings a small square handkerchief of fine white linen embroidered with little red strawberries and green leaves at Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword, angry; it flutters between them; Cassio steps back, startled; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands by; behind the stone buttress in the foreground Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side stares at the handkerchief. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.1): the forecourt before the castle, daylight, before supper ('If you’ll come to supper tonight'); Othello falls in a fit in paragraph 0–1 ('Falls in a trance'); in paragraphs 2–3 Othello hides behind a buttress of the castle wall ('Othello withdraws') and watches from a distance; in paragraph 3 Bianca throws the handkerchief at Cassio ('There, give it your hobby-horse'); paragraph 5 a trumpet, Lodovico with Desdemona and attendants ('Enter Lodovico, Desdemona and Attendant'), Lodovico gives Othello a sealed packet ('Gives him a packet') whose paper is blank; the blow ('Striking her') is NOT shown — only its aftermath.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot1004",
+  "at": 4,
+  "to": 4,
+  "alt": "버팀벽 곁에 서서 괴로워하는 오셀로와 그를 부추기는 이아고",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt, now quiet. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side leans against the stone buttress, grief and rage in his face, one fist against the stone; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands close, speaking into his ear. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.1): the forecourt before the castle, daylight, before supper ('If you’ll come to supper tonight'); Othello falls in a fit in paragraph 0–1 ('Falls in a trance'); in paragraphs 2–3 Othello hides behind a buttress of the castle wall ('Othello withdraws') and watches from a distance; in paragraph 3 Bianca throws the handkerchief at Cassio ('There, give it your hobby-horse'); paragraph 5 a trumpet, Lodovico with Desdemona and attendants ('Enter Lodovico, Desdemona and Attendant'), Lodovico gives Othello a sealed packet ('Gives him a packet') whose paper is blank; the blow ('Striking her') is NOT shown — only its aftermath.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.05,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot1005",
+  "at": 5,
+  "to": 5,
+  "alt": "나팔 소리 속 도착한 로도비코, 울며 돌아서는 데스데모나와 놀란 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The forecourt. Lodovico, a Venetian nobleman and envoy, Desdemona's kinsman, a tall man of about forty with a short brown beard, in a black velvet travelling cloak, a black doublet and a flat black velvet cap has just arrived with an attendant and stands aghast; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side holds an opened blank paper from the packet, his face hard; Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat turns away from her husband, weeping, a hand to her face; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip watches calmly. The blow is not shown — only its aftermath. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source IV.1): the forecourt before the castle, daylight, before supper ('If you’ll come to supper tonight'); Othello falls in a fit in paragraph 0–1 ('Falls in a trance'); in paragraphs 2–3 Othello hides behind a buttress of the castle wall ('Othello withdraws') and watches from a distance; in paragraph 3 Bianca throws the handkerchief at Cassio ('There, give it your hobby-horse'); paragraph 5 a trumpet, Lodovico with Desdemona and attendants ('Enter Lodovico, Desdemona and Attendant'), Lodovico gives Othello a sealed packet ('Gives him a packet') whose paper is blank; the blow ('Striking her') is NOT shown — only its aftermath.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ }
+]

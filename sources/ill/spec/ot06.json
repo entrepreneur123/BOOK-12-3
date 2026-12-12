@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ot0600",
+  "at": 0,
+  "to": 0,
+  "alt": "오후 다섯 시, 키프로스 거리에서 포고문을 읽는 전령과 모여든 섬사람들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A street of the Cypriot town at five in the afternoon, warm low light on pale stone houses, the castle on the height behind. Othello's herald, a man in a plain dark livery with a small trumpet slung at his side, reads aloud from a blank sheet of paper; a few townspeople of Cyprus in plain clothes listen, some smiling. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source II.2–II.3): paragraph 0 a street of the Cypriot town at five in the afternoon ('from this present hour of five till the bell have told eleven'); paragraphs 1–5 the hall of the castle at night, lit by candles in iron sconces (assumed); wine on the table ('Servant with wine'); Roderigo is drunk already; the brawl ends with the alarm bell ('A bell rings'); Othello comes from his bedchamber ('Enter Othello and Attendants'), Desdemona after him ('Enter Desdemona, attended'); Montano is hurt ('I bleed still') — no blood drawn, only his hand pressed to his side; at the end of paragraph 5 the first grey light of morning ('By the mass, ’tis morning').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot0601",
+  "at": 1,
+  "to": 1,
+  "alt": "밤의 성 큰 방, 술 단지를 권하는 이아고와 사양하는 카시오",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The great hall of the castle in Cyprus at night: thick whitewashed stone walls, a heavy wooden table, candles in iron sconces. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip holds up a stoneware jug of wine with a cheerful grin; Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword raises a hand to decline, shaking his head. Nobody else yet. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source II.2–II.3): paragraph 0 a street of the Cypriot town at five in the afternoon ('from this present hour of five till the bell have told eleven'); paragraphs 1–5 the hall of the castle at night, lit by candles in iron sconces (assumed); wine on the table ('Servant with wine'); Roderigo is drunk already; the brawl ends with the alarm bell ('A bell rings'); Othello comes from his bedchamber ('Enter Othello and Attendants'), Desdemona after him ('Enter Desdemona, attended'); Montano is hurt ('I bleed still') — no blood drawn, only his hand pressed to his side; at the end of paragraph 5 the first grey light of morning ('By the mass, ’tis morning').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0602",
+  "at": 2,
+  "to": 2,
+  "alt": "촛불 아래 술자리, 잔을 들고 노래하는 이아고와 취한 카시오",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The castle hall at night, candles in the iron sconces. Around the wooden table: Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip singing with a raised cup; Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword, flushed and unsteady, raises his cup in a toast; Montano, the Venetian governor of Cyprus before Othello's arrival, a weathered, clean-shaven, grey-haired man of about fifty-five in a dark green doublet with a steel gorget at the throat and a sword and two young gentlemen of Cyprus drink with them; a servant pours wine. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source II.2–II.3): paragraph 0 a street of the Cypriot town at five in the afternoon ('from this present hour of five till the bell have told eleven'); paragraphs 1–5 the hall of the castle at night, lit by candles in iron sconces (assumed); wine on the table ('Servant with wine'); Roderigo is drunk already; the brawl ends with the alarm bell ('A bell rings'); Othello comes from his bedchamber ('Enter Othello and Attendants'), Desdemona after him ('Enter Desdemona, attended'); Montano is hurt ('I bleed still') — no blood drawn, only his hand pressed to his side; at the end of paragraph 5 the first grey light of morning ('By the mass, ’tis morning').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0603",
+  "at": 3,
+  "to": 3,
+  "alt": "종이 울리는 소동 뒤, 칼을 거두는 카시오와 다친 몬타노 앞에 선 오셀로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The castle hall at night after the brawl, a bench overturned. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side stands in the middle, stern, commanding silence; Montano, the Venetian governor of Cyprus before Othello's arrival, a weathered, clean-shaven, grey-haired man of about fifty-five in a dark green doublet with a steel gorget at the throat and a sword sits on a bench with his hand pressed to his side, hurt; Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword lowers his sword, ashamed; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands as if reluctant to speak; attendants with candles in the doorway; behind them Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat has come in, anxious. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source II.2–II.3): paragraph 0 a street of the Cypriot town at five in the afternoon ('from this present hour of five till the bell have told eleven'); paragraphs 1–5 the hall of the castle at night, lit by candles in iron sconces (assumed); wine on the table ('Servant with wine'); Roderigo is drunk already; the brawl ends with the alarm bell ('A bell rings'); Othello comes from his bedchamber ('Enter Othello and Attendants'), Desdemona after him ('Enter Desdemona, attended'); Montano is hurt ('I bleed still') — no blood drawn, only his hand pressed to his side; at the end of paragraph 5 the first grey light of morning ('By the mass, ’tis morning').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.3,
+    0.05,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0604",
+  "at": 4,
+  "to": 4,
+  "alt": "모두 떠난 큰 방, 의자에 앉아 머리를 감싸 쥔 카시오와 곁의 이아고",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The castle hall, emptied, candles guttering, cups knocked over on the table. Michael Cassio, Othello's lieutenant, a handsome young Florentine of about twenty-five, clean-shaven, with wavy chestnut hair to the jaw and a frank, open face drawn simply, in a well-cut slate-blue doublet and hose of about 1570 with a narrow white collar, a short dark cloak and a sword sits on a bench with his head in his hands, his sword laid aside; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip bends over him with a sympathetic face, one hand on his shoulder. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source II.2–II.3): paragraph 0 a street of the Cypriot town at five in the afternoon ('from this present hour of five till the bell have told eleven'); paragraphs 1–5 the hall of the castle at night, lit by candles in iron sconces (assumed); wine on the table ('Servant with wine'); Roderigo is drunk already; the brawl ends with the alarm bell ('A bell rings'); Othello comes from his bedchamber ('Enter Othello and Attendants'), Desdemona after him ('Enter Desdemona, attended'); Montano is hurt ('I bleed still') — no blood drawn, only his hand pressed to his side; at the end of paragraph 5 the first grey light of morning ('By the mass, ’tis morning').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0605",
+  "at": 5,
+  "to": 5,
+  "alt": "새벽빛이 드는 빈 방에 홀로 선 이아고",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.62,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The castle hall at the first grey light of morning coming through a deep window, the candles out, the room cold and empty. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands alone by the window, looking out, calm. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source II.2–II.3): paragraph 0 a street of the Cypriot town at five in the afternoon ('from this present hour of five till the bell have told eleven'); paragraphs 1–5 the hall of the castle at night, lit by candles in iron sconces (assumed); wine on the table ('Servant with wine'); Roderigo is drunk already; the brawl ends with the alarm bell ('A bell rings'); Othello comes from his bedchamber ('Enter Othello and Attendants'), Desdemona after him ('Enter Desdemona, attended'); Montano is hurt ('I bleed still') — no blood drawn, only his hand pressed to his side; at the end of paragraph 5 the first grey light of morning ('By the mass, ’tis morning').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.4,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ }
+]

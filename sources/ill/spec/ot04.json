@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ot0400",
+  "at": 0,
+  "to": 0,
+  "alt": "돌아서는 브라반쇼, 그의 앞에 선 오셀로와 데스데모나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The council chamber by candlelight, the same night. Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a long black senator's gown thrown on over his nightshirt and a small round black cap turns away from his daughter with a bitter, broken face, one hand lifted as if giving her away; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side and Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat stand together before him; the Duke of Venice, an elderly grey-bearded man in a long mantle of dull gold brocade and the stiff peaked cap of the Venetian doge speaks gently at the table, the Venetian senators, grave elderly and middle-aged men in long black and dark crimson robes around him. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ot0401",
+  "at": 1,
+  "to": 1,
+  "alt": "다시 나랏일로, 공작 앞에 고개 숙여 원정을 받아들이는 오셀로",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same chamber. The Duke of Venice, an elderly grey-bearded man in a long mantle of dull gold brocade and the stiff peaked cap of the Venetian doge at the head of the table gives his charge, one hand on blank papers; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side bows his head and accepts with soldierly readiness; the Venetian senators, grave elderly and middle-aged men in long black and dark crimson robes watch; Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a long black senator's gown thrown on over his nightshirt and a small round black cap sits apart, head bowed. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0402",
+  "at": 2,
+  "to": 2,
+  "alt": "공작 앞에 나서 함께 가게 해 달라고 청하는 데스데모나",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The council chamber by candlelight. Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat steps forward before the table and pleads to go with her husband, hands together, her face earnest and brave; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side stands just behind her; the Duke of Venice, an elderly grey-bearded man in a long mantle of dull gold brocade and the stiff peaked cap of the Venetian doge and the Venetian senators, grave elderly and middle-aged men in long black and dark crimson robes listen. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.1,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0403",
+  "at": 3,
+  "to": 3,
+  "alt": "오셀로가 손짓해 가리키는 이아고, 그 손에 아내를 맡기겠다는 순간",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.68,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same chamber. Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side turns and points with an open hand to Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip, who stands a little back, bowing with an honest, obliging face; Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat beside Othello looks at Iago trustingly; the Duke of Venice, an elderly grey-bearded man in a long mantle of dull gold brocade and the stiff peaked cap of the Venetian doge nods. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.4,
+    0.1,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0404",
+  "at": 4,
+  "to": 4,
+  "alt": "문을 나서며 돌아보고 한마디 남기는 브라반쇼, 답하는 오셀로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.33,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The council chamber emptying, the candles lower. In the doorway Brabantio, a Venetian senator, an old man with a long white beard and thin white hair, gaunt, proud and upright, in a long black senator's gown thrown on over his nightshirt and a small round black cap turns back with a cold warning look; Othello, a dignified Black African general in the service of Venice, a man of about fifty with dark brown skin, close-cropped black hair greying at the temples and a short greying beard, broad-shouldered and upright with a calm soldierly bearing, his face drawn simply with true natural proportions, never caricatured or exaggerated, in a plain black wool doublet and hose of about 1570 with a narrow white linen collar, a long plain dark cloak and a sword at his side answers him steadily, Desdemona, a young Venetian noblewoman of about twenty, fair-skinned, with light brown hair and a gentle, open face drawn simply, not a doll-like beauty, her hair braided and pinned up simply at the back of her head, in a modest high-necked gown of muted rose-red silk of about 1570 with long sleeves and a white linen partlet at the throat at his side; behind them Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip watches and listens; the Venetian senators, grave elderly and middle-aged men in long black and dark crimson robes file out. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.05,
+    0.05,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0405",
+  "at": 5,
+  "to": 5,
+  "alt": "모두 떠난 빈 회의실, 의자에 무너져 앉은 로더리고와 그를 내려다보는 이아고",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The empty council chamber, candles burnt low, chairs pushed back from the long table. Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword has slumped into a chair in despair, head in his hands; Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands over him with arms folded, scolding him briskly. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.15,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ot0406",
+  "at": 6,
+  "to": 6,
+  "alt": "로더리고의 돈주머니를 두드리며 ‘지갑에 돈을 넣어 두라’ 되풀이하는 이아고",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same empty chamber by low candlelight. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip taps the purse hanging at Roderigo, a rich young Venetian gentleman, thin and pale with a long narrow face, fair hair and a wispy moustache, drawn simply, a little foolish but not a caricature, in a fashionable mustard-yellow doublet with puffed sleeves, dark green hose, a flat black velvet cap with a small feather and a sword's belt and speaks into his ear, persuasive; Roderigo, looking up, begins to brighten. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.2,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ot0407",
+  "at": 7,
+  "to": 7,
+  "alt": "꺼져 가는 촛불 곁, 홀로 남아 계획을 품는 이아고",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The empty council chamber, one candle left guttering on the long table, the rest of the room in darkness. Iago, Othello's ensign, a lean, wiry soldier of twenty-eight of medium height, with short dark brown hair, a short dark beard and an ordinary, alert, pleasant-looking face drawn simply, never a sneering stage villain, in a buff leather jerkin over a dark brown doublet, plain dark hose and boots, a sword at his hip stands alone beside it, half in shadow, looking down, thinking, very still. No lettering, numbers, emblems or symbols anywhere (letters, papers and banners are blank). Faces drawn simply, never photographic, not resembling any real person or actor. Continuity (source I.3): the same night in the candle-lit council chamber; the Duke, senators, officers, Brabantio, Othello, Desdemona, Iago and Roderigo present in paragraphs 0–3; everyone but Iago and Roderigo leaves in paragraph 4 ('Exeunt Duke, Senators, Officers'; 'Exeunt Othello and Desdemona'); paragraphs 5–6 only Iago and Roderigo; paragraph 7 Iago alone ('Hell and night Must bring this monstrous birth to the world’s light'). Othello sails 'tonight'; the next meeting is 'At nine i’ the morning'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.3,
+    0.15,
+    0.75,
+    0.9
+   ]
+  }
+ }
+]
