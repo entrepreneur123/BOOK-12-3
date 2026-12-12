@@ -86,8 +86,9 @@
      "id": "mann",
      "t": "토니오 크뢰거, 트리스탄, 베니스에서의 죽음",
      "n": 8,
-     "status": "started",
-     "session": "session_01CHbyEuyByFNnX9MbggNNgb"
+     "status": "text-done",
+     "session": "session_01CHbyEuyByFNnX9MbggNNgb",
+     "done": "12-12 00:57 UTC 릴리스 20261212-005747-16a3cb — 조율 확인: 인용 222 불일치 0, 음악 1925년 이전 발매분만(트리스탄 전주곡 1927 → 바그너 「꿈」 1913 교체), 운영 아이패드 가로 확인, 세션 정리. 그림 73컷+초상 32는 그림 줄"
     },
     {
      "id": "hawthorne",
