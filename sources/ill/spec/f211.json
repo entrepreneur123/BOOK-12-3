@@ -1,0 +1,118 @@
+[
+ {
+  "id": "f21100",
+  "at": 0,
+  "to": 0,
+  "alt": "높은 산의 바위 봉우리에 내려선 파우스트, 동쪽으로 흘러가며 거대한 여인의 모습이 된 구름과 그의 가슴께에서 하늘로 오르는 엷은 안개 띠",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Clear day. a high mountain peak of jagged, strangely gaping rock pinnacles above a deep, empty solitude. On a jutting rock ledge stands Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour), small, seen half from behind. A great sunlit cloud drifts away eastward over the void, its shape like a vast reclining woman, already beginning to break up like distant mountains of ice; from around his breast and brow a thin, bright strip of mist rises upward. Wide view, sky and cloud filling most of the picture. Draw only the people and things named here; no other people.",
+  "check": "»Hochgebirg, starke zackige Felsen-Gipfel. Eine Wolke zieht herbei, lehnt sich an, senkt sich auf eine vorstehende Platte herab. Sie theilt sich.« ws1832. 구름 여인은 흐릿한 구름 모양으로만(얼굴 없음). 옷: 4막에 묘사 없음 → 3막 끝 차림 그대로(가정). 메피스토는 다음 문단부터.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Junonen ähnlich, Leda'n, Helenen« (구름 모양) »jugenderstes, längstentbehrtes höchstes Gut« »Und zieht das Beste meines Innern mit sich fort.«"
+ },
+ {
+  "id": "f21101",
+  "at": 1,
+  "to": 1,
+  "alt": "기괴하게 벌어진 바위 봉우리에서 메피스토펠레스가 늘어놓고, 파우스트가 손을 들어 답한다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.08,
+    0.14,
+    0.46,
+    0.82
+   ]
+  },
+  "scene": "Clear day. a high mountain peak of jagged, strangely gaping rock pinnacles above a deep, empty solitude. At the left Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour) stands with one hand raised in a firm gesture, answering; at the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) leans against a gaping rock, talking with a sly smile. Wide view, both fairly large against the empty sky. Draw only the people and things named here; no other people.",
+  "check": "메피스토가 오는 길(칠 마일 장화)은 본문에 없음 → 장화 그리지 않는다. 도시·별장은 말뿐. 구도: 파우스트 왼쪽, 메피스토 오른쪽(이 장 내내).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was ehmals Grund war, ist nun Gipfel.« »Herrschaft gewinn' ich, Eigentum! Die Tat ist alles, nichts der Ruhm.«"
+ },
+ {
+  "id": "f21102",
+  "at": 2,
+  "to": 2,
+  "alt": "봉우리 끝에서 파우스트가 먼 바닷가의 밀려오고 물러가는 파도를 가리키고, 메피스토 곁으로 세 사내가 비탈을 올라온다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Clear day. a high mountain peak of jagged, strangely gaping rock pinnacles above a deep, empty solitude. From the edge of the peak Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour) points far out to where, beyond the lowlands, a flat shore meets the sea and long waves roll in and draw back; beside him Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) turns his head as if listening to a distant drum. Up the rocky slope at the right come, small, three rough fighting men: Raufebold (young, lightly armed, in gaudy colourful clothes), Habebald (a man in his prime, well armed, richly dressed) and Haltefest (elderly and grey, heavily armed, without a cloak). Wide view, the far sea a thin pale band. Draw only the people and things named here; no other people.",
+  "check": "바다는 파우스트의 말(»Mein Auge war aufs hohe Meer gezogen«)에 있으나 산 위에서 보이는지는 원문 불명 → 아주 멀리 엷은 띠로만(가정). 북소리는 소리뿐(»Trommeln«). 세 사내: ws1832 11446-11463 옷·나이 그대로. 황제의 나라·대립 황제는 말뿐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zwecklose Kraft unbändiger Elemente!« »Hier möcht' ich kämpfen, dies möcht' ich besiegen.« »Die Lehn von grenzenlosem Strande«"
+ },
+ {
+  "id": "f21103",
+  "at": 3,
+  "to": 3,
+  "alt": "아침 안개가 걷히는 산기슭, 갑옷 차림의 황제와 지휘봉을 내미는 총사령관, 까마귀 둘을 날려 보내는 메피스토, 멀리 마른 바위에서 쏟아지는 물과 달아나는 적군",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.06,
+    0.14,
+    0.4,
+    0.8
+   ]
+  },
+  "scene": "Morning, the sun breaking through mist. A foothill spur above a broad valley. In the meadow below, small, a square of pikemen whose pike-heads glint in the sun. On the spur at the left stands the Emperor in battle armour (a rich harness, a helmet decorated with a crest and a plume); before him the commander-in-chief (an officer in armour holding a commander's baton) holds out his baton, giving it up. At the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) sends off two black ravens, flying towards the mountains. Far off across the valley, water pours down from dry rocks, and tiny enemy figures scatter as if swimming on dry land. No one wounded, no fallen bodies. Wide view, the battle very small and distant. Draw only the people and things named here; no other people.",
+  "check": "아침: »Morgennebelduft« / »Piken blinken … im Sonnenglanz«. 까마귀 »schwarzen Segel«. 물은 환영(사람 눈에만) → 멀리 쏟아지는 물과 허둥대는 작은 적군만. 사람이 다치는 순간 금지. 빈 갑옷들·창끝 불꽃·독수리와 그리핀은 그리지 않는다(화면 단순히). 파우스트는 이 문단에 이름이 없어 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nun fühl' ich erst, daß ich der Kaiser bin.« »Da kommen meine beiden Raben« »Nur Menschenaugen lassen sich betrügen«"
+ },
+ {
+  "id": "f21104",
+  "at": 4,
+  "to": 4,
+  "alt": "대립 황제의 천막, 양탄자에 둘러싸인 빈 왕좌와 쏟아진 금 곁에서 갑옷의 황제가 대주교와 마주 선다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.06,
+    0.12,
+    0.44,
+    0.82
+   ]
+  },
+  "scene": "After the battle, inside the rival emperor's tent: a richly hung tent with an empty throne surrounded by carpets, a red mantle with a gold hem thrown over it, a small chest knocked open on the carpet with red gold spilled out. At the left stands the Emperor in battle armour (a rich harness, a helmet decorated with a crest and a plume), helmet in hand, answering; at the right the Archbishop, who is also Arch-Chancellor of the realm (a churchman in a bishop's mitre and rich vestments) faces him, one finger raised. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Des Gegenkaisers Zelt, Thron, reiche Umgebung« ws1832. »Hier steht der leere Thron … Von Teppichen umhüllt« / »Den roten Mantel goldgesäumt« / 금 상자. 얼른가져와 후딱챙겨는 호위병에 쫓겨난 뒤 → 그리지 않는다(구멍 난 앞치마 장면 생략). 제후 넷도 생략. 파우스트·메피스토는 이 장면에 없음. 시각 원문에 없음 → 천막 안 흐린 빛.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hier steht der leere Thron … Von Teppichen umhüllt« »Das Land ist noch nicht da, im Meer liegt es breit.« »Wer 's Recht hat und Geduld, für den kommt auch die Zeit.«"
+ }
+]

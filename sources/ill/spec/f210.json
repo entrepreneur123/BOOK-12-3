@@ -1,0 +1,130 @@
+[
+ {
+  "id": "f21000",
+  "at": 0,
+  "to": 0,
+  "alt": "성 안뜰, 구름 같은 덮개 아래 옥좌의 헬레나, 계단을 천천히 내려오는 기사 궁정 옷의 파우스트, 사슬에 묶여 무릎 꿇은 린케우스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Even daylight. the inner courtyard of a medieval castle: galleries, windows and doorways around, a throne on a dais with steps, a carpet and a canopy draped like clouds above it. Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) sits on the throne; a few boys (pages) in plain tunics kneel on the steps smoothing the carpet. Down a stair from the gallery at the left comes Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour), slowly and with dignity. Before the throne kneels Lynkeus the tower watchman (a lean, keen-eyed man in a plain tunic and cloak), his wrists bound in chains. At the sides, small, the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses). Wide view. Draw only the people and things named here; no other people.",
+  "check": "»in ritterlicher Hofkleidung des Mittelalters … langsam würdig herunter« ws1832 9225. 린케우스 »In Ketten hart geschlossen« / »Hier kniee nieder«. 포르키아스는 보이지 않음(»die Alte … nicht zu sehen«에 맞춤). 성의 하인 무리는 그리지 않는다. 시각은 원문에 없음 → 고른 낮빛(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Harrend auf des Morgens Wonne … Ging auf einmal mir die Sonne Wunderbar im Süden auf.« »In Ketten hart geschlossen«"
+ },
+ {
+  "id": "f21001",
+  "at": 1,
+  "to": 1,
+  "alt": "옥좌의 헬레나가 손짓해 부르고, 사슬이 풀린 린케우스 곁에서 파우스트가 옥좌 옆자리로 오른다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.12,
+    0.74,
+    0.72
+   ]
+  },
+  "scene": "Even daylight. the inner courtyard of a medieval castle: galleries, windows and doorways around, a throne on a dais with steps, a carpet and a canopy draped like clouds above it. Closer: on the throne Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) beckons with one hand to the seat beside her; Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour), who has been kneeling at the foot of the dais, rises and steps up towards her, his hand on his heart. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Erst knieend laß die treue Widmung dir gefallen« → 무릎 꿇었다가 옆자리로. 린케우스는 풀려나 이 문단에서는 물러감 → 그리지 않는다(쇠 상자 장면은 본문에 없음). 운(韻)은 말뿐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das ist gar leicht, es muß von Herzen gehn.« »Erst knieend«"
+ },
+ {
+  "id": "f21002",
+  "at": 2,
+  "to": 2,
+  "alt": "옥좌에 어깨를 맞대고 나란히 앉은 파우스트와 헬레나, 손을 맞잡고, 곁의 포르키아스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "2": [
+    0.28,
+    0.12,
+    0.7,
+    0.7
+   ]
+  },
+  "scene": "Even daylight. the inner courtyard of a medieval castle: galleries, windows and doorways around, a throne on a dais with steps, a carpet and a canopy draped like clouds above it. Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour) and Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil) sit side by side on the throne, shoulders touching, her hand laid in his; at the foot of the dais at the right, Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor stands half turned towards them, as if breaking in. Wide view, the couple fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Nun schaut der Geist nicht vorwärts, nicht zurück, Die Gegenwart allein — ist unser Glück.« 손을 내밂. 포르키아스가 끼어듦. 강철 두른 장수들은 불려 오지만 화면을 단순히 → 그리지 않는다. 아르카디아는 파우스트의 말 속(다음 문단에서 장면 전환).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Gegenwart allein — ist unser Glück.« »Arkadisch frei sei unser Glück!«"
+ },
+ {
+  "id": "f21003",
+  "at": 3,
+  "to": 3,
+  "alt": "바위 동굴에 기댄 닫힌 정자들과 그늘진 숲, 여기저기 잠든 여인들을 포르키아스가 깨운다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A changed scene. Arcadia: a row of closed leafy bowers leaning against rock grottoes, a shady wood reaching up to the surrounding cliffs. Here and there on the grass and against the rocks lie the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses), asleep; Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor stands among them, one arm raised, waking them. Light filtered through the wood. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "장면 전환: ws1832 9951(위 장소 묘사). 파우스트·헬레나는 보이지 않음. 벌거숭이 아이·꽃무늬 옷·황금 리라는 포르키아스의 이야기 속 → 그리지 않는다. 시각은 원문에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»An eine Reihe von Felsenhöhlen lehnen sich geschlossne Lauben« »Aber hüte dich, zu fliegen, freier Flug ist dir versagt.«"
+ },
+ {
+  "id": "f21004",
+  "at": 4,
+  "to": 4,
+  "alt": "아르카디아 바위 아래, 파우스트와 헬레나의 발치에 꽃무늬 옷·망토·황금 리라만 남고, 빛의 꼬리가 혜성처럼 하늘로 오른다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Arcadia: a row of closed leafy bowers leaning against rock grottoes, a shady wood reaching up to the surrounding cliffs. At the foot of a high rock stand Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour) and Helena, the famed queen of Sparta (a stately young woman of calm, grave beauty, her hair bound up, in a long ancient Greek dress and a light veil), close together, looking down; at their feet on the grass lie Euphorion's flower-striped robe, his mantle and his golden lyre, empty. High above the rock a trail of light rises into the sky like a comet. At the side, small, the captive Trojan women of the chorus (young women with long curls at the temples and long, slender white necks, in simple ancient Greek dresses) gaze upward. No body, no wound. Wide view. Draw only the people and things named here; no other people.",
+  "check": "민감 장면: 추락하는 모습·몸은 그리지 않는다. ws1832 10597 »doch das Körperliche verschwindet sogleich, die Aureole steigt wie ein Komet zum Himmel auf, Kleid, Mantel und Lyra bleiben liegen«. 날개·갑옷처럼 빛나던 모습도 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Immer höher muß ich steigen« »Ikarus! Ikarus!« »Kleid, Mantel und Lyra bleiben liegen« »Laß mich im düstern Reich, Mutter, mich nicht allein!«"
+ },
+ {
+  "id": "f21005",
+  "at": 5,
+  "to": 5,
+  "alt": "헬레나는 사라지고 파우스트의 팔에 남은 옷과 너울이 구름으로 풀려 그를 들어 올리며, 아래에서 포르키아스가 리라와 옷을 높이 든다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Arcadia: a row of closed leafy bowers leaning against rock grottoes, a shady wood reaching up to the surrounding cliffs. Faust made young again, a man of about thirty (a short dark beard, an intent face), in the court dress of a medieval knight (a long belted surcoat over a tunic, a mantle on his shoulders, no armour) stands alone holding in his arms an empty woman's dress and a light veil, and the garments are loosening into soft white clouds that wrap around him and begin to lift him from the ground. Lower at the right Phorkyas, who is Mephistopheles in disguise: a huge, gaunt old woman wrapped in a dark grey veil and robe that hide most of the face, hollow, dull, bloodshot eyes, standing tall on the high-soled boots of an ancient tragic actor holds up Euphorion's flower-striped robe, his mantle and his golden lyre. Wide view. Draw only the people and things named here; no other people.",
+  "check": "헬레나의 몸은 사라짐 → 그리지 않는다(ws1832 10677 »Kleid und Schleier bleiben ihm in den Armen«, 10696 »Helenens Gewande lösen sich in Wolken auf, umgeben Faust, heben ihn in die Höhe«). 포르키아스가 옷·리라를 주워 듦(10699). 판탈리스·흩어지는 여인들·가면을 벗는 메피스토는 이 컷에서 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das Kleid, laß es nicht los.« »Helenens Gewande lösen sich in Wolken auf«"
+ }
+]
