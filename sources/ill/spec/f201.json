@@ -1,0 +1,149 @@
+[
+ {
+  "id": "f20100",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 녘 꽃 핀 풀밭에 지쳐 누운 젊은 파우스트와 그 둘레를 둥글게 떠도는 작은 정령들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.62
+  ],
+  "shots": {},
+  "scene": "Dusk, the last soft light of evening. A lovely open landscape: a flowery meadow enclosed by green hedges; far off a lake, gentle valleys and hills, and beyond them high mountains. Lying on the flowery turf in the foreground, small in the wide view, Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side), exhausted and restless, turning on his side, unable to sleep. Around him a ring of small graceful elves, tiny pale hovering figures without facial detail float in a slow circle just above the grass. Wide view, much meadow and sky. Draw only the people and things named here; no other people.",
+  "check": "해 질 녘(»Dämmerung«), 꽃 핀 풀밭(»auf blumigen Rasen gebettet, ermüdet, unruhig, schlafsuchend«), 정령의 원(»Geister-Kreis schwebend bewegt, anmutige kleine Gestalten«). 첫 문단의 지난 이야기(그레트헨·감옥)는 1권 줄거리라 그리지 않는다. 파우스트 옷은 원문에 없음 → 1권 faust_young 그대로(칼 포함). 앞뒤: 1~2문단 해 질 녘 → 2문단 밤·보름달 → 3문단 동트기 직전 → 4문단 여명 → 5문단 해돋이 → 6문단 아침(해는 등 뒤).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust auf blumigen Rasen gebettet, ermüdet, unruhig, schlafsuchend. Dämmerung. Geister-Kreis schwebend bewegt«"
+ },
+ {
+  "id": "f20101",
+  "at": 1,
+  "to": 1,
+  "alt": "해 질 녘, 누운 파우스트의 머리 위를 맴돌며 노래하는 아리엘과 요정들, 봄비처럼 흩날리는 꽃잎",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {
+   "1": [
+    0.28,
+    0.12,
+    0.66,
+    0.7
+   ]
+  },
+  "scene": "Dusk, the same flowery meadow enclosed by green hedges, far off a lake and hills. Closer: Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) lies asleep at last on the turf, his head turned on the grass. Hovering just above his head, Ariel, a light, airy spirit (a small slender pale figure hovering in the air, half transparent, little facial detail), arms slightly raised as if singing; around them small graceful elves, tiny pale hovering figures without facial detail circling over the sleeper. Flower petals drift down through the air like a light spring shower. No harps drawn. Draw only the people and things named here; no other people.",
+  "check": "아리엘(»Gesang von Aolsharfen begleitet«)은 외모 묘사가 없음 → 얼굴 없는 가벼운 형체. 바람 하프는 소리로만 → 그리지 않는다. 꽃잎(»Wenn der Blüten Frühlingsregen Über alle schwebend sinkt«)은 비가 아니므로 fx 없음. 정령들은 그의 머리 둘레(»Die ihr dies Haupt umschwebt im luft'gen Kreise«). 시각은 1문단과 같은 해 질 녘.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn der Blüten Frühlingsregen Über alle schwebend sinkt« »Die ihr dies Haupt umschwebt im luft'gen Kreise« »Gebt ihn zurück dem heiligen Licht!«"
+ },
+ {
+  "id": "f20102",
+  "at": 2,
+  "to": 2,
+  "alt": "별이 총총하고 보름달이 뜬 밤, 별빛이 비치는 호수와 은빛 곡식밭, 풀밭에 잠든 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Deep night over the same landscape: a sky full of stars, large bright stars and small sparks, their light mirrored in the still lake; above, the full moon in its splendour. Far off, green valleys, swelling hills and fields of ripening grain rippling silver under the moon. In the foreground, small on the meadow enclosed by green hedges, Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) sleeps peacefully on the turf; a few small graceful elves, tiny pale hovering figures without facial detail hover over him. Soft mist lying low in the hollows. Very wide view. Draw only the people and things named here; no other people.",
+  "check": "밤(»Nacht ist schon hereingesunken«), 별(»Große Lichter, kleine Funken«)이 호수에 비침, 보름달(»Des Mondes volle Pracht«), 은빛 곡식 물결(»Und in schwanken Silberwellen«). 별은 둔한 점 몇 개 — 반짝이는 별무리 상투 금지. 파우스트는 잠든 채(앞 문단과 같은 자리).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nacht ist schon hereingesunken« »Glitzern nah und glänzen fern; Glitzern hier im See sich spiegelnd« »Des Mondes volle Pracht«"
+ },
+ {
+  "id": "f20103",
+  "at": 3,
+  "to": 3,
+  "alt": "동트기 직전, 산 너머 하늘이 밝아 오고 정령들이 꽃부리와 바위틈, 나뭇잎 아래로 숨는 풀밭",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Just before sunrise, the same meadow: the moon gone, the sky behind the far mountains growing bright, a blaze of light gathering at the rim of the mountains. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) still lies asleep on the turf. The small graceful elves, tiny pale hovering figures without facial detail are diving away to hide — into the cups of flowers, into clefts in the rocks, under leaves. The sun itself not yet visible. Draw only the people and things named here; no other people.",
+  "check": "새벽 직전(»Horchet! horcht dem Sturm der Hören!«), 아직 해는 보이지 않음 — 해 원반 금지. 굉음·나팔·포이보스의 수레는 소리로만 → 그리지 않는다. 정령들은 숨음(»Schlüpfet zu den Blumenkronen, Tiefer, tiefer, still zu wohnen, In die Felsen, unters Laub«). 파우스트는 아직 누움(깨어나는 것은 4문단).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Schaue nach dem Glänze dort!« »Schlaf ist Schale, wirf sie fort!« »Schlüpfet zu den Blumenkronen, … In die Felsen, unters Laub«"
+ },
+ {
+  "id": "f20104",
+  "at": 4,
+  "to": 4,
+  "alt": "여명 속에 깨어 일어선 파우스트, 안개 띠가 흐르는 골짜기와 이슬 맺힌 꽃과 잎",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.62,
+    0.72
+   ]
+  },
+  "scene": "Dawn, a soft ethereal twilight before the sun: the world opening up in the half-light. On the meadow Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) has woken and risen, standing with his chest lifted, breathing deeply, gazing out. Below, a wooded valley full of life, bands of mist streaming into the hollows; the clear sky reaching down into the depths; twigs and branches emerging fresh from the fragrant valley; colours slowly coming out of the dark ground; trembling dewdrops hanging on flowers and leaves in the foreground. No sun yet. Draw only the people and things named here; no other people.",
+  "check": "여명(»Ätherische Dämmerung milde zu begrüßen«), 숲·안개 띠(»Tal aus Tal ein ist Nebelstreif ergossen«), 이슬(»Wo Blum' und Blatt von Zitterperle triefen«). 해는 아직 — 5문단에서 뜬다. 정령들은 숨었으므로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Des Lebens Pulse schlagen frisch lebendig, Ätherische Dämmerung milde zu begrüßen« »Tal aus Tal ein ist Nebelstreif ergossen« »Ein Paradies wird um mich her die Runde«"
+ },
+ {
+  "id": "f20105",
+  "at": 5,
+  "to": 5,
+  "alt": "해돋이, 빛을 먼저 받는 거대한 산봉우리와 알프스 풀밭, 눈부셔 눈을 가리며 돌아서는 파우스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The moment of sunrise. Gigantic mountain peaks glow first in the early light; the light comes down the green Alpine slopes and pastures step by step. The sun just emerging over a ridge, its light too bright to look at (no hard sun disc, no lens flare). In the foreground Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) has turned his back to the sun, one hand shielding his aching eyes, looking down at the ground. Wide view, the mountains large, Faust small. Draw only the people and things named here; no other people.",
+  "check": "산봉우리가 먼저 빛남(»Hinaufgeschaut!--Der Berge Gipfelriesen«), 알프스 풀밭(»Der Alpe grüngesenkten Wiesen«), 해가 나오고 눈이 부셔 돌아섬(»Sie tritt hervor!--und, leider schon geblendet, Kehr' ich mich weg, vom Augenschmerz durchdrungen«). 해 원반·빛 번짐 상투 금지 — 빛은 봉우리와 비탈의 밝음으로.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hinaufgeschaut!--Der Berge Gipfelriesen Verkünden schon die feierlichste Stunde« »Kehr' ich mich weg, vom Augenschmerz durchdrungen«"
+ },
+ {
+  "id": "f20106",
+  "at": 6,
+  "to": 6,
+  "alt": "해를 등지고 서서 바위 절벽의 폭포와 물보라 위에 걸린 무지개를 바라보는 파우스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Morning, the sun behind him. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) stands seen from behind, small at the lower left, his back to the sun, looking at a great waterfall roaring through a rocky cliff: the water tumbling from ledge to ledge, splitting into thousands of streams, its foam flung high into the air. In the spray hangs a many-coloured rainbow arch, clear in places and dissolving into the air in others, cool mist drifting around. Wide view. Draw only the people and things named here; no other people.",
+  "check": "해는 등 뒤(»So bleibe denn die Sonne mir im Rücken!«), 바위 절벽을 뚫는 폭포(»Der Wassersturz, das Felsenriff durchbrausend«), 무지개(»des bunten Bogens Wechseldauer, Bald rein gezeichnet, bald in Luft zerfließend«). 무지개는 그림 속 자연물 — 과포화 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»So bleibe denn die Sonne mir im Rücken!« »Der Wassersturz, das Felsenriff durchbrausend« »Am farbigen Abglanz haben wir das Leben.«"
+ }
+]

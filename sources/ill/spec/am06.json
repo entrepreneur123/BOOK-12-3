@@ -1,0 +1,191 @@
+[
+ {
+  "id": "am0600",
+  "at": 0,
+  "to": 0,
+  "alt": "뉴먼의 금박 응접실 난롯불 앞, “누이 이야기를 좀 해 줘요”",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in Newman's gilded drawing-room: a large fire blazes; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands leaning on the chimney-piece looking into the flames; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat sits in a deep armchair before the fire, talking with lively hands, then pausing, hesitant. Firelight on the gilding. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "0": [
+    0.45,
+    0.15,
+    0.9,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0601",
+  "at": 1,
+  "to": 1,
+  "alt": "혼례 전날 밤, 딸의 두 손을 붙든 어머니와 방 안을 서성이는 맏아들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Remembered scene, night, seven years ago, a high old bedroom in the Bellegarde house lit by a single candle: Claire de Bellegarde at eighteen, a tall, slender French girl with thick fair hair loose on her shoulders and a long fair face, in a white night-time wrapper sits white and exhausted on the edge of a chair; the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress (seven years younger, the same black dress) sits facing her, holding both her daughter's hands firmly; in the background Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie paces the room with his hands behind his back; a younger Valentin stands by the door, protesting. No groom present. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.12,
+    0.25,
+    0.62,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0602",
+  "at": 2,
+  "to": 2,
+  "alt": "벽난로 앞에 일어선 발랑탱 — “당신은 빨래통을 만들었지요”",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Back in Newman's gilded drawing-room at night: Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat has risen and stands before the fire, his smile gone, looking at Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, who stands at the other end of the chimney-piece with his hands in his pockets. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "2": [
+    0.38,
+    0.08,
+    0.78,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0603",
+  "at": 3,
+  "to": 3,
+  "alt": "얼굴을 조금 붉히고 천장의 장밋빛 아기 천사를 올려다보는 뉴먼",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Low view: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, slightly flushed, leans against the chimney-piece and looks up at the painted ceiling where rosy cherubs float among pink clouds in a gilt-framed oval; firelight from below; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat at the side, watching him. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "3": [
+    0.2,
+    0.0,
+    0.8,
+    0.82
+   ]
+  }
+ },
+ {
+  "id": "am0604",
+  "at": 4,
+  "to": 4,
+  "alt": "뉴먼의 손을 잡고, 입술에 손가락을 대며 “쉿” 하는 발랑탱",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat takes Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat's hand in a firm clasp before the fire; with his other hand he lays a finger on his lips — hush — with a half-mischievous, half-grave look. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "4": [
+    0.3,
+    0.12,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0605",
+  "at": 5,
+  "to": 5,
+  "alt": "이튿날 클레르의 응접실, 조금 떨며 일어서는 그녀 — “저는 결혼하지 않기로 했어요”",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Daylight in Claire's salon in the Rue de l'Université: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands with one hand on the chimney-piece, having spoken; Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 has risen from her chair, trembling slightly, eyes lowered. A tall window with a large azalea in a porcelain pot. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.5,
+    0.08,
+    0.88,
+    0.92
+   ]
+  }
+ },
+ {
+  "id": "am0606",
+  "at": 6,
+  "to": 6,
+  "alt": "창가 사기 화분의 진달래에서 꽃 한 송이를 따 손가락으로 돌리는 클레르",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the window: Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 has plucked a single blossom from a large azalea in a porcelain pot and turns it slowly in her fingers, looking at it, before she answers; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat waits by the chimney-piece in the background. Soft grey daylight. Continuity (source VIII–IX): p0–p4 one night in Newman's gilded, ballroom-like drawing-room on the Boulevard Haussmann after dinner: a large wood fire, rosy cherubs painted on the ceiling, only Newman and Valentin present (Newman by the chimney-piece, Valentin in a deep armchair, later standing). p1 is a remembered scene seven years earlier, at night, in a bedroom of the Bellegarde house on the eve of Claire's first marriage — drawn as a past scene in dimmer candlelight. p5–p6 the next day in Claire's salon in the Rue de l'Université (daylight; a large azalea in a porcelain pot on the window-sill); Claire in her dove-grey dress.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.42,
+    0.12,
+    0.88,
+    0.85
+   ]
+  }
+ }
+]

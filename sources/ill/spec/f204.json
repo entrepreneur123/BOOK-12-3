@@ -1,0 +1,151 @@
+[
+ {
+  "id": "f20400",
+  "at": 0,
+  "to": 0,
+  "alt": "아침 해가 비치는 유원, 황제와 궁정 앞에 단정한 차림으로 무릎 꿇은 파우스트와 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "0": [
+    0.3,
+    0.35,
+    0.62,
+    0.88
+   ]
+  },
+  "scene": "Morning sun in the pleasure garden of the imperial palace: clipped hedges, gravel walks, fresh light. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) stands among courtiers, men and women, splendidly dressed in old court fashion, waving his hand for the kneeling men to rise. Before him kneel Faust, a man of about thirty (a short dark beard, an intent face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak, no ornaments) and Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak), side by side on the gravel. Wide view, the court and the garden. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »Lustgarten. Morgensonne. Der Kaiser, dessen Hofstaat, Männer und Frauen, Faust, Mephistopheles (anständig, nicht auffallend, nach Sitte gekleidet; beide knien)«, 황제 »zum Aufstehen winkend«. 파우스트가 2부에서 황제 앞에 처음 보이는 그림 — 얼굴은 1장 faust_young과 같은 사람. 바다·물결 궁전은 말로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Verzeihst du, Herr, das Flammengaukelspiel?« »Ich wünsche mir dergleichen Scherze viel.«"
+ },
+ {
+  "id": "f20401",
+  "at": 1,
+  "to": 1,
+  "alt": "같은 유원, 종이 한 장을 펼쳐 읽는 재상과 놀라는 황제, 곁에 선 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.55,
+    0.72
+   ]
+  },
+  "scene": "Morning sun in the pleasure garden of the imperial palace: clipped hedges, gravel walks, fresh light. The chancellor — one of the high officers of the realm (the chancellor, the commander-in-chief, the treasurer and the lord steward; men in heavy, old-fashioned rich court robes) — unfolds a single sheet of paper and reads it aloud (no writing visible). the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) leans forward, astonished and suspicious. The other officers stand beaming. Faust, a man of about thirty (a short dark beard, an intent face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak, no ornaments) and Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) stand to one side, calm. Draw only the people and things named here; no other people.",
+  "check": "재상 낭독(1832 »Er lies't.«), 황제 »Ich ahne Frevel, ungeheuren Trug! Wer fälschte hier des Kaisers Namenszug?«. 종이에 글자·숫자·서명 그리지 않는다. 일꾼·인쇄는 말로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Zettel hier ist tausend Kronen wert.« »Doch fassen Geister, würdig, tief zu schauen, Zum Grenzenlosen grenzenlos Vertrauen.«"
+ },
+ {
+  "id": "f20402",
+  "at": 2,
+  "to": 2,
+  "alt": "신하들에게 종이돈을 나누어 주는 황제, 돌아온 뚱뚱한 옛 광대와 그를 반기는 메피스토",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "2": [
+    0.4,
+    0.3,
+    0.78,
+    0.9
+   ]
+  },
+  "scene": "Morning sun in the pleasure garden of the imperial palace: clipped hedges, gravel walks, fresh light. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) hands out sheets of paper money to courtiers, men and women, splendidly dressed in old court fashion, who take them eagerly. In the foreground the old court fool (a very fat man in a jester's motley) has come back and holds out his hand for a sheet, clutching a few already; Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) greets him with a mocking bow. Draw only the people and things named here; no other people.",
+  "check": "황제가 나눠 줌(1940-1941), 옛 광대 다시 나타남(1961-2031), 메피스토 »Zweibeiniger Schlauch, bist wieder auferstanden?«. 종이에 글자 금지. 앞뒤: 같은 아침 유원.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich merk' es wohl: bei aller Schätze Flor, Wie ihr gewesen, bleibt ihr nach wie vor.« »Zweibeiniger Schlauch, bist wieder auferstanden?«"
+ },
+ {
+  "id": "f20403",
+  "at": 3,
+  "to": 3,
+  "alt": "어둡고 긴 회랑에서 다급하게 말하는 파우스트와 투덜대는 메피스토펠레스 둘뿐",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.25,
+    0.25,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "A dark, long gallery in the palace: a dim corridor of bare walls and a vaulted ceiling fading into gloom, a little grey light from one end. Only two men in it: Faust, a man of about thirty (a short dark beard, an intent face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak, no ornaments), urgent, gripping Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) by the sleeve; Mephistopheles grumbles, half turned away. Their figures small against the long gloom. Draw only the people and things named here; no other people.",
+  "check": "»Finstere Galerie«, 둘뿐. 헬레나·파리스는 말로만 → 그리지 않는다. 시간은 원문에 없음 → 회랑 안은 어둑함.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was ziehst du mich in diese düstern Gänge?« »Erst haben wir ihn reich gemacht, Nun sollen wir ihn amüsieren.« »Die Mütter!«"
+ },
+ {
+  "id": "f20404",
+  "at": 4,
+  "to": 4,
+  "alt": "어두운 회랑, 메피스토가 건넨 작은 열쇠가 파우스트의 손안에서 커지며 빛나는 순간",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.32,
+    0.25,
+    0.68,
+    0.8
+   ]
+  },
+  "scene": "A dark, long gallery in the palace: a dim corridor of bare walls and a vaulted ceiling fading into gloom, a little grey light from one end. Closer: Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) has just handed over a small key; in the hand of Faust, a man of about thirty (a short dark beard, an intent face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak, no ornaments) the key is growing larger, glowing and flashing with light, lighting both their faces from below. Faust stares at it, awed; Mephistopheles watches sidelong. Draw only the people and things named here; no other people.",
+  "check": "»Hier diesen Schlüssel nimm« … »Er wächst in meiner Hand! er leuchtet, blitzt!«. 빛은 열쇠에서만, 영화 같은 테두리 빛 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er wächst in meiner Hand! er leuchtet, blitzt!« »Das Schaudern ist der Menschheit bestes Teil«"
+ },
+ {
+  "id": "f20405",
+  "at": 5,
+  "to": 5,
+  "alt": "빛나는 열쇠를 쳐들고 명령하는 몸짓으로 바닥 아래로 가라앉는 파우스트, 홀로 남은 메피스토",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A dark, long gallery in the palace: a dim corridor of bare walls and a vaulted ceiling fading into gloom, a little grey light from one end. Faust, a man of about thirty (a short dark beard, an intent face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak, no ornaments) raises the glowing key high in a firm, commanding gesture and, stamping, is sinking down into the floor — already in up to his chest, the stone floor closing around him like dark water. A few steps away Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) stands alone, arms folded, watching with a doubtful look. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »macht eine entschieden gebietende Attitude mit dem Schlüssel«, »stampft und versinkt«, »Versinke stampfend«. 메피스토 혼잣말 »Neugierig bin ich, ob er wiederkommt.« 열쇠는 4문단처럼 빛남. 세 발 향로·어머니들은 말로만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Versinke stampfend, stampfend steigst du wieder.« »Neugierig bin ich, ob er wiederkommt.«"
+ }
+]

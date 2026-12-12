@@ -1,0 +1,118 @@
+[
+ {
+  "id": "f20500",
+  "at": 0,
+  "to": 0,
+  "alt": "촛불 환한 궁성의 홀에서 약을 청하는 궁정 여인들에게 둘러싸인 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.35,
+    0.15,
+    0.65,
+    0.8
+   ]
+  },
+  "scene": "Brightly lit halls of the palace in the evening: many burning candles in chandeliers and sconces, already guttering low. Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) stands surrounded by court ladies: a fair-haired girl points at her freckles; a brown-haired girl cries out as he presses his foot down on hers; a lady holds out her hand for a piece of charcoal he offers. Behind them the lord chamberlain and the lord steward hurry up to press him. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Hell erleuchtete Säle«, 금발 주근깨(2271-2283), 갈색 머리 발 밟힘 »Wie Pferdehuf«(2300), 부인·숯(2309-2328), 시종장·궁내 대신(2250-2256). 촛불은 정지한 빛 — 효과 없음. 개구리 알·화형대는 말로만. 앞뒤: 4장 회랑 뒤 같은 궁성, 메피스토는 단정한 궁정 차림 그대로(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hell erleuchtete Säle« »Wie Pferdehuf« »O Mütter, Mütter! laßt nur Fausten los!«"
+ },
+ {
+  "id": "f20501",
+  "at": 1,
+  "to": 1,
+  "alt": "어둑한 기사의 방, 벽이 열려 나타난 고대 신전 앞으로 세 발 향로와 함께 솟아오르는 사제 옷의 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The old Knights' Hall at night under dim, twilight-like lighting: walls hung with tapestries of battle scenes and old suits of armour; rows of chairs where the court sits; the Emperor seated right in front of the wall; a raised stage front (proscenium) with a prompter's hole. the Emperor (a man in rich imperial robes with a long trailing mantle and a crown, a sceptre in his hand and a sword at his side) and courtiers, men and women, splendidly dressed in old court fashion sit in rows, seen partly from behind. The tapestries have been drawn back and the wall has opened onto an ancient Greek temple with columns, as on a stage. On the proscenium stands the court astrologer (a grave man in a long dark robe); from the prompter's hole below peeps Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak), only his head and shoulders showing. Rising up out of the floor of the stage comes Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, a wreath of leaves on his head together with a bronze tripod whose bowl smokes with incense. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »Rittersaal. Dämmernde Beleuchtung.«, 황제는 벽 바로 앞(»Den Kaiser setzt man grade vor die Wand«), 양탄자 전투 그림(2361-62), 메피스토 »aus dem Soufleurloche auftauchend«, 파우스트 »Im Priesterkleid, bekränzt«, »Ein Dreifuß steigt mit ihm aus hohler Gruft, Schon ahn' ich aus der Schale Weihrauchduft«. 향로는 향 연기만(큰 불꽃 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Im Priesterkleid, bekränzt, ein Wundermann« »Ein Dreifuß steigt mit ihm aus hohler Gruft« »Was einmal war, in allem Glanz und Schein, Es regt sich dort«"
+ },
+ {
+  "id": "f20502",
+  "at": 2,
+  "to": 2,
+  "alt": "안개 낀 신전 무대 위에 앉아 잠든 파리스와 나타난 헬레나, 넋을 잃은 사제 옷의 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "2": [
+    0.62,
+    0.15,
+    0.88,
+    0.8
+   ]
+  },
+  "scene": "The old Knights' Hall at night under dim, twilight-like lighting: walls hung with tapestries of battle scenes and old suits of armour; rows of chairs where the court sits; the Emperor seated right in front of the wall; a raised stage front (proscenium) with a prompter's hole. Closer on the stage: a misty vapour drifts across it among the temple columns. On the stage floor sits Paris, a ghostly apparition (a beautiful youth, fresh as a peach, with full lips, bare-chested with a cloth draped over his hips, half transparent like mist), asleep, one arm curved gracefully over his head. From the mist steps Helen, a ghostly apparition (a tall, well-shaped, majestic woman in a long, simple, pale ancient Greek robe, half transparent like mist). At the side of the stage Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, a wreath of leaves on his head stands transfixed, his hand still on the tripod. In the dim foreground a few court ladies lean together whispering. Draw only the people and things named here; no other people.",
+  "check": "»Ein dunstiger Nebel deckt sogleich den Raum«, 파리스 »Ein schöner Jüngling«, »Er lehnt den Arm so zierlich übers Haupt«, 잠듦(2493), 헬레나 등장, 파우스트 »Hab' ich noch Augen?«. 반쯤 벗은 몸은 허리에 천을 두른 정도로 점잖게. 헬레나·파리스는 안개 같은 유령.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hab' ich noch Augen? Zeigt sich tief im Sinn Der Schönheit Quelle reichlichstens ergossen?« »So faßt Euch doch und fallt nicht aus der Rolle!«"
+ },
+ {
+  "id": "f20503",
+  "at": 3,
+  "to": 3,
+  "alt": "깨어난 파리스가 헬레나를 안아 들어 올리고, 손을 뻗어 소리치는 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "3": [
+    0.55,
+    0.12,
+    0.85,
+    0.75
+   ]
+  },
+  "scene": "The old Knights' Hall at night under dim, twilight-like lighting: walls hung with tapestries of battle scenes and old suits of armour; rows of chairs where the court sits; the Emperor seated right in front of the wall; a raised stage front (proscenium) with a prompter's hole. On the misty stage Paris, a ghostly apparition (a beautiful youth, fresh as a peach, with full lips, bare-chested with a cloth draped over his hips, half transparent like mist), now awake, has taken Helen, a ghostly apparition (a tall, well-shaped, majestic woman in a long, simple, pale ancient Greek robe, half transparent like mist) in his arms and lifts her up. Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, a wreath of leaves on his head lunges a step towards them, one arm outstretched, the glowing key in his fist, crying out. the court astrologer (a grave man in a long dark robe) at the front of the stage turns in alarm. The dim court watches from the chairs. Draw only the people and things named here; no other people.",
+  "check": "파리스가 깨어나 »Gestärkten Arms hebt er sie hoch empor«(2650-52), 점성가 »Entführt er sie wohl gar?«, 파우스트 »Verwegner Tor! du wagst! du hörst nicht! halt!«. 입맞춤 장면은 이 그림에서 생략(들어 올리는 순간). 열쇠는 아직 빛남.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Verwegner Tor! du wagst! du hörst nicht! halt! Das ist zu viel!« »den Raub der Helena«"
+ },
+ {
+  "id": "f20504",
+  "at": 4,
+  "to": 4,
+  "alt": "폭발 뒤 바닥에 쓰러진 파우스트와 안개로 흩어지는 유령들, 그를 어깨에 둘러메는 메피스토, 어두워지는 홀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The old Knights' Hall at night under dim, twilight-like lighting: walls hung with tapestries of battle scenes and old suits of armour; rows of chairs where the court sits; the Emperor seated right in front of the wall; a raised stage front (proscenium) with a prompter's hole. A burst of light and smoke has just gone off on the stage; the ghostly figures are dissolving into vapour. Darkness is falling over the hall; the court is in confused tumult, small dark figures rising from the chairs. In front of the stage Mephistopheles (a lean man with a sharp, sardonic face), decently and inconspicuously dressed in the court fashion of the day (a plain dark court doublet and cloak) is heaving the limp Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, a wreath of leaves on his head over his shoulder; the dull key lies on the floor. No wounds. Draw only the people and things named here; no other people.",
+  "check": "1832 지시 »(Explosion, Faust liegt am Boden. Die Geister gehen in Dunst auf.)«, »(der Fausten auf die Schulter nimmt)«, »(Finsterniß, Tumult.)«. 열쇠가 떨어졌는지는 원문에 없음 → 그리지 말아도 됨(가정, 빛은 꺼짐). 다음 장(6장) 첫 그림은 이 사제 옷 그대로 옛 서재 침대에 눕혀짐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich rette sie, und sie ist doppelt mein.« »Da habt ihr's nun! mit Narren sich beladen, Das kommt zuletzt dem Teufel selbst zu Schaden.«"
+ }
+]

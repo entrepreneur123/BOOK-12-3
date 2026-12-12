@@ -1,0 +1,202 @@
+{
+ "_note": "『아메리칸』 삽화 인물 고정 묘사(그림 세션용). en을 프롬프트에 글자 그대로 넣는다(명세 scene에 이미 들어 있음). src는 원작(Project Gutenberg #177, 1877 초판 본문) 근거 — 괄호 안 로마 숫자는 원작 장. chosen은 원문에 없어 같은 사람으로 보이게 한 번 정한 것. 얼굴은 모두 평범하게(미남·미녀형 금지): 원작도 클레르를 ‘미인은 아니지만 아름답다’, 젊은 후작 부인을 ‘못생기면서 예쁘다’고 쓴다. 변형 키(_evening, _ball 등)는 옷만 바뀐 같은 사람이다.",
+ "_period": {
+  "en": "Paris 1868-70, late Second Empire: Haussmann boulevards of cream limestone with iron balconies, gas street-lamps, gas-lit modern flats (the Tristrams, Newman) but candle-lit old houses (the Bellegardes: candles and wood fires only); horse cabs (fiacres), private coupés and square old travelling carriages, no motor cars, no bicycles, no electric light, no telephones; NO Eiffel Tower (1889), NO Sacré-Coeur (1875+), NO Palais Garnier interior (opened 1875). Women's dress of 1868: the skirt worn over a narrowed crinoline/crinolette, flat in front and swept back into a long train, fitted bodice, small bonnets tied with ribbons set far back on the head, chignons; ball gowns off the shoulder. Men: dark frock coats, waistcoats, top hats, cravats; evening dress = black tailcoat, white waistcoat, white tie, white gloves. London 1869: same fashions, Hyde Park with little hired chairs under great trees. Switzerland: plain village of the Lake Geneva country.",
+  "rules": "그림 속 글자·숫자·서명 금지(명함·편지·안내서·초대장·벽난로 위 연도는 읽히지 않는 흔적으로). 루브르의 명화(무리요·베로네세·루벤스)는 금빛 액자 속 흐릿하게 줄인 색 면으로만 — 실제 그림을 베끼지 않는다. 결투 장면·상처·피·시신은 그리지 않는다(발랑탱의 죽음, 늙은 후작의 죽음은 촛불·닫힌 문·빈 약병·새벽빛으로)."
+ },
+ "newman": {
+  "en": "Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat",
+  "src": "long, lean, and muscular (I) / a good deal of straight, rather dry brown hair. His complexion was brown, and his nose had a bold well-marked arch. His eye was of a clear, cold gray, and save for a rather abundant moustache he was clean-shaved. He had the flat jaw and sinewy neck (I) / an exposed shirt-front and a cerulean cravat (I) / thirty-six years old (II)",
+  "chosen": "moustache colour = hair colour (brown); dark frock coat; outdoors a dark top hat. Plain, not handsome; the face reads 'frigid and yet friendly' — calm, a little dry smile, never a heroic glow. In the flashbacks (ch2 p6) he is a penniless young man in his twenties in a worn coat."
+ },
+ "newman_evening": {
+  "en": "Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie",
+  "src": "as in newman; evening dress for the dinner, ball and opera (X, XII, XVI, XVII)",
+  "chosen": "the evening clothes are the period norm, not described in the text"
+ },
+ "noemie": {
+  "en": "Noémie Nioche, a young Parisian copyist of about twenty, with short, boyishly cropped dark-brown hair, a candid brow, a dimpled chin and dimpled hands, rather prominent expressive French eyes and a spot of colour in either cheek, in a plain dark-grey woollen day dress of 1868 and a small shawl",
+  "src": "the young lady with the boyish coiffure (I) / stroking of a dimpled chin with a dimpled hand ... fumbling ... for wandering hair-pins (I) / gathered her shawl about her like a perfect Parisienne (I) / a spot of color in either cheek, and in her expressive French eye, which projected too much for perfect beauty (V) / beneath her candid brow her searching little smile (V)",
+  "chosen": "age about twenty; dark-brown hair; dark-grey dress. Pretty but not a beauty; a searching little smile, never a seductive pose."
+ },
+ "noemie_out": {
+  "en": "Noémie Nioche, a young Parisian woman of about twenty with short, boyishly cropped dark-brown hair, a dimpled chin, rather prominent expressive French eyes and a spot of colour in either cheek, in a small bonnet, gloves and a plain walking dress, carrying a parasol",
+  "src": "Mademoiselle Noémie ... with her bonnet, her gloves and her parasol (V, the second Louvre visit)",
+  "chosen": "same dress colour as in noemie"
+ },
+ "noemie_rich": {
+  "en": "Noémie Nioche, a young Parisian woman of about twenty with short dark-brown hair under a small elegant hat, a dimpled chin and rather prominent expressive French eyes, now dressed in an expensive but quiet dark costume with flounces, a fur-trimmed jacket buttoned to the chin and a fur muff",
+  "src": "dressed in quiet colors ... an expensively unobtrusive toilet / buttoned her furred jacket ... her muff ... her flounces (XV)",
+  "chosen": "small hat; dark plum-brown colour"
+ },
+ "noemie_opera": {
+  "en": "Noémie Nioche, a young Parisian woman of about twenty with short dark-brown hair crowned with a coiffure of pink roses and diamonds, plump white shoulders, rather prominent expressive French eyes, in a low-cut rose-coloured evening dress, a fan in her hand",
+  "src": "a coiffure of pink roses and diamonds ... her fan was moving to and fro ... a pair of plump white shoulders and the edge of a rose-colored dress (XVII)",
+  "chosen": "—"
+ },
+ "noemie_london": {
+  "en": "Noémie Nioche, a young Parisian woman of about twenty, seen mostly from behind, in a fashionable light summer promenade dress from which a great cascade of flounces rolls down, a small hat on her short dark-brown hair",
+  "src": "the commonplace elegance of the back hair and shoulders of a young lady ... A great cataract of flounces rolled down from her waist (XXV)",
+  "chosen": "light colour of the dress"
+ },
+ "nioche": {
+  "en": "M. Nioche, a little, shuffling old Frenchman with a glossy wig of an unnatural chestnut colour over a little meek, white, vacant face, small steel spectacles over which he peers, a scant ill-made black coat desperately brushed, darned grey gloves, highly polished boots and a rusty but shapely top hat",
+  "src": "a little old gentleman who came shuffling up, peering over his spectacles (I) / a glossy wig, of an unnatural color which overhung his little meek, white, vacant face ... His scant ill-made coat, desperately brushed, his darned gloves, his highly polished boots, his rusty, shapely hat (I) / snuff-box (I)",
+  "chosen": "wig colour chestnut (text: 'unnatural color'); steel spectacles; gloves grey. Pitiable and decent, never a caricature."
+ },
+ "nioche_london": {
+  "en": "M. Nioche, a little old Frenchman with a glossy chestnut wig, a meek white face and small steel spectacles, in a newer black coat, a light lady's lace mantilla fringed with white lace folded over his arm and a large blue ribbon wound tightly round his hand, leading a small pug-dog",
+  "src": "a small pug-dog ... a large blue ribbon ... a lace mantilla—a light and brilliant tissue, fringed with white lace ... the ribbon was wound tightly round his hand (XXV)",
+  "chosen": "the coat is newer (his daughter now gives him money)"
+ },
+ "tom": {
+  "en": "Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat",
+  "src": "He was corpulent and rosy ... a beautiful flaxen beard, carefully divided in the middle and brushed outward at the sides (II) / his placid eyes (II) / a white sun-umbrella, lined with blue silk (II)",
+  "chosen": "age about forty; light grey coat. In ch2 he carries a white sun-umbrella lined with blue silk; at home a cigar."
+ },
+ "mrs_tristram": {
+  "en": "Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace",
+  "src": "she had a very plain face and she was entirely without illusions as to her appearance (III) / her poetic furbelows and her misshapen, intelligent little face (III) / to dress perfectly (III)",
+  "chosen": "small; about thirty (she was at convent school with Claire); dark hair in a chignon. Not ugly as a caricature — simply plain and clever."
+ },
+ "claire": {
+  "en": "Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity (not a conventional beauty), clear grey eyes both gentle and intelligent, in a simple white day dress of 1868",
+  "src": "a woman young and pretty, dressed in white (III) / a long, fair face, and of two eyes that were both brilliant and mild (III) / tall and moulded in long lines; she had thick fair hair, a wide forehead, and features with a sort of harmonious irregularity. Her clear gray eyes ... gentle and intelligent ... rather thin (VI) / She is not a beauty, but she is beautiful (III) / twenty-five (III)",
+  "chosen": "fair hair worn in a low chignon; reserved, slightly shy bearing ('more shy than proud', III)."
+ },
+ "claire_bonnet": {
+  "en": "Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a white day dress and a small white bonnet tied with ribbons",
+  "src": "dressed in white (III) / Madame de Cintré's bonnet ribbons (III)",
+  "chosen": "—"
+ },
+ "claire_dark": {
+  "en": "Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868",
+  "src": "(VI) appearance as in claire; the dress is not described",
+  "chosen": "dove-grey silk for her own rooms in autumn and winter (ch5–ch10 indoor), walking dress the same colour with a small grey bonnet outdoors (ch5 p1). Travelling dress (ch10) = the same grey with a dark mantle."
+ },
+ "claire_ball": {
+  "en": "Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair set with a dozen small diamonds, a long fair face of harmonious irregularity, clear grey eyes, in a white ball dress with bare shoulders under a blue mantle fastened with silver clasps",
+  "src": "a white dress and a blue mantle ... silver clasps ... sticking the last diamond into her hair (X); at the ball dressed in white (XVI)",
+  "chosen": "ch7 p2 only (leaving for another ball); at the family ball (ch9) see claire_ballnight"
+ },
+ "claire_ballnight": {
+  "en": "Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair set with small diamonds, a long fair face of harmonious irregularity, clear grey eyes, in a plain white ball dress with bare shoulders",
+  "src": "Madame de Cintré was dressed in white (XVI)",
+  "chosen": "the diamonds repeated from X; no mantle indoors at her own family's ball"
+ },
+ "claire_black": {
+  "en": "Claire de Cintré, a tall, thin French woman of twenty-five with thick fair hair drawn back severely, a pale, heavy-browed long face and clear grey eyes, in a plain black dress, stiff and nun-like",
+  "src": "She wore a black dress (XX) / Pale, heavy-browed (XX) / a tall figure veiled in black (XX, funeral)",
+  "chosen": "'nun-like' stiffness is the scene's sense of her; hair drawn back"
+ },
+ "claire_young": {
+  "en": "Claire de Bellegarde at eighteen, a tall, slender French girl with thick fair hair loose on her shoulders and a long fair face, in a white night-time wrapper",
+  "src": "married at eighteen (III, VIII) / she fainted away ... she cried all night (VIII)",
+  "chosen": "flashback only (ch6 p1); hair loose, white wrapper"
+ },
+ "valentin": {
+  "en": "Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat",
+  "src": "a handsome fellow, his face wore a smile, his moustaches were curled up at the ends, and there was a little dancing gleam in his eye (VI) / below the middle height, and robust and agile in figure ... a round head, high above the ears, a crop of hair at once dense and silky, a broad, low forehead, a short nose, of the ironical and inquiring ... a moustache as delicate as that of a page in a romance ... quick, light brown eye (VII) / Urbain is fifteen years my senior (VIII)",
+  "chosen": "hair dark brown; age mid-thirties (Urbain is 'upward of fifty' and fifteen years older). He smokes cigarettes and cigars."
+ },
+ "valentin_evening": {
+  "en": "Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie",
+  "src": "as in valentin (opera XVII, ball XVI)",
+  "chosen": "—"
+ },
+ "valentin_ill": {
+  "en": "Valentin de Bellegarde, a French count in his middle thirties with a round head, dense dark-brown hair damp on his broad low forehead, a delicate curled moustache and quick light-brown eyes, lying very pale in a white-sheeted bed, the blanket drawn up to his chest, no wound visible",
+  "src": "(XIX–XX) he lay ... very pale",
+  "chosen": "no blood, no bandage shown"
+ },
+ "marquise": {
+  "en": "the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress",
+  "src": "an old lady in black (X) / a white, delicate, aged face, with a high forehead, a small mouth, and a pair of cold blue eyes which had kept much of the freshness of youth (X) / a little black velvet hood tied under her chin ... an old black cashmere shawl (X) / the daughter of the Earl of St. Dunstan's (X) / her narrow little lips (XXIV)",
+  "chosen": "age about seventy (her eldest son is over fifty); small and very upright. Her face is a 'document signed and sealed' — still, unsmiling, never a cartoon villain."
+ },
+ "marquise_ball": {
+  "en": "the old Marquise de Bellegarde, a small, very upright old lady of about seventy with a white, delicate, aged face, a high forehead, narrow little lips and cold blue eyes, in a purple silk gown with fine old lace at the neck and wrists, like an old lady painted by Van Dyck",
+  "src": "Madame de Bellegarde, in purple and fine laces, looked like an old lady painted by Vandyke (XVI)",
+  "chosen": "—"
+ },
+ "marquise_out": {
+  "en": "the old Marquise de Bellegarde, a small, very upright old lady of about seventy with a white, delicate, aged face, narrow little lips and cold blue eyes, in a black silk walking dress, a black mantle and a small black bonnet",
+  "src": "(XXIV, Parc Monceau; XX funeral) clothes not described",
+  "chosen": "black outdoor clothes (she is in mourning for Valentin from ch11 on)"
+ },
+ "urbain": {
+  "en": "Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie",
+  "src": "an older man, of a fine presence, wearing evening dress (III) / With his long, lean face, his high-bridged nose and his small, opaque eye he looked much like an Englishman. His whiskers were fair and glossy, and he had a large dimple ... in the middle of his handsome chin. He was 'distinguished' to the tips of his polished nails ... his fine, perpendicular person (X) / upward of fifty (VIII)",
+  "chosen": "hair fair-grey, receding a little"
+ },
+ "urbain_day": {
+  "en": "Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers and a large dimple in his clean-shaved chin, in a black frock coat, grey gloves and a top hat",
+  "src": "as in urbain",
+  "chosen": "day clothes; black from ch11 on (mourning)"
+ },
+ "young_marquise": {
+  "en": "the young Marquise de Bellegarde, Urbain's wife, a small, lively French lady of about thirty, at once ugly and pretty, with protuberant eyes, lips strangely red and dark hair dressed high",
+  "src": "young and pretty (VI) / at once ugly and pretty; she had protuberant eyes, and lips strangely red (X) / decidedly not so pretty as Madame de Cintré (VI)",
+  "chosen": "age about thirty; dark hair. Costume given per scene: ch5 bonnet, cloak and a train of royal proportions; ch7 a ball dress; ch9 crimson crape with silver moons and a silver dagger in her hair."
+ },
+ "mrs_bread": {
+  "en": "Mrs. Bread, a tall, straight, elderly English lady's-maid of about sixty-five, dressed in black with a black apron and a plain white cap of English make, a pale, decent, depressed-looking face with a certain venerable rosiness in the cheeks, and clear, dull English eyes",
+  "src": "tall and straight and dressed in black ... a cap of pure British composition. She had a pale, decent, depressed-looking face, and a clear, dull, English eye (XIII) / the erectness of her figure, and a certain venerable rosiness in her cheek (XIII) / black apron (XIII) / more than forty years in the house (XIII)",
+  "chosen": "age about sixty-five; white cap"
+ },
+ "mrs_bread_best": {
+  "en": "Mrs. Bread, a tall, straight, elderly English lady's-maid of about sixty-five with a pale, decent, depressed-looking face, a venerable rosiness in the cheeks and clear, dull English eyes, in her best old black satin dress and a large black silk bonnet with imposing bows of crape",
+  "src": "a large black silk bonnet, with imposing bows of crape, and an old black satin dress (XXI) / her black satin bodice (XXII) / the shadow of her ample bonnet ... her lustreless satin skirt (XXIII)",
+  "chosen": "—"
+ },
+ "mrs_bread_young": {
+  "en": "Mrs. Bread some years younger, a tall, straight English lady's-maid in a black dress, black apron and plain white cap, a pale, decent face",
+  "src": "flashback (XXII); her own account",
+  "chosen": "slightly younger, same clothes"
+ },
+ "deepmere": {
+  "en": "Lord Deepmere, a small, meagre English nobleman of about thirty-three with a bald head, a short nose, round, candid blue eyes and a few small pimples on his chin, in a dark frock coat",
+  "src": "a small, meagre man, of some three and thirty years of age, with a bald head, a short nose and no front teeth in the upper jaw; he had round, candid blue eyes, and several pimples on his chin (XIII)",
+  "chosen": "mouth closed (the missing teeth are not shown); awkward, harmless, never comic. Evening dress at the ball (ch9): 'in black evening dress with a white tie' is added after his description."
+ },
+ "duchess": {
+  "en": "the Duchess (Madame d'Outreville), a monumentally stout, imperturbably serene French grande dame of about sixty with a triple chin and small piercing eyes, in a low-cut ball gown with an immense circumference of satin petticoat and a nodding, twinkling tiara of plumes and gems",
+  "src": "monumentally stout and imperturbably serene ... a triple chin, a small piercing eye, a vast expanse of uncovered bosom, a nodding and twinkling tiara of plumes and gems, and an immense circumference of satin petticoat (XVI) / that stout lady I saw at your ball (XXIV) / Madame d'Outreville (XXV)",
+  "chosen": "age about sixty; satin in deep blue. Not a figure of fun."
+ },
+ "duchess_day": {
+  "en": "the Duchess (Madame d'Outreville), a monumentally stout, serene French grande dame of about sixty with a triple chin and small piercing eyes, in a dark silk afternoon dress, seated in a great armchair with a band of tapestry work on her knee",
+  "src": "an armchair, from which she did not move, with a great flower-pot on one side of her, a pile of pink-covered novels on the other, and a large piece of tapestry depending from her lap (XXV)",
+  "chosen": "dark silk day dress"
+ },
+ "kapp": {
+  "en": "Stanislas Kapp, a tall, robust young Alsatian of about twenty-five with a red face, a thick nose, prominent blue eyes, a Germanic physiognomy, a very low shirt-collar and a massive gold watch-chain across his black evening waistcoat",
+  "src": "a young man with a red face and a very low shirt-collar (XVII) / a tall, robust young man with a thick nose, a prominent blue eye, a Germanic physiognomy, and a massive watch-chain (XVII) / the son of a rich brewer of Strasbourg (XVII)",
+  "chosen": "age about twenty-five"
+ },
+ "ledoux": {
+  "en": "M. Ledoux, Valentin's second, a grave Frenchman of forty with a tall lean figure, a sallow face, dark eyes and a neat moustache, in a dark travelling overcoat and top hat, wearing a pair of fresh pale gloves",
+  "src": "a man of forty, with a tall lean figure, a sallow face, a dark eye, a neat moustache, and a pair of fresh gloves. He took off his hat, looking very grave (XIX)",
+  "chosen": "overcoat; gloves pale grey"
+ },
+ "cure": {
+  "en": "a Swiss village curé, small and round, with a round, red face and a little black skull-cap, in a black cassock, carrying an object covered with a white napkin",
+  "src": "M. le Curé was short, round, and red: he advanced, pulling off his little black cap ... carried in his hand an object ... covered with a white napkin (XIX)",
+  "chosen": "—"
+ },
+ "babcock": {
+  "en": "the Reverend Benjamin Babcock, a young American Unitarian minister, small, spare and neatly attired in plain black, with a strikingly candid face and clear grey eyes",
+  "src": "a young Unitarian minister, a small, spare, neatly-attired man, with a strikingly candid physiognomy (V) / clear gray eye (V)",
+  "chosen": "not drawn in the current spec (ch4 p4 shows only his letter and the ivory carving); kept for the cast portrait"
+ },
+ "portress": {
+  "en": "an old French portress in a dark woollen dress, a dark shawl and a white cap",
+  "src": "the old woman (III)",
+  "chosen": "clothes"
+ },
+ "blanche": {
+  "en": "a small French girl of about seven in a pale spring dress and a little hat, walking very properly, attended by a footman in dark livery leading a small lap-dog",
+  "src": "her little girl, attended by the footman and the lap-dog, walked up and down as if she were taking a lesson in deportment (XXIV)",
+  "chosen": "age about seven; livery colour"
+ }
+}

@@ -1,0 +1,201 @@
+[
+ {
+  "id": "f20300",
+  "at": 0,
+  "to": 0,
+  "alt": "사육제의 밤, 횃불 밝힌 넓은 홀 문 앞에서 지팡이를 들고 가면들을 알리는 전령관",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.08,
+    0.15,
+    0.36,
+    0.8
+   ]
+  },
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. At the great doorway stands the herald (a man in a long court coat, holding a tall staff of office), raising the staff as he announces the masks. Behind him the hall fills with a crowd of masked revellers in fanciful carnival costumes and masks, small and many. Torchlight warm on walls and faces. Wide view. Draw only the people and things named here; no other people.",
+  "check": "사육제의 밤(»diese Nacht«, »Fackelscheine«), 옆방 딸린 넓은 홀(»Weitläufiger Saal mit Nebengemächern«), 전령관의 지팡이(»Des frommen Stabes«)·문 지킴(»Wach' ich ernstlich an der Pforte«). 악마·바보·해골 춤은 ‘아니라’고 한 것 → 그리지 않는다. 횃불은 벽걸이 몇 개만, 불티 효과 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Denkt nicht, ihr seid in deutschen Grenzen Von Teufels-, Narren- und Totentänzen« »Die Welt ein einzig großer Tor.«"
+ },
+ {
+  "id": "f20301",
+  "at": 1,
+  "to": 1,
+  "alt": "비단 조화를 꽂은 꽃 파는 아가씨들과 과일 바구니 든 정원사들, 그 뒤로 실을 든 운명의 세 여신",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. A procession passes: in front, young Florentine flower-girls with artificial silk flowers in their brown hair, carrying flower baskets; beside them gardeners with baskets of fruit. Behind them come the three Fates, three women in long grey robes, one holding a spindle with a thread. Further back, three pretty, gentle-looking young women walk arm in arm (the Furies in disguise). At one side a drunken man slumps under a table. Wide view. Draw only the people and things named here; no other people.",
+  "check": "피렌체 꽃 아가씨(갈색 머리에 비단 조화, 680-701), 정원사 과일(770-789), 술꾼 탁자 밑(915-918), 운명의 세 여신(936-975), 젊고 예쁜 복수의 여신(977-988). 모녀·나무꾼·광대·식객은 생략(그리지 않음). 복수의 여신은 무섭게 그리지 않는다(원문: 어여쁘고 상냥함). 가위 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Florentinerinnen« »über Rosen läßt sich dichten, In die äpfel muß man beißen.« »Die Parzen« »Die Furien«"
+ },
+ {
+  "id": "f20302",
+  "at": 2,
+  "to": 2,
+  "alt": "양탄자 두른 코끼리, 목덜미의 슬기와 탑 위의 승리의 여신, 사슬 묶인 두려움과 희망, 지팡이에 맞아 갈라지는 난쟁이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. Like a mountain pushing into the hall comes an elephant hung with bright-coloured carpets (long tusks, a snake-like trunk) carrying a tower on its back; on its neck sits Prudence, a slender, delicate woman guiding it with a thin rod; on the tower stands Victory, a radiant goddess with a pair of white wings; beside it walk two chained women, Fear, shrinking and trembling, and Hope, eager and looking ahead. In the foreground the herald (a man in a long court coat, holding a tall staff of office) brings down the staff on a misshapen, scowling dwarf (Zoilo-Thersites), who has shrunk into a lump — a cracked egg on the floor from which an adder and a bat are escaping. The crowd draws back. Wide view, the elephant large. Draw only the people and things named here; no other people.",
+  "check": "»Ihr seht, wie sich ein Berg herangedrängt«, 코끼리(양탄자·긴 이빨·뱀 코), 목덜미의 가냘픈 여인과 막대, 탑(»turmbeladen«) 위 »Frau Viktoria. Mit ihrem weißen Flügelpaar«, 사슬 묶인 두 여인. 난쟁이: 전령관 지팡이 → 덩어리 → 알 → 독사와 박쥐(1125-1138). 피·상처 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Haupt mit langen Zähnen, Schlangenrüssel« »Zwei der größten Menschenfeinde, Furcht und Hoffnung, angekettet« »Frau Viktoria«"
+ },
+ {
+  "id": "f20303",
+  "at": 3,
+  "to": 3,
+  "alt": "반짝이는 빛 속에 사람들 사이를 지나는 네 마리 날개 달린 말의 마차, 말을 세우는 소년과 옥좌의 플루토스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.38,
+    0.2,
+    0.7,
+    0.75
+   ]
+  },
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. Through the middle of the crowd glides a splendid chariot drawn by four winged steeds, yet the people are not pushed aside. Coloured sparkles and wandering points of light glitter around it like a magic lantern. On the front the boy charioteer (a half-grown, beautiful boy with flashing black eyes and night-black locks bound with a jewelled band, in a graceful gown flowing from his shoulders to his feet, with a purple hem and glittering trim) pulls in the reins. On the chariot-throne behind him sits Plutus, god of wealth (seated like a rich, mild king, a healthy round moon-face, a full mouth, blooming cheeks under a turban, in an ample pleated robe). At the side the herald (a man in a long court coat, holding a tall staff of office) watches in wonder. Draw only the people and things named here; no other people.",
+  "check": "»Vierbespannt ein prächtiger Wagen … Doch er teilet nicht die Menge«, »Farbig glitzert's … Wie von magischer Laterne«, »Rosse, hemmet eure Flügel«. 소년·플루토스 외모는 원문 그대로. 탐욕은 5문단에서 처음 말함 — 여기선 마차 뒤에 작게만 있어도 되나 그리지 않는다(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Rosse, hemmet eure Flügel« »Denn wir sind Allegorien, Und so solltest du uns kennen.« »Plutus, des Reichtums Gott genannt!«"
+ },
+ {
+  "id": "f20304",
+  "at": 4,
+  "to": 4,
+  "alt": "소년이 손가락을 튕기자 쏟아지는 진주와 금붙이, 움켜쥐는 사람들 손에서 기어 나오는 딱정벌레와 날아가는 나비",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.32,
+    0.1,
+    0.62,
+    0.65
+   ]
+  },
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. Closer on the chariot: the boy charioteer (a half-grown, beautiful boy with flashing black eyes and night-black locks bound with a jewelled band, in a graceful gown flowing from his shoulders to his feet, with a purple hem and glittering trim) snaps his fingers, and a string of pearls, golden clasps, combs and rings spring out and shower down; a few tiny flames float in the air above people's heads. Masked revellers below grab greedily — in one man's hand the pearls have turned into beetles crawling about, from another's hands butterflies flutter away. Plutus, god of wealth (seated like a rich, mild king, a healthy round moon-face, a full mouth, blooming cheeks under a turban, in an ample pleated robe) sits calmly on the chariot-throne behind. Draw only the people and things named here; no other people.",
+  "check": "»Hier seht mich nur ein Schnippchen schlagen … Da springt eine Perlenschnur hervor!«, 딱정벌레·나비(1282-1295), 작은 불꽃(»Auch Flämmchen spend' ich dann und wann«). 불꽃은 작게 몇 개(효과 embers).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bin die Verschwendung, bin die Poesie« »Wie doch der Schelm so viel verheißt Und nur verleiht, was golden gleißt!«"
+ },
+ {
+  "id": "f20305",
+  "at": 5,
+  "to": 5,
+  "alt": "마차 뒤에 쭈그린 비쩍 마른 탐욕에게 달려드는 아낙들, 날개를 펴고 불을 뿜는 나무와 판지의 용들",
+  "tr": "slide",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. At the back of the chariot crouches Avarice (an emaciated, starved-looking man in shabby clothes, crouching like a clown). A knot of scolding women rush at him with raised fists — and the chariot's dragons, masquerade beasts of painted wood and pasteboard with scaly jaws and double pairs of wings, spread their wings and spit fire, so that the crowd scatters and the floor clears. Plutus, god of wealth (seated like a rich, mild king, a healthy round moon-face, a full mouth, blooming cheeks under a turban, in an ample pleated robe) rises on the chariot-throne. Flames from the dragons' jaws, no one burnt. Draw only the people and things named here; no other people.",
+  "check": "마차 뒤 »Hanswurst, Doch abgezehrt von Hunger und Durst«, 아낙들(1375-1380), »Die Drachen sind von Holz und Pappe«, »Das Doppel-Flügelpaar entfalten … feuerspeiende Rachen; Die Menge flieht«. 3문단의 날개 달린 말과 이 용이 같은 짐승인지 원문이 분명하지 않음 → 용은 탈 장식으로 마차 곁에. 사람이 불에 닿는 모습 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bin männlichen Geschlechts, der Geiz!« »Die Drachen sind von Holz und Pappe« »Entrüstet schütteln sich der Drachen Umschuppte, feuerspeiende Rachen«"
+ },
+ {
+  "id": "f20306",
+  "at": 6,
+  "to": 6,
+  "alt": "열린 궤짝의 놋쇠 가마솥에서 끓어오르는 금, 달군 지팡이로 둥글게 사람들을 물리는 플루토스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "6": [
+    0.28,
+    0.12,
+    0.6,
+    0.78
+   ]
+  },
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. Plutus, god of wealth (seated like a rich, mild king, a healthy round moon-face, a full mouth, blooming cheeks under a turban, in an ample pleated robe), now standing on the floor, holds the herald's staff, its tip glowing from dipping it in the gold, and sweeps it round in a circle so that the crowd shrinks back. At his feet a great chest stands open: inside, brass cauldrons in which molten gold seethes and wells up, gold coins rolling out across the floor. Inside the cleared ring Avarice (an emaciated, starved-looking man in shabby clothes, crouching like a clown) kneads a lump of gold like clay, leering at the women outside. the herald (a man in a long court coat, holding a tall staff of office) reaches out his hand for the staff. Draw only the people and things named here; no other people.",
+  "check": "»in ehrnen Kesseln Entwickelt sich's und wallt von goldnem Blute«, 금화(1428-1438), 지팡이를 금에 담가 한 바퀴(1462-1471), 탐욕 금 반죽(1500-1527), 전령관이 지팡이를 청함(»den Stab anfassend, welchen Plutus in der Hand behält«). 탐욕의 ‘망측한 몸짓’은 그리지 않는다(금 반죽만). 불꽃 없음(끓는 금의 빛만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es ist ja nur ein Maskenspaß.« »Gesetz ist mächtig, mächtiger ist die Not.«"
+ },
+ {
+  "id": "f20307",
+  "at": 7,
+  "to": 7,
+  "alt": "불의 샘을 들여다보던 판으로 분장한 황제의 가짜 수염에 불이 붙고, 나무 들보 천장까지 번지는 불길과 허둥대는 가면들",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. A wild woodland troupe has burst into the hall: fauns with oak-leaf wreaths, a goat-legged satyr, little gnomes carrying lamps, giants holding spruce trunks, a few nymphs. In the middle the gnomes have led the Emperor masked as the great god Pan (a long false beard, a wreath on his head, his body wrapped round with resinous twigs) to a spring of fire welling up from a hole in the floor; he has bent over it and his long false beard has caught fire — the burning beard flies up, flames run to his wreath. Masked revellers rush in to beat out the flames and the fire spreads among the masks; tongues of flame lick up to the wooden beams of the ceiling. People throw up their arms in fright; no burns, no wounds shown. Draw only the people and things named here; no other people.",
+  "check": "거친 무리(파우누스 떡갈나무 관·사티로스 염소 다리·그놈 등불·거인 전나무 1561-1617), 불의 샘(»Die Zwerge führen den großen Pan Zur Feuerquelle«), 수염(»Der Bart entflammt und fliegt zurück, Entzündet Kranz und Haupt und Brust«), 천장(»Zum holzverschränkten Deckenband«). 민감: 사람이 타는 몸·상처 금지 — 불붙은 가짜 수염과 화관, 천장 불길, 놀란 몸짓만. 황제의 얼굴은 손에 가려짐(»Die Hand verbirgt es unserm Blick«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nun aber fällt sein Bart hinein!-- Wer mag das glatte Kinn wohl sein?« »Der Kaiser brennt und seine Schar.« »Zum holzverschränkten Deckenband«"
+ },
+ {
+  "id": "f20308",
+  "at": 8,
+  "to": 8,
+  "alt": "지팡이로 바닥을 치는 플루토스, 서늘한 안개와 젖은 구름이 불길을 덮고 소리 없는 번갯불이 번쩍이는 홀",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in a wide hall of the imperial palace with side rooms opening off it, lit by torches; a carnival masquerade. Plutus, god of wealth (seated like a rich, mild king, a healthy round moon-face, a full mouth, blooming cheeks under a turban, in an ample pleated robe) strikes the floor with the staff. Cool mist and swelling, moist cloud-wreaths roll in through the hall and settle over the masked crowd, smothering the flames; only a few dull glows remain under the mist, and pale, soundless sheet-lightning flickers inside the clouds. The masks stand still, dazed. Grey-blue light. Draw only the people and things named here; no other people.",
+  "check": "»Schlage, heil'gen Stabs Gewalt, Daß der Boden bebt und schallt!«, »Nebeldünste, schwangre Streifen, Deckt ein flammendes Gewühl!«, »Wandelt in ein Wetterleuchten«. 불은 꺼져 가는 상태(앞 문단과 이어짐) → fx 없음. 가면 아래 누구였는지 밝히지 않음 → 파우스트·메피스토로 알아보게 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fülle dich mit kühlem Duft!« »Wandelt in ein Wetterleuchten Solcher eitlen Flamme Spiel!« »Drohen Geister, uns zu schädigen, Soll sich die Magie betätigen.«"
+ }
+]

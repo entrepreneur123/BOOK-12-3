@@ -361,83 +361,87 @@
   },
   "hol_mars": {
    "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 10월 30일 녹음(매트릭스 AX197-98), Columbia L 1528, 1924년 2월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
    "file": "app/music/hol_mars.mp4",
    "movement": "화성, 전쟁을 가져오는 자",
    "cut_s": [
     0,
-    368.6
-   ],
-   "out": {
-    "lufs": -20.1,
-    "true_peak_dbtp": -1.3
-   },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
-  },
-  "hol_venus": {
-   "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
-   "file": "app/music/hol_venus.mp4",
-   "movement": "금성, 평화를 가져오는 자",
-   "cut_s": [
-    370.1,
-    809.0
+    385.5
    ],
    "out": {
     "lufs": -19.9,
-    "true_peak_dbtp": -2.5
+    "sample_peak_dbfs": -4.5
    },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
   },
-  "hol_saturn": {
+  "hol_venus": {
    "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
-   "file": "app/music/hol_saturn.mp4",
-   "movement": "토성, 노년을 가져오는 자",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 8월 23일 녹음(매트릭스 AX136-37), Columbia L 1499, 1923년 11월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
+   "file": "app/music/hol_venus.mp4",
+   "movement": "금성, 평화를 가져오는 자",
    "cut_s": [
-    1445.0,
-    1869.5
+    385.5,
+    863.0
    ],
    "out": {
     "lufs": -20.0,
-    "true_peak_dbtp": -2.4
+    "sample_peak_dbfs": -4.3
    },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
+  },
+  "hol_saturn": {
+   "book": "n1984",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 10월 30일 녹음(매트릭스 AX199-200), Columbia L 1532, 1924년 3월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
+   "file": "app/music/hol_saturn.mp4",
+   "movement": "토성, 노년을 가져오는 자",
+   "cut_s": [
+    1520.5,
+    1965.0
+   ],
+   "out": {
+    "lufs": -19.9,
+    "sample_peak_dbfs": -4.5
+   },
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
   },
   "hol_neptune": {
    "book": "n1984",
-   "source": "https://archive.org/download/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric/1926%20The%20Planets%20-%20Holst%20Conducting%20-%20UK%20Columbia%2013%20sides%20-%20electric.flac",
-   "md5": "18bf5fb5f557f264296c6790694d836b",
-   "bytes": 97122114,
-   "length_s": 2569,
-   "performer": "구스타프 홀스트 지휘, 1926년 영국 컬럼비아 전기 녹음(78회전 음반 13면, 관현악단 이름은 출처에 적혀 있지 않음)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1926-the-planets-holst-conducting-uk-columbia-13-sides-electric, 78rpm 모음)",
+   "source": "https://archive.org/download/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c/1923%20The%20Planets%20-%20Holst%20-%20acoustic%20vresion%20-%20with%20Marching%20Song%20-%20Holst%20Conducting%20-%20UK%20Columbia%20L%201543%20-%2014%20sides.flac",
+   "md5": "6778279a7de28be41459b96b91608282",
+   "bytes": 91556543,
+   "length_s": 2899,
+   "performer": "구스타프 홀스트 지휘 런던 교향악단, 영국 컬럼비아 어쿠스틱(나팔식) 녹음. 1923년 11월 6일 녹음(매트릭스 AX205-6, 여성 합창), Columbia L 1542, 1924년 4월 발매",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/ (archive.org 항목 1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c, 78rpm 모음, 올린이가 자기 78회전 음반을 뜬 것). 권리 근거: 1925년까지 발매된 녹음(미국 1923~46년 발매 녹음은 발매 뒤 100년 보호 → 1924년 발매분은 2024년 말 만료). 영국도 발매 뒤 70년(1995년 이전 만료)",
    "file": "app/music/hol_neptune.mp4",
    "movement": "해왕성, 신비로운 자",
    "cut_s": [
-    2276.3,
-    2569.0
+    2336.0,
+    2690.4
    ],
    "out": {
-    "lufs": -20.2,
-    "true_peak_dbtp": -1.5
+    "lufs": -20.1,
+    "sample_peak_dbfs": -4.2
    },
-   "note": "원본은 한 파일(42분 49초)에 일곱 악장이 이어져 있어, 무음 구간(silencedetect -30 dB)과 1초 단위 음량 곡선으로 악장 경계를 찾아 잘랐다(화성 끝의 마지막 화음들까지 포함). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1926년 78회전 녹음이라 표면 잡음이 남아 있음(잡음 제거는 하지 않음)."
+   "note": "원본은 한 파일(48분 19초)에 일곱 악장과 「행진곡」이 이어져 있어 1초 미만 단위 음량 곡선으로 악장 경계를 찾아 잘랐다. 토성은 1925년 2월 다시 녹음한 판(같은 번호 L 1532, 발매 월 미상)이 있으나, 이 파일의 토성은 444초로 1923년 판(Obert-Thorn 7:02)에 맞고 1925년 판(8:21)과 맞지 않는다(다른 악장도 표기 길이의 0.97~1.04배). 원본 md5는 archive.org 메타데이터와 일치. 35 Hz 고역 통과 → 0.6초 페이드 인·1.5초 페이드 아웃 → 2단계 음량 맞춤(-20 LUFS, 실피크 -1.5 dBTP 목표) → AAC 128k 44.1kHz mp4 faststart. 1923년 78회전 어쿠스틱 녹음이라 표면 잡음이 있음(잡음 제거는 하지 않음). 12-12 1926년 전기 녹음(1926년 12월 발매라 미국에서 2026년 말까지 보호)에서 바꿈",
+   "release_basis": "Philip Stuart, 『The London Symphony Orchestra Discography』(CHARM, https://charm.rhul.ac.uk/pubs/LSO.pdf, PDF md5 6ed0023f203af645a9a437d5653e7530) 세션 0019: ‘78rpm: [b] (Nov23) L1499, [c] (Dec23) L1509, [d] (Feb24) L1528, [e] (Mar24) L1532, [f] (Apr24) L1542, [a] (May24) L1543’ — 괄호 안이 영국 발매 월(같은 문서 범례 ‘(Release date) Catalogue number’). 카탈로그·매트릭스 번호는 MusicWeb International ExM008 음반평(Obert-Thorn 트랙 목록, http://www.musicweb-international.com/classrev/2014/Nov14/Holst_recordings_EXM008.htm)과도 일치"
   },
   "sd_aria": {
    "book": "siddhartha",
@@ -940,81 +944,6 @@
    "perf": "Prince's Band(1910년 녹음)",
    "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
    "md5_out": "38f94fc38ebedcdef0a083465c3a1fa4"
-  },
-  "hm_swan": {
-   "book": "hamlet",
-   "file": "app/music/hm_swan.mp4",
-   "source": "https://archive.org/download/TheSwanOfTuonela/Sibelius_Ormandy_The_Swan_Of_Tuonela.mp3",
-   "md5": "50eadcc100ba09e82b46cac8b3ef6d40",
-   "performer": "Eugene Ormandy, Philadelphia Orchestra, 1940-10-20 (Victor M-750)",
-   "license": "http://creativecommons.org/licenses/publicdomain/",
-   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-11 확인), 내려받은 원본 md5가 API의 md5와 일치",
-   "excerpt": "0~327초(끝 3초 페이드)",
-   "lufs": -20.0,
-   "tp": -1.5,
-   "out_length_s": 327.0,
-   "out_bytes": 5305808,
-   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
-  },
-  "hm_valse": {
-   "book": "hamlet",
-   "file": "app/music/hm_valse.mp4",
-   "source": "https://archive.org/download/loc-jukebox-12029-valse-triste/jukebox-12029_valse-triste.mp3",
-   "md5": "534d5182c2fa845cd6dc77f2779dc145",
-   "performer": "Walter B. Rogers, Victor Concert Orchestra, 1915-01-11 (의회도서관 내셔널 주크박스)",
-   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
-   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-11 확인), 내려받은 원본 md5가 API의 md5와 일치",
-   "excerpt": "전곡",
-   "lufs": -20.0,
-   "tp": -1.5,
-   "out_length_s": 223.4,
-   "out_bytes": 3618477,
-   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
-  },
-  "hm_sym5": {
-   "book": "hamlet",
-   "file": "app/music/hm_sym5.mp4",
-   "source": "https://archive.org/download/SibeliusSocietyAlbumNo.1/02_andanteMosso.mp3",
-   "md5": "10532b48ab45537fe2641f98d3e592f5",
-   "performer": "Robert Kajanus, London Symphony Orchestra, 1932 (Sibelius Society Album No.1)",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-11 확인), 내려받은 원본 md5가 API의 md5와 일치",
-   "excerpt": "0~233초(조용한 대목에서 끊고 3초 페이드)",
-   "lufs": -19.9,
-   "tp": -1.6,
-   "out_length_s": 233.0,
-   "out_bytes": 3780501,
-   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
-  },
-  "hm_pohjola": {
-   "book": "hamlet",
-   "file": "app/music/hm_pohjola.mp4",
-   "source": "https://archive.org/download/SibeliusSocietyAlbumNo.1/04_pohjolasDaughter.mp3",
-   "md5": "1a552829446bd72801d83f23cfc33c1e",
-   "performer": "Robert Kajanus, London Symphony Orchestra, 1932",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-11 확인), 내려받은 원본 md5가 API의 md5와 일치",
-   "excerpt": "0~265초(조용한 대목에서 끊고 3초 페이드)",
-   "lufs": -19.5,
-   "tp": -4.4,
-   "out_length_s": 265.0,
-   "out_bytes": 4299254,
-   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
-  },
-  "hm_tapiola": {
-   "book": "hamlet",
-   "file": "app/music/hm_tapiola.mp4",
-   "source": "https://archive.org/download/SibeliusSocietyAlbumNo.1/05_Tapiola.mp3",
-   "md5": "9609ea333ce0acd3ef2c79ee2ec1c50e",
-   "performer": "Robert Kajanus, London Symphony Orchestra, 1932",
-   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-11 확인), 내려받은 원본 md5가 API의 md5와 일치",
-   "excerpt": "0~283초(조용한 대목에서 끊고 3초 페이드)",
-   "lufs": -20.0,
-   "tp": -2.2,
-   "out_length_s": 283.0,
-   "out_bytes": 4589864,
-   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
   },
   "kf_liebesleid": {
    "book": "kafka",
@@ -2223,6 +2152,77 @@
    "out_bytes": 3267214,
    "md5_out": "14eace3e9f5ef53fe6d2d63444b7d6fa",
    "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "hm_valse": {
+   "book": "hamlet",
+   "file": "app/music/hm_valse.mp4",
+   "source": "https://archive.org/download/loc-jukebox-12029-valse-triste/jukebox-12029_valse-triste.mp3",
+   "md5": "534d5182c2fa845cd6dc77f2779dc145",
+   "performer": "Walter B. Rogers, Victor Concert Orchestra, 1915-01-11 (의회도서관 내셔널 주크박스)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-11 확인), 내려받은 원본 md5가 API의 md5와 일치",
+   "excerpt": "전곡",
+   "lufs": -20.0,
+   "tp": -1.5,
+   "out_length_s": 223.4,
+   "out_bytes": 3618477,
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart",
+   "release_evidence": "의회도서관 내셔널 주크박스 항목 jukebox-12029(loc.gov JSON, 2026-12-12 확인): shelf_id 'Victor 35437', description 'Victor 35437. Matrix/Take: C-15573/1.' — 발매 음반 번호가 있는 테이크(녹음 1915-01-11). 미국 음악 현대화법(17 U.S.C. 1401)상 1915년 발매 녹음은 보호 만료.",
+   "loc_page": "https://www.loc.gov/item/jukebox-12029/"
+  },
+  "hm_prelude": {
+   "book": "hamlet",
+   "file": "app/music/hm_prelude.mp4",
+   "source": "https://archive.org/download/loc-jukebox-13148-prelude-in-c-sharp-minor/jukebox-13148_prelude-in-c-sharp-minor.mp3",
+   "page": "https://archive.org/details/loc-jukebox-13148-prelude-in-c-sharp-minor",
+   "loc_page": "https://www.loc.gov/item/jukebox-13148/",
+   "md5": "a794cb51f1395a40e14ced985251c413",
+   "performer": "Julius L. Schendel (piano), 1915-04-26 (Victor 35486, matrix C-15958/1)",
+   "release_evidence": "의회도서관 내셔널 주크박스 항목 jukebox-13148(loc.gov JSON, 2026-12-12 확인): shelf_id 'Victor 35486', description 'Victor 35486. Matrix/Take: C-15958/1.' — 발매 음반 번호가 있는 테이크(녹음 1915-04-26). 미국 음악 현대화법(17 U.S.C. 1401)상 1915년 발매 녹음은 보호 만료.",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-12 확인), 내려받은 원본 md5가 API의 md5와 일치",
+   "excerpt": "전곡",
+   "lufs": -20.0,
+   "true_peak_dbfs": -1.8,
+   "out_length_s": 196.6,
+   "out_bytes": 3184844,
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "hm_ase": {
+   "book": "hamlet",
+   "file": "app/music/hm_ase.mp4",
+   "source": "https://archive.org/download/loc-jukebox-12424-peer-gynt-suite-no-1/jukebox-12424_peer-gynt-suite-no-1.mp3",
+   "page": "https://archive.org/details/loc-jukebox-12424-peer-gynt-suite-no-1",
+   "loc_page": "https://www.loc.gov/item/jukebox-12424/",
+   "md5": "a2c9a6c45fa987b9a93655027cb572a6",
+   "performer": "Walter B. Rogers, Victor Concert Orchestra, arr. Theodore Moses Tobani, 1915-02-25 (Victor 35470, matrix C-15711/2; Part 2 = Death of Ase)",
+   "release_evidence": "의회도서관 내셔널 주크박스 항목 jukebox-12424(loc.gov JSON, 2026-12-12 확인): shelf_id 'Victor 35470', description 'Victor 35470. Matrix/Take: C-15711/2.' — 발매 음반 번호가 있는 테이크(녹음 1915-02-25). 미국 음악 현대화법(17 U.S.C. 1401)상 1915년 발매 녹음은 보호 만료.",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-12 확인), 내려받은 원본 md5가 API의 md5와 일치",
+   "excerpt": "전곡",
+   "lufs": -20.0,
+   "true_peak_dbfs": -3.9,
+   "out_length_s": 236.0,
+   "out_bytes": 3820501,
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "hm_siegfried": {
+   "book": "hamlet",
+   "file": "app/music/hm_siegfried.mp4",
+   "source": "https://archive.org/download/loc-jukebox-134137-siegfried-s-funeral-march/jukebox-134137_siegfried-s-funeral-march.mp3",
+   "page": "https://archive.org/details/loc-jukebox-134137-siegfried-s-funeral-march",
+   "loc_page": "https://www.loc.gov/item/jukebox-134137/",
+   "md5": "b72e9ea517033e73f6e552b7615ebfcd",
+   "performer": "Oreste Vessella, Vessella's Italian Band, 1913-12-11 (Victor 35369, matrix C-14188/1)",
+   "release_evidence": "의회도서관 내셔널 주크박스 항목 jukebox-134137(loc.gov JSON, 2026-12-12 확인): shelf_id 'Victor 35369', description 'Victor 35369. Matrix/Take: C-14188/1.' — 발매 음반 번호가 있는 테이크(녹음 1913-12-11). 미국 음악 현대화법(17 U.S.C. 1401)상 1913년 발매 녹음은 보호 만료.",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org 메타데이터 API의 licenseurl(2026-12-12 확인), 내려받은 원본 md5가 API의 md5와 일치",
+   "excerpt": "전곡",
+   "lufs": -20.3,
+   "true_peak_dbfs": -1.5,
+   "out_length_s": 285.2,
+   "out_bytes": 4610830,
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
   }
  },
  "_commedia": "신곡(2026-12-06): 새 녹음 없이 이미 처리한 13곡을 다시 씀(k465a·k421a·men3·men2·lv18d·men4·pat4·lark·k421b·k465b·lv18b·bor1b·suk). 이탈리아 14세기 음악의 퍼블릭 도메인 실연 녹음을 저장소에서 찾지 못해, 지옥편은 단조·느린 악장, 연옥·천국편은 느리고 밝은 악장으로 장면 분위기에 맞춤. 곡 출처·md5는 위 각 항목.",
@@ -2230,7 +2230,7 @@
  "_n1984": "1984(2026-12-11, 음악 지침 PLAYBOOK 11절 ⑭에 따라 다른 책과 겹치지 않는 곡으로): 홀스트 「행성」(1914~16 작곡, 홀스트 1934년 사망)의 네 악장. 녹음은 작곡가 자신이 지휘한 1926년 컬럼비아 전기 녹음(퍼블릭 도메인 표시). 같은 곡의 1981년 녹음(CC0 표시)은 개인이 올린 상업 음반으로 보여 쓰지 않았다.",
  "_1211": "12-11 사용자 “책마다 똑같은 클래식 돌려막기 말고 컨셉에 맞춰”: 싯다르타(sd_*)·인간 실격(nn_*)·신곡(dc_*)·개츠비(gb_*)에 새 곡을 넣고, 데미안의 현악 사중주·죄와 벌의 러시아 곡과 겹치던 곡을 뺐다. 지금 책끼리 같은 곡은 죄와 벌 1·2권(한 작품)뿐.",
  "_animal": "동물농장(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 영국 시골·민요·전원에 맞춰 그레인저 「셰퍼즈 헤이」, 영국 민요 모리스 춤 「로더넘 번치스」, 에드워드 저먼(1936년 사망)의 「헨리 8세」 춤곡 둘과 「넬 귄」 시골 춤·목가풍 춤, 엘가(1934년 사망) 「사랑의 인사」(카살스 1915, CC0)와 「위풍당당 행진곡」. 녹음은 1910~1916년 미국 음반(의회도서관 내셔널 주크박스 디지털화, archive.org 사본 Public Domain Mark 1.0). 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1(저먼 「헨리 8세」 두 곡은 실피크가 0 dBFS를 넘어 리미터 추가), 0.4초 페이드 인, AAC 128k 44.1 kHz faststart. 원본 md5는 archive.org 값과 대조해 일치. 본 윌리엄스·홀스트 「세인트 폴 모음곡」은 퍼블릭 도메인 녹음을 찾지 못함.",
- "_hamlet": "『햄릿』(12-11): 다른 책과 겹치지 않게 시벨리우스(1957년 사망, 한국 기준 저작권 만료) 관현악곡 5곡. 엘리자베스 시대 류트(다울랜드)·닐센·리스트 「햄릿」은 archive.org에서 퍼블릭 도메인 표시 녹음을 찾지 못함. 녹음은 1915(미국 빅터, 의회도서관 내셔널 주크박스)·1932(영국, 카야누스/런던 교향악단)·1940(미국, 오먼디/필라델피아) — archive.org 항목의 퍼블릭 도메인 표시를 따름. 책 전체 21.6MB(지침 30MB 이내).",
+ "_hamlet": "『햄릿』(12-11, 12-12 바꿈): 12-12 공통 지침(1925년까지 발매된 녹음만)에 따라 1932·1940년 녹음(카야누스·오먼디의 시벨리우스 4곡)을 빼고, 의회도서관 내셔널 주크박스의 1913~1915년 빅터 발매 기악 녹음 4곡으로 바꿈: 라흐마니노프 전주곡 올림다단조(피아노), 시벨리우스 「슬픈 왈츠」, 그리그 「페르 귄트」 모음곡 1번 2부 ‘오제의 죽음’, 바그너 「지크프리트의 장송 행진곡」(밴드). 발매는 loc.gov의 음반 번호(shelf_id)로 확인. 생상스 「백조」(컬럼비아 1913)는 같은 면에 고다르의 Allegretto가 함께 실려 곡 이름이 틀릴 수 있어 쓰지 않음. 책 전체 약 15MB.",
  "_huck": "허클베리 핀의 모험(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 19세기 미국·미시시피강에 맞춰 미국 작곡가 맥다월(1908년 사망) 「숲의 스케치」의 「들장미에게」·「수련에게」, 포스터(1864년 사망) 「꿈꾸는 내 사랑에게로 오라」 기악 편곡, 고트샬크(1869년 사망) 「마지막 희망」·「파스키나드」 피아노, 전래 피들 곡 「아칸소 나그네」. 녹음은 1912~1917년 미국 음반(의회도서관 내셔널 주크박스, archive.org 사본 Public Domain Mark 1.0; 설명문에 Music Modernization Act로 공개된 녹음이라 적힘). 노예제·민스트럴 쇼와 얽힌 포스터의 다른 노래(「올드 블랙 조」 등)는 쓰지 않음. 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1.5 + 리미터(「아칸소 나그네」는 원본이 0 dBFS 가까이 잘려 있어 4배 업샘플 리미터로 다시 처리), 0.4초 페이드 인·1.2초 페이드 아웃, AAC 128k 44.1 kHz faststart. 결과 -20.0~-20.4 LUFS, 실피크 -1.1~-2.3 dBTP, 6곡 17MB. 원본 md5는 archive.org 값과 일치.",
  "_hawthorne": "너새니얼 호손 단편선(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 지침이 먼저 꼽은 뉴잉글랜드 작곡가(에이미 비치·아서 푸트·조지 채드윅·찰스 아이브스)는 의회도서관 내셔널 주크박스·archive.org의 퍼블릭 도메인 표시 녹음이 노래(가사 있음)뿐이거나 없어서 쓰지 못함. 대신 작품의 분위기로 고른 19세기 기악곡 6곡: 청교도 마을의 엄격함 = 바흐 무반주 첼로 사라반드(카살스 1915), 한밤 숲의 모임 = 생상스 「죽음의 무도」, 장례·베일 = 쇼팽 「장송 행진곡」 기악 편곡(악기는 출처에 적혀 있지 않음), 런던의 쓸쓸한 남편 = 마스네 「명상곡」(엘만 1919), 과학자 부부 = 차이콥스키 「안단테 칸타빌레」(보스턴 현악 사중주 1916), 파도바의 정원 = 보케리니 미뉴에트. 녹음은 1915~1919년 미국 음반(Music Modernization Act로 공개, archive.org 사본 Public Domain Mark 1.0). 작곡가는 모두 1912년 이전 사망. 바흐 사라반드 원본은 archive 메타데이터가 220초라 적었으나 실제 음원은 256kbps 150초(파일 끝까지 정상). 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1.5 + 4배 업샘플 리미터(「죽음의 무도」·「안단테 칸타빌레」는 AAC 뒤 실피크가 0 dBFS를 넘어 TP -3·리미터 0.66으로 다시 처리), 0.4초 페이드 인·1.2초 페이드 아웃, AAC 128k 44.1 kHz faststart. 결과 -20.0~-20.4 LUFS, 실피크 -1.4~-2.7 dBTP, 6곡 약 20MB. 원본 md5는 archive.org 값과 일치.",
  "_mann": "『토니오 크뢰거 · 트리스탄 · 베니스에서의 죽음』(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 「트리스탄」이 직접 불러내는 바그너 「이졸데의 사랑의 죽음」 관현악(1913)과 「꿈」 기악 편곡(1913), 토니오의 북독일 낭만에 슈만 피아노 소품 둘(「트로이메라이」 현악 사중주 편곡·「왜?」), 베네치아 장면에 오펜바흐 뱃노래 기악 편곡과 리스트 「사랑의 꿈」 3번. 녹음 1909~1927년, 모두 퍼블릭 도메인 표시. 리스트 「슬픈 곤돌라」와 멘델스존 「베네치아 곤돌라 노래」는 퍼블릭 도메인 표시가 있는 기악 녹음을 찾지 못했고(곤돌라 노래는 노래 녹음뿐), 쇼팽 녹턴은 인간 실격이 쓰므로 뺐다. 6곡 합계 약 21MB. 12-12 조율 지적: 처음 넣은 「트리스탄」 1막 전주곡(코츠, 1927년 무렵 전기 녹음)은 미국에서 1923~1946년 발표 녹음이라 2027년 말까지 보호이고 연도·악단도 불확실해 뺐다(프로젝트 기준: 1925년까지 발매된 녹음). 1925년 이전 발매 트리스탄 전주곡 기악 녹음은 찾지 못해 「꿈」으로 바꿨다.",

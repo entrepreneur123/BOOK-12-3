@@ -1,0 +1,144 @@
+[
+ {
+  "id": "f20700",
+  "at": 0,
+  "to": 0,
+  "alt": "어두운 파르살로스 들판의 붉은 모닥불과 잿빛 천막의 환영, 걸어 나오는 에리크토, 하늘에서 내려오는 빛나는 공",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night on the Pharsalian fields in Thessaly, Greece: a wide dark plain and valley under a night sky. In the valley, rows of pale grey tents stand like an after-image of an old battle night, half transparent. Watch-fires glow with red flames here and there; the ground faintly gives back a dull reddish glow. Around the fires sit or sway a few small, vague figures of Greek legend. In the foreground walks Erichtho, the gloomy Thessalian witch (a tall woman in long dark robes), glancing up. High in the dark sky a glowing ball of light is coming down — Homunculus, a tiny glowing figure inside a clear glass phial (a small shining shape of light, no face drawn), seen only as a bright point. A waning, not-quite-full moon is just rising low on the horizon. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Pharsalische Felder. Finsterniß. Erichtho«, 잿빛 천막(»Von grauer Zelten Woge weit das Tal dahin, Als Nachgesicht«), »Wachfeuer glühen, rote Flammen spendende, Der Boden haucht vergoßnen Blutes Widerschein«, 전설의 형상들(»hellenischer Sage Legion«), »Der Mond, zwar unvollkommen, aber leuchtend hell, Erhebt sich«, 빛나는 공(»Meteor … körperlichen Ball«). 민감: 피·시신·병사 금지 — 땅의 붉은 빛은 흐릿하게만. 로마 장수들은 말로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zum Schauderfeste dieser Nacht, wie öfter schon, Tret' ich einher, Erichtho, ich, die düstere« »Wachfeuer glühen, rote Flammen spendende«"
+ },
+ {
+  "id": "f20701",
+  "at": 1,
+  "to": 1,
+  "alt": "달빛 아래 강가에 엎드린 스핑크스들 앞에서 헬레나를 묻는 파우스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "1": [
+    0.15,
+    0.2,
+    0.45,
+    0.85
+   ]
+  },
+  "scene": "Moonlit night on the upper Peneios in Thessaly: a rocky riverbank under a bright, not-quite-full moon. Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, bareheaded, wrapped in a dark cloak, stands before a row of sphinxes, each with the head and breast of a woman and the body of a lion, lying calmly, leaning towards them as he asks. The sphinxes look back at him, unmoved. Wide view. Draw only the people and things named here; no other people.",
+  "check": "파우스트는 메피스토의 외투에 싸여 옴(»Den Mantel her, Und um den Ritter umgeschlagen!«) → 어두운 외투, 속옷은 사제 옷(가정). »Wo ist sie?« 뒤 셋은 흩어짐 → 이 그림은 스핑크스 장면(3560-3580)만, 메피스토·호문쿨루스 없음. 스핑크스: 여인 머리·사자 몸(»Frauenbilder«, »Löwenfelle«). 그리핀·세이렌은 이 문단에 없음 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wo ist sie?« »Hier! durch ein Wunder, hier in Griechenland!« »Hat eins der euren Helena gesehn?«"
+ },
+ {
+  "id": "f20702",
+  "at": 2,
+  "to": 2,
+  "alt": "갈대와 버드나무 우거진 달밤의 페네이오스 강을 흰 말의 몸을 한 케이론의 등에 타고 건너는 파우스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.4,
+    0.2,
+    0.78,
+    0.8
+   ]
+  },
+  "scene": "Moonlit night on the lower Peneios: a broad, gentle river over gravel, reeds, willows and poplars along the banks. Far off behind the bushes, tiny and half hidden, a few bathing women in the water and swans swimming (no nudity visible). Through the shallow water gallops Chiron, the wise centaur (a man's upper body joined to the body of a dazzling white horse), never resting, and on his back rides Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, bareheaded, wrapped in a dark cloak, turned towards him, asking eagerly. Spray at the hooves. Draw only the people and things named here; no other people.",
+  "check": "아래쪽 페네이오스(갈대·버드나무·포플러 3645-48), 덤불 너머 미역 감는 여인들·백조(3672-3690) — 아주 작게·멀리, 벗은 몸 금지. 케이론 »Von blendend-weißem Pferd getragen«, »Ich raste nicht«, »Sitz' auf!«, 강 건넘(»Kiesgewässer«). 케이론을 반인반마로 그린 것은 신화의 케이론(본문 풀이) 근거 — 원문 묘사만으로는 ‘흰 말 탄 기수’로도 읽힘(자신 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Von blendend-weißem Pferd getragen« »Halt, Chiron! halt!« »Ich raste nicht.« »Sitz' auf!«"
+ },
+ {
+  "id": "f20703",
+  "at": 3,
+  "to": 3,
+  "alt": "달빛 아래 올림포스 기슭의 영원한 신전, 계단 앞에서 파우스트를 맞아들이는 무녀 만토와 케이론",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "3": [
+    0.55,
+    0.12,
+    0.82,
+    0.65
+   ]
+  },
+  "scene": "Moonlit night: at the foot of Mount Olympus an ancient temple stands silent in the moonlight, steps leading up to its dark doorway, a dark passage opening into the mountain behind. Chiron, the wise centaur (a man's upper body joined to the body of a dazzling white horse) has stopped at the foot of the steps; Faust, a man of about thirty (a short dark beard, an intent face), in a long pale priest's robe, bareheaded, in his dark cloak, has just got down. On the top step Manto, the prophetess, daughter of Asclepius (a calm woman in a long pale ancient Greek robe) stands with an open, welcoming hand. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Im Mondenschein der ewige Tempel da«, »Von Pferdes Hufe Erklingt die heilige Stufe«, 만토 »Den lieb' ich, der Unmögliches begehrt«, »Tritt ein, Verwegner«, 어두운 통로 → 페르세포네(3985-87, 페르세포네는 그리지 않는다). 함께 내려가는 것은 이 문단 끝(ws1832 5875).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Im Mondenschein der ewige Tempel da« »Den lieb' ich, der Unmögliches begehrt.« »Tritt ein, Verwegner, sollst dich freuen!«"
+ },
+ {
+  "id": "f20704",
+  "at": 4,
+  "to": 4,
+  "alt": "희미한 불빛의 동굴, 웅크린 포르키아스 자매들 곁에서 한 눈을 감고 이빨 하나를 드러낸 그들의 모습이 된 메피스토",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.52,
+    0.1,
+    0.85,
+    0.85
+   ]
+  },
+  "scene": "A rocky cave at night among cliffs and oaks, lit only by a weak, dim light. Crouched close together on the left, the Phorkyads, ancient grey sisters (hideous, hunched, crouching close together, wrapped in grey rags, sharing a single eye and a single tooth) — now only two of them huddled as one. Standing on the right, turned in profile, is Mephistopheles in the borrowed likeness of a Phorkyad (a hideous, hunched, ancient grey figure wrapped in grey rags, one eye shut, a single tooth showing; seen in profile), raising his arms as if presenting himself. Rough rock walls, deep shadow. Drawn like an old engraving, grotesque but not gory. Draw only the people and things named here; no other people.",
+  "check": "앞부분 라미아 장면은 생략(이 그림은 문단 끝). »Bei schwachem Licht, sich dreifach hingekauert«, »In zwei die Wesenheit der drei zu fassen, Der Dritten Bildnis mir zu überlassen« → 남은 자매는 둘, 메피스토가 셋째의 모습. 한 눈 감고 이 하나(4664-65). 시간 표지 ‘한참을 헤매던’ → tr dark. 메피스토의 원래 모습(빨간 옷)은 이 그림에 없음. 9~10장 포르키아스와 같은 얼굴로(키 mephisto_phorkyas 공유).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Doch sagt: was in der Höhle dort, Bei schwachem Licht, sich dreifach hingekauert?« »Des Chaos vielgeliebter Sohn!«"
+ },
+ {
+  "id": "f20705",
+  "at": 5,
+  "to": 5,
+  "alt": "하룻밤에 솟은 뾰족한 산과 내려앉는 학 떼, 붉게 다가오는 듯한 달 아래 땅에 엎드린 아낙사고라스와 서 있는 탈레스, 빛나는 유리병",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night: a new mountain that rose from the earth in a single night, its summit now pointed, a great rock lying on top of it as if fallen from the sky; tiny pygmies on its slopes and a flock of cranes swooping down over it. The moon hangs large and dim red in the sky. In the foreground Anaxagoras, a Greek philosopher (an agitated, fiery man in a plain ancient Greek robe) has thrown himself face down on the ground, arms stretched towards the moon. Beside him Thales, a Greek philosopher (a calm, grave man in a plain ancient Greek robe) stands upright and calm, looking at the sky unmoved, carrying Homunculus, a tiny glowing figure inside a clear glass phial (a small shining shape of light, no face drawn), which glows softly. No one crushed, no bodies. Draw only the people and things named here; no other people.",
+  "check": "새 산(»Seismos« 4040-, »Der Berg war rund, jetzt ist er spitz«), 학 떼(4493-4510), 아낙사고라스가 달에 빌고 엎드림(ws1832 »Wirft sich auf’s Angesicht«), 달(»Ins Düstre rötet sich sein Feuer«) — 탈레스 눈에는 제자리(»Luna wiegt sich ganz bequem An ihrem Platz«), 호문쿨루스: 달에서 떨어진 바위(4551-56). 민감: 짓뭉개진 난쟁이·학 금지 — 바위는 산꼭대기에 놓인 것만. 누가 유리병을 드는지 원문에 없음(탈레스가 데려감 4566 → 가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Berg war rund, jetzt ist er spitz.« »Und Luna wiegt sich ganz bequem An ihrem Platz« »Sei ruhig! Es war nur gedacht.«"
+ }
+]
