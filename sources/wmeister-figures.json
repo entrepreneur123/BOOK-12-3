@@ -53,7 +53,7 @@
  "mariane": {
   "en": "Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head)",
   "src": "B1 K11 »In dem neuen weißen Negligè empfing sie ihn«; B1 K17 »im weißen Nachtkleide mit dem roten Band um den Kopf« (빌헬름의 상상), 노르베르크의 쪽지 »Hab ich dir nicht das weiße Negligè darum geschickt«; 노르베르크가 보낸 모슬린 B1 K1 »das Stück Musselin zum Nachtkleide«. 금발: B5 K15.",
-  "rule": "2~3장의 집 장면. 2장에서는 인형 요나탄(→ puppet_stage)을 철사로 움직이며 논다(B1 K3). 노르베르크가 싫어한 ‘검정·초록·갈색 재킷’(»die schwarzgrünbraune Jacke«)은 그리지 않는다. 4장 이후 마리아네는 직접 나오지 않는다(6장 빌헬름의 꿈 B2 K9 »jetzt mit einem Kinde auf dem Arm« 은 흐릿한 꿈 이미지로만, 얼굴 없이)."
+  "rule": "흰 네글리제는 3장 [2](B1 K11 노르베르크의 선물을 처음 입은 밤)부터. 그 전 1~2장의 집 장면은 en 뒤에 ‘not yet the negligee: a plain light house dress’를 덧붙여 수수한 밝은 실내복으로(명세 wm01·wm02가 그렇게 씀). 2~3장의 집 장면. 2장에서는 인형 요나탄(→ puppet_stage)을 철사로 움직이며 논다(B1 K3). 노르베르크가 싫어한 ‘검정·초록·갈색 재킷’(»die schwarzgrünbraune Jacke«)은 그리지 않는다. 4장 이후 마리아네는 직접 나오지 않는다(6장 빌헬름의 꿈 B2 K9 »jetzt mit einem Kinde auf dem Arm« 은 흐릿한 꿈 이미지로만, 얼굴 없이)."
  },
  "barbara": {
   "en": "old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap)",
@@ -73,7 +73,7 @@
  "melina": {
   "en": "Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s)",
   "src": "B1 K13 »mit einem Schauspieler davongegangen … der … im Französischen Unterricht gegeben habe«, 사슬에 묶여 끌려옴 »nachdem man ihm vor der Türe die Fesseln abgenommen hatte« — 외모 묘사 없음.",
-  "rule": "3장 관청 장면은 손이 묶인 모습(폭력 묘사 없음). 6장 이후 극단 살림꾼(B2·B3)·13장 의상 담당(B5 K16). 얼굴 클로즈업 금지."
+  "rule": "3장: 붙잡혀 오는 농부의 수레 위에서만 사슬을 차고 있고, 관청 문 앞에서 사슬을 풀어 준다(B1 K13 »nachdem man ihm vor der Türe die Fesseln abgenommen hatte«) → 관청 장면은 사슬 없음(폭력 묘사 없음). 6장 이후 극단 살림꾼(B2·B3)·13장 의상 담당(B5 K16). 얼굴 클로즈업 금지."
  },
  "madame_melina": {
   "en": "Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s)",
@@ -302,9 +302,9 @@
    "rule": "4장 빌헬름이 남김. 10장 숲길 미뇽의 모자에 감김(습격 뒤 흐트러짐은 그리지 않아도 됨). 13장 끝 빌헬름이 미뇽에게 줌 → 그 뒤 미뇽의 것."
   },
   "relics_burned": {
-   "en": "a bundle of old love tokens and manuscripts burning in a stove",
+   "en": "a bundle of old love tokens and manuscripts burning in an open fireplace",
    "src": "B2 K2 »diese so lange bewahrten Heiligtümer nacheinander in Rauch und Flamme vor sich aufgehen … mit den dichterischen Versuchen seiner Jugend das abnehmende Feuer wieder aufzufrischen«.",
-   "rule": "4장 첫 장면만(불꽃 효과). 진주 목걸이와 얇은 목수건은 불 밖에 남겨 둔다."
+   "rule": "4장 첫 장면만(불꽃 효과). 진주 목걸이와 얇은 목수건은 불 밖에 남겨 둔다. 원전은 벽난로 불(»Kaminfeuer«, B2 K2)."
   },
   "youth_dagger": {
    "en": "an old dagger from an armoury, thrust into a silk sash",

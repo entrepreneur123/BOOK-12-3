@@ -1,0 +1,192 @@
+[
+ {
+  "id": "wm0200",
+  "at": 0,
+  "to": 0,
+  "alt": "젊은 포병 장교가 다시 세운 인형극 무대에서 새로 만든 어릿광대 인형을 아이들에게 보여 준다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Memory, a winter day after Christmas, indoors by candlelight. the children's puppet theatre built into a doorway between two rooms of a new merchant's house at Christmas: a portal rising in the doorway, a mysterious half-transparent curtain that rolls up, behind it a backdrop of a temple painted bright red; marionettes on wires — King Saul in a black velvet coat with a golden crown, Jonathan with a smooth chin in yellow-and-red clothes and a turban, the prophet Samuel with a little breastplate and a coat of shot taffeta, tiny David and huge Goliath; a cloth hanging below the stage; the children on little stools in front, set up again in the doorway. a young artillery lieutenant of the 1770s (in a plain military coat), handy with tools, building and working the little puppet theatre stands beside it holding up a freshly carved and painted Hanswurst marionette (a jester puppet) on its wires, showing it off. Wilhelm's father (a prosperous German merchant of the 1770s, middle-aged, in a sober dark coat and a modest wig) stands a little apart, allowing it with a reserved, indulgent air. In front sit young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools, with a few neighbours' children. Lieutenant and father small, side view. Only these people: the lieutenant, the father and the children; no other people. Draw only the people and things named here; no other people.",
+  "check": "회상. 아버지는 친구에게 ‘호의로’ 허락하는 모습(엄격). 어릿광대는 새로 만든 인형(사람 어릿광대 아님). 이웃 아이들 몇 명.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in einem Nachspiele einen ganz frisch fertig gewordenen Hanswurst zu produzieren. Ein junger Mann von der Artillerie … der einem Freunde aus Gefälligkeit zugestand, was er seinen Kindern aus Überzeugung abgeschlagen hatte« »einige Nachbarskinder gebeten« (B1 K4)"
+ },
+ {
+  "id": "wm0201",
+  "at": 1,
+  "to": 1,
+  "alt": "막간에 아래 휘장을 들추고 무대 뒤를 엿보는 아이와 그를 끌어내는 어머니",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Memory, the interval of the second performance, candlelight. The audience of children has stood up and chatters. At the doorway stage young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools - he has left his stool and crouches, lifting the lower cloth below the stage to peep between the trestles; through the gap we glimpse a young artillery lieutenant of the 1770s (in a plain military coat), handy with tools, building and working the little puppet theatre busily packing the marionettes - Saul, Goliath and all - into a box with a sliding lid. Wilhelm's mother (a German merchant's wife of the 1770s in a plain house dress, apron and white cap), young, reaches down and draws the boy back by the shoulder. Only these people: the boy Wilhelm, his mother, the lieutenant and the seated children; no other people. Draw only the people and things named here; no other people.",
+  "check": "아이는 의자를 떠나 쭈그려 앉아 휘장을 들춤. 어머니는 젊은 모습. 장교는 휘장 틈으로 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich hub den untern Teppich auf und guckte zwischen dem Gestelle durch. Meine Mutter bemerkte es und zog mich zurück … daß man Freunde und Feinde, Saul und Goliath … in einen Schiebkasten packte … den Lieutenant im Heiligtume sehr geschäftig erblickt« (B1 K4)"
+ },
+ {
+  "id": "wm0202",
+  "at": 2,
+  "to": 2,
+  "alt": "일요일 아침, 식료품 창고에서 갈고리 달린 철사가 비어져 나온 상자를 발견한 아이",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Memory, a Sunday morning in deep Sabbath stillness, grey morning light from a small high window. A merchant's pantry: shelves of crates, sacks, boxes, tins and jars. young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools - in this scene he is alone: no brothers or sisters, no stools - he stands with dried plums, dried apples and a piece of candied orange peel in his hands, staring at two boxes side by side, from one of which wires with little hooks at the top hang out through the badly closed sliding lid. A small hand-written booklet lies on top. Only these people: the boy Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "혼자(요리사는 옆 부엌에 기척만 → 그리지 않는다). 상자에서 갈고리 철사가 비어져 나옴. 책자의 글씨는 읽을 수 없게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eines Sonntagmorgens, da die Mutter von dem Geläute übereilt ward« »griff endlich nach den vielgeliebten gewelkten Pflaumen, versah mich mit einigen getrockneten Äpfeln und … eine eingemachte Pomeranzenschale« »Kasten … aus deren einem Drähte, oben mit Häkchen versehen, durch den übel verschlossenen Schieber heraushingen« (B1 K5)"
+ },
+ {
+  "id": "wm0203",
+  "at": 3,
+  "to": 3,
+  "alt": "어느 저녁, 밀랍 덩어리로 빚은 배우들을 세워 놓고 어머니 앞에서 극을 읊는 아이",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Memory, one evening by candlelight, in a room of the merchant's house. young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools - here without his brothers and sisters, not on a stool - he kneels at a table and recites, declaiming, with two little figures he has shaped from lumps of wax (a big Goliath and a small David) standing before him. Wilhelm's mother (a German merchant's wife of the 1770s in a plain house dress, apron and white cap), young, sits listening, surprised and moved. Only these people: the boy Wilhelm and his mother; no other people. Draw only the people and things named here; no other people.",
+  "check": "밀랍 인형 둘(골리앗·다윗). 형제자매 없음. 어머니 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»rezitierte eines Abends das Stück zum größten Teile vor meiner Mutter, indem ich mir einige Wachsklümpchen zu Schauspielern bereitete« (B1 K5; B1 K2 »einen Goliath und David von Wachs«)"
+ },
+ {
+  "id": "wm0204",
+  "at": 4,
+  "to": 4,
+  "alt": "토요일 저녁 다섯 시, 무대 위 디딤대에 올라 양옆에 걸린 인형들을 내려다보는 아이와 장교",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Memory, a Saturday at five in the evening in late winter, the two empty rooms at the top of the house; behind the doorway stage, lit by a few lamps backstage. young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools - here without his brothers and sisters, not on a stool - trembling with joy, he stands on the wooden step that raises him above the little stage, looking down between the boards at the tiny world; on both sides of the frame the marionettes hang in the order of their entrances. a young artillery lieutenant of the 1770s (in a plain military coat), handy with tools, building and working the little puppet theatre stands beside him, guiding him. Only these people: the boy Wilhelm and the lieutenant; no other people. Draw only the people and things named here; no other people.",
+  "check": "무대 ‘뒤’에서 본 구도. 인형은 등장 순서대로 양옆에 걸림. 관객 없음(시연 전날).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Abends um fünf Uhr kam mein Führer und nahm mich mit hinauf … erblickte auf beiden Seiten des Gestelles die herabhängenden Puppen in der Ordnung, wie sie auftreten sollten … stieg auf den Tritt, der mich über das Theater erhub, so daß ich nun über der kleinen Welt schwebte« (B1 K6)"
+ },
+ {
+  "id": "wm0205",
+  "at": 5,
+  "to": 5,
+  "alt": "봄날, 다락 방에 혼자 남아 마분지 무대 장치와 갈아입힐 인형 옷에 둘러싸인 아이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Memory, spring, mild daylight, no fire needed. The upper room where the little puppet theatre has been left standing. young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools - in this scene he is alone: no brothers or sisters, no stools - he plays alone, working the black-velvet King Saul (golden crown) on his wires; around him lie cut-out cardboard scenery of night and lightning, paper and paint pots, little puppet costumes of ribbon, tinsel and taffeta, tiny hoop skirts, and loose original costumes in disorder. Only these people: the boy Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "봄(난방 없음). 혼자. 옷가지가 흩어져 첫 작품을 못 올리게 된 무질서가 보이게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»da der Frühling herbeikam und man ohne Feuer bestehen konnte, lag ich … in der Kammer« »mußte nun König Saul in seinem schwarzen Samtkleide den Chaumigrem, Cato und Darius spielen« »Pappe, Farbe und Papier, wußte gar trefflich Nacht zu machen, der Blitz« »kaufte neues Band und Flittern … besonders die Reifröcke für die Damen« (B1 K6)"
+ },
+ {
+  "id": "wm0206",
+  "at": 6,
+  "to": 6,
+  "alt": "졸음을 감추려 빌헬름의 발 위에 발을 얹고 그의 잔으로 마시는 마리아네, 술병을 내미는 노파",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Back to the present: the same night in Mariane's candlelit room, the supper table. Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) - in this scene, before Norberg's muslin has been made up, she does NOT yet wear the white negligee but a simple light-coloured house dress, fighting her sleepiness, has set her foot on Wilhelm's foot under the table and drinks from his glass; she lifts a sad glance towards the old woman. Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) talks on, noticing nothing. old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) holds up a bottle she has kept in reserve. Only these people: Mariane, Wilhelm and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "현재(같은 밤). 마리아네가 노파를 슬프게 올려다봄 — 빌헬름은 알아채지 못함. 네글리제 아님.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie setzte zärtlich ihren Fuß auf den Fuß des Geliebten … Sie trank aus seinem Glase« »ich habe noch eine Flasche in Reserve« »Mariane schaute mit einem traurigen Blick nach ihr auf« (B1 K6)"
+ },
+ {
+  "id": "wm0207",
+  "at": 7,
+  "to": 7,
+  "alt": "해 진 저녁, 박공 사이 발코니를 거닐며 탕크레드와 클로린데의 결투를 혼자 읊는 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Memory, an evening at dusk: after sunset a trembling glow still lies on the horizon, the first stars come out, night rises from every corner, crickets shrill. On the small balcony built between the gables of the merchant's house, Wilhelm, now grown to a boy of thirteen or fourteen in a plain boy's coat and breeches of the 1770s, walks alone, looking out over the roofs and the countryside, lips moving as he recites. Seen from behind, small against the wide evening sky. Only these people: the boy Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "사춘기 빌헬름(13~14세)은 figures에 키가 없어 따로 묘사(wilhelm_boy의 ‘작은 의자의 동생들’은 넣지 않음). 혼자. 갑옷·칼 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»wenn ich abends auf dem Altan, der zwischen den Giebeln des Hauses angebracht ist, spazierte, über die Gegend hinsah und von der hinabgewichenen Sonne ein zitternder Schein am Horizont heraufdämmerte, die Sterne hervortraten … der klingende Ton der Grillen« (B1 K7)"
+ },
+ {
+  "id": "wm0208",
+  "at": 8,
+  "to": 8,
+  "alt": "졸음에 겨워 기댄 마리아네를 안고 이야기하는 빌헬름, 남은 포도주를 비우는 노파",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night, very late, candles burnt low in Mariane's room. Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) - in this scene, before Norberg's muslin has been made up, she does NOT yet wear the white negligee but a simple light-coloured house dress, overcome by sleep, leans against her lover; Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night) holds her close and talks on with animation. Across the little table old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) calmly finishes the rest of the wine. Quiet, tender, slightly comic. Only these people: Mariane, Wilhelm and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "포옹까지(앉아서 기댄 모습). 노파는 술을 마신다. 시 속 뮤즈·늙은 살림꾼은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mariane, vom Schlaf überwältigt, lehnte sich an ihren Geliebten, der sie fest an sich drückte und in seiner Erzählung fortfuhr, indes die Alte den Überrest des Weins mit gutem Bedachte genoß« (B1 K8)"
+ },
+ {
+  "id": "wm0209",
+  "at": 9,
+  "to": 9,
+  "alt": "홀로 남은 방에서 탁자에 팔꿈치를 괴고 생각에 잠긴 마리아네",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A quiet hour when Mariane is alone again (time of day not stated): dim, pale light from the window of her modest room; theatre finery, ribbons, a straw hat, music and a pot of rouge lie about in disorder, dusted with powder. Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head) - in this scene, before Norberg's muslin has been made up, she does NOT yet wear the white negligee but a simple light-coloured house dress sits alone at the little table, leaning on her elbow, looking down, troubled and self-reproaching. Mariane small, in profile. Only these people: Mariane; no other people. Draw only the people and things named here; no other people.",
+  "check": "혼자. 얼굴은 작게·옆모습. 방의 무질서는 B1 K15 묘사(분가루·리본·악보·밀짚모자·화장품). 네글리제 아님.",
+  "w": 1280,
+  "h": 853,
+  "src": "»wenn sie nun gar wieder allein war und aus den Wolken, in denen seine Leidenschaft sie emportrug, in das Bewußtsein ihres Zustandes herabsank« (B1 K9); 방: »Musik, Rollen und Schuhe, Wäsche und italienische Blumen … Schminktöpfchen und Bänder, Bücher und Strohhüte … durch Puder und Staub« (B1 K15)"
+ }
+]
