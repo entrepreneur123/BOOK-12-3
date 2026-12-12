@@ -1,0 +1,78 @@
+[
+ {
+  "id": "wt1000",
+  "at": 0,
+  "to": 0,
+  "alt": "11월 아침, 창밖 안개 속 언덕과 잎 진 버드나무 사이의 강",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "November to early December 1772. A November morning. From a window: the morning sun breaking through mist over a distant hill, a quiet meadow, a gentle river winding between leafless willows. In the window frame, seen from behind, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig). Still, frozen mood. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn ich zu meinem Fenster hinaus an den fernen Hügel sehe, wie die Morgensonne über ihn her den Nebel durchbricht ... zwischen seinen entblätterten Weiden«"
+ },
+ {
+  "id": "wt1001",
+  "at": 1,
+  "to": 1,
+  "alt": "클라비어 곁에서 손을 내미는 로테와 떠나려는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "November to early December 1772. November evening in Lotte's parlour, candlelight. At the door Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) (wedding ring) gives her hand in farewell to Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig). Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gestern, als ich wegging, reichte sie mir die Hand und sagte: \"Adieu, lieber Werther!\"«"
+ },
+ {
+  "id": "wt1002",
+  "at": 2,
+  "to": 2,
+  "alt": "비구름 낀 정오, 물가 바위 사이에서 꽃을 찾는 초록 옷의 하인리히",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "November to early December 1772. 30 November, noon: a wet cold wind from the mountain, grey rain clouds drifting into the valley, by the water among rocks. Heinrich (a man in a shabby green coat, black hair pinned up in two rolls at the sides and the rest in a thick braid hanging down his back, a quiet sad face) crouches searching among the rocks for flowers; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) approaches; on the path behind, an old woman comes calling. Draw only the people and things named here; no other people.",
+  "check": "꽃은 없음(겨울).",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein naßkalter Abendwind blies vom Berge, und die grauen Regenwolken zogen das Tal hinein« »einen Menschen in einem grünen, schlechten Rocke, der zwischen den Felsen herumkrabbelte«"
+ },
+ {
+  "id": "wt1003",
+  "at": 3,
+  "to": 3,
+  "alt": "클라비어를 치는 로테, 무릎 위에서 인형 옷을 입히는 어린 동생, 서성이는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "November to early December 1772. Early December evening, Lotte's parlour. Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) (wedding ring) plays the clavichord; her little sister sits on the knee of Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) dressing a doll; Werther bends his head. Candlelight. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ihr Schwesterchen putzte ihre Puppe auf meinem Knie« »ihr Trauring fiel mir ins Gesicht«"
+ }
+]

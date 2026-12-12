@@ -1,0 +1,142 @@
+[
+ {
+  "id": "f10500",
+  "at": 0,
+  "to": 0,
+  "alt": "부활절 밤, 다시 다정하게 타오르는 등불 아래 푸들을 데리고 서재로 들어오는 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair, with a large old tiled stove standing in a corner of the study. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) comes in through the door with a black poodle at his heels sniffing at the threshold. Wide view, the figures small in the lamplit room. Draw only the people and things named here; no other people.",
+  "check": "»Faust mit dem Pudel hereintretend.« »Verlassen hab ich Feld und Auen, Die eine tiefe Nacht bedeckt« → 밤. »Ach wenn in unsrer engen Zelle Die Lampe freundlich wieder brennt« → 등불 다시 켜짐. 난로: »Lege dich hinter den Ofen nieder«.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust mit dem Pudel hereintretend.« »Ach wenn in unsrer engen Zelle Die Lampe freundlich wieder brennt,« »An der Schwelle was schnoperst du hier?«"
+ },
+ {
+  "id": "f10501",
+  "at": 1,
+  "to": 1,
+  "alt": "등불 아래 큰 책을 펴 놓고 깃펜으로 번역을 적는 파우스트, 난로 곁에서 서성이는 푸들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair, with a large old tiled stove standing in a corner of the study. At the desk Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) sits writing with a quill beside a large open volume, the lamp lighting the pages; by the stove a black poodle paces restlessly. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Er schlägt ein Volum auf und schickt sich an.« 낱말(Wort·Sinn·Kraft·Tat)을 종이에 글자로 쓰지 않는다(읽히는 글씨 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mich drängt’s, den Grundtext aufzuschlagen,« »Geschrieben steht: “Im Anfang war das Wort!”« »Im Anfang war die Tat!«"
+ },
+ {
+  "id": "f10502",
+  "at": 2,
+  "to": 2,
+  "alt": "난로 뒤에서 불타는 눈의 거대한 짐승으로 부풀다 안개로 흩어지려는 푸들, 손을 들어 맞서는 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.65,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light, the lamplight now dimmed by rising mist. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair, with a large old tiled stove standing in a corner of the study. Behind the stove the poodle has swollen into a huge dark shapeless beast as big as an elephant, with glowing eyes, its outline already melting into grey mist that fills the upper room. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands before it on the left, holding up an open book towards it. No teeth or gore in close view; the beast mostly shadow and mist. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Wie wird mein Pudel lang und breit!« »Schon sieht er wie ein Nilpferd aus, Mit feurigen Augen, schrecklichem Gebiß.« »Hinter den Ofen gebannt, Schwillt es wie ein Elefant … Es will zum Nebel zerfließen.« 무서운 이빨은 원문에 있으나 그림은 그림자·안개 위주로(잔인한 묘사 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wie wird mein Pudel lang und breit!« »Hinter den Ofen gebannt, Schwillt es wie ein Elefant,« »Es will zum Nebel zerfließen.«"
+ },
+ {
+  "id": "f10503",
+  "at": 3,
+  "to": 3,
+  "alt": "안개가 걷히며 난로 뒤에서 걸어 나온 떠돌이 학생 차림의 메피스토펠레스와 웃음을 터뜨린 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light, the last mist sinking to the floor. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair, with a large old tiled stove standing in a corner of the study. From behind the stove on the right steps Mephistopheles disguised as a wandering scholar (a lean man with a sharp, mocking face, in a plain dark travelling student's coat), bowing slightly with mock politeness; on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) laughs aloud. The poodle is gone. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Mephistopheles tritt, indem der Nebel fällt, gekleidet wie ein fahrender Scholastikus, hinter dem Ofen hervor.« 5장의 메피스토는 학생 차림(붉은 옷 아님). 뿔·꼬리 금지. 푸들은 사라짐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Mephistopheles tritt, indem der Nebel fällt, gekleidet wie ein fahrender Scholastikus, hinter dem Ofen hervor.)« »Wozu der Lärm? was steht dem Herrn zu Diensten?« »Das also war des Pudels Kern!«"
+ },
+ {
+  "id": "f10504",
+  "at": 4,
+  "to": 4,
+  "alt": "등불 아래 마주 선 파우스트와 떠돌이 학생 차림의 메피스토펠레스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.52,
+    0.18,
+    0.88,
+    0.8
+   ]
+  },
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Closer: on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap), arms folded, with a scornful smile; on the right Mephistopheles disguised as a wandering scholar (a lean man with a sharp, mocking face, in a plain dark travelling student's coat), talking with an open, shrugging hand. The lamp between them on the desk. Wide view, the two figures fairly large. Draw only the people and things named here; no other people.",
+  "check": "대화 구도: 파우스트 왼쪽, 메피스토 오른쪽(말하는 쪽). 파도·폭풍·지진·불은 말로만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Teil von jener Kraft, Die stets das Böse will und stets das Gute schafft.« »Hätt ich mir nicht die Flamme vorbehalten, Ich hätte nichts Aparts für mich.«"
+ },
+ {
+  "id": "f10505",
+  "at": 5,
+  "to": 5,
+  "alt": "문턱에 그려진 오각별 앞에서 걸음을 멈춘 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.65
+  ],
+  "shots": {},
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. The door of the study; on the floor at the threshold a five-pointed star (pentagram) is drawn in chalk, one outer corner left slightly open. Mephistopheles disguised as a wandering scholar (a lean man with a sharp, mocking face, in a plain dark travelling student's coat) stands just inside before it, pointing down at it with a wry face; Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) watches from the desk with sudden interest. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Der Drudenfuß auf Eurer Schwelle« »Das Pentagramma macht dir Pein?« »Der eine Winkel, der nach außen zu, Ist, wie du siehst, ein wenig offen.« 오각별은 문턱 바닥에, 바깥 모서리 하나가 덜 닫힘.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Drudenfuß auf Eurer Schwelle—« »Das erste steht uns frei, beim zweiten sind wir Knechte.« »Die Hölle selbst hat ihre Rechte?«"
+ },
+ {
+  "id": "f10506",
+  "at": 6,
+  "to": 6,
+  "alt": "의자에서 잠든 파우스트, 문턱의 별 모서리를 갉는 쥐 한 마리와 빠져나가는 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Easter night, deep darkness outside the window, the oil lamp on the desk burning again with a warm, friendly light, the lamp burning low. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) sleeps in his armchair at the desk, head sunk on his chest. At the threshold a single rat gnaws at the corner of the chalk pentagram; Mephistopheles disguised as a wandering scholar (a lean man with a sharp, mocking face, in a plain dark travelling student's coat) slips out through the half-open door, looking back with a mocking bow. Wide view, all small. Draw only the people and things named here; no other people.",
+  "check": "»Bedarf ich eines Rattenzahns« »Und diese Schwelle zu benagen« → 쥐는 한 마리. 정령들의 노래(하늘·포도주 시내)는 잠 속의 노래 → 그리지 않는다. 깨어난 뒤는 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Du bist noch nicht der Mann, den Teufel festzuhalten!« »Doch dieser Schwelle Zauber zu zerspalten, Bedarf ich eines Rattenzahns.« »Nun, Fauste, träume fort, bis wir uns wiedersehn.«"
+ }
+]

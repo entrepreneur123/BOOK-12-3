@@ -1,0 +1,156 @@
+[
+ {
+  "id": "f11000",
+  "at": 0,
+  "to": 0,
+  "alt": "숲속 바위 동굴 어귀에 홀로 선 파우스트, 떠오르는 맑은 달",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A wild wooded mountainside: a dark cave mouth in grey rock, moss and dripping stone, old trees around, in the evening, a clear pale moon rising above the rock wall. At the cave mouth stands Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side), alone, looking out over the forest. Wide view, the figure small. Draw only the people and things named here; no other people.",
+  "check": "»Wald und Höhle« »Faust allein.« 달: »Und steigt vor meinem Blick der reine Mond« → 저녁의 맑은 달(정확한 시각은 원전에 없음, 가정). 정령·옛 세상의 은빛 형상은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wald und Höhle« »Faust allein.« »Und steigt vor meinem Blick der reine Mond Besänftigend herüber,« »So tauml ich von Begierde zu Genuß,«"
+ },
+ {
+  "id": "f11001",
+  "at": 1,
+  "to": 1,
+  "alt": "동굴 어귀로 찾아와 비웃는 메피스토펠레스와 등을 돌린 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A wild wooded mountainside: a dark cave mouth in grey rock, moss and dripping stone, old trees around, the same evening, moonlight on the wet rock. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) leans at the cave mouth on the right, mocking; Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) turns away from him on the left. Wide view, both small. Draw only the people and things named here; no other people.",
+  "check": "»Was schlurfst aus dumpfem Moos und triefendem Gestein« → 이끼·젖은 바위. 그레트헨(창가에서 노래)은 이야기 속에만 → 그리지 않는다. 폭포는 비유 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was schlurfst aus dumpfem Moos und triefendem Gestein Wie eine Kröte Nahrung ein?« »Sie, ihren Frieden mußt ich untergraben!«"
+ },
+ {
+  "id": "f11002",
+  "at": 2,
+  "to": 2,
+  "alt": "그레트헨의 방, 물레 앞에 홀로 앉아 노래하는 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Daylight in Gretchen's room. Gretchen's small, clean room: a bed with a curtain, a leather armchair beside the bed, a clothes chest (wardrobe) that locks, a small mirror, a table with a cloth, sand strewn on the floor, a window. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) sits alone at a spinning wheel by the window, her hands resting on the thread, gazing out. Wide view, the figure fairly small. Draw only the people and things named here; no other people.",
+  "check": "»Gretchens Stube« »Gretchen (am Spinnrad, allein).« 창: »Nach ihm nur schau ich Zum Fenster hinaus«. 시각 없음 → 낮(가정). 어머니는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gretchen (am Spinnrad, allein).« »Meine Ruh ist hin, Mein Herz ist schwer;« »Nach ihm nur schau ich Zum Fenster hinaus,«"
+ },
+ {
+  "id": "f11003",
+  "at": 3,
+  "to": 3,
+  "alt": "마르테의 정원에서 파우스트에게 묻는 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {
+   "3": [
+    0.1,
+    0.18,
+    0.46,
+    0.85
+   ]
+  },
+  "scene": "Late afternoon turning to evening. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. On the left Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) looks up earnestly and asks; on the right Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) listens. Only these two. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Marthens Garten« »Margarete. Faust.« 마르테·메피스토 없음. 시각 없음 → 오늘 밤 약속(»Nun, heute nacht—?«)을 앞둔 늦은 오후~저녁(가정). 구도: 그레트헨 왼쪽(묻는 사람), 파우스트 오른쪽.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Marthens Garten« »Margarete. Faust.« »Versprich mir, Heinrich!« »Nun sag, wie hast du’s mit der Religion?«"
+ },
+ {
+  "id": "f11004",
+  "at": 4,
+  "to": 4,
+  "alt": "하늘을 가리키며 대답하는 파우스트와 듣는 그레트헨",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.52,
+    0.15,
+    0.9,
+    0.85
+   ]
+  },
+  "scene": "Evening light. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. On the right Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) raises one hand towards the evening sky as he speaks; on the left Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) listens, doubtful. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "같은 정원·같은 구도. 별은 말로만(»Und steigen freundlich blickend Ewige Sterne nicht herauf?«) → 하늘에 넣지 않거나 아주 흐리게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mein Liebchen, wer darf sagen: Ich glaub an Gott?« »Gefühl ist alles; Name ist Schall und Rauch,« »Denn du hast kein Christentum.«"
+ },
+ {
+  "id": "f11005",
+  "at": 5,
+  "to": 5,
+  "alt": "그레트헨에게 작은 약병을 내미는 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.3,
+    0.7,
+    0.8
+   ]
+  },
+  "scene": "Evening in the same garden. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) holds out a small glass vial to Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework), who hesitates with her hand half raised. The vial at the centre of the picture. Wide view. Draw only the people and things named here; no other people.",
+  "check": "잠들게 하는 약병: »Hier ist ein Fläschchen, drei Tropfen nur In ihren Trank«. 어머니·약을 타는 장면은 그리지 않는다(작업 기준: 어머니 죽음 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hier ist ein Fläschchen, drei Tropfen nur In ihren Trank umhüllen Mit tiefem Schlaf gefällig die Natur.«"
+ },
+ {
+  "id": "f11006",
+  "at": 6,
+  "to": 6,
+  "alt": "그레트헨이 떠난 저녁 정원, 파우스트 곁에 나타나 놀리는 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Dusk in the same garden. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) stands alone on the path, the vial no longer in his hand; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) steps out from behind a bush on the right, grinning. Far off, Gretchen is only a tiny figure disappearing into the house. Wide view. Draw only the people and things named here; no other people.",
+  "check": "그레트헨은 약병을 가지고 감(»Ab«) → 파우스트 손에 병 없음. 메피스토는 엿들음(»Ich hab’s ausführlich wohl vernommen«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich habe schon so viel für dich getan, Daß mir zu tun fast nichts mehr übrigbleibt.« »Nun, heute nacht—?« »Hab ich doch meine Freude dran!«"
+ }
+]

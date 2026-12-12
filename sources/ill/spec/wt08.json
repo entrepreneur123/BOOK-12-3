@@ -1,0 +1,97 @@
+[
+ {
+  "id": "wt0800",
+  "at": 0,
+  "to": 0,
+  "alt": "백작 저택 큰 방, 점심 뒤 백작과 이야기하며 걷는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "March to June 1772. 15 March 1772, afternoon. A large salon in the Count's house: Count C. (a dignified nobleman of the 1770s in a dark court coat) walks up and down with Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig), talking; an officer joins them. Tall windows, chandeliers unlit. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»nach Tische gehn wir in dem großen Saal auf und ab, ich rede mit ihm, mit dem Obristen B...«"
+ },
+ {
+  "id": "wt0801",
+  "at": 1,
+  "to": 1,
+  "alt": "저녁 모임에 모인 귀족들, 창가에서 베르테르에게 말하는 백작",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "March to June 1772. Evening, the same salon now filled with noble ladies and gentlemen in old-fashioned court dress, whispering behind fans at the far end. In a window recess Count C. (a dignified nobleman of the 1770s in a dark court coat) speaks quietly to Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig), who bows. Fräulein von B. (a young noblewoman with blue eyes, in a modest court dress of the 1770s) seated, looking down.  Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»bis endlich der Graf auf mich losging und mich in ein Fenster nahm« »daß die Weiber am Ende des Saales sich in die Ohren flüsterten«"
+ },
+ {
+  "id": "wt0802",
+  "at": 2,
+  "to": 2,
+  "alt": "해 질 녘 언덕에서 호메로스를 읽는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "March to June 1772. Sunset on a hill outside a small place called M.: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits alone with a small Homer open, a light cabriolet waiting below. Only he. Draw only the people and things named here; no other people.",
+  "check": "이 문단은 아델린·B 아가씨 대화가 중심이지만 인물 구성 단순화를 위해 앞 장면의 언덕을 이어 씀. 그림 세션 판단으로 B 아가씨와 가로수 길 장면으로 바꿔도 됨(원문 3월 16일).",
+  "w": 1280,
+  "h": 853,
+  "src": "»fuhr nach M., dort vom Hügel die Sonne untergehen zu sehen und dabei in meinem Homer ... zu lesen«"
+ },
+ {
+  "id": "wt0803",
+  "at": 3,
+  "to": 3,
+  "alt": "봄, 고향 도시 앞 큰 보리수 아래 홀로 선 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "March to June 1772. May 1772, spring. A great lime tree on the road a quarter of an hour before a small home town; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands under it alone, a postchaise driving off in the distance; the town and the mountains beyond. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»An der großen Linde, die eine Viertelstunde vor der Stadt nach S... zu steht, ließ ich halten, stieg aus und hieß den Postillon fortfahren«"
+ },
+ {
+  "id": "wt0804",
+  "at": 4,
+  "to": 4,
+  "alt": "영주의 사냥 성 정원 길을 걷는 영주와 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "March to June 1772. Early summer at a prince's hunting castle: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) walks on a garden path with a middle-aged prince in a general's coat, talking.  Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nun bin ich hier, auf dem fürstlichen Jagdschloß« »dem Fürsten ... der General in ***schen Diensten ist.  Auf einem Spaziergang«"
+ }
+]

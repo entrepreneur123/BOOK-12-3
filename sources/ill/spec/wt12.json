@@ -1,0 +1,135 @@
+[
+ {
+  "id": "wt1200",
+  "at": 0,
+  "to": 0,
+  "alt": "겨울 오후, 관리관 집 마당에서 아이들에게 둘러싸인 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. 21 December, a winter afternoon at the hunting lodge garden. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) is surrounded by Lotte's younger brothers and sisters (six children from about eleven down to two years old, plainly dressed 1770s country children) who jump up at him, the smallest whispering into his ear; his horse waits by the gate. Snow on the ground. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Kleinen ... verfolgten ihn, sprangen an ihm hinauf« »als ihm der Kleine noch etwas in das Ohr sagen wollte« »setzte sich zu Pferde«"
+ },
+ {
+  "id": "wt1201",
+  "at": 1,
+  "to": 1,
+  "alt": "저녁 여섯 시 반, 홀로 앉은 로테의 방",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. Half past six on a winter evening. Lotte's parlour lit by a candle: Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) (wedding ring) sits alone with her needlework, looking towards the door; a clavichord, a sofa. Only she. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»So war es halb sieben geworden, als sie Werthern die Treppe heraufkommen hörte«"
+ },
+ {
+  "id": "wt1202",
+  "at": 2,
+  "to": 2,
+  "alt": "촛불 곁 소파에서 원고를 읽는 베르테르와 눈물 짓는 로테",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. Evening, candlelight. On the sofa Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) reads aloud from a handwritten manuscript; beside him Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) hides her eyes in a handkerchief. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er setzte sich nieder und las« »Lotte ruhte auf der andern und verbarg ihre Augen ins Schnupftuch«"
+ },
+ {
+  "id": "wt1203",
+  "at": 3,
+  "to": 3,
+  "alt": "닫힌 옆방 문 앞에 선 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. Night. In the dim parlour Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands before a closed side door, one hand raised, not touching it. Only he. Draw only the people and things named here; no other people.",
+  "check": "포옹 장면은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eilte sie ins Nebenzimmer und schloß hinter sich zu« »ging er zur Türe des Kabinetts und rief mit leiser Stimme«"
+ },
+ {
+  "id": "wt1204",
+  "at": 4,
+  "to": 4,
+  "alt": "진눈깨비 밤, 골짜기를 내려다보는 비탈 바위 위에 놓인 모자",
+  "tr": "fade",
+  "fx": "snow",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. A dark, wet night with sleet: on a rock on the slope above the valley lies a man's hat. No people. Draw only the people and things named here; no other people.",
+  "check": "사람 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Man hat nachher den Hut auf einem Felsen, der an dem Abhange des Hügels ins Tal sieht, gefunden« »Es stiebte zwischen Regen und Schnee«"
+ },
+ {
+  "id": "wt1205",
+  "at": 5,
+  "to": 5,
+  "alt": "밤, 창밖 구름 사이 별과 큰곰자리, 봉인된 편지가 놓인 책상",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. Night after eleven. An empty room: a desk with sealed letters and a half-empty wine glass, a small book lying open; the window shows storm clouds rushing past and a few stars, the Great Bear (the Plough). No people. Draw only the people and things named here; no other people.",
+  "check": "사람·무기·피 없음. 자살 장면의 간접 묘사.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich trete an das Fenster ... durch die stürmenden, vorüberfliehenden Wolken einzelne Sterne« »die Deichselsterne des Wagens« »Emilia Galotti lag auf dem Pulte aufgeschlagen«"
+ },
+ {
+  "id": "wt1206",
+  "at": 6,
+  "to": 6,
+  "alt": "밤, 교회 묘지 뒤쪽 보리수 두 그루 아래로 향하는 등불",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "21 to 24 December 1772, winter. Night, about eleven, winter. At the back corner of a churchyard towards the fields stand two lime trees; a few lanterns, small, move towards them: an old man and boys follow, no clergyman. The burial itself not shown, no coffin details. Wide view, figures tiny and dark. Draw only the people and things named here; no other people.",
+  "check": "마지막 장면. 시신·관 내부 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Auf dem Kirchhofe sind zwei Lindenbäume, hinten in der Ecke nach dem Felde zu« »Nachts gegen eilfe ließ er ihn an die Stätte begraben« »Kein Geistlicher hat ihn begleitet«"
+ }
+]

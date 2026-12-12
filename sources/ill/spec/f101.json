@@ -1,0 +1,135 @@
+[
+ {
+  "id": "f10100",
+  "at": 0,
+  "to": 0,
+  "alt": "안개와 연기 속에서 흐릿한 형상들이 피어오르는, 창가의 빈 책상",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An allegorical picture, not a real room: a lone old wooden writing desk beside a tall window, a few written sheets of paper and a quill lying on it, the chair empty. Out of drifting haze and mist around the desk and beyond the window rise faint, wavering, half-transparent human figures — pale shapes without faces or detail, dissolving at their edges like memories. Soft grey light, no time of day. Wide view, the desk fairly small in the space. Draw only the people and things named here; no other people.",
+  "check": "헌사(Zueignung)는 시인의 방을 묘사하지 않는다 → »aus Dunst und Nebel«(안개와 연기)에서 형상이 피어오르는 것을 그린 우의(알레고리) 그림임을 지킨다. 시인 본인은 그리지 않는다(빈 의자). 형상은 얼굴 없는 흐린 사람 모양으로만 — 파우스트·그레트헨·메피스토로 알아볼 수 있게 그리지 않는다. 종이·깃펜은 ‘노래(Gesänge)’를 쓰는 사람의 책상이라는 표지로 둔 가정.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ihr naht euch wieder, schwankende Gestalten, … Wie ihr aus Dunst und Nebel um mich steigt;«"
+ },
+ {
+  "id": "f10101",
+  "at": 1,
+  "to": 1,
+  "alt": "판자와 기둥으로 막 세운 나무 무대 위에서 이야기하는 극장 단장과 시인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A bare wooden theatre stage being set up: rough planks laid on posts (»Die Pfosten sind, die Bretter aufgeschlagen«), a few plain wooden flats leaning at the back, even dim light, no audience, no painted scenery. On the boards, fairly small: on the left the theatre director (a heavy-set older man in a plain dark coat of the old German period), gesturing with an open hand as he talks; in the middle the poet (a thin, grave man in a plain dark coat), half turned away with a hand on his chest; on the right the merry person, a comic actor (a lively, round-faced man in a plain brown coat, no jester costume), sitting on a crate and listening. Wide view. Draw only the people and things named here; no other people.",
+  "check": "무대 서막(Vorspiel)의 무대는 »Die Pfosten sind, die Bretter aufgeschlagen« 하나뿐 → 판자·기둥만. 세 사람의 외모·옷은 원전에 없음 → 수수한 옛 독일 옷(익살꾼도 광대 옷 금지). 관객·객석은 그리지 않는다(공연 전 대화).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Pfosten sind, die Bretter aufgeschlagen,« »Wer vieles bringt, wird manchem etwas bringen;« »Was glänzt, ist für den Augenblick geboren, Das Echte bleibt der Nachwelt unverloren.«"
+ },
+ {
+  "id": "f10102",
+  "at": 2,
+  "to": 2,
+  "alt": "익살꾼이 앞으로 나서 손을 뻗고, 단장이 말을 끊는 나무 무대",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A bare wooden theatre stage being set up: rough planks laid on posts (»Die Pfosten sind, die Bretter aufgeschlagen«), a few plain wooden flats leaning at the back, even dim light, no audience, no painted scenery. Closer on the same three figures: the merry person, a comic actor (a lively, round-faced man in a plain brown coat, no jester costume) has jumped up and steps forward with an arm stretched out towards the empty boards; the poet (a thin, grave man in a plain dark coat) stands at the side looking down; the theatre director (a heavy-set older man in a plain dark coat of the old German period) raises both hands to cut the talk short and points at the bare stage. Wide view, figures still fairly small. Draw only the people and things named here; no other people.",
+  "check": "1문단과 같은 무대·같은 세 사람(옷 그대로). 단장이 말하는 해·달·별·물·불 같은 무대 장치는 말로만 나오므로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Greift nur hinein ins volle Menschenleben!« »Der Worte sind genug gewechselt, Laßt mich auch endlich Taten sehn!« »Vom Himmel durch die Welt zur Hölle.«"
+ },
+ {
+  "id": "f10103",
+  "at": 3,
+  "to": 3,
+  "alt": "구름 위 눈부신 빛(주님) 앞으로 걸어 나온 세 대천사와 하늘의 무리",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "shots": {},
+  "scene": "Heaven, painted as an old allegorical altarpiece: above a wide floor of luminous clouds, the Lord shown only as a great radiance of white-gold light high above the clouds (no human face, no body, no throne); the three archangels Raphael, Gabriel and Michael as three tall figures in long pale robes with large pale wings, calm faces with little detail, stepping forward side by side in the middle ground, their faces turned up towards the light; the heavenly host as rows of small, pale, robed figures dissolving into the light behind them. Gold, white and pale blue. Wide view, the figures small beneath the vast light. Draw only the people and things named here; no other people.",
+  "check": "천상의 서곡: »Der Herr. Die himmlischen Heerscharen.« »Die drei Erzengel treten vor.« 주님은 사람 얼굴·몸 없이 빛으로만. 대천사의 외모는 원전에 없음 → 긴 옷과 날개는 전통 도상을 따른 가정(디테일 적게). 노래 속의 해·땅·폭풍은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Herr. Die himmlischen Heerscharen. Nachher Mephistopheles. Die drei Erzengel treten vor.« »Die Sonne tönt, nach alter Weise, In Brudersphären Wettgesang,«"
+ },
+ {
+  "id": "f10104",
+  "at": 4,
+  "to": 4,
+  "alt": "밝은 하늘의 무리 가장자리에 섞여 선 메피스토펠레스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.7,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Heaven, painted as an old allegorical altarpiece: above a wide floor of luminous clouds, the Lord shown only as a great radiance of white-gold light high above the clouds (no human face, no body, no throne); the heavenly host as rows of small, pale, robed figures dissolving into the light behind them, and the three archangels Raphael, Gabriel and Michael as three tall figures in long pale robes with large pale wings, calm faces with little detail standing near the light. At the right edge of the bright host, a little apart and among the servants, stands Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot), the only dark-coloured figure on the clouds, looking up with a mocking half-smile. Wide view, Mephistopheles small. Draw only the people and things named here; no other people.",
+  "check": "서곡에 메피스토의 옷차림은 없음 → 책 전체에서 알아보게 6장부터의 고정 묘사(붉은 옷)를 그대로 씀. 뿔·꼬리·발굽 금지(»Wo siehst du Hörner, Schweif und Klauen?«). 다리를 저는 것은 서 있는 자세에서 드러내지 않아도 된다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da du, o Herr, dich einmal wieder nahst … So siehst du mich auch unter dem Gesinde.« »Der kleine Gott der Welt bleibt stets von gleichem Schlag,«"
+ },
+ {
+  "id": "f10105",
+  "at": 5,
+  "to": 5,
+  "alt": "구름 위 큰 빛 앞에 홀로 서서 내기를 거는 메피스토펠레스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Heaven, painted as an old allegorical altarpiece: above a wide floor of luminous clouds, the Lord shown only as a great radiance of white-gold light high above the clouds (no human face, no body, no throne); on an open bank of cloud before the great light stands Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot), small, one hand raised as if offering a wager, his face turned up to the radiance. Far behind, the heavenly host as rows of small, pale, robed figures dissolving into the light behind them. Wide view. Draw only the people and things named here; no other people.",
+  "check": "주님과 메피스토의 대화: 주님은 끝까지 빛으로만(사람 얼굴 금지). 파우스트는 이야기 속에만 있으므로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Kennst du den Faust?« »Den Doktor?« »Meinen Knecht!« »Was wettet Ihr? den sollt Ihr noch verlieren!« »Es irrt der Mensch so lang er strebt.«"
+ },
+ {
+  "id": "f10106",
+  "at": 6,
+  "to": 6,
+  "alt": "빛이 닫히고 대천사들이 흩어진 뒤, 구름 위에 혼자 남은 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.62
+  ],
+  "shots": {},
+  "scene": "Heaven closing: the great white-gold radiance of the Lord drawing together and fading upward behind closing banks of cloud; the three archangels Raphael, Gabriel and Michael as three tall figures in long pale robes with large pale wings, calm faces with little detail, moving away in three directions, small and far. Alone in the foreground on the dimming clouds stands Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot), looking after the light with a sly smile. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Der Himmel schließt, die Erzengel verteilen sich.« »MEPHISTOPHELES (allein).« 하늘의 무리는 이미 흩어져 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Der Himmel schließt, die Erzengel verteilen sich.)« »Es ist gar hübsch von einem großen Herrn, So menschlich mit dem Teufel selbst zu sprechen.«"
+ }
+]

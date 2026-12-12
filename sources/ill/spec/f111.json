@@ -1,0 +1,135 @@
+[
+ {
+  "id": "f11100",
+  "at": 0,
+  "to": 0,
+  "alt": "우물가에서 물동이를 든 채 이야기하는 리스헨과 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Daylight at a stone well in a small square of the old town. On the right Lieschen, a young townswoman carrying a water jug (plain dress, white apron) talks eagerly, jug on her hip; on the left Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework), her own jug in her hands, listens with a troubled face. Wide view, both fairly small. Draw only the people and things named here; no other people.",
+  "check": "»Am Brunnen« »Gretchen und Lieschen mit Krügen.« 베르벨은 이야기 속에만 → 그리지 않는다. 시각 없음 → 낮(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gretchen und Lieschen mit Krügen.« »Das arme Ding!« »Und bin nun selbst der Sünde bloß!«"
+ },
+ {
+  "id": "f11101",
+  "at": 1,
+  "to": 1,
+  "alt": "성벽 안 길, 벽감의 슬픔의 성모상 앞 꽃 단지에 새 꽃을 꽂는 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early morning, pale light. a narrow lane inside the town wall; in a niche of the wall a devotional image of the Sorrowful Mother (Mater dolorosa) with a sword in her heart, flower jugs in front of it. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) stands before the niche putting fresh flowers into the jugs, her face wet with tears. Wide view, the figure small against the old wall. Draw only the people and things named here; no other people.",
+  "check": "»In der Mauerhöhle ein Andachtsbild der Mater dolorosa, Blumenkruge davor. Gretchen steckt frische Blumen in die Kruge.« 아침: »Als ich am frühen Morgen Dir diese Blumen brach«. 성모상의 칼은 상징 그대로 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In der Mauerhöhle ein Andachtsbild der Mater dolorosa, Blumenkruge davor.« »Ach neige, Du Schmerzenreiche,« »Hilf! rette mich von Schmach und Tod!«"
+ },
+ {
+  "id": "f11102",
+  "at": 2,
+  "to": 2,
+  "alt": "별이 가득한 밤, 그레트헨의 집 앞에 홀로 선 군인 발렌틴과 멀리 다가오는 두 그림자",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in the street before Gretchen's door, a sky full of stars; the narrow street of gabled houses dark, only the small eternal lamp glimmering up from a sacristy window of the church nearby. In front of a house door stands Valentin, Gretchen's brother, a soldier (a sturdy young man with a beard, in a soldier's buff coat and boots, a sword at his side), alone, arms crossed, brooding. Far down the street two small figures creep closer in the dark. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Nacht. Straße vor Gretchens Türe« »Valentin, Soldat, Gretchens Bruder.« 별: »Jetzt, da der Himmel voller Sterne glüht«. 제의실 창의 등불: »Schein des Ew’gen Lämpchens«. 술자리 회상은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nacht. Straße vor Gretchens Türe« »Valentin, Soldat, Gretchens Bruder.« »Wie von dem Fenster dort der Sakristei Aufwärts der Schein des Ew’gen Lämpchens flämmert«"
+ },
+ {
+  "id": "f11103",
+  "at": 3,
+  "to": 3,
+  "alt": "별빛 아래 칼을 빼 들고 달려든 발렌틴, 칼로 막는 메피스토펠레스와 땅에 부서진 치터",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in the street before Gretchen's door, a sky full of stars; the narrow street of gabled houses dark, only the small eternal lamp glimmering up from a sacristy window of the church nearby. Valentin, Gretchen's brother, a soldier (a sturdy young man with a beard, in a soldier's buff coat and boots, a sword at his side) has rushed out from the door with his sword drawn; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) parries with his rapier, and Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) stands behind with his sword out. A broken zither lies on the cobbles. The fighters seen from a distance, swords crossed in the air, no one wounded. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Singt zur Zither.)« »Die Zither ist entzwei!« 민감: 찌르는 순간·상처·피는 그리지 않는다 — 칼이 맞부딪친 순간까지만. 메피스토 뿔·꼬리 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wen lockst du hier? beim Element! Vermaledeiter Rattenfänger!« »Die Zither ist entzwei! an der ist nichts zu halten.« »Ich glaub, der Teufel ficht!«"
+ },
+ {
+  "id": "f11104",
+  "at": 4,
+  "to": 4,
+  "alt": "불빛을 든 사람들이 둘러선 가운데 길바닥에 쓰러진 발렌틴과 무릎 꿇은 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Night in the street before Gretchen's door, a sky full of stars; the narrow street of gabled houses dark, only the small eternal lamp glimmering up from a sacristy window of the church nearby, now with a few lanterns brought out. Valentin, Gretchen's brother, a soldier (a sturdy young man with a beard, in a soldier's buff coat and boots, a sword at his side) already lies on the cobbles, his head raised a little, speaking; around him stand a handful of townspeople in plain night clothes holding lanterns; Marthe Schwerdtlein, Gretchen's neighbour (a middle-aged townswoman in a plain dark dress and a white cap) stands near; Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) kneels beside him weeping. No blood, no wound shown. Faust and Mephistopheles are gone. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "»Herbei ein Licht!« »Volk« »Da liegt schon einer tot!« → 쓰러진 뒤의 장면만, 칼이 몸에 들어가는 모습·피 금지. 등불은 »Herbei ein Licht!«에서 가져옴. 파우스트·메피스토는 달아남(»Nun aber fort!«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»GRETCHEN (am Fenster). Herbei ein Licht!« »VOLK. Da liegt schon einer tot!« »Deiner Mutter Sohn.« »Ich gehe durch den Todesschlaf Zu Gott ein als Soldat und brav.«"
+ },
+ {
+  "id": "f11105",
+  "at": 5,
+  "to": 5,
+  "alt": "미사가 열린 큰 성당, 사람들 틈의 그레트헨과 그 뒤에 선 어두운 그림자",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Inside a great Gothic cathedral during Mass: tall pillars, high vaults, organ pipes in a gallery, a crowd of townspeople in dark plain clothes. Among them, small, Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) kneels with an old prayer book in her hands; behind her stands the Evil Spirit, an indistinct, dark, man-sized shadow without a clear face, standing close behind her (no horns, no wings). Dim light from high windows. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Amt, Orgel und Gesang. Gretchen unter vielem Volke. Böser Geist hinter Gretchen.« 악령 외모는 원전에 없음 → 얼굴 없는 어두운 그림자(뿔·날개 금지). 어머니·피·문지방은 악령의 말 → 그리지 않는다. 임신은 드러내지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Amt, Orgel und Gesang. Gretchen unter vielem Volke. Böser Geist hinter Gretchen.« »Wie anders, Gretchen, war dir’s, Als du noch voll Unschuld Hier zum Altar tratst«"
+ },
+ {
+  "id": "f11106",
+  "at": 6,
+  "to": 6,
+  "alt": "기둥과 둥근 천장 아래 정신을 잃고 쓰러지는 그레트헨",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Inside a great Gothic cathedral during Mass: tall pillars, high vaults, organ pipes in a gallery, a crowd of townspeople in dark plain clothes, the pillars and vaults towering and pressing in. In the middle Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) sinks down fainting among the kneeling people, a woman beside her reaching out to hold her; the Evil Spirit, an indistinct, dark, man-sized shadow without a clear face, standing close behind her (no horns, no wings), fading. Wide view, figures small under the vast vault. Draw only the people and things named here; no other people.",
+  "check": "»Nachbarin! Euer Fläschchen!« »(Sie fällt in Ohnmacht.)« 원전은 ‘이웃 아주머니’라고만 함 → 마르테로 특정하지 않고 이름 없는 여인(수수한 옷)으로. 진노의 날 합창은 소리 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mir wird so eng! Die Mauernpfeiler Befangen mich! Das Gewölbe Drängt mich!—Luft!« »Nachbarin! Euer Fläschchen! (Sie fällt in Ohnmacht.)«"
+ }
+]

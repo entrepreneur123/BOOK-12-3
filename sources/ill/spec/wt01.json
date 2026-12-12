@@ -1,0 +1,135 @@
+[
+ {
+  "id": "wt0100",
+  "at": 0,
+  "to": 0,
+  "alt": "5월 초, 꽃이 핀 언덕길에서 작은 도시를 돌아보는 베르테르의 뒷모습",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. Early May morning, spring blossom on every tree and hedge. From a country road on a hill, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) seen from behind, a travelling bag at his feet, looks down at a small, plain German town of the 1770s in a valley of crossing hills. Wide landscape, the man small. Only he; no other people. Draw only the people and things named here; no other people.",
+  "check": "첫 장면. 그는 이미 도착해 있음: 길을 떠나는 장면이 아니라 도시를 내려다보는 장면.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wie froh bin ich, daß ich weg bin!« »Jeder Baum, jede Hecke ist ein Strauß von Blüten«"
+ },
+ {
+  "id": "wt0101",
+  "at": 1,
+  "to": 1,
+  "alt": "세상을 떠난 백작의 소박한 언덕 정원과 허물어져 가는 작은 정자",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. Spring, mild afternoon. A simple garden laid out on one of the hills outside the town by a late count: informal paths, blossoming shrubs, and a small, half-ruined garden pavilion (a little cabinet) half overgrown. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits alone in the little pavilion, seen small from a distance. No gardener, no other people. Draw only the people and things named here; no other people.",
+  "check": "정원은 ‘소박함’이 핵심: 프랑스식 기하학 정원 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»einen Garten auf einem der Hügel anzulegen« »dem verfallenen Kabinettchen ... das sein Lieblingsplätzchen war und auch meines ist«"
+ },
+ {
+  "id": "wt0102",
+  "at": 2,
+  "to": 2,
+  "alt": "골짜기 김 속, 개울가 높은 풀밭에 누워 풀과 벌레를 바라보는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. A bright spring morning. A valley steaming with mist; a dark wood whose canopy the high sun rests on, a few single rays slipping inside; by a falling brook Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) lies in the tall grass on his side, looking closely at the thousand small grasses and tiny insects near the ground. A sketchbook lies unused beside him. Only he. Draw only the people and things named here; no other people.",
+  "check": "빛줄기는 몇 가닥만, 영화 같은 역광 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn das liebe Tal um mich dampft ... ich dann im hohen Grase am fallenden Bache liege« »Ich könnte jetzt nicht zeichnen«"
+ },
+ {
+  "id": "wt0103",
+  "at": 3,
+  "to": 3,
+  "alt": "스무 계단 아래 대리석 바위에서 맑은 물이 솟는 샘, 위 담에 앉은 베르테르와 물동이를 든 처녀들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. Late spring afternoon, cool shade. the spring before the town: down a little hill to a vaulted opening where about twenty stone steps lead down to the clearest water welling from marble rock, a low wall round the top, tall trees shading the place. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits on the low wall at the top. Two or three young town girls of the 1770s come down the steps with water vessels. Calm, cool. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Brunnen ... Gewölbe, da wohl zwanzig Stufen hinabgehen ... Marmorfelsen« »Da kommen die Mädchen aus der Stadt und holen Wasser«"
+ },
+ {
+  "id": "wt0104",
+  "at": 4,
+  "to": 4,
+  "alt": "샘 맨 아래 계단에서 젊은 하녀의 물동이를 들어 주려는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. Spring day. At the spring: the spring before the town: down a little hill to a vaulted opening where about twenty stone steps lead down to the clearest water welling from marble rock, a low wall round the top, tall trees shading the place. On the lowest step a young servant girl in a plain bodice and skirt has set down her water jar and looks round; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) has come down the steps and offers to lift the jar onto her head. She blushes and straightens her collar. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein junges Dienstmädchen, das ihr Gefäß auf die unterste Treppe gesetzt hatte« »sie legte ihren Kragen zurecht, und ich half ihr«"
+ },
+ {
+  "id": "wt0105",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁 등불 아래 책상에서 빌헬름에게 편지를 쓰는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. Evening in May, a modest rented room of the 1770s in the little town: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) in shirt-sleeves and waistcoat writes a letter at a plain table by a candle, a small volume of Homer beside the paper, the window dark blue. Only he. Draw only the people and things named here; no other people.",
+  "check": "머릿속 회상(죽은 여인)은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Brief wird dir recht sein, er ist ganz historisch.« (5월 17일 편지)"
+ },
+ {
+  "id": "wt0106",
+  "at": 6,
+  "to": 6,
+  "alt": "먼 숲 너머 영주의 사냥 별장을 바라보는 언덕길",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "May 1771, spring. Spring afternoon. From a hill path, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) seen small from behind looks across the valley towards a distant hunting lodge among woods, an hour and a half away, with a river between. Wide landscape. Only he. Draw only the people and things named here; no other people.",
+  "check": "아직 관리관·아이들은 만나지 않았음: 사람 없이 먼 별장만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er wohnt auf einem fürstlichen Jagdhofe, anderthalb Stunden von hier«"
+ }
+]

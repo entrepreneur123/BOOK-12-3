@@ -1,0 +1,156 @@
+[
+ {
+  "id": "f10900",
+  "at": 0,
+  "to": 0,
+  "alt": "마르테의 방, 두 번째 보석 상자의 장신구로 그레트헨을 꾸며 주는 마르테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Marthe's plain room in the house next door, daylight from a small window, a mirror on the wall. Marthe Schwerdtlein, Gretchen's neighbour (a middle-aged townswoman in a plain dark dress and a white cap) fastens a necklace around the neck of Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework), who stands before the mirror, shy and astonished; on the table lies the second jewel box, open, richer than the first. Wide view, both fairly small. Draw only the people and things named here; no other people.",
+  "check": "두 번째 상자(첫 상자는 신부가 가져감): »Da find ich so ein Kästchen wieder« »Weit reicher, als das erste war.« »Spazier ein Stündchen lang dem Spiegelglas vorüber«. 마르테의 남편은 이야기 속에만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Marthe allein.« »Wer konnte nur die beiden Kästchen bringen? Es geht nicht zu mit rechten Dingen!« »Spazier ein Stündchen lang dem Spiegelglas vorüber«"
+ },
+ {
+  "id": "f10901",
+  "at": 1,
+  "to": 1,
+  "alt": "마르테의 방에 들어와 과장되게 인사하는 메피스토펠레스, 뒤로 물러서는 그레트헨",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.55,
+    0.15,
+    0.92,
+    0.85
+   ]
+  },
+  "scene": "Marthe's plain room in the house next door, daylight from a small window, a mirror on the wall. On the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) has come in and bows low with his hat in his hand, delivering news; in the middle Marthe Schwerdtlein, Gretchen's neighbour (a middle-aged townswoman in a plain dark dress and a white cap) clasps her hands; on the left Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) steps back shyly, the necklace already taken off. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Es klopft.)« 메피스토 오른쪽(말하는 사람). 파도바·나폴리는 말뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ihr Mann ist tot und läßt Sie grüßen.«"
+ },
+ {
+  "id": "f10902",
+  "at": 2,
+  "to": 2,
+  "alt": "거리에서 다투듯 이야기하는 파우스트와 메피스토펠레스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.1,
+    0.18,
+    0.46,
+    0.85
+   ]
+  },
+  "scene": "A street of an old German town of the sixteenth century in daylight: half-timbered gabled houses, cobbles, and the portal of a large church at the end of the street. On the left Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) argues with a raised hand; on the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) answers with a mocking smile. Both fairly large. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Faust. Mephistopheles.« 시각 없음 → 낮(가정). 구도: 파우스트 왼쪽(말 끝에 그가 맹세의 진심을 말함).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust. Mephistopheles.« »Ist das ein teuflisch Lügenspiel?«"
+ },
+ {
+  "id": "f10903",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁의 마르테 정원, 팔짱 낀 파우스트와 그레트헨, 뒤쪽 길을 걷는 마르테와 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Evening, warm low light. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. In the foreground Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) walks on the arm of Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side), hiding one hand behind her; further back on another path Marthe Schwerdtlein, Gretchen's neighbour (a middle-aged townswoman in a plain dark dress and a white cap) walks with Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot). All small. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Margarete an Faustens Arm, Marthe mit Mephistopheles auf und ab spazierend.« 저녁(1문단 »Da hinterm Haus in meinem Garten Wollen wir der Herren heut abend warten.«). 손을 감춤: »Sie ist so garstig, ist so rauh!« 여동생 이야기는 회상 → 아기를 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Margarete an Faustens Arm, Marthe mit Mephistopheles auf und ab spazierend.« »Auf meinem Arm, in meinem Schoß War’s freundlich, zappelte, ward groß.«"
+ },
+ {
+  "id": "f10904",
+  "at": 4,
+  "to": 4,
+  "alt": "과꽃 꽃잎을 하나씩 뜯으며 환해지는 그레트헨과 곁에서 바라보는 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {
+   "4": [
+    0.45,
+    0.2,
+    0.8,
+    0.85
+   ]
+  },
+  "scene": "Evening, warm low light. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. Closer: on the right Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) plucks the petals one by one from a small star-shaped aster, her face brightening; on the left Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) watches her. Far behind on a path, tiny, Marthe and Mephistopheles. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Sie pflückt eine Sternblume und zupft die Blätter ab, eins nach dem andern.)« 그레트헨 오른쪽, 파우스트 왼쪽.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Sie pflückt eine Sternblume und zupft die Blätter ab, eins nach dem andern.)« »Er liebt mich—liebt mich nicht.« »Er liebt mich!«"
+ },
+ {
+  "id": "f10905",
+  "at": 5,
+  "to": 5,
+  "alt": "밤이 내리는 정원, 그레트헨의 두 손을 잡은 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Nightfall in the same garden, the sky going deep blue. Marthe's small garden behind her house: gravel paths between low beds, a few flowers, a fence, a small wooden garden house at the far end. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) holds both hands of Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework); she trembles and looks down. Seen from a little distance, modest and still. Wide view, the two fairly small. Draw only the people and things named here; no other people.",
+  "check": "»Die Nacht bricht an.« 손을 잡는 데까지만(입맞춤·포옹 금지). 달아나는 모습·마르테와 메피스토는 이 그림에 넣지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Er faßt ihre beiden Hände.)« »O schaudre nicht! Laß diesen Blick, Laß diesen Händedruck dir sagen Was unaussprechlich ist.« »Die Nacht bricht an.«"
+ },
+ {
+  "id": "f10906",
+  "at": 6,
+  "to": 6,
+  "alt": "밤의 작은 정자, 문 뒤에 숨어 손가락을 입술에 댄 그레트헨과 오솔길로 다가오는 파우스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in the same garden, deep blue, faint starlight. A small wooden garden house; inside, half hidden behind its door, Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) holds a fingertip to her lips and peeps through the crack; outside on the path Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) comes towards the door. Two small figures in a wide dark garden. Draw only the people and things named here; no other people.",
+  "check": "»Margarete springt herein, steckt sich hinter die Tür, hält die Fingerspitze an die Lippen und guckt durch die Ritze.« 작업 기준: 입맞춤은 가까이 그리지 않는다 → 문가의 작은 두 사람만. 메피스토의 노크는 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Gartenhäuschen« »Margarete springt herein, steckt sich hinter die Tür, hält die Fingerspitze an die Lippen und guckt durch die Ritze.« »Er kommt!«"
+ }
+]

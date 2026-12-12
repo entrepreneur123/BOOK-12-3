@@ -1,0 +1,97 @@
+[
+ {
+  "id": "wt0200",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 무렵 창가에 앉아 생각에 잠긴 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late May 1771, spring. Late May, evening. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits by an open window of his room, elbow on the sill, looking out over roofs and garden into the dusk, lost in thought. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich kehre in mich selbst zurück, und finde eine Welt!«"
+ },
+ {
+  "id": "wt0201",
+  "at": 1,
+  "to": 1,
+  "alt": "발하임 교회 앞 보리수 두 그루 아래 작은 탁자에서 커피를 마시며 호메로스를 읽는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late May 1771, spring. A fine late-May afternoon. the hillside village of Wahlheim: a small square before a little church, shaded by two broad lime trees, closed in by farmhouses, barns and yards, a view down over the whole valley. Under the lime trees Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits at a small table brought out from the inn, a coffee cup and a small book of Homer. In the doorway of the inn, a kindly cheerful old innkeeper woman. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»zwei Linden ... den kleinen Platz vor der Kirche« »dahin lass' ich mein Tischchen aus dem Wirtshause bringen ... trinke meinen Kaffee da und lese meinen Homer«"
+ },
+ {
+  "id": "wt0202",
+  "at": 2,
+  "to": 2,
+  "alt": "텅 빈 광장 땅바닥에 아기를 안고 앉은 네 살 아이, 맞은편 쟁기에 앉아 그리는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late May 1771, spring. A lovely, quiet afternoon, everyone out in the fields, the square empty. the hillside village of Wahlheim: a small square before a little church, shaded by two broad lime trees, closed in by farmhouses, barns and yards, a view down over the whole valley. On the ground sits a boy of about four with lively black eyes, holding a baby of about half a year between his feet against his chest with both arms, like a little chair. Opposite, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits on a plough and draws them in a sketchbook. Beside: a fence, a barn door, some broken cart wheels. Only these three. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»nur ein Knabe von ungefähr vier Jahren saß an der Erde und hielt ein anderes, etwa halbjähriges ... Kind ... wider seine Brust« »ich setzte mich auf einen Pflug« »den nächsten Zaun, ein Scheunentor und einige gebrochene Wagenräder«"
+ },
+ {
+  "id": "wt0203",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 무렵 바구니를 들고 돌아와 아기를 안아 올리는 젊은 어머니",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late May 1771, spring. Towards evening under the Wahlheim lime trees. a young village woman, the schoolmaster's daughter, in a plain skirt, apron and kerchief, a small basket on her arm has come back and lifts up the baby to kiss it; a half bread roll in the hand of a boy of about four with lively black eyes; an older boy of the family runs up from the meadow with a hazel switch. In her basket with the lid fallen off: white bread, sugar and a small earthenware pot. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands nearby. Only these people. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da kommt gegen Abend eine junge Frau ... mit einem Körbchen am Arm« »weiß Brot ... Zucker und ein irden Breipfännchen« »eine Haselgerte«"
+ },
+ {
+  "id": "wt0204",
+  "at": 4,
+  "to": 4,
+  "alt": "보리수 아래 쟁기를 손보는 젊은 머슴과 이야기하는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late May 1771, spring. Late May afternoon under the Wahlheim lime trees; in the background, at the tables, a small company drinking coffee is only suggested far off. In front, a young farmhand of the 1770s in a coarse linen shirt, waistcoat and breeches bends over the same plough, mending something, talking warmly; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) listens beside him. The widow is not shown. Draw only the people and things named here; no other people.",
+  "check": "과부는 그리지 않음(베르테르도 보지 않기로 함).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Bauerbursch kam aus einem benachbarten Hause und beschäftigte sich, an dem Pfluge ... etwas zurecht zu machen« »Ich will nun suchen, auch sie ehstens zu sehn, oder vielmehr ... ich will's vermeiden«"
+ }
+]

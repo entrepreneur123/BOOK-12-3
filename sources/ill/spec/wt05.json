@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wt0500",
+  "at": 0,
+  "to": 0,
+  "alt": "정원 정자 아래 로테 곁에 앉은 알베르트, 멀리서 다가오는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "high summer, August 1771. Summer, afternoon, the Amtmann's garden. Under a leafy arbour Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) sits beside Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast), calm; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) approaches along the path from the gate, small. No kiss, no embrace. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Albert bei ihr sitzt im Gärtchen unter der Laube« »hat Lotten in meiner Gegenwart noch nicht ein einzigmal geküßt«"
+ },
+ {
+  "id": "wt0501",
+  "at": 1,
+  "to": 1,
+  "alt": "숲속을 홀로 헤매는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "high summer, August 1771. Summer, a sultry day. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) walks alone fast through a forest, hat in hand, seen from behind among the tree trunks. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich laufe in den Wäldern herum«"
+ },
+ {
+  "id": "wt0502",
+  "at": 2,
+  "to": 2,
+  "alt": "밤, 일기장을 펼쳐 놓고 앉은 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "high summer, August 1771. Night in August. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits at his table with an old diary open before him, candle, his head propped on his hand. On the wall a small black paper silhouette portrait of a young woman in profile, framed, hanging on the wall. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mein Tagebuch, das ich seit einiger Zeit vernachlässiget, fiel mir heut wieder in die Hände«"
+ },
+ {
+  "id": "wt0503",
+  "at": 3,
+  "to": 3,
+  "alt": "강가 길을 나란히 걷는 알베르트와 베르테르, 강물에 떠내려가는 꽃다발",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "high summer, August 1771. A summer evening by the river. Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) and Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) walk side by side on a path along the bank, talking; Werther has just thrown a small bunch of wild flowers into the river, and they float slowly downstream. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»pflücke Blumen am Wege, füge sie sehr sorgfältig in einen Strauß und--werfe sie in den vorüberfließenden Strom«"
+ },
+ {
+  "id": "wt0504",
+  "at": 4,
+  "to": 4,
+  "alt": "알베르트의 방, 마주 서서 말다툼하는 두 사람과 모자를 집는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "high summer, August 1771. Day in August, Albert's room: books and papers on a desk. Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) stands calm and a little impatient; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) reaches for his hat to leave, agitated. No weapons visible anywhere in the picture. Draw only the people and things named here; no other people.",
+  "check": "권총은 그리지 않음(자살 관련 소품 금지 원칙).",
+  "w": 1280,
+  "h": 853,
+  "src": "»sagte ich und griff nach meinem Hute« »wir gingen auseinander, ohne einander verstanden zu haben«"
+ },
+ {
+  "id": "wt0505",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁, 아이들에게 빵을 잘라 주며 옛날이야기를 들려주는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "high summer, August 1771. A summer evening in the Amtmann's house: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits cutting bread for Lotte's younger brothers and sisters (six children from about eleven down to two years old, plainly dressed 1770s country children) who crowd round him; a clavichord stands closed in the corner. Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) in the background, smiling.  Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich schnitt ihnen das Abendbrot« »Heute war ich hinausgegangen, Lottens Klavier zu stimmen«"
+ }
+]
