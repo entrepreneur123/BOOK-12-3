@@ -894,7 +894,7 @@ window.BOOK = {
 {
 "t": "#232622",
 "fx": "",
-"bgm": "pg_sabbat"
+"bgm": "pg_carnaval"
 },
 {
 "t": "#2d2622",
@@ -909,12 +909,12 @@ window.BOOK = {
 {
 "t": "#22232a",
 "fx": "",
-"bgm": "pg_sabbat"
+"bgm": "pg_carnaval"
 },
 {
 "t": "#1f2224",
 "fx": "",
-"bgm": "pg_sabbat"
+"bgm": "pg_carnaval"
 },
 {
 "t": "#2a2224",
@@ -970,28 +970,28 @@ window.BOOK = {
 "url": "https://archive.org/details/loc-jukebox-649401-dance-of-the-blessed-spirits-orfeo-danza-de-los-espiritus",
 "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
 },
-"pg_sabbat": {
-"t": "「환상 교향곡」 5악장 ‘마녀들의 밤 잔치의 꿈’(관악 편곡, 앞부분)",
+"pg_carnaval": {
+"t": "「로마의 사육제」 서곡",
 "by": "베를리오즈",
-"perf": "미 해군 군악대(United States Navy Band)",
-"src": "music/pg_sabbat.mp4",
-"url": "https://archive.org/details/Overtures",
-"lic": "퍼블릭 도메인(Public Domain Mark 1.0, archive.org)"
+"perf": "Victor Concert Orchestra(1912년 녹음)",
+"src": "music/pg_carnaval.mp4",
+"url": "https://archive.org/details/loc-jukebox-132359-carnaval-romain-overture",
+"lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
 },
 "pg_zampa": {
-"t": "「잠파」 서곡(관악)",
+"t": "「잠파」 서곡",
 "by": "에롤",
-"perf": "미 해군 군악대(United States Navy Band)",
+"perf": "아서 프라이어 지휘 수자 밴드(1902년 녹음)",
 "src": "music/pg_zampa.mp4",
-"url": "https://archive.org/details/Overtures",
-"lic": "퍼블릭 도메인(Public Domain Mark 1.0, archive.org)"
+"url": "https://archive.org/details/loc-jukebox-1767-zampa-overture",
+"lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
 }
 },
 "playlists": [
 {
 "id": "scene",
 "t": "장면 따라 듣기",
-"d": "장이 바뀌면 곡도 바뀌어요. 1830년 무렵 파리에서 처음 울린 오페라 서곡들과 베를리오즈의 「환상 교향곡」, 글루크의 「정령들의 춤」을 1913~1923년의 옛 녹음과 군악대의 관악 연주로.",
+"d": "장이 바뀌면 곡도 바뀌어요. 1830년 무렵 파리에서 처음 울린 오페라 서곡들과 베를리오즈의 「로마의 사육제」, 글루크의 「정령들의 춤」을 1902~1923년의 옛 녹음으로.",
 "cover": "@1"
 }
 ]
