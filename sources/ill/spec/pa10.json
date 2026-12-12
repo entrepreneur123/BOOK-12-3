@@ -1,0 +1,245 @@
+[
+ {
+  "id": "pa1000",
+  "at": 0,
+  "to": 0,
+  "alt": "이른 아침 곁제단 앞 두 촛불 사이에 선 사제를 올려다보며 무릎 꿇은 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early morning mass in a Dublin church: a side altar with two candles, a priest in vestments standing between them in the dim light, seen from behind; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar kneels at the altar rail looking up. Few other worshippers far back. Continuity (source 원작 4장, pg.txt 5558-5574, 5871-5872): early morning, dim, candlelight; Stephen sixteen.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1001",
+  "at": 1,
+  "to": 1,
+  "alt": "묵주를 쥐고 길을 걷는 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Dublin street in the morning: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar walks along, one hand in his trousers' pocket telling the loose beads of his rosary, lips moving in prayer; a church tower faint in the distance. Few passers-by as small distant shapes. Continuity (source 원작 4장, pg.txt 5576-5596): daytime; Stephen alone ('he carried his beads loose in his trousers' pockets').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1002",
+  "at": 2,
+  "to": 2,
+  "alt": "눈을 내리깔고 거리를 걷는 스티븐",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same kind of street: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar walks with his eyes cast down, avoiding every glance; shop fronts and a knife-grinder's wheel at the curb in the background. Continuity (source 원작 4장, pg.txt 5673-5713): daytime ('downcast eyes, glancing neither to right nor left').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1003",
+  "at": 3,
+  "to": 3,
+  "alt": "방 안에서 기도하다 고개를 드는 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Stephen's small bedroom: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar kneels at a chair to pray, but lifts his head, uneasy. Plain walls, a little crucifix, evening light. Nothing else. Continuity (source 원작 4장, pg.txt 5739-5784): evening; Stephen alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1004",
+  "at": 4,
+  "to": 4,
+  "alt": "창가에 빛을 등지고 블라인드 끈을 감는 지도 신부, 그 앞에 선 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The parlour at Belvedere at the end of a summer day: the director of Belvedere (a Jesuit priest, not the rector), standing in the window embrasure with his back to the light, his face in total shadow, the waning daylight touching his deeply grooved temples and the curves of his skull, in a black soutane, dangling and looping a blind cord; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands before him, watching the slow deft fingers and the long summer daylight waning above the roofs. Continuity (source 원작 4장, pg.txt 5786-5930): late summer evening, waning daylight; the director (지도 신부) and Stephen only.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.05,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1005",
+  "at": 5,
+  "to": 5,
+  "alt": "턱을 모은 두 손에 괴고 말하는 지도 신부, 귀 기울이는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same parlour, closer: the director of Belvedere (a Jesuit priest, not the rector), standing in the window embrasure with his back to the light, his face in total shadow, the waning daylight touching his deeply grooved temples and the curves of his skull, in a black soutane, dangling and looping a blind cord has let the blind cord fall and leans his chin on his joined hands, speaking gravely; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar listens, still. The window behind darkening. Continuity (source 원작 4장, pg.txt 5935-6019): same evening ('The priest let the blindcord fall to one side and, uniting his hands, leaned his chin gravely upon them').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.05,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1006",
+  "at": 6,
+  "to": 6,
+  "alt": "현관 계단 위에서 손을 거두는 스티븐, 콘서티나에 맞춰 팔짱 끼고 지나가는 젊은이 넷",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The wide platform above the steps of the college hall door in mild evening air: the director, his face still in shadow, holds out his hand; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar slowly withdraws his own; down in the street four young men stride past with linked arms, swaying, one playing a concertina. Continuity (source 원작 4장, pg.txt 6021-6033): same evening, mild air, last light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1007",
+  "at": 7,
+  "to": 7,
+  "alt": "해 질 녘 가디너 거리의 예수회 집 앞을 지나가는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk on a Dublin street of tall Georgian houses: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar walks past the Jesuit house, glancing at its windows, then away. Lamps just lit. Continuity (source 원작 4장, pg.txt 6035-6096): dusk, same evening.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1008",
+  "at": 8,
+  "to": 8,
+  "alt": "톨카 강 다리를 건너 썩은 양배추 냄새 나는 골목으로 들어서며 미소 짓는 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar crosses a small bridge over the Tolka river and turns into a poor lane leading up to his house; heaps of rotting cabbages in a kitchen garden by the lane; he smiles. Continuity (source 원작 4장, pg.txt 6098-6106): dusk, same evening ('The faint sour stink of rotted cabbages came towards him from the kitchen gardens').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ }
+]

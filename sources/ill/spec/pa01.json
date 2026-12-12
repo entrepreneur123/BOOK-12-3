@@ -1,0 +1,326 @@
+[
+ {
+  "id": "pa0100",
+  "at": 0,
+  "to": 0,
+  "alt": "안경알 너머로 아이를 내려다보며 옛날이야기를 들려주는 털 많은 얼굴의 아버지",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A homely Irish parlour of the early 1880s, a quiet lamp-lit corner. Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat leans down close, telling a story, looking through his monocle at Stephen as a very small child of about two or three, round-faced, with short soft dark-brown hair, in a plain white pinafore over a short frock of the early 1880s, who sits on a low stool and looks up at him. Simple furniture in shadow, nothing else. Continuity (source 원작 1장, pg.txt 55-61): earliest memory, indoors, soft evening lamplight; only the father and the child; the story is told aloud, no book ('his father looked at him through a glass: he had a hairy face').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0101",
+  "at": 1,
+  "to": 1,
+  "alt": "어머니의 피아노에 맞춰 춤추는 아이, 손뼉 치는 찰스 할아버지와 단테 아주머니",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same family parlour: Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar plays a sailor's hornpipe on an upright piano; Stephen as a very small child of about two or three, round-faced, with short soft dark-brown hair, in a plain white pinafore over a short frock of the early 1880s dances in the middle of the carpet; Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat without his hat, and Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress sit on chairs and clap. Warm, plain room, an oilcloth-covered table at the side. Continuity (source 원작 1장, pg.txt 80-87): daytime or early evening indoors; mother, child, uncle Charles, Dante; father not in this paragraph ('the sailor's hornpipe for him to dance' ... 'Uncle Charles and Dante clapped').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.05,
+    0.1,
+    0.95,
+    0.92
+   ]
+  }
+ },
+ {
+  "id": "pa0102",
+  "at": 2,
+  "to": 2,
+  "alt": "단테 아주머니의 장 속, 밤색 벨벳 솔과 초록 벨벳 솔 두 개",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of an open wooden press (cupboard) in Dante's room: on its shelf lie two clothes brushes side by side, one with a maroon velvet back, one with a green velvet back; a small paper of cachous beside them, and Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress's hand resting on the shelf edge. The rest of the room falls away into plain shadow. Continuity (source 원작 1장, pg.txt 89-92): indoors, daylight from a window; only Dante's hand, no other person; the two brushes are whole (the green velvet is ripped off only later, 책 1장 10문단) ('The brush with the maroon velvet back was for Michael Davitt and the brush with the green velvet back was for Parnell').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "pa0103",
+  "at": 3,
+  "to": 3,
+  "alt": "식탁 밑에 숨은 아이를 내려다보는 어머니와 단테 아주머니",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The family dining room: Stephen as a very small child of about two or three, round-faced, with short soft dark-brown hair, in a plain white pinafore over a short frock of the early 1880s, a little older, crouches under a table with a long cloth, peeping out; Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar and Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress stand above, looking down at him, Dante pointing a stern finger. Plain room, window light. Continuity (source 원작 1장, pg.txt 94-111): daytime indoors; mother, Dante, the child; no eagle is drawn (the eagle is only Dante's threat) ('He hid under the table. His mother said: —O, Stephen will apologise').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.15,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0104",
+  "at": 4,
+  "to": 4,
+  "alt": "잿빛 저녁 공기 속 클롱고즈 운동장, 공 차는 아이들 무리의 가장자리에 선 작은 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Clongowes Wood College in County Kildare in the early 1880s: an old grey castle-like house with battlements, wide flat playgrounds under a pale grey sky, an avenue of lime trees. On the wide playground in the grey, chilly evening light a loose crowd of small boarders in dark jackets play rough football, a greasy leather ball high in the air like a heavy bird; at the very edge of his line, a little apart and out of the way of the rude feet, stands Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots, feigning to run. A prefect in a black soutane shouting at a distance. Continuity (source 원작 1장, pg.txt 114-122): autumn evening, pale grey, chilly, no rain; many boys and one prefect; Stephen small at the edge ('The evening air was pale and chilly ... the greasy leather orb flew like a heavy bird through the grey light').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.2,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0105",
+  "at": 5,
+  "to": 5,
+  "alt": "운동장 가에서 스티븐에게 이름을 묻는 내스티 로치",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the edge of the Clongowes playground in grey evening light, Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots stands facing Nasty Roche, a sturdy Clongowes boy of the same age in the same dark jacket and white collar, who looks down at him and asks his name. Other boys blurred far behind. Continuity (source 원작 1장, pg.txt 124-147): the same grey autumn evening; Stephen and Nasty Roche only in front ('—What is your name?').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "pa0106",
+  "at": 6,
+  "to": 6,
+  "alt": "성의 현관에서 베일을 코까지 걷어 올리고 아들에게 입 맞추는 눈이 붉은 어머니",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Memory of the first day: the dim stone hall of the castle at Clongowes. Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair, in a dark travelling dress and bonnet, her veil put up double to her nose, her nose and eyes red bends to kiss Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots; behind them Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat holds out two silver five-shilling pieces. Stephen looks away, pretending not to see her about to cry. Continuity (source 원작 1장, pg.txt 162-173): remembered first day, indoors, cool daylight in the hall; mother, father, Stephen only; Stephen in his new boarder's dress ('The first day in the hall of the castle when she had said goodbye she had put up her veil double to her nose to kiss him: and her nose and eyes were red').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.05,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0107",
+  "at": 7,
+  "to": 7,
+  "alt": "네모난 도랑의 차고 미끈한 물에서 기어 나오는 스티븐, 돌아서는 웰스",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "the square ditch at Clongowes: a square pool of cold, slimy water with a scum on it, set in the ground beside the playground. Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots is climbing out of the cold, scummy water at its edge, wet to the knees and shivering; a few steps away Wells, a bigger, older Clongowes boy in the same dark boarder's jacket, white collar and knee-breeches turns his back and walks off. Grey evening, the wet stone edge of the ditch, the playground beyond. Continuity (source 원작 1장, pg.txt 206-215): earlier that term, grey cold day; only Stephen and Wells; no rat, no fight shown ('It was Wells who had shouldered him into the square ditch').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.15,
+    0.2,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0108",
+  "at": 8,
+  "to": 8,
+  "alt": "칠판의 셈 문제 앞, 흰 장미 배지를 단 스티븐과 아널 신부",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Clongowes classroom of the 1880s: Father Arnall, the Jesuit Latin master, a middle-aged, clean-shaven priest in a black soutane has written a hard sum on the blackboard (no legible figures) and turns, half laughing, to the class. Rows of small boys at wooden desks, split into two sides; in the front row Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots wears a small white silk rose badge on his breast and bends over his copybook. On the master's desk lie a few small merit cards in pink, cream and lavender (no writing on them). Window light, plain walls. Continuity (source 원작 1장, pg.txt 258-288): daytime, sums hour; Father Arnall and the class; Stephen's white rose of York; the place cards ('pink and cream and lavender', pg 284); nothing written legibly on the board or cards.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0109",
+  "at": 9,
+  "to": 9,
+  "alt": "저녁 놀이방, 스티븐 앞에 선 웰스와 웃는 아이들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Clongowes playroom in the evening, gaslight: Wells, a bigger, older Clongowes boy in the same dark boarder's jacket, white collar and knee-breeches stands over Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots and asks him a mocking question; a few boys of the same age behind them laugh. Stephen, flushed, looks down. Benches and a plain wall. Continuity (source 원작 1장, pg.txt 340-384): evening, gas-lit playroom; Wells, Stephen, a few laughing boys ('—Tell us, Dedalus, do you kiss your mother before you go to bed?').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0110",
+  "at": 10,
+  "to": 10,
+  "alt": "자습실 책상, 뚜껑 안쪽 숫자를 고치는 스티븐과 펼친 지리책",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The study hall at Clongowes in the evening, gaslight: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots sits at his desk with the lid raised, altering a number pinned inside it (no legible digits), and his geography book open at the flyleaf with a picture of the earth among clouds (no legible writing). Other boys' backs dim around him. Continuity (source 원작 1장, pg.txt 386-453): evening study; Stephen alone in focus; the book's handwriting must not be legible ('the number pasted up inside his desk from seventyseven to seventysix').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.25,
+    0.25,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0111",
+  "at": 11,
+  "to": 11,
+  "alt": "가스등이 낮아지기 전 침대 곁에 무릎 꿇고 떨며 기도하는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The long Clongowes dormitory at night: rows of iron beds with white bedclothes, a gas jet turned low. Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots in a long white nightshirt kneels by his bed, shoulders shaking, hands joined, praying quickly. Other beds dim and quiet. Continuity (source 원작 1장, pg.txt 515-599): night, the gas about to be lowered; Stephen kneeling, other boys only as shapes in beds; cold ('His fingers trembled as he undressed himself in the dormitory'). The holiday vision is not drawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "11": [
+    0.25,
+    0.25,
+    0.75,
+    0.95
+   ]
+  }
+ }
+]

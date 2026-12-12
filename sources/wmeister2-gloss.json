@@ -1,0 +1,215 @@
+{
+ "_doc": "『빌헬름 마이스터의 수업시대 2』 풀이(gloss)의 근거. 원전 = Project Gutenberg #2339(제5권 끝 액자)·#2340~#2342(원작 6~8권). 일반 사실은 백과사전 수준의 확인된 사실만.",
+ "gloss": [
+  {
+   "w": "아름다운 영혼의 고백",
+   "ch": 1,
+   "k": "말뜻",
+   "d": "의사가 원고에 붙인 제목. ‘아름다운 영혼’은 그 무렵 독일에서 마음씨와 덕이 저절로 하나가 된 사람을 일컫던 말이다.",
+   "src": "제목: pg2339 2732-2733 'Nur der Titel ist von meiner Hand'. 말뜻: 18세기 독일 문학의 'schöne Seele' 개념(빌란트·실러 「우아와 존엄」 1793 등) — 원전 밖 일반 사실"
+  },
+  {
+   "w": "나르치스",
+   "ch": 1,
+   "k": "인물",
+   "d": "물에 비친 제 모습에 반한 그리스 신화의 미소년 나르키소스. 젊은 외교관의 자기만족을 꼬집은 별명이다.",
+   "src": "pg2340 314 'den wir im Scherz Narziß nannten'; 320-322 'eine Art von Selbstgefälligkeit'. 신화는 일반 사실"
+  },
+  {
+   "w": "재단 부인",
+   "ch": 1,
+   "k": "시대",
+   "d": "귀족 여성들의 재단에 이름을 올린 미혼 여성. 서원하지 않고도 재단의 수입을 받아, 지체 높은 집 딸의 생계가 되었다.",
+   "src": "pg2340 1063-1064 'den Platz einer Stiftsdame verschaffte, wovon ich sehr bald auch die Einkünfte zog'; 2039 'das Ordenskreuz meines Stiftes'. 제도 설명(Damenstift)은 원전 밖 일반 사실"
+  },
+  {
+   "w": "헤른후트 형제단",
+   "ch": 2,
+   "k": "종교",
+   "d": "진첸도르프 백작의 영지에 세워진 마을 헤른후트에서 시작된 경건주의 신앙 공동체. 감정이 깃든 찬송을 중시했다.",
+   "src": "pg2340 1510-1517 'herrnhutischen Gemeinde ... Schriften des Grafen'; 1545 'Zinzendorfischen Art'. 헤른후트가 진첸도르프 영지에 세워진 공동체라는 점은 원전 밖 일반 사실(모라비아 형제단)"
+  },
+  {
+   "w": "아베",
+   "ch": 2,
+   "k": "말뜻",
+   "d": "프랑스어로 성직자를 부르는 말. 이 사람의 이름이 아니라 사람들이 부르는 호칭이다.",
+   "src": "pg2340 2341-2347 'den man für einen französischen Geistlichen hält ... durch den Abbe'. 낱말 뜻(abbé)은 일반 사실"
+  },
+  {
+   "w": "삭발 자리",
+   "ch": 3,
+   "k": "종교",
+   "d": "가톨릭 성직자는 정수리 머리를 둥글게 밀었다. 개신교 목사인 줄 알았던 사내가 가톨릭 성직자라는 표시다.",
+   "src": "pg2341 79-84 \"lutherischen Landgeistlichen ... einem katholischen ähnlich ... die Tonsur sehen ließ\"; 톤수라(삭발례)는 일반 사실"
+  },
+  {
+   "w": "아메리카",
+   "ch": 4,
+   "k": "흐름",
+   "d": "로타리오는 젊은 날 바다 건너 아메리카의 전쟁에 나갔다. 그 일로 영지에 빚을 지고 숙부와도 다투었다.",
+   "src": "pg2341 456-460 \"Warum habe ich mich mit meinem Oheim entzweit? ... In Amerika glaubte ich zu wirken\"; 1398-1400 \"was ihn sein amerikanischer Feldzug gekostet, welche Schulden er auf seine Güter geladen\""
+  },
+  {
+   "w": "통풍",
+   "ch": 4,
+   "k": "말뜻",
+   "d": "관절이 붓고 몹시 아픈 병. 테레제에게 청혼할 마음이 있다는 늙은 이웃이 이 병으로 누워 있다.",
+   "src": "pg2341 949 \"der gute alte Mann liegt krank am Podagra\"; 966"
+  },
+  {
+   "w": "생탈방 부인",
+   "ch": 5,
+   "k": "인물",
+   "d": "테레제의 어머니가 여행할 때 쓰는 낭만적인 가명. 로타리오는 몇 해 전 스위스에서 이 이름의 그녀를 만났다.",
+   "src": "pg2341 1446-1451 \"es sei das Porträt einer Frau von Saint-Alban, die ich vor einigen Jahren in der Schweiz antraf ... Saint-Alban ist der romantische Name, unter dem meine Mutter reist\""
+  },
+  {
+   "w": "무녀",
+   "ch": 6,
+   "k": "말뜻",
+   "d": "고대에 신의 뜻을 전하던 예언하는 여인. 빌헬름은 불길한 말을 늘어놓는 바르바라를 그렇게 부른다.",
+   "src": "pg2341 2150 \"Sibylle!  Furie!\"; 시빌레(무녀)의 뜻은 일반 사실"
+  },
+  {
+   "w": "복수의 여신",
+   "ch": 6,
+   "k": "말뜻",
+   "d": "로마 신화에서 죄지은 자를 끝까지 쫓는 여신. 빌헬름이 바르바라에게 퍼붓는 욕이다.",
+   "src": "pg2341 2150 \"Sibylle!  Furie!\"; 푸리아이(복수의 여신)는 일반 사실"
+  },
+  {
+   "w": "수업 증서",
+   "ch": 7,
+   "k": "시대",
+   "d": "수공업에서 도제가 수업을 마치면 받던 증서. 탑의 방에서 아베가 빌헬름에게 이 이름의 두루마리를 건넨다.",
+   "src": "pg2341 2903 \"Hier ist Ihr Lehrbrief\"; 2908 \"Lehrbrief\"; 수공업 Lehrbrief의 뜻은 일반 사실"
+  },
+  {
+   "w": "덴마크의 늙은 왕",
+   "ch": 7,
+   "k": "인물",
+   "d": "「햄릿」에서 아들 앞에 유령으로 나타나는 햄릿의 아버지. 빌헬름이 올린 「햄릿」 첫 공연에도 정체 모를 유령이 이 역으로 나왔다.",
+   "src": "pg2341 2888-2890 \"in voller Rüstung stand der alte König von Dänemark ... Ich bin der Geist deines Vaters\"; 1권 13장"
+  },
+  {
+   "w": "예술은 길고 인생은 짧으며",
+   "ch": 7,
+   "k": "말뜻",
+   "d": "고대 그리스 의사 히포크라테스의 말로 전해지는 문장. 원래는 의술을 배우는 길이 길다는 뜻이었다.",
+   "src": "pg2341 2910-2911 \"Die Kunst ist lang, das Leben kurz, das Urteil schwierig, die Gelegenheit flüchtig.\"; 히포크라테스 『잠언』 첫 문장(일반 사실)"
+  },
+  {
+   "w": "앓는 왕자 그림",
+   "ch": 8,
+   "k": "흐름",
+   "d": "빌헬름의 할아버지가 모은 그림 가운데 그가 어려서 가장 좋아한 것. 아버지의 신부를 사랑해 앓는 왕자를 그렸다.",
+   "src": "pg2342 612 'das wohlbekannte Bild vom kranken Königssohn'; pg2341 2841-2842 'Erinnern Sie sich des Gemäldes nicht mehr, das Ihnen so reizend war? Wo mag der kranke Königssohn wohl jetzo schmachten?'; 그림 내용은 1권 3장 본문('아버지의 신부를 사랑해 앓는 왕자 그림')"
+  },
+  {
+   "w": "뮤즈",
+   "ch": 8,
+   "k": "말뜻",
+   "d": "그리스 신화에서 시와 음악, 학문을 맡은 여신들. 여기서는 할아버지가 지녔던 뮤즈 대리석 상을 말한다.",
+   "src": "pg2342 602-605 'Er erkannte eine Muse, die seinem Großvater gehört hatte ... an einem restaurierten Arme'; 뜻풀이는 일반 사전 사실"
+  },
+  {
+   "w": "성모",
+   "ch": 9,
+   "k": "종교",
+   "d": "예수의 어머니 마리아. 미뇽은 절망한 밤 성모를 보았고, 그 뒤 하늘의 도움만 바라며 살겠다고 맹세했다.",
+   "src": "pg2342 975-980 'in der ihm zuletzt die Mutter Gottes erschien ... in der Hoffnung einer unmittelbaren göttlichen Hülfe leben und sterben wolle'"
+  },
+  {
+   "w": "치터",
+   "ch": 9,
+   "k": "말뜻",
+   "d": "무릎이나 탁자에 눕혀 놓고 줄을 뜯어 연주하는 납작한 현악기. 미뇽이 노래할 때 늘 들던 악기다.",
+   "src": "pg2342 703 'nahm ihre Zither'; 1권 gloss 7장 '치터'와 같은 낱말 — 2권 앞 장에서 이미 풀었으면 뺄 것"
+  },
+  {
+   "w": "원고에 나온 숙부",
+   "ch": 9,
+   "k": "인물",
+   "d": "「아름다운 영혼의 고백」의 숙부. 원고의 여인에게는 아버지의 배다른 아우이고, 로타리오 남매에게는 작은외할아버지다.",
+   "src": "pg2340 1015 »ein Stiefbruder meines Vaters«; 남매의 어머니는 원고의 여인의 막내 여동생(pg2340 1057, 2190~2330); 로타리오가 »unseres Großoheims«(pg2342 452)"
+  },
+  {
+   "w": "지난날의 홀",
+   "ch": 10,
+   "k": "흐름",
+   "d": "숙부의 상이 석관 위에 놓인 홀. 말년의 숙부가 화가들과 그림 밑그림을 함께 정했고, 석관과 유골 단지 둘레를 삶의 장면들로 밝게 꾸몄다.",
+   "src": "pg2342 1608-1609 'nach dem Saale der Vergangenheit'; 1637-1646 'in welchem Kunst und Leben jede Erinnerung an Tod und Grab aufhoben ... größere Sarkophagen ... Aschenkästchen und Gefäßen ... Gestalten in Feldern von verschiedener Größe gemalt'; 1667-1670 'In seinen letzten Jahren hatte er einige geschickte Künstler an sich gezogen ... die Zeichnungen und Kartone zu diesen Gemälden aussinnen und bestimmen zu helfen'; 1657-1664 숙부의 상"
+  },
+  {
+   "w": "스핑크스",
+   "ch": 10,
+   "k": "말뜻",
+   "d": "사자 몸에 사람 머리를 한 고대 이집트의 석상. 무덤이나 신전 어귀를 지키는 자리에 흔히 놓였다.",
+   "src": "pg2342 1634-1636 'eine Türe ..., vor der zwei Sphinxe von Granit lagen. Die Türe selbst war auf ägyptische Weise ...'; 뜻풀이는 일반 사전 사실"
+  },
+  {
+   "w": "베틀 북",
+   "ch": 10,
+   "k": "말뜻",
+   "d": "베를 짤 때 씨실을 감은 채 날실 사이를 빠르게 오가는 배 모양의 도구.",
+   "src": "pg2342 1810-1813 'gleich geflügelten Weberschiffchen'; 뜻풀이는 일반 사전 사실"
+  },
+  {
+   "w": "분칼",
+   "ch": 11,
+   "k": "말뜻",
+   "d": "머리나 가발에 뿌린 분을 이마에서 걷어 내던 작은 칼. 필리네가 빌헬름에게 준 것으로, ‘나를 생각해 줘요’라는 글귀가 새겨져 있다.",
+   "src": "2270-2273 \"ein Pudermesser ... mit der Inschrift: Gedenke mein ... Philinens Pudermesser\". 쓰임새는 일반 사전 뜻(Pudermesser)."
+  },
+  {
+   "w": "혁명",
+   "ch": 11,
+   "k": "시대",
+   "d": "원작은 프랑스 혁명이 유럽을 뒤흔들던 무렵에 나왔다. 야르노 일행은 재산을 여러 나라에 나눠 두고 서로 지켜 주려 한다.",
+   "src": "2521-2546 \"große Veränderungen bevorstehn ... eine Staatsrevolution\"; 원작 1795~96년 간행(일반 문학사)."
+  },
+  {
+   "w": "롬바르디아",
+   "ch": 11,
+   "k": "말뜻",
+   "d": "밀라노를 중심으로 한 북이탈리아 지방. 후작은 이곳 사람이다.",
+   "src": "2822-2823 \"lombardischen Figuren\"; 지명 뜻은 일반 지리."
+  },
+  {
+   "w": "서원",
+   "ch": 12,
+   "k": "종교",
+   "d": "수도자가 하느님 앞에 평생 지키겠다고 한 약속. 혼인하려면 이 약속에서 풀려나야 했다.",
+   "src": "3202-3203 \"daß wir ihn von seinen Gelübden befreien sollten\""
+  },
+  {
+   "w": "고해 신부",
+   "ch": 12,
+   "k": "종교",
+   "d": "한 집안의 고해성사를 맡아 온 신부. 아버지가 숨긴 비밀을 아는 몇 안 되는 사람으로, ‘가장 급할 때는 밝혀도 된다’는 조건을 달아 두었다.",
+   "src": "3208-3209; 3225-3228 \"der alte Hausfreund, der nebst dem Beichtvater allein um das Geheimnis wußte ... Der Beichtvater hatte sich nur ausbedungen, im äußersten Fall das Geheimnis entdecken zu dürfen.\""
+  },
+  {
+   "w": "그라우뷘덴",
+   "ch": 12,
+   "k": "말뜻",
+   "d": "알프스를 사이에 두고 북이탈리아와 맞닿은 스위스 동쪽 지방. 아우구스틴이 산을 넘어 북쪽으로 갔다는 흔적이다.",
+   "src": "3632-3634 \"in Graubünden eine Spur von ihm ... daß er nach Deutschland sei\"; 지명 뜻은 일반 지리."
+  },
+  {
+   "w": "앓는 왕자 그림",
+   "ch": 13,
+   "k": "흐름",
+   "d": "빌헬름이 어린 시절 가장 좋아한 할아버지의 그림. 아버지의 신부를 사랑해 병든 왕자를 그렸으니, 프리드리히는 빌헬름의 병을 그에 빗댄다.",
+   "src": "4100-4107 \"der sich am Fuße des Bettes um seinen kranken Sohn abhärmt ... Gift und Gegengift\"; 2842(pg2341) \"der kranke Königssohn\"; 1권 3장 \"아버지의 신부를 사랑해 앓는 왕자 그림\""
+  },
+  {
+   "w": "사울",
+   "ch": 13,
+   "k": "인물",
+   "d": "구약 성경에서 아버지 키스의 잃어버린 암나귀들을 찾으러 나섰다가 예언자 사무엘을 만나 이스라엘의 첫 왕이 된 사람.",
+   "src": "4260-4261 \"wie Saul, der Sohn Kis', der ausging, seines Vaters Eselinnen zu suchen, und ein Königreich fand\"; 사무엘기 상권 9~10장."
+  }
+ ]
+}

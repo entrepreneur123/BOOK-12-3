@@ -1,0 +1,25 @@
+{
+ "_doc": "『빌헬름 마이스터의 수업시대 2』 after.facts의 바깥 사실과 확인처(2026-12-12 글 세션). 원작 사실은 Project Gutenberg #2339~#2342로 확인.",
+ "facts": [
+  {
+   "t": "1796년, 넷째 권",
+   "p": "원작 여덟 권 가운데 제6권 「아름다운 영혼의 고백」은 1795년에 나온 셋째 권에, 제7·8권은 1796년에 나온 마지막 넷째 권에 실렸다.",
+   "src": "Wilhelm Meisters Lehrjahre 초판(Berlin: Unger, 1795–1796, 4 Bände): de.wikisource.org ‘Susanne von Klettenberg’ 항목의 Rezeption 줄 ‘Wilhelm Meisters Lehrjahre. Band 3. Berlin 1795, 6. Buch: Bekenntnisse einer schönen Seele’(DTA goethe_lehrjahre03_1795); 1권 facts(sources/wmeister1-facts.json)의 네 권 서지와 같음 → 제7·8권은 넷째 권(1796)"
+  },
+  {
+   "t": "아름다운 영혼의 모델",
+   "p": "「아름다운 영혼의 고백」은 젊은 괴테와 가까웠던 경건주의자 수잔나 카타리나 폰 클레텐베르크(1774년 사망)를 바탕으로 했다고 여겨진다. 1911년에는 그녀의 고백과 글, 편지가 『아름다운 영혼』이라는 제목으로 묶여 나왔다.",
+   "src": "de.wikisource.org/wiki/Susanne_von_Klettenberg(사망 1774-12-13; Heinrich Funck 엮음 『Die schöne Seele. Bekenntnisse, Schriften und Briefe der Susanna Katharina von Klettenberg』, Leipzig 1911; Hermann Dechent 『Goethes schöne Seele Susanna Katharina v. Klettenberg』, Gotha 1896)"
+  },
+  {
+   "t": "미뇽을 위한 레퀴엠",
+   "p": "로베르트 슈만은 1849년 미뇽의 장례 장면에서 소년들과 합창이 주고받는 노래에 곡을 붙여, 합창과 관현악을 위한 「미뇽을 위한 레퀴엠」을 썼다.",
+   "src": "en.wikipedia.org/wiki/Requiem_for_Mignon; IMSLP ‘Requiem für Mignon, Op.98b (Schumann, Robert)’ — 1849년 작곡, 가사는 『빌헬름 마이스터의 수업시대』 제8권 미뇽의 장례(Exequien) 노래, 합창과 관현악"
+  },
+  {
+   "t": "편력 시대로",
+   "p": "괴테는 뒷이야기 『빌헬름 마이스터의 편력 시대』를 1821년에 처음 펴냈고, 1829년에 크게 고쳐 다시 냈다.",
+   "src": "de.wikipedia.org/wiki/Wilhelm_Meisters_Wanderjahre — 첫 판 1821, 고쳐 늘린 판 1829(괴테 전집 최종판)"
+  }
+ ]
+}
