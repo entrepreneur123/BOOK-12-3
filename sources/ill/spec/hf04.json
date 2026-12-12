@@ -1,0 +1,130 @@
+[
+ {
+  "id": "hf0400",
+  "at": 0,
+  "to": 0,
+  "alt": "해 뜬 아침, 나뭇가지와 나무껍질이 떠내려오는 불어난 강가를 걷는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Morning, the sun up. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers walks along the river bank; the river has begun to rise, and pieces of limbs and a sprinkling of bark float down on the water. The water and the far shore left almost bare. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0401",
+  "at": 1,
+  "to": 1,
+  "alt": "오리처럼 높이 뜬 빈 카누를 향해 헤엄쳐 가는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime on the rising river. An empty canoe about thirteen or fourteen feet long rides high on the water like a duck, drifting down. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, clothes and all on, swims out towards it from the bank, only his head and shoulders above the water. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0402",
+  "at": 2,
+  "to": 2,
+  "alt": "오두막 밑 구멍으로 빠져나온 헉, 멀리 강 위의 한 점이 된 팹과 뗏목",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Afternoon. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers has just crawled out through a hole at the bottom of the back wall of the old log cabin among the trees, and looks out over the wide river, where Pap and a small raft of logs are only a speck on the water far away. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0403",
+  "at": 3,
+  "to": 3,
+  "alt": "덩굴과 가지를 헤치고 숨겨 둔 카누에 옥수숫가루 자루를 싣는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime by a little creek like a gully, all hung over with vines and willows. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers shoves the vines and branches apart to put a sack of corn meal into the canoe hidden there; a side of bacon and a jug wait on the bank. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0404",
+  "at": 4,
+  "to": 4,
+  "alt": "돌을 채운 자루를 오두막 문에서 숲을 지나 강으로 끌고 가는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers leans forward, dragging an old sack full of big rocks along the ground from the cabin door, through the woods, down towards the river, leaving a plain track behind it. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 돼지를 잡는 일과 피는 그리지 않고 돌 자루를 끄는 모습만."
+ },
+ {
+  "id": "hf0405",
+  "at": 5,
+  "to": 5,
+  "alt": "밝은 달밤, 늘어진 버드나무 밑에 묶은 카누 속에 누운 헉과 강 위의 검은 유목들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A bright moonlit night, the moon itself out of the picture. A canoe is made fast under willows that hang over the bank, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers lies in it. Hundreds of yards out on the river, black drift logs slip along, still. Everything dead quiet. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0406",
+  "at": 6,
+  "to": 6,
+  "alt": "달빛 아래 강 한가운데 유목 사이로 카누 바닥에 반듯이 누워 떠내려가는 헉",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night in bright moonlight, the moon itself out of the picture. Out in the middle of the broad river, among dark drift logs, a canoe floats with the current; Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers lies on his back in the bottom of it, looking up at the deep sky. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0407",
+  "at": 7,
+  "to": 7,
+  "alt": "섬 머리 통나무에 앉아 큰 강과 3마일 밖 마을 불빛을 바라보는 헉, 희끄무레한 하늘",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Just before dawn, a little grey in the sky. At the head of a heavily timbered island, big and dark, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sits on a log looking out on the big river, the black driftwood and, three miles away, a town where three or four lights twinkle. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "hf1300",
+  "at": 0,
+  "to": 0,
+  "alt": "스페인 이끼 늘어진 숲가, 짐이 없는 빈 뗏목 근처에 주저앉아 우는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime in the woods by the river, among trees with Spanish moss hanging down from the limbs like long grey beards. Beyond, the empty raft lies hidden among the willows with nobody on it. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat sits on the ground and cries. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf1301",
+  "at": 1,
+  "to": 1,
+  "alt": "뗏목 위 오두막 안에서 무릎 꿇고 기도하려다 말이 나오지 않는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the little plank wigwam on the raft, dim. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers kneels down to pray, hands half together, but the words won't come; his head is bowed. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf1302",
+  "at": 2,
+  "to": 2,
+  "alt": "회상: 달빛 아래 이야기하고 노래하고 웃으며 떠내려가는 짐과 헉의 뗏목",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A memory. Night in moonlight, the moon itself out of the picture, on the wide river. The raft floats along, and on it Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sit together talking and laughing, Jim singing. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": "편지는 그리지 않음(회상 장면)."
+ },
+ {
+  "id": "hf1303",
+  "at": 3,
+  "to": 3,
+  "alt": "오두막 안, 떨리는 손으로 종이를 들고 찢으려는 헉",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the little wigwam on the raft. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers holds a sheet of paper in both hands, trembling, about to tear it up, his face set. No legible writing anywhere. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "종이에 글자 없음."
+ },
+ {
+  "id": "hf1304",
+  "at": 4,
+  "to": 4,
+  "alt": "일요일처럼 조용한 펠프스 농장, 물레 막대를 든 채 집에서 달려 나오는 샐리 아줌마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A hot, sunny, still day like Sunday at a small one-horse cotton farm: a big double log-house, a few small log cabins and a rail fence round the yard, cotton fields beyond. Aunt Sally, a woman of about forty-five or fifty, bareheaded and plainly dressed, comes running from the house with her spinning-stick in her hand towards Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, who stands in the yard. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": "샐리 아줌마의 나이·맨머리·물레 막대는 원작 32장."
+ },
+ {
+  "id": "hf1305",
+  "at": 5,
+  "to": 5,
+  "alt": "시골길에 나란히 멈춘 두 마차, 입을 떡 벌렸다 눈을 반짝이는 톰과 이야기하는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime on a country road between fields. Two farm wagons have stopped side by side. In one sits Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers; in the other sits Tom Sawyer, a lively white boy of about Huck's age, plainly dressed, whose eyes have just lit up as Huck tells him something; a driver waits a little way off. Foreground grass suggested with a few strokes and left unfinished towards the edges. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "마부는 원작 33장에 있음(외모 없음)."
+ },
+ {
+  "id": "hf1306",
+  "at": 6,
+  "to": 6,
+  "alt": "밤, 횃불을 든 군중이 소리치며 몰려가는 거리, 가장자리에서 지켜보는 헉과 톰",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night in a small town street. A raging rush of people with torches surges past, yelling and banging tin pans, seen from behind and from the side; in the middle of the crowd two figures are carried high on a rail, too far off and too dark to see. At one side of the street, where they have jumped out of the way, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers and Tom Sawyer, a lively white boy of about Huck's age, plainly dressed stand watching, sick at heart. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 타르와 깃털을 쓴 왕과 공작은 알아볼 수 없게 멀리, 군중과 횃불만."
+ }
+]
