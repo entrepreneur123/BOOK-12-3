@@ -1,0 +1,218 @@
+[
+ {
+  "id": "am1000",
+  "at": 0,
+  "to": 0,
+  "alt": "「돈 조반니」 막간, 오페라 극장 휴게실에서 무릎에 팔꿈치를 괴고 바닥만 보는 발랑탱",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night, the gas-lit foyer of the Paris Opéra of 1868 during an interval, mirrors and gilt, people in evening dress strolling: on a bench Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie sits bent forward with his elbows on his knees, scraping the floor with the tip of his cane, staring down; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie stands before him, about to speak. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.2,
+    0.2,
+    0.65,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am1001",
+  "at": 1,
+  "to": 1,
+  "alt": "어둑한 칸막이 좌석에서 작은 손뼉을 치는 노에미 — “결투라니, 나를 쑥 밀어 올려 줄 거예요!”",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In a dim small box low at the side of the horseshoe auditorium: Noémie Nioche, a young Parisian woman of about twenty with short dark-brown hair crowned with a coiffure of pink roses and diamonds, plump white shoulders, rather prominent expressive French eyes, in a low-cut rose-coloured evening dress, a fan in her hand claps her little hands, delighted; through the open box door, in the lit corridor behind, Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie and Stanislas Kapp, a tall, robust young Alsatian of about twenty-five with a red face, a thick nose, prominent blue eyes, a Germanic physiognomy, a very low shirt-collar and a massive gold watch-chain across his black evening waistcoat stand stiffly exchanging cards; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie has just stepped into the box. Red and gold tiers and gaslight beyond. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.15,
+    0.75,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am1002",
+  "at": 2,
+  "to": 2,
+  "alt": "불 없이 바랜 난롯불만 일렁이는 앙주 거리 발랑탱의 작은 거실",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou — books, prints, curios, deep chairs — no lamps lit, only the faded fire on which a log has just been thrown, its blaze playing over the room; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie stands by the mantel, still in evening dress, telling the story with a grim little smile; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie sits in the half-dark. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "2": [
+    0.4,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am1003",
+  "at": 3,
+  "to": 3,
+  "alt": "오빠가 다녀간 뒤 울음이 터진 클레르의 붉은 눈",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon in Claire's sitting-room: Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 sits holding a handkerchief, her eyes red from crying; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits near her, concerned. Grey winter light. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.4,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am1004",
+  "at": 4,
+  "to": 4,
+  "alt": "여행 가방을 들고 와 저녁을 먹은 발랑탱, 시가에 새로 불을 붙이다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening at Newman's dining table in his gilded rooms: Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat, a leather portmanteau by his chair, lights a fresh cigar from a candle as he rises to go, smiling though flushed; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits across the cleared table, grave, looking at him. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.45,
+    0.08,
+    0.9,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am1005",
+  "at": 5,
+  "to": 5,
+  "alt": "여행 차림으로 방 한가운데 선 창백한 클레르 — “저는 당신과 결혼할 수 없어요”",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Just after noon, the old marquise's salon in daylight; through the tall window the square old travelling carriage waits in the court below. In the middle of the room stands Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868, pale, dressed for travelling with a dark mantle and gloves; before the chimney-piece Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers and a large dimple in his clean-shaved chin, in a black frock coat, grey gloves and a top hat stands looking at his finger-nails; the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress sits sunk in her armchair beside it; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat has just come in at the door. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.35,
+    0.05,
+    0.65,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am1006",
+  "at": 6,
+  "to": 6,
+  "alt": "부채를 탁 치며 종소리 같은 목소리로 “우리는 권위를 썼어요” 하는 노부인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Same room: the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress in her armchair raps her closed fan on its arm and speaks in a voice like a bell; Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 turns her eyes slowly upon her mother; Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers and a large dimple in his clean-shaved chin, in a black frock coat, grey gloves and a top hat fingers his watch-chain; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands with his hat in his hand. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.05,
+    0.18,
+    0.45,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am1007",
+  "at": 7,
+  "to": 7,
+  "alt": "강을 따라 오퇴유까지 홀로 걸어가는 뉴먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A grey late-winter afternoon on the quays along the Seine at the western edge of Paris toward Auteuil: a long avenue of bare trees and gas-lamp posts beside the river, few passers; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat walks alone fast, his stick in his hand, his face set. The river wide and pale. Continuity (source XVII–XVIII): late winter 1869, two days after the ball. p0–p1 night at the Paris Opéra of 1868 (a gas-lit horseshoe auditorium of red and gold tiers; NOT the later Palais Garnier and its grand staircase): Noémie in rose with roses and diamonds in a dim baignoire (small low box) with Kapp; Valentin and Newman in evening dress; p2 the same night in Valentin's small, richly cluttered sitting-room in the Rue d'Anjou, no lamps, only a faded fire with a new log. p3 next afternoon, Claire's sitting-room, Claire's eyes red. p4 that evening at Newman's dinner table, Valentin with his portmanteau. p5–p6 the following day just after noon, in the Rue de l'Université: the old marquise's square old travelling carriage waits in the court; in the salon Claire stands pale in her grey travelling dress and dark mantle, Urbain at the chimney-piece, the old marquise in her armchair with a fan; Mrs. Bread in a large black bonnet and shawl has given Newman a sealed letter. p7 the same afternoon, Newman walks alone along the Seine; bare late-winter trees. The duel itself is never shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.35,
+    0.3,
+    0.6,
+    0.88
+   ]
+  }
+ }
+]

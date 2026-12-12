@@ -1,0 +1,284 @@
+[
+ {
+  "id": "am0300",
+  "at": 0,
+  "to": 0,
+  "alt": "오스만 대로변 트리스트럼 부부의 집, 가스등과 난방구를 자랑하는 남편과 빈정대는 아내",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening in the Tristrams' gas-lit drawing-room near the Arc de Triomphe: Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat proudly points out the gas-lamps and a brass furnace-register in the wall to Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat; Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace sits on a small sofa, half smiling, saying something ironic. Warm gaslight, fashionable furniture of 1868. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.0,
+    0.12,
+    1.0,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am0301",
+  "at": 1,
+  "to": 1,
+  "alt": "제 볼품없는 얼굴에 환상이 없는 트리스트럼 부인, 옷만은 완벽하게 입는다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Portrait-like view of Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace seated upright on her sofa, hands folded, her quick ironical eyes on the viewer; in the background, out of focus by distance (not blur), Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat stands at the mantelpiece with his back half-turned. Gaslight. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.22,
+    0.08,
+    0.68,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am0302",
+  "at": 2,
+  "to": 2,
+  "alt": "소파에 여자와 나란히 앉으면 몹시 진지해지는 뉴먼, 공경에 겨운 황홀 속에서",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the same sofa Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits beside Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace, turned toward her, very serious and attentive, hands on his knees, listening as to something marvellous; she talks with lively small gestures. Lamplight, a vase of flowers. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.2,
+    0.8,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am0303",
+  "at": 3,
+  "to": 3,
+  "alt": "6월 밤 발코니, 여름 별빛 속에 어렴풋한 개선문",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A June night on the Tristrams' balcony with potted plants: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat leans on the iron balustrade, Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace sits in a light chair; beyond the rooftops of the avenue the Arc de Triomphe looms dim and grey against the summer stars; behind them through the lit French window Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat stands with a glass of champagne. Gas street-lamps far below. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.0,
+    0.0,
+    1.0,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "am0304",
+  "at": 4,
+  "to": 4,
+  "alt": "“나는 뭘 느낄 시간이 한 번도 없었어요” — 발코니에서 망설이는 뉴먼",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Closer on the balcony at night: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits sideways on a chair, hesitating before he answers, looking down at his hands; Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace watches him with an ironical, pleased look. Starry sky and the dim Arc behind. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.42,
+    0.12,
+    0.88,
+    0.82
+   ]
+  }
+ },
+ {
+  "id": "am0305",
+  "at": 5,
+  "to": 5,
+  "alt": "팔을 뻗어 끌어당기고 싶은 갈망 — 밤의 파리를 향해 긴 팔을 내미는 뉴먼",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands at the balcony rail stretching one long arm out toward the night city of rooftops and gas-lamps, as if to haul something in; Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace, seated, looks up at him half mocking, half moved. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.38,
+    0.05,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0306",
+  "at": 6,
+  "to": 7,
+  "alt": "일요일 저녁 발코니, 의자를 뒤로 젖히고 별을 보며 아내를 얻겠다는 뉴먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Sunday evening on the same balcony, the three together: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat has tilted his chair back, his feet on the lower bar of the balustrade, hands in his pockets, looking up at the stars as he talks; Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace sits close, attentive; Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat lounges at the end with a cigar. The Arc de Triomphe dim against the evening sky. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.3,
+    0.15,
+    0.75,
+    0.9
+   ],
+   "7": [
+    0.4,
+    0.08,
+    0.8,
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "am0308",
+  "at": 8,
+  "to": 9,
+  "alt": "무릎을 철썩 치는 뉴먼, 친구 클레르 이야기를 꺼내는 트리스트럼 부인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same balcony and evening, a moment later: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat has brought his chair down and slaps his knee, laughing; Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace leans forward to tell him of her friend; Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat shrugs with his cigar, unimpressed. Lamplight from the window falls on them. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.25,
+    0.12,
+    0.7,
+    0.85
+   ],
+   "9": [
+    0.55,
+    0.15,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0310",
+  "at": 10,
+  "to": 10,
+  "alt": "트리스트럼 부인의 응접실, 흰옷을 입고 막 일어서는 손님 — 생트레 부인",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon daylight in the Tristrams' drawing-room: Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a white day dress and a small white bonnet tied with ribbons is just rising to leave, her hands clasped with Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace's in farewell, and turns her clear grey eyes to Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, who has just entered at the left, hat in hand. Soft window light, a tea table. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.5,
+    0.05,
+    0.9,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am0311",
+  "at": 11,
+  "to": 11,
+  "alt": "생제르맹의 잿빛 고요한 거리, 그늘진 안뜰에서 “생트레 부인은 집에 안 계십니다”",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late summer afternoon in the Faubourg St-Germain: through a dusty painted gateway in a grey, quiet street, a cobbled court lying all in shadow like a convent; at the back of the court three steps under a tin canopy; on the steps a bareheaded young gentleman, Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat, plays with a beautiful pointer and looks up with a frank smile; in the doorway above stands Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie, holding Newman's card and looking him up and down; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands in the court in his top hat. An old portress at the gate-lodge in the corner. Continuity (source III): early summer (June) 1868 into high summer. The Tristrams' flat is in a chalk-white Haussmann building on a broad avenue near the Arc de Triomphe (Avenue d'Iéna); its drawing-room is lit by gas-lamps at night and has the brass furnace-holes Tom is proud of; it opens onto a balcony with potted plants, from which the Arc de Triomphe looms dimly against the summer stars. Tom Tristram appears only in p0, p1 (background), p3 and p6–p9; he smokes a cigar on the balcony. p10 is a later afternoon in the same drawing-room (daylight). p11 is a late summer afternoon on the other side of the Seine, in the grey, quiet old Faubourg St-Germain (Rue de l'Université) — no Haussmann façades there; the first sight of Valentin (bareheaded, with a pointer dog) and of Urbain (in evening dress), neither yet named.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "11": [
+    0.52,
+    0.05,
+    0.86,
+    0.72
+   ]
+  }
+ }
+]

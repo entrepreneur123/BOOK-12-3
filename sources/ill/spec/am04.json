@@ -1,0 +1,164 @@
+[
+ {
+  "id": "am0400",
+  "at": 0,
+  "to": 0,
+  "alt": "이른 아침, 번쩍이는 넓은 액자에 넣은 성모 그림을 가져온 니오슈 씨",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early morning in Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat's hotel apartment, morning light from tall windows: on a chair stands the Madonna copy in a foot-wide, elaborately carved, glittering gilt frame, thickly varnished; Newman, in shirt-sleeves with his waistcoat open, is finishing his toilet while looking at it complacently; M. Nioche, a little, shuffling old Frenchman with a glossy wig of an unnatural chestnut colour over a little meek, white, vacant face, small steel spectacles over which he peers, a scant ill-made black coat desperately brushed, darned grey gloves, highly polished boots and a rusty but shapely top hat hovers near, smiling and rubbing his hands; a youth in a blue workman's blouse is going out of the door. Continuity (source IV–V): p0–p1 early mornings in Newman's Paris hotel apartment (morning light through tall windows), summer 1868 — Newman not fully dressed in p0 (shirt-sleeves, waistcoat open); the Madonna copy, varnished an inch thick, sits on a chair in a foot-wide elaborate gilt frame; Nioche comes every morning at half-past nine for coffee (p1). p2–p3 the next day in the Louvre, daylight; Noémie in bonnet, gloves and parasol; Nioche is not there. p4 is the summer journey (letter and ivory carving only). p5 is autumn at Baden-Baden, Newman alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am0401",
+  "at": 1,
+  "to": 1,
+  "alt": "아침 9시 반 커피 향 속 프랑스어 회화 수업, 딸 걱정을 털어놓는 노인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Half-past nine in the morning at a small round table by the window: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, now dressed, and M. Nioche, a little, shuffling old Frenchman with a glossy wig of an unnatural chestnut colour over a little meek, white, vacant face, small steel spectacles over which he peers, a scant ill-made black coat desperately brushed, darned grey gloves, highly polished boots and a rusty but shapely top hat sit over coffee cups and a coffee-pot; the old man leans forward anxiously, confiding, his hands trembling on the cloth; the framed Madonna on the wall behind. Continuity (source IV–V): p0–p1 early mornings in Newman's Paris hotel apartment (morning light through tall windows), summer 1868 — Newman not fully dressed in p0 (shirt-sleeves, waistcoat open); the Madonna copy, varnished an inch thick, sits on a chair in a foot-wide elaborate gilt frame; Nioche comes every morning at half-past nine for coffee (p1). p2–p3 the next day in the Louvre, daylight; Noémie in bonnet, gloves and parasol; Nioche is not there. p4 is the summer journey (letter and ivory carving only). p5 is autumn at Baden-Baden, Newman alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.48,
+    0.15,
+    0.9,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0402",
+  "at": 2,
+  "to": 2,
+  "alt": "모자와 장갑과 양산을 갖춘 노에미의 대담한 눈빛 — “제가 나쁜 여자라고 생각하세요?”",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Salon Carré by day: Noémie Nioche, a young Parisian woman of about twenty with short, boyishly cropped dark-brown hair, a dimpled chin, rather prominent expressive French eyes and a spot of colour in either cheek, in a small bonnet, gloves and a plain walking dress, carrying a parasol has stopped walking beside the round divan and looks straight at Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat with a slight gleam of audacity, a spot of colour in either cheek; Newman, hat in hand, looks back with an amused, undazzled face. Continuity (source IV–V): p0–p1 early mornings in Newman's Paris hotel apartment (morning light through tall windows), summer 1868 — Newman not fully dressed in p0 (shirt-sleeves, waistcoat open); the Madonna copy, varnished an inch thick, sits on a chair in a foot-wide elaborate gilt frame; Nioche comes every morning at half-past nine for coffee (p1). p2–p3 the next day in the Louvre, daylight; Noémie in bonnet, gloves and parasol; Nioche is not there. p4 is the summer journey (letter and ivory carving only). p5 is autumn at Baden-Baden, Newman alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.42,
+    0.08,
+    0.85,
+    0.92
+   ]
+  }
+ },
+ {
+  "id": "am0403",
+  "at": 3,
+  "to": 3,
+  "alt": "루벤스 그림 앞 벤치에서 난간을 붙잡은 손등에 머리를 기댄 노에미, 손을 내미는 뉴먼",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Another Louvre gallery before a huge Rubens canvas of a royal marriage (rendered as a softened colour mass behind a low wooden rail): Noémie Nioche, a young Parisian woman of about twenty with short, boyishly cropped dark-brown hair, a dimpled chin, rather prominent expressive French eyes and a spot of colour in either cheek, in a small bonnet, gloves and a plain walking dress, carrying a parasol sits sideways on a bench, her head leaning on the back of her gloved hand, which clasps the rail, eyes on the floor; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stands before her, holding out his hand. Parasol across her lap. Continuity (source IV–V): p0–p1 early mornings in Newman's Paris hotel apartment (morning light through tall windows), summer 1868 — Newman not fully dressed in p0 (shirt-sleeves, waistcoat open); the Madonna copy, varnished an inch thick, sits on a chair in a foot-wide elaborate gilt frame; Nioche comes every morning at half-past nine for coffee (p1). p2–p3 the next day in the Louvre, daylight; Noémie in bonnet, gloves and parasol; Nioche is not there. p4 is the summer journey (letter and ivory carving only). p5 is autumn at Baden-Baden, Newman alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.2,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0404",
+  "at": 4,
+  "to": 4,
+  "alt": "찢어진 옷 틈으로 살진 닭이 보이는 16세기 상아 조각 — 목사의 편지에 보낸 답",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Still life on a plain hotel writing-table in summer daylight: a small sixteenth-century ivory carving of a lean, ascetic monk kneeling with clasped hands, and through a rent in his robe a fat capon hangs at his girdle; beside it lies an opened letter of several pages (writing only faint grey lines, not legible) and its envelope; a travel bag at the edge of the table. Continuity (source IV–V): p0–p1 early mornings in Newman's Paris hotel apartment (morning light through tall windows), summer 1868 — Newman not fully dressed in p0 (shirt-sleeves, waistcoat open); the Madonna copy, varnished an inch thick, sits on a chair in a foot-wide elaborate gilt frame; Nioche comes every morning at half-past nine for coffee (p1). p2–p3 the next day in the Louvre, daylight; Noémie in bonnet, gloves and parasol; Nioche is not there. p4 is the summer journey (letter and ivory carving only). p5 is autumn at Baden-Baden, Newman alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.7,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0405",
+  "at": 5,
+  "to": 5,
+  "alt": "가을 바덴바덴, 작은 강가 큰 나무 아래 앉아 그 눈을 떠올리는 뉴먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Autumn at Baden-Baden, late afternoon: great trees in yellow and russet beside a miniature river that trickles past formal flower-beds; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits alone on a bench beneath them, a letter in his hand, gazing at the water. A few distant strollers. Continuity (source IV–V): p0–p1 early mornings in Newman's Paris hotel apartment (morning light through tall windows), summer 1868 — Newman not fully dressed in p0 (shirt-sleeves, waistcoat open); the Madonna copy, varnished an inch thick, sits on a chair in a foot-wide elaborate gilt frame; Nioche comes every morning at half-past nine for coffee (p1). p2–p3 the next day in the Louvre, daylight; Noémie in bonnet, gloves and parasol; Nioche is not there. p4 is the summer journey (letter and ivory carving only). p5 is autumn at Baden-Baden, Newman alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.3,
+    0.3,
+    0.68,
+    0.85
+   ]
+  }
+ }
+]

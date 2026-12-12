@@ -1,0 +1,191 @@
+[
+ {
+  "id": "am0500",
+  "at": 0,
+  "to": 0,
+  "alt": "바닥부터 천장까지 금칠한 오스만 대로의 방, 거울과 시계와 응접실 한가운데 세워 둔 트렁크",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Day, Newman's new rooms on the Boulevard Haussmann: a drawing-room gilded from floor to ceiling, tall mirrors, several ornate clocks, pale satin curtains, little furniture; a travelling trunk stands upright in the middle of the floor; Tom Tristram, a corpulent, rosy American of about forty with a beautiful flaxen beard carefully divided in the middle and brushed outward at the sides, placid eyes, in a light grey frock coat and a top hat gestures around proudly at the 'social position'; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat waves a hand, amused. Daylight from tall windows on the boulevard. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.0,
+    0.1,
+    1.0,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am0501",
+  "at": 1,
+  "to": 1,
+  "alt": "생쉴피스 성당에서 나오는 클레르, 고해를 마친 눈이 울어서 붉었다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A grey autumn day before the massive classical façade of the church of Saint-Sulpice (two unequal towers, a deep colonnaded portico): Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868, with a small grey bonnet and a short dark mantle, comes down the steps, her eyes red with weeping; Mrs. Tristram, a small American woman of about thirty with a very plain, misshapen, intelligent little face and quick, ironical eyes, dressed to perfection in an elaborate fashionable Paris gown of 1868 trimmed with poetic furbelows of ruffles, bows and lace meets her at the foot of the steps, a small parcel of lace in her hand. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.38,
+    0.2,
+    0.78,
+    0.92
+   ]
+  }
+ },
+ {
+  "id": "am0502",
+  "at": 2,
+  "to": 2,
+  "alt": "촛불 두 자루와 난롯불뿐인 판벽 방, 벽난로 앞의 클레르와 그녀의 오빠",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusky autumn afternoon in a small panelled salon of the Bellegarde house: before a white marble rococo chimney-piece with a wood fire, Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 sits on a low chair; at the chimney-piece stands Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat with a cigarette, smiling with a faint irony; two candles burn on the mantel. Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat has just come in at the left and stands, hat in hand, then stretches his long legs as he sits. Only candle and firelight. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "2": [
+    0.35,
+    0.15,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0503",
+  "at": 3,
+  "to": 3,
+  "alt": "촛대 두 개를 높이 들어 벽난로 위 문장과 연도를 비추는 발랑탱",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Same room: Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat lifts two candlesticks high in both hands to light the carved panel above the chimney-piece — yellowed white paint, faded gilt, an escutcheon, and above it a raised cartouche where a date is carved (no legible numerals); Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868, seated, lays a hand on his arm; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits in an armchair with legs stretched, looking up. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "3": [
+    0.32,
+    0.0,
+    0.82,
+    0.72
+   ]
+  }
+ },
+ {
+  "id": "am0504",
+  "at": 4,
+  "to": 4,
+  "alt": "옷자락을 사각거리며 뛰어든 젊은 후작 부인 — “저는 돈 앞에 무릎을 꿇어요”",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Same candle-lit salon, a tea tray on a small table: the young Marquise de Bellegarde, Urbain's wife, a small, lively French lady of about thirty, at once ugly and pretty, with protuberant eyes, lips strangely red and dark hair dressed high, in her bonnet and cloak and a train of royal proportions, has rushed in and holds a teacup out at arm's length, laughing; Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 pours tea; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat looks Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat up and down as if measuring his courage. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "4": [
+    0.55,
+    0.08,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0505",
+  "at": 5,
+  "to": 5,
+  "alt": "밤늦게 찾아와 금박 응접실을 둘러보며 웃는 발랑탱",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late at night in Newman's gilded drawing-room: Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat, cigar in hand, stands laughing as he looks round at the gilding, the mirrors and the clocks; a fire burns in the grate; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits by it in an armchair. The trunk still stands in the room. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "5": [
+    0.1,
+    0.12,
+    0.55,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0506",
+  "at": 6,
+  "to": 6,
+  "alt": "먼 종탑의 새벽 종이 울릴 때까지 난롯가에 발을 올리고 이야기하는 두 사람",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room near dawn: Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat and Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat sit facing each other in armchairs with their feet on the fender of the dying fire, still talking; candles burnt low; the tall windows have turned pale blue-grey with first light over the boulevard roofs. Continuity (source VI–VII): late autumn 1868 in Paris. Newman's new rooms on the Boulevard Haussmann (p0, p5, p6) are gilded from floor to ceiling, furnished chiefly with mirrors and clocks, pale satin curtains; a trunk stands in the middle of the drawing-room (he leaves it there three months). p2–p4: dusky autumn afternoon in the Bellegarde house, Rue de l'Université: a small panelled salon up a wide stone staircase; a white marble rococo chimney-piece with a wood fire, and above it a carved panel of yellowed white paint and faded gilt with an escutcheon and a date (date shown only as an indistinct raised cartouche, no legible numerals); the room is lit only by two candles and the fire; Claire wears her dove-grey dress; Valentin smokes a cigarette. p5–p6: late at night in Newman's gilded drawing-room, a fire burning, Valentin with a cigar; by p6 the windows are paling toward dawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "6": [
+    0.2,
+    0.2,
+    0.85,
+    0.85
+   ]
+  }
+ }
+]
