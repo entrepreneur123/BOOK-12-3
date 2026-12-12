@@ -229,16 +229,16 @@ after:{
 scene:[
  {t:'#26231f',fx:'',bgm:'kf_liebesleid'},
  {t:'#24221f',fx:'',bgm:'kf_liebesleid'},{t:'#22211f',fx:'',bgm:'kf_rosmarin'},{t:'#23201e',fx:'',bgm:'kf_rosmarin'},{t:'#241f1c',fx:'',bgm:'kf_liebesleid'},
- {t:'#1f1e1d',fx:'',bgm:'kf_adagietto'},{t:'#22201d',fx:'',bgm:'kf_adagietto'},{t:'#261e1b',fx:'',bgm:'kf_mahler2'},{t:'#1e1d1b',fx:'',bgm:'kf_adagietto'},
- {t:'#211d1b',fx:'',bgm:'kf_liebesleid'},{t:'#22231f',fx:'',bgm:'kf_liebesfreud'},{t:'#1c2024',fx:'',bgm:'kf_mahler2'},{t:'#1d1f23',fx:'',bgm:'kf_mahler2'}
+ {t:'#1f1e1d',fx:'',bgm:'kf_souvenir'},{t:'#22201d',fx:'',bgm:'kf_souvenir'},{t:'#261e1b',fx:'',bgm:'kf_poeme'},{t:'#1e1d1b',fx:'',bgm:'kf_souvenir'},
+ {t:'#211d1b',fx:'',bgm:'kf_liebesleid'},{t:'#22231f',fx:'',bgm:'kf_liebesfreud'},{t:'#1c2024',fx:'',bgm:'kf_poeme'},{t:'#1d1f23',fx:'',bgm:'kf_poeme'}
 ],
 tracks:{
  kf_liebesleid:{t:'「사랑의 슬픔」(옛 빈 춤곡)',by:'크라이슬러',perf:'루돌프 데만(바이올린)·오토 우라크(피아노), 1922년 녹음',src:'music/kf_liebesleid.mp4',url:'https://archive.org/details/deman-liebesleid',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
  kf_liebesfreud:{t:'「사랑의 기쁨」(옛 빈 춤곡)',by:'크라이슬러',perf:'루돌프 데만(바이올린)·오토 우라크(피아노), 1922년 녹음',src:'music/kf_liebesfreud.mp4',url:'https://archive.org/details/deman-liebesfreud',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
  kf_rosmarin:{t:'「아름다운 로즈마린」(옛 빈 춤곡)',by:'크라이슬러',perf:'프리츠 크라이슬러·조지 팔켄스타인, 1912년 녹음',src:'music/kf_rosmarin.mp4',url:'https://archive.org/details/loc-jukebox-225095-sch-n-rosmarin',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- kf_adagietto:{t:'교향곡 5번 4악장 「아다지에토」',by:'말러',perf:'빌럼 멩엘베르흐 지휘 암스테르담 콘세르트헤바우 관현악단, 1926년 무렵 녹음',src:'music/kf_adagietto.mp4',url:'https://archive.org/details/01-adagietto-mengelberg',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- kf_mahler2:{t:'교향곡 2번 1악장 첫 부분',by:'말러',perf:'유진 오먼디 지휘 미니애폴리스 교향악단, 1935년 녹음',src:'music/kf_mahler2.mp4',url:'https://archive.org/details/sinfonie-nr.-2-mahler-dir.-ormandy-electrola-db-2753-1.-satz',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+ kf_souvenir:{t:'「추억」',by:'드르들라',perf:'막시밀리안 필처·로사리오 부르동, 1913년 녹음(빅터)',src:'music/kf_souvenir.mp4',url:'https://archive.org/details/loc-jukebox-133414-souvenir',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ kf_poeme:{t:'「시적인 추억」(시)',by:'피비흐',perf:'미셸 구시코프·로사리오 부르동, 1916년 녹음(빅터)',src:'music/kf_poeme.mp4',url:'https://archive.org/details/loc-jukebox-18920-souvenir-po-tique',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
 },
-playlists:[{id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 크라이슬러의 옛 빈 춤곡과 말러의 느린 악장을 1912~1935년 녹음으로.',cover:'@1'}]
+playlists:[{id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 크라이슬러의 옛 빈 춤곡과 체코 작곡가 드르들라·피비흐의 바이올린 소품을 1912~1922년 녹음으로.',cover:'@1'}]
 };
 (window.BOOKS=window.BOOKS||{})[window.BOOK.id]=window.BOOK;
