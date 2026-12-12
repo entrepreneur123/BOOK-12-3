@@ -1,0 +1,159 @@
+[
+ {
+  "id": "bv0300",
+  "at": 0,
+  "to": 0,
+  "alt": "토트의 아침, 40수 동전과 칠면조를 가져와 샤를의 어깨를 두드리며 위로하는 루오 영감",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A grey morning at the end of winter, Normandy in the 1830s–40s, in the dining-sitting room of the doctor's house at Tostes, canary-yellow wallpaper: old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn, in his blue smock with a heavy coat over it, has put on the table a little pile of silver forty-sou coins and a turkey tied by the feet, and pats the shoulder of Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, who is in black mourning. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Un matin, le père Rouault vint apporter à Charles le payement de sa jambe remise: soixante et quinze francs en pièces de quarante sous, et une dinde.’(796–797), 위로의 말(원고 3장 0문단). 상중이라 샤를은 검은 옷(정함). 봄 전(원고 ‘when’ ‘봄이 오기 전’).",
+  "s": []
+ },
+ {
+  "id": "bv0301",
+  "at": 1,
+  "to": 1,
+  "alt": "배꽃이 핀 봄날 베르토 농장, 다시 일어나 오가는 영감과 저도 모르게 웃는 샤를",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "A bright spring day, Normandy in the 1830s–40s: the Bertaux farm in the Pays de Caux: a well-kept Norman farmyard sloping uphill, planted with evenly spaced trees, a big steaming dunghill where hens, turkeys and five or six peacocks peck, long sheepfold, tall barn with walls smooth as a hand, a cart shed with two big carts and four ploughs, a pond with geese, the half-timbered farmhouse with its kitchen door, the pear trees in the yard already in blossom. old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn, on his feet again, walks about the yard, lively, talking. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in mourning black, walks beside him and smiles in spite of himself. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Il retourna aux Bertaux … Les poiriers déjà étaient en fleur, et le bonhomme Rouault, debout maintenant, allait et venait, ce qui rendait la ferme plus animée’(822–825). 커피·혼자 사는 생활은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0302",
+  "at": 2,
+  "to": 3,
+  "alt": "덧창을 닫은 오후 세 시의 부엌, 고개를 젖히고 거의 빈 퀴라소 잔을 비우며 웃는 엠마",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.42,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.2,
+    0.3,
+    0.62,
+    0.95
+   ]
+  },
+  "scene": "About three o'clock on a hot summer afternoon, Normandy in the 1830s–40s, in the kitchen of the Bertaux farmhouse, everyone else out in the fields: the shutters are closed and the sun comes through the cracks in long thin stripes across the stone flags, breaking on the corners of the furniture and trembling on the ceiling; on the table flies crawl up glasses that have been used and drown in the cider left at the bottom; daylight coming down the chimney turns the cold ashes bluish. Between the window and the hearth, Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a light summer dress without a neckerchief, small beads of sweat on her bare shoulders; her features plain and simply drawn, has just clinked glasses and, head thrown back, lips pushed out, neck stretched, laughs at tasting nothing from her almost empty little glass of curaçao; her darning, a white cotton stocking, lies on her chair. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in black, holds the other, brimming glass. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them. Emma at the left of centre.",
+  "check": "‘Il arriva un jour vers trois heures; tout le monde était aux champs … les auvents étaient fermés. Par les fentes du bois, le soleil allongeait sur les pavés de grandes raies minces … Des mouches … se noyant au fond, dans le cidre resté. Le jour qui descendait par la cheminée … bleuissait un peu les cendres froides. Entre la fenêtre et le foyer, Emma cousait; elle n’avait point de fichu, on voyait sur ses épaules nues de petites gouttes de sueur.’(851–860), 퀴라소 863–870, 3문단: ‘un bas de coton blanc où elle faisait des reprises’(872). 불 꺼진 벽난로 → fx 없음. 계절(여름)은 땀·닫은 덧창에서 정함.",
+  "s": [
+   [
+    0.38,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "bv0304",
+  "at": 4,
+  "to": 4,
+  "alt": "잠들지 못한 밤, 창을 열고 별 가득한 하늘 아래 베르토 쪽을 바라보는 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A warm summer night, Normandy in the 1830s–40s, at Tostes: seen from inside a dark bedroom, Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in his shirtsleeves, has opened the window and stands looking out, seen from behind; outside the sky is full of stars, a warm wind passes over the dark countryside and the line of a far hedge. No moon. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Il se releva, il ouvrit la fenêtre; le ciel était plein d’étoiles, un vent chaud passait, au loin des chiens aboyaient. Il tourna la tête du côté des Bertaux.’(913–915). 개는 보이지 않으니 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0305",
+  "at": 5,
+  "to": 5,
+  "alt": "부엌에서 딸 곁에서 광대뼈가 붉어진 샤를을 보며 속으로 셈을 하는 루오 영감",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A summer afternoon, Normandy in the 1830s–40s, in the big farm kitchen at the Bertaux, grey stone flags, copper pans on the walls, the hearth unlit: Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn sits near Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn, his cheekbones reddening. In the doorway old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn stands with his hands behind his back, watching them, quietly calculating. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Rouault at the right.",
+  "check": "‘Lorsqu’il s’aperçut donc que Charles avait les pommettes rouges près de sa fille’(937–938), 셈(원고 3장 5문단: 22에이커, 빚). ‘S’il me la demande, se dit-il; je la lui donne.’ 계절은 3장 4문단 여름과 6문단 생미셸 사이.",
+  "s": []
+ },
+ {
+  "id": "bv0306",
+  "at": 6,
+  "to": 6,
+  "alt": "생미셸 무렵, 산울타리 뒤 오솔길에서 시계를 쥐고 기다리는 샤를, 멀리 농가 창의 덧창이 벽에 부딪혀 열린다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "Late September, around Michaelmas, late afternoon, Normandy in the 1830s–40s, mild and still: a narrow sunken footpath behind a tall hedge; Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in his cloak, has tied his horse to a tree and stands in the path holding his watch, leaning over the hedge to look. Beyond the hedge, across the field, stands the Bertaux farmhouse, and one window's wooden shutter has just been flung back against the wall, its latch still trembling. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Charles at the lower left, the farmhouse window at the upper right.",
+  "check": "‘À l’époque de la Saint-Michel, Charles était venu passer trois jours aux Bertaux’(949), ‘ils marchaient dans un chemin creux … le coin de la haie’(952–953), ‘je pousserai tout grand l’auvent de la fenêtre contre le mur: vous pourrez le voir par derrière, en vous penchant sur la haie’(967–969), ‘Charles attacha son cheval à un arbre … il compta dix-neuf minutes à sa montre. Tout à coup un bruit se fit contre le mur; l’auvent s’était rabattu, la cliquette tremblait encore.’(972–976). 시각(오후)은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0307",
+  "at": 7,
+  "to": 7,
+  "alt": "이튿날 아침 아홉 시, 얼굴을 붉히며 애써 웃는 엠마와 미래의 사위를 껴안는 영감",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Nine o'clock the next morning, late September, Normandy in the 1830s–40s, in the big farm kitchen at the Bertaux, clear morning light through the open door: old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn embraces his future son-in-law, Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn. Beside them Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn blushes and tries to laugh a little to keep her countenance. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Le lendemain, dès neuf heures, il était à la ferme. Emma rougit quand il entra, tout en s’efforçant de rire un peu, par contenance. Le père Rouault embrassa son futur gendre.’(978–980). 혼수·결혼 날짜 이야기는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0308",
+  "at": 8,
+  "to": 8,
+  "alt": "푸른 밀밭 사이 오솔길의 결혼 행렬, 드레스 자락의 엉겅퀴를 떼는 엠마 곁에서 빈손으로 기다리는 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.62
+  ],
+  "scene": "A spring day, Normandy in the 1830s–40s: a narrow path winding between fields of young green wheat in the Pays de Caux; the wedding procession, at first one long ribbon of colour, now strung out in groups along the path: at its head a country fiddler with ribbons on his violin; then the bride and groom; behind, old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn, in a new silk hat and a black coat whose cuffs cover his hands to the nails, gives his arm to Charles's mother, Madame Bovary senior, a stern, thin provincial woman of about fifty-five in a dark, plain dress and a white cap; her features plain and simply drawn; farther back, guests in their best country clothes and a few children. In the foreground Emma Rouault on her wedding day, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a long white wedding dress that trails a little on the ground, white gloves, and a wreath of orange blossom on her hair; her features plain and simply drawn has stopped to lift her trailing hem and pick off the little thistle burrs with her gloved fingers, while Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in a new black coat, waits empty-handed. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The bride and groom at the lower left of centre.",
+  "check": "‘La mairie se trouvant à une demi-lieue de la ferme, on s’y rendit à pied … Le cortège, d’abord uni comme une seule écharpe de couleur, qui ondulait dans la campagne, le long de l’étroit sentier serpentant entre les blés verts … Le ménétrier allait en tête, avec son violon empanaché de rubans … La robe d’Emma, trop longue, traînait un peu par le bas … de ses doigts gantés, elle enlevait les herbes rudes avec les petits dards des chardons, pendant que Charles, les mains vides, attendait … Le père Rouault, un chapeau de soie neuf sur la tête et les parements de son habit noir lui couvrant les mains jusqu’aux ongles, donnait le bras à madame Bovary mère’(1059–1075). 봄(984–985 ‘vers le printemps de l’année prochaine’). 잔칫상(새끼 돼지·탑 과자 1089–1110)은 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0309",
+  "at": 9,
+  "to": 9,
+  "alt": "바송빌의 먼지 길, 백 걸음쯤 가다 멈춰 서서 멀어지는 딸의 수레를 돌아보는 루오 영감",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.6
+  ],
+  "scene": "A spring day, Normandy in the 1830s–40s, on a country road near Vassonville: a long empty road between fields, dust in the air. old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn, alone on foot, has stopped a hundred paces along the road and turned round to watch a small farm cart going away in the distance, its wheels turning in the dust, already tiny on the road. Wide, open, lonely sky. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Rouault small at the lower right, the cart a speck far off on the left.",
+  "check": "‘Le père Rouault les fit reconduire dans sa carriole et les accompagna lui-même jusqu’à Vassonville. Là, il embrassa sa fille une dernière fois, mit pied à terre et reprit sa route. Lorsqu’il eut fait cent pas environ, il s’arrêta, et, comme il vit la carriole s’éloignant, dont les roues tournaient dans la poussière, il poussa un gros soupir.’(1168–1174), ‘il regarda derrière lui, il n’aperçut rien sur la route. Il se sentit triste comme une maison démeublée’(1186–1188). 결혼식 옷(1072–1074)은 이틀 뒤라 평상복으로 둠(정함).",
+  "s": []
+ }
+]
