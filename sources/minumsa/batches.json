@@ -195,7 +195,7 @@
      "id": "malte",
      "t": "말테의 수기",
      "n": 42,
-     "status": "started",
+     "status": "text-done",
      "session": "session_01CHbyEsRJWfD31Le6ggkQzG"
     },
     {
@@ -249,6 +249,12 @@
      "n": 56,
      "status": "started",
      "session": "session_01CHbyEthZaswMBDDBctU5WJ"
+    },
+    {
+     "id": "sons1",
+     "t": "아들과 연인 1",
+     "n": 59,
+     "status": "started"
     }
    ]
   }
