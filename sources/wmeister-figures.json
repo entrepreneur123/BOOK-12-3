@@ -1,0 +1,360 @@
+{
+ "_doc": "『빌헬름 마이스터의 수업시대 1』(원작 제1~5권 → 13장) 인물·장소 고정 묘사(생성 프롬프트에 en을 글자 그대로 되풀이). 근거는 원전 독일어(PG 『Wilhelm Meisters Lehrjahre』 Buch 1~5 전자본)뿐이다. src의 ‘B2 K4’ = 원작 제2권 4장. 원전에 있는 외모만 쓰고, 없는 것은 1770~90년대 독일 시민·배우·귀족의 수수한 옷차림으로 둔다(머리색·눈색을 지어내지 않는다). 원전에 얼굴 묘사가 없는 인물은 얼굴 클로즈업 금지, 작게·옆모습·뒷모습으로만. 장 대응: 1장 B1 K1~3, 2장 B1 K4~9, 3장 B1 K10~17, 4장 B2 K1~4, 5장 B2 K4~8, 6장 B2 K9~14, 7장 B3 K1~7, 8장 B3 K8~12, 9장 B4 K1~4, 10장 B4 K5~12, 11장 B4 K13~20, 12장 B5 K1~11, 13장 B5 K12~16. 빌헬름은 시기별로 키를 나눈다(wilhelm_citizen → wilhelm_grey → wilhelm_harry → wilhelm_wounded → wilhelm_hamlet). 스포일러 금지: 2권(원작 6~8권)에서 밝혀지는 정체·내력(미뇽·하프 타는 노인·아마존·유령·펠릭스·낯선 사람들·붉은 군복의 장교 등)은 묘사·프롬프트에 쓰지 않는다. 『빌헬름 마이스터의 수업시대 2』도 이 파일을 이어 쓴다(그때 2권 근거로 키를 더한다).",
+ "wilhelm_citizen": {
+  "en": "Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night)",
+  "src": "외모·나이 묘사 없음(상인의 아들 »Jüngling«). 밤거리 장면 B1 K17 »kleidete sich um und suchte wieder die freie Luft«. 머리는 길었음: B2 K4 Philine가 »kräuselte die Haare unsers Freundes«, B4 K2 »seine schönen Haare, die er … unbarmherzig abgeschnitten hatte«.",
+  "rule": "1~3장. 머리색은 원전에 없음 → 색을 쓰지 않는다. 얼굴 클로즈업 금지, 옆·뒷모습 위주. 3장 자기 방 장면(B1 K15 소년 시절 회상)에서는 허리에 비단 띠와 옛 무기고의 단검(→ _props.youth_dagger). 마리아네의 목수건을 옷 주머니에 지닌다(→ _props.mariane_kerchief)."
+ },
+ "wilhelm_grey": {
+  "en": "Wilhelm Meister (the same young man, his own long unpowdered hair tied back, dressed entirely in quiet grey cloth, only a sky-blue lining or a small sky-blue collar enlivening it, riding boots when travelling on horseback)",
+  "src": "B2 K9 »Wilhelm hatte seit dem Verlust Marianens alle muntern Farben abgelegt. Er hatte sich an das Grau, an die Kleidung der Schatten, gewöhnt, und nur etwa ein himmelblaues Futter oder ein kleiner Kragen von dieser Farbe belebte einigermaßen jene stille Kleidung.« 말을 타고 옴: B2 K3 »sich und seinem Pferde … einige Erholung«.",
+  "rule": "4장(마리아네를 잃은 뒤)부터 8장까지. 5장 필리네가 머리를 말아 줌(B2 K4: 겉옷을 벗고 앉은 채). 8장 백작 부인을 속이는 장면(B3 K10)만 백작의 비단 실내복과 붉은 띠 두른 모자(»in den seidnen Schlafrock des Grafen … die Mütze mit dem roten Bande«)를 입고 아르강 등불 앞 큰 안락의자에 책을 들고 앉는다."
+ },
+ "wilhelm_harry": {
+  "en": "Wilhelm Meister dressed in his self-made 'Prince Harry' wanderer's costume (a short waistcoat with a short cloak thrown over it, long knitted breeches and laced boots, a handsome silk sash round his waist, no neckcloth but strips of muslin sewn to his shirt like a broad antique ruff-collar, Mariane's silk neckerchief loosely knotted beneath it, a round hat with a coloured ribbon and a large feather, his hair cut short)",
+  "src": "B4 K2 »ein Westchen, über das man im Notfall einen kurzen Mantel würfe … Lange, gestrickte Beinkleider und ein Paar Schnürstiefeln … eine schöne seidne Schärpe … befreite er seinen Hals von der Knechtschaft einer Binde und ließ sich einige Streifen Nesseltuch ans Hemde heften … das völlige Ansehen eines antiken Kragens … Das schöne seidne Halstuch, das gerettete Andenken Marianens, lag nur locker geknüpft unter der nesseltuchnen Krause. Ein runder Hut mit einem bunten Bande und einer großen Feder … seine schönen Haare, die er … unbarmherzig abgeschnitten hatte«.",
+  "rule": "9장(B4 K2)부터 10장 습격 전까지. 머리는 이때부터 끝까지 짧다. 10장 숲길(B4 K4): 어깨에 수놓은 가죽끈으로 큰 사냥칼, 허리띠에 작은 권총 한 쌍(»große Hirschfänger … an wohlgestickten Riemen über die Schultern. Wilhelm steckte noch überdies ein Paar Terzerole in den Gürtel«). 풀밭에서는 라에르테스와 햄릿 결투 장면을 연습(B4 K5, 칼)."
+ },
+ "wilhelm_wounded": {
+  "en": "Wilhelm Meister wounded (short-cropped hair, his head bandaged where a sabre blow split his hat, a bandage over the wound between his chest and left arm, his coat sleeve cut open, lying pale on the ground or on a litter, covered with a wide man's greatcoat)",
+  "src": "B4 K5 »Von einem Schuß, der ihn zwischen der Brust und dem linken Arm verwundete, von einem Hiebe, der ihm den Hut spaltete und fast bis auf die Hirnschale durchdrang«; B4 K6 »Der Chirurgus schnitt eben den linken Ärmel auf« »legte den Rock sanft über ihn«; B4 K7 나뭇가지로 엮은 들것(»eine Trage«), 목사관의 넓은 침대.",
+  "rule": "10장 습격 뒤~목사관 요양. 처음엔 필리네의 무릎에 머리를 둔 채(B4 K5), 상처를 해면·이끼와 필리네의 목수건으로 묶음. 11장(B4 K13~)에는 상처가 덜 나은 채 걸어 다님(붕대는 옷 속, 겉으로는 wilhelm_harry의 짧은 머리와 수수한 여행옷). 11장 끝(B4 K20)부터 → 손 붕대 규칙(wilhelm_hamlet 참고). 피를 과하게 그리지 않는다."
+ },
+ "wilhelm_hamlet": {
+  "en": "Wilhelm Meister as Hamlet on stage (short-cropped hair, all in black costume, a black mantle, a white ruff at the neck, a buckle, a hat with a fine feather plume pressed low over his brow, stage make-up)",
+  "src": "B5 K9 »seine schwarze Kleidung unterscheidet ihn schon genug«; B5 K11 »der schöne Federbusch sei verschoben, die Schnalle passe nicht … Philine hatte etwas gegen die Krause einzuwenden, Aurelie viel an dem Mantel auszusetzen … drückte den Hut tiefer ins Gesicht und erneuerte die Schminke«.",
+  "rule": "12장 끝·13장 공연 장면만. 무대 밖(12~13장)에서는 짧은 머리에 수수한 시민 옷. 손의 상처: 11장 끝 B4 K20 아우렐리에의 단검이 엄지 아래 손바닥 두툼한 곳을 지나 생명선을 가르고 새끼손가락 쪽으로 감(»Der Schnitt ging durch den Ballen gerade unter dem Daumen, teilte die Lebenslinie und lief gegen den kleinen Finger aus«) → 12장 앞부분까지 한 손에 흰 아마포 붕대(B5 K1 »zwei kaum geheilten Wunden … eine frische dritte«). 어느 손인지 원전에 없음: 악수하듯 내민 손이라 오른손으로 고정. 무대 이름: B5 K3 »seinen fingierten Namen« — 이름이 원전에 없으므로 글자로 쓰지 않는다."
+ },
+ "wilhelm_boy": {
+  "en": "young Wilhelm as a small boy of the 1760s-70s (about ten years old, in a plain child's coat and breeches), sitting with his little brothers and sisters on small stools",
+  "src": "B1 K2 »vor zwölf Jahren zum Heiligen Christ … in dem neuen, leeren Hause … wies man jedem sein Stühlchen an«; 형제자매 »die Schwestern« (B1 K8); 할아버지가 죽었을 때 열 살(B1 K17 »Ich war zehn Jahre, als der Großvater starb«) 뒤 새 집 → 나이는 ‘열 살 남짓’으로 추정.",
+  "rule": "2장 회상(B1 K2~9). 얼굴 클로즈업 금지, 뒷모습·옆모습으로 무대를 올려다보는 구도. 자라면서(B1 K7~8) 친구들과 직접 연극을 할 때는 열서너 살 소년들, 한 아이는 검은 수염을 그려 붙인 어릿광대(B1 K7 »malte sich einen schwarzen Bart«)."
+ },
+ "mother": {
+  "en": "Wilhelm's mother (a German merchant's wife of the 1770s in a plain house dress, apron and white cap)",
+  "src": "외모 묘사 없음. 인형극을 선물한 사람: B1 K2 »das verwünschte Puppenspiel … das ich euch vor zwölf Jahren zum Heiligen Christ gab«.",
+  "rule": "2장 회상에서는 젊은 어머니(아이를 무대에서 끌어당기는 손짓, B1 K4 »Meine Mutter bemerkte es und zog mich zurück«). 1장 아침 장면은 중년. 얼굴 클로즈업 금지."
+ },
+ "father": {
+  "en": "Wilhelm's father (a prosperous German merchant of the 1770s, middle-aged, in a sober dark coat and a modest wig)",
+  "src": "외모 묘사 없음(상인, 새 집을 지음, B1 K4).",
+  "rule": "작게·옆모습. 12장(B5)에서 죽음은 편지로만 전해지므로 그리지 않는다."
+ },
+ "artillery_lieutenant": {
+  "en": "a young artillery lieutenant of the 1770s (in a plain military coat), handy with tools, building and working the little puppet theatre",
+  "src": "B1 K4 »Ein junger Mann von der Artillerie, mit vielen Talenten begabt, besonders in mechanischen Arbeiten geschickt«; B1 K8 »Unser Artillerielieutenant«.",
+  "rule": "2장 회상만. 얼굴 클로즈업 금지. 군복 색은 원전에 없음 → 수수한 짙은 색."
+ },
+ "mariane_officer": {
+  "en": "Mariane, a young actress with blond hair, dressed for the afterpiece as a young officer (a red uniform coat, a little white satin waistcoat, a plumed hat and a small sword)",
+  "src": "B1 K1 »im Nachspiele, als junger Offizier gekleidet« »Federhut und Degen auf den Tisch warf« »umschlang er die rote Uniform! drückte er das weiße Atlaswestchen an seine Brust!«; 머리: B5 K15 붉은 군복의 장교를 보고 »es war ihre Gestalt, es waren ihre blonden Haare«.",
+  "rule": "1장 첫 장면(극장에서 돌아온 밤)만. 방에 들어오자 깃털 모자와 칼을 탁자에 던짐 → 그 뒤 컷은 모자 없이. 얼굴은 작게·옆모습."
+ },
+ "mariane": {
+  "en": "Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head)",
+  "src": "B1 K11 »In dem neuen weißen Negligè empfing sie ihn«; B1 K17 »im weißen Nachtkleide mit dem roten Band um den Kopf« (빌헬름의 상상), 노르베르크의 쪽지 »Hab ich dir nicht das weiße Negligè darum geschickt«; 노르베르크가 보낸 모슬린 B1 K1 »das Stück Musselin zum Nachtkleide«. 금발: B5 K15.",
+  "rule": "2~3장의 집 장면. 2장에서는 인형 요나탄(→ puppet_stage)을 철사로 움직이며 논다(B1 K3). 노르베르크가 싫어한 ‘검정·초록·갈색 재킷’(»die schwarzgrünbraune Jacke«)은 그리지 않는다. 4장 이후 마리아네는 직접 나오지 않는다(6장 빌헬름의 꿈 B2 K9 »jetzt mit einem Kinde auf dem Arm« 은 흐릿한 꿈 이미지로만, 얼굴 없이)."
+ },
+ "barbara": {
+  "en": "old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap)",
+  "src": "B1 K1 »Die alte Barbara … als alte Dienerin, Vertraute, Ratgeberin, Unterhändlerin und Haushälterin« »die Alte« — 그 밖의 외모 묘사 없음.",
+  "rule": "1~3장. 창가에서 마차 소리를 듣거나 선물 꾸러미(모슬린·리본·사라사·목수건·돈 두루마리)를 펼치는 모습. 얼굴 클로즈업 금지."
+ },
+ "norberg": {
+  "en": "(not drawn)",
+  "src": "B1 K1 »Norberg, ein junger, reicher Kaufmann« — 멀리 있어 편지·꾸러미로만 나옴.",
+  "rule": "1~5권(1권 전체)에 몸소 나오지 않으므로 그리지 않는다. 그의 존재는 선물 꾸러미와 쪽지(→ _props.norberg_note)로만."
+ },
+ "werner": {
+  "en": "Werner, Wilhelm's friend and future brother-in-law (a young German merchant of the 1770s, neat and sober in a plain brown coat, his own hair tied back)",
+  "src": "외모 묘사 없음. 장사를 사랑하는 친구(B1 K10 장사의 노래), 원고를 붙든 빌헬름을 놀림.",
+  "rule": "3장(B1 K10)의 빌헬름 방 장면. 12장의 편지(B5)는 편지만 그린다. 얼굴 클로즈업 금지."
+ },
+ "melina": {
+  "en": "Melina, a young itinerant actor (a slight young man in a worn travelling coat of the 1770s)",
+  "src": "B1 K13 »mit einem Schauspieler davongegangen … der … im Französischen Unterricht gegeben habe«, 사슬에 묶여 끌려옴 »nachdem man ihm vor der Türe die Fesseln abgenommen hatte« — 외모 묘사 없음.",
+  "rule": "3장 관청 장면은 손이 묶인 모습(폭력 묘사 없음). 6장 이후 극단 살림꾼(B2·B3)·13장 의상 담당(B5 K16). 얼굴 클로즈업 금지."
+ },
+ "madame_melina": {
+  "en": "Madame Melina, a young townswoman turned actress (in a plain dress of the 1770s)",
+  "src": "B1 K13 상인의 의붓딸 »so alt wie Ihr ältester Sohn« — 외모 묘사 없음.",
+  "rule": "3장 관청에서 당당히 말하는 모습. 9장(B4 K1)에는 임신해 배가 부름(»die Mißgestalt … durch ihre Schwangerschaft« »die vordere Wackelfalte des verkürzten Rocks«). 10장 습격 뒤 해산했으나 아이를 잃음(B4 K10 »den Verlust ihrer Tochter«) → 11장부터 배가 부르지 않음. 아기를 그리지 않는다."
+ },
+ "inn_stranger": {
+  "en": "a stranger of the 1770s, a travelling gentleman in a plain dark coat and hat",
+  "src": "B1 K17 »ein Unbekannter, der nach einem gewissen Gasthofe fragte« — 외모 묘사 없음.",
+  "rule": "3장 여관에서 펀치를 마시며 이야기하는 장면만. 정체를 암시하지 않는다. 얼굴 클로즈업 금지."
+ },
+ "philine": {
+  "en": "Philine, a lively young actress with blond hair worn loose about her neck, brown eyelashes, a small scar on her forehead (at home: a black mantilla thrown over a not-quite-clean white negligee, a short skirt showing small feet, light little slippers with high heels)",
+  "src": "B2 K4 »Ihre blonden Haare fielen nachlässig aufgelöst um ihren Nacken« »auf ein Paar leichten Pantöffelchen mit hohen Absätzen … eine schwarze Mantille über ein weißes Neglige geworfen, das, eben weil es nicht ganz reinlich war … ihr kurzes Röckchen ließ die niedlichsten Füße von der Welt sehen«; B5 K10 아우렐리에의 말 »Die rechte braune Augenwimper bei den blonden Haaren … die Schramme auf der Stirne«(‘rechte’는 ‘제대로 된’으로 읽음).",
+  "rule": "4장부터. 소풍 길에 밀짚모자를 남에게 줌(B2 K4). 7장 백작 부인이 영국식 모자와 비단 목수건을 줌(B3 K1 »einen englischen Hut und ein seidnes Halstuch«) → 7~8장 성에서는 그것을 쓴 단정한 차림. 10장 습격 뒤 풀밭에 앉아 다친 빌헬름의 머리를 무릎에 받침. 13장(B5 K15) 극단을 떠남. 흉터는 작게(눈에 띄게 그리지 않음)."
+ },
+ "laertes": {
+  "en": "Laertes, a young actor and skilled fencer (an agile young man in a short coat and breeches of the 1770s, a fencing rapier in hand)",
+  "src": "B2 K4 위층 넓은 홀에서 펜싱을 하다가 빌헬름에게 칼을 건넴 »bot der andere mit vieler Artigkeit Wilhelmen das Rapier an«, »er ging niemals«(늘 뛰어다님) — 외모 묘사 없음.",
+  "rule": "4장부터. 9장 성 큰 홀 창가에 팔을 괴고 들판을 봄(B4 K1). 10장 숲길에서는 좋은 엽총을 지녔고(B4 K4 »eine gute Flinte«) 습격 때 가볍게 다침(B4 K5 »den leicht verwundeten Laertes«). 얼굴 클로즈업 금지."
+ },
+ "friedrich": {
+  "en": "Friedrich, Philine's blond serving boy (a lad of the 1770s in a white jacket, sometimes with a hairdresser's apron tied round him)",
+  "src": "B2 K7 »Friedrich, der blonde Knabe, der Philinen aufzuwarten pflegte«; B2 K4 필리네의 심부름 소년 »ein Knabe, der eine Frisierschürze umgegürtet und ein weißes Jäckchen anhatte«; B4 K4 »Friedrich der Blonde trug die Flinte des Laertes«.",
+  "rule": "4~6장, 8장(B3 K9 성 담을 넘다 붙잡힘), 10장 숲길. 6장(B2 K14) 질투로 주먹을 쥐고 우는 장면."
+ },
+ "mignon": {
+  "en": "Mignon, a strange child of twelve or thirteen whom one cannot at first tell for boy or girl (a slender, well-built body, a brownish complexion under stage rouge, long black hair wound round her head in curls and braids, a sharp dark sidelong glance, a remarkably fine nose, a mouth held too tightly closed; in a short silk waistcoat with slashed Spanish sleeves and long close-fitting breeches with puffs)",
+  "src": "B2 K4 »Ein kurzes seidnes Westchen mit geschlitzten spanischen Ärmeln, knappe lange Beinkleider mit Puffen … Lange schwarze Haare waren in Locken und Zöpfen um den Kopf gekräuselt und gewunden … ob er sie für einen Knaben oder für ein Mädchen erklären sollte … Mit einem scharfen schwarzen Seitenblick« »Er schätzte sie zwölf bis dreizehn Jahre; ihr Körper war gut gebaut … ihre Stirne geheimnisvoll, ihre Nase außerordentlich schön, und der Mund … für ihr Alter zu sehr geschlossen … Ihre bräunliche Gesichtsfarbe konnte man durch die Schminke kaum erkennen«; B2 K5 »eine schöne braune, obgleich nur von wenigem Rot erhöhte Gesichtsfarbe«.",
+  "rule": "5장~6장 앞부분(재단사가 새 옷을 짓기 전)의 옷. 인사는 오른손을 가슴에, 왼손을 이마에 대고 깊이 숙임(B2 K4). 5장 줄타기 패 우두머리에게 머리채를 잡혀 끌려나옴(때리는 순간은 그리지 않음). 5장 밤의 달걀 춤(B2 K8): 바닥에 깐 양탄자, 네 귀퉁이에 촛불 넷, 달걀 바구니, 눈을 천으로 가리고 캐스터네츠, 구석에 바이올린 켜는 하인. 6장부터는 mignon_sailor."
+ },
+ "mignon_sailor": {
+  "en": "Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons",
+  "src": "B2 K9 »Sie brachte graues Tuch und blauen Taffet und erklärte …, daß sie ein neues Westchen und Schifferhosen, wie sie solche an den Knaben in der Stadt gesehen, mit blauen Aufschlägen und Bändern haben wolle … Mignon, begierig, seine Farbe zu tragen« (빌헬름의 회색·하늘색).",
+  "rule": "6장 재단사 장면 뒤~13장. 7장 치터를 타며 노래(B3 K1 »die Töne einer Zither«). 10장 숲길: 어깨에 사냥칼(»stolz auf den Hirschfänger«), 모자에 마리아네의 진주 목걸이를 감음(»Um ihren Hut hatte sie die Perlenschnur gewunden«); 습격 뒤 흐트러진 피 묻은 머리로 빌헬름의 발치에 무릎 꿇음(B4 K5 »mit zerstreuten, blutigen Haaren«); 10장 뒷부분은 오른팔을 삼각건에 걸고 다님(B4 K10 »ihr rechter Arm verrenkt … den Arm in der Binde tragen«). 13장 첫 장면: 탬버린을 두드리며 펠릭스와 뛰놂(B5 K12). 13장 불이 난 뒤 옷이 탔으나 다시 같은 모양의 옷을 고집함(B5 K15 »bestand … auf ihrer alten Tracht«) → 겉모습은 그대로. 내력·혈연을 암시하는 것을 그리지 않는다."
+ },
+ "rope_master": {
+  "en": "the master of the rope-dancing troupe (a coarse, burly showman of the 1770s with a whip-handle in his fist)",
+  "src": "B2 K4 »den Herrn der Seiltänzergesellschaft, der das interessante Kind bei den Haaren aus dem Hause zu schleppen bemüht war und mit einem Peitschenstiel«; 행렬에서 말을 탄 흥행주 »der Entrepreneur zu Pferde«.",
+  "rule": "5장. 때리는 순간 대신 빌헬름이 그의 가슴팍을 움켜잡는 순간으로. 얼굴 클로즈업 금지."
+ },
+ "old_actor": {
+  "en": "the blustering old actor (an elderly German player of the 1770s in a plain old-fashioned coat and wig), with his two grown-up daughters (young actresses in plain dresses)",
+  "src": "B2 K7 »einen ältlichen Mann … Die Töchter waren seit der Zeit herangewachsen; der Alte aber hatte sich wenig verändert. Dieser spielte gewöhnlich die gutmütigen, polternden Alten«.",
+  "rule": "5~6장에 등장, 13장까지. 얼굴 클로즈업 금지."
+ },
+ "pedant": {
+  "en": "the Pedant, a poor down-at-heel scholar-actor (a gaunt figure in a threadbare greyish-brown coat patched at the elbows, shabby breeches, a badly powdered, stiff, miserable wig)",
+  "src": "B2 K7 »Ein kümmerlich armer Teufel, den man an seinem verschabten, graulich-braunen Rocke und an seinen übelkonditionierten Unterkleidern für einen Magister … eine übelgepuderte, aber übrigens sehr steife Perücke«; B3 K1 »eine hagre Figur … in einem abgetragenen, auf dem Ellbogen mit Fleckchen besetzten Rocke; eine kümmerliche Perücke«.",
+  "rule": "5장부터. 8장(B3 K9)에는 새 갈색 저고리가 밀가루처럼 하얗게 더럽혀진 모습(»seinen neuen braunen Rock über und über weiß … bestäubt«)."
+ },
+ "boat_stranger": {
+  "en": "a well-made man whose dress and venerable air make him look like a clergyman (a plain dark coat of the 1770s, a modest hat)",
+  "src": "B2 K9 »Ein wohlgebildeter Mann stieg in das Schiff, den man an seiner Kleidung und seiner ehrwürdigen Miene wohl für einen Geistlichen hätte nehmen können«.",
+  "rule": "6장 뱃놀이·강가 산책 장면만. 정체를 암시하지 않는다. 얼굴 클로즈업 금지."
+ },
+ "harper": {
+  "en": "the old Harper (a slender old man, a bald crown ringed with a little grey hair, large blue eyes looking out gently under long white eyebrows, a well-shaped nose, a long white beard that leaves the lips free, a long dark-brown robe covering him from neck to feet; a harp)",
+  "src": "B2 K11 »Sein kahler Scheitel war von wenig grauen Haaren umkränzt, große blaue Augen blickten sanft unter langen weißen Augenbrauen hervor. An eine wohlgebildete Nase schloß sich ein langer weißer Bart an, ohne die gefällige Lippe zu bedecken, und ein langes dunkelbraunes Gewand umhüllte den schlanken Körper vom Halse bis zu den Füßen«.",
+  "rule": "6장부터 13장까지 같은 모습. 6장 다락방(→ harper_garret)에서는 초라한 침대에 걸터앉아 하프를 탐. 10장 숲길: 긴 옷자락을 허리띠에 걷어 넣고 마디 진 지팡이를 짚음, 하프는 마차에(B4 K4 »Sein langes Kleid war in den Gürtel gesteckt … Er stützte sich auf einen knotigen Stab«); 습격 뒤 망가진 하프를 나무에 기대 둠(B4 K5). 13장 불 뒤에는 하프가 타 없어지고 새 하프를 받음(B5 K15). 13장 목사가 수염과 긴 옷(»seinen Bart und seine Kutte«)을 벗기려 한다고 말할 뿐이므로 1권 안에서는 늘 수염·긴 옷. 내력을 암시하지 않는다."
+ },
+ "stallmeister": {
+  "en": "the Count's master of the horse (a gentleman's servant of the 1770s in riding coat and boots)",
+  "src": "B2 K14 »dem Stallmeister des Grafen«, B3 K3 등불을 든 마부를 앞세우고 옴 — 외모 묘사 없음.",
+  "rule": "6~8장. 얼굴 클로즈업 금지."
+ },
+ "count": {
+  "en": "the Count (a German nobleman of the 1770s-80s in a fine dark coat with embroidered waistcoat, a powdered wig, a commanding, instructive manner)",
+  "src": "B3 K1 극단을 하나하나 지적함 »was er an seiner Figur und Stellung zu bessern habe« — 외모 묘사 없음.",
+  "rule": "7~9장. 8장 실내복 장면(B3 K10)에서는 문가에 꼼짝 않고 서 있는 모습(»unbeweglich in der Türe«), 그림자 속. 얼굴 클로즈업 금지."
+ },
+ "countess": {
+  "en": "the Countess (a young, beautiful, graceful noblewoman of the 1770s-80s with a modest, almost shy bearing and beautiful eyes, in an elegant silk gown, rings on her fingers)",
+  "src": "B3 K1 »Ihre Schönheit, Jugend, Anmut, Zierlichkeit und feines Betragen … mit einer gewissen Schamhaftigkeit, ja … Verlegenheit«; B3 K6 »Die schönen Augen der Gräfin«; B3 K12 »steckte noch einige Ringe an die Finger«. 머리색·눈색 없음.",
+  "rule": "7장 여관에서 처음, 7~8장 성. 7장 아침 장면(B3 K5)은 미용사가 머리를 올리는 중(»die sich eben frisieren ließ«). 8장 끝(B3 K12): 책상의 반지 상자, 손목의 팔찌 잠금쇠(빌헬름 이름의 머리글자가 다이아몬드로 박힘, »Armschloß … die Anfangsbuchstaben seiner Namen in brillantenen Zügen«) → _props.countess_ring. 머리색을 정하지 않는다: 머리는 분을 뿌려 올린 시대 머리로, 얼굴은 작게·옆모습."
+ },
+ "baron": {
+  "en": "the Baron (a German nobleman of the 1770s-80s, an amateur playwright, in a fine coat and powdered wig)",
+  "src": "B3 K2~; 말에서 떨어져 발을 다침 B3 K3 »der Baron mit dem Pferde gestürzt sei, sich am Fuße stark beschädigt habe«, B3 K4 »der geführt herbeihinkte« — 외모 묘사 없음.",
+  "rule": "7장 성에 도착한 무렵은 부축받아 절뚝임. 얼굴 클로즈업 금지."
+ },
+ "baroness": {
+  "en": "the Baroness (a lively, mischievous noblewoman of the 1770s-80s in an elegant gown, powdered hair)",
+  "src": "외모 묘사 없음. B3 K5 몰래 지갑(영국식 서류 지갑)을 넣어 줌 »ein schönes englisches Portefeuille«; B3 K10 빌헬름에게 백작의 실내복을 입힘.",
+  "rule": "7~8장. 얼굴 클로즈업 금지."
+ },
+ "jarno": {
+  "en": "Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat)",
+  "src": "B3 K4 »Ein Herr, der neben dem Grafen stand, den man für einen Offizier hielt, ob er gleich keine Uniform anhatte … Große, hellblaue Augen leuchteten unter einer hohen Stirne hervor, nachlässig waren seine blonden Haare aufgeschlagen, und seine mittlere Statur zeigte ein sehr wackres, festes und bestimmtes Wesen«; »Er habe den Charakter als Major«.",
+  "rule": "7~8장. 8장(B3 K11) 말 탄 장교와 얼싸안는 장면은 멀리서. 다른 정체를 암시하지 않는다."
+ },
+ "prince": {
+  "en": "the Prince (a German prince commanding an army in wartime, in a general's uniform of the 1770s-80s, surrounded by generals and staff officers)",
+  "src": "B3 K8 »Endlich war der Prinz angekommen; die Generalität, die Stabsoffiziere und das übrige Gefolge« — 외모 묘사 없음. 프랑스 연극을 좋아함(B3 K1).",
+  "rule": "8장 서막 공연의 관객석 맨 앞. 작게, 얼굴 클로즈업 금지."
+ },
+ "amazone": {
+  "en": "the beautiful Amazon (a young noblewoman on a white horse, with gentle, noble, quiet, compassionate features, wrapped in a wide man's greatcoat borrowed against the cool evening air; when she takes it off, a fine slender figure in a riding dress)",
+  "src": "B4 K6 »auf einem Schimmel reitend, ein Frauenzimmer … die schöne Amazone« »die sanften, hohen, stillen, teilnehmenden Gesichtszüge« »Ein weiter Mannsüberrock verbarg ihm ihre Gestalt; sie hatte ihn … gegen die Einflüsse der kühlen Abendluft, von einem ihrer Gesellschafter geborgt« »als der Überrock fiel, von ihrer schönen Gestalt überrascht«; 빛에 싸인 환영 »als sei ihr Haupt mit Strahlen umgeben«. 머리색·눈색·옷 색 없음.",
+  "rule": "10장 습격 날 저녁만(11·12장 회상 B5 K3도 같은 모습). 덤불에서 백마를 타고 나와 말에서 내림 → 외투를 벗어 빌헬름에게 덮어 줌. 빛은 빌헬름의 환각으로 은은한 저녁빛만(영화 같은 역광 테두리 금지). 얼굴은 작게·옆모습. 이름·신분을 쓰지 않는다."
+ },
+ "uncle": {
+  "en": "the Amazon's elderly uncle (a dry, serious old gentleman of the 1770s-80s in a travelling coat and hat)",
+  "src": "B4 K6 »von einem ältlichen Herrn … begleitet« »dem alten Herrn, der noch immer trocken dabeistand« »Lieber Oheim«.",
+  "rule": "10장. 기마 신사들·마부·하인·후사르 한 무리와 마차 몇 대가 뒤따름(»Reitknechte, Bedienten und ein Trupp Husaren«). 얼굴 클로즈업 금지."
+ },
+ "surgeon": {
+  "en": "the surgeon (a stocky man of the 1770s with rough manners but a light hand, carrying a small case and a leather bag of instruments)",
+  "src": "B4 K6 »ein Mann von untersetzter Gestalt … An dem Kästchen, das er in der Hand hatte, und an der ledernen Tasche mit Instrumenten erkannte man ihn bald für einen Wundarzt. Seine Manieren waren mehr rauh als einnehmend, doch seine Hand leicht«.",
+  "rule": "10장 숲속 풀밭(소매를 자르고 총알을 빼냄). 목사관의 의사(B4 K9)는 다른 사람이지만 원전이 구별해 묘사하지 않음 → 목사관 장면은 수수한 시골 외과의로 따로 그린다."
+ },
+ "huntsman": {
+  "en": "a mounted huntsman in a nobleman's service (in a plain hunting coat and boots of the 1770s-80s)",
+  "src": "B4 K7 »unter Anführung eines reitenden Jägers, den die Herrschaft zurückgelassen hatte«; B4 K9 돈주머니를 맡기고 떠남.",
+  "rule": "10장. 얼굴 클로즈업 금지."
+ },
+ "serlo": {
+  "en": "Serlo, the director of a large theatre company (a lively, quick man of the 1770s-80s in a good coat, his own hair dressed and powdered)",
+  "src": "외모 묘사 없음(B4 K13 »Serlo empfing ihn mit offenen Armen«, 음악을 사랑해 매주 음악회를 엶 B4 K14).",
+  "rule": "11~13장. 얼굴 클로즈업 금지."
+ },
+ "aurelie": {
+  "en": "Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s)",
+  "src": "B4 K13 »einen entschiedenen Zug des Kummers … der ihrem geistreichen Gesicht noch ein besonderes Interesse gab«; 머리색·눈색 없음.",
+  "rule": "11장부터. 늘 단검을 주머니에 지님(→ _props.aurelie_dagger). 11장 창가에서 별하늘을 보며 우는 장면(B4 K14). 13장(B5 K16) 병이 깊어짐. 얼굴은 작게·옆모습."
+ },
+ "felix": {
+  "en": "Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s)",
+  "src": "B4 K15 »ungefähr drei Jahre alt … um die offnen Augen und das volle Gesicht kräuselten sich die schönsten goldnen Locken, an einer blendendweißen Stirne zeigten sich zarte, dunkle, sanftgebogene Augenbrauen, und die lebhafte Farbe der Gesundheit glänzte auf seinen Wangen«; B4 K14 »schön wie die Sonne«.",
+  "rule": "11장(바닥에 앉아 장난감을 흩뜨림)~13장. 13장 첫 장면 미뇽과 탬버린·노래(B5 K12). 어디서 온 아이인지 암시하지 않는다(부모를 그리지 않음)."
+ },
+ "ghost": {
+  "en": "the Ghost of Hamlet's father on stage (a tall, noble figure in armour that looks heavy yet moves lightly with a soundless step, a helmet with the visor lowered, behind which only deep-set eyes beside a well-shaped nose can be glimpsed; at the end a light, grey, transparent gauze rising like vapour from the trap-door and drawing him down)",
+  "src": "B5 K11 »die edle, große Gestalt, der leise, unhörbare Tritt, die leichte Bewegung in der schwer scheinenden Rüstung« »zwischen das niedergelassene Visier hinein, konnte aber nur tiefliegende Augen neben einer wohlgebildeten Nase erblicken« »ein leichter, grauer, durchsichtiger Flor, der wie ein Dampf aus der Versenkung zu steigen schien, legte sich über ihn weg und zog sich mit ihm hinunter«; »Der Teufel steckt in dem Harnische«.",
+  "rule": "12장 끝·13장 첫 공연만. 투구 안 얼굴은 절대 보이지 않는다(그림자 속 눈자리만). 누구인지 암시하지 않는다."
+ },
+ "white_cloaked_figures": {
+  "en": "two tall figures in white cloaks and hoods, indistinguishable from each other, standing in the wings",
+  "src": "B5 K11 »sah man nur zwei große Männer in weißen Mänteln und Kapuzen in den Kulissen stehen«; B5 K12 »zwei große Figuren in weißen Mänteln und Kapuzen … die man voneinander nicht unterscheiden können«.",
+  "rule": "13장 회상 또는 12장 공연 장면의 무대 옆. 얼굴 없음."
+ },
+ "officer_in_red": {
+  "en": "a young officer in a red uniform coat and white breeches, his face turned away",
+  "src": "B5 K15 »in den Armen eines jungen Offiziers … der eine rote Uniform und weiße Unterkleider anhatte, dessen abgewendetes Gesicht sie aber nicht sehen konnten … nur schien ihm der gegenwärtige Offizier etwas größer zu sein«.",
+  "rule": "13장 필리네 방 장면만, 문틈으로 뒷모습. 얼굴을 절대 보이지 않고 정체를 암시하지 않는다(마리아네로도, 다른 누구로도 그리지 않음)."
+ },
+ "country_pastor": {
+  "en": "a sensible country clergyman of the 1770s-80s (in a plain black coat with white bands, his own grey-touched hair)",
+  "src": "B5 K16 마음 병자를 돌보는 »Geistlicher«, 하프 타는 노인을 맡음 — 외모 묘사 없음. 그를 찾아오는 의사는 »ein ältlicher Mann … bei einer schwächlichen Gesundheit«.",
+  "rule": "13장 끝. 얼굴 클로즈업 금지."
+ },
+ "mariane_room": {
+  "en": "Mariane's room in a modest town lodging of the 1770s: a small table with a gift of fine muslin and half-unrolled coloured ribbons glowing in ceremonially lit candles, a bed behind curtains, a window to the street, a staircase outside the door",
+  "src": "B1 K1 »Das Nesseltuch, durch die Farbe der halbaufgerollten Bänder belebt, lag wie ein Christgeschenk auf dem Tischchen; die Stellung der Lichter erhöhte den Glanz der Gabe« »auf der Treppe« »ans Fenster«; B1 K17 »hinter ihren Vorhängen«.",
+  "rule": "1~3장 밤 장면. 촛불 빛만(불꽃 효과 가능)."
+ },
+ "mariane_house": {
+  "en": "the square before Mariane's house at night: tall trees, a bench, the house door with a brass knocker ring and a worn threshold, travelling musicians with clarinets, horns and bassoons under the trees, a white house further off",
+  "src": "B1 K17 »Hohe Bäume zierten den Platz vor ihrem Hause, darunter stellte er seine Sänger; er selbst ruhte auf einer Bank« »Er küßte den messingen Ring, womit man an ihre Türe pochte, er küßte die Schwelle« »an einem weißen Hause vorbeistreifen«, »Klarinetten, Waldhörner und Fagotte«.",
+  "rule": "3장 밤. 어두운 형체가 문에서 나오는 것은 멀리 흐릿한 그림자로만."
+ },
+ "puppet_stage": {
+  "en": "the children's puppet theatre built into a doorway between two rooms of a new merchant's house at Christmas: a portal rising in the doorway, a mysterious half-transparent curtain that rolls up, behind it a backdrop of a temple painted bright red; marionettes on wires — King Saul in a black velvet coat with a golden crown, Jonathan with a smooth chin in yellow-and-red clothes and a turban, the prophet Samuel with a little breastplate and a coat of shot taffeta, tiny David and huge Goliath; a cloth hanging below the stage; the children on little stools in front",
+  "src": "B1 K2 »vor einer Türe … die aus einem andern Zimmer hereinging … Es baute sich ein Portal in die Höhe, das von einem mystischen Vorhang verdeckt war … hinter der halb durchsichtigen Hülle … der Vorhang rollte in die Höhe und zeigte eine hochrot gemalte Aussicht in den Tempel«; B1 K3 »König Saul im schwarzen Samtrocke mit der goldenen Krone … Jonathan, sein glattes Kinn, sein gelb und rotes Kleid und der Turban … am Drahte … Samuel … das Brustschildchen … der Schillertaft des Leibrocks … David war ihr zu klein und Goliath zu groß«; B1 K4 »Ich hub den untern Teppich auf und guckte zwischen dem Gestelle durch … in einen Schiebkasten packte«.",
+  "rule": "2장 회상. 같은 인형들이 2장 마리아네의 방에도 나온다(B1 K3, 마리아네가 요나탄을 쥠)."
+ },
+ "wilhelm_room": {
+  "en": "Wilhelm's room in his father's house: bed curtains drawn up in great folds and fastened with tassels like a throne canopy, a carpet in the middle of the floor and a finer one on the table, books and implements arranged like a Dutch still life, manuscripts",
+  "src": "B1 K15 »Seine Bettvorhänge waren in große Falten aufgezogen und mit Quasten befestigt, wie man Thronen vorzustellen pflegt; er hatte sich einen Teppich in die Mitte des Zimmers und einen feinern auf den Tisch anzuschaffen gewußt; seine Bücher und Gerätschaften legte und stellte er … so, daß ein niederländischer Maler gute Gruppen zu seinen Stilleben hätte herausnehmen können«; B1 K10 원고를 뒤적임.",
+  "rule": "3장. 4장 첫머리(B2 K2) 같은 방의 난로에서 원고·옛 기념품을 태움(→ _props)."
+ },
+ "river_town": {
+  "en": "a cheerful little country town in a fertile plain at the foot of the mountains on a gentle river: an inn on the market square, another inn on the side of the square, workmen putting up a wooden scaffold for the rope-dancers hung with tapestries at the back, slack rope and tight rope stretched on trestles, the square full of people and the windows full of spectators",
+  "src": "B2 K3 »am Fuße des Gebirges in einer schönen und fruchtbaren Ebene, an einem sanften Flusse, im Sonnenscheine ein heiteres Landstädtchen«; B2 K4 »in einem Wirtshause auf dem Markte« »das Fenster eines an der Seite des Platzes stehenden andern Gasthauses« »das Gerüst aufgeschlagen und den Hintergrund mit aufgehängten Teppichen geziert … das Schlappseil an die Pfosten befestigt und das straffe Seil über die Böcke gezogen«.",
+  "rule": "4~6장. 여관 위층에 넓은 홀(B2 K4 펜싱 »auf dem weiten Vorsaale«)."
+ },
+ "harper_garret": {
+  "en": "a bare garret chamber under the roof of a poor inn in a remote corner of the little town: a wretched bed, the only furniture",
+  "src": "B2 K13 »an ein schlechtes Wirtshaus in einem entfernten Winkel des Städtchens und in demselben die Treppe hinauf bis auf den Boden … aus einer Kammer« »ein schlechtes Bette, den einzigen Hausrat dieser armseligen Wohnung«.",
+  "rule": "6장. 하프 타는 노인이 침대에 걸터앉아 탐."
+ },
+ "count_new_castle": {
+  "en": "the Count's new palace on a hill, lit up on every storey so that one can count its windows, with lit side wings, kitchen fires glowing in an outbuilding, servants with candles on the main staircase; a village and its inn below",
+  "src": "B3 K3 »der durch alle Stockwerke erleuchtete Palast des Grafen, der ihnen von einem Hügel entgegenglänzte, so daß sie die Fenster zählen konnten … alle Fenster der Seitengebäude erhellet … Um die Küchenfeuer in einem Seitengebäude … Bediente mit Lichtern auf die Treppe des Hauptgebäudes«.",
+  "rule": "7~9장. 도착한 밤은 큰비(B3 K3 »Ein starker Regen«) → 비 효과."
+ },
+ "count_old_castle": {
+  "en": "the Count's old rear castle, uninhabited since his father built the new one: reached by a bumpy lane between two walls, a courtyard and a long vaulted gateway, old towers dark in the rain and wind; inside, a large hall joined to the new castle by a gallery, where a small theatre is set up",
+  "src": "B3 K3 »durch einen holperichten Weg zwischen zwei Mauern in das alte, hintere Schloß … welches unbewohnt dastand, seit der Vater des Grafen das vordere gebaut hatte. Teils im Hofe, teils unter einem langen, gewölbten Torwege … grauerlich waren die alten Türme und Höfe«; B3 K4 »einen großen Saal … der noch zum alten Schlosse gehörte, durch eine Galerie mit dem neuen verbunden war und worin ein kleines Theater sehr wohl aufgestellt werden konnte«.",
+  "rule": "7~9장. 도착한 밤은 비·바람, 배우들이 어둠 속에 떨며 기다림."
+ },
+ "beech_clearing": {
+  "en": "a large, gently sloping forest meadow on a height, surrounded and shaded by fine beech trees, a walled-in spring, and on the other side a far view through ravines and wooded ridges to villages and mills in the valleys, little towns on the plain and distant mountains; the players' carriages and horses at the edge, a small campfire",
+  "src": "B4 K4 »an den schönen Buchen, die ihn umgaben und bedeckten. Eine große, sanft abhängige Waldwiese lud zum Bleiben ein; eine eingefaßte Quelle … durch Schluchten und Waldrücken eine ferne, schöne und hoffnungsvolle Aussicht. Da lagen Dörfer und Mühlen in den Gründen, Städtchen in der Ebene, und neue, in der Ferne eintretende Berge … machten ein Feuer an«.",
+  "rule": "10장. 한낮 소풍 → 습격(총성, 무장한 사람들; 폭력은 멀리·작게) → 저녁(아마존 일행). 모닥불 효과는 소풍 장면에만."
+ },
+ "village_parsonage": {
+  "en": "a village parsonage of the 1770s-80s where the wounded Wilhelm lies: a plain room with a wide old marriage bed",
+  "src": "B4 K7~9 »im Pfarrhaus … ward ihm ein weites Ehebette«; 그 전 마을 여관은 »Die einzige, kleine Stube des Hauses war von Menschen vollgepfropft: einige lagen auf der Streue, andere hatten die Bänke eingenommen, einige sich hinter den Ofen gedrückt«.",
+  "rule": "10장 습격 뒤."
+ },
+ "serlo_house": {
+  "en": "Serlo and Aurelie's house in a large commercial city: a drawing room where musicians gather for a weekly concert, a side room with a window onto the starry sky, Aurelie's room with a cupboard holding linen, a child's toys on the floor",
+  "src": "B4 K13 큰 상업 도시; B4 K14 »Virtuosen, die sich bei Serlo gewöhnlich einmal die Woche zu einem kleinen Konzerte versammelten« »in ein Seitenzimmer … ans Fenster trat und den gestirnten Himmel anschaute«; B4 K20 »Sie eilte nach ihrem Schranke, holte Leinwand«.",
+  "rule": "11~13장. 13장(B5 K14~15) 이 도시에서 불이 남 → 불·불티 효과는 그 장면에만."
+ },
+ "serlo_theatre": {
+  "en": "Serlo's theatre during 'Hamlet': a full house of spectators, a throne for the King and Queen with the court around it, a Gothic hall set and a dark winter-night set, a trap-door in the stage floor, wings with painted flats, a back door usually blocked with scenery; after the play, a room full of candles where the actors feast still in costume",
+  "src": "B5 K11 »er sah das volle Haus vor sich« »am Throne … wo König und Königin schon von ihrem Hofe« »in der schauerlichen dramatischen Winternacht« »aus der Versenkung«; B5 K12 »zu einer hintern Türe, die sonst immer mit Dekorationen verstellt sei, diesen Abend aber, weil man den gotischen Saal gebraucht, frei geworden«; 잔치: 앱 13장 첫 문단(B5 K12).",
+  "rule": "12장 끝·13장. 촛불·무대 등불 빛만."
+ },
+ "_props": {
+  "mariane_kerchief": {
+   "en": "Mariane's fine silk neckerchief",
+   "src": "B1 K17 »Er fühlte nach dem Halstuch, das er von ihr mitgenommen hatte, es war vergessen, es steckte im vorigen Kleide« → 쪽지가 그 안에서 떨어짐; B2 K2 불태우다 남긴 것 »eine Perlenschnur und ein flornes Halstuch«; B4 K2 »Das schöne seidne Halstuch, das gerettete Andenken Marianens, lag nur locker geknüpft unter der nesseltuchnen Krause«; B5 K16 »das Halstuch hatte sie [Mignon] schon«.",
+   "rule": "3장: 빌헬름이 마리아네의 집에서 가져와 옷 주머니에 둠(입술에 대는 순간 쪽지가 떨어짐). 4장: 불태우지 않고 남김. 9~10장: 해리 왕자 차림의 주름 깃 아래 느슨하게 맴. 11~12장: 언급 없음(그리지 않거나 빌헬름 쪽). 13장(B5 K16) 떠날 때는 이미 미뇽이 가지고 있음 → 13장 끝 미뇽 곁에. 색은 원전에 없음 → 엷은 빛깔 하나로 고정."
+  },
+  "norberg_note": {
+   "en": "a small folded note in a man's hand",
+   "src": "B1 K17 »Das Rauschen eines Zettels, der herausfiel … ›So hab ich dich lieb, kleiner Narre! … Schick mir deine Zettel immer durch die alte Sibylle‹«.",
+   "rule": "3장 끝(새벽, 빌헬름 집)에서 목수건에서 떨어짐. 글자를 읽을 수 있게 그리지 않는다. 4장 첫머리 이후로는 나오지 않음."
+  },
+  "pearl_string": {
+   "en": "a string of pearls that was Mariane's",
+   "src": "B2 K2 불태우다 남김 »noch eine Perlenschnur … übrig«; B4 K4 »Um ihren Hut hatte sie die Perlenschnur gewunden, die Wilhelm von Marianens Reliquien übrigbehalten hatte«; B5 K16 »Sie bat ihn um die Perlenschnur Marianens, die er dem lieben Geschöpf nicht versagen konnte«.",
+   "rule": "4장 빌헬름이 남김. 10장 숲길 미뇽의 모자에 감김(습격 뒤 흐트러짐은 그리지 않아도 됨). 13장 끝 빌헬름이 미뇽에게 줌 → 그 뒤 미뇽의 것."
+  },
+  "relics_burned": {
+   "en": "a bundle of old love tokens and manuscripts burning in a stove",
+   "src": "B2 K2 »diese so lange bewahrten Heiligtümer nacheinander in Rauch und Flamme vor sich aufgehen … mit den dichterischen Versuchen seiner Jugend das abnehmende Feuer wieder aufzufrischen«.",
+   "rule": "4장 첫 장면만(불꽃 효과). 진주 목걸이와 얇은 목수건은 불 밖에 남겨 둔다."
+  },
+  "youth_dagger": {
+   "en": "an old dagger from an armoury, thrust into a silk sash",
+   "src": "B1 K15 »eine seidene Schärpe um den Leib, und er soll manchmal einen Dolch, den er sich aus einer alten Rüstkammer zugeeignet, in den Gürtel gesteckt«.",
+   "rule": "3장 빌헬름 방의 회상만."
+  },
+  "countess_purse": {
+   "en": "a hand-knitted purse holding gold ducats",
+   "src": "B4 K1 »Dabei halten Sie ja den Beutel in Ehren. Die Damen haben ihn selbst gestrickt«; B4 K2 »die schönen Dukaten der Gräfin in der Tasche«. 그 전 B3 K5 남작 부인의 »englisches Portefeuille«.",
+   "rule": "9장. 작게."
+  },
+  "countess_ring": {
+   "en": "a ring showing under a crystal a little shield finely plaited from hair, set with stones",
+   "src": "B3 K12 »einen Ring heraus, der unter einem Kristall ein schön von Haaren geflochtenes Schild zeigte und mit Steinen besetzt war« »›Besitz ich … in dem kostbaren Ringe denn wirklich Ihre Haare?‹ ›Ja‹«.",
+   "rule": "8장 끝 백작 부인이 반지 상자에서 꺼내 줌. 그 뒤 빌헬름이 손가락에 끼었는지 원전에 없음 → 9장 이후 그리지 않는다(필요하면 손바닥 위 작은 물건으로). 머리카락 색을 정하지 않는다(작게)."
+  },
+  "amazone_greatcoat": {
+   "en": "a wide man's greatcoat",
+   "src": "B4 K6 »Ein weiter Mannsüberrock … von einem ihrer Gesellschafter geborgt« »legte den Rock sanft über ihn«; B4 K11 »in dem Überrock hatte er ein Zettelchen gefunden, worin man sich … nach dem Befinden eines Oheims erkundigte«.",
+   "rule": "10장: 아마존 → 빌헬름 위에 덮임, 들것·목사관 침대까지. 그 뒤 빌헬름이 간직함(10장 뒷부분 주머니에서 쪽지를 찾음, 글자는 읽히지 않게). 색은 원전에 없음 → 짙은 색 하나로 고정."
+  },
+  "hirschfaenger": {
+   "en": "a large hunting knife on an embroidered shoulder strap",
+   "src": "B4 K4 »Man kaufte große Hirschfänger und hing sie an wohlgestickten Riemen über die Schultern«; 미뇽 »stolz auf den Hirschfänger«; B4 K10 »seinen Hirschfänger gezogen … auf die Freibeuter zugehauen«.",
+   "rule": "10장(숲길·습격)만. 습격 장면에서 칼날에 피를 그리지 않는다."
+  },
+  "aurelie_dagger": {
+   "en": "a bare, needle-sharp dagger and its sheath",
+   "src": "B4 K16 »mit einem bloßen Dolch in der Hand … Serlo die Scheide … auf den Boden warf … spitz und scharf wie Nadel und Messer« »verwahrte den Dolch sorgfältig in der Scheide und steckte ihn zu sich«; B4 K20 »riß den Dolch blitzgeschwind heraus und fuhr mit Spitze und Schneide ihm rasch über die Hand weg … Sie nahm ihr Schnupftuch und umwickelte seine Hand«.",
+   "rule": "11장: 남매가 다툼(아우렐리에가 칼을 높이 듦) → 칼집에 넣어 지님 → 11장 끝 빌헬름의 손을 그음(긋는 순간보다 손수건으로 감싸는 순간으로). 12장 이후 아우렐리에의 주머니 속(보이지 않게). 피는 손수건에 번진 작은 얼룩만."
+  },
+  "ghost_veil": {
+   "en": "a grey gauze veil with words embroidered in black letters along its hem",
+   "src": "B5 K11 »ein leichter, grauer, durchsichtiger Flor« (유령이 가라앉을 때); B5 K13 »der Schleier des Geistes, den er auf seinem Bette fand … Es war ein grauer Flor, an dessen Saum er eine Schrift mit schwarzen Buchstaben gestickt sah … ›Zum ersten- und letztenmal! Flieh! Jüngling, flieh!‹«; B5 K16 »Dagegen steckte sie ihm den Schleier des Geistes in den Mantelsack«.",
+   "rule": "12장 끝 공연: 무대 밑에서 연기처럼 피어올라 유령을 덮음. 13장 아침: 빌헬름의 침대 위에 놓인 천(가장자리의 검은 수 글씨는 읽히지 않는 작은 무늬로; 문장은 본문이 맡음). 13장 끝: 미뇽이 빌헬름의 여행 가방에 넣음."
+  },
+  "slippers": {
+   "en": "a pair of dainty high-heeled slippers set on a table",
+   "src": "B5 K10 침대 앞에 놓인 필리네의 실내화(B5 K5 필리네의 »Pantoffeln«, 굽 »Absätzchen«); 침대는 비어 있었고 »er setzte die Pantoffeln auf seinen Tisch … mit den allerliebsten Stelzchen«.",
+   "rule": "12장(공연 전날 밤)만. 필리네의 것(B2 K4의 굽 높은 실내화)과 같은 모양."
+  },
+  "tambourine": {
+   "en": "a tambourine with jingles",
+   "src": "B5 K12 »Sie schlug das Tamburin … bald schüttelnd die Schellen allein klingen ließ«.",
+   "rule": "13장 첫 장면, 미뇽."
+  },
+  "harp": {
+   "en": "a portable harp",
+   "src": "B2 K11 »auf der Harfe, die er vor sich genommen hatte«; B4 K5 »sein beschädigtes Instrument an einen Baum gelehnt«; B5 K15 »Die Harfe war mit verbrannt; man suchte eine andere«.",
+   "rule": "6~9장 온전함. 10장 습격 뒤 망가짐(줄이 몇 개 끊어진 모습). 11~12장 다시 탐(고쳤는지 원전에 없음 → 온전하게). 13장 불 뒤엔 새 하프."
+  }
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "_doc": "『빌헬름 마이스터의 수업시대 1』 풀이(gloss)의 근거. 원전 = Project Gutenberg #2335~#2339(원작 1~5권). 일반 사실은 백과사전 수준의 확인된 사실만.",
+ "gloss": [
+  {
+   "w": "본극 뒤에 붙는 짧은 극",
+   "ch": 1,
+   "k": "시대",
+   "d": "그 무렵 극장은 본 공연 뒤에 짧은 희극을 덧붙였다. 마리아네는 여기서 남장을 하고 장교를 맡았다.",
+   "src": "원전 1권 1장 'heute im Nachspiele, als junger Offizier gekleidet'"
+  },
+  {
+   "w": "루이도르",
+   "ch": 1,
+   "k": "말뜻",
+   "d": "프랑스 금화. 빌헬름이 밤참값으로 선뜻 금화를 내놓을 만큼 들떠 있다.",
+   "src": "원전 1권 3장 'reichte der Alten einen Louisdor'; Louis d'or는 1640년부터 주조된 프랑스 금화(일반 사실)"
+  },
+  {
+   "w": "해방된 예루살렘",
+   "ch": 2,
+   "k": "인물",
+   "d": "이탈리아 시인 타소의 서사시. 기사 탕크레드가 사랑하는 클로린데를 모르고 찔러 죽인다.",
+   "src": "원전 1권 7장 'Das befreite Jerusalem, davon mir Koppens Übersetzung'; 토르콰토 타소 Gerusalemme liberata 1581(일반 사실)"
+  },
+  {
+   "w": "국민 극장",
+   "ch": 2,
+   "k": "시대",
+   "d": "떠돌이 극단을 넘어 나라를 대표할 상설 극장. 빌헬름은 그 창시자가 되기를 꿈꾼다.",
+   "src": "원전 1권 9장 'den Schöpfer eines künftigen Nationaltheaters, nach dem er so vielfältig hatte seufzen hören'; 1767년 함부르크 국민 극장 시도(일반 사실)"
+  },
+  {
+   "w": "복식부기",
+   "ch": 3,
+   "k": "말뜻",
+   "d": "모든 거래를 두 곳에 나눠 함께 적는 장부법. 베르너에게는 장사의 아름다움 그 자체다.",
+   "src": "원전 1권 10장 'Welche Vorteile gewährt die doppelte Buchhaltung dem Kaufmanne!'"
+  },
+  {
+   "w": "자석 시계",
+   "ch": 3,
+   "k": "말뜻",
+   "d": "한쪽이 움직이면 다른 쪽도 따라 움직이는 한 쌍의 시계. 빌헬름은 두 마음을 이렇게 견준다.",
+   "src": "원전 1권 17장 'wie zwei Magnetuhren; was in der einen sich regt, muß auch die andere mit bewegen'"
+  },
+  {
+   "w": "탈러",
+   "ch": 5,
+   "k": "시대",
+   "d": "그 무렵 독일 땅에서 널리 쓰던 큰 은화. 미뇽은 서른 탈러에 빌헬름에게 넘겨진다.",
+   "src": "원전 dreißig Taler, zweihundert Taler / 일반 화폐사"
+  },
+  {
+   "w": "판당고",
+   "ch": 5,
+   "k": "말뜻",
+   "d": "스페인의 빠른 춤. 미뇽은 눈을 가린 채 달걀 사이에서 이 춤을 춘다.",
+   "src": "원전 welches der bekannte Fandango war"
+  },
+  {
+   "w": "묵주",
+   "ch": 5,
+   "k": "종교",
+   "d": "가톨릭 신자가 기도 횟수를 세는 구슬 줄. 미뇽은 아침마다 성당 구석에서 무릎을 꿇는다.",
+   "src": "원전 in der Ecke der Kirche mit dem Rosenkranze knien"
+  },
+  {
+   "w": "즉흥극",
+   "ch": 6,
+   "k": "말뜻",
+   "d": "대본 없이 배역만 정해 그 자리에서 꾸미는 연극. 뱃놀이에서 일행이 저마다 배역을 맡는다.",
+   "src": "원전 wir extemporierten ein Stück; nicht geschriebenes Stück"
+  },
+  {
+   "w": "기사극",
+   "ch": 6,
+   "k": "시대",
+   "d": "갑옷 입은 기사와 옛 성을 그린 독일 연극. 그 무렵 막 새로 유행하던 갈래였다.",
+   "src": "원전 Die deutschen Ritterstücke waren damals eben neu"
+  },
+  {
+   "w": "치터",
+   "ch": 7,
+   "k": "말뜻",
+   "d": "줄을 손으로 뜯어 연주하는 작은 현악기. 미뇽은 이것을 타며 레몬꽃 피는 나라를 노래한다.",
+   "src": "원전 3권 1장 'die Töne einer Zither'(악기 모양 묘사는 하지 않음: 괴테 시대의 Zither는 오늘의 상자형 치터와 다를 수 있음)"
+  },
+  {
+   "w": "서막",
+   "ch": 7,
+   "k": "시대",
+   "d": "귀한 손님을 맞을 때 본 공연 앞에 올리던 짧은 축하극. 백작은 왕자를 기리는 서막을 원한다.",
+   "src": "Vorspiele, das dem Prinzen zu Ehren den Tag seiner Ankunft aufgeführt werden sollte (3권 6장)"
+  },
+  {
+   "w": "미네르바",
+   "ch": 7,
+   "k": "종교",
+   "d": "로마 신화의 지혜와 기예의 여신. 서막 끝에 영웅을 기리는 역으로 넣는다.",
+   "src": "Minerva oder Pallas? die Göttin des Krieges oder der Künste? (3권 7장); 로마 신화 일반 사실"
+  },
+  {
+   "w": "빈 호두",
+   "ch": 8,
+   "k": "말뜻",
+   "d": "야르노의 비유. 속 빈 호두를 걸고 속 빈 호두로 논다는 말로, 하찮은 데 재주를 쓴다는 뜻이다.",
+   "src": "원전 3권 8장 'mit hohlen Nüssen um hohle Nüsse spielen' — 말 그대로의 비유만 풀이(관용구 뜻은 단정하지 않음)"
+  },
+  {
+   "w": "라신",
+   "ch": 8,
+   "k": "인물",
+   "d": "17세기 프랑스 비극 작가. 왕자가 아끼는 작가라 빌헬름이 칭송한다.",
+   "src": "des Prinzen Liebling Racine (3권 8장); 백과사전 일반 사실"
+  },
+  {
+   "w": "셰익스피어",
+   "ch": 8,
+   "k": "인물",
+   "d": "영국 극작가. 그의 극이 독일에 널리 알려지던 무렵 빌헬름은 연극을 멀리하고 있어서 아직 한 편도 보지 못했다.",
+   "src": "원전 3권 8장 'seit der Zeit, daß sie in Deutschland bekannter geworden sind' (빌헬름이 연극을 멀리하던 때 알려짐); 1564~1616 일반 사실"
+  },
+  {
+   "w": "해리 왕자",
+   "ch": 9,
+   "k": "인물",
+   "d": "셰익스피어 『헨리 4세』의 왕세자. 건달들 틈에서 지내다 왕이 된다. 빌헬름은 그를 본뜬다.",
+   "src": "Buch 4, Kap. 2: auf Prinz Harrys Manier; einen Prinzen ... unter geringer ... Gesellschaft; 셰익스피어 『헨리 4세』 1·2부"
+  },
+  {
+   "w": "의용병",
+   "ch": 9,
+   "k": "시대",
+   "d": "정규군 밖에서 꾸린 무장 부대. 전쟁 중이라 좋은 소문이 따르지 않았다.",
+   "src": "원전 4권 4장 'daß ... sich ein Freikorps sehen lasse, von dem man nicht viel Gutes erwartete'"
+  },
+  {
+   "w": "아마존",
+   "ch": 10,
+   "k": "말뜻",
+   "d": "그리스 신화의 말 타는 여전사 부족. 원작은 백마 탄 이름 모를 여인을 ‘아름다운 아마존’이라 부른다.",
+   "src": "원전 4권 6장 'die schöne Amazone'; 그리스 신화의 여전사 부족(일반 사실)"
+  },
+  {
+   "w": "경기병",
+   "ch": 10,
+   "k": "말뜻",
+   "d": "가볍게 무장하고 빠르게 움직이는 기병. 아마존 일행이 신분 높은 사람들임을 보여 준다.",
+   "src": "Buch 4, Kap. 6: Reitknechte, Bedienten und ein Trupp Husaren folgten nach"
+  },
+  {
+   "w": "폴로니어스",
+   "ch": 11,
+   "k": "인물",
+   "d": "「햄릿」 속 재상이자 오필리아의 아버지. 노련한 제를로가 자기 몫으로 고른 역이다.",
+   "src": "Buch 4, Kap. 13: daß er gern die Rolle des Polonius übernehmen wolle; 셰익스피어 「햄릿」"
+  },
+  {
+   "w": "생명선",
+   "ch": 11,
+   "k": "말뜻",
+   "d": "손금에서 엄지 둘레를 감아 도는 줄. 아우렐리에의 칼끝이 바로 그 줄을 갈랐다.",
+   "src": "Buch 4, Kap. 20: Der Schnitt ... teilte die Lebenslinie"
+  },
+  {
+   "w": "노르웨이의 소요",
+   "ch": 12,
+   "k": "흐름",
+   "d": "빌헬름의 「햄릿」 각색안. 원작의 흩어진 바깥 사건들을 노르웨이의 소요 하나로 묶었다.",
+   "src": "buch5 4장: Es sind die Unruhen in Norwegen. Hier haben Sie meinen Plan"
+  },
+  {
+   "w": "마이나스",
+   "ch": 13,
+   "k": "말뜻",
+   "d": "그리스 신화에서 술의 신을 따르며 미친 듯 춤추던 여인들. 원작은 들뜬 미뇽을 이에 견준다.",
+   "src": "원전 5권 12장 'schien sie einer Mänade ähnlich'; 디오니소스의 여신도(일반 사실)"
+  },
+  {
+   "w": "마이스터",
+   "ch": 13,
+   "k": "말뜻",
+   "d": "빌헬름의 성이자 독일어로 장인·스승이라는 뜻의 말. 불이 난 밤 미뇽이 처음 이 이름으로 부른다.",
+   "src": "원전 5권 13장 'noch niemals als diesen Abend hatte sie ihm diesen Namen gegeben, denn anfangs pflegte sie ihn Herr und nachher Vater zu nennen'; 5권 3장 'als Meister aufzutreten'; Meister = 장인·스승(사전)"
+  }
+ ]
+}
