@@ -181,7 +181,7 @@
      "id": "wmeister2",
      "t": "빌헬름 마이스터의 수업시대 2",
      "n": 24,
-     "status": "started",
+     "status": "text-done",
      "session": "session_01CHbyEqX8C4GLFmGy1rNKuH"
     },
     {
@@ -256,6 +256,13 @@
      "n": 59,
      "status": "started",
      "session": "session_01CHbyEqp1T4eq9CfcPBZJxC"
+    },
+    {
+     "id": "narziss",
+     "t": "나르치스와 골드문트",
+     "n": 66,
+     "status": "started",
+     "session": "session_01CHbyEqXJ8CNMuJJveiRqoG"
     }
    ]
   }
