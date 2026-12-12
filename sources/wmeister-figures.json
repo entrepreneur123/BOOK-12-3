@@ -1,5 +1,5 @@
 {
- "_doc": "『빌헬름 마이스터의 수업시대 1』(원작 제1~5권 → 13장) 인물·장소 고정 묘사(생성 프롬프트에 en을 글자 그대로 되풀이). 근거는 원전 독일어(PG 『Wilhelm Meisters Lehrjahre』 Buch 1~5 전자본)뿐이다. src의 ‘B2 K4’ = 원작 제2권 4장. 원전에 있는 외모만 쓰고, 없는 것은 1770~90년대 독일 시민·배우·귀족의 수수한 옷차림으로 둔다(머리색·눈색을 지어내지 않는다). 원전에 얼굴 묘사가 없는 인물은 얼굴 클로즈업 금지, 작게·옆모습·뒷모습으로만. 장 대응: 1장 B1 K1~3, 2장 B1 K4~9, 3장 B1 K10~17, 4장 B2 K1~4, 5장 B2 K4~8, 6장 B2 K9~14, 7장 B3 K1~7, 8장 B3 K8~12, 9장 B4 K1~4, 10장 B4 K5~12, 11장 B4 K13~20, 12장 B5 K1~11, 13장 B5 K12~16. 빌헬름은 시기별로 키를 나눈다(wilhelm_citizen → wilhelm_grey → wilhelm_harry → wilhelm_wounded → wilhelm_hamlet). 스포일러 금지: 2권(원작 6~8권)에서 밝혀지는 정체·내력(미뇽·하프 타는 노인·아마존·유령·펠릭스·낯선 사람들·붉은 군복의 장교 등)은 묘사·프롬프트에 쓰지 않는다. 『빌헬름 마이스터의 수업시대 2』도 이 파일을 이어 쓴다(그때 2권 근거로 키를 더한다).",
+ "_doc": "『빌헬름 마이스터의 수업시대 1』(원작 제1~5권 → 13장) 인물·장소 고정 묘사(생성 프롬프트에 en을 글자 그대로 되풀이). 근거는 원전 독일어(PG 『Wilhelm Meisters Lehrjahre』 Buch 1~5 전자본)뿐이다. src의 ‘B2 K4’ = 원작 제2권 4장. 원전에 있는 외모만 쓰고, 없는 것은 1770~90년대 독일 시민·배우·귀족의 수수한 옷차림으로 둔다(머리색·눈색을 지어내지 않는다). 원전에 얼굴 묘사가 없는 인물은 얼굴 클로즈업 금지, 작게·옆모습·뒷모습으로만. 장 대응: 1장 B1 K1~3, 2장 B1 K4~9, 3장 B1 K10~17, 4장 B2 K1~4, 5장 B2 K4~8, 6장 B2 K9~14, 7장 B3 K1~7, 8장 B3 K8~12, 9장 B4 K1~4, 10장 B4 K5~12, 11장 B4 K13~20, 12장 B5 K1~11, 13장 B5 K12~16. 빌헬름은 시기별로 키를 나눈다(wilhelm_citizen → wilhelm_grey → wilhelm_harry → wilhelm_wounded → wilhelm_hamlet). 스포일러 금지: 2권(원작 6~8권)에서 밝혀지는 정체·내력(미뇽·하프 타는 노인·아마존·유령·펠릭스·낯선 사람들·붉은 군복의 장교 등)은 묘사·프롬프트에 쓰지 않는다. 『빌헬름 마이스터의 수업시대 2』도 이 파일을 이어 쓴다(그때 2권 근거로 키를 더한다). 『빌헬름 마이스터의 수업시대 2』(2026-12-12 글 세션, 원작 제6~8권 → 13장, 명세 sources/ill/spec/w201~w213.json 94컷): 1~7장 키는 아래 ‘2권 1~7장’ 묶음(ss_* = 「아름다운 영혼의 고백」 회상, 18세기 중엽 옷), 8~13장 키는 이름 끝 2(wilhelm2·therese2 …)와 mignon_white·mignon_angel 등. 같은 인물(테레제·로타리오·아베·의사·젊은 외과의)은 1~7장 키와 8~13장 키의 얼굴·체격을 같게 그린다. 미뇽의 머리: 1권 원전은 검은 머리, 제8권은 »reichen braunen Haaren« → 아주 짙은 갈색으로 두 권을 잇는다. 그림 세션이 고른 화풍은 1권과 같다(styles-v2.json wmeister, 접두어 w2).",
  "wilhelm_citizen": {
   "en": "Wilhelm Meister (a young man of about twenty, son of a well-to-do German merchant of the 1770s-80s, his own unpowdered hair worn long and tied back at the nape, in a plain good cloth coat, waistcoat, knee-breeches, white stockings and buckled shoes, a dark outdoor cloak over it in the street at night)",
   "src": "외모·나이 묘사 없음(상인의 아들 »Jüngling«). 밤거리 장면 B1 K17 »kleidete sich um und suchte wieder die freie Luft«. 머리는 길었음: B2 K4 Philine가 »kräuselte die Haare unsers Freundes«, B4 K2 »seine schönen Haare, die er … unbarmherzig abgeschnitten hatte«.",
@@ -361,5 +361,339 @@
   "en": "Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s)",
   "src": "4권 2장에서 머리를 자름(»das Haar ward abgeschnitten«) 뒤, 5권까지 무대 밖에서는 수수한 시민 옷 — 명세 wm11~wm13이 이 문구를 씀",
   "rule": "11~13장 무대 밖 장면. 11장 [5]에서 손을 손수건으로 싸맴, 12장 [0]~[3] 오른손에 흰 붕대, [4]부터 없음(원전은 ‘12장 앞부분까지’만 — 끊는 곳은 명세에서 정함). 무대 장면은 wilhelm_hamlet."
+ },
+ "_reuse_wmeister2_ch1_7": {
+  "wilhelm_citizen_short": "1~7장 빌헬름 전부(짧은 머리, 수수한 시민 옷). 손 붕대 없음(1권 12장 [4]부터 없음). 3장부터 말을 탈 때도 이 en + 'riding' 문구만 덧붙인다.",
+  "aurelie": "1장 [0]만: 열병으로 침대에 누운 채(en 뒤에 'now lying ill in bed' 덧붙임).",
+  "jarno": "3장 [7]~7장. 이제 군인이 아님(B7 K3 »Ich bin kein Soldat mehr«) — en이 이미 'wearing no uniform'.",
+  "barbara": "6장. 원전 B7 K8 »die alte Barbara«.",
+  "mignon_sailor": "6장은 mignon_pale(아래)로. 흰 여자 옷과 날개는 원작 제8권(2권 8장 이후)이므로 1~7장에는 없다.",
+  "felix": "3장 꿈, 6장, 7장 끝.",
+  "mariane_officer": "6장 [3] 바르바라의 회상(B7 K8 »in ihrer Offizierstracht«).",
+  "mariane": "3장 [6] 꿈 속에서만, 멀리 작게.",
+  "father": "3장 [6] 꿈 속에서만, 멀리 작게, 실내복(»im Hauskleide«).",
+  "boat_stranger": "3장 [1] 산길: en 뒤에 모자를 벗어 정수리의 삭발 자리를 보임.",
+  "inn_stranger": "7장 [3] 탑의 방 커튼 안(»ein Mann … in gewöhnlicher Kleidung«).",
+  "_props.ghost_veil": "3장 [5] 가방에서 나옴 — 글자는 읽히지 않는 작은 무늬."
+ },
+ "ss_child": {
+  "en": "the writer of the manuscript as a sickly little girl of eight from a German noble family of the mid-18th century (pale, thin, propped up in a curtained bed in a plain white nightgown)",
+  "src": "pg2340 55-56 »Mit dem Anfange des achten Jahres bekam ich einen Blutsturz«; 60 »Während des neunmonatlichen Krankenlagers«; 70-71 »Man brachte mir Puppenwerk und Bilderbücher«",
+  "rule": "1장 [1]. 얼굴 클로즈업 금지. 머리색·눈색 없음. 피를 토하는 순간·피는 그리지 않는다."
+ },
+ "ss_girl": {
+  "en": "the same girl, now about nine to twelve, recovered but quiet and delicate (a slender girl of a German noble family of the mid-18th century in a plain girl's gown, her own hair simply dressed)",
+  "src": "pg2340 97-98 »Nach Jahresfrist war ich ziemlich wiederhergestellt; aber es war mir aus der Kindheit nichts Wildes übriggeblieben«; 153 »Nun war das zwölfte Jahr zurückgelegt«",
+  "rule": "1장 [2]~[3]. 얼굴 클로즈업 금지."
+ },
+ "ss_young": {
+  "en": "the writer of the manuscript as a young noblewoman at a small German court of the mid-18th century (slender and delicate, in an elegant silk gown, her hair powdered and dressed high)",
+  "src": "pg2340 266-267 »so mußte man doch bei Hof, wo ich eingeführt war, erscheinen«; 395-396 »daß mir … der Puder in die Augen flog«; 530 »immer schöne Kleider anlegte«; 575-576 »in einer Morgenhaube besser als in dem schönsten Aufsatze«",
+  "rule": "1장 [4]~[8]. 얼굴 작게·옆모습. 1장 [7]부터 차림이 수수해짐(가면을 벗은 뒤: en 뒤에 'more plainly dressed now'). 가면은 비유이므로 실제 가면을 그리지 않는다."
+ },
+ "ss_canoness": {
+  "en": "the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap)",
+  "src": "pg2340 1094-1095 »als Stiftsdame, als junge und fromme Stiftsdame«; 1121-1123 »ein Blutsturz … eine merkliche Schwachheit«; 2196 »bei meiner schwachen Gesundheit«",
+  "rule": "1장 [9]~2장 [9]. 2장 [6]에서 숙부가 큰 다이아몬드에 매단 재단의 에나멜 십자 훈장을 줌(pg2340 2038-2041 »das Ordenskreuz meines Stiftes … emailliert … Es hing an einem großen Brillanten«) → 2장 [6] 뒤로 가슴에 'the small enamelled cross of her foundation hanging from a large diamond on a ribbon'을 덧붙인다(그 전에는 없음). 얼굴 클로즈업 금지."
+ },
+ "ss_father": {
+  "en": "her father (a German nobleman in court service of the mid-18th century, a lover of natural history and a hunter, in a sober dark coat and a wig)",
+  "src": "pg2340 73-79 »der Vater unterhielt mich mit Gegenständen der Natur. Er besaß ein artiges Kabinett … Getrocknete Pflanzen und Insekten«; 1022-1024 »durch Besoldung an den Dienst fest geknüpft«; 1560-1561 »meines alten und schwächlichen Vaters«",
+  "rule": "1장 [1]·[6]·[8], 2장 [0]·[7]. 2장에서는 늙고 쇠약함(en 뒤에 'old and frail now'). 죽음·임종·시신은 그리지 않는다. 얼굴 클로즈업 금지."
+ },
+ "ss_mother": {
+  "en": "her mother (a German noblewoman of the mid-18th century in a plain gown and a white cap)",
+  "src": "pg2340 72 »Von meiner Mutter hörte ich die biblischen Geschichten gern an«; 1123-1125 »eine drückende Beschwerde … die sie noch fünf Jahre trug«",
+  "rule": "1장 [1]·[6]·[9]. [9]는 병상(멀리, 얼굴 없이). 얼굴 클로즈업 금지."
+ },
+ "ss_aunt": {
+  "en": "the aunt (an older German lady of the mid-18th century in a plain dark gown and cap)",
+  "src": "pg2340 80-81 »erzählte mir die Tante Liebesgeschichten und Feenmärchen«",
+  "rule": "1장 [1]만. 얼굴 클로즈업 금지."
+ },
+ "french_master": {
+  "en": "the French language-master (a worthy, learned, elderly man who has seen the world, in a plain dark coat and a modest wig of the mid-18th century)",
+  "src": "pg2340 163-166 »Mein Sprachmeister war ein wackerer Mann … er hatte Wissenschaften, er hatte die Welt gesehen«; 272 »Mein ehrlicher Mentor«",
+  "rule": "1장 [4]. 얼굴 클로즈업 금지."
+ },
+ "narziss": {
+  "en": "Narziss, a young diplomat at the court (a handsome figure with a faintly self-satisfied bearing, in an elegant court coat and a powdered wig of the mid-18th century)",
+  "src": "pg2340 314-322 »den wir im Scherz Narziß nannten. Er hatte sich in der diplomatischen Laufbahn guten Ruf erworben … seine schöne Gestalt … eine Art von Selbstgefälligkeit«",
+  "rule": "1장 [4]~[8]. [5] 머리에 수건, 손에 손수건(pg2340 418-419), 피는 옅은 얼룩 정도. [6] 머리와 손에 붕대(pg2340 515 »mit verbundnem Haupt und eingewickelter Hand«). 칼이 몸에 닿는 순간은 그리지 않는다. 얼굴 클로즈업 금지."
+ },
+ "philo": {
+  "en": "Philo, a gentleman no longer young, a man of intellect, heart and talents (in a sober gentleman's coat and a wig of the mid-18th century)",
+  "src": "pg2340 1272-1278 »Ein Mann von Geist, Herz und Talenten … Philo, so will ich ihn nennen, war schon in gewissen Jahren«",
+  "rule": "2장 [0]~[4]. 얼굴 클로즈업 금지."
+ },
+ "ss_oheim": {
+  "en": "her uncle, her father's much younger half-brother (an upright, strict nobleman of the mid-18th century with a clear, decided bearing, in a fine but sober dark coat and a wig)",
+  "src": "pg2340 1015-1025 »ein Stiefbruder meines Vaters … Sein Verstand war richtig und sein Charakter streng … Mein Oheim war um vieles jünger«",
+  "rule": "1장 [9](이름만, 그리지 않음), 2장 [4]~[6]. 1권의 'uncle'(아마존의 늙은 숙부) 키와 섞지 않는다 — 같은 사람인지 원작이 여기서 말하지 않음. 얼굴 클로즈업 금지."
+ },
+ "ss_oheim_castle": {
+  "en": "the uncle's small castle: halls and rooms of grave, harmonious proportions built by an Italian architect, paintings hung on the walls, a library and a natural-history cabinet in locked glass cases along the walls, a garden with a large garden hall",
+  "src": "pg2340 1694-1700 »von seinem italienischen Baumeister, von seinen Sammlungen und seiner Bibliothek … den ernsten und harmonischen Eindruck«; 1758 »war das Schloß nicht groß«; 1926-1927 »die verschiedenen Gemälde, die an der Wand aufgehängt waren«; 1979-1980 »Das Naturalienkabinett, das, wie die Bibliothek, in verschlossenen Glasschränken«",
+  "rule": "2장 [4]~[6]. 그림 속 그림은 흐릿하게(주제를 읽히지 않게). 금박 과장 금지 — 원전은 ‘진지하고 조화로운’ 인상."
+ },
+ "natalie_child": {
+  "en": "the eldest niece as a girl (a calm, noble-looking girl of a German noble family, always busy, in a plain girl's gown of the 1760s-70s)",
+  "src": "pg2340 2279-2285 »Die älteste Tochter … weil sie mir ähnlich sah … Man sah nicht leicht eine edlere Gestalt, ein ruhiger Gemüt«; 2301-2305 »wenn sie meine Kleider- und Wäschschränke plünderte … irgendeinem zerlumpten Kinde anzupassen«",
+  "rule": "2장 [9]만. 나이는 원전에 없음(소녀로). 얼굴 클로즈업 금지. 2권 뒤 장의 누구와 닮게 그리지 않는다(정체 암시 금지)."
+ },
+ "eldest_nephew_child": {
+  "en": "the eldest nephew as a boy (a gentle, sensible boy of a German noble family in a boy's coat of the 1760s-70s)",
+  "src": "pg2340 2266-2276 »Der älteste Sohn meiner Schwester … liebte er … nichts so sehr als das Gewehr … bis ich ihm ein paar Pistolen und eine Jagdflinte schenkte«",
+  "rule": "2장 [9]만. 총은 들고 살피기만(겨누지 않음). 얼굴 클로즈업 금지. 정체 암시 금지."
+ },
+ "lothario": {
+  "en": "Lothario (a well-made man of the 1780s in boots and a plain frock-coat)",
+  "src": "pg2341 158-160 »ein wohlgebildeter Mann in Stiefeln und einem schlichten überrocke«",
+  "rule": "3장 [3]~[4] 성한 몸. 3장 [7]~4장 [2]는 lothario_wounded. 5장 [2]~[3](테레제의 회상, 몇 해 전)은 같은 en + 'on horseback' 가능. 5장 [5]는 거의 나음(붕대 보이지 않음). 머리색·얼굴 묘사 없음 → 클로즈업 금지."
+ },
+ "lothario_wounded": {
+  "en": "Lothario wounded in a pistol duel (the same well-made man, pale, propped on pillows in bed, the wound hidden under his shirt and the bedclothes)",
+  "src": "pg2341 323-327 »Lothario lehnte sich auf seinen Begleiter … kam er die Treppe langsam herauf«; 405-406 »daß die Kugel keinen gefährlichern Weg genommen«; 402-403 »Lydie kam nicht vom Bette hinweg«",
+  "rule": "3장 [7](계단을 부축받아 오름: 침대 대신 'leaning on Jarno and on Lydie'), 4장 [0]~[2] 침대. 상처 자리는 원전에 없음 → 보이지 않게. 피·붕대 강조 금지."
+ },
+ "abbe": {
+  "en": "the Abbé, a clergyman whom people take for a French priest (in plain dark clerical dress of the 1780s)",
+  "src": "pg2341 175 »eine Tapetentüre des Kabinetts sich öffnete und der Geistliche hereintrat«; pg2340 2341-2342 »den man für einen französischen Geistlichen hält, ohne daß man recht von seiner Herkunft unterrichtet ist«",
+  "rule": "2장 [9](원고 속, 그리지 않음)·3장~7장. 외모 묘사 없음 → 클로즈업 금지. 산길의 사내(boat_stranger)와 같은 얼굴로 그리지 않는다(원작은 동일인인지 밝히지 않음: pg2341 2858-2860 »er glich dem Abbe, ob er gleich nicht dieselbe Person schien«)."
+ },
+ "lydie": {
+  "en": "Lydie, a pretty, passionate young woman (in a light gown of the 1780s)",
+  "src": "pg2341 292-296 »ein junges Frauenzimmer hereinstürzte«; 1086-1088 »Lydie, ein artiges Mädchen … reizend zu werden versprach«",
+  "rule": "3장 [7]~5장 [4]. 머리색 없음. 얼굴 작게. 5장 [1] 어린 시절은 lydie_girl."
+ },
+ "lydie_girl": {
+  "en": "Lydie as a girl (a pretty girl dressed up in a stage costume for a second role)",
+  "src": "pg2341 1086-1090 »Lydie … mußte die zweiten Rollen übernehmen«",
+  "rule": "5장 [1]만, 무대 위 작게."
+ },
+ "young_surgeon": {
+  "en": "a young surgeon of the 1780s (in a plain dark coat) packing instruments into a leather bag from which hangs a band of lively, clashing colours with a strange pattern of gold and silver figures",
+  "src": "pg2341 341-348 »steckte einige Instrumente in seine lederne Tasche … das Band, das von der Tasche herunterhing … Lebhafte, widersprechende Farben, ein seltsames Muster, Gold und Silber in wunderlichen Figuren«",
+  "rule": "3장 [8]. 끈의 무늬에 글자·문장(紋章) 없음. 얼굴 클로즈업 금지. 1권 10장의 늙은 외과의(surgeon)와 다른 사람."
+ },
+ "old_doctor": {
+  "en": "the good, old, little doctor (a small, elderly man of frail health, fond of country life and fresh air, in a plain dark coat of the 1780s)",
+  "src": "pg2341 637 »es war der gute, alte, kleine Arzt«; pg2339 2633-2637 »ein ältlicher Mann, der bei einer schwächlichen Gesundheit … ein großer Freund vom Landleben«",
+  "rule": "4장 [5]. 1장 [0]의 원고 도착 장면에는 없음(원고만 도착). 2장 [8] 원고 속 ‘숙부의 성에서 알게 된 의사’와 같은 사람인지 원작이 말하지 않음 → 2장 [8]에는 그리지 않는다. 얼굴 클로즈업 금지."
+ },
+ "old_servant": {
+  "en": "Lothario's old servant (a good-natured elderly manservant of the 1780s in plain livery)",
+  "src": "pg2341 142-143 »Ein alter Bedienter empfing ihn an der Türe«; 293 »den alten Bedienten … zurückstieß«; 791 »Grüßt Euren Herrn nochmals … zu dem alten Bedienten«",
+  "rule": "3장 [3](안내만, 홀에는 없음)·[7]·4장 [6]. 얼굴 클로즈업 금지."
+ },
+ "therese": {
+  "en": "Therese, a young woman, well-built without being tall, quick and lively in her movements, with clear, open blue eyes (in a plain, neat house dress of the 1780s)",
+  "src": "pg2341 856-860 »Wohlgebaut, ohne groß zu sein, bewegte sie sich mit viel Lebhaftigkeit, und ihren hellen, blauen, offnen Augen schien nichts verborgen zu bleiben«",
+  "rule": "4장 [7]~[9], 5장 [4]. 머리색 없음(쓰지 않음). 4장 [8] 오른눈에 눈물 한 방울(pg2341 914-916). 얼굴은 중간 크기까지, 짙은 클로즈업 금지."
+ },
+ "therese_hunter": {
+  "en": "Therese dressed as a neat young huntsman's lad (a hunter's coat, a waistcoat, breeches and boots of the 1780s; the same clear, open blue eyes)",
+  "src": "pg2341 1011-1018 »ein junger, artiger Jägerbursche … erkannte Wilhelm Theresen an ihren schönen Augen … in dieser Weste«; 1317-1319 »Mannskleider machen lassen«; 1333 »Ich zog meine Mannskleider an, nahm die Flinte auf den Rücken«",
+  "rule": "5장 [0](지금, 총 없음)·[2](몇 해 전 회상, 엽총을 등에 멤). 5장 [3] 발코니 장면은 여자 옷(therese)."
+ },
+ "therese_child": {
+  "en": "Therese as a girl (a plain, practical girl in a simple dress and apron, a pair of candle-snuffers in her hand)",
+  "src": "pg2341 1067-1068 »die Küche, die Vorratskammer, die Scheunen und Böden mein Element«; 1100-1101 »ich putzte ihnen immer die Lichter«",
+  "rule": "5장 [1]만. 얼굴 클로즈업 금지."
+ },
+ "therese_mother": {
+  "en": "Therese's mother (a beautiful, witty, restless noblewoman, here in a heroine's stage costume)",
+  "src": "pg2341 1055-1058 »Sie war rasch, unbeständig … verschwenderisch, aber schön, geistreich, voller Talente«; 1090-1091 »indes meine Mutter sich die ersten Liebhaberinnen, Heldinnen und Schäferinnen … vorbehielt«",
+  "rule": "5장 [1]만, 무대 위. 얼굴 클로즈업 금지. 5장 [3]의 메달 초상은 아주 작게(얼굴 읽히지 않게)."
+ },
+ "steward": {
+  "en": "the neighbouring estate's steward (a countryman of the 1780s in a plain coat and gaiters)",
+  "src": "pg2341 946-951 »Der Verwalter gehört meinem neuen Nachbar«",
+  "rule": "4장 [9]만. 얼굴 클로즈업 금지."
+ },
+ "mignon_pale": {
+  "en": "Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, grown much paler and thinner",
+  "src": "pg2341 2064-2065 »daß sie viel blässer und magerer geworden war«",
+  "rule": "6장 전체(1권 mignon_sailor + 창백·여윔). 흰 여자 옷·날개는 아직 아님. 내력을 암시하지 않는다."
+ },
+ "amazone_dream": {
+  "en": "the beautiful Amazon as Wilhelm dreams her (a young noblewoman with gentle, noble, quiet, compassionate features, a fine slender figure, a white veil on her head)",
+  "src": "pg2341 244-253 »die schöne Amazone an der andern Seite des Teichs, sie streckte ihre rechte Hand gegen das Kind aus … nahm schnell einen weißen Schleier vom Haupte«",
+  "rule": "3장 [6] 꿈만. 옷은 원전에 없음 → 수수하고 밝게. 얼굴은 작게·옆모습. 백마·남자 외투 없음. 정체 암시 금지."
+ },
+ "ghost_tower": {
+  "en": "the old King of Denmark, the Ghost of Hamlet's father, in full armour (a tall, noble figure in armour, a helmet with the visor lowered, behind which only shadowed eye-holes can be glimpsed)",
+  "src": "pg2341 2887-2889 »Der Vorhang riß sich voneinander, und in voller Rüstung stand der alte König von Dänemark in dem Raume«; 1권 ghost 키(B5 K11)",
+  "rule": "7장 [4]만. 투구 면갑은 내림(원전이 여기서 말하지 않음 → 1권과 같게 얼굴 숨김). 연기·천(뚜껑문) 없음. 누구인지 암시하지 않는다."
+ },
+ "lothario_castle": {
+  "en": "Lothario's house on the far slope of a hill: an old, irregular castle with a few towers and gables, joined to still more irregular new buildings by galleries and covered passages, no rampart or moat, no formal gardens or avenues, a vegetable and fruit garden reaching right up to the houses, a cheerful little village some way off, fields in excellent order",
+  "src": "pg2341 121-134 »Ein altes, unregelmäßiges Schloß mit einigen Türmen und Giebeln … durch Galerien und bedeckte Gänge … Keine Spur von Wall und Graben … Ein Gemüse- und Baumgarten drang bis an die Häuser hinan … Ein heiteres Dörfchen«",
+  "rule": "3장 [2]·7장 [0](옛 탑을 눈에 띄게: pg2341 1642-1643 »der Turm mit den vielen Gängen«). 깃발·문장 없음."
+ },
+ "lothario_hall": {
+  "en": "a great old hall in Lothario's castle hung with old portraits of knights and ladies in armour and ruffs (the portraits dim and indistinct)",
+  "src": "pg2341 147-152 »in einen großen, alten Saal … die Ritter und Frauen, deren alte Abbildungen an der Wand umher hingen … Harnische und Kragen«",
+  "rule": "3장 [3]·[7]·[9], 4장 [3]~[5], 5장 [5]. 초상화 얼굴은 흐릿하게."
+ },
+ "therese_house": {
+  "en": "Therese's small country house: new, as small as a house can be, painted white and red, spotlessly clean and orderly, a steep narrow staircase, a tiny garden so thickly planted that one can hardly turn round in it, firewood sawn, split and stacked so precisely in the yard that it looks part of the building",
+  "src": "pg2341 839-841 »vor einem kleinen, artig gebauten Landhause«; 854-855 »das Haus war neu und so klein … äußerst reinlich und ordentlich«; 979-985 »das Brennholz so akkurat gesägt, gespalten und geschränkt … das Häuschen war weiß und rot angestrichen«",
+  "rule": "4장 [7]~[9], 5장 [4]."
+ },
+ "tower_room": {
+  "en": "the tower room in Lothario's castle, once a chapel: in place of the altar a large table on a few steps, hung with a green cloth, above it a drawn curtain in a frame; along the sides finely made cabinets closed with fine wire grilles like library cases, holding many rolled scrolls instead of books; coloured glass windows; a single small armchair against the partition by the tapestry-hung entrance",
+  "src": "pg2341 2818-2833 »schien ehemals eine Kapelle gewesen zu sein; anstatt des Altars stand ein großer Tisch auf einigen Stufen, mit einem grünen Teppich behangen, darüber schien ein zugezogener Vorhang ein Gemälde zu bedecken … Schränke, mit feinen Drahtgittern verschlossen … viele Rollen … die aufgehende Sonne fiel durch die farbigen Fenster … einen kleinen Armstuhl«",
+  "rule": "7장 [2]~[5]. 해 뜰 무렵(색유리로 아침 해). 두루마리 이름표 글자는 읽히지 않게. 십자가·성상 없음(예배당이었던 ‘듯’할 뿐). 커튼 안은 ‘비어 있는 어두운 틀’(pg2341 2835-2836)에서 사람이 나섬."
+ },
+ "empty_stage": {
+  "en": "the empty theatre stage by day: the house silent, one shutter open letting in just enough light for work, lengths of canvas for a new painted scene spread out, a turf bench (a stage prop) at one side",
+  "src": "pg2341 1970-1974 »alles war still, das Haus schien leer, doch sah er einen Laden offen … Leinwand zu einer neuen Dekoration zusammenzunähen; es fiel nur so viel Licht herein, als nötig war«; 2012 »stürzte auf eine Rasenbank«",
+  "rule": "6장 [0]~[1]. 객석 없음(멀리 어둡게)."
+ },
+ "wilhelm2": {
+  "en": "Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s)",
+  "src": "»sein Freund sei größer, stärker, gerader … geworden« (B8 K1, pg2342 72-75) »Nun siehst du doch aus wie ein Mensch, nur fehlt der Zopf, in den ich deine Haare einzubinden bitte« (B8 K1, 169-171). 옷 묘사는 원전에 없어 1780년대 시민의 수수한 옷.",
+  "rule": "8~13장 전부. 머리 길이는 원전에 없음(4권에서 자른 뒤 길렀는지 모름) — 묶지 않은 머리로만. 1권 wilhelm_citizen_short와 같은 사람으로 보이게."
+ },
+ "felix2": {
+  "en": "Felix, Wilhelm's little son, still a small child, a little older than before (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1780s)",
+  "src": "얼굴은 1권 felix(5권). 2권: »sein helles Auge, sein freundlicher Blick« (B8 K2, 487-488) »Felix … aufs Kanapee gelegt und war eingeschlafen« (B8 K1, 177-178). 나이는 원전에 없음.",
+  "rule": "8~13장. 나이 숫자를 쓰지 않음: 1권 13장(세 살 무렵)보다 조금 큰 어린아이, 장마다 같은 크기. 13장 독 사건 뒤에도 다친 데 없음."
+ },
+ "mignon_white": {
+  "en": "Mignon, the same slender, brown-complexioned girl in her early teens, thin and pale from illness, now in a long white woman's dress, her rich brown hair partly curling, partly bound up",
+  "src": "»Mignon im langen weißen Frauengewande, teils mit lockigen, teils aufgebundenen reichen braunen Haaren« (B8 K3, 1105-1106) »sie geht nunmehr in Frauenkleidern« (B8 K2, 645-646) »viel blässer und magerer« (pg2341 2064-2065)",
+  "rule": "9장 [3], 10장 [2]. 원전이 여기서는 ‘braun’(갈색) 머리라 씀(1권은 schwarz) — 원문대로 짙은 갈색, 1권과 같은 사람으로 보이게. 10장 그날의 옷은 원전에 없음(흰 여자 옷을 계속 입는다고 봄). 쓰러지는 순간·얼굴 클로즈업 금지."
+ },
+ "mignon_angel": {
+  "en": "Mignon dressed as an angel (the same slender, brown-complexioned girl in her early teens, in a long, light white robe, a golden girdle about her breast and a golden diadem in her hair, a pair of large golden wings at her shoulders)",
+  "src": "»in ein langes, leichtes, weißes Gewand anständig gekleidet … einem goldenen Gürtel um die Brust und an einem gleichen Diadem in den Haaren … ein Paar großer goldner Schwingen« (B8 K2, 673-677)",
+  "rule": "9장 [0](나탈리에가 들려주는 생일 장면). 날개는 무대 소품처럼 작게 접힌 금빛, 하늘을 나는 모습 금지."
+ },
+ "mignon_bier": {
+  "en": "Mignon's small body lying on the sarcophagus as if asleep in the most peaceful position, in her angel's clothes (a long, light white robe, a golden band in her hair, large golden wings), a wreath of roses on her head, seen only from a distance",
+  "src": "»das Kind lag in seinen Engelkleidern wie schlafend in der angenehmsten Stellung« (B8 K8, 3034-3035) »Seht die mächtigen Flügel doch an! seht das leichte, reine Gewand! wie blinkt die goldene Binde vom Haupt!« (2965-2966) »als wir mit Rosen kränzten ihr Haupt« (2971)",
+  "rule": "12장 [1]·[2]만. 언제나 멀리·작게, 얼굴 클로즈업 금지. 오른팔의 십자가 문신은 그리지 않음(팔 소매도 내린 채). 12장 [0]은 베일에 덮인 형체."
+ },
+ "natalie2": {
+  "en": "Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast)",
+  "src": "1권 amazone의 얼굴 문구를 그대로. »er sah ein gleiches (Ordenskreuz) an der Brust Nataliens« (B8 K3, 786-788) »mit dem himmlischen, bescheidnen, heitern Lächeln« (1257-1258). 옷은 원전에 없음.",
+  "rule": "8장 [5]부터. 1권 amazone(말 탄 아마존)과 같은 사람. 2권에서는 집 안 옷. 머리색은 원전에 없어 쓰지 않음."
+ },
+ "therese2": {
+  "en": "Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s)",
+  "src": "»Wohlgebaut, ohne groß zu sein, bewegte sie sich mit viel Lebhaftigkeit, und ihren hellen, blauen, offnen Augen« (pg2341 856-860) »sah ihn mit ihren klaren Augen an« (pg2342 1782-1783)",
+  "rule": "10장 [2]부터. A/B 작업자의 테레제 키와 합칠 것(같은 문구 권장). 사냥꾼 옷(남장)은 7권 회상에서만 — 8권에서는 여자 옷."
+ },
+ "lothario2": {
+  "en": "Lothario, Natalie's elder brother (a well-made nobleman of the 1780s in boots and a plain frock-coat, fully recovered from his wound, with the calm air of a man who knows what he has to do)",
+  "src": "»ein wohlgebildeter Mann in Stiefeln und einem schlichten überrocke« (pg2341 158-160) »er war völlig wiederhergestellt und heiter, er hatte das Ansehen eines Mannes, der weiß, was er tun soll« (pg2342 353-355)",
+  "rule": "10장 [4]부터. 붕대 없음(8권 2장에서 다 나음). 얼굴 묘사 없음 → 클로즈업 금지."
+ },
+ "abbe2": {
+  "en": "the Abbé (a cleric of uncertain origin who is taken for a French clergyman, in a plain black clerical coat and white bands of the 1780s)",
+  "src": "»den man für einen französischen Geistlichen hält« (pg2340 2341-2342). 외모 묘사 없음.",
+  "rule": "8장 [1], 10장 [4], 12장. 얼굴 묘사 없음 → 클로즈업 금지, 작게·옆모습."
+ },
+ "werner2": {
+  "en": "Werner, Wilhelm's brother-in-law (a merchant of the 1780s grown much thinner, a pointed face, a long nose, his forehead and crown bare of hair, a sunken chest, drooping shoulders, colourless cheeks, in a plain brown coat)",
+  "src": "»Er war viel magerer als ehemals, sein spitzes Gesicht schien feiner, seine Nase länger zu sein, seine Stirn und sein Scheitel waren von Haaren entblößt … seine eingedrückte Brust, seine verfallenden Schultern, seine farblosen Wangen« (B8 K1, 81-86). 갈색 옷은 1권 werner를 이음.",
+  "rule": "8장 [1]만. 1권 werner(젊은 날)와 달라진 모습."
+ },
+ "friedrich2": {
+  "en": "Friedrich, Natalie's youngest brother, once Philine's serving boy (a pleasant, cheerful young man with blond hair, in a gentleman's travelling coat of the 1780s)",
+  "src": "»zugleich trat ein angenehmer, heiterer junger Mann hervor« (B8 K6, 2218) »unser blonder Schelm« (2220). 옷은 원전에 없음.",
+  "rule": "11장 [0]부터. 1권 friedrich(흰 저고리 소년)의 자란 모습. 붉은 군복은 입지 않음(옛 일)."
+ },
+ "marchese": {
+  "en": "the Marchese Cipriani (a man not yet advanced in years, a well-built, pleasing Lombard figure, in a fine dark travelling coat of the 1780s)",
+  "src": "»es war ein Mann noch nicht hoch in Jahren, eine von den wohlgestalteten, gefälligen lombardischen Figuren« (B8 K7, 2821-2823)",
+  "rule": "12장 [0]~[2]. 12장 [3] 낭독 때는 이미 자러 감(3133) → 그 그림에 없음."
+ },
+ "countess2": {
+  "en": "the Countess, Natalie's sister (the same young noblewoman with beautiful eyes, now strikingly simply dressed in a plain gown, her figure much changed)",
+  "src": "»Wie sonderbar einfach war ihr Anzug und wie verändert ihre Gestalt!« (B8 K9, 3131-3132) »Die Gräfin brachte ihr Tuch nicht von den Augen« (B8 K10, 3647-3648)",
+  "rule": "12장 [3], 13장 [0]. 1권 countess의 비단 옷·반지는 이제 없음."
+ },
+ "doctor2": {
+  "en": "the old doctor (a small, active, elderly man of the 1780s in a plain dark coat)",
+  "src": "»derselbe kleine, tätige Mann« (B8 K3, 883-885) »der gute, alte, kleine Arzt« (pg2341 637)",
+  "rule": "10장 [3]·[4], 13장 [1]. 옷은 원전에 없음."
+ },
+ "young_surgeon2": {
+  "en": "the young surgeon (a young man of the 1780s in a plain coat, holding a leather instrument case bound with an old coloured band)",
+  "src": "»Der junge Chirurgus hatte jene merkwürdige Instrumententasche wieder in Händen« (B8 K5, 1858) »ich erkannte das Band sogleich! … seine Farben sind noch nicht verblichen« (1864-1869)",
+  "rule": "10장 [4]. 띠의 색은 원전에 없음 — 바래지 않은 한두 색."
+ },
+ "augustin_return": {
+  "en": "Augustin, the former Harper, restored (a man of serious, striking presence, in the ordinary dress of a traveller, clean and decent, his beard gone, his curls dressed with some art, the marks of age no longer showing in his expressive face)",
+  "src": "»dessen Gestalt und Wesen bedeutend, ernsthaft und auffallend war« »Er war in der gewöhnlichen Tracht eines Reisenden, reinlich und anständig gekleidet, sein Bart war verschwunden, seinen Locken sah man einige Kunst an … die Züge des Alters nicht mehr erschienen« (B8 K10, 3716-3725)",
+  "rule": "13장 [1]·[2]. [2]에서는 »sein Angesicht war blaß, sein Auge wild« (3906-3907). 독약·병·잔·칼·피는 어디에도 그리지 않음. 1권 harper(수염·긴 옷)와 다른 모습이 핵심."
+ },
+ "sperata": {
+  "en": "Sperata (a young woman of a Lombard lakeside village of the 18th century in a plain dress, seen only small, from behind or in profile, her face not shown)",
+  "src": "외모 묘사 없음. »an den Stellen, wo das kiesige Ufer flach in die See ging; sie sammelte in ein Körbchen« (B8 K9, 3480-3481)",
+  "rule": "12장 [5]. 원고 속 인물 — 언제나 작게·뒷모습·옆모습, 얼굴 금지. 바구니 안은 보이지 않게(뼈를 그리지 않음)."
+ },
+ "gardener": {
+  "en": "the castle gardener (a gardener of the 1780s in plain working clothes and an apron)",
+  "src": "»Sie gesellten sich endlich zum Gärtner« (B8 K1, 57). 외모 없음.",
+  "rule": "8장 [0]. 작게."
+ },
+ "kitchen_maid": {
+  "en": "a kitchen maid of the 1780s (in a plain dress and apron)",
+  "src": "»nach dem Küchenmädchen, das einige Tauben abgeschnitten hatte« (B8 K1, 231-232)",
+  "rule": "8장 [2]. 얼굴 클로즈업 금지."
+ },
+ "natalie_girls": {
+  "en": "several neatly dressed little girls, all apparently under ten years old, in plain white or light frocks of the 1780s",
+  "src": "»verschiedene reinlich gekleidete Mädchen, alle, wie es schien, unter zehn Jahren« (B8 K3, 779-780) »Geburtstag von Zwillingsschwestern« (B8 K2, 671)",
+  "rule": "9장 [0]·[1]. 옷 색은 원전에 없음."
+ },
+ "funeral_boys": {
+  "en": "four boys dressed in sky-blue and silver, holding broad fans of ostrich feathers",
+  "src": "»vier Knaben, himmelblau mit Silber gekleidet … mit breiten Fächern von Straußenfedern« (B8 K8, 2942-2943); 뒤에 »Vier Jünglinge, bekleidet wie jene Knaben« (3071-3072)",
+  "rule": "12장 [0]. 합창대는 보이지 않음(unsichtbare Chöre) — 그리지 않음."
+ },
+ "uncle_effigy": {
+  "en": "the marble effigy of Natalie's late uncle on a magnificent sarcophagus opposite the door: a dignified old man reclining against a cushion, holding an open scroll before him and gazing at it in quiet attention (the scroll's writing tiny and illegible)",
+  "src": "»auf einem prächtigen Sarkophagen das Marmorbild eines würdigen Mannes, an ein Polster gelehnt. Er hielt eine Rolle vor sich … Gedenke zu leben!« (B8 K5, 1657-1661) — 숲의 노신사(1권 uncle)와 같은 얼굴.",
+  "rule": "10장 [0]·[1], 12장 배경. 두루마리 글씨는 읽히지 않게(그림 속 글자 금지)."
+ },
+ "hall_of_past": {
+  "en": "the Hall of the Past in Natalie's house: reached through a broad corridor and bronze doors, narrower at the top than at the bottom in the Egyptian manner, with two granite sphinxes lying before them; inside, arches set into the walls holding larger sarcophagi, smaller openings in the piers between adorned with cinerary caskets and vessels, the rest of the walls and the vault divided into fields of various sizes painted with serene figures among wreaths and ornaments, the architecture faced with beautiful yellow marble shading into reddish, light-blue stripes imitating lapis lazuli; four large marble candelabra in the corners and four smaller ones round a finely worked sarcophagus in the middle, large enough for a young person of middle height; high half-round openings on both sides under the cornice",
+  "src": "»zwei Sphinxe von Granit … ehernen Flügel … Bogen … Sarkophagen … Aschenkästchen und Gefäßen … gelben Marmor, der ins Rötliche hinüberblickt, … hellblaue Streifen … den Lasurstein« (B8 K5, 1634-1649) »Vier große marmorne Kandelaber … vier kleinere in der Mitte um einen sehr schön gearbeiteten Sarkophag« (1721-1724) »diese halbrunden öffnungen in der Höhe« (1738)",
+  "rule": "10장 [0]~[2], 12장 [0]~[2](장례 때는 hall_funeral을 덧붙임). 벽화는 작고 흐릿한 인물 무리로 — 글자 금지."
+ },
+ "hall_funeral": {
+  "en": "for the funeral the walls of the hall are hung almost from top to bottom with sky-blue tapestries, so that only the socle and the frieze show; large wax torches burn on the four candelabra in the corners and, in proportion, on the four smaller ones round the central sarcophagus",
+  "src": "»Mit himmelblauen Teppichen waren die Wände fast von oben bis unten bekleidet … Auf den vier Kandelabern in den Ecken brannten große Wachsfackeln« (B8 K8, 2937-2941)",
+  "rule": "12장 [0]~[2]. 저녁. 불꽃 효과(fx)는 넣지 않음(촛불·횃불은 1권처럼 그림 속 빛으로만)."
+ },
+ "natalie_stair": {
+  "en": "the entrance of Natalie's house at night: a broad, gentle staircase lit by a hanging, dazzling lantern, dividing in two where it turns at the top, marble statues and busts set on pedestals and in niches, among them a Muse with a restored arm and newly set-in pieces of drapery",
+  "src": "»Eine herabhängende blendende Laterne erleuchtete eine breite, sanfte Treppe … sich oben beim Umwenden in zwei Teile teilte. Marmorne Statuen und Büsten … eine Muse … an einem restaurierten Arme« (B8 K2, 598-605)",
+  "rule": "8장 [5] 배경(넣는다면), 11장 [5]."
+ },
+ "sick_prince_painting": {
+  "en": "the large old painting of the sick king's son: a young prince lying ill in bed, his crowned, bearded father grieving at the foot of the bed, a beautiful modest young woman entering, a physician beside them",
+  "src": "»das wohlbekannte Bild vom kranken Königssohn« (B8 K2, 612-613) »der Ziegenbart mit der Krone dort, der sich am Fuße des Bettes um seinen kranken Sohn abhärmt … die Schöne, die hereintritt … der Pfuscher von Arzt« (B8 K10, 4100-4104)",
+  "rule": "그림 속 그림. 11장 [5]에 작게. 1권 할아버지 집의 그 그림과 같은 구도."
+ },
+ "natalie_cabinet": {
+  "en": "Natalie's cabinet: a small, quiet room with a sofa, an armchair, a carpet on the floor, a high writing desk, and a reading lamp half-hidden behind a light-screen",
+  "src": "»in ein Kabinett. Dort, hinter einem Lichtschirme, der sie beschattete, saß ein Frauenzimmer und las« (B8 K2, 614-615) »Felix ward auf das Kanapee gebracht« (624) »hier auf diesen hohen Schreibtisch« (704) »auf dem Kanapee, auf dem er Natalien zuerst angetroffen hatte« (1806-1807)",
+  "rule": "8장 [5], 9장 [0], 10장 [3]. 소파는 같은 것."
+ },
+ "lothario_castle2": {
+  "en": "Lothario's castle: an old, irregular castle with a few towers and gables and newer wings joined by galleries, no wall or moat, a vegetable and orchard garden reaching right up to the houses",
+  "src": "»Ein altes, unregelmäßiges Schloß mit einigen Türmen und Giebeln … Keine Spur von Wall und Graben … Ein Gemüse- und Baumgarten drang bis an die Häuser hinan« (pg2341 121-134)",
+  "rule": "8장 [0]~[3]. A/B 작업자의 같은 장소 키와 합칠 것."
+ },
+ "italian_lake": {
+  "en": "a lake among mountains in Lombardy: a mountain torrent plunging down into the lake, stretches of flat pebbly shore",
+  "src": "»nicht weit von dem Orte, wo ein Gießbach sich in den See stürzt« (B8 K9, 3433-3434) »wo das kiesige Ufer flach in die See ging« (3480) »jenes große Bildnis auf dem Felsen bei Arona« (3594)",
+  "rule": "12장 [4]·[5]. 원고 속 장소. 아로나의 큰 상은 그리지 않음(문단에 없음)."
  }
 }
