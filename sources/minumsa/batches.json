@@ -210,8 +210,9 @@
      "id": "catalonia",
      "t": "카탈로니아 찬가",
      "n": 46,
-     "status": "started",
-     "session": "session_01CHbyEtWgEz4WbpvUs6N8ze"
+     "status": "text-done",
+     "session": "session_01CHbyEtWgEz4WbpvUs6N8ze",
+     "done": "12-12 글 14장(1938 초판 순서)·인용 210·음악 4·명세 114컷 배포(20261212-035310)"
     },
     {
      "id": "parma1",
@@ -224,6 +225,13 @@
      "id": "unterm",
      "t": "수레바퀴 아래서",
      "n": 50,
+     "status": "started",
+     "session": "session_01CHbyEusjYWNNT4xURhxgUc"
+    },
+    {
+     "id": "othello",
+     "t": "오셀로",
+     "n": 53,
      "status": "started"
     }
    ]
