@@ -582,6 +582,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .narrow .txt{width:auto;max-width:none;margin:0;padding:40px max(22px,calc(50% - 19em)) 140px}
 .narrow .txt h2{margin-bottom:12px}
 .narrow .cv h2{font-size:clamp(44px,13vw,64px)}
+.cv h2.long{font-size:clamp(34px,3.6vw,52px);line-height:1.18}.narrow .cv h2.long{font-size:clamp(30px,8.4vw,42px)}
 .narrow .rtop{background:linear-gradient(180deg,#0007,transparent)}
 .narrow .rtop .ttl{opacity:0}
 .narrow.up .rtop .ttl{opacity:1}
@@ -695,6 +696,7 @@ input[type=range]{width:100%;height:40px;accent-color:#3a6df0}
 <script src="book-huck.js"></script>
 <script src="book-hawthorne.js"></script>
 <script src="book-mann.js"></script>
+<script src="book-heart.js"></script>
 <script>
 {
 const BOOKS=window.BOOKS,IDS=Object.keys(BOOKS),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
@@ -713,13 +715,14 @@ const IC={
 const EQ='<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>';
 /* ---- 분량(종이책 환산): 본문 + 해설 + 인용 카드, 1쪽 650자, 분당 500자 ---- */
 const chars=c=>(c.p||[]).reduce((n,p)=>n+plain(p).length,0)+(c.note||'').length+(c.q&&!c.cover?c.q.ko.length:0);
+const nbT=t=>String(t).replace(/ · /g,'\u00a0· ');   // 긴 제목이 ‘·’로 줄을 시작하지 않게(점을 앞 낱말에 붙임)
 const pagesOf=b=>[{...b.cover,t:b.title,cover:1},...b.ch];
 /* 플레이리스트 표지: 그림이 있으면 그림, 없는 책(글 먼저 낸 책)은 책 빛깔 바탕에 원어 제목 */
 const stats=b=>{const t=pagesOf(b).reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,x)=>n+x.join('').length,0);return{pages:Math.round(t/650),min:Math.round(t/500)}};
 /* 책마다 따로 저장(데미안은 1판과 같은 이름을 그대로 써서 읽던 위치가 이어진다) */
 const kk=(k,b=B)=>b.id==='demian'?k:k+':'+b.id;
 const readHref=(n,b=B)=>`#read-${b.id}-${n}`;
-const orig=q=>q.de||q.en||q.ja||q.it||q.ru||'';
+const orig=q=>(B&&q[B.lang])||q.de||q.en||q.ja||q.it||q.ru||q.fr||q.la||'';
 /* 여러 권으로 나눈 책(BOOK.vol={n,of,prev,next}): 앞뒤 권 */
 const volOf=(b,k)=>b.vol&&b.vol[k]&&BOOKS[b.vol[k]];
 let B,PAGES,SC,TR;
@@ -736,8 +739,8 @@ function setBook(id){if(B&&B.id===id)return;if(B&&Music.on)Player.stop();   /* �
 /* 목록용 작은 그림. 그림이 없는 장은 장 번호와 제목만 */
 const thumb=(c,i)=>c.img?`<img src="${c.img}" width="1280" height="960" alt="" loading="lazy" decoding="async">`:`<span class="typo"><i>${ROM[i]}</i><b>${esc(c.t)}</b></span>`;
 /* 표지 그림이 아직 없는 책(글 먼저 낸 책)은 글자 표지: 책 빛깔(cover.c) 위에 원제와 제목 */
-const COVER=(b=B)=>b.cover.img?`<span class="cover"><img src="${b.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${b.title}</b><small>${b.author}</small></span></span>`
- :`<span class="cover plain type" style="--c:${b.cover.c||'#3b3f46'}"><i lang="${b.lang}">${esc(b.cover.o||b.titleEn)}</i><span><b>${b.title}</b><small>${b.author}</small></span></span>`;
+const COVER=(b=B)=>b.cover.img?`<span class="cover"><img src="${b.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${nbT(b.title)}</b><small>${b.author}</small></span></span>`
+ :`<span class="cover plain type" style="--c:${b.cover.c||'#3b3f46'}"><i lang="${b.lang}">${esc(b.cover.o||b.titleEn)}</i><span><b>${nbT(b.title)}</b><small>${b.author}</small></span></span>`;
 /* ---- 본문 조판 ---- */
 /* 풀이(BOOK.gloss: w 낱말·ch 장·k 종류·d 설명): 장마다 처음 나오는 곳 하나에만 형광펜을 칠하고, 누르면 풀이 카드가 열린다 */
 let glSeen=new Set(),nmSeen=new Set();
@@ -791,7 +794,7 @@ function stageHTML(c,i){
 /* 그림 속 움직임: 그림마다 정해 둔 곳(m)이 없으면 하늘 쪽이 아주 느리게 흐르고 가운데 빛이 숨 쉬듯 */
 const MDEF=[['drift',.5,.14,.7,.2,.0022,1],['light',.5,.45,.35,.3,0,.5,.18]];
 function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
- if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2>${B.title}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
+ if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2${B.title.length>12?' class="long"':''}>${nbT(B.title)}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
   <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 그 뒤로도 이름을 누르면 언제든 다시 볼 수 있어요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다.</p>
   ${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}<div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button>${Object.keys(TR).length?'<button class="btn line" type="button" data-mtoggle>음악과 함께 읽기</button>':''}</div>`;
  const at=c.qAt??c.p.length,sp=c.spots||[],brk=c.brk||[],nx=PAGES[i+1];
@@ -1390,13 +1393,13 @@ function renderHome(){
  const lastB=BOOKS[store.get('last','')],lp=lastB&&progOf(lastB);
  $('#v-home').innerHTML=`
  <section class="banner" aria-label="새로 나온 고전"><img class="kb" src="${F.banner}" width="1280" height="960" alt="" fetchpriority="high" decoding="async">
-  <div class="say"><span class="eyebrow">새로 나온 고전 · ${F.author}</span><h1>${F.title}</h1>
+  <div class="say"><span class="eyebrow">새로 나온 고전 · ${F.author}</span><h1>${nbT(F.title)}</h1>
    <blockquote>“${esc(fq.q.ko)}”</blockquote><span class="by">${ROM[F.feature]}장 「${esc(fq.t)}」에서</span>
    <div class="acts"><a class="btn" href="${readHref(fp.started?fp.pos:0,F)}">${fp.started?'이어 읽기':'읽기 시작'}</a><a class="btn line" href="#book-${F.id}">책 소개</a></div></div>
  </section>
  ${lp&&lp.started?`<section class="sec" aria-label="이어 읽기"><a class="cont" href="${readHref(lp.pos,lastB)}">${COVER(lastB)}<span><small>읽고 있는 책</small><b>${lastB.title}</b><small>${lp.pos?ROM[lp.pos]+'. '+esc(lastB.ch[lp.pos-1].t):'표지'} · ${lp.pct}%</small><span class="bar"><i style="width:${lp.pct}%"></i></span></span>${IC.arrow}</a></section>`:''}
  <section class="sec"><div class="hd"><h2>오래된 문장의 책</h2><a href="#shelf">서재 전체</a></div>
-  <div class="rail shelf">${IDS.slice().reverse().slice(0,HOME_BOOKS).map(id=>{const b=BOOKS[id],s=stats(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${b.title}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div></a>`}).join('')}${IDS.length>HOME_BOOKS?`<a class="bk" href="#shelf"><span class="cover plain" style="--c:#efebe5;color:var(--ink)"><span></span><span><b>${IDS.length}권<br>모두 보기</b></span></span></a>`:''}</div></section>
+  <div class="rail shelf">${IDS.slice().reverse().slice(0,HOME_BOOKS).map(id=>{const b=BOOKS[id],s=stats(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div></a>`}).join('')}${IDS.length>HOME_BOOKS?`<a class="bk" href="#shelf"><span class="cover plain" style="--c:#efebe5;color:var(--ink)"><span></span><span><b>${IDS.length}권<br>모두 보기</b></span></span></a>`:''}</div></section>
  ${[...new Set([lp&&lp.started?lastB.id:null,...IDS.slice().reverse()].filter(Boolean))].slice(0,HOME_RAILS).map(id=>{const b=BOOKS[id];return`<section class="sec"><div class="hd"><h2>${b.cover.img?'장면':'문장'}으로 읽는 ${b.title}</h2><a href="#book-${id}">전체 목차</a></div>${sceneRail(b)}</section>`}).join('')}
  <section class="sec"><div class="hd"><h2>『${F.title}』이 남기는 세 가지</h2></div>${takeList(F)}</section>
  ${SOON.length?`<section class="sec"><div class="hd"><h2>곧 만나요</h2><small>저작권이 끝난 고전부터 차례로</small></div>
@@ -1420,7 +1423,7 @@ function shelfList(){
 }
 function shelfGrid(){
  const L=shelfList();
- return L.length?`<div class="grid">${L.map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${b.title}</b><small>${b.author} · 약 ${s.pages}쪽 · ${p.pct>=100?'다 읽음':p.started?p.pct+'% 읽음':'아직 안 읽음'}</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div>`
+ return L.length?`<div class="grid">${L.map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽 · ${p.pct>=100?'다 읽음':p.started?p.pct+'% 읽음':'아직 안 읽음'}</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div>`
   :`<div class="empty"><p>${shQ?`‘${esc(shQ)}’에 맞는 책이 아직 없어요.`:'여기에 맞는 책이 아직 없어요.'}${(()=>{const q=fold(shQ),m=q?SOON.filter(x=>fold(x.t+x.a).includes(q)):[];return m.length?`<br>${m.map(x=>`『${esc(x.t)}』`).join(', ')}은 지금 만들고 있어요.`:''})()}</p></div>`;
 }
 function renderShelf(){
@@ -1440,7 +1443,7 @@ function renderBook(){
  const p=progOf(B),st=stats(B);
  $('#v-book').innerHTML=`
  <section class="bi">${COVER()}
-  <div><span class="tag">${esc(B.tag)}</span><h1>${B.title}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>${B.vol?`<p class="vol">전 ${B.vol.of}권 중 ${B.vol.n}권${volOf(B,'prev')?` · <a href="#book-${B.vol.prev}">${B.vol.n-1}권 『${esc(volOf(B,'prev').title)}』</a>`:''}${volOf(B,'next')?` · <a href="#book-${B.vol.next}">${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』</a>`:''}</p>`:''}
+  <div><span class="tag">${esc(B.tag)}</span><h1>${nbT(B.title)}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>${B.vol?`<p class="vol">전 ${B.vol.of}권 중 ${B.vol.n}권${volOf(B,'prev')?` · <a href="#book-${B.vol.prev}">${B.vol.n-1}권 『${esc(volOf(B,'prev').title)}』</a>`:''}${volOf(B,'next')?` · <a href="#book-${B.vol.next}">${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』</a>`:''}</p>`:''}
    <div class="facts"><div><b>${B.ch.length}장</b><span>${B.cover.img?'장마다 그림':'그림은 준비 중'}</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
    <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a><a class="btn sub" href="#end-${B.id}-cast">등장인물</a></div></div>
  </section>

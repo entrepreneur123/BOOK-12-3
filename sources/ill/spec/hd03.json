@@ -1,0 +1,313 @@
+[
+ {
+  "id": "hd0300",
+  "at": 0,
+  "to": 0,
+  "alt": "프랑스 증기선 곁으로 자로 그은 듯 끝없이 뻗은 검푸른 밀림과 흰 파도",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the deck of a small French coastal steamer of the 1890s: the edge of a colossal jungle, so dark-green as to be almost black, fringed with white surf, runs straight like a ruled line far along a blue sea under a fierce sun, the glitter blurred by a creeping mist; a tiny cluster of greyish-white buildings with a flag, no bigger than a pinhead, inside the surf. A tin shed and a flag-pole on a lonely beach. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0301",
+  "at": 1,
+  "to": 1,
+  "alt": "흰 파도 속에서 노래하며 카누를 저어 오는 해안 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long canoe paddled through the surf towards a steamer by a dozen coastal African men, shouting and singing, bodies glistening with sweat, full of vigour and movement; drawn with dignity and individual faces, no caricature. Bright sea and spray. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.15,
+    0.3,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "hd0302",
+  "at": 2,
+  "to": 2,
+  "alt": "텅 빈 해안 앞에서 밀림에 대고 포를 쏘는 군함",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A French man-of-war of the 1890s anchored off an empty jungle coast, her ensign hanging limp like a rag, long six-inch guns sticking out over the low hull, one gun firing — a small flame, a puff of white smoke — into the bush, where nothing happens. Greasy, slimy swell, empty immensity of earth, sky and water. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.3,
+    0.75,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "hd0303",
+  "at": 3,
+  "to": 3,
+  "alt": "썩어 드는 진흙 둑과 맹그로브 사이로 들락거리는 강어귀",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tropical river mouth: banks rotting into mud, thick slimy water invading contorted mangrove roots, heat haze, the small steamer far off. Oppressive and still. No people. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0304",
+  "at": 4,
+  "to": 4,
+  "alt": "작은 증기선 함교에서 기슭 쪽으로 고개를 젖히는 스웨덴 선장과 말로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the bridge of a little sea-going steamer going up a wide tropical river, 1890s: a young Swedish steamer captain, lean, fair and morose, with lanky hair, in a plain captain's jacket, keeping a vigilant eye ahead, tosses his head contemptuously towards the shore while talking to Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap. A miserable little wharf behind. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0305",
+  "at": 5,
+  "to": 5,
+  "alt": "바위 비탈의 회사 주재소, 뒤집힌 화물차와 녹슨 레일, 절벽의 발파 연기",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A company station on a rocky slope above a big river with rapids, 1890s: three wooden barrack-like buildings, houses with iron roofs among heaps of turned-up earth and excavations; in the foreground a small railway truck lying on its back with its wheels in the air, a boiler in the grass, a stack of rusty rails; a puff of smoke from a blast on the cliff face. Blinding sunlight. People only tiny in the distance. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.0,
+    0.4,
+    0.6,
+    1.0
+   ]
+  }
+ },
+ {
+  "id": "hd0306",
+  "at": 6,
+  "to": 6,
+  "alt": "목에 쇠고리를 차고 한 사슬로 이어져 비탈을 오르는 여섯 사람, 총을 든 감시인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Seen from a little distance and slightly behind, on a steep sunlit path: six thin African men in a file toil slowly uphill, each balancing a small basket of earth on his head, each with an iron collar on his neck, all joined by one chain swinging between them; behind them a local guard in a uniform jacket carries a rifle. Grave, restrained, no gore, no caricature; faces dignified and not exaggerated. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.25,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0307",
+  "at": 7,
+  "to": 7,
+  "alt": "눈부신 햇빛 속 언덕 비탈에 홀로 멈춰 선 말로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap stands alone on a bare hillside in blinding tropical sunshine, appalled, looking down; behind him the station's excavations and a distant cliff. Harsh light, small figure. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.4,
+    0.25,
+    0.65,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "hd0308",
+  "at": 8,
+  "to": 9,
+  "alt": "급류 소리만 가득한 어둑한 숲, 나무 사이에 기대 누운 지친 형체들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A dim grove of trees on a slope near rapids, greenish gloom, not a leaf moving: exhausted, dying labourers lie and sit against the tree trunks, half effaced in shadow, seen from a distance as dark shapes — attitudes of pain and despair, no detail of wounds, no gore, no caricature. In the foreground near a tree, one young man's hand holding a ship's biscuit, a bit of white thread tied round his neck. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.0,
+    0.2,
+    1.0,
+    0.95
+   ],
+   "9": [
+    0.3,
+    0.4,
+    0.7,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0310",
+  "at": 10,
+  "to": 10,
+  "alt": "초록 안감 양산을 받쳐 든, 흠잡을 데 없이 차려입은 회계주임",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Near the station buildings in harsh sun, 1890s: the Company's chief accountant, an immaculate white man with a high starched collar, white cuffs, a light alpaca jacket, snowy white trousers, a clean necktie and varnished boots, no hat, hair parted, brushed and oiled, a penholder behind his ear, holding a green-lined parasol, amazing and immaculate, shaking hands with Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.4,
+    0.1,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0311",
+  "at": 11,
+  "to": 11,
+  "alt": "판자 틈으로 든 햇빛 줄무늬 속에서 높은 책상에 몸을 숙여 장부를 쓰는 회계주임",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside a hot office built of badly-fitted horizontal planks, 1890s: the Company's chief accountant, an immaculate white man with a high starched collar, white cuffs, a light alpaca jacket, snowy white trousers, a clean necktie and varnished boots, no hat, hair parted, brushed and oiled, a penholder behind his ear, holding a green-lined parasol perches on a high stool bent over a high desk, writing in ledgers, barred from neck to heels with narrow strips of sunlight; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap sits on the floor; a truckle-bed with a sick man in the corner; flies. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "11": [
+    0.35,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0312",
+  "at": 12,
+  "to": 12,
+  "alt": "사무실 문턱에서 내려다본, 50피트 아래 죽음의 숲의 고요한 나무 꼭대기",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "View from the doorstep of the plank office: inside, the accountant bent over his books; outside and fifty feet below, the still tree-tops of the dim grove where the labourers lay. Buzzing heat, steady light. Continuity (source I): fierce tropical sun, daytime ('The sun was fierce, the land seemed to glisten and drip with steam'); Marlow in civilian clothes with a few of the Swede's ship's biscuits in his pocket; the Company station is on a rocky slope by rapids.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

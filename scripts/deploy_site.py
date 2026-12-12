@@ -59,7 +59,8 @@ def call(method, path, body=None, ctype='application/json', tries=8):
         if d.get('success'):
             return d.get('result')
         codes = {x.get('code') for x in d.get('errors') or []}
-        if codes & {971, 429, 0, 7500, 500, 502, 503} and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
+        # 8000009 = 방금 만든 배포를 아직 못 찾음(읽기 지연, 12-12 토마스 만 세션) → 읽기(GET)라면 기다렸다 다시
+        if (codes & {971, 429, 0, 7500, 500, 502, 503} or (method == 'GET' and 8000009 in codes)) and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
             time.sleep(min(60, 5 * 2 ** t))
             continue
         raise SystemExit(f'Cloudflare API 오류 {method} {path}: {d.get("errors")}')
@@ -354,8 +355,19 @@ def main_r2():
         cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
                     'd1_databases': {**{k: {'id': v['id']} for k, v in (cur.get('d1_databases') or {}).items()}, 'DB': {'id': REVIEWS_DB}},
                     'r2_buckets': {'BOOKS': {'name': BUCKET}}, 'env_vars': ev}
-    call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
-    for t in range(8):   # 바꾼 직후에는 빈 채로 읽힐 수 있어 몇 번 다시 읽는다
+    # 12-12: 책·그림만 바뀐 배포는 R2의 current.json만 바꾸면 된다(Pages 배포 횟수 무료 한 달 500번을 아낌).
+    # 설정이 이미 다 있으면 PATCH를 건너뛰고, 서버 코드(api.js + r2/worker.js)가 지난번과 같으면 서버 배포도 건너뛴다.
+    def has_all(c, env):
+        ev = c.get('env_vars') or {}
+        return ({'SALT', 'QA_KEY'} <= set(ev) and (env != 'preview' or (ev.get('CURRENT') or {}).get('value') == 'current-qa.json')
+                and (c.get('r2_buckets') or {}).get('BOOKS', {}).get('name') == BUCKET and (c.get('d1_databases') or {}).get('DB', {}).get('id') == REVIEWS_DB)
+    need_patch = '--force-config' in sys.argv or not all(has_all((proj.get('deployment_configs') or {}).get(e) or {}, e) for e in ('production', 'preview'))
+    if not need_patch:
+        print('프로젝트 설정: 바뀐 것 없음(PATCH 건너뜀)')
+        after = proj.get('deployment_configs')
+    else:
+        call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
+    for t in range(8 if need_patch else 0):   # 바꾼 직후에는 빈 채로 읽힐 수 있어 몇 번 다시 읽는다
         after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
         bad = [env for env in ('production', 'preview')
                if not {'SALT', 'QA_KEY'} <= set(after[env].get('env_vars') or {})
@@ -364,6 +376,8 @@ def main_r2():
             break
         time.sleep(5)
     else:
+        if not need_patch: bad = [None]
+    if need_patch and bad:
         evs = after[bad[0]].get('env_vars') or {}
         raise SystemExit(f'프로젝트 설정 확인 실패({bad[0]}): {sorted(evs)} {after[bad[0]].get("r2_buckets")}')
     if not salt_was_set:   # 이제부터는 SALT를 절대 새로 만들지 않는다는 표시(서버는 _meta/를 내주지 않음)
@@ -379,7 +393,14 @@ def main_r2():
     json.dump({'rel': rel}, open(tmp, 'w'))
     r2_put(cur_key, tmp)
     worker = open(f'{R}/site/api.js', encoding='utf-8').read() + '\n' + open(f'{R}/site/r2/worker.js', encoding='utf-8').read()
-    deploy_worker(worker, f'R2 {rel}')
+    wsha = hashlib.sha256(worker.encode()).hexdigest()
+    wkey = f'_meta/worker-{"main" if BRANCH == "main" else "qa"}.sha'
+    last = (r2_get(wkey) or b'').decode().strip()
+    if not need_patch and last == wsha and '--force-worker' not in sys.argv:
+        print('서버 코드: 지난 배포와 같음(서버 배포 건너뜀, Pages 배포 횟수 아낌). 새 책·그림은 current.json으로 30초 안에 반영')
+    else:
+        deploy_worker(worker, f'R2 {rel}')
+        wf = f'{out}/worker.sha'; open(wf, 'w').write(wsha); r2_put(wkey, wf)
     print(f'현재 배포({cur_key}) = {rel}. 운영 점검: python3 scripts/qa/site_e2e.py' + (' --qa' if BRANCH != 'main' else ''))
 
 

@@ -1,0 +1,126 @@
+{
+ "_note": "『암흑의 핵심』 삽화 인물 고정 묘사(그림 세션용). en을 프롬프트에 글자 그대로 넣는다. src는 원작(Project Gutenberg #219) 근거, chosen은 원문에 없어 같은 사람으로 보이게 한 번 정한 것. 아프리카 사람들은 당시 캐리커처식 과장 없이 저마다 다른 실제 얼굴로, 다른 인물과 똑같은 정성으로 그린다(입술·눈·피부를 과장하지 않음). 사슬·죽음·말뚝 머리 장면은 간접적으로(멀리서, 그늘 속, 작게).",
+ "marlow": {
+  "en": "Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap",
+  "src": "He had sunken cheeks, a yellow complexion, a straight back, an ascetic aspect (I) / my hair stir under my cap (II)",
+  "chosen": "clean-shaven; dark reefer jacket and peaked cap (the cap is in the text, its colour is chosen). On the Thames frame (ch.1, ch.12 end) he sits cross-legged against the mizzen-mast"
+ },
+ "marlow_frame": {
+  "en": "Marlow, a lean English seaman with sunken cheeks and a sallow face, sitting cross-legged on the deck right aft, leaning against the mizzen-mast, arms dropped, palms turned outwards like an idol, in a plain dark jacket",
+  "src": "Marlow sat cross-legged right aft, leaning against the mizzen-mast ... with his arms dropped, the palms of hands outwards, resembled an idol (I)"
+ },
+ "director": {
+  "en": "the Director of Companies, an older English gentleman in a dark yachting jacket and cap, standing in the bows of the yawl looking out to sea, like a river pilot",
+  "src": "he stood in the bows looking to seaward ... He resembled a pilot (I)",
+  "chosen": "yachting jacket and cap"
+ },
+ "listeners": {
+  "en": "three other English gentlemen of the 1890s at rest on the deck: an old lawyer lying on a rug with a cushion, an accountant toying with a box of dominoes, and the quiet narrator",
+  "src": "The Lawyer ... had the only cushion on deck, and was lying on the only rug. The Accountant had brought out already a box of dominoes (I)"
+ },
+ "aunt": {
+  "en": "Marlow's aunt, an elderly, warm, enthusiastic English lady in a dark high-necked dress, in a comfortable drawing-room by the fireside",
+  "src": "a dear enthusiastic soul (I) / in a room that ... looked just as you would expect a lady's drawing-room to look, we had a long quiet chat by the fireside (I)",
+  "chosen": "dark high-necked dress"
+ },
+ "knitter_old": {
+  "en": "an old woman knitting black wool, sitting on a straw-bottomed chair, flat cloth slippers propped on a foot-warmer, a cat on her lap, a starched white cap on her head, a wart on one cheek, silver-rimmed spectacles on the tip of her nose",
+  "src": "Her flat cloth slippers were propped up on a foot-warmer, and a cat reposed on her lap. She wore a starched white affair on her head, had a wart on one cheek, and silver-rimmed spectacles hung on the tip of her nose (I)"
+ },
+ "knitter_young": {
+  "en": "a slim younger woman in a dress as plain as an umbrella-cover, knitting black wool with downcast eyes",
+  "src": "The slim one got up and walked straight at me—still knitting with downcast eyes ... Her dress was as plain as an umbrella-cover (I)"
+ },
+ "great_man": {
+  "en": "a pale, plump man in a black frock-coat, about five feet six, behind a heavy writing-desk in a dim office",
+  "src": "an impression of pale plumpness in a frock-coat ... He was five feet six (I)"
+ },
+ "doctor": {
+  "en": "an old, unshaven little doctor in a threadbare coat like a gaberdine and slippers, holding calipers",
+  "src": "He was an unshaven little man in a threadbare coat like a gaberdine, with his feet in slippers (I) / a thing like calipers (I)"
+ },
+ "swede": {
+  "en": "a young Swedish steamer captain, lean, fair and morose, with lanky hair, in a plain captain's jacket",
+  "src": "He was a young man, lean, fair, and morose, with lanky hair and a shuffling gait (I)",
+  "chosen": "plain captain's jacket"
+ },
+ "accountant": {
+  "en": "the Company's chief accountant, an immaculate white man with a high starched collar, white cuffs, a light alpaca jacket, snowy white trousers, a clean necktie and varnished boots, no hat, hair parted, brushed and oiled, a penholder behind his ear, holding a green-lined parasol",
+  "src": "a high starched collar, white cuffs, a light alpaca jacket, snowy trousers, a clean necktie, and varnished boots. No hat. Hair parted, brushed, oiled, under a green-lined parasol ... a penholder behind his ear (I)"
+ },
+ "manager": {
+  "en": "the general manager, a white man of middle size and ordinary build, commonplace features, cold pale-blue eyes and a faint, stealthy half-smile on his lips, in a plain light tropical jacket",
+  "src": "He was of middle size and of ordinary build. His eyes, of the usual blue, were perhaps remarkably cold ... an indefinable, faint expression of his lips, something stealthy—a smile—not a smile (I)",
+  "chosen": "plain light tropical jacket"
+ },
+ "brickmaker": {
+  "en": "the young brickmaker agent, gentlemanly and a little reserved, with a small forked beard, a hooked nose and small glittering eyes, in a neat light jacket",
+  "src": "young, gentlemanly, a bit reserved, with a forked little beard and a hooked nose (I) / His little eyes glittered like mica discs (I)",
+  "chosen": "neat light jacket"
+ },
+ "moustache_man": {
+  "en": "a stout, excitable white agent with black moustaches",
+  "src": "a stout, excitable chap with black moustaches (I)"
+ },
+ "pilgrims": {
+  "en": "white company agents in shabby tropical clothes idling about with absurd long wooden staves in their hands",
+  "src": "White men with long staves in their hands appeared languidly (I) / They wandered here and there with their absurd long staves in their hands (I)"
+ },
+ "boilermaker": {
+  "en": "the foreman boiler-maker, a lank, bony, sallow-faced man with big intense eyes, bald as the palm of a hand, with a beard hanging down to his waist",
+  "src": "a lank, bony, yellow-faced man, with big intense eyes ... his head was as bald as the palm of my hand ... his beard hung down to his waist (I)"
+ },
+ "uncle": {
+  "en": "the manager's uncle, leader of the Eldorado Exploring Expedition, a fat man with a paunch on short legs who looks like a butcher from a poor neighbourhood, with sleepy, cunning eyes",
+  "src": "In exterior he resembled a butcher in a poor neighbourhood, and his eyes had a look of sleepy cunning. He carried his fat paunch with ostentation on his short legs (I)"
+ },
+ "eldorado": {
+  "en": "a white man in new clothes and tan shoes riding a donkey at the head of a straggling file of carriers loaded with tents, camp-stools, tin boxes, white cases and brown bales",
+  "src": "each section headed by a donkey carrying a white man in new clothes and tan shoes ... a lot of tents, camp-stools, tin boxes, white cases, brown bales (I)"
+ },
+ "steamer": {
+  "en": "a small, battered, rusty river stern-wheel steamboat like a decked scow, a light roof on stanchions over the deck, the funnel through the roof, a small plank pilot-house in front of the funnel with a wide door and side shutters, the boiler forward and the stern-wheel astern",
+  "src": "This steamboat was exactly like a decked scow ... Over the whole there was a light roof, supported on stanchions. The funnel projected through that roof, and in front of the funnel a small cabin built of light planks served for a pilot-house ... a wide door in front and a broad shutter at each side (II)"
+ },
+ "crew": {
+  "en": "the steamer's crew of local African wood-cutters, strong men with calm, real, individual faces, in simple cloths",
+  "src": "We had enlisted some of these chaps on the way for a crew (II) / their faces were essentially quiet (II)"
+ },
+ "headman": {
+  "en": "the young headman of the crew, broad-chested, severely draped in dark-blue fringed cloths, his hair done up in oiled ringlets, leaning on the rail in a dignified, pensive pose",
+  "src": "Their headman, a young, broad-chested black, severely draped in dark-blue fringed cloths, with fierce nostrils and his hair all done up artfully in oily ringlets (II)"
+ },
+ "helmsman": {
+  "en": "the helmsman, an athletic young African man from a coast tribe, wearing brass earrings and a blue cloth wrapper from waist to ankles",
+  "src": "An athletic black belonging to some coast tribe ... He sported a pair of brass earrings, wore a blue cloth wrapper from the waist to the ankles (II)"
+ },
+ "pink_pilgrim": {
+  "en": "a little fat pilgrim with sandy hair and red whiskers, in side-spring boots and pink pyjamas tucked into his socks",
+  "src": "a little fat man, with sandy hair and red whiskers, who wore sidespring boots, and pink pyjamas tucked into his socks (II)"
+ },
+ "russian": {
+  "en": "the young Russian 'harlequin', twenty-five, with a beardless boyish face, very fair skin, a peeling little nose and small round blue eyes, in brown holland clothes covered all over with neat bright patches of blue, red and yellow, coloured binding round his jacket and scarlet edging at the bottom of his trousers",
+  "src": "His clothes had been made of some stuff that was brown holland probably, but it was covered with patches all over, with bright patches, blue, red, and yellow ... A beardless, boyish face, very fair, no features to speak of, nose peeling, little blue eyes (II) / I am twenty-five (II)",
+  "chosen": "on the bank (ch.9) he wears a hat like a cart-wheel; barefoot with string-tied soles (III)"
+ },
+ "kurtz": {
+  "en": "Kurtz, a gaunt, emaciated white man who looks very tall, his head completely bald and pale like a ball of old ivory, a bony skull, cheeks hollow, burning dark eyes, thin bony arms",
+  "src": "impressively bald ... like a ball—an ivory ball (II) / He looked at least seven feet long ... the eyes of that apparition shining darkly far in its bony head (III) / I saw on that ivory face (III)"
+ },
+ "woman": {
+  "en": "a tall, proud African woman walking with measured steps, draped in striped and fringed cloths, her hair done up in the shape of a helmet, brass leggings to the knee, brass-wire gauntlets to the elbow, a crimson spot on her cheek, many necklaces of glass beads; dignified, tragic, not exoticised",
+  "src": "draped in striped and fringed cloths ... her hair was done in the shape of a helmet; she had brass leggings to the knee, brass wire gauntlets to the elbow, a crimson spot on her tawny cheek, innumerable necklaces of glass beads on her neck (III)"
+ },
+ "intended": {
+  "en": "Kurtz's Intended, a woman no longer girlish, all in black mourning, with fair hair, a pale face, a smooth white forehead and dark, trusting eyes",
+  "src": "She came forward, all in black, with a pale head ... She was in mourning ... not very young—I mean not girlish ... This fair hair, this pale visage, this pure brow ... the dark eyes (III)"
+ },
+ "spectacled_man": {
+  "en": "a clean-shaven official in gold-rimmed spectacles",
+  "src": "A clean-shaved man, with an official manner and wearing gold-rimmed spectacles (III)"
+ },
+ "journalist": {
+  "en": "a journalist with furry straight eyebrows, bristly hair cropped short and an eyeglass on a broad ribbon",
+  "src": "He had furry straight eyebrows, bristly hair cropped short, an eyeglass on a broad ribbon (III)"
+ }
+}

@@ -1,0 +1,294 @@
+[
+ {
+  "id": "hd0100",
+  "at": 0,
+  "to": 0,
+  "alt": "돛을 접고 닻을 내린 요트 넬리호, 밀물에 붉은 돛의 거룻배들이 멈춘 듯 떠 있는 템스강 하구",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late afternoon on the sea-reach of the Thames estuary, 1890s. A small cruising yawl with furled sails rides at anchor in calm water, seen from a little distance. Far out the sea and the sky meet without a seam in luminous haze; several Thames sailing barges with tanned, peaked red-brown sails drift up with the tide, standing still in red clusters, gleams of varnished sprits. Low flat shores fading out to sea under a thin haze. No people visible except tiny figures aboard the yawl. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.25,
+    0.35,
+    0.6,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0101",
+  "at": 1,
+  "to": 1,
+  "alt": "그레이브젠드 위로 어둑하게 뭉친 하늘, 멀리 상류의 거대한 도시 위에 웅크린 그늘",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Looking west up the Thames from the estuary at the end of a bright day, 1890s: the water shines, but above the riverside town of Gravesend the air turns dark, and farther back a heavy, motionless brown gloom broods over the unseen great city on the horizon. Wide sky, low banks, a few distant masts. No people. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.45,
+    0.05,
+    1.0,
+    0.6
+   ]
+  }
+ },
+ {
+  "id": "hd0102",
+  "at": 2,
+  "to": 2,
+  "alt": "뱃머리에 서서 바다 쪽을 내다보는 회사 이사의 뒷모습과 그 등을 바라보는 일행",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the deck of the anchored yawl in the Thames estuary at evening, 1890s: the Director of Companies, an older English gentleman in a dark yachting jacket and cap, standing in the bows of the yawl looking out to sea, like a river pilot, seen from behind, the bright estuary beyond him. In the foreground the backs and shoulders of the other gentlemen sitting on deck watching him. Calm water. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.35,
+    0.1,
+    0.7,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "hd0103",
+  "at": 3,
+  "to": 3,
+  "alt": "갑판의 하나뿐인 방석에 누운 늙은 변호사와 도미노 패를 쌓는 회계사",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the deck of the anchored yawl at evening, 1890s: three other English gentlemen of the 1890s at rest on the deck: an old lawyer lying on a rug with a cushion, an accountant toying with a box of dominoes, and the quiet narrator; the old lawyer lies on the only rug with the only cushion, the accountant builds little towers with domino tiles from a box on the deck. Calm, idle, golden light; ropes and furled sails. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.35,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0104",
+  "at": 4,
+  "to": 4,
+  "alt": "뒷돛대에 기대 책상다리로 앉아 손바닥을 바깥으로 둔 말로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the deck of the anchored yawl at evening, 1890s: Marlow, a lean English seaman with sunken cheeks and a sallow face, sitting cross-legged on the deck right aft, leaning against the mizzen-mast, arms dropped, palms turned outwards like an idol, in a plain dark jacket. He sits apart at the stern; the others are quiet, a box of dominoes lies unopened. Still air, glowing sky behind. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.5,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0105",
+  "at": 5,
+  "to": 5,
+  "alt": "빛살 없이 흐린 붉은빛으로 가라앉는 해와 고요히 깊어지는 강",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Sunset over the Thames estuary, 1890s: the sun, low and without rays or heat, has changed from glowing white to a dull red disc sinking into the brown gloom that lies over the far city in the west. The broad old river rests unruffled, wide and calm. A sailing barge or two far off. No people in close view. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0106",
+  "at": 6,
+  "to": 6,
+  "alt": "땅거미 속 갯벌 위에 세 다리로 선 채프먼 등대와 강 위를 오가는 배들의 불빛",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk on the Thames estuary, 1890s: the Chapman lighthouse, a small three-legged screw-pile lighthouse standing on a mudflat, shines strongly; lights of ships move up and down the fairway; to the west the place of the great city is still marked on the sky by a lurid glare under the first stars. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.3,
+    0.25,
+    0.6,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0107",
+  "at": 7,
+  "to": 7,
+  "alt": "어스름 속에서 고개를 들어 ‘여기도 어두운 곳이었다’고 말하는 말로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Twilight on the deck of the anchored yawl, 1890s: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap, sitting cross-legged against the mizzen-mast, speaks quietly, his lean face half in shadow; behind him the darkening river with a few shore lights. Others are dim shapes. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.4,
+    0.1,
+    0.8,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "hd0108",
+  "at": 8,
+  "to": 9,
+  "alt": "1900년 전, 납빛 바다와 늪과 숲 사이로 템스강을 거슬러 오르는 로마 군선",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "Imagined scene of nearly two thousand years ago: a Roman galley (trireme) with oars and a square sail labours up a wild, empty Thames under a sky the colour of smoke and over water the colour of lead; sandbanks, marshes, dense dark forests on the shores, cold fog; far off a small lonely Roman military camp in the wilderness. No modern buildings. A few soldiers in Roman cloaks on deck, small.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind",
+  "shots": {
+   "8": [
+    0.2,
+    0.3,
+    0.75,
+    0.8
+   ],
+   "9": [
+    0.55,
+    0.45,
+    0.95,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0110",
+  "at": 10,
+  "to": 10,
+  "alt": "유럽 옷을 입고 연꽃 없이 설법하는 부처처럼 한 손을 든 말로",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night falling on the deck of the anchored yawl on the Thames, 1890s: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap, sitting with legs folded before him, lifts one arm from the elbow with the palm of the hand turned outwards, like a Buddha preaching in European clothes and without a lotus flower. Deep blue dusk, faint lights on the water. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.35,
+    0.1,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "hd0111",
+  "at": 11,
+  "to": 11,
+  "alt": "깊은 밤 템스강 위로 미끄러지며 엇갈리는 초록·빨강·하양의 작은 불빛들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the Thames estuary, 1890s: on the dark water small green, red and white lights of passing ships glide, pursue, overtake, join and cross each other, their reflections trailing; the anchored yawl a dark silhouette in the foreground. No faces. Continuity (source I): the yawl rides at anchor the whole chapter, sails furled, no wind ('swung to her anchor without a flutter of the sails ... the wind was nearly calm'), waiting for the turn of the tide; five men aboard only — the Director, the Lawyer, the Accountant, Marlow and the narrator; nobody else on deck.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

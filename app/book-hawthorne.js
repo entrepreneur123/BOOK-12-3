@@ -14,7 +14,7 @@ window.BOOK = {
  "authorShort": "호손",
  "authorEn": "Nathaniel Hawthorne",
  "titleEn": "Selected Tales of Nathaniel Hawthorne",
- "year": 1835,
+ "year": "1835~1844",
  "lang": "en",
  "langName": "영어",
  "tag": "고전 소설 · 미국 · 1835",
