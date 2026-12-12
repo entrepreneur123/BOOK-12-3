@@ -1,0 +1,108 @@
+[
+ {
+  "id": "pg0500",
+  "at": 0,
+  "to": 0,
+  "alt": "회색과 분홍의 작은 살롱, 반가운 듯 떠나는 다주다 후작과 차갑게 돌아보는 보세앙 부인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Half past four, late November 1819, cold and damp, rainy dusk outside the tall windows; a small, refined salon in grey and pink in the Hôtel de Beauséant, rue de Grenelle, where luxury seems only good taste. the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn sits with her head turned, giving a cold, haughty look. the Marquis d'Ajuda-Pinto, a handsome, rich Portuguese nobleman, elegantly dressed; his features plain and simply drawn is at the door, leaving with evident relief. Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn has just come in and stands, embarrassed. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘A quatre heures et demie la vicomtesse était visible’(2234), ‘un petit salon coquet, gris et rose, où le luxe semblait n'être que de l'élégance’(2298–2299), 아쥐다가 라스티냐크 덕에 빠져나감(2290–2295), ‘Ma cousine...’에 ‘un regard dont l'impertinence glaça l'étudiant’(2378–2381). 비는 2141·2198행부터 내림. 실내 빛은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0501",
+  "at": 1,
+  "to": 2,
+  "alt": "랑제 공작 부인이 들어와 고리오의 두 딸 이야기를 하고, 라스티냐크의 눈에 눈물이 돈다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.0,
+    0.2,
+    0.5,
+    0.9
+   ]
+  },
+  "scene": "The same grey-and-pink salon at dusk. the Duchesse de Langeais, an elegant great lady with an impertinent, sweeping gaze, in a fashionable silk gown and a hat; her features plain and simply drawn sits facing the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn, talking with a malicious, sweeping glance; Madame de Beauséant, without raising her eyes, pulls at the fringe of her shawl. Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn stands by, listening, tears in his eyes. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "랑제 공작 부인이 들어옴(2437), 아쥐다 혼인 공고(2482–2490), ‘madame de Restaud est une demoiselle Goriot’(2568–2569), 둘째 딸 뉘싱겐 부인(2586–2589), 라스티냐크 눈물(2600–2610), ‘Le citron bien pressé’(2672–2673), 보세앙 부인 ‘en effilant son châle et sans lever les yeux’(2675). 2문단은 공작 부인 쪽으로.",
+  "s": [
+   [
+    0.25,
+    0.55
+   ]
+  ]
+ },
+ {
+  "id": "pg0503",
+  "at": 3,
+  "to": 4,
+  "alt": "공작 부인이 떠난 뒤 고개를 드는 보세앙 부인, ‘차갑게 계산할수록 멀리 갈 거예요’",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.35,
+    0.1,
+    0.85,
+    0.75
+   ]
+  },
+  "scene": "The same salon, a little later, nearly dark. the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn, alone now with Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn, raises her head after a long silence; her proud eyes flash as she speaks to him, her neck held high like a queen's. He stands close, listening intently. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Le père Goriot est sublime!’(2688), ‘des éclairs sortirent de ses yeux fiers’(2700), ‘Eh! bien, monsieur de Rastignac, traitez ce monde comme il mérite de l'être’(2705–2706), ‘en recourbant son cou et jetant un regard de reine’(2755). 4문단은 보세앙 부인 얼굴로.",
+  "s": [
+   [
+    0.6,
+    0.42
+   ]
+  ]
+ },
+ {
+  "id": "pg0505",
+  "at": 5,
+  "to": 5,
+  "alt": "다섯 시, 삯마차 안에서 ‘보트랭 말이 옳아’라고 중얼거리는 라스티냐크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Five o'clock, late November 1819, cold and damp, dark early evening, inside a jolting hired cab driving back across Paris; dim street shapes pass the small window. Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn sits alone, his hat on the seat beside him, staring ahead, hard and thoughtful. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Il était cinq heures’(2764–2765), 마차 안의 생각(2766–2800), ‘Vautrin a raison, la fortune est la vertu!’(2786). 비는 이때 원전에 언급 없음 → 그리지 않음. 거리 불빛은 정하지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0506",
+  "at": 6,
+  "to": 6,
+  "alt": "저녁 식탁, ‘앞으로 고리오 영감을 괴롭히는 사람은 저를 상대하게 될 겁니다’",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "Evening dinner, late November 1819, cold and damp, the boarding-house dining room under the Argand oil lamps. Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn has half risen from his chair and speaks firmly across the table; beside him old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn keeps his eyes lowered and turns away to wipe a tear. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn leans back with a mocking smile. The other boarders have gone silent and stare. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘les dix-huit convives’(2790–2792), ‘Elle m'a fermé sa porte pour lui avoir dit que son père mangeait à notre table’(2821–2822), ‘Le père Goriot baissa les yeux, et se retourna pour les essuyer’(2824–2825), ‘Qui vexera le père Goriot s'attaquera désormais à moi’(2828–2829), ‘il faut savoir bien tenir une épée et bien tirer le pistolet’(2838–2839).",
+  "s": []
+ }
+]

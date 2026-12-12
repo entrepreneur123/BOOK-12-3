@@ -1,0 +1,82 @@
+[
+ {
+  "id": "pg1300",
+  "at": 0,
+  "to": 0,
+  "alt": "2월 18일 오후, 앓아누운 고리오의 베개 밑 천 프랑 지폐, ‘머리맡에 두니 몸이 다 따뜻하구려’",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "The afternoon of 18 February 1820, Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, damp and cold, grey light from the curtainless window. old Goriot gravely ill, an emaciated old man in a plain linen nightshirt, lying in a poor narrow bed, his white hair dishevelled, his face pale, drawn and exhausted, his eyes dull and red-rimmed; his features plain and simply drawn lies in bed, a corner of a banknote showing under his pillow, smiling weakly. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn sits on the straw chair beside the bed, holding a cup. A mustard plaster cloth lies on the bedside table. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Quiet and calm.",
+  "check": "‘nous sommes au dix-huit’(8555), ‘sinapismes’(8588), 은수저·버클 600프랑, 연금 저당 400프랑(8655–8662), ‘J'ai le billet de mille francs là sous mon chevet’(8663), ‘Ça me réchauffe d'avoir là sous la tête ce qui va faire plaisir’(8664–8665). 아나스타지의 심부름꾼(8695)은 그리지 않음. 잔은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg1301",
+  "at": 1,
+  "to": 1,
+  "alt": "머리를 올리고 구두까지 신은 채 드레스만 남긴 델핀, ‘옷부터 입고 오세요’",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Evening of the ball day, February 1820, Delphine's dressing room in the Nucingen house, candle-lit, a fire in the grate. Delphine de Nucingen, a slender young woman light as a swallow, with very fair eyelashes, a long face and fair delicate skin, her blonde hair already dressed high for a ball and her satin dancing shoes on, wearing only a light dressing gown over her underdress; her features plain and simply drawn stands impatiently; her pale ball gown is laid out over a chair. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn, still in his day clothes, speaks to her urgently. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "고리오 ‘Dites-lui qu'elle s'amuse tout de même’(8741), ‘coiffée, chaussée, n'ayant plus que sa robe de bal à mettre’(8746), ‘Encore mon père’(8755), 11시 입장(8761–8762), 목걸이(8767). 실내복·의자 위 드레스·촛불은 원전에 없어 정함. 테레즈는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1302",
+  "at": 2,
+  "to": 2,
+  "alt": "보세앙 저택 마지막 무도회, 장식 없는 흰 옷으로 첫 살롱 앞에 서서 손님을 맞는 자작 부인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "Night of the last ball, February 1820, the Hôtel de Beauséant: candle-lit reception rooms with gilded panelling, an orchestra playing, crowds of guests, men decorated with crosses, stars and coloured ribbons, all small and indistinct. At the entrance of the first salon stands the Vicomtesse de Beauséant, a young great lady with proud eyes and dark hair, dressed all in white, with no ornament at all in her simply braided hair, calm and still as marble; her features plain and simply drawn, receiving her guests with perfect composure. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in black evening dress: a black tailcoat, a white waistcoat, a white cravat and white gloves; his features plain and simply drawn and Delphine de Nucingen, a slender young woman light as a swallow, with blonde hair dressed high, very fair eyelashes, a long face and fair delicate skin, in a pale ball gown with a necklace; her features plain and simply drawn have just arrived and come toward her. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Les lanternes de cinq cents voitures éclairaient les abords de l'hôtel de Beauséant’(8842–8843), ‘chamarrés de croix, de plaques, de cordons multicolores’(8857), ‘les lambris dorés’(8859), ‘Vêtue de blanc, sans aucun ornement dans ses cheveux simplement nattés, elle semblait calme’(8861–8862). 마차 안 장면(8826–8840)은 그리지 않음. 실내 촛불은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg1303",
+  "at": 3,
+  "to": 3,
+  "alt": "떠날 채비를 한 침실, 연애편지가 든 삼나무 상자를 불 속에 넣는 보세앙 부인",
+  "tr": "slide",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "Later that night, Madame de Beauséant's bedroom, already prepared for departure: a travelling trunk closed by the wall, a fire burning in the fireplace. the Vicomtesse de Beauséant, a young great lady with proud eyes and dark hair, dressed all in white, with no ornament at all in her simply braided hair, calm and still as marble; her features plain and simply drawn, tears in her eyes, one hand trembling and the other raised, places a small cedarwood casket in the fire and watches it burn. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in black evening dress: a black tailcoat, a white waistcoat, a white cravat and white gloves; his features plain and simply drawn sits by the fire; her hand has just rested on his shoulder. On a table lies a small glove box. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘les apprêts d'un départ’(8902), ‘auprès du feu ... la cassette en cèdre’(8902–8903), ‘en entrant et appuyant sa main sur l'épaule de Rastignac’(8907–8908), ‘une main tremblante, l'autre levée. Elle prit tout à coup la boîte, la plaça dans le feu et la vit brûler’(8910–8912), ‘Ils dansent!’(8914), 새벽 5시 노르망디(8915–8920), ‘le coffret où je mettais mes gants’(8928–8929). 트렁크 모양은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg1304",
+  "at": 4,
+  "to": 4,
+  "alt": "무도회장의 프랑케시니 대령과 레이디 브랜던, 다이아몬드를 다 건 아나스타지와 남편의 눈길",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "The same ball, the long dancing gallery under candlelight and gilding. In the middle Colonel Franchessini, a strikingly handsome man like a living antique statue, in evening dress; his features plain and simply drawn dances with Lady Brandon, a beautiful woman like a fairy, in a ball gown; her features plain and simply drawn, a perfect couple admired by all. To one side Anastasie de Restaud, a tall, well-made young woman with a full, rounded figure, black hair and large black eyes, in a gold-embroidered ball gown, wearing all her family diamonds; her features plain and simply drawn stands proud but tense under the watching eyes of the Comte de Restaud, a stiff, cold young nobleman with a small order ribbon on his dark coat, short dark hair; his features plain and simply drawn. In the foreground Delphine de Nucingen, a slender young woman light as a swallow, with blonde hair dressed high, very fair eyelashes, a long face and fair delicate skin, in a pale ball gown with a necklace; her features plain and simply drawn speaks to Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in black evening dress: a black tailcoat, a white waistcoat, a white cravat and white gloves; his features plain and simply drawn, who answers coldly. Other guests small and indistinct. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Antinoüs vivant ... une fée’(8950–8952), 레이디 브랜던과 프랑셰시니(8955–8970), ‘magnifique avec tous ses diamants étalés’(8985–8986), ‘les regards de son mari’(8989), ‘Elle a, dit Rastignac, escompté jusqu'à la mort de son père’(9003), 새벽 4시 음악이 그침(9005). 다이아몬드는 반짝임 효과 없이.",
+  "s": []
+ }
+]

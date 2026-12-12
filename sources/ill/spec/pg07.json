@@ -1,0 +1,102 @@
+[
+ {
+  "id": "pg0700",
+  "at": 0,
+  "to": 0,
+  "alt": "두 손을 모으고 ‘왜 외젠 씨를 죽이려 하세요?’ 외치는 빅토린, 한 걸음 물러서는 보트랭",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same morning, early December 1819, the boarding-house dining room by the door to the landing, where a solid door with a long barred pane looks onto the garden that leads to the garden, grey daylight. Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn has risen and clasps her hands, crying out to Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn, who has just come in from the garden and steps back two paces, looking at her with mocking interest. At the table Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn strokes a pile of silver coins in front of her. Through that barred pane, out in the garden by the lime trees, Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn waits, small and stiff.  Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "밀린 하숙비 140프랑(3376–3380), 20수를 돌려줌(3388–3393), ‘Rastignacorama’(3402), 정원 쪽 막힌 문과 쇠창살 유리(3406–3407), 보케 부인 ‘en caressant sa pile d'écus’(3415), ‘dit Victorine en joignant les mains, pourquoi voulez-vous tuer monsieur Eugène?’(3434–3435), 보트랭이 정원에서 들어옴(3430–3431), ‘Vautrin fit deux pas en arrière et contempla Victorine’(3437), 라스티냐크는 이때 정원에 있음(3426–3429). 쿠튀르 부인·미쇼노·푸아레·실비는 이 문단에 없어 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0701",
+  "at": 1,
+  "to": 2,
+  "alt": "잎 진 보리수 아래 초록 둥근 탁자, 돈 자루를 사이에 두고 마주 앉은 보트랭과 라스티냐크",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "2": [
+    0.15,
+    0.2,
+    0.6,
+    0.95
+   ]
+  },
+  "scene": "The same morning, early December 1819, mild and grey, not cold: the boarding-house garden at the back of the Maison Vauquer boarding house: a three-storey house of rubble stone with mansard attics, washed a mean yellow, five small-paned windows on each floor with slatted shutters all raised to different heights, iron bars on the ground-floor side windows; in front, a small garden with a sanded path bordered by geraniums, oleanders and pomegranate trees in big blue-and-white faience pots, a flaking plaster statue of Cupid under an arch painted to look like green marble, ivy covering the neighbouring wall, espaliered fruit trees and vines, and at the far end a clump of lime trees over a round table painted green. Under the leafless lime trees, at the round table painted green with green seats, Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn sits talking with easy confidence, leaning forward; opposite him Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn listens, tense. Two money bags lie on the table between them. A bed of artichokes, the ivy-covered wall. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Il ne fait pas froid ce matin’(3460), ‘sous les tilleuls’(3417, 3432), ‘les siéges peints en vert’(3461–3462), ‘Mettez vos sacs là’(3466–3467), ‘nos artichauts’(3429). 12월이라 잎 진 보리수는 정함. ‘Voilà le carrefour de la vie, jeune homme, choisissez’(3602), ‘comme des araignées dans un pot’(3619–3620). 2문단은 보트랭 쪽으로.",
+  "s": [
+   [
+    0.38,
+    0.57
+   ]
+  ]
+ },
+ {
+  "id": "pg0703",
+  "at": 3,
+  "to": 5,
+  "alt": "자리에서 일어나 검객처럼 찌르는 시늉을 하는 보트랭, 몸을 젖히는 라스티냐크",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.1,
+    0.85,
+    0.9
+   ],
+   "5": [
+    0.35,
+    0.05,
+    0.8,
+    0.7
+   ]
+  },
+  "scene": "The same garden under the leafless lime trees, grey mild morning. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn has risen from the green seat, taken a fencing guard and lunges like a fencing master, an imaginary sword thrust forward. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn, still seated at the round green table by the two money bags, recoils in horror. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "백만 프랑 지참금·20만 프랑(3683–3700), ‘Que faut-il que je fasse? dit avidement Rastignac’(3712), 빅토린(3751–3760), ‘Ici Vautrin se leva, se mit en garde, et fit le mouvement d'un maître d'armes qui se fend.--Et, à l'ombre! ajouta-t-il’(3807–3809), ‘Quelle horreur! ... Vous voulez plaisanter, monsieur Vautrin?’(3811), ‘Je vous donne quinze jours’(3855). 원고 4문단은 ‘그리고, 저승으로!’를 라스티냐크의 외침으로 적었으나 원전은 보트랭의 말(3808–3809).",
+  "s": [
+   [
+    0.57,
+    0.5
+   ],
+   [
+    0.57,
+    0.38
+   ]
+  ]
+ },
+ {
+  "id": "pg0706",
+  "at": 6,
+  "to": 6,
+  "alt": "새 아침 옷을 입어 본 라스티냐크, ‘이제 신사처럼 보여!’ 곁의 재단사",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "Later that morning, early December 1819, in Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stands looking down at himself, transformed and pleased, the two money bags still on the table. A tailor, a neat middle-aged man in a plain dark coat with a tape measure round his neck, steps back to judge the fit, an evening coat over his arm. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘la voix de la grosse Sylvie, qui lui annonça son tailleur, devant lequel il se présenta, tenant à la main ses deux sacs d'argent’(3882–3884), ‘Quand il eut essayé ses habits du soir, il remit sa nouvelle toilette du matin, qui le métamorphosait complétement.--Je vaux bien monsieur de Trailles ... j'ai l'air d'un gentilhomme!’(3885–3887). 장소(그의 방)·재단사 모습은 원전에 없어 정함(이어지는 3889행에 고리오가 ‘chez Eugène’로 들어옴). 거울은 그리지 않음.",
+  "s": []
+ }
+]

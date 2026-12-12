@@ -39,15 +39,29 @@ def one(it):
         st, h, b = get('/' + urllib.request.quote(p))
         if st == 200: break
         import time; time.sleep(10)
-    src = open(f'{R}/app/{p}', 'rb').read()
-    if st != 200 or hashlib.sha256(b).digest() != hashlib.sha256(src).digest():
+    # 받은 바이트의 해시 = 내용 주소(f/<sha256 앞 32자>). 배포 판이 만든 파일(index.html·catalog.js)도 같은 식으로 맞는지 본다.
+    # 그 밖의 파일은 app/ 원본과도 맞춰 본다(다른 세션 배포와 내 작업본이 다르면 여기서 드러난다)
+    ok = st == 200 and hashlib.sha256(b).hexdigest()[:32] == k[2:34]
+    gen = p in ('index.html', 'catalog.js')
+    src = b'' if gen else open(f'{R}/app/{p}', 'rb').read()
+    if not ok or (not gen and hashlib.sha256(b).digest() != hashlib.sha256(src).digest()):
         bad.append((p, st, len(b), len(src)))
     return len(b)
 with ThreadPoolExecutor(8) as ex:
     n = sum(ex.map(one, items))
 print(f'파일 {len(items)}개 {n / 1e6:.0f}MB 비교: 다름 {len(bad)}', bad[:5])
 checks = []
-st, h, _ = get('/'); checks.append(('index no-cache+CSP', st == 200 and 'no-cache' in h.get('Cache-Control', '') and 'Content-Security-Policy' in h))
+st, h, ib = get('/'); checks.append(('index no-cache+CSP', st == 200 and 'no-cache' in h.get('Cache-Control', '') and 'Content-Security-Policy' in h))
+# 가벼운 시작(12-12): 배포 판 index.html은 책 파일을 싣지 않고 카탈로그 하나만, 책 데이터(_src)는 1년 캐시 내용 주소
+import re as _re
+cat = _re.findall(rb'<script src="/(f/[0-9a-f]{32}\.js)"></script>', ib)
+checks.append(('index: 책 <script> 없음 + 카탈로그 하나', not _re.search(rb'<script src="book-', ib) and len(cat) == 1))
+if cat:
+    st, h, cb = get('/' + cat[0].decode())
+    srcs = _re.findall(rb'"_src":"/(f/[0-9a-f]{32}\.js)"', cb)
+    checks.append((f'카탈로그 {len(srcs)}권 = 배포 {len(rel["books"])}권, immutable', st == 200 and len(srcs) == len(rel['books']) and 'immutable' in h.get('Cache-Control', '')))
+    if srcs:
+        st, h, _ = get('/' + srcs[-1].decode()); checks.append(('책 데이터 _src 200', st == 200))
 k = next(v[0] for p, v in pmap.items() if p.startswith('music/'))
 st, h, b = get('/' + k, {'Range': 'bytes=0-99'}); checks.append(('range 206', st == 206 and len(b) == 100))
 st, h, _ = get('/' + k); checks.append(('f/ immutable', 'immutable' in h.get('Cache-Control', '')))

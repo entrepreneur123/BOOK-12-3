@@ -1,0 +1,127 @@
+[
+ {
+  "id": "pg0200",
+  "at": 0,
+  "to": 1,
+  "alt": "1813년, 짐을 풀다 산비둘기 뚜껑 대접과 접시를 끌어안는 고리오 씨, 눈이 빛나는 보케 부인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.5,
+    0.25,
+    0.95,
+    0.95
+   ]
+  },
+  "scene": "1813, daytime, in the best apartment of the boarding house on the first floor, freshly done up with yellow calico curtains and varnished armchairs. Open trunks; tall cupboards filled with his household silver: ladles, ragout spoons, cutlery, cruets, sauce boats, several dishes. Monsieur Goriot in 1813, a retired vermicelli merchant in his sixties who looks barely forty, stout and well fed, with a pear-shaped belly, fleshy calves, a round, moon-like, naively good-natured face, a long square nose and puffy, drooping lower eyelids; his hair dressed in 'pigeon wings' and powdered white, making five points on his low forehead; in a cornflower-blue coat, a white piqué waistcoat with a heavy gold chain hung with charms across the belly, and a white shirt frill fastened with two diamond pins joined by a little chain; his features plain and simply drawn holds tight against his chest a silver-gilt (vermeil) dish and a small silver-gilt porringer whose lid is carved with two turtle-doves billing, smiling fondly. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn helps him unpack, her eyes lit up at the silver; on a side table lie a few government bond papers that she eyes sideways. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "1813년 입주(513–514), 방은 지금 쿠튀르 부인 방(515), 커튼·안락의자(518–520), 은그릇 목록 542–543, ‘en serrant un plat et une petite écuelle dont le couvercle représentait deux tourterelles qui se becquetaient’(547–548), 보케 부인 ‘Les yeux de la veuve s'allumèrent’(540–541), ‘de son œil de pie, quelques inscriptions sur le grand-livre’(555–556). 증서 글자는 쓰지 않음. 낮은 정함.",
+  "s": [
+   [
+    0.72,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "pg0202",
+  "at": 2,
+  "to": 2,
+  "alt": "깃털 모자를 쓴 가짜 백작 부인이 화가 나서 보케 부인에게 고리오를 욕하다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "About 1814, in Madame Vauquer's own room in the boarding house, a modest bedroom-sitting room. the so-called Comtesse de l'Ambermesnil, a showy woman of thirty-six in a new dress and a feathered hat; her features plain and simply drawn has just come in, flushed and indignant, gesturing as she complains. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn, dressed up for once in a new gown and a feathered hat bought with her friend, listens with a sour, disappointed face. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "랑베르메닐 백작 부인 36세(601–602), 둘이 팔레루아얄에서 깃털 모자·드레스를 삼(627–629), 보케 부인이 차려입음(632), ‘Mon ange ... vous ne tirerez rien de cet homme-là!’(643–645). 장소(보케 부인 방)는 둘이 저녁 뒤 거기서 카시스를 마시던 곳(615)으로 정함. 고리오 없음.",
+  "s": []
+ },
+ {
+  "id": "pg0203",
+  "at": 3,
+  "to": 3,
+  "alt": "오이 절임도 멸치도 빠진 식탁에서 수프와 삶은 고기를 묵묵히 먹는 고리오, 비웃는 하숙인들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "scene": "About 1814–1815, dinner time in the boarding-house dining room, lit by the Argand oil lamps: on the oilcloth only plain dishes, soup, a piece of boiled beef and a plate of vegetables; no pickles, no anchovies. Monsieur Goriot in 1813, a retired vermicelli merchant in his sixties who looks barely forty, stout and well fed, with a pear-shaped belly, fleshy calves, a round, moon-like, naively good-natured face, a long square nose and puffy, drooping lower eyelids; his hair dressed in 'pigeon wings' and powdered white, making five points on his low forehead; in a cornflower-blue coat, a white piqué waistcoat with a heavy gold chain hung with charms across the belly, and a white shirt frill fastened with two diamond pins joined by a little chain; his features plain and simply drawn eats his soup calmly and contentedly. At the head of the table Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn watches him with a sly, spiteful look, and three or four boarders smirk at him behind their hands. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Plus de cornichons, plus d'anchois: c'est des duperies!’(698–699), ‘La soupe, le bouilli, un plat de légumes, avaient été, devaient toujours être son dîner de prédilection’(702–704), 하숙인들이 앙갚음을 거듦(705–720), 둘째 해 끝 900프랑(724–726). 아직 분 바른 머리(분은 셋째 해 끝에 끊음 833–836).",
+  "s": []
+ },
+ {
+  "id": "pg0204",
+  "at": 4,
+  "to": 4,
+  "alt": "이른 아침, 비단 옷자락을 스치며 고리오의 방으로 오르는 젊은 여인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "An early morning about 1815, the narrow, dim staircase of the boarding house, worn steps and a plain iron rail, grey light from a small landing window. A young woman in an elegant morning toilette, a rustling silk dress and clean prunella boots, light and quick on her feet, slips up the stairs toward a door that stands ajar above; she is Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn, seen from behind and half turned, her face hardly visible. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘un matin, avant de se lever, elle entendit dans son escalier le froufrou d'une robe de soie et le pas mignon d'une femme jeune et légère qui filait chez Goriot, dont la porte s'était intelligemment ouverte’(757–760), ‘mise comme une divinité, chaussée en brodequins de prunelle qui n'étaient pas crottés’(761–763), 같은 딸이 ‘une jolie blonde, mince de taille’(787–791). 이름은 아직 밝혀지지 않으므로 얼굴을 흐릿하게. 저녁 식탁의 ‘C'était ma fille’ 장면은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0205",
+  "at": 5,
+  "to": 5,
+  "alt": "계단을 내려가는 키 큰 검은 머리 여인, 쏘아붙이는 보케 부인과 온순하게 대답하는 고리오",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "About 1815–1816, daytime, at the foot of the boarding-house staircase. A tall lady, Anastasie de Restaud, Goriot's elder daughter, a tall, well-made young woman with a full, rounded figure, black hair, large black eyes, a beautiful hand and a pretty foot, quick and lively in her movements, in a fashionable dark silk gown; her features plain and simply drawn, in a bonnet and shawl, is going down the last steps toward the door without looking back. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn stands with her hands on her hips, speaking insolently to Monsieur Goriot in 1813, a retired vermicelli merchant in his sixties who looks barely forty, stout and well fed, with a pear-shaped belly, fleshy calves, a round, moon-like, naively good-natured face, a long square nose and puffy, drooping lower eyelids; his hair dressed in 'pigeon wings' and powdered white, making five points on his low forehead; in a cornflower-blue coat, a white piqué waistcoat with a heavy gold chain hung with charms across the belly, and a white shirt frill fastened with two diamond pins joined by a little chain; his features plain and simply drawn, who answers her quietly and meekly. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "900프랑으로 내려간 뒤(812–813), ‘en voyant descendre une de ces dames ... cette dame était sa fille aînée’(813–816), ‘Je n'en ai que deux’(824–825). 맏딸은 ‘grande et bien faite, brune, à cheveux noirs’(796–797). 고리오는 아직 분 바른 머리(833–836). 보닛·숄은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0206",
+  "at": 6,
+  "to": 6,
+  "alt": "분을 끊은 회녹색 머리, 밤색 프록코트의 고리오 영감이 맨 꼭대기 방에 앉아 있다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "A grey winter day about 1817–1819, in Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn sits on the straw-bottomed armchair with his hands on his knees, staring at nothing. The fireplace is cold. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "셋째 해 끝 꼭대기 층(troisième)으로, 월 45프랑(833–835), 담배·이발사·분을 끊음(835–836), 머리 ‘d'un gris sale et verdâtre’(839), 다이아몬드·담뱃갑·금줄이 사라짐(849–850), 거친 밤색 프록코트(851–853), 눈가 붉은 쇳빛 눈(861–863). 방은 8장에서 처음 묘사되는 그 방(4385–4404). 겨울에도 불을 때지 않음(725–726).",
+  "s": []
+ },
+ {
+  "id": "pg0207",
+  "at": 7,
+  "to": 7,
+  "alt": "저녁 식사 뒤, ‘딸들은 이제 안 오나 보죠?’ 쇠꼬챙이에 찔린 듯 몸을 떠는 고리오",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "scene": "An evening after dinner, late November 1819, cold and damp, the boarding-house dining room under the Argand oil lamps, dishes still on the oilcloth. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn leans toward old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn with a mocking smile; the old man starts and trembles as if stung, then sinks into deep thought. Two or three young students at the table laugh and clap. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Un soir, après le dîner’(867–868), ‘elles ne viennent donc plus vous voir, vos filles?’(868–869), ‘le père Goriot tressaillit comme si son hôtesse l'eût piqué avec un fer’(870–871), ‘Elles viennent quelquefois’(873), 학생들의 ‘Bravo, père Goriot!’(876), 1819년 11월 말(900–901).",
+  "s": []
+ }
+]

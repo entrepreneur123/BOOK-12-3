@@ -1,0 +1,95 @@
+[
+ {
+  "id": "pg1400",
+  "at": 0,
+  "to": 0,
+  "alt": "습하고 추운 새벽, 무도회 옷차림으로 혼자 걸어 하숙집으로 돌아가는 라스티냐크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "About five in the morning, February 1820, before daybreak, damp and cold, an empty Paris street of tall dark houses, wet cobbles faintly gleaming, the sky a heavy dark grey. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in black evening dress: a black tailcoat, a white waistcoat, a white cravat and white gloves; his features plain and simply drawn, a dark cloak thrown over his shoulders, walks home alone, head bowed. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Dark, cold, nearly colourless.",
+  "check": "‘Rastignac s'en alla vers cinq heures’(9043), ‘Eugène revint à pied vers la maison Vauquer, par un temps humide et froid. Son éducation s'achevait’(9048–9049). 비는 원전에 없음 → 그리지 않음. 망토는 정함. 이어지는 비앙숑과의 말·크리스토프 심부름(9051–9200)은 다음 그림.",
+  "s": []
+ },
+ {
+  "id": "pg1401",
+  "at": 1,
+  "to": 2,
+  "alt": "오후, 축축한 벽의 방에서 몸을 일으켜 ‘아무도 안 와’라고 말하는 고리오, 문간의 크리스토프",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "2": [
+    0.25,
+    0.1,
+    0.75,
+    0.75
+   ]
+  },
+  "scene": "The next afternoon, February 1820, Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, damp water trickling down the walls, dull grey light. old Goriot gravely ill, an emaciated old man in a plain linen nightshirt, lying in a poor narrow bed, his white hair dishevelled, his face pale, drawn and exhausted, his eyes dull and red-rimmed; his features plain and simply drawn has raised himself in bed, propped on one arm, staring at the door. Christophe, the house servant, a sturdy young Savoyard in shirtsleeves, a coarse waistcoat and big heavy shoes; his features plain and simply drawn stands in the doorway, cap in hand, having just reported. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn sits by the bed. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Quiet, seen from a little distance.",
+  "check": "‘Le lendemain, Rastignac fut éveillé sur les deux heures après midi’(9060), ‘Il faisait humide, l'eau dégouttait des murs’(9106), 크리스토프의 보고 — 레스토 백작 ‘c'est ce qu'il a de mieux à faire’(9263–9264), 델핀 ‘madame est rentrée du bal à cinq heures un quart, elle dort’(9273–9274), ‘Aucune ... Elles ont des affaires, elles dorment’(9282–9286), ‘l'or du regard changé tout à coup en plomb gris’(9365–9366). 2문단은 고리오 얼굴로.",
+  "s": [
+   [
+    0.5,
+    0.42
+   ]
+  ]
+ },
+ {
+  "id": "pg1403",
+  "at": 3,
+  "to": 3,
+  "alt": "흰 머리를 흩뜨린 채 일어서려는 고리오를 붙드는 라스티냐크",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "The same afternoon in the damp, bare room. old Goriot gravely ill, an emaciated old man in a plain linen nightshirt, lying in a poor narrow bed, his white hair dishevelled, his face pale, drawn and exhausted, his eyes dull and red-rimmed; his features plain and simply drawn, his white hair wildly scattered, half rises in the bed with one arm raised, crying out; Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn holds him by the shoulders, trying to calm him. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them. Restrained, not grotesque.",
+  "check": "‘Envoyez-les chercher par la gendarmerie, de force!’(9356–9357), 저주했다가 거둠, ‘Elles sont innocentes, mon ami!’(9380), ‘Tout est de ma faute’(9381), ‘une tête dont les cheveux blancs étaient épars’(9404).",
+  "s": []
+ },
+ {
+  "id": "pg1404",
+  "at": 4,
+  "to": 4,
+  "alt": "베개에 머리를 떨어뜨린 고리오, 비앙숑에게 시계를 맡기는 라스티냐크",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same afternoon, the damp bare room in dull light. old Goriot gravely ill, an emaciated old man in a plain linen nightshirt, lying in a poor narrow bed, his white hair dishevelled, his face pale, drawn and exhausted, his eyes dull and red-rimmed; his features plain and simply drawn lies fallen back on the pillow, his hands groping over the blanket. At the foot of the bed Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn puts his gold watch into the hand of Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn, who has just come in. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Quiet, seen from a distance.",
+  "check": "‘Faites-moi prendre les cheveux... veux...’ 뒤 ‘comme frappé d'un coup de massue’ 베개에 쓰러짐(9496–9498), ‘Ses mains s'agitèrent sur la couverture comme pour prendre les cheveux de ses filles’(9499–9500), ‘Je les bénis, dit-il en faisant un effort, bénis’(9502), 시계를 전당포에 맡기게 함(9525–9529). 시계는 10장의 브레게 시계.",
+  "s": []
+ },
+ {
+  "id": "pg1405",
+  "at": 5,
+  "to": 5,
+  "alt": "두 학생이 양쪽에서 들어 올리는 순간, 메달을 가슴에 얹은 노인이 두 사람의 머리칼을 움켜쥐다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The late afternoon of the same day, February 1820, the damp bare room, dusk light fading at the window. old Goriot gravely ill, an emaciated old man in a plain linen nightshirt, lying in a poor narrow bed, his white hair dishevelled, his face pale, drawn and exhausted, his eyes dull and red-rimmed; his features plain and simply drawn lies on the poor bed with a small round gold-rimmed medallion holding locks of very fine baby hair, hung on a thin chain braided of ash-blonde hair resting on his chest. On either side of the bed, kneeling, Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn and Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn slip their arms under him to lift him while the sheets are changed; with his last strength the old man has caught the hair of both young men in his hands, his face calm and almost happy. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Quiet, seen from a distance, no wounds or treatment shown.",
+  "check": "레스토 백작(불 없는 벽난로 9552–9553)·델핀(지갑 9626–9627, 70프랑 9636–9637) 방문은 그리지 않음. 뜸 ‘On lui brûlait le dos avec des moxas’(9639–9640)은 그리지 않음. ‘une chaîne tressée avec des cheveux blond-cendré ... d'un côté du médaillon: Anastasie; et de l'autre: Delphine’(9732–9734), 두 학생이 무릎 꿇고 팔을 넣음(9755–9760), ‘les saisit violemment par les cheveux ... Ah! mes anges!’(9761–9763). 아나스타지 도착(4시 반, 촛불 하나 9805)·임종 ‘Mon père est mort, cria la comtesse’(9855)은 그리지 않음.",
+  "s": []
+ }
+]

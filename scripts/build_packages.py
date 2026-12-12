@@ -23,6 +23,22 @@ for(const f of process.argv.slice(1)){const w={BOOKS:{}};vm.runInNewContext(fs.r
   year:b.year||'',lang:b.lang||'',chapters:(b.ch||[]).length,cover:(b.cover&&b.cover.img)||'',color:(b.cover&&b.cover.c)||'',banner:!!b.banner};}
 process.stdout.write(JSON.stringify(out));
 """
+# 카탈로그(12-12): 앱이 시작할 때 받는 책 요약. 무거운 것(본문 p·해설·그림 목록·풀이·인물·책을 덮으며·소개)은 빼고
+# 홈·서재·밑줄 화면이 쓰는 것만 남긴다. 분량(_st)은 index.html의 stats()와 같은 식으로 미리 잰다. _src = 전체 데이터(내용 주소).
+STUB = r"""
+const vm=require('vm'),fs=require('fs');const out={};const [list]=process.argv.slice(1);
+const plain=s=>s.replace(/\|[^⟧]+⟧/g,'').replace(/⟪!?|[⟦⟫]/g,'');
+const chars=c=>(c.p||[]).reduce((n,p)=>n+plain(p).length,0)+(c.note||'').length+(c.q&&!c.cover?c.q.ko.length:0);
+const DROP=new Set(['gloss','after','cast','intro','tracks','playlists','source','sourceUrl','sourceUrls','art','artNote','warn']);   // 책 소개·리더에서만 쓰는 것(그때는 전체 데이터가 있다)
+for(const [f,src] of JSON.parse(list)){const w={BOOKS:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),{window:w});
+ for(const [id,b] of Object.entries(w.BOOKS)){
+  const t=[{...b.cover,t:b.title,cover:1},...b.ch].reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,x)=>n+x.join('').length,0);
+  const o={};for(const k of Object.keys(b))if(!DROP.has(k))o[k]=b[k];
+  const {pics,...cv}=b.cover;o.cover=cv;
+  o.ch=b.ch.map(c=>{const img=c.img||(c.pics&&c.pics[0]&&c.pics[0].img);const x={t:c.t,q:c.q,pics:[]};if(img)x.img=img;return x});
+  o._st={pages:Math.round(t/650),min:Math.round(t/500)};o._src=src;out[id]=o}}
+process.stdout.write(JSON.stringify(out));
+"""
 
 
 def sha(path, memo={}):
@@ -52,22 +68,19 @@ def main():
     order = re.findall(r'<script src="(book-[\w-]+\.js)"', html)   # index.html에 적힌 순서 = 홈의 순서
     meta = json.loads(subprocess.check_output(['node', '-e', LOAD, *[f'{app}/{f}' for f in order]]))
 
-    def entry(p):
-        full = f'{app}/{p}'
+    def entry(p, full=None):
+        full = full or f'{app}/{p}'
         if not os.path.isfile(full):
             sys.exit(f'빠진 파일: {p}')
         h = sha(full)
         return [f'f/{h[:32]}.{p.rsplit(".", 1)[-1].lower()}', os.path.getsize(full)]
+    src_of = {}   # 꾸러미 열쇠 → 실제 파일(만든 파일은 build/gen에 있다)
 
     # 껍데기: index.html + 글꼴 + index.html이 직접 부르는 그림(있다면)
     shell_paths = ['index.html'] + sorted(
         os.path.relpath(os.path.join(d, f), app) for d, _, fs in os.walk(f'{app}/fonts') for f in fs)
     shell_paths += sorted(p for p in refs_in(html) if os.path.isfile(f'{app}/{p}'))
-    shell = {p: entry(p) for p in shell_paths}
-
     books, objects = {}, {}
-    for p, (k, s) in shell.items():
-        objects[k] = (p, s)
     for f in order:
         bid = next(i for i, m in meta.items() if m['file'].endswith('/' + f))
         text = open(f'{app}/{f}', encoding='utf-8').read()
@@ -81,6 +94,38 @@ def main():
                       'bytes': sum(s for _, s in files.values()),
                       'music': sum(s for p, (_, s) in files.items() if p.startswith('music/'))}
         books[bid]['meta'] = {k: m[k] for k in ('title', 'author', 'authorEn', 'titleEn', 'year', 'lang', 'chapters', 'cover', 'color', 'banner')}
+
+    # 배포 판 index.html: 책 파일 <script> 줄들을 카탈로그 하나로 바꾼다(책은 열 때 받는다). 개발 판 app/index.html은 그대로.
+    gen = os.path.join(os.path.dirname(os.path.abspath(out)), 'gen')
+    os.makedirs(gen, exist_ok=True)
+    stubs = subprocess.check_output(['node', '-e', STUB, json.dumps(
+        [[f'{app}/{books[b]["data"]}', '/' + books[b]['files'][books[b]['data']][0]] for b in books])]).decode()
+    def gen_write(name, body):
+        # 새 파일에 쓰고 바꿔 끼운다: 제자리 덮어쓰기는 앞 배포가 하드 링크한 f/<옛 열쇠>의 내용까지 바꿔 버린다(12-12 r2_lab에서 잡음)
+        dst, tmp = f'{gen}/{name}', f'{gen}/.{name}.{os.getpid()}'
+        with open(tmp, 'w', encoding='utf-8') as fh:
+            fh.write(body)
+        os.replace(tmp, dst)
+        return dst
+    cat_js = gen_write('catalog.js', '/* 오래된 문장 카탈로그(build_packages.py가 만듦): 책 요약. 전체 데이터는 _src */\nwindow.BOOKS=' + stubs + ';\n')
+    tags = re.findall(r'[ \t]*<script src="book-[\w-]+\.js"></script>\n', html)
+    lite = html.replace(tags[0], '\0', 1)
+    for t in tags[1:]:
+        lite = lite.replace(t, '', 1)
+    ckey = entry('catalog.js', cat_js)
+    lite = lite.replace('\0', f'<script src="/{ckey[0]}"></script>\n')
+    if re.search(r'<script src="book-', lite):
+        sys.exit('index.html에 책 <script>가 남음')
+    lite_html = gen_write('index.html', lite)
+    shell = {}
+    for p in shell_paths:
+        shell[p] = entry(p, lite_html if p == 'index.html' else None)
+        if p == 'index.html':
+            src_of[shell[p][0]] = lite_html
+    shell['catalog.js'] = ckey
+    src_of[ckey[0]] = cat_js
+    for p, (k, s) in shell.items():
+        objects[k] = (p, s)
 
     sver = hashlib.sha256(json.dumps(sorted((p, k) for p, (k, _) in shell.items())).encode()).hexdigest()[:12]
     rel = time.strftime('%Y%m%d-%H%M%S', time.gmtime()) + '-' + hashlib.sha256(
@@ -99,9 +144,9 @@ def main():
             continue
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         try:
-            os.link(f'{app}/{p}', dst)
+            os.link(src_of.get(k, f'{app}/{p}'), dst)
         except OSError:
-            import shutil; shutil.copyfile(f'{app}/{p}', dst)
+            import shutil; shutil.copyfile(src_of.get(k, f'{app}/{p}'), dst)
         new += 1
 
     write(f'shell/{sver}.json', {'ver': sver, 'files': shell})
