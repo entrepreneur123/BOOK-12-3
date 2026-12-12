@@ -218,8 +218,9 @@
      "id": "parma1",
      "t": "파르마의 수도원 1",
      "n": 48,
-     "status": "started",
-     "session": "session_01CHbyEqani4Vs834uEK5RuC"
+     "status": "text-done",
+     "session": "session_01CHbyEqani4Vs834uEK5RuC",
+     "done": "12-12 글 13장(원작 제1부)·인용 190·음악 5·명세 108컷 배포(20261212-035841)"
     },
     {
      "id": "unterm",
@@ -232,6 +233,13 @@
      "id": "othello",
      "t": "오셀로",
      "n": 53,
+     "status": "started",
+     "session": "session_01CHbyEuLwdXWNWofb4NK67i"
+    },
+    {
+     "id": "parma2",
+     "t": "파르마의 수도원 2",
+     "n": 49,
      "status": "started"
     }
    ]
