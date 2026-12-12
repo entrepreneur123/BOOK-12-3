@@ -1,0 +1,326 @@
+[
+ {
+  "id": "ct0100",
+  "at": 0,
+  "to": 0,
+  "alt": "레닌 병영 장교들의 탁자 앞, 지도를 들여다보며 찌푸린 붉은빛 노란 머리의 이탈리아 민병",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A large plain room in the Lenin Barracks, Barcelona, a former cavalry barracks of stone; pale winter daylight from tall windows on the left. At a bare wooden officers' table two militia officers sit; one holds open a map that shows only faint lines and patches of colour, no words. Standing before the table in profile, chin on his breast, gazing at the map with a puzzled frown: a tough-looking Italian militiaman of twenty-five or six with reddish-yellow hair and powerful shoulders, a peaked leather cap pulled fiercely over one eye, in a militia zipper jacket. At the right edge, seen from behind and half cut by the frame, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, in plain civilian clothes, a worn tweed jacket, grey flannel trousers and an open-necked shirt, watching him. Quiet, still, the young man's face is the centre of the picture. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct0101",
+  "at": 1,
+  "to": 1,
+  "alt": "방을 나서는 나에게 건너와 손을 세게 쥐는 이탈리아 민병",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same barracks room, a moment later. A tough-looking Italian militiaman of twenty-five or six with reddish-yellow hair and powerful shoulders, a peaked leather cap pulled fiercely over one eye, in a militia zipper jacket has stepped across and grips the hand of the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, in plain civilian clothes, a worn tweed jacket, grey flannel trousers and an open-necked shirt very hard; their clasped hands are at the centre, the two men face each other at arm's length, the Italian's face fierce and warm under the leather cap. The officers' table with the map is soft in the background. Winter daylight. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0102",
+  "at": 2,
+  "to": 2,
+  "alt": "병영 사무실 탁자에서 글자 없는 서류철을 내미고 민병대에 드는 나",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.57,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small office in the Lenin Barracks: a militia clerk in a zipper jacket sits at a wooden table with a ledger of blank pages; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, in plain civilian clothes, a worn tweed jacket, grey flannel trousers and an open-necked shirt stands and hands him a plain buff folder of papers (blank, no words). On the bare wall behind, a plain red flag with no letters, symbols or emblems hangs from a nail. Winter daylight through one window. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0103",
+  "at": 3,
+  "to": 3,
+  "alt": "붉은 깃발과 붉고 검은 깃발이 걸린 바르셀로나 거리, 손님을 대등하게 대하는 카페 웨이터",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.33,
+   0.65
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona street of tall stone buildings, late December daylight. On almost every large building hang flags: a plain red flag with no letters, symbols or emblems and a plain Anarchist flag divided diagonally into red and black halves, with no letters, symbols or emblems. Further down the street, the stone front of a church stands with blackened, empty window openings (gutted). In the foreground, at the open front of a café, a waiter in a long white apron stands upright and looks a seated customer in a working jacket straight in the face, as an equal. Shop fronts have plain painted boards (no letters). A red-and-black painted tram passes in the middle distance. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.05,
+    0.35,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0104",
+  "at": 4,
+  "to": 4,
+  "alt": "확성기가 혁명가를 쏟아 내는 람블라스, 작업복과 민병 옷차림의 군중 속에 선 나",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.72,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Ramblas, Barcelona's wide central tree-lined walk, in the early evening: bare plane trees, crowds streaming to and fro, almost all in rough working clothes, blue overalls or bits of militia dress; no smartly dressed people. Plain loudspeaker horns are fixed high on a lamp-post. Big blank posters in clean reds and blues on the walls (no words). Among the crowd, seen from behind and a little to the right, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, in plain civilian clothes, a worn tweed jacket, grey flannel trousers and an open-necked shirt, looking around. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.5,
+    0.25,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0105",
+  "at": 5,
+  "to": 5,
+  "alt": "희미한 밤거리의 긴 빵 줄, 노래 종이를 더듬더듬 읽는 민병",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.28,
+   0.57
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona street at dusk, dimly lit (few lamps, for fear of air-raids): a bread queue of men and women in working clothes stretches away for hundreds of yards along the wall. In the foreground a militiaman in a zipper jacket and corduroy breeches stands under a dim lamp, holding a cheap printed song-sheet (blank, no readable words) close to his face, his lips moving as he spells it out. To one side, the window of a barber's shop with a small plain notice sheet pasted inside (blank). No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.05,
+    0.2,
+    0.5,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0106",
+  "at": 6,
+  "to": 6,
+  "alt": "옛 기병 병영의 마구간, 돌 여물통 아래 짚 위에서 자는 신병들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.38,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside the stables of the old cavalry barracks: a long stone hall, a row of stone mangers along the wall with worn carved marks on them (no readable names); straw on the floor where militia boys of sixteen or seventeen from the Barcelona back streets in ragged, mismatched militia clothes: corduroy breeches, zipper jackets of different colours and materials, assorted caps, red or red-and-black handkerchiefs round their throats lie asleep under the mangers, rolled in blankets. Through a wide arch at the end, the gravelled riding-school in daylight where a few militia women in overalls drill in a row. Early morning light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.05,
+    0.25,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0107",
+  "at": 7,
+  "to": 7,
+  "alt": "포론으로 포도주를 마시는 민병들 사이에서 컵을 든 나, 제각각인 ‘제각복’",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.7,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A barrack-room mess table: militiamen in mismatched militia clothes (zipper jackets of leather and wool in different colours, every kind of cap) sit round it; one tips up a porrón, a glass bottle with a long pointed spout, and drinks the jet of wine without touching his lips. A basket heaped with left-over bread stands at the table end. The narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat stands at the table holding up a plain tin cup, wanting a cup instead. Daylight. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.45,
+    0.15,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0108",
+  "at": 8,
+  "to": 8,
+  "alt": "병영 마당의 제식 훈련, ‘세뇨르’ 소리에 상처받은 얼굴의 중위",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.65,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The barrack yard in morning light: a ragged squad of militia boys of sixteen or seventeen from the Barcelona back streets in ragged, mismatched militia clothes: corduroy breeches, zipper jackets of different colours and materials, assorted caps, red or red-and-black handkerchiefs round their throats stands in an untidy line, no rifles. Before them the drill lieutenant, a stout, fresh-faced, pleasant young officer in a plain militia officer's jacket has turned, his hand on his chest, his face hurt and astonished, looking at one boy in the line. One recruit has stepped out of the ranks, arguing with his hands. Stone barrack buildings behind. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.45,
+    0.15,
+    0.85,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "ct0109",
+  "at": 9,
+  "to": 9,
+  "alt": "언덕 공원의 행진 연습, 사전을 펼쳐 들고 중위에게 기관총을 가르쳐 달라는 나",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.57,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The public gardens on the hill beyond the Plaza de España, a winter morning: gravel paths, clipped bushes and bare trees, squads of militia marching in the distance. In the foreground the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat holds open a small pocket dictionary (pages blank) and speaks to the drill lieutenant, a stout, fresh-faced, pleasant young officer in a plain militia officer's jacket, who answers with a harassed smile. No machine-gun anywhere. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.3,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0110",
+  "at": 10,
+  "to": 10,
+  "alt": "담배 한 개비를 청하자 한 갑을 통째로 떠안기는 스페인 동료들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A barracks courtyard in sunshine: a cheerful Spanish militiaman in a zipper jacket pushes a whole packet of cigarettes (plain, no brand) into the hand of the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, while three or four other young militiamen crowd round grinning, calling to him. Warm, open faces. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.25,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0111",
+  "at": 11,
+  "to": 11,
+  "alt": "횃불 아래 붉은 깃발, 윌리엄스의 아내가 내 가죽 탄약 상자를 채워 준다",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.47,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The barrack square at night, lit by flaring torches: plain red flags with no letters or emblems flap in the torchlight above a massed militia column (a straggling P.O.U.M. Militia column of men and boys in mismatched clothes, corduroy breeches and zipper jackets, carrying old rifles and blanket rolls), ready to march to the station. In the foreground, by torchlight, Williams's Spanish wife, a gentle, dark-eyed young woman, visibly expecting a baby, in a plain dark dress fastens new leather cartridge-boxes onto the belt of the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat; Williams, the other English militiaman, a man of about thirty of medium build with dark hair, in the militia multiform stands beside them. Warm orange torchlight, deep blue night. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source I): late December 1936, Barcelona, mild winter daylight, evenings dim ('the streets at night were dimly lit for fear of air-raids'); the narrator newly arrived from England, in civilian clothes in paragraphs 0-2, then in the militia multiform as clothes are issued ('By degrees they were issuing the recruits with uniforms'), cartridge-boxes only at the very end; no rifles at the Lenin Barracks ('no rifles except those used by the sentries'); buildings 'draped with red flags or with the red and black flag of the Anarchists'; crowds in working clothes ('rough working-class clothes, or blue overalls'); recruits are mostly boys ('boys of sixteen or seventeen from the back streets of Barcelona').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "11": [
+    0.2,
+    0.25,
+    0.75,
+    0.95
+   ]
+  }
+ }
+]

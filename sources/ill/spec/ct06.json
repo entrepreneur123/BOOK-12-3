@@ -1,0 +1,191 @@
+[
+ {
+  "id": "ct0600",
+  "at": 0,
+  "to": 0,
+  "alt": "눈 녹은 시내로 기어 들어가 여섯 주 만에 목욕하는 나, 진홍빛 꽃눈의 벚나무",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bright March day behind the line: a clear, fast stream runs between banks of young winter barley a foot high; cherry trees beside it bear crimson buds. The narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness crawls into the icy water up to his chest, his back to us, teeth set; his militia clothes lie in a heap on the bank. Blue sky, wind bending the barley. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct0601",
+  "at": 1,
+  "to": 1,
+  "alt": "밤의 무인지대 도랑에 엎드려 우에스카 쪽 소리를 듣는 정찰조",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.62
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in a ditch in no man's land: three militiamen, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat among them, lie flat in the ditch, listening; far ahead, the dark shapes of Huesca's roofs and a church tower against the night sky. Cold, still, starlit. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.35,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0602",
+  "at": 2,
+  "to": 2,
+  "alt": "돌처럼 굳은 옥수수 이삭 사이로 배를 깔고 감자를 캐는 우리",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.68
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Day in the unharvested fields of no man's land: last year's maize stands withered, its ears hard as stone; between the rows the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat and another militiaman lie flat on their bellies, digging potatoes with their hands into a sack. Low grey sky; the enemy parapet a faint line far off. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.4,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0603",
+  "at": 3,
+  "to": 3,
+  "alt": "참호 굴 밖 햇볕 아래 바짓솔기의 이를 잡는 민병들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Outside a dug-out on a pale March day: two militiamen sit in the weak sunshine with their trousers across their knees, searching the seams for lice; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits beside them doing the same, grimacing. Sand-bags, mud, a few rifles leaning. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.2,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0604",
+  "at": 4,
+  "to": 4,
+  "alt": "참호 바닥에서 담배꽁초를 줍는 민병",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the trench, a grey day: a militiaman in a worn zipper jacket stoops to pick up a cigarette end from the muddy duckboards, carefully; another man watches. Sand-bag walls, a strip of sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.25,
+    0.25,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0605",
+  "at": 5,
+  "to": 5,
+  "alt": "몬플로리테 마을길, 올리브유 쇠 등잔을 든 노파와 팔을 매단 나, 둘이 함께 웃는다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A village street at Monflorite behind the line, a mild spring day: an old peasant woman in black holds a tiny iron oil lamp of the kind Spaniards burn olive oil in; facing her, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, his left arm in a white cloth sling, the hand bandaged; both are laughing. Mud-brick houses, a doorway, chickens' straw on the ground. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.25,
+    0.2,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0606",
+  "at": 6,
+  "to": 6,
+  "alt": "무인지대 늪, 갈대 사이에 엎드린 나와 검은 하늘에 박혀 움직이지 않는 별들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.45,
+   0.68
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in the marsh of no man's land: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, his left arm in a white cloth sling, the hand bandaged lies in the reeds on his side, listening, his bandaged arm against his chest; the stars stand immovable in a black sky; behind him in the darkness, dim silent figures of men piling earth and sand-bags into a new parapet. Cold, still, reedy. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VI): March 1937, the front east of Huesca: flat plateau, mud and rain, howling winds, now and then snow, but some days blue March sky; winter barley a foot high, crimson buds on the cherry trees; a clear stream behind the line; everyone lousy and short of tobacco; the narrator in his worn militia clothes (leather jacket, woollen cap), unshaven, with the 1896 Mauser; from paragraph 5 he has 'a poisoned hand that had to be lanced and put in a sling'; paragraph 6 is a night in the marsh of no man's land.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.2,
+    0.4,
+    0.7,
+    0.95
+   ]
+  }
+ }
+]

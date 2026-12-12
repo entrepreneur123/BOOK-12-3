@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ct0700",
+  "at": 0,
+  "to": 0,
+  "alt": "기름 먹인 탄약 열 발, 흙 묻힌 총검, 빵과 붉은 소시지, 아껴 둔 시가",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon at the mouth of a dug-out: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits on a sand-bag preparing for the night; on a cloth before him lie ten cartridges he is oiling, a bayonet smeared with earth so it will not glint, a loaf of bread, three inches of red sausage, a single cigar, and three bombs. His Mauser leans beside him. Calm spring daylight. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct0701",
+  "at": 1,
+  "to": 1,
+  "alt": "억수 같은 비가 내리는 한밤의 토레 파비안 마당, 작전을 설명하는 코프",
+  "tr": "dark",
+  "fx": "rain",
+  "f": [
+   0.55,
+   0.48
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Torre Fabián, a farmhouse just before midnight in pitch darkness and sheeting rain: in the farmyard a dim mass of men in wet militia clothes and blankets; Georges Kopp, a stout Belgian militia commander in his late thirties with a plump, fresh-coloured face and a thick neck with fat folds at the back, in a neat officer's tunic, breeches and boots in a dripping greatcoat explains the plan, lit only by a faint light from an open doorway; Benjamin, a short young militia captain of about twenty-five with stiff black hair and a pale, eager, very dirty face, in a militia zipper jacket and corduroy breeches beside him. Rain streaking across the dark. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "1": [
+    0.3,
+    0.15,
+    0.8,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct0702",
+  "at": 2,
+  "to": 2,
+  "alt": "몸을 반으로 접고 비 내리는 어둠 속을 기는 우리, “머리 숙이라!” 속삭이는 벤저민",
+  "tr": "push",
+  "fx": "rain",
+  "f": [
+   0.55,
+   0.57
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The open ground between the lines at night in light rain: a line of bent-double figures creeps forward through mud and wet grass; in front, Benjamin, a short young militia captain of about twenty-five with stiff black hair and a pale, eager, very dirty face, in a militia zipper jacket and corduroy breeches turns his head to whisper fiercely at the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, who crouches with his rifle. Almost all dark, shapes picked out by the faint grey of the wet sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "2": [
+    0.3,
+    0.3,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0703",
+  "at": 3,
+  "to": 3,
+  "alt": "철조망을 끊는 호르헤, 흉벽의 섬광, 진흙에 엎드려 폭탄 핀과 씨름하는 나",
+  "tr": "fade",
+  "fx": "rain",
+  "f": [
+   0.35,
+   0.68
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close to the enemy parapet in the rain: Jorge Roca, the militia battalion commander, a Spaniard in his thirties, dark-haired, in militia clothes with a pair of wire-cutters kneels cutting the wire, men creeping in single file through the gap; on the dark parapet ahead a burst of rifle flashes lights the rain. In the foreground the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat lies in the mud fumbling with the pin of a bomb. Everything dark except the flashes; no one shown hit. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "3": [
+    0.1,
+    0.4,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0704",
+  "at": 4,
+  "to": 4,
+  "alt": "왼손으로 뺨을 가리고 총구멍 앞을 가로질러 달리는 나, 담요를 두르고 달아나는 맨머리 사내",
+  "tr": "push",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside the captured parapet at night, rain: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat runs with his left hand raised over his cheek; ahead, a bareheaded man with a blanket round his shoulders flees into a narrow communication trench, seen from behind as a dark shape; the narrator's bayonet falls short of him. Dim, chaotic, no wounds. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "4": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0705",
+  "at": 5,
+  "to": 5,
+  "alt": "무너진 지붕 사이에서 탄약 상자를 끌어내는 벤저민, 가죽 통에 든 큰 망원경",
+  "tr": "fade",
+  "fx": "rain",
+  "f": [
+   0.68,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside the captured enemy position in the rain and dark: Benjamin, a short young militia captain of about twenty-five with stiff black hair and a pale, eager, very dirty face, in a militia zipper jacket and corduroy breeches drags an ammunition box out from under a fallen roof of a small hut; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat holds up a large telescope in a leather case he has found and leans it against the parapet. A few damp blankets and a loaf on the trench floor. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "5": [
+    0.4,
+    0.2,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0706",
+  "at": 6,
+  "to": 6,
+  "alt": "“이게 전쟁이야!” 모래주머니로 흉벽을 막는 우리, 20야드 앞의 총구 불빛",
+  "tr": "push",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The captured parapet at night in the rain: men heave sand-bags across to block the open side; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat stands, arm back, throwing a bomb toward a flash of gunfire about twenty yards ahead in the darkness; beside him Bob Smillie, a strongly built young Scot of about twenty with short brown hair, in the militia multiform, his face in deep shadow. Only silhouettes and a far orange flash; no figures hit, no blood. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "6": [
+    0.2,
+    0.2,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0707",
+  "at": 7,
+  "to": 7,
+  "alt": "날이 밝은 참호 굴, 작은 불 앞에서 밤새 부러지지 않은 시가를 피우는 나",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Grey early daylight in a dug-out behind our own parapet: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, muddy to the waist, sits by a tiny fire on the earth floor smoking his unbroken cigar, his face tired; the rain is over, pale light at the entrance. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source VII): early April 1937, before Huesca, the night attack from Torre Fabián: afternoon preparations, then from midnight 'pitch darkness and sheeting rain' ('Ever since evening the rain had been pelting down'; later 'It was still raining and intensely dark, but the wind had dropped'; 'There was no moon'); deep mud; the narrator in his militia clothes with the 1896 Mauser and bayonet, three bombs, his left hand over his cheek in the charge; about thirty men under Jorge Roca and Benjamin; Kopp waits at our parapet; the telescope in a leather case is left behind; at dawn the rain is over. All violence seen only as distant flashes and silhouettes, no blood.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "7": [
+    0.25,
+    0.2,
+    0.75,
+    0.9
+   ]
+  }
+ }
+]
