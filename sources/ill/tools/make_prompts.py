@@ -61,7 +61,7 @@ def clean(sc):
 # 그림 접두어 → styles-v2.json의 책 열쇠(새 책을 넣으면 여기에도 한 줄)
 PREFIX = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman',
           'ne': 'n1984', 'af': 'animal', 'hf': 'huck', 'kf': 'kafka', 'hm': 'hamlet', 'ip': 'iphigenie', 'dc': 'commedia',
-          'tm': 'mann', 'wt': 'werther', 'f1': 'faust', 'f2': 'faust', 'pg': 'goriot', 'wm': 'wmeister', 'am': 'american',
+          'tm': 'mann', 'wt': 'werther', 'f1': 'faust', 'f2': 'faust', 'pg': 'goriot', 'wm': 'wmeister', 'w2': 'wmeister', 'am': 'american',
           'cw': 'callwild', 'hd': 'heart', 'nh': 'hawthorne'}
 
 def prompt(row, variant=None):

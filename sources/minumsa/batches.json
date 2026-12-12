@@ -181,37 +181,43 @@
      "id": "wmeister2",
      "t": "빌헬름 마이스터의 수업시대 2",
      "n": 24,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEqX8C4GLFmGy1rNKuH"
     },
     {
      "id": "bovary",
      "t": "마담 보바리",
      "n": 36,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEqjNe4vorVpLZGPWV2"
     },
     {
      "id": "malte",
      "t": "말테의 수기",
      "n": 42,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEsRJWfD31Le6ggkQzG"
     },
     {
      "id": "portrait",
      "t": "젊은 예술가의 초상",
      "n": 45,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyErgYXEj1CVJmG8CvAS"
     },
     {
      "id": "catalonia",
      "t": "카탈로니아 찬가",
      "n": 46,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEtWgEz4WbpvUs6N8ze"
     },
     {
      "id": "parma1",
      "t": "파르마의 수도원 1",
      "n": 48,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEqani4Vs834uEK5RuC"
     }
    ]
   }

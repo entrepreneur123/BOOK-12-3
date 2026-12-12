@@ -2223,6 +2223,125 @@
    "out_length_s": 285.2,
    "out_bytes": 4610830,
    "processed": "앞뒤 무음 -55 dB 다듬기 → 발췌 → 0.4초 페이드 인·3초 페이드 아웃 → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pm_semi1": {
+   "book": "parma1",
+   "file": "app/music/pm_semi1.mp4",
+   "source": "https://archive.org/download/loc-jukebox-59832-semiramide-overture/jukebox-59832_semiramide-overture.mp3",
+   "md5": "9d9788b6408c9d2e8ea3e050d0019813",
+   "title": "「세미라미데」 서곡 1부(음반용 편곡)",
+   "by": "조아키노 로시니",
+   "perf": "요제프 파스테르나크 지휘 빅터 심포니 오케스트라, 1922년 5월 9일 녹음(빅터 18927, 매트릭스 B-26457/1)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0(설명: ‘Sound recording first published 1922’). 빅터 음반 목록 스캔본(archive.org catalogueofvicto00vict = 1924년 판, catalogueofvicto00vict_0 = 1925년 판) 두 판 모두에 ‘Semiramide Overture—Part 1 and Part 2 Victor Symphony Orchestra 18927’로 실림 → 1925년 이전 발매(2026-12-12 확인). 원본 md5가 archive.org API 값과 일치. loc.gov 항목은 이 환경에서 403이라 archive.org 사본 설명을 따름.",
+   "lufs": -20.1,
+   "tp": -2.4,
+   "out_length_s": 190.3,
+   "out_bytes": 3074056,
+   "md5_out": "969cd52e7f4286467fd154f16f40cf5a",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pm_semi2": {
+   "book": "parma1",
+   "file": "app/music/pm_semi2.mp4",
+   "source": "https://archive.org/download/loc-jukebox-59835-semiramide-overture/jukebox-59835_semiramide-overture.mp3",
+   "md5": "7f729c980032063afac3aecaca350905",
+   "title": "「세미라미데」 서곡 2부(음반용 편곡)",
+   "by": "조아키노 로시니",
+   "perf": "요제프 파스테르나크 지휘 빅터 심포니 오케스트라, 1922년 5월 9일 녹음(빅터 18927, 매트릭스 B-26458/1)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org licenseurl = Public Domain Mark 1.0(‘first published 1922’). 빅터 음반 목록 스캔본(archive.org catalogueofvicto00vict = 1924년 판, catalogueofvicto00vict_0 = 1925년 판)에 18927(Part 1·Part 2 한 장)로 실림 → 1925년 이전 발매. 원본 md5 일치.",
+   "lufs": -20.0,
+   "tp": -3.6,
+   "out_length_s": 211.9,
+   "out_bytes": 3423469,
+   "md5_out": "abbcba982f023803472ec4675a17776a",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pm_gazza1": {
+   "book": "parma1",
+   "file": "app/music/pm_gazza1.mp4",
+   "source": "https://archive.org/download/loc-jukebox-67902-la-gazza-ladra-overture/jukebox-67902_la-gazza-ladra-overture.mp3",
+   "md5": "aaa91e84ca1599e3e2bb0eaa8b0d5c7b",
+   "title": "「도둑까치」 서곡 1부(음반용 편곡)",
+   "by": "조아키노 로시니",
+   "perf": "너새니얼 실크렛 지휘 빅터 심포니 오케스트라, 1923년 9월 25일 녹음(빅터 19331, 매트릭스 B-28497/3)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org licenseurl = Public Domain Mark 1.0. 1925년 빅터 목록(catalogueofvicto00vict_0)에 ‘Gazza Ladra, La—Overture—Part I (The Thievish Magpie) (Rossini) Victor Symphony Orchestra 19331’과 Part II로 실림 → 1925년 이전 발매. 원본 md5 일치.",
+   "lufs": -20.1,
+   "tp": -3.5,
+   "out_length_s": 191.6,
+   "out_bytes": 3104961,
+   "md5_out": "f4f032175cafe4ba2beb183aafa82211",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pm_gazza2": {
+   "book": "parma1",
+   "file": "app/music/pm_gazza2.mp4",
+   "source": "https://archive.org/download/loc-jukebox-67903-la-gazza-ladra-overture/jukebox-67903_la-gazza-ladra-overture.mp3",
+   "md5": "61691227982e2f67ec40be4695681964",
+   "title": "「도둑까치」 서곡 2부(음반용 편곡)",
+   "by": "조아키노 로시니",
+   "perf": "너새니얼 실크렛 지휘 빅터 심포니 오케스트라, 1923년 9월 26일 녹음(빅터 19331, 매트릭스 B-28498/3)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org licenseurl = Public Domain Mark 1.0. 1925년 빅터 목록에 19331(Part I·Part II 한 장)로 실림 → 1925년 이전 발매. 원본 md5 일치.",
+   "lufs": -20.1,
+   "tp": -4.7,
+   "out_length_s": 184.8,
+   "out_bytes": 2993291,
+   "md5_out": "3b49c8313c03dbbfcc1e8f67e3be491b",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pm_norma": {
+   "book": "parma1",
+   "file": "app/music/pm_norma.mp4",
+   "source": "https://archive.org/download/loc-jukebox-13358-fantasia/jukebox-13358_fantasia.mp3",
+   "md5": "31647d7e89d392a80298243b20901db3",
+   "title": "「노르마」 환상곡(하프 독주)",
+   "by": "빈첸초 벨리니",
+   "perf": "프랜시스 J. 라피티노(하프), 1915년 11월 16일 녹음(매트릭스 B-16023/5, 빅터 17929)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org licenseurl = Public Domain Mark 1.0(설명: ‘Sound recording first published 1915’, Music Modernization Act). 빅터 음반 목록 스캔본(archive.org catalogueofvicto00vict = 1924년 판, catalogueofvicto00vict_0 = 1925년 판)에 ‘Prelude (Preceding “Regnava nel silenzio”) and Norma—Harp—Lapitino 17929’로 실림 → 1925년 이전 발매. 원본 md5 일치.",
+   "lufs": -20.1,
+   "tp": -2.5,
+   "out_length_s": 189.8,
+   "out_bytes": 3066100,
+   "md5_out": "5243c0ca878a3b188da75ecaeb853bc4",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "wm_figaro": {
+   "book": "wmeister2",
+   "file": "app/music/wm_figaro.mp4",
+   "source": "https://archive.org/download/loc-jukebox-253530-marriage-of-figaro-overture/jukebox-253530_marriage-of-figaro-overture.mp3",
+   "md5": "e0af10341aae09472bc232c17c7c2175",
+   "title": "「피가로의 결혼」 서곡(취주 악단 편곡)",
+   "by": "모차르트",
+   "perf": "아서 프라이어 악단, 1910년 4월 12일 녹음(빅터 35109, 매트릭스 C-8838/2)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0. loc.gov 항목 jukebox-253530: ‘Victor 35109. Matrix/Take: C-8838/2.’, 장르 Band. 빅터 음반 목록 1924년 판(archive.org catalogueofvicto00vict, 표지 ‘1924 CATALOG OF VICTOR RECORDS’)에 ‘Marriage of Figaro Overture (Mozart) Pryor’s Band 35109’, 1925년 판(catalogueofvicto00vict_0)에도 35109로 실림 → 1925년 이전 발매(2026-12-12 wmeister2 세션 확인). 원본 md5가 archive.org API 값과 일치.",
+   "lufs": -20.0,
+   "tp": -3.7,
+   "out_length_s": 229.2,
+   "out_bytes": 3711610,
+   "md5_out": "7516dd571d7bee40f9e2893741e7d5e3",
+   "processed": "앞뒤 무음 -55 dB 다듬기(잘라 낼 무음 없음) → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "wm_bach": {
+   "book": "wmeister2",
+   "file": "app/music/wm_bach.mp4",
+   "source": "https://archive.org/download/loc-jukebox-131742-gavotte-in-b-minor/jukebox-131742_gavotte-in-b-minor.mp3",
+   "md5": "0e0455f49a50483aaf5b58e3d34e1b91",
+   "title": "가보트 나단조(생상스 편곡, 하프 독주)",
+   "by": "바흐(편곡 카미유 생상스)",
+   "perf": "아다 사솔리(하프), 1915년 4월 30일 녹음(빅터 45070, 매트릭스 B-11737/4)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0. loc.gov 항목 jukebox-131742: ‘Harp solo’, 다른 제목 ‘Second sonata for violin’, ‘Victor 45070. Matrix/Take: B-11737/4.’ 빅터 음반 목록 1924년 판(catalogueofvicto00vict)에 ‘Gavotte in B Minor (From “2d Sonata”) (Bach-Saint-Saëns) Sassoli … 45070’과 ‘Romance (Anton Rubinstein) … By Ada Sassoli Harp and Gavotte in B Minor (Bach-St. Saëns) Sassoli 45070’, 1925년 판(catalogueofvicto00vict_0)에도 45070으로 실림 → 1925년 이전 발매(2026-12-12 wmeister2 세션 확인). 원본 md5가 archive.org API 값과 일치.",
+   "lufs": -20.1,
+   "tp": -5.5,
+   "out_length_s": 137.4,
+   "out_bytes": 2225956,
+   "md5_out": "87cb1bd6e3cafc5ed59cc2837e0e3475",
+   "processed": "앞뒤 무음 -55 dB 다듬기(잘라 낼 무음 없음) → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
   }
  },
  "_commedia": "신곡(2026-12-06): 새 녹음 없이 이미 처리한 13곡을 다시 씀(k465a·k421a·men3·men2·lv18d·men4·pat4·lark·k421b·k465b·lv18b·bor1b·suk). 이탈리아 14세기 음악의 퍼블릭 도메인 실연 녹음을 저장소에서 찾지 못해, 지옥편은 단조·느린 악장, 연옥·천국편은 느리고 밝은 악장으로 장면 분위기에 맞춤. 곡 출처·md5는 위 각 항목.",
@@ -2322,5 +2441,23 @@
     "note": "어느 악장인지·음반 번호는 아직 확인 안 함"
    }
   ]
+ },
+ "_parma1": {
+  "note": "『파르마의 수도원 1』(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 스탕달이 아낀 이탈리아 오페라에서 다섯 곡. 로시니 「세미라미데」(1823 베네치아)·「도둑까치」(1817 밀라노 스칼라 극장) 서곡을 빅터 심포니 오케스트라 1922·1923년 녹음 두 면씩, 벨리니 「노르마」(1831 스칼라) 하프 환상곡(라피티노 1915). 모두 내셔널 주크박스 archive.org 사본 PD Mark 1.0, 1925년 이전 발매를 빅터 음반 목록(1924·1925년 판)으로 확인. 소설 1부의 무대가 밀라노와 스칼라 극장이라 그 무렵 스칼라에서 오른 오페라로 골랐다(고리오 영감의 「기욤 텔」은 피함).",
+  "size": "5곡 합계 15,661,881 바이트(약 14.9MiB), 통합 -20.0~-20.1 LUFS, 실피크 -2.4~-4.7 dBTP. 어쿠스틱 녹음이라 고음이 좁고 표면 잡음이 있음.",
+  "not_found": "치마로사(「비밀 결혼」 서곡 등)는 1925년 이전 PD 표시 기악 녹음을 내셔널 주크박스에서 못 찾음(가장 가까운 것은 Cetra 노래 녹음). 로시니 「알제리의 이탈리아 여인」 서곡의 빅터 심포니 녹음(빅터 19120)은 목록에 있으나 archive.org 사본이 없음.",
+  "candidates_book2": [
+   "loc-jukebox-12123-prelude (도니체티 「람메르무어의 루치아」 전주곡 하프, 라피티노 1915, 빅터 17929 뒷면)",
+   "loc-jukebox-422115-italian-in-algiers-overture (로시니 「알제리의 이탈리아 여인」 서곡, 프라이어 악단 1911)",
+   "loc-jukebox-126450-belisario-overture (도니체티 「벨리사리오」 서곡, 프라이어 악단 1908)"
+  ]
+ },
+ "_wmeister2": {
+  "note": "『빌헬름 마이스터의 수업시대 2』(2026-12-12): 같은 작품의 1권 다섯 곡(wm_mignon1·wm_mignon2·wm_gavotte·wm_harp·wm_flute)을 함께 쓰고(관문 ③: vol로 이어진 권은 곡을 나눠 씀), 새로 두 곡을 더함. 두 곡 모두 미 의회도서관 내셔널 주크박스의 archive.org 사본(Public Domain Mark 1.0), 1910·1915년 녹음, 1924년 빅터 음반 목록에 실려 1925년 이전 발매 확인. 다른 책과 겹치는 곡 0(app/book-*.js tracks와 music.json에서 Figaro·바흐 가보트 나단조 검색).",
+  "why": {
+   "wm_bach": "제6권 「아름다운 영혼의 고백」은 18세기 독일 경건주의 여인의 신앙 고백이다. 같은 독일 루터파 교회 음악가 바흐의 곡(바이올린 소나타의 가보트를 생상스가 하프로 옮김)을 하프 하나로 → 고백 장면.",
+   "wm_figaro": "모차르트 「피가로의 결혼」(1786)은 소설과 같은 1780~90년대, 귀족의 영지를 무대로 한 극장 음악 → 로타리오의 성과 영지, 탑의 사람들이 빌헬름을 둘러싸는 장면."
+  },
+  "size": "새 두 곡 5,937,566 바이트. 1권 다섯 곡 14,681,734 바이트와 합쳐 두 권 음악 약 20.6MB(30MB 이하)."
  }
 }
