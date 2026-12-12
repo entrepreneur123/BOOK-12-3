@@ -924,7 +924,7 @@ window.BOOK = {
   {
    "t": "#2b2a30",
    "fx": "",
-   "bgm": "pa_angelus"
+   "bgm": "pa_avemaria"
   },
   {
    "t": "#2a2b2f",
@@ -974,14 +974,6 @@ window.BOOK = {
    "url": "https://archive.org/details/loc-jukebox-14805-the-last-rose-of-summer",
    "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
   },
-  "pa_angelus": {
-   "t": "「삼종기도(안젤루스)」(「그림 같은 풍경」에서)",
-   "by": "마스네",
-   "perf": "월터 B. 로저스 지휘 빅터 콘서트 오케스트라, 1915년 1월 18일 녹음, 빅터 35437-B",
-   "src": "music/pa_angelus.mp4",
-   "url": "https://archive.org/details/loc-jukebox-12093-the-angelus",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)"
-  },
   "pa_avemaria": {
    "t": "「아베 마리아」 Op.52-4(첼로)",
    "by": "슈베르트",
@@ -1011,7 +1003,7 @@ window.BOOK = {
   {
    "id": "scene",
    "t": "장면 따라 듣기",
-   "d": "1915~17년 미국 빅터사가 녹음해 낸 기악 78회전 음반 여섯 면 — 토머스 무어의 「여름의 마지막 장미」, 그레인저가 편곡한 데리 지방의 아일랜드 곡조, 톰 에니스의 아일랜드 백파이프 릴, 마스네 「삼종기도」와 슈베르트 「아베 마리아」.",
+   "d": "1915~17년 미국 빅터사가 녹음해 낸 기악 78회전 음반 다섯 면 — 크라우치 「캐슬린 마부르닌」, 토머스 무어의 「여름의 마지막 장미」, 그레인저가 편곡한 데리 지방의 아일랜드 곡조, 톰 에니스의 아일랜드 백파이프 릴, 슈베르트 「아베 마리아」.",
    "cover": "@1"
   }
  ],

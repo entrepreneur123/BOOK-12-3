@@ -3,7 +3,7 @@
 사용법: python3 scripts/verify_quotes.py [app/book-<id>.js [원전.txt]]   (인자 없으면 app/book-*.js 전부)
 - 책 파일을 node로 읽어 데이터 구조 그대로 검사한다(정규식으로 JS를 긁지 않음).
 - ⟦한국어|원문⟧ 의 원문과 인용 카드의 원문(q.de / q.en / q.ja / q.it / q.ru / q.fr)이 원전에 글자 그대로 있는지 확인
-  (따옴표·작은따옴표·줄표·말줄임표·공백·대소문자 차이만 무시). q 원문의 "…"는 생략 표시라 앞뒤 조각을 각각 대조.
+  (따옴표·작은따옴표·줄표·말줄임표·공백·대소문자 차이만 무시. 프랑스어의 « »·문장부호 앞 띄어쓰기(좁은 공백 포함)도 공백 차이로 봄). q 원문의 "…"는 생략 표시라 앞뒤 조각을 각각 대조.
 - 원전을 주지 않으면 책 데이터의 sourceUrl(원전이 여럿이면 sourceUrls 배열, 차례로 이어 붙임) (Project Gutenberg·Gutenberg Australia·Faded Page(캐나다) 텍스트, zeno.org HTML, 일본어는 아오조라 문고 XHTML)을 내려받는다(캐시 ~/.cache/oraedoen-src/).
 - 일본어(lang 'ja'): 아오조라 문고 XHTML에서 본문만 꺼내 후리가나(ruby)와 입력자 주를 떼고, 공백·줄바꿈은 모두 무시하고 대조한다.
 - 위키문헌(sourceUrl이 *.wikisource.org/wiki/…, 예: 『죄와 벌』 러시아어 원문): 차례 문서의 위키 원문에서 하위 문서(장) 목록을 읽어
@@ -17,7 +17,9 @@ PAGE, CPM = 650, 500
 def norm(s):
     s = unicodedata.normalize("NFC", s).replace("…", " ")
     s = re.sub(r"[»«>›‹<\"“”„‚‘’'\-–—_=]", " ", s)   # = : Gutenberg 전사의 자간 강조 표시(=단어=, 토마스 만 #38692)
-    return re.sub(r"\s+", " ", s).strip().lower()
+    s = re.sub(r"\s+", " ", s).strip().lower()
+    # 프랑스어 조판(12-12, 마담 보바리): ; : ! ? 앞의 (좁은) 띄어쓰기는 판마다 다르니 문장부호 차이로 본다
+    return re.sub(r" (?=[;:!?,.])", "", s)
 
 def norm_ja(s):
     """일본어: 공백·줄바꿈을 모두 없애고 대조(문장부호는 그대로 둔다. 말줄임표만 생략 표시와 겹치지 않게 뺀다)."""
@@ -98,7 +100,10 @@ def one_source(b, name, local=False):
     raw = open(name, "rb").read() if local else fetch(name)   # 이름표(UA)를 붙여 받는다: Faded Page 등은 이름표 없는 요청을 막는다(403)
     if "zeno.org/" in name: return zeno(raw)
     if b.get("lang") == "ja" and re.search(r"\.html?$", name): return aozora(raw)
-    src = raw.decode("utf-8", errors="strict") if not raw.startswith(b"\xff\xfe") else raw.decode("utf-16")
+    if raw.startswith(b"\xff\xfe"): src = raw.decode("utf-16")
+    else:
+        try: src = raw.decode("utf-8", errors="strict")
+        except UnicodeDecodeError: src = raw.decode("cp1252")   # Gutenberg Australia 일부 .txt는 Latin-1(예: 『카탈로니아 찬가』 0201111.txt)
     src = src.replace("\r\n", "\n")
     a, z = src.find("*** START"), src.find("*** END")
     return src[a if a >= 0 else 0: z if z > 0 else len(src)]
