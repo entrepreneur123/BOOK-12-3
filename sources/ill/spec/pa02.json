@@ -1,0 +1,272 @@
+[
+ {
+  "id": "pa0200",
+  "at": 0,
+  "to": 0,
+  "alt": "아침 기숙사, 뜨거운 몸으로 침대 가에 앉아 양말을 쥔 스티븐과 묻는 플레밍",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Morning in the Clongowes dormitory: cold pale sunlight through tall windows, curtains half drawn on their rings, boys washing at basins in the background. Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots in his nightshirt sits on the edge of his bed holding a stocking, flushed and feverish; Fleming, a Clongowes boy of Stephen's class in the same dark boarder's jacket and white collar stands by and bends to ask if he is unwell. Continuity (source 원작 1장, pg.txt 601-618): early morning, cold sunlight, no rain; Stephen ill, Fleming beside him ('The sunlight was queer and cold').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.25,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0201",
+  "at": 1,
+  "to": 1,
+  "alt": "침대 곁에 웅크려 고자질하지 말라고 부탁하는 웰스, 고개를 젓는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The emptied dormitory: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots lies in bed, pale; Wells, a bigger, older Clongowes boy in the same dark boarder's jacket, white collar and knee-breeches leans over the bed, frightened, whispering to him. Stephen shakes his head. Cold morning light, empty beds behind. Continuity (source 원작 1장, pg.txt 633-642): same morning, everyone gone to mass; only Stephen and Wells ('—Dedalus, don't spy on us, sure you won't?').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0202",
+  "at": 2,
+  "to": 2,
+  "alt": "스티븐의 이마에 차고 축축한 손을 얹는 사감",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view in the dormitory: a prefect in a black soutane lays his hand on the forehead of Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots, who lies on the pillow, cheeks and lips trembling. Cold morning light. Continuity (source 원작 1장, pg.txt 651-680): same morning; the prefect and Stephen only ('the prefect's cold damp hand'). No rat is drawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.05,
+    0.8,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "pa0203",
+  "at": 3,
+  "to": 3,
+  "alt": "양호실, 난롯불을 뒤적이는 마이클 수사와 옆 침대의 아이",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Clongowes infirmary: a small room with two iron beds and a fire in a grate; Brother Michael, the infirmary lay brother, a tall man in a plain black habit, with reddish hair mixed with grey, a queer, gentle look and a long back like the long back of a tramhorse bends to rake the fire with a poker; in one bed Athy, a Clongowes boy from the third of grammar, a little older than Stephen, lying in the other infirmary bed in a nightshirt calls out to him; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots is undressing beside the other bed. A dark cabinet with medicine bottles on its shelves by the door. Continuity (source 원작 1장, pg.txt 686-724): same day, indoors, cold daylight and firelight; Brother Michael, Athy, Stephen ('He bent down to rake the fire. He had a long back like the long back of a tramhorse').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "3": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0204",
+  "at": 4,
+  "to": 4,
+  "alt": "양호실 창밖의 차가운 햇빛을 바라보며 누운 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The infirmary seen from beside the bed: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots lies propped on the pillow looking toward a tall window full of cold, pale sunlight; outside, bare tree tops. The room otherwise empty and still. The imagined funeral is not drawn. Continuity (source 원작 1장, pg.txt 729-754): daytime, cold sunlight ('There was cold sunlight outside the window'); Stephen alone in focus (Athy asleep, out of frame).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0205",
+  "at": 5,
+  "to": 5,
+  "alt": "베개에 얼굴을 묻고 조용히 노래를 떠올리는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots lying in the infirmary bed, the side of his face on the white pillow, eyes half closed, quietly singing to himself; pale window light on the blanket. Continuity (source 원작 1장, pg.txt 756-757): same afternoon; Stephen alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "pa0206",
+  "at": 6,
+  "to": 6,
+  "alt": "해 질 무렵 쇠고기 수프를 든 마이클 수사, 옆 침대에서 말을 거는 애시",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late afternoon in the infirmary, the cold sunlight weaker: Brother Michael, the infirmary lay brother, a tall man in a plain black habit, with reddish hair mixed with grey, a queer, gentle look and a long back like the long back of a tramhorse stands at Stephen's bedside with a bowl of beef tea; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots sits up; in the other bed Athy, a Clongowes boy from the third of grammar, a little older than Stephen, lying in the other infirmary bed in a nightshirt leans on his elbow, talking. Low fire in the grate. Continuity (source 원작 1장, pg.txt 775-844): late afternoon ('The cold sunlight was weaker'); Brother Michael, Stephen, Athy.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0207",
+  "at": 7,
+  "to": 7,
+  "alt": "옆 침대에 누운 애시, 천장을 보며 아버지를 생각하는 스티븐",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The infirmary, dimming light: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots lies on his back looking up, thinking; in the other bed Athy, a Clongowes boy from the third of grammar, a little older than Stephen, lying in the other infirmary bed in a nightshirt has turned away on his pillow. A small fire glows low in the grate at the side. Continuity (source 원작 1장, pg.txt 846-858): evening coming; Stephen and Athy only; no imagined old Clongowes boys drawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0208",
+  "at": 8,
+  "to": 8,
+  "alt": "달 없는 밤 바다, 부두 끝의 작은 불빛과 물가의 군중, 갑판 위에서 손을 든 키 큰 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dream: a moonless night sea with long dark waves; a ship coming into a pier, a small light twinkling at the pier-head; a great crowd of people gathered at the water's edge, seen from behind as dark shapes. On the deck stands a tall figure, Brother Michael, the infirmary lay brother, a tall man in a plain black habit, with reddish hair mixed with grey, a queer, gentle look and a long back like the long back of a tramhorse, raising his hand toward the people. No coffin, no face of any public man is shown. Continuity (source 원작 1장, pg.txt 860-890): night, no moon ('the moonless night. A tiny light twinkled at the pierhead'); dream crowd seen from behind; no Parnell figure.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0209",
+  "at": 9,
+  "to": 9,
+  "alt": "물가에 무릎 꿇고 우는 사람들 곁을 밤색 벨벳 옷에 초록 망토를 두르고 말없이 지나가는 단테 아주머니",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same dream shore at night: people kneeling at the water's edge, heads bowed, dark shapes; walking proudly and silently past them, Dante (Mrs Riordan), the same elderly, upright woman with grey hair drawn tightly back, in a maroon velvet dress with a green velvet mantle hanging from her shoulders. The dark sea and the small pier light behind. Continuity (source 원작 1장, pg.txt 894-896): same dream night; Dante and the kneeling crowd only.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.25,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ }
+]

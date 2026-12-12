@@ -1,0 +1,299 @@
+[
+ {
+  "id": "pa0400",
+  "at": 0,
+  "to": 0,
+  "alt": "운동장에 무리 지어 수군대는 아이들, 혼자 돌을 차며 걷는 사이먼 무넌을 가리키는 애시",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Clongowes Wood College in County Kildare in the early 1880s: an old grey castle-like house with battlements, wide flat playgrounds under a pale grey sky, an avenue of lime trees. On the playground in soft grey spring air a small knot of boys in dark jackets whisper together; Athy, a Clongowes boy from the third of grammar, a little older than Stephen, lying in the other infirmary bed in a nightshirt points across at a boy walking alone, kicking a stone; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots stands among them, listening, frightened. Continuity (source 원작 1장, pg.txt 1486-1622): some weeks before Easter, grey soft air, no rain; Stephen still has no glasses since the day before (책 4장 1문단).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.1,
+    0.15,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0401",
+  "at": 1,
+  "to": 1,
+  "alt": "석탄재 길 위의 안경 조각, 멀리 크리켓 방망이를 든 아이들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The cinderpath at the edge of the Clongowes fields: three broken pieces of a small pair of spectacles lie on the black cinders in the foreground; far off on the grey-green field boys in white play cricket; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots, without glasses, stands looking at them, small and distant. Continuity (source 원작 1장, pg.txt 1551-1566): grey soft air, cricket season beginning ('his spectacles had been broken in three pieces'); no bicycle drawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.1,
+    0.2,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0402",
+  "at": 2,
+  "to": 2,
+  "alt": "운동장 가에서 웃으면서도 겁먹은 아이들, 생각에 잠긴 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Near the playground wall, the same boys talking in low voices, half laughing, half afraid; Athy, a Clongowes boy from the third of grammar, a little older than Stephen, lying in the other infirmary bed in a nightshirt speaking; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots stands a little apart, arms close to his sides, shivering at the thought of the pandybat (not shown). Continuity (source 원작 1장, pg.txt 1667-1732): same grey afternoon; no pandybat in the picture.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.1,
+    0.15,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0403",
+  "at": 3,
+  "to": 3,
+  "alt": "라틴어 교실 한가운데 무릎 꿇은 플레밍, 문간에 들어선 학감 신부",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Clongowes classroom during Latin: Fleming, a Clongowes boy of Stephen's class in the same dark boarder's jacket and white collar kneels in the middle of the floor; Father Arnall, the Jesuit Latin master, a middle-aged, clean-shaven priest in a black soutane at his desk; the door has just opened and Father Dolan, the prefect of studies, a Jesuit in a black soutane, with a whitegrey, not young face, a bald whitegrey head with fluff at the sides of it, steel-rimmed spectacles and no-coloured eyes has come in, holding a pandybat down at his side, partly in shadow; boys at their desks shrink. Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots at his desk, no glasses. Continuity (source 원작 1장, pg.txt 1806-1868): next day, daytime, writing lesson; Stephen without glasses ('The door opened quietly and closed').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0404",
+  "at": 4,
+  "to": 4,
+  "alt": "스티븐 앞에 선 학감 신부의 희끗한 얼굴과 쇠테 안경",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view in the classroom: Father Dolan, the prefect of studies, a Jesuit in a black soutane, with a whitegrey, not young face, a bald whitegrey head with fluff at the sides of it, steel-rimmed spectacles and no-coloured eyes stands over Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots, who looks up in wonder from his desk. Stephen without glasses. Continuity (source 원작 1장, pg.txt 1916-1949): same lesson ('Father Dolan's whitegrey not young face ... the steel rims of his spectacles').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.0,
+    0.85,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "pa0405",
+  "at": 5,
+  "to": 5,
+  "alt": "눈을 감고 떨리는 손바닥을 내민 소년과 스치는 검은 사제복 소매",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close, indirect view: the small trembling hand of Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots held out palm upward, his eyes shut, face turned aside; the black sleeve of a soutane swinging at the edge of the frame. No blow, no pandybat striking, no injury shown. Continuity (source 원작 1장, pg.txt 1954-1990): same lesson; sensitive scene drawn only as the held-out hand and the cassock sleeve ('the swish of the sleeve of the soutane as the pandybat was lifted').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "pa0406",
+  "at": 6,
+  "to": 6,
+  "alt": "조용히 틀린 곳을 고쳐 주는 아널 신부, 자리로 돌아와 고개 숙인 스티븐과 플레밍",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The classroom after the prefect has gone: Father Arnall, the Jesuit Latin master, a middle-aged, clean-shaven priest in a black soutane moves quietly among the desks, bending to correct a boy's work; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots and Fleming, a Clongowes boy of Stephen's class in the same dark boarder's jacket and white collar sit back at their places, heads down, hands pressed to their sides. Grey window light. Continuity (source 원작 1장, pg.txt 1992-2064): same day; Dolan gone; Stephen without glasses.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0407",
+  "at": 7,
+  "to": 7,
+  "alt": "줄지어 걷는 아이들 사이, 식당에서 망설이는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The long refectory at Clongowes at dinner time: boys file along between long tables; Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots sits hesitating at his place, food untouched, looking toward the door. Continuity (source 원작 1장, pg.txt 2112-2140): same day, dinner, daylight fading; Stephen without glasses.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.2,
+    0.1,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0408",
+  "at": 8,
+  "to": 8,
+  "alt": "어둡고 좁은 복도의 초상들 아래를 지나 교장실 책상 앞에 선 스티븐",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The rector's room: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots stands before a desk with a skull on it; the rector of Clongowes, a Jesuit priest in a black soutane, seated at his desk, a kindly, smiling man, his face simplified and not a portrait looks at him and smiles. Through the half-open door behind, a dark narrow corridor hung with dim old portraits. Continuity (source 원작 1장, pg.txt 2142-2252): same evening ('a skull on the desk'); portraits are dark and indistinct, no recognizable saints' faces.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.15,
+    0.05,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0409",
+  "at": 9,
+  "to": 9,
+  "alt": "모자를 하늘 높이 던지며 스티븐을 깍지 낀 손에 태워 올리는 아이들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Clongowes playground at evening: a crowd of small boys hoist Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots up on their locked hands and fling their caps spinning up into the grey air, cheering. Seen from a little distance. Continuity (source 원작 1장, pg.txt 2269-2313): same evening, soft grey air; boys only, no priests.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0410",
+  "at": 10,
+  "to": 10,
+  "alt": "환호가 잦아든 저녁 들판, 홀로 선 스티븐과 멀리 크리켓 하는 아이들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Clongowes Wood College in County Kildare in the early 1880s: an old grey castle-like house with battlements, wide flat playgrounds under a pale grey sky, an avenue of lime trees. Evening: Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots stands alone on the edge of the field, small in the wide soft grey air; far off a few boys still playing cricket; a smell of fields suggested by long grass. Calm, wide, much empty sky. Continuity (source 원작 1장, pg.txt 2315-2330): evening falling, soft grey air, no rain; Stephen alone in front ('The air was soft and grey and mild and evening was coming').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ }
+]

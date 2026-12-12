@@ -1,0 +1,218 @@
+[
+ {
+  "id": "pa0900",
+  "at": 0,
+  "to": 0,
+  "alt": "어두운 예배당 설교단 탁자 위 줄 없는 회중시계, 설교하는 아널 신부",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Belvedere chapel, dim morning: Father Arnall, the same Jesuit priest, older now, his pale face drawn, a heavy cloak about his shoulders over a black soutane stands at the table by the altar and lays a chainless watch silently on the table before him; the boys in the dark benches below, motionless. No flames, no devils. Continuity (source 원작 3장, pg.txt 4469-4488): morning of the hell sermon ('The preacher took a chainless watch from a pocket within his soutane'); sensitive: only the pulpit/table, the dark chapel, the boys.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.15,
+    0.05,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "pa0901",
+  "at": 1,
+  "to": 1,
+  "alt": "설교 뒤 교실 책상에 힘없이 기댄 스티븐, 창가에서 비 오는 바깥을 보며 이야기하는 테이트 선생과 헤런",
+  "tr": "fade",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Belvedere classroom just after the first hell sermon: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar leans back weakly in his desk in the foreground, pale, legs still trembling; at the window Mr Tate, the English master at Belvedere, a man in a dark suit and Vincent Heron, Stephen's classmate and rival at Belvedere, a boy with a bird-like face: a shock of pale hair lying on his forehead like a ruffled crest, a narrow bony forehead, a thin hooked nose between close-set, prominent light eyes, carrying a cane stand talking and jesting, gazing out at the bleak rain falling on the street. No flames, no hell imagery. Continuity (source 원작 3장, pg.txt 4728-4763): same day as the morning sermon, raining ('Mr Tate and Vincent Heron stood at the window, talking, jesting, gazing out at the bleak rain'); sensitive: the sermon's images are not drawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "1": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0902",
+  "at": 2,
+  "to": 2,
+  "alt": "해 질 녘 다시 예배당 맨 앞자리, 떨리는 손을 무릎에 붙이고 영원 설교를 듣는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Belvedere chapel at dusk, almost dark: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar sits again in the front bench, rigid, hands pressed on his knees, eyes wide; beyond him, dim at the table by the altar, Father Arnall, the same Jesuit priest, older now, his pale face drawn, a heavy cloak about his shoulders over a black soutane preaching; a few candles, deep shadow. No mountain of sand, no bird, no hellfire drawn. Continuity (source 원작 3장, pg.txt 4804-4813, 4979-5006): late afternoon going dark, the evening sermon on eternity; sensitive: only the dark chapel, the preacher and the trembling boy.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.1,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0903",
+  "at": 3,
+  "to": 3,
+  "alt": "어두운 방 침대 곁에 무릎 꿇은 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night, Stephen's small bedroom at home: almost dark; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar kneels by the bed, his face hidden in his hands. Only the faint grey of the window. No creatures, no vision drawn. Continuity (source 원작 3장, pg.txt 5129-5209): evening after supper, dark room; sensitive: the vision of goatish fiends is not drawn.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0904",
+  "at": 4,
+  "to": 4,
+  "alt": "창틀에 앉아 노르스름한 안개에 싸인 도시를 내다보는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same bedroom window, sash raised: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar sits in the corner of the embrasure, elbow on the sill, looking out over the roofs of the city wrapped in a soft yellowish haze with points of light; the rain has stopped. Continuity (source 원작 3장, pg.txt 5213-5248): night, rain drawn off ('the city was spinning about herself a soft cocoon of yellowish haze').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0905",
+  "at": 5,
+  "to": 5,
+  "alt": "어두운 성당 안 고해소 앞 좁은 의자에 무릎 꿇은 사람들과 스티븐, 들어서는 회색 수염의 카푸친회 신부",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Church Street chapel, Dublin, at night: a dim church with a few humble people kneeling on narrow worn benches near the confessionals; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar kneels at the last bench; down the aisle comes an old Capuchin friar with a long grey beard, in a brown habit toward the confessional box. Continuity (source 원작 3장, pg.txt 5336-5397): evening, dark outside, candles and shadow inside; the old woman with the oilcan is outside (not in this picture).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0906",
+  "at": 6,
+  "to": 6,
+  "alt": "고해소 격자 너머 늙은 신부의 흐린 옆모습, 무릎 꿇은 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside the dark confessional: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar kneels, head bowed, before a small wooden grating; beyond it the dim profile of an old Capuchin friar with a long grey beard, in a brown habit, one hand lifted in absolution. Very dark, only a little light. Continuity (source 원작 3장, pg.txt 5418-5502): same night; Stephen sixteen ('—Sixteen, father').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0907",
+  "at": 7,
+  "to": 7,
+  "alt": "흰 꽃이 수북한 제대 앞 촛불, 친구들과 무릎 꿇은 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Morning in the college chapel: the altar heaped with masses of white flowers, the pale flames of candles among them clear and still; boys kneel in rows; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar kneels among them, happy and shy, waiting for communion. Continuity (source 원작 3장, pg.txt 5527-5534): next morning, clear morning light ('The altar was heaped with fragrant masses of white flowers').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.05,
+    0.9,
+    0.95
+   ]
+  }
+ }
+]

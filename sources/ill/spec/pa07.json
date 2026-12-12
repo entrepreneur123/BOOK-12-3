@@ -1,0 +1,245 @@
+[
+ {
+  "id": "pa0700",
+  "at": 0,
+  "to": 0,
+  "alt": "밤 우편 열차 객실, 술병을 든 아버지 곁에 앉아 창밖 어둠을 보는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in a third-class compartment of the night mail train to Cork, a small lamp overhead: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat sits talking, a pocket flask in his hand; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar sits beside him looking out at the dark window, where nothing shows but his reflection and a few far lights. Continuity (source 원작 2장, pg.txt 3381-3400): night train; father and Stephen ('the night mail').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0701",
+  "at": 1,
+  "to": 1,
+  "alt": "검게 얼룩진 해부학 강의실 책상의 새겨진 글자들 앞에 선 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The old anatomy theatre of the college in Cork, morning: tiered wooden benches stained dark; Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat bends over a desk searching for his initials; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands looking down at a word cut into the dark wood (carved marks not legible), his face hidden and red. Continuity (source 원작 2장, pg.txt 3490-3507): morning; father and Stephen (the porter not in this paragraph); carvings illegible.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0702",
+  "at": 2,
+  "to": 2,
+  "alt": "빈 강의실 책상 위 칼로 새긴 자국, 그 위에 드리운 스티븐의 그림자",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of the dark-stained desk top: rough knife-cut marks in the wood (not legible letters), the shadow of a boy's head falling across them. Continuity (source 원작 2장, pg.txt 3512-3518): same morning; no other figures.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0703",
+  "at": 3,
+  "to": 3,
+  "alt": "코크 거리를 나란히 걷는 아버지와 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A street in Cork in the 1890s, daytime: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat walks talking beside Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar, who walks with his eyes down; terraced houses, a few distant passers-by as small shapes. Continuity (source 원작 2장, pg.txt 3553-3595): daytime; father and Stephen.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0704",
+  "at": 4,
+  "to": 4,
+  "alt": "코크의 술집 카운터, 잔을 드는 아버지와 노인들 곁에 선 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Cork bar in the evening, gaslight: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat and two old men raise three glasses at the counter, laughing; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands a little apart, cold and still. Bottles and a mirror behind the bar, nothing legible. Continuity (source 원작 2장, pg.txt 3716-3733): evening after the sale ('Stephen watched the three glasses being raised from the counter').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0705",
+  "at": 5,
+  "to": 5,
+  "alt": "바람 부는 10월, 은행 주랑 앞 계단을 오르는 스티븐과 아버지, 모퉁이에서 기다리는 어머니",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A raw October day in Dublin: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar and Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat go up the steps along a great stone colonnade of a bank; at the corner of a quiet street Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar, thinly dressed, waits with a younger boy. Wind tugging coats; grey sky. Continuity (source 원작 2장, pg.txt 3737-3806): October, cold wind ('A keen October wind was blowing round the bank'); the Highland sentry may appear as a small distant figure; no legible lettering.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0706",
+  "at": 6,
+  "to": 6,
+  "alt": "칠하다 만 분홍 벽판, 어수선해진 방에 홀로 선 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small bedroom in the Dublin house: one wall half painted in pink enamel, the paint pot empty on the floor; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands alone, looking at it. Grey light. Continuity (source 원작 2장, pg.txt 3790-3831): weeks later; Stephen alone ('the wainscot of his bedroom remained with its unfinished').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0707",
+  "at": 7,
+  "to": 7,
+  "alt": "가스등이 타는 좁은 밤거리 미로, 멀리 긴 드레스의 여자들 실루엣과 길 한가운데 멈춘 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in a maze of narrow Dublin streets of the 1890s: yellow gas flames burning against a vapoury sky, lit doorways down the street; far away, small silhouettes of women in long gowns crossing from house to house; in the foreground Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands still in the middle of the roadway, seen from behind. Nothing indecent, no close figures. Continuity (source 원작 2장, pg.txt 3880-3892): night, misty, gaslight ('The yellow gasflames arose before his troubled vision against the vapoury sky'); sensitive: distant silhouettes only.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.2,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0708",
+  "at": 8,
+  "to": 8,
+  "alt": "문간에서 새어 나오는 따뜻한 등불, 그 문턱에 선 스티븐의 뒷모습",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night: an open doorway on the narrow street, warm lamplight spilling out onto the wet cobbles; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar seen from behind, hesitating on the threshold. The room inside is only warm light and shadow; no other figure shown. Continuity (source 원작 2장, pg.txt 3898-3926): same night; sensitive scene shown only as the lit doorway and the boy's back.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.25,
+    0.1,
+    0.75,
+    0.95
+   ]
+  }
+ }
+]

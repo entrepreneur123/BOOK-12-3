@@ -1,0 +1,218 @@
+[
+ {
+  "id": "pa0500",
+  "at": 0,
+  "to": 0,
+  "alt": "블랙록 가게 앞 상자에서 포도를 집어 스티븐의 손에 쥐여 주는 찰스 할아버지",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A summer morning on the main street of Blackrock, a seaside town near Dublin, about 1890: before a shop's open crates of fruit, Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat takes a handful of grapes and presses them into the hand of Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap, frowning kindly. Shop front simple, no legible signs. Continuity (source 원작 2장, pg.txt 2362-2373): summer morning, sunny; uncle Charles and Stephen ('He would seize a handful of grapes').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0501",
+  "at": 1,
+  "to": 1,
+  "alt": "공원 트랙을 도는 스티븐, 시계를 들고 지켜보는 마이크 플린",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small park near a railway station in Blackrock, summer morning: Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap runs round the track, head high, knees lifted, hands held straight down; at the gate Mike Flynn, an old athletics trainer, with a flabby stubble-covered face, mild lustreless blue eyes and long stained fingers, wearing an old pair of blue canvas shoes and holding a watch stands watch in hand; Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat sits on a bench. A few children and nursemaids watch from a distance. Continuity (source 원작 2장, pg.txt 2376-2395): morning practice, sunny summer.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.05,
+    0.15,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0502",
+  "at": 2,
+  "to": 2,
+  "alt": "등불 아래 너덜너덜한 『몬테크리스토 백작』을 읽는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening in a room of the Blackrock house: Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap sits reading a ragged old book by a lamp, absorbed. Through the window, the summer dusk. The imagined white house with roses is not drawn. Continuity (source 원작 2장, pg.txt 2425-2445): summer evening, lamplight; Stephen alone ('a ragged translation of The Count of Monte Cristo'); no legible title.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0503",
+  "at": 3,
+  "to": 3,
+  "alt": "9월 저녁 블랙록 거리를 홀로 걷는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A quiet suburban road in Blackrock in early autumn evening, villas behind railings and gardens: Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap wanders alone, hands in his pockets, dreaming. Soft fading light, nobody else. Continuity (source 원작 2장, pg.txt 2469-2499): September, evening; Stephen alone; the paragraph names no place, so a quiet Blackrock road is chosen.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.2,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0504",
+  "at": 4,
+  "to": 4,
+  "alt": "휑한 새집의 꺼져 가는 벽난로 앞, 부지깽이로 불을 쑤시는 아버지와 스티븐",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare, half-furnished room in a new house in Dublin: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat sits before a dying fire and pokes it fiercely with a poker, talking; Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap sits listening. Packing straw and a few boxes on the floor. Continuity (source 원작 2장, pg.txt 2516-2545): after the move, evening, the fire low ('poking at the dull fire with fierce energy'); no caravans in this picture.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "4": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0505",
+  "at": 5,
+  "to": 5,
+  "alt": "더블린 부두와 강가를 홀로 헤매는 스티븐",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Dublin quays in the 1890s on a grey day: Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap walks alone along the river wall past moored ships, cranes and bales; the river Liffey, warehouses across the water. No people close by, a few distant dock workers as small shapes. Continuity (source 원작 2장, pg.txt 2547-2575): autumn daytime, grey; Stephen alone ('quays wondering at the multitude of corks').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.2,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0506",
+  "at": 6,
+  "to": 6,
+  "alt": "가로등 아래 마지막 전차 계단, 위 계단의 스티븐과 아래 계단의 숄 두른 아이",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night, a horse tram at its stop on an empty road: two lank brown horses with bells, the green light of the tram lamp; on the rear steps Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap stands on the upper step and the girl E. C., a girl of about Stephen's age, a shawl thrown about her head like a cowl over a fine party dress with a sash and long black stockings on the lower, a breath of mist between them. The conductor and driver talking at the far end. A few coloured tickets on the empty seats. Continuity (source 원작 2장, pg.txt 2644-2699): clear cold night, the last tram ('The conductor talked with the driver, both nodding often in the green light of the lamp'); no kiss, nobody else.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.2,
+    0.1,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0507",
+  "at": 7,
+  "to": 7,
+  "alt": "휑한 위층 방, 새 펜과 잉크병과 초록 공책 앞에 오래 앉은 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare upper room in the Dublin house by day: Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap sits at a plain table before a new pen, a new bottle of ink and a new emerald-green exercise book, the first page begun (nothing legible). Bare walls, window light. Continuity (source 원작 2장, pg.txt 2701-2735): the next day ('he sat at his table in the bare upper room for many hours'); Stephen alone; the mirror of his mother's dressing table is in another room afterwards — not drawn; no legible letters.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ }
+]

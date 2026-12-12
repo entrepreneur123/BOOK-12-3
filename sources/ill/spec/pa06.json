@@ -1,0 +1,218 @@
+[
+ {
+  "id": "pa0600",
+  "at": 0,
+  "to": 0,
+  "alt": "더블린 집 저녁 식탁, 소식을 안고 들어온 아버지와 스티븐·모리스",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening in the family's Dublin house: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat has just come in and stands by the supper table, talking; Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar at the table; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar and his younger brother Maurice, a smaller boy, sit eating. Plain room, lamplight. Continuity (source 원작 2장, pg.txt 2737-2777): evening supper; father, mother, Stephen, Maurice.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0601",
+  "at": 1,
+  "to": 1,
+  "alt": "외알 안경을 낀 채 웃으며 흉내 내는 아버지, 빵을 씹는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The supper table: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat, monocle at his eye, imitates someone with a laugh, turning to Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar keeps his eyes down and eats his bread. Continuity (source 원작 2장, pg.txt 2783-2810): same supper.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.05,
+    0.9,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "pa0602",
+  "at": 2,
+  "to": 2,
+  "alt": "성령강림절 연극 날 밤, 극장에서 나와 어둠 속으로 걷는 분장 차림의 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night of the Whitsuntide play at Belvedere: from a lit doorway the warm light of the school hall spills out; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar, a little stage make-up on his face, walks away from it into the dark yard. Night sky over roofs. Continuity (source 원작 2장, pg.txt 2820-2894): Whitsuntide night; Stephen alone; Belvedere second year.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0603",
+  "at": 3,
+  "to": 3,
+  "alt": "헛간 끝 어둠 속 분홍 담뱃불 한 점, 문간의 헤런과 월리스",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The end of a dark shed near the street at night: in the shelter of a doorway two boys stand smoking, a single speck of pink cigarette light in the darkness; Vincent Heron, Stephen's classmate and rival at Belvedere, a boy with a bird-like face: a shock of pale hair lying on his forehead like a ruffled crest, a narrow bony forehead, a thin hooked nose between close-set, prominent light eyes, carrying a cane salaams mockingly with his cane; beside him Wallis, an older youth with a cigarette; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar approaches. Continuity (source 원작 2장, pg.txt 2901-2991): same night ('At the far end of the shed near the street a speck of pink light showed in the darkness').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0604",
+  "at": 4,
+  "to": 4,
+  "alt": "지팡이로 스티븐의 종아리를 톡 치는 헤런, 고개 숙인 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same dark doorway: Vincent Heron, Stephen's classmate and rival at Belvedere, a boy with a bird-like face: a shock of pale hair lying on his forehead like a ruffled crest, a narrow bony forehead, a thin hooked nose between close-set, prominent light eyes, carrying a cane, laughing, taps Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar lightly on the calf with his cane; Stephen bows his head in mock confession. Wallis behind, cigarette glowing. Continuity (source 원작 2장, pg.txt 3014-3030): same night; playful, no violence.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0605",
+  "at": 5,
+  "to": 5,
+  "alt": "철조망 울타리 앞, 지팡이를 든 헤런과 볼런드·내시에게 몰린 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Memory, an evening road in Dublin: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar, a little younger, stands with his back to a barbed wire fence; Vincent Heron, Stephen's classmate and rival at Belvedere, a boy with a bird-like face: a shock of pale hair lying on his forehead like a ruffled crest, a narrow bony forehead, a thin hooked nose between close-set, prominent light eyes, carrying a cane with his cane and two other schoolboys, Boland and Nash, crowd in front of him; seen from behind the bullies, Stephen's face set and defiant. No blows shown. Continuity (source 원작 2장, pg.txt 3088-3220): remembered first term, evening; Heron, Boland, Nash, Stephen ('Stephen was borne back against a barbed wire fence'); sensitive: no striking, no injury.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0606",
+  "at": 6,
+  "to": 6,
+  "alt": "흐느끼며 홀로 어두운 길을 걸어가는 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same evening road: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar walks away alone, half blinded with tears, his clothes torn a little, the dark empty road and a few lamps ahead. Continuity (source 원작 2장, pg.txt 3222-3231, 3274-3291): remembered evening; Stephen alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0607",
+  "at": 7,
+  "to": 7,
+  "alt": "층계 앞 등불 아래 기다리는 가족을 뒤로하고 비탈길을 달려 내려가는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night after the play: under a lamp at the foot of steps outside the school his family wait, small figures (Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat, Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar); Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar runs away down a sloping street toward a dark cobbled laneway beside a sombre porch. Continuity (source 원작 2장, pg.txt 3314-3380): Whitsuntide night; family at the lamp, Stephen running; the lane wall's name is not legible.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ }
+]
