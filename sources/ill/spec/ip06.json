@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0600",
+  "at": 0,
+  "to": 0,
+  "alt": "홀로 신전 앞에 서서 노래하는 이피게니에, 숲 너머 바다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) alone on the temple steps, hands lightly folded, looking out through the trees towards the far glimpse of the sea. Draw only the people and things named here; no other people, no text.",
+  "check": "배·후미는 보이지 않음(state_rule.statue). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Einen ruhigen Freund«"
+ },
+ {
+  "id": "ip0601",
+  "at": 1,
+  "to": 1,
+  "alt": "거짓을 앞두고 괴로워하는 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Close view: Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) pressing one hand to her breast, troubled, her face turned down; dark tree trunks behind her. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»O weh der Lüge!«"
+ },
+ {
+  "id": "ip0602",
+  "at": 2,
+  "to": 2,
+  "alt": "제물을 재촉하는 아르카스와 핑계를 대는 이피게니에",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour) arriving quickly and speaking urgently; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) on the temple steps, answering with a raised hand, avoiding his eyes. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Beschleunige das Opfer, Priesterin!«"
+ },
+ {
+  "id": "ip0603",
+  "at": 3,
+  "to": 3,
+  "alt": "아르카스가 떠난 뒤 흔들리는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) alone, sitting on the temple steps with her head bowed, hands in her lap. The path where Arkas left is empty. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Doppelt wird mir der Betrug Verhaßt«"
+ },
+ {
+  "id": "ip0604",
+  "at": 4,
+  "to": 4,
+  "alt": "기쁜 소식을 안고 돌아온 필라데스, 따라오지 않는 이피게니에",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) striding eagerly towards the temple door, turning back in surprise; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing still at a distance, not following. Draw only the people and things named here; no other people, no text.",
+  "check": "여신상은 그리지 않음(신전 안). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Er geht gegen den Tempel … ohne zu bemerken, daß Iphigenie nicht folgt)«"
+ },
+ {
+  "id": "ip0605",
+  "at": 5,
+  "to": 5,
+  "alt": "한 줄씩 부딪치는 필라데스와 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) and Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) facing each other in close argument, he leaning forward with an insistent gesture, she shaking her head, one hand on her heart. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Allein mein eigen Herz ist nicht befriedigt« »Zu strenge Fordrung ist verborgner Stolz«"
+ },
+ {
+  "id": "ip0606",
+  "at": 6,
+  "to": 6,
+  "alt": "홀로 남아 옛 노래를 떠올리는 이피게니에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) alone in the deep shade of the grove, standing very still with her arms wrapped around herself, eyes closed, as if hearing a song from far away. Dark, heavy trees. Draw only the people and things named here; no other people, no text.",
+  "check": "노래 속 신들·탄탈로스는 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es fürchte die Götter Das Menschengeschlecht!«"
+ }
+]

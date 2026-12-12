@@ -1,0 +1,99 @@
+{
+ "_doc": "『이피게니에 · 스텔라』 인물·장소 고정 묘사(생성 프롬프트에 글자 그대로 되풀이). 원전에 있는 외모만 쓰고, 원전에 없는 것은 그 시대·신분의 수수한 차림으로 둔다(머리색·나이 등을 지어내지 않음). src = 원전 근거. 「이피게니에」(I, PG #2054)는 외모 묘사가 거의 없다: 오레스트의 곱슬머리·오른손의 세 별 같은 점·눈썹 흉터, 토아스의 나이 정도. 「스텔라」(S, 1776판)는 스텔라의 금발·파란 눈, 페르난도의 검은 눈·갈색 곱슬머리·햇볕에 그을림·장교 복장이 있다.",
+ "time_rule": {
+  "iphigenie": "「이피게니에」 7장은 모두 같은 하루의 낮이다(제사 날 ‘Dieß ist der Tag’, 오레스트 ‘Das Licht des Tags’, 필라데스 ‘dieses Licht, das nicht den Todten leuchtet’, 제5막 ‘das weite Licht Des Tages’). 밤·노을·별 금지. 해 원반 금지.",
+  "stella": "「스텔라」는 봄날 하루(‘Diese Reise in den Frühlingstagen’): 1막 이른 아침~점심(‘Sie kommen beizeiten. Der Wagen kommt sonst nimmer so früh’, 점심상), 2막 점심 뒤(‘gleich nach Tisch’), 3막 같은 날 낮, 4막 해가 비치는 정원(‘Sonne des Himmels, du scheinst herein’), 5막 밤 달빛(‘Stellas Kabinett. Im Mondenschein’, ‘heiliger Mond’)."
+ },
+ "state_rule": {
+  "chains": "오레스트와 필라데스는 제2막 제1장(3장 4~6문단)에서 사슬에 묶여 있다. 필라데스의 사슬은 제2막 제2장(3장 7문단)에서 이피게니에가 푼다(‘Sie nimmt ihm die Ketten ab.’). 오레스트의 사슬은 제3막 제1장(5장 0문단)에서 푼다(‘ich löse deine Bande’). 그 뒤로는 사슬 없음.",
+  "veil": "이피게니에는 4장 5문단에서 너울로 얼굴을 가린다(‘sich verhüllend’). 그 밖의 장면에서는 너울을 머리 뒤로 넘긴 여사제 차림.",
+  "swords": "칼은 7장에만: 오레스트가 아버지의 칼을 뽑아 들고(‘Orest (gewaffnet)’), 필라데스와 아르카스도 칼을 들고 온다(‘Beide mit bloßen Schwertern’). 오레스트는 이피게니에의 말에 칼을 칼집에 넣는다(‘der das Schwert einsteckt’). 칼끝이 사람을 겨누는 구도 금지.",
+  "statue": "디아나 여신상은 신전 안에 있어 무대에 나오지 않는다. 신전 문이나 계단까지만 그린다. 배는 후미에 숨어 있어 무대에 나오지 않는다(그릴 때는 먼 바다만).",
+  "portrait": "페르난도의 초상(유화)은 스텔라의 작은 방(Kabinett) 벽 액자에 걸려 있다가, 5막에서 스텔라가 칼로 못을 떼다 그만두고 하인이 액자에서 잘라 둘둘 만다.",
+  "pistol": "5막 홀: 탁자 위의 권총들(‘Pistolen’)은 탁자 위에 놓인 채로만, 작게. 사람이 쥐거나 겨누는 그림 금지(자살 방법을 보이지 않는다)."
+ },
+ "iphigenie": {
+  "src": "‘Der Priesterin Dianens’, ‘(sich verhüllend)’; 나이·머리색·얼굴 묘사 없음 → 너울로 머리를 덮고 얼굴은 단순하게.",
+  "en_safe": "Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery)"
+ },
+ "thoas": {
+  "src": "‘ich stehe selbst In meinen Jahren noch dem Feinde’, ‘wie es dem Ältern Geziemt’, ‘der rohe Scythe’; 수염·옷 빛깔 묘사 없음.",
+  "en_safe": "Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head)"
+ },
+ "arkas": {
+  "en_safe": "Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour)",
+  "src": "‘Der König sendet mich’; 외모 묘사 없음"
+ },
+ "orest": {
+  "en_safe": "Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak)",
+  "src": "‘sein lockig Haupt’(필라데스), ‘diese Schramme, die ihm hier Die Augenbraune spaltet’, ‘an seiner rechten Hand das Mahl Wie von drei Sternen’; 머리 빛깔은 원문에 없음 → ‘dark’ 빼고 ‘curly hair’만 써도 됨"
+ },
+ "pylades": {
+  "en_safe": "Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak)",
+  "src": "외모 묘사 없음, 오레스트와 함께 자란 동갑내기 벗"
+ },
+ "taurians": {
+  "en_safe": "a few Taurian men-at-arms in rough wool cloaks with spears",
+  "src": "‘Gewaffnete’(4막 1장 이피게니에가 듣는 발소리), 5막 ‘euerm Volke’"
+ },
+ "grove": {
+  "en": "the old sacred grove before the temple of Diana on Tauris: tall, dense, broad-leaved old trees with stirring crowns, deep shade, a plain stone temple with a few broad steps and a portico among the trees, a simple stone altar before the steps; through the trees, a glimpse of a rocky shore and the open grey-blue sea",
+  "src": "‘Heraus in eure Schatten, rege Wipfel Des alten, heil'gen, dichtbelaubten Haines’, ‘Schauplatz: Hain vor Dianens Tempel’, ‘an Dianens heil'gen Stufen’, ‘Felsenpfade’, ‘an dem Meere’"
+ },
+ "stella": {
+  "en_safe": "Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu)",
+  "src": "‘Es ist dein Glück, daß sie so blond ohne das sind’, ‘Er zieht ihr den Kamm aus den Haaren, und sie rollen tief herunter’, ‘dein blaues, süßes Aug’, 여덟 해 전 열여섯 → 스물넷 안팎"
+ },
+ "fernando": {
+  "en_safe": "Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face)",
+  "src": "초상: ‘Diese Stirn, diese schwarze Augen, diese braune Locken, dieser Ernst’, 루치에: ‘Nur war jener älter, brauner verbrannt von der Sonne’, ‘Fernando, in Offizierstracht’, 여주인: ‘Noch ein schöner langer Offizier’"
+ },
+ "fernando_portrait": {
+  "en_safe": "an oval oil portrait of a young man with black eyes, brown curls and a serious expression, in a gilt frame on the wall",
+  "src": "제2막 스텔라의 초상 설명"
+ },
+ "sommer": {
+  "en_safe": "Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s)",
+  "src": "‘in Reisekleidern’, ‘Ich höre, Sie sind nicht wohl’, ‘Wie blaß!’; 나이는 원문에 없음(딸이 다 큰 어머니)"
+ },
+ "lucie": {
+  "en_safe": "Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s)",
+  "src": "‘Sehr jung; und schnippisch’, ‘in Reisekleidern’; 나이 원문 없음(일곱 살 때 아버지가 떠남, 그 뒤 여러 해)"
+ },
+ "postmeisterin": {
+  "en_safe": "the postmistress (a brisk woman in a black mourning dress with a white apron and cap)",
+  "src": "‘Sie sind in Trauer?’ ‘Für meinen Mann, den ich vor drei Monaten verlor.’"
+ },
+ "annchen": {
+  "en_safe": "Annchen (a small girl of about eight in a simple village dress)",
+  "src": "‘Ihr Töchterchen?’ ‘Meine Stieftochter’, ‘wird meine Tochter ein wenig größer’"
+ },
+ "karl": {
+  "en_safe": "Karl, the inn boy (a sulky boy of about thirteen in shirt-sleeves and an apron)",
+  "src": "‘Der Junge kommt. … Machst du wieder ein Gesicht?’"
+ },
+ "verwalter": {
+  "en_safe": "the steward (a stout, talkative man in his forties in a plain brown coat)",
+  "src": "‘Meine Frau lebt, ich habe zwei Kinder’; 외모 원문 없음"
+ },
+ "servant": {
+  "en_safe": "a manservant in plain livery",
+  "src": "‘Bedienter’"
+ },
+ "posthouse": {
+  "en": "the parlour of a small German country posthouse inn of the 1770s: whitewashed walls, dark wooden beams, a long wooden table with a white cloth, wooden benches and chairs, a window looking across the road to a quiet manor house with a garden",
+  "src": "‘Im Posthause’, ‘deck hier am Ende auf’, ‘Das Haus da drüben’, 페르난도 ‘ans Fenster tretend’"
+ },
+ "manor_view": {
+  "en": "seen from the inn window: a quiet manor house with all its windows shut, a long gallery along the front, old trees and a garden, a stone fountain running from its pipes",
+  "src": "‘Wie still das ganze Haus ist! Kein Fenster offen! Die Galerie wie öde … Die Bäume, der Brunnen … So lief das Wasser aus eben den Röhren’"
+ },
+ "stella_room": {
+  "en": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall",
+  "src": "2막 ‘eröffnet ihr Kabinett’, 3막 ‘Vor das Gemälde einer Venus tretend’"
+ },
+ "hermitage": {
+  "en": "a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave",
+  "src": "‘Einsiedelei in Stellas Garten’, ‘an meinem Rasenaltar, unter meinen Rosenzweigen! Diese Knöspchen’, ‘in diese Laube … für zwei eingerichtet’, 1막 ‘im Garten ist sein Grab, nur von Rasen … eine Einsiedelei dabei angelegt und ihr Grab dazu bestellen lassen’"
+ }
+}

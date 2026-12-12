@@ -1,0 +1,97 @@
+[
+ {
+  "id": "ip0400",
+  "at": 0,
+  "to": 0,
+  "alt": "꾸민 이야기를 들려주는 필라데스와 귀 기울이는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Under the trees: Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak), unchained, telling his story with an open hand; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) listening attentively, her hands folded. Draw only the people and things named here; no other people, no text.",
+  "check": "필라데스 사슬 없음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Aus Kreta sind wir, Söhne des Adrasts«"
+ },
+ {
+  "id": "ip0401",
+  "at": 1,
+  "to": 1,
+  "alt": "트로이가 무너졌다는 말에 얼굴이 밝아지는 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) lifting her face with sudden hope, one hand raised to her lips; Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) speaking gravely beside her. The grove around them. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er schweigt von meinem Vater, nennt ihn nicht Mit den Erschlagnen. Ja! er lebt mir noch!«"
+ },
+ {
+  "id": "ip0402",
+  "at": 2,
+  "to": 2,
+  "alt": "아가멤논의 죽음을 전하는 필라데스, 굳어 버린 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) speaking with lowered eyes; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) frozen, one hand at her breast, her face drained. Draw only the people and things named here; no other people, no text.",
+  "check": "살해 장면은 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Klytämnestra hat Mit Hülf' Ägisthens den Gemahl berückt«"
+ },
+ {
+  "id": "ip0403",
+  "at": 3,
+  "to": 3,
+  "alt": "떨리는 손으로 기대선 이피게니에, 말을 잇는 필라데스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) leaning against a tree trunk, one hand gripping the bark; Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) standing a little apart, finishing his account in a low voice. Deep shade. Draw only the people and things named here; no other people, no text.",
+  "check": "목욕·그물 장면은 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»und sie fiel Ein blutig Opfer für der Griechen Heil«"
+ },
+ {
+  "id": "ip0404",
+  "at": 4,
+  "to": 4,
+  "alt": "너울로 얼굴을 가리고 물러가는 이피게니에, 홀로 남은 필라데스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) walking away towards the temple with her veil drawn over her face; Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) alone in the foreground, watching her go, thoughtful. Draw only the people and things named here; no other people, no text.",
+  "check": "너울: state_rule.veil. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(sich verhüllend) Es ist genug. Du wirst mich wiedersehn.«"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0700",
+  "at": 0,
+  "to": 0,
+  "alt": "의심에 찬 토아스와 명을 받는 아르카스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. In the grove before the temple: Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) giving orders with a hard face, pointing towards the shore; Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour) bowing, ready to go. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»durchsucht das Ufer scharf und schnell«"
+ },
+ {
+  "id": "ip0701",
+  "at": 1,
+  "to": 1,
+  "alt": "왕 앞에 꼿꼿이 선 이피게니에 — ‘아가멤논의 딸로’",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing upright before Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head), head raised, speaking firmly; he stands with arms folded. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nicht Priesterin! nur Agamemnons Tochter« »Ich bin so frei geboren als ein Mann«"
+ },
+ {
+  "id": "ip0702",
+  "at": 2,
+  "to": 2,
+  "alt": "진실을 털어놓는 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) with both hands open before Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head), confessing everything, her face pale but steady; the king listening, motionless. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ja, vernimm, o König, Es wird ein heimlicher Betrug geschmiedet«"
+ },
+ {
+  "id": "ip0703",
+  "at": 3,
+  "to": 3,
+  "alt": "노여움과 싸우는 왕, 그 앞의 여사제",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) turned half away, his fist clenched, struggling with his anger; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) close to him, pleading quietly. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wie oft besänftigte mich diese Stimme!«"
+ },
+ {
+  "id": "ip0704",
+  "at": 4,
+  "to": 4,
+  "alt": "칼을 든 오레스트와 필라데스·아르카스가 들이닥친 숲, 사이에서 외치는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. In the grove: Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) rushing in with a drawn sword held low; Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) with his hand on his sword hilt; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) near them, crying out; Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) and Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour) arriving from the sides with drawn swords held low. Draw only the people and things named here; no other people, no text.",
+  "check": "칼끝이 사람을 겨누지 않게(state_rule.swords). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Orest (gewaffnet)« »(Beide mit bloßen Schwertern.)«"
+ },
+ {
+  "id": "ip0705",
+  "at": 5,
+  "to": 5,
+  "alt": "칼을 거두고 왕에게 말하는 오레스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak), his sword now sheathed, speaking earnestly to Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head); Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) beside her brother, one hand on his arm. Draw only the people and things named here; no other people, no text.",
+  "check": "오레스트의 칼은 칼집에. 오른손의 별 같은 점·눈썹 흉터는 아주 작게만. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(der das Schwert einsteckt)« »Jetzt kennen wir den Irrthum«"
+ },
+ {
+  "id": "ip0706",
+  "at": 6,
+  "to": 6,
+  "alt": "작별 — 왕에게 손을 내미는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Wide view of the grove opening towards the sea: Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) holding out her right hand to Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) in farewell; the king facing her; Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) waiting a few steps behind. The open sea visible between the trees. Draw only the people and things named here; no other people, no text.",
+  "check": "왕이 손을 잡는지는 원문에 없음: 내민 손까지만. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»reiche mir Zum Pfand der alten Freundschaft deine Rechte« »Lebt wohl!«"
+ }
+]
