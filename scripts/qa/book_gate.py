@@ -12,10 +12,12 @@
        - 권리자가 직접 퍼블릭 도메인으로 내놓은 현대 녹음(Musopen·CC0, 또는 gate.json music_basis에 근거를 적은 것)
      그리고 sources/music.json에 출처·md5 기록, 다른 책과 같은 곡 금지(vol로 이어진 같은 작품의 권끼리는 허용)
   ④ 파일: site_check 없는 파일 0
+  ⑤ 깜빡임 0(12-12 사용자: “장면 넘어갈 때 화면 깜빡임 같은 자잘한 오류 절대 없게”): 화면 코드(app/index.html, 책 줄 빼고)가
+     바뀌면 `--ui`로 scripts/qa/flicker.js(폰·패드 가로, 움직임 줄이기 폰)를 통과시켜 sources/qa/ui_ok.json에 그 해시를 남겨야 한다
 예외는 sources/qa/gate.json의 waive에 ‘책: [기준, 이유, 맡은 세션]’으로만 둔다(이유 없이는 안 됨, 고치면 지운다).
 하나라도 예외 없이 어기면 종료 코드 1(배포 거부).
 """
-import json, os, re, subprocess, sys, time
+import hashlib, json, os, re, socket, subprocess, sys, time
 
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(R, 'scripts', 'qa'))
@@ -35,7 +37,36 @@ def norm(s):
     return re.sub(r'[\s「」『』()（）·,.\-’\'"]', '', str(s or '')).lower()
 
 
+def ui_hash():
+    """화면 코드의 해시: 책 목록 줄(<script src="book-…">)은 빼고(새 책을 넣을 때마다 다시 돌리지 않게)"""
+    t = open(f'{R}/app/index.html', encoding='utf-8').read()
+    return hashlib.sha256(re.sub(r'<script src="book-[\w-]+\.js"></script>\n?', '', t).encode()).hexdigest()[:16]
+
+
+def ui_test():
+    """배포 판을 만들어 시험 서버로 띄우고 깜빡임 시험을 돌린다. 통과하면 해시를 남긴다."""
+    out = f'{R}/build/r2lab'
+    subprocess.run([sys.executable, f'{R}/scripts/build_packages.py', '--out', out], check=True, capture_output=True)
+    with socket.socket() as so:
+        so.bind(('127.0.0.1', 0)); port = so.getsockname()[1]
+    srv = subprocess.Popen(['node', f'{R}/scripts/qa/lite_srv.js', out, str(port)], stdout=subprocess.PIPE, text=True)
+    try:
+        srv.stdout.readline()
+        env = {**os.environ, 'BASE': f'http://localhost:{port}'}
+        ok = all(subprocess.run(['node', f'{R}/scripts/qa/flicker.js', *devs], env={**env, **extra}).returncode == 0
+                 for devs, extra in ((['phone', 'ipad-land'], {}), (['phone'], {'RM': '1'})))
+    finally:
+        srv.kill()
+    if ok:
+        json.dump({'index': ui_hash(), 'at': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}, open(f'{R}/sources/qa/ui_ok.json', 'w'))
+        print('깜빡임 시험 통과 → sources/qa/ui_ok.json 기록(커밋할 것)')
+    return ok
+
+
 def main():
+    if '--ui' in sys.argv and not ui_test():
+        print('✗  깜빡임 시험(scripts/qa/flicker.js) 실패 — build/flicker/<기기>/report.json')
+        sys.exit(1)
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     fast = '--fast' in sys.argv
     order = re.findall(r'<script src="book-([\w-]+)\.js"', open(f'{R}/app/index.html', encoding='utf-8').read())
@@ -109,6 +140,13 @@ def main():
     if r.returncode:
         fails.append('site_check: ' + ' / '.join(r.stdout.strip().splitlines()[1:3]))
 
+    # ⑤ 깜빡임: 화면 코드가 시험을 통과한 그 코드인가
+    try:
+        okh = json.load(open(f'{R}/sources/qa/ui_ok.json')).get('index')
+    except FileNotFoundError:
+        okh = None
+    if okh != ui_hash():
+        fails.append('ui: 화면 코드(app/index.html)가 깜빡임 시험을 통과한 판과 다름 — python3 scripts/qa/book_gate.py --ui 로 시험·기록')
     for w in warns:
         print('예외 ', w)
     for f in fails:
