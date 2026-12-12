@@ -1,0 +1,272 @@
+[
+ {
+  "id": "ct0400",
+  "at": 0,
+  "to": 0,
+  "alt": "석회암 칼날 능선, 갈색제비 둥지처럼 벼랑에 파인 참호 굴들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Monte Oscuro in clear cold daylight: a narrow razor-back ridge of pale limestone; along its cliff face a row of dark dug-out mouths driven horizontally into the rock, like the nests of sand-martins in a bank. A sand-bag parapet along the crest with a plain red flag. A file of newly arrived English volunteers in mismatched militia clothes climbs the path with kit-bags. Wide view, bare hills beyond. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct0401",
+  "at": 1,
+  "to": 1,
+  "alt": "밤의 능선에서 내려다본 트럭 불빛과, 배의 둥근 창처럼 가늘게 이어진 사라고사의 불빛",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.62,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night from the ridge: in the dark plain below, the headlights of lorries wind slowly along a road; far to the south-west a thin horizontal string of tiny lights, like the lighted portholes of a ship — Zaragoza. In the foreground, the dark silhouette of the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap standing at the parapet, looking out. Deep blue night, stars. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.3,
+    0.95,
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "ct0402",
+  "at": 2,
+  "to": 2,
+  "alt": "능선 진지의 영국인 대원들과 라몬, 그 가운데의 밥 스마일리",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.48
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A sunny cold midday outside the dug-outs: a group of English volunteers in mismatched militia clothes sit and stand together with two Spanish militiamen, laughing over a shared joke; at the centre Bob Smillie, a strongly built young Scot of about twenty with short brown hair, in the militia multiform; beside him Ramón, Williams's young Spanish brother-in-law, slight and dark-haired, in a zipper jacket and corduroy breeches; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap at the side, smiling. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.15,
+    0.7,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct0403",
+  "at": 3,
+  "to": 3,
+  "alt": "새벽 보초를 마치고 취사장의 붉은 불씨 위에 서 있는 나, 비탈의 크로커스 싹",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.53,
+   0.57
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early morning by the cook-house: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap, just off night guard, stands with his boots in the red-hot embers raked out from the cook-house fire, warming his feet. On the slope beside him, green beaks of wild crocus shoots poking through the stony earth. Clear cold sky, low sun. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "3": [
+    0.3,
+    0.2,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0404",
+  "at": 4,
+  "to": 4,
+  "alt": "뒤쪽 산꼭대기 너머 어둠을 가르는 칼 같은 첫 금빛, 진홍빛 구름 바다",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dawn seen from the ridge: behind the hilltops the first narrow streaks of gold break like swords slitting the darkness; below, a vast sea of crimson clouds stretches away into the distance. In the foreground, small and seen from behind, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap stands at the parapet with his rifle, stiff from the night watch. The sky is the subject. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.05,
+    0.05,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0405",
+  "at": 5,
+  "to": 5,
+  "alt": "어스름의 흉벽에서 확성기로 골짜기 건너편에 외치는 민병",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.42,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk at the parapet: a militiaman in a blanket kneels behind the sand-bags and shouts through a plain megaphone (a simple cone) across the valley toward the enemy position on the opposite slope; another man listens beside him. The valley in blue shadow, last light on the hilltops. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.2,
+    0.7,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0406",
+  "at": 6,
+  "to": 6,
+  "alt": "오른쪽 아래 P.S.U.C. 초소에서 메아리치는 버터 토스트 외침, 군침 도는 나",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.7,
+   0.68
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late afternoon from the ridge, looking down to the right: a small P.S.U.C. Outpost on a lower spur, where a tiny figure shouts through a megaphone across the lonely valley. In the foreground, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap leans on the parapet listening, half amused, half hungry. Long shadows. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.45,
+    0.4,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0407",
+  "at": 7,
+  "to": 7,
+  "alt": "파시스트 비행기가 떨어뜨린, 하얗게 반짝이며 뒤집히는 종이들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.33
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A clear February day: a single small aeroplane passes high over the ridge; from it come tumbling not bombs but white glittering sheets of paper turning over in the air. Militiamen on the parapet and outside the dug-outs look up, shading their eyes. Bright, cold blue sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.25,
+    0.05,
+    0.8,
+    0.6
+   ]
+  }
+ },
+ {
+  "id": "ct0408",
+  "at": 8,
+  "to": 8,
+  "alt": "어둑한 굴 어귀에서 말라가 소식을 수군거리는 민병들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.7,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening at the mouth of a dug-out: a few militiamen sit close together, talking in low voices, their faces troubled; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap sits a little apart, listening, his face thoughtful. A small candle inside the dug-out; dark hills outside. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.45,
+    0.25,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0409",
+  "at": 9,
+  "to": 9,
+  "alt": "4킬로미터 앞, 인형의 집 도시처럼 작고 또렷하게 반짝이는 우에스카",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.62,
+   0.42
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Mid-February, the plain before Huesca: clipped vines not yet budding, blades of winter barley just poking through lumpy soil; a new line of trenches in the foreground. Far ahead, Huesca seen across the plain about four kilometres away, a small compact town of pale buildings glittering small and clear like a city of dolls' houses. A column of militia (a straggling P.O.U.M. Militia column of men and boys in mismatched clothes, corduroy breeches and zipper jackets, carrying old rifles and blanket rolls) is filing into the trenches. Clear, cold light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source IV): late January to mid February 1937, Monte Oscuro, several miles west, 'perched on a sort of razor-back of limestone' with dug-outs 'driven horizontally into the cliff'; 'The weather was mostly clear and cold'; spring only beginning (crocus shoots); the narrator in his winter clothes and woollen cap, unshaven, with the 1896 Mauser; about thirty English I.L.P. volunteers plus Ramón; the enemy 300-400 yards away; Zaragoza visible far off at night; in paragraph 9 the column leaves for the Huesca front.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.4,
+    0.25,
+    0.85,
+    0.6
+   ]
+  }
+ }
+]

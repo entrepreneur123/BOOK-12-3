@@ -1,0 +1,164 @@
+[
+ {
+  "id": "ct0500",
+  "at": 0,
+  "to": 0,
+  "alt": "우에스카 동쪽, 아무 일도 없는 맨 전선과 몸을 웅크린 민병들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare, quiet front line east of Huesca: a low earth trench with a sand-bag parapet running across a flat, brown, empty plain; far away, 1,200 metres off, the faint line of the enemy parapet, and on the horizon Huesca seen across the plain about four kilometres away, a small compact town of pale buildings glittering small and clear like a city of dolls' houses. In the foreground a militiaman squats by a tiny fire behind the parapet, warming his hands. Grey winter afternoon, nothing happening. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source V): February-March 1937, the quiet front east of Huesca on a flat plain, the enemy 1,200 m away; cold, bare fields; the narrator in worn militia clothes and woollen cap, unshaven, with the 1896 Mauser; paragraph 1 recalls Monte Pocero in winter and paragraph 2 recalls the revolution in Barcelona in July 1936; paragraph 3 is a Barcelona wall; posters are drawn only as blank coloured rectangles; the stretcher boy has 'a dazed white face looking out from among the blankets'. No real politicians, no maps with words, no emblems.",
+  "check": "본문(5장 0문단)에 불은 없음 — 불·불가를 그리지 말고 외투를 여미고 웅크린 민병으로(글 세션 12-12)",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct0501",
+  "at": 1,
+  "to": 1,
+  "alt": "몬테포세로에서 왼쪽 진지를 가리키는 동료와 어리둥절한 나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.57,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A memory of Monte Pocero in winter: on the limestone hilltop parapet, a militiaman points toward a neighbouring hilltop position on the left, where a small plain red flag flies; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap looks where he points with a puzzled face. Grey hills, cold light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source V): February-March 1937, the quiet front east of Huesca on a flat plain, the enemy 1,200 m away; cold, bare fields; the narrator in worn militia clothes and woollen cap, unshaven, with the 1896 Mauser; paragraph 1 recalls Monte Pocero in winter and paragraph 2 recalls the revolution in Barcelona in July 1936; paragraph 3 is a Barcelona wall; posters are drawn only as blank coloured rectangles; the stretcher boy has 'a dazed white face looking out from among the blankets'. No real politicians, no maps with words, no emblems.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0502",
+  "at": 2,
+  "to": 2,
+  "alt": "1936년 7월 혁명, 노동자가 모는 붉고 검은 전차",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.45,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Barcelona in summer 1936: a street tram painted red and black runs along the rails, driven by a worker in blue overalls at the open front platform; on the building behind, a plain Anarchist flag divided diagonally into red and black halves, with no letters, symbols or emblems and a plain red flag with no letters, symbols or emblems hang from balconies. Bright summer light, working people on the pavement. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source V): February-March 1937, the quiet front east of Huesca on a flat plain, the enemy 1,200 m away; cold, bare fields; the narrator in worn militia clothes and woollen cap, unshaven, with the 1896 Mauser; paragraph 1 recalls Monte Pocero in winter and paragraph 2 recalls the revolution in Barcelona in July 1936; paragraph 3 is a Barcelona wall; posters are drawn only as blank coloured rectangles; the stretcher boy has 'a dazed white face looking out from among the blankets'. No real politicians, no maps with words, no emblems.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.2,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0503",
+  "at": 3,
+  "to": 3,
+  "alt": "바르셀로나 벽에 나란히 붙은 글자 없는 두 장의 포스터",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona wall in winter light: two large posters pasted side by side, one in strong red, one in deep blue, both drawn only as blank coloured rectangles with torn edges (no words, no faces, no symbols). The street in front is empty; the paving wet. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source V): February-March 1937, the quiet front east of Huesca on a flat plain, the enemy 1,200 m away; cold, bare fields; the narrator in worn militia clothes and woollen cap, unshaven, with the 1896 Mauser; paragraph 1 recalls Monte Pocero in winter and paragraph 2 recalls the revolution in Barcelona in July 1936; paragraph 3 is a Barcelona wall; posters are drawn only as blank coloured rectangles; the stretcher boy has 'a dazed white face looking out from among the blankets'. No real politicians, no maps with words, no emblems.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.1,
+    0.85,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct0504",
+  "at": 4,
+  "to": 4,
+  "alt": "들것에 실려 내려오는 열다섯 살 소년, 담요 사이로 내다보는 멍한 하얀 얼굴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.57
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Behind the line east of Huesca, a grey afternoon: two stretcher-bearers in militia clothes carry a stretcher down a muddy track away from the trenches. On it, wrapped in blankets up to the chin, lies a Spanish boy of fifteen; only his dazed white face looks out from among the blankets. Seen from a little distance; no blood, no wound shown. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source V): February-March 1937, the quiet front east of Huesca on a flat plain, the enemy 1,200 m away; cold, bare fields; the narrator in worn militia clothes and woollen cap, unshaven, with the 1896 Mauser; paragraph 1 recalls Monte Pocero in winter and paragraph 2 recalls the revolution in Barcelona in July 1936; paragraph 3 is a Barcelona wall; posters are drawn only as blank coloured rectangles; the stretcher boy has 'a dazed white face looking out from among the blankets'. No real politicians, no maps with words, no emblems.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.3,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0505",
+  "at": 5,
+  "to": 5,
+  "alt": "배급 빵과 깡통을 받아 든 채 흉벽에 앉은 나, 무위의 전선",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the trench behind the parapet on the quiet plain: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits on a step cut in the earth holding his rations, a loaf of bread and a tin, looking out over the empty fields with a bored, restless face. His rifle leans beside him. Pale sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source V): February-March 1937, the quiet front east of Huesca on a flat plain, the enemy 1,200 m away; cold, bare fields; the narrator in worn militia clothes and woollen cap, unshaven, with the 1896 Mauser; paragraph 1 recalls Monte Pocero in winter and paragraph 2 recalls the revolution in Barcelona in July 1936; paragraph 3 is a Barcelona wall; posters are drawn only as blank coloured rectangles; the stretcher boy has 'a dazed white face looking out from among the blankets'. No real politicians, no maps with words, no emblems.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.25,
+    0.2,
+    0.75,
+    0.9
+   ]
+  }
+ }
+]

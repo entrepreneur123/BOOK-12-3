@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ct1200",
+  "at": 0,
+  "to": 0,
+  "alt": "바르셀로나 싸움 뒤, 우에스카 전선으로 돌아가는 트럭 위의 민병들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dusty road across the Aragon plain in May heat: an open lorry full of militiamen with rifles and blanket rolls rolls toward the front; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits at the tailboard looking back down the road, his face set. Bright sun, fields of young green barley. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct1201",
+  "at": 1,
+  "to": 1,
+  "alt": "전선 뒤 들판에서 노새로 밭을 가는 농민",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Behind the line in May: a peasant in a straw hat ploughs a small field with a mule; olive trees and a mud-brick farmhouse beyond; distant hills under a hot sky. Calm, ordinary. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.25,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1202",
+  "at": 2,
+  "to": 2,
+  "alt": "화약과 신관을 뺀, 강연에서 보여 주려던 원시적인 수류탄 두 개",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A still life: on a rough wooden table, two primitive old-style hand-bombs of the kind used early in the war, emptied, beside an open canvas kit-bag; plain daylight from a window. Nothing else. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.3,
+    0.75,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct1203",
+  "at": 3,
+  "to": 3,
+  "alt": "직각으로 튀어나온 참호 모서리, 무인지대 도랑에서 흉벽 틈을 노리는 나",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.47,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A blazing May day before Huesca: from a ditch hidden by tall grasses in no man's land, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat lies aiming his rifle toward a gap in the distant enemy parapet. Behind him, our own trench juts out at a right angle with a sand-bag corner. Heat haze, dry grass. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.3,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1204",
+  "at": 4,
+  "to": 4,
+  "alt": "새벽 다섯 시, 흉벽 모서리에서 하늘에 또렷이 드러난 나의 실루엣",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Five in the morning at the corner of the parapet: the dawn is behind us, so a head raised above the sand-bags is clearly outlined against the pale sky. The narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat stands talking to two sentries, seen only as dark silhouettes against the dawn; a sudden white glare of light fills the air around him, like lightning. No wound, no blood, only silhouettes and light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.1,
+    0.7,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct1205",
+  "at": 5,
+  "to": 5,
+  "alt": "“이런! 맞았소?” 쓰러진 나에게 몸을 숙인 미국인 보초와 모여드는 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The trench floor at dawn, seen from low down: an American sentry in militia clothes kneels and bends over the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, pale and weak, a white field bandage wound round his neck, his right arm hanging limp or in a sling, who lies on his back, his face turned away into shadow; other militiamen gather round, one holding out a field bandage. Pale grey light; no blood shown. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.25,
+    0.2,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1206",
+  "at": 6,
+  "to": 6,
+  "alt": "들것에 실려 가는 나의 얼굴을 스치는 은백양 잎",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A sunny morning: two stretcher-bearers carry the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, pale and weak, a white field bandage wound round his neck, his right arm hanging limp or in a sling on a stretcher along a trench lined in places with silver poplars; the pale, silvery leaves brush across his face; he looks up at them. Light flickering through the leaves. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.15,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1207",
+  "at": 7,
+  "to": 7,
+  "alt": "타라고나 병원 침대, 목에 붕대를 감고 팔을 매단 나",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.55,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A hospital ward at Tarragona in May sunlight: a row of iron beds; in one sits the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, pale and weak, a white field bandage wound round his neck, his right arm hanging limp or in a sling, his right arm in a sling; a doctor in a white coat beside the bed holds a small dental mirror and speaks cheerfully. Tall windows, whitewashed walls. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XII): May 1937, the front before Huesca again: 'The nights were pleasantly warm, the days blazing hot'; the trench juts out at a right angle with a sand-bag parapet, poplars and silver poplars along the line; the narrator now acting as a teniente, in worn militia clothes and woollen cap with the 1896 Mauser; from paragraph 5 he is wounded ('the bullet had gone clean through my neck', 'my right arm was paralysed') and shown only with a clean white bandage, never blood; from paragraph 6 on a stretcher, then hospital beds with his arm in a sling. Paragraph 1 is the countryside; paragraph 2 the 'arms' Smillie carried.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.3,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ }
+]
