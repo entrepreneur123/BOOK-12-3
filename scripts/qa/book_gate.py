@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""책 관문(하네스) — 배포 전에 모든 책이 사용자 기준을 지키는지 한 번에 잰다. deploy_site.py가 배포 전에 부른다.
+
+  python3 scripts/qa/book_gate.py [--fast] [book-id ...]   (책을 안 주면 index.html의 모든 책)
+  --fast : 원문 대조(verify_quotes, 원전을 받아 대조)를 건너뛴다(점검용. 배포는 늘 전부 돈다)
+
+기준(공통 지침 맨 앞 ‘출시 전 점검표’, 사용자 요청이 늘 때마다 여기에 더한다):
+  ① 사실: verify_quotes 불일치 0
+  ② 친절한 초반(12-12): read_ease — 원문 옮김 전체 35%·앞 4분의 1(올림 n/4장) 30% 이하, 그 앞 장들의 분량이 장 몫의 1.3배 이상
+  ③ 음악 권리(12-12, 유료 이용권·앱 판매 대비): 곡마다 근거가 있어야 한다
+       - 1925년까지 녹음·발매(perf에 연도, 미국 1923~46년 발매 녹음은 발매 후 100년 보호) 또는
+       - 권리자가 직접 퍼블릭 도메인으로 내놓은 현대 녹음(Musopen·CC0, 또는 gate.json music_basis에 근거를 적은 것)
+     그리고 sources/music.json에 출처·md5 기록, 다른 책과 같은 곡 금지(vol로 이어진 같은 작품의 권끼리는 허용)
+  ④ 파일: site_check 없는 파일 0
+예외는 sources/qa/gate.json의 waive에 ‘책: [기준, 이유, 맡은 세션]’으로만 둔다(이유 없이는 안 됨, 고치면 지운다).
+하나라도 예외 없이 어기면 종료 코드 1(배포 거부).
+"""
+import json, os, re, subprocess, sys
+
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(R, 'scripts', 'qa'))
+import read_ease  # noqa: E402
+
+LOAD = r"""
+const vm=require('vm'),fs=require('fs');const out={};
+for(const f of process.argv.slice(1)){const w={BOOKS:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),{window:w});
+ for(const [id,b] of Object.entries(w.BOOKS)) out[id]={file:f,title:b.title,vol:b.vol||null,tracks:b.tracks||{},ch:b.ch.map(c=>c.p||[])};}
+process.stdout.write(JSON.stringify(out));
+"""
+MAX_YEAR = 1925
+
+
+def norm(s):
+    return re.sub(r'[\s「」『』()（）·,.\-’\'"]', '', str(s or '')).lower()
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    fast = '--fast' in sys.argv
+    order = re.findall(r'<script src="book-([\w-]+)\.js"', open(f'{R}/app/index.html', encoding='utf-8').read())
+    ids = args or order
+    allb = json.loads(subprocess.check_output(['node', '-e', LOAD, *[f'{R}/app/book-{i}.js' for i in order]]))
+    cfg = json.load(open(f'{R}/sources/qa/gate.json', encoding='utf-8'))
+    waive, basis = cfg.get('waive', {}), cfg.get('music_basis', {})
+    music = json.load(open(f'{R}/sources/music.json', encoding='utf-8'))['tracks']
+    fails, warns = [], []
+
+    hit = set()
+
+    def fail(bid, rule, msg):
+        w = [x for x in waive.get(bid, []) if x[0] == rule]
+        if w:
+            hit.add((bid, rule))
+        (warns if w else fails).append(f'{bid}: [{rule}] {msg}' + (f'  — 예외: {w[0][1]} ({w[0][2]})' if w else ''))
+
+    # 같은 작품의 권(vol prev/next로 이어짐)은 곡을 나눠 써도 된다
+    fam = {}
+    for bid, b in allb.items():
+        root = bid
+        seen = set()
+        while allb.get(root, {}).get('vol') and allb[root]['vol'].get('prev') in allb and root not in seen:
+            seen.add(root); root = allb[root]['vol']['prev']
+        fam[bid] = root
+    used = {}
+    for bid, b in allb.items():
+        for k, t in b['tracks'].items():
+            used.setdefault(norm(t.get('by')) + '|' + norm(t.get('t')), set()).add(bid)
+
+    for bid in ids:
+        b = allb[bid]
+        # ① 사실
+        if not fast:
+            r = subprocess.run([sys.executable, f'{R}/scripts/verify_quotes.py', b['file']], capture_output=True, text=True)
+            if r.returncode:
+                fail(bid, 'quotes', (r.stdout.strip().splitlines() or ['?'])[0])
+        # ② 친절한 초반
+        why = read_ease.check(b['ch'])[-1]
+        if why:
+            fail(bid, 'read_ease', ', '.join(why))
+        # ③ 음악 권리·기록·겹침
+        for k, t in b['tracks'].items():
+            src = f"{t.get('url', '')} {t.get('lic', '')}"
+            years = [int(y) for y in re.findall(r'(1[89]\d\d|20\d\d)\s*년', str(t.get('perf', '')))]
+            if f'{bid}:{k}' in basis:
+                pass
+            elif re.search(r'musopen', src, re.I) or 'CC0' in src:
+                pass
+            elif not years:
+                fail(bid, 'music', f'{k} 「{t.get("t")}」 녹음 연도가 없음(1925년까지 발매 확인 필요)')
+            elif years[0] > MAX_YEAR:
+                fail(bid, 'music', f'{k} 「{t.get("t")}」 {years[0]}년 녹음 — 1925년까지 발매된 녹음만')
+            if k not in music or not music[k].get('md5'):
+                fail(bid, 'music', f'{k} sources/music.json에 출처·md5 기록 없음')
+            others = sorted(x for x in used[norm(t.get('by')) + '|' + norm(t.get('t'))] if fam[x] != fam[bid])
+            if others:
+                fail(bid, 'music', f'{k} 「{t.get("t")}」 다른 책과 같은 곡: {others}')
+    # 고친 뒤 남은 예외는 지운다(예외가 쌓여 관문이 무뎌지지 않게)
+    for bid in ids:
+        for w in waive.get(bid, []):
+            if (bid, w[0]) not in hit and not (w[0] == 'quotes' and fast):
+                fails.append(f'{bid}: [{w[0]}] 이제 통과 — sources/qa/gate.json의 예외를 지울 것')
+    for key in basis:
+        b, k = key.split(':', 1)
+        if b in allb and k not in allb[b]['tracks']:
+            fails.append(f'{key}: 책에 없는 곡의 music_basis — 지울 것')
+    # ④ 파일
+    r = subprocess.run([sys.executable, f'{R}/scripts/site_check.py'], capture_output=True, text=True, cwd=R)
+    if r.returncode:
+        fails.append('site_check: ' + ' / '.join(r.stdout.strip().splitlines()[1:3]))
+
+    for w in warns:
+        print('예외 ', w)
+    for f in fails:
+        print('✗ ', f)
+    print(f'관문: 책 {len(ids)}권 · 어김 {len(fails)} · 예외로 둔 것 {len(warns)}' + (' · 원문 대조 건너뜀(--fast)' if fast else ''))
+    sys.exit(1 if fails else 0)
+
+
+if __name__ == '__main__':
+    main()
