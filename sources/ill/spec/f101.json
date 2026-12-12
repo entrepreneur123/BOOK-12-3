@@ -78,7 +78,7 @@
  {
   "id": "f10104",
   "at": 4,
-  "to": 4,
+  "to": 5,
   "alt": "밝은 하늘의 무리 가장자리에 섞여 선 메피스토펠레스",
   "tr": "push",
   "fx": "",
@@ -92,12 +92,18 @@
   "check": "서곡에 메피스토의 옷차림은 없음 → 책 전체에서 알아보게 6장부터의 고정 묘사(붉은 옷)를 그대로 씀. 뿔·꼬리·발굽 금지(»Wo siehst du Hörner, Schweif und Klauen?«). 다리를 저는 것은 서 있는 자세에서 드러내지 않아도 된다.",
   "w": 1280,
   "h": 853,
-  "src": "»Da du, o Herr, dich einmal wieder nahst … So siehst du mich auch unter dem Gesinde.« »Der kleine Gott der Welt bleibt stets von gleichem Schlag,«"
+  "src": "»Da du, o Herr, dich einmal wieder nahst … So siehst du mich auch unter dem Gesinde.« »Der kleine Gott der Welt bleibt stets von gleichem Schlag,«",
+  "s": [
+   [
+    0.7,
+    0.55
+   ]
+  ]
  },
  {
   "id": "f10105",
-  "at": 5,
-  "to": 5,
+  "at": 6,
+  "to": 7,
   "alt": "구름 위 큰 빛 앞에 홀로 서서 내기를 거는 메피스토펠레스",
   "tr": "push",
   "fx": "",
@@ -111,12 +117,18 @@
   "check": "주님과 메피스토의 대화: 주님은 끝까지 빛으로만(사람 얼굴 금지). 파우스트는 이야기 속에만 있으므로 그리지 않는다.",
   "w": 1280,
   "h": 853,
-  "src": "»Kennst du den Faust?« »Den Doktor?« »Meinen Knecht!« »Was wettet Ihr? den sollt Ihr noch verlieren!« »Es irrt der Mensch so lang er strebt.«"
+  "src": "»Kennst du den Faust?« »Den Doktor?« »Meinen Knecht!« »Was wettet Ihr? den sollt Ihr noch verlieren!« »Es irrt der Mensch so lang er strebt.«",
+  "s": [
+   [
+    0.5,
+    0.6
+   ]
+  ]
  },
  {
   "id": "f10106",
-  "at": 6,
-  "to": 6,
+  "at": 8,
+  "to": 8,
   "alt": "빛이 닫히고 대천사들이 흩어진 뒤, 구름 위에 혼자 남은 메피스토펠레스",
   "tr": "fade",
   "fx": "",
