@@ -1,0 +1,55 @@
+{
+ "_doc": "『수레바퀴 아래서』 1번 작업자(앱 1~3장 = 원작 1~2장)의 인물·장소 고정 묘사 후보. 원전(PG #49908)에 있는 외모만 영어로 쓰고, 없는 것은 1900년 무렵 슈바벤 소도시의 수수한 옷차림. 원작은 마을·강 이름을 밝히지 않으므로 그림에도 이름 글자를 넣지 않는다. src = 원문 근거, rule = 장별 상태 규칙.",
+ "hans": {
+  "en": "Hans Giebenrath (a slender, delicate boy of about fourteen around 1900, a pretty, fine boy's face with serious, deep-set eyes and a clever, handsome forehead, pale skin, thin neck, very thin arms and narrow limbs, short plain hair; simply dressed small-town Swabian schoolboy, bareheaded)",
+  "src": "»die ernsthaften Augen und die gescheite Stirn und das Feine im Gang« »In dem hübschen, zarten Knabengesicht brannten tiefliegende, unruhige Augen« »auf der schönen Stirn« »die ohnehin dünnen und hageren Arme und Hände« »der blasse Knabenkopf sank auf die hagere Schulter« »Langsam fielen die hellen Lider« (1장); »Auf dem dünnen, gebräunten Halse saß frei und elegant der feine Kopf mit dem geistigen Gesicht und den überlegenen Augen. Im übrigen war er sehr mager, schmalgliedrig und zart« (2장). 나이: »Neukonfirmierte«, »Konfirmationssonntag, der kürzlich gewesen war« → 막 견진을 받은 열네 살 안팎(숫자는 원문에 없음). 머리 색은 원문에 없음.",
+  "rule": "앱 1장(시험 전): 창백, 밤샘한 얼굴에 눈가가 푸르스름(»übernächtigem Gesicht und blaurandigen, müden Augen«), 수수한 학교 옷. 앱 2장 시험 날: 두꺼운 검은 견진례 양복(»den schwarzen Anzug« »dicken Konfirmationsanzug«), 집에 돌아온 뒤엔 평상복. 앱 3장 여름 방학: 볕에 그은 가는 목, 셔츠·바지·장화(»Hosentasche« »zog die Stiefel aus«), 여전히 몹시 마름. 멱감는 장면은 수영복(»Badehose«), 멀리서·물에 잠긴 모습만. 늘 모자 없이."
+ },
+ "father": {
+  "en": "Joseph Giebenrath, Hans's father (a broad, healthy, sturdy small-town middleman and agent around 1900, in a plain dark suit, often with a cheap cigar)",
+  "src": "»Herr Joseph Giebenrath, Zwischenhändler und Agent« »eine breite, gesunde Figur« »Er rauchte zur Arbeit billige Zigarren, nach Tisch und Sonntags eine feinere Sorte« — 얼굴·머리 묘사 없음.",
+  "rule": "앱 2장 역·슈투트가르트: 검은 프록코트, 작고 딱딱한 가방, 우산(»im schwarzen Gehrock« »kleinen, steifen Koffer« »Den Regenschirm«). 그 밖에는 수수한 평상복. 수염·안경은 원문에 없으니 그리지 않는다(맨얼굴)."
+ },
+ "flaig": {
+  "en": "Master shoemaker Flaig (a strong, earnest master craftsman around 1900, a big brooding forehead, a cap on his head, hard broad hands, plain dark workman's clothes)",
+  "src": "»eine kräftige Hand ihn an der Schulter faßte« »sein sicheres, imponierendes Wesen« (1장); »Der Schuster schob die Mütze weit ins Genick und zog seine große Grüblerstirn zu dicken Falten zusammen« »die harte, breite Rechte des Meisters« »am Fenster seiner Werkstatt auf dem Dreibein« »ein kleines Kind auf jedem Knie« »der Geruch von Leder und Wichse« (2장). 나이·수염은 원문에 없음.",
+  "rule": "작업장에서는 세 발 의자에 앉고 가죽 앞치마(직업 차림)와 모자. 집 거실에서는 모자 없이. 어린아이 둘이 있는 집(무릎에 하나씩)."
+ },
+ "august": {
+  "en": "August, Hans's old school friend (a boy of Hans's age around 1900, now a mechanic's apprentice in plain work clothes)",
+  "src": "»sein Schulfreund August. Der hatte ihm geholfen das Wasserrad zu bauen und den Hasenstall zu flicken« »August war vor einem Jahr aus der Schule getreten und Mechanikerlehrling geworden« (1장). 외모는 원작 6장에서야: »der jetzt erster Lehrling geworden und mächtig auseinandergegangen und gewachsen war« (몸이 부쩍 크고 벌어짐).",
+  "rule": "앱 1~3장에서는 기억 속에만 나오므로 그리지 않는다. 원작 6장 이후(앱 10장~)는 한스보다 크고 몸이 벌어진 견습공, 작업복."
+ },
+ "rektor": {
+  "en": "the Rektor of the Latin school (an elderly, stern schoolmaster around 1900 with a thin beard, in a dark frock coat)",
+  "src": "»der gefürchtete Herrscher« »tröstete der alte Herr« (1장); »strich sich den dünnen Bart« (2장)",
+  "rule": "늘 같은 어두운 프록코트, 가는 수염."
+ },
+ "pfarrer": {
+  "en": "the town pastor (an educated, modern-minded Protestant clergyman around 1900, in a black frock coat; at his desk a light black house jacket)",
+  "src": "»der Stadtpfarrer war ein Neumodischer« (1장); »vertauschte den Gehrock mit einer leichten schwarzen Hausjacke« »ein gewandter, wohlredender Mann und Prediger, sondern außerdem ein fleißiger und strenger Gelehrter« (2장). 얼굴·나이 묘사 없음.",
+  "rule": "밖에서는 검은 프록코트, 서재 수업 땐 가벼운 검은 실내복. 서재: 금박 새 책등, 서서 쓰는 책상, 종이가 흩어진 큰 책상, 작은 가죽 소파, 꽃 화분 없음."
+ },
+ "klassenlehrer": {
+  "en": "the class teacher (a plainly dressed small-town schoolmaster around 1900)",
+  "src": "»sagte der Klassenlehrer einmal zum Rektor« »Der Lehrer gab ihm die Hand« — 외모 묘사 없음"
+ },
+ "anna": {
+  "en": "old Anna, the Giebenraths' elderly maid (an old Swabian housemaid around 1900 in a plain dark dress and apron)",
+  "src": "»fragte die alte Anna« »die alte Magd« (1장) — 외모 묘사 없음"
+ },
+ "aunt": {
+  "en": "the aunt in Stuttgart (a talkative city woman around 1900 in a fashionable town dress)",
+  "src": "»die Tante und ihre städtische Toilette« »die Freundlichkeit und Gesprächigkeit der Tante« (1장)"
+ },
+ "town": {
+  "en": "the old little Black Forest town (an old Swabian small town around 1900 in a narrow, deeply cut, winding river valley among sandstone rocks, close blue-black fir-covered mountains all round; a market square with two big fountains and the old town hall, big lindens on the church hill, an irregular line of steep roofs, a church tower and a castle roof above the town, an old stone bridge with a small Gothic bridge chapel, a mill with a weir and a circular saw, tanneries along the willow banks, a brewery, timber yards with white fir beams, two factories)",
+  "src": "»Das kleine Schwarzwaldnest« »Die großen Kirchberglinden« »auf dem Marktplatz plätscherten und blinkten beide großen Brunnen« »über die unregelmäßige Linie der Dächerflucht schauten die nahen, blauschwarzen Tannenberge herein« »am alten Rathaus vorüber, durch die Marktgasse und an der Messerschmiede vorbei zur alten Brücke« »die kleine gotische Brückenkapelle« »in der Mühle ächzte die Kreissäge« »in der Nähe der Brauerei« »am Kirchnerschen Zimmerplatz, wo die weißen Tannenbalken herumlagen« (1장); »In dem engen, tief eingeschnittenen und gewundenen Flußtal« »stieg nur der Kirchturm und das Schloßdach schwarz und scharf« »wenn nicht die zwei Fabriken gewesen wären« »Sandsteinfelsen und Tannenschatten« (2장)",
+  "rule": "마을 이름은 원작에 없음(이름 글자·간판 금지). 여름(앱 1~3장)."
+ },
+ "river": {
+  "en": "the river of the town (a river in a narrow Black Forest valley, deep, green and still as a lake in places, with pointed willow branches hanging into the water, an upper and a lower weir with white foam, a mill, a bathing meadow on the bank, rafts of logs tied up near the brewery)",
+  "src": "»für den Fluß, noch für die Stellfalle, Wehr und Mühle, nicht einmal für die Badwiese und für die weidenbestandenen Ufer, an denen ein Gerberplatz neben dem anderen lag, wo der Fluß tief, grün und still wie ein See stand und wo die gebogenen, spitzen Weidenäste bis ins Wasser hinabhingen« »beide Wehre rauschten« »zwei Flöße angebunden« (1장); »der Schaum am obern Wehr leuchtete schneeweiß« »in der untern Mühle war schon Licht« (2장)",
+  "rule": "강 이름은 원작에 없음. 앱 1~2장 여름 더위 속 짙은 초록(»im heißen Sonnenlicht«), 앱 3장 한여름, 3장 끝(방학 마지막 주)은 연푸른 초가을 하늘이 비침(»einen lichtblauen Frühherbsthimmel spiegelte«)."
+ }
+}

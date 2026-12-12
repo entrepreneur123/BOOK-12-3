@@ -1,0 +1,75 @@
+[
+ {
+  "n": "비드리히",
+  "o": "Wiedrich",
+  "r": "신학교 조교",
+  "ch": 8,
+  "main": 0,
+  "d": "신학교의 젊고 다정한 조교. 무너져 가는 한스의 힘없는 미소에 홀로 마음 아파했다.",
+  "src": "»Repetent Wiedrich, ein freundlicher junger Lehrer, war der einzige, dem dies hilflose Lächeln weh tat«"
+ },
+ {
+  "n": "헤르만 레히텐하일",
+  "o": "Hermann Rechtenheil",
+  "r": "어린 시절 동무",
+  "ch": 9,
+  "main": 0,
+  "a": [
+   "레히텐하일"
+  ],
+  "d": "팔켄 골목의 다리 저는 고아. 어린 한스에게 손수 만든 낚싯대로 낚시하는 법을 가르쳤다.",
+  "src": "»Hermann Rechtenheil, der im »Falken« wohnte und an welchen Hans sich anschloß. Er war eine Waise« »Weil sein eines Bein viel zu kurz war« »eine gewaltige Leidenschaft für das Angeln, die er auf Hans übertrug«"
+ },
+ {
+  "n": "포르슈",
+  "o": "Porsch",
+  "r": "늙은 기계공",
+  "ch": 9,
+  "main": 0,
+  "d": "팔켄 골목의 늙은 기계공. 성경과 격언을 줄줄 외는 술꾼으로, 어린 한스에게 격언을 퍼붓곤 했다.",
+  "src": "»den uralten Mechaniker Porsch« »konnte er die halbe Bibel und ein paar Ohren voll Sprichwörter« »sich häufig zu betrinken« »Hans Giebenrath junior, mein teurer Sohn«"
+ },
+ {
+  "n": "리제",
+  "o": "Liese",
+  "r": "이야기꾼 아주머니",
+  "ch": 9,
+  "main": 0,
+  "a": [
+   "나숄트네 리제"
+  ],
+  "d": "무두질 공장에서 저녁마다 아이들에게 옛이야기를 들려주던 사람. 한스도 어릴 적 그 곁에 앉았다.",
+  "src": "»wo abends die Liese allen Kindern ihre schönen Märchen erzählte« »abends die abenteuerlichen Geschichten der Liese im Nascholdischen Torweg mit angehört« (5장); »von Nascholds Liese« (6장)",
+  "_note": "원작 1장(orig1 726행 ‘Nascholds Liese’)에도 이름이 스친다. 1~3장 작업자가 이미 넣었으면 이 항목은 빼고 ch를 그쪽으로."
+ },
+ {
+  "n": "에마",
+  "o": "Emma",
+  "r": "플라이크의 조카",
+  "ch": 10,
+  "main": 1,
+  "d": "하일브론에서 온 구두장이 플라이크의 조카. 쾌활한 열여덟아홉 아가씨로, 수줍은 한스에게 먼저 다가온다.",
+  "src": "»das ist meine Nichte aus Heilbronn« »Sie war vielleicht achtzehn oder neunzehn Jahre alt, beweglich und lustig« »Willst du mir einen Kuß geben?«",
+  "_note": "원작 5장(과 1장)의 ‘에마 게슬러’(감독관 게슬러의 딸)와 다른 사람. 성은 원작에 없음. cast.a에 ‘에마’ 하나만 두면 게슬러와 겹치니 주의."
+ },
+ {
+  "n": "슐러",
+  "o": "Schuler",
+  "r": "기계공 마이스터",
+  "ch": 10,
+  "main": 0,
+  "d": "한스가 견습공으로 들어간 작업장의 주인. 말은 퉁명스럽지만 첫날 한스의 힘을 헤아려 준다.",
+  "src": "»Du könntest Ende nächster Woche beim Mechaniker Schuler eintreten« (6장); »Dein Vater hat mir schon gesagt, daß du kein Herkules bist ... fürs erste kannst du noch vom Schmieden wegbleiben« »Gedanken braucht ein Lehrling nicht zu haben« (7장)",
+  "_note": "d의 ‘첫날’ 부분은 11장 일. 10장까지로 좁히려면: ‘한스가 견습공으로 들어갈 기계공 작업장의 주인.’"
+ },
+ {
+  "n": "프랑크푸르트 직인",
+  "o": "der Frankfurter",
+  "r": "기계공 직인",
+  "ch": 12,
+  "main": 0,
+  "w": "프랑크푸르트에서 일했다는 직인|은 주인 딸이",
+  "d": "한스, 아우구스트와 비엘라흐로 놀러 간 직인. 떠돌이 시절 무용담을 늘어놓는다.",
+  "src": "»Also in Frankfurt, wo ich damals gewesen bin« »Der Gesell erzählte von seiner Wanderschaft« »nur der Frankfurter war fürs Bleiben«"
+ }
+]

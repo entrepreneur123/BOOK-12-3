@@ -1,0 +1,65 @@
+[
+ {
+  "w": "관청 의사",
+  "ch": 8,
+  "k": "시대",
+  "d": "뷔르템베르크의 군 단위 관청인 오버암트에 딸린 공의. 신학교 학생의 병도 그가 보았다.",
+  "src": "»der Oberamtsarzt« (5장). Oberamt = 뷔르템베르크 왕국의 군(郡) 단위 행정 구역(1758~1938)."
+ },
+ {
+  "w": "무도병",
+  "ch": 8,
+  "k": "말뜻",
+  "d": "팔다리가 제멋대로 춤추듯 움직이는 신경병. 의사는 한스의 발작이 거기까지 갈 수 있다고 본 것이다.",
+  "src": "»Der kriegt noch den Veitstanz« — Veitstanz(성 비투스의 춤) = 무도병(Chorea)의 옛 독일어 이름(Duden)."
+ },
+ {
+  "w": "팔켄",
+  "ch": 9,
+  "k": "말뜻",
+  "d": "독일어로 ‘매’. 오래전 문 닫은 여관의 매 간판에서 이름을 딴 가난한 골목이다.",
+  "src": "»hieß »zum Falken«, nach einem uralten, längst eingegangenen Wirtshaus, dessen Schild ein Falke gewesen war«"
+ },
+ {
+  "w": "성 크리스토프",
+  "ch": 9,
+  "k": "종교",
+  "d": "밤에 부르는 아이를 업고 강을 건네주었는데 그 아이가 그리스도였다는 전설의 성인.",
+  "src": "»Sie erzählte die Geschichte vom Sankt Christoffel, wie in der Nacht ihn eine Kindesstimme über den Strom ruft.« + 『황금 전설』 성 크리스토포루스 이야기."
+ },
+ {
+  "w": "사과즙",
+  "ch": 10,
+  "k": "시대",
+  "d": "슈바벤 사람들이 사과와 배를 짜서 만드는 모스트. 갓 짠 것은 달고, 지하실에서 익히면 술이 된다.",
+  "src": "»der süße junge Most« »Mosttrebern« (6장); »liegt junger Apfelmost oder Wein gärend im Keller« (7장)."
+ },
+ {
+  "w": "세당 기념일",
+  "ch": 10,
+  "k": "시대",
+  "d": "1870년 세당 전투의 승리를 기리던 독일 제국의 9월 2일 기념일. 밤에는 높은 바위에 불을 피웠다.",
+  "src": "»Er mußte an einen Septembertag denken ... Es war der Vorabend vor dem Sedansfest« »zu Nacht sollte auf dem hohen Felsen das Sedansfeuer angezündet werden« + 세당 전투 1870년 9월 1~2일, 9월 2일 Sedantag."
+ },
+ {
+  "w": "직인",
+  "ch": 11,
+  "k": "시대",
+  "d": "수공업에서 견습을 마치고 마이스터 밑에서 품삯을 받고 일하는 기술자. 견습공과 마이스터 사이의 자리다.",
+  "src": "»ein Geselle führte den schweren Vorhammer« »Lehrbub« »Meister« (7장) — 독일 수공업의 Lehrling–Geselle–Meister 단계."
+ },
+ {
+  "w": "떠돌이 시절",
+  "ch": 12,
+  "k": "시대",
+  "d": "직인들은 여러 도시의 작업장을 떠돌며 일하는 관습이 있었다. 그때의 무용담은 직인들의 자랑거리였다.",
+  "src": "»Der Gesell erzählte von seiner Wanderschaft ... erzählt von seinen Wanderzeiten in einem großartigen und flotten, ja sagenhaften Ton« (7장)."
+ },
+ {
+  "w": "사랑스러운 아우구스틴",
+  "ch": 12,
+  "k": "말뜻",
+  "d": "빈에서 전해 오는 옛 민요. ‘다 끝났네’로 맺는 이 노래를 한스는 취해 풀밭에 누워 부른다.",
+  "src": "»O du lieber Augustin, ... Alles ist hin.« (7장) — 17세기 말 빈에서 생긴 것으로 전하는 민요 ‘O du lieber Augustin’."
+ }
+]
