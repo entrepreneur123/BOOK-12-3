@@ -72,15 +72,15 @@
   "id": "om0705",
   "at": 5,
   "to": 5,
-  "alt": "밤, 바다를 터뜨리며 뛰어오르는 고기와 뱃머리에 엎어진 노인",
+  "alt": "밤, 바다를 터뜨리며 뛰어오르는 고기와 돛대를 눕힌 배의 뱃머리에 엎어진 노인",
   "tr": "dark",
   "fx": "",
   "amb": "",
   "f": [
    0.5,
-   0.4
+   0.38
   ],
-  "scene": "Night at sea, very dark, a tunnel of clouds with a little starlight. A great fish bursts out of the black water in a huge splash some way off beside the taut line, only a dark shape against the sky. In the foreground a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, seen from slightly above so the inside of the boat is visible: the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, is pulled down flat, face-down onto the planks of the bow, his back, arms and bare head clearly visible, the line racing out over his shoulder through his hands. Wide view.",
+  "scene": "Night at sea under heavy clouds. A great marlin leaps out of the black water some distance off, a dark shape against the sky, the line taut to the boat. In the skiff, seen from a little above, the mast lies down along the bottom with the sail wrapped round it; the thin old fisherman, bareheaded, lies forward on his chest in the bow, gripping the running line. Wide view.",
   "s": [],
   "check": ""
  },
