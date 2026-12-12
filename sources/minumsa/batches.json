@@ -188,7 +188,7 @@
      "id": "bovary",
      "t": "마담 보바리",
      "n": 36,
-     "status": "started",
+     "status": "text-done",
      "session": "session_01CHbyEqjNe4vorVpLZGPWV2"
     },
     {
@@ -242,6 +242,12 @@
      "n": 49,
      "status": "started",
      "session": "session_01CHbyEsb96ub9A3X99FkF8P"
+    },
+    {
+     "id": "budden1",
+     "t": "부덴브로크 가의 사람들 1",
+     "n": 56,
+     "status": "started"
     }
    ]
   }
