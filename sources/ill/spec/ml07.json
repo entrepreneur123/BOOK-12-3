@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml0700",
+  "at": 0,
+  "to": 0,
+  "alt": "어머니의 마지막 몇 해, 방 안에서 작은 은 거름망으로 마실 것을 거르는 어머니와 곁의 어린 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, Maman's last years, a quiet room in the afternoon, soft grey daylight. Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed), who no longer wishes to see anyone, sits at a small table pouring a drink slowly through a small, fine silver sieve into a glass. Beside her stands the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed), listening as she tells him a story. Draw only the people and things named here; no other people.",
+  "check": "9장 p0 전의 일(어머니 살아 있음). 잉에보르는 그리지 않는다(이야기 속 사람). 은 거름망은 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In der Zeit, wo sie niemanden mehr sehen wollte und wo sie immer, auch auf Reisen, das kleine, dichte, silberne Sieb bei sich hatte, durch das sie alle Getränke seihte« (140)"
+ },
+ {
+  "id": "ml0701",
+  "at": 1,
+  "to": 1,
+  "alt": "어머니의 방, 앞판을 내린 잉에보르의 낮은 책상, 꽃 그림이 있는 누런 옛 칠 속과 비어 있는 서랍들 앞에 앉은 어머니",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, Maman's room, daylight. Ingeborg's small, low writing cabinet with its front flap let down; its inside is strangely bright: old yellow lacquer painted with flowers, always a red and a blue. Its little drawers are pulled out, all empty. Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) sits before it as if at an instrument, leaning a little forward into the faint smell of roses. the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) stands at her shoulder; his steps were lost in the thick carpet. Draw only the people and things named here; no other people.",
+  "check": "서랍은 모두 비어 있음(원문). 잠가 둔 종이 뭉치는 그리지 않아도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Maman hatte Ingeborgs kleinen Sekretär hinauf in ihr Zimmer stellen lassen« »An diesem niederen Schreibschrank, der mit einer Platte sich vor ihr aufschlug, saß sie wie an einem Instrument. \"Es ist so viel Sonne drin\" ... das Innere war merkwürdig hell, von altem, gelbem Lack, auf dem Blumen gemalt waren« (144); »Maman zog die kleinen Laden heraus, die alle leer waren« (145)"
+ },
+ {
+  "id": "ml0702",
+  "at": 2,
+  "to": 2,
+  "alt": "한여름 오후의 테라스 찻자리, 거대한 느릅나무 사이로 가족 묘소의 박공, 탁자 밑에서 튀어나가 집 쪽으로 달려가는 개",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, an earlier summer in the Brahe family's country house, high summer, a bright still afternoon. A tea table on the terrace; between huge elm trees the gable of the family burial vault can be seen. Seated round the table with books and work baskets: Maman as a young woman (a slender, delicate young Danish lady in a light summer dress; face kept simple and undetailed); a young woman pouring tea, Abelone; an old gentleman in an armchair, the grandfather, looking toward the house; Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat). From under the table a dog, Cavalier, shoots out and runs toward the empty path to the house. No one is on the path. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "어머니가 들려준 이야기(말테는 이 자리에 없음). 길에는 아무도 없다(잉에보르를 그리지 않는다, 유령 연출 금지). 개가 쓰러진 모습은 그리지 않는다(달려 나가는 순간).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war mitten im Sommer, am Donnerstag nach Ingeborgs Beisetzung. Von dem Platze auf der Terrasse, wo der Tee genommen wurde, konnte man den Giebel des Erbbegräbnisses sehen zwischen den riesigen Ulmen hin« »Abelone (Mamans jüngste Schwester) verteilte den Tee« »nur dein Großvater sah von seinem Sessel aus nach dem Hause hin« (148); »Da schoß schon Cavalier, wie er immer tat, unter dem Tisch hervor und lief ihr entgegen« (148)"
+ },
+ {
+  "id": "ml0703",
+  "at": 3,
+  "to": 3,
+  "alt": "아마 겨울 저녁, 시내 집 아이 방의 창 사이 탁자, 등불 하나 아래 의자에 무릎 꿇고 기사를 그리는 작은 아이와 곁에서 책을 읽는 가정교사, 굴러 떨어지는 빨간 색연필",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, an evening, probably in winter, in the family's town flat. In the child's room a table stands between two dark windows; one lamp, the only light in the room, shines on the drawing sheets and on the governess's book. the small boy Malte (a small Danish child of about six in the late nineteenth century, in the simple light, girlish house dress small boys then wore; face small and undetailed) kneels on a chair to reach the table, drawing a single, very clear knight on a strangely caparisoned horse in many colours; a red coloured pencil rolls across the lit sheet toward the edge. Mademoiselle, a governess in a plain dark dress, sits a little back beside him, reading, far away. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "이 장 p3–p4는 같은 저녁. 램프 하나(원문 »keine Lampe im Zimmer, als die«). 그림 속 기사는 아이 그림답게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»daß ich auf dem Sessel kniete, um bequem auf den Tisch hinaufzureichen, auf dem ich zeichnete. Es war am Abend, im Winter, wenn ich nicht irre, in der Stadtwohnung. Der Tisch stand in meinem Zimmer, zwischen den Fenstern, und es war keine Lampe im Zimmer, als die, die auf meine Blätter schien und auf Mademoiselles Buch« (150); »einen Ritter« »der rote« »da rollte er ... quer über das beschienene Blatt an den Rand und fiel« (151)"
+ },
+ {
+  "id": "ml0704",
+  "at": 4,
+  "to": 4,
+  "alt": "탁자 밑 어둠, 털가죽 깔개 위를 더듬는 아이의 작은 손과 벽 쪽에서 마주 오는 더 크고 유난히 마른 손",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same winter evening, under the table in the child's room: deep darkness, only a little lamplight from above at the table's edge. On a fur rug a small child's hand, fingers spread, gropes alone like a small water creature; from the wall side another hand comes toward it, larger, unusually thin, fingers also spread. Only the two hands and the dim fur rug; no arm, body or face attached to the larger hand is visible. Draw only the people and things named here; no other people.",
+  "check": "무섭게 과장하지 않는다(피·상처·괴물 금지, 어둠 위주). 두 손 말고 다른 몸 금지. 빨간 색연필은 깔개 위에 작게 있어도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»auf einem Fell« »ganz allein, ein bißchen wie ein Wassertier« »daß ihr mit einem Male aus der Wand eine andere Hand entgegenkam, eine größere, ungewöhnlich magere Hand« »die beiden gespreizten Hände« (151)"
+ },
+ {
+  "id": "ml0705",
+  "at": 5,
+  "to": 5,
+  "alt": "밤, 촛불 하나 켜진 아이 방, 궁정 예복에 흰 모피를 떨어뜨린 채 맨팔로 아이를 안는 어머니와 문가의 수렵관 제복 아버지",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, night, a child's room lit by a single candle. Maman, Malte's mother (a slender, delicate Danish lady, hair put up for a ball, in a great court gown with bare arms, a white fur slipping from her shoulders; face kept simple and undetailed) has run in and kneels by the bed holding the small boy Malte (a small Danish child of about six in the late nineteenth century, in the simple light, girlish house dress small boys then wore; face small and undetailed) (in a white nightshirt, feverish) in her bare arms; her white fur lies fallen behind her on the floor. At the door stands Malte's father in the uniform of the royal Master of the Hunt (Jägermeister), with the broad watered-silk blue ribbon of the Order of the Elephant across his chest; face kept simple and undetailed, about to take the child's pulse. On the blanket lie a dance card and white camellias. Draw only the people and things named here; no other people.",
+  "check": "이 장면만 어머니 무도회 옷·아버지 제복(figures). 촛불 하나. 가정교사·하인은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Maman kam herein in der großen Hofrobe ... und ließ ihren weißen Pelz hinter sich fallen und nahm mich in die bloßen Arme« »Er war in der Jägermeisteruniform mit dem schönen, breiten, gewässerten blauen Band des Elefanten« »Auf meiner Decke aber fand ich Mamans Tanzkarte und weiße Kamelien« (155)"
+ },
+ {
+  "id": "ml0706",
+  "at": 6,
+  "to": 6,
+  "alt": "병중의 긴 오후, 어스름이 내리는 방, 침대 곁에 앉아 아이와 옛일을 이야기하는 어머니",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a long afternoon during an illness, dusk falling outside the window. Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) sits by the bed; the small boy Malte (a small Danish child of about six in the late nineteenth century, in the simple light, girlish house dress small boys then wore; face small and undetailed) lies propped on the pillows. The two talk quietly and smile; the room is half dark. Draw only the people and things named here; no other people.",
+  "check": "어스름(원문 »es dämmerte draußen«). 등불을 켜지 않은 방.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nur wenn wir ganz sicher waren, nicht gestört zu sein, und es dämmerte draußen« (158); »\"Ich möchte wohl wissen, was aus Sophie geworden ist\"« (159)"
+ }
+]
