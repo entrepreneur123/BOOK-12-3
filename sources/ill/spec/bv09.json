@@ -1,0 +1,98 @@
+[
+ {
+  "id": "bv0900",
+  "at": 0,
+  "to": 0,
+  "alt": "이른 아침 도랑가 풀숲, 반쯤 묻힌 통 속에서 총을 든 세리 비네가 튀어나와 엠마와 마주친다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "An early, cold morning in late autumn, Normandy in the 1830s–40s, mist over wet fields: on the edge of a ditch, a small barrel half buried in the grass; out of it rises Binet, the tax collector, a thin man in a blue frock coat hanging straight down, a leather cap with its flaps tied on top, a bald forehead, a black cloth waistcoat, a horsehair stock, grey trousers and well-polished boots, a fringe of blond beard running along his jaw, a long dull face with small eyes and a hooked nose; his features plain and simply drawn, in gaiters buckled to the knee and his cap pulled down to his eyes, his lips trembling with cold and his nose red, a long duck gun in his hands. On the field path in front of him Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, a kerchief tied over her head and her thin boots muddy from the ploughed fields, has stopped short, frightened. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Un matin, qu’elle s’en retournait ainsi, elle crut distinguer tout à coup le long canon d’une carabine qui semblait la tenir en joue. Il dépassait obliquement le bord d’un petit tonneau, à demi enfoui entre les herbes, sur la marge d’un fossé … un homme sortit du tonneau … Il avait des guêtres bouclées jusqu’aux genoux, sa casquette enfoncée jusqu’aux yeux, les lèvres grelottantes et le nez rouge. C’était le capitaine Binet, à l’affût des canards sauvages.’(6596–6604), ‘ses bottines minces. Son foulard, noué sur sa tête’(6550–6551). 계절(늦가을~초겨울)은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0901",
+  "at": 1,
+  "to": 1,
+  "alt": "겨울밤 강가 정원 끝의 정자, 잎 없는 재스민 가지 사이 별빛 아래 썩은 막대 벤치에 앉은 두 사람",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "A winter night, Normandy in the 1830s–40s, starlight only, no moon: the end of the Bovarys' garden at Yonville by the river: a wooden arbour of trellis with leafless jasmine branches, the stars shining through them, and under it a bench of rotting poles; behind it the dark river, dry reeds on the bank. Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn, in a large cloak, has wrapped Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn inside it entirely; they sit close together on the bench, small and dark, quiet. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Rodolphe avait un grand manteau; il l’en enveloppait tout entière … jusqu’au fond du jardin. C’était sous la tonnelle, sur ce même banc de bâtons pourris où autrefois Léon la regardait si amoureusement … Les étoiles brillaient à travers les branches du jasmin sans feuilles. Ils entendaient derrière eux la rivière qui coulait … le claquement des roseaux secs’(6744–6757), 덧창에 모래 한 줌(원고). 겨울(원고 ‘그 겨울 내내’).",
+  "s": []
+ },
+ {
+  "id": "bv0902",
+  "at": 2,
+  "to": 2,
+  "alt": "봄날 거실 창가, 아버지의 엉킨 편지에서 잿가루가 흘러내리고, 곁에 놓인 칠면조 바구니",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A spring day, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn stands by the window reading a letter of thick coarse paper; a little grey dust of hearth ashes slides from its folds onto her dress. On the floor by her feet, a wicker hamper with a turkey in it, just delivered from the farm. little Berthe, a toddler of about two with chubby cheeks and big blue eyes, in a small dress and knitted bootees comes toward her across the room. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘C’était l’époque où le père Rouault envoyait son dinde, en souvenir de sa jambe remise’(6843–6844), 편지 6845–6880(자두나무 6879), ‘avec les cendres du foyer, car un peu de poussière grise glissa de la lettre sur sa robe’(6896–6897), 딸을 불러 안음(원고). 베르트 나이(두 살 남짓)는 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0903",
+  "at": 3,
+  "to": 3,
+  "alt": "황금사자 여관 마구간 마당, 내반족 이폴리트를 둘러싸고 수술을 권하는 오메와 샤를",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A spring morning, Normandy in the 1830s–40s, in the stable yard of the Lion d'Or at Yonville: cobbles, a stable door, a horse at the trough. Hippolyte, the stable boy of the Lion d'Or, a young man with a club foot, in a coarse smock and wooden sabots; his features plain and simply drawn stands holding a currycomb, rolling his eyes, unsure; Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn talks to him eagerly with a raised finger, and Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn stands beside, hopeful. Madame Lefrançois, the widowed landlady of the Lion d'Or inn, a big woman with heavy shoulders and a red, perspiring face, in a dark dress, a white cap and a working apron, sleeves rolled up; her features plain and simply drawn watches from the kitchen door. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Pourquoi votre mari … ne voudrait-il pas débarrasser ce pauvre Hippolyte, du Lion d’or?’(6975–6976), ‘Hippolyte, réfléchissant, roulait des yeux stupides’(7005), 마을 사람들이 설득(원고). 수술(힘줄 자르기)은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0904",
+  "at": 4,
+  "to": 4,
+  "alt": "수술 날, 불 꺼진 거실 벽난로 곁에 턱을 가슴에 묻고 앉은 샤를을 창가에서 바라보는 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.42,
+   0.55
+  ],
+  "scene": "A grey afternoon in spring, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square; the gilt barometer still hangs on the wall. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn sits in the corner by the cold, unlit fireplace, his chin sunk on his chest, his hands clasped, his eyes fixed. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn stands by the window and looks at him, humiliated. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘en bas, dans la salle, assis au coin de la cheminée sans feu, le menton sur sa poitrine, les mains jointes, les yeux fixes’(7359–7360), 카니베의 절단(원고 9장 4문단)은 그리지 않음 — 여관도 다리도 보이지 않는다(민감 장면 지침). 불 없음 → fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0905",
+  "at": 5,
+  "to": 5,
+  "alt": "엠마가 세게 닫고 나간 문, 벽에서 떨어져 바닥에 박살 난 금빛 기압계 곁에 홀로 남은 샤를",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "The same grey afternoon, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square; the door has just been slammed shut. On the floor below a pale patch on the wall lies the gilt barometer, fallen and smashed, its glass broken. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, alone, sits stunned in his chair, looking at the door. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘— Assez! s’écria-t-elle d’un air terrible. Et s’échappant de la salle, Emma ferma la porte si fort, que le baromètre bondit de la muraille et s’écrasa par terre.’(7446–7449). 멀리서 들린 비명(원고)은 그리지 않음. 저녁 정원 계단의 로돌프는 이 컷에 넣지 않음.",
+  "s": []
+ }
+]

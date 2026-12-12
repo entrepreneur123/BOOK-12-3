@@ -1,0 +1,159 @@
+[
+ {
+  "id": "bv0200",
+  "at": 0,
+  "to": 0,
+  "alt": "밤 열한 시, 촛불 든 하녀 곁에서 베개에 팔꿈치를 괴고 파란 봉인 편지를 읽는 샤를, 벽 쪽으로 돌아누운 아내",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "About eleven o'clock on a black winter night in early January, Normandy in the 1830s–40s, in the bedroom of the doctor's house at Tostes: Nastasie, the Tostes maid, an old servant woman in a plain dress, an apron and a white cap; her features plain and simply drawn stands by the bed shivering, holding up a candle. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn in a nightshirt leans on one elbow on the pillow, reading a folded letter sealed with a small blue wax seal, wrapped in a rag. Beside him in the bed Héloïse, Charles's first wife, a widow of forty-five, ugly, dry and thin as a stick, with a pimpled face and long thin bony arms; her features plain and simply drawn in her white nightcap has turned to the wall out of modesty, so only her back is seen. A farm lad in a rough coat, who has just taken the letter out of his woollen cap with grey tassels, stands at the foot of the bed, the cap in his hand. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Une nuit, vers onze heures … Nastasie descendit les marches en grelottant … Il tira de dedans son bonnet de laine à houppes grises, une lettre enveloppée dans un chiffon … Charles, qui s’accouda sur l’oreiller pour la lire. Nastasie, près du lit, tenait la lumière. Madame, par pudeur, restait tournée vers la ruelle et montrait le dos. Cette lettre, cachetée d’un petit cachet de cire bleue’(492–503). 1월 초: 다친 날이 주현절(‘en revenant de faire les Rois’ 541). ‘La nuit était noire’(507).",
+  "s": []
+ },
+ {
+  "id": "bv0201",
+  "at": 1,
+  "to": 1,
+  "alt": "새벽 네 시, 잎 없는 사과나무 가지의 새들 사이로 외투를 감고 말을 타고 가는 샤를과 앞서 달리는 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.42,
+   0.55
+  ],
+  "scene": "About four o'clock on a cold January morning, Normandy in the 1830s–40s, the rain has just stopped and the first grey light is coming: a flat, wide, grey Norman plain stretching to a dull sky, bare apple trees along the road, small birds sitting motionless on the leafless branches with their feathers fluffed against the cold wind; far off, clumps of trees round the farms make dark violet patches. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, well wrapped in his cloak and a black leather cap, rides slowly at a peaceful trot, half asleep in the saddle. Ahead on the muddy road a small country boy runs in front of him, holding his wooden clogs in his hands. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Charles small at the left of centre.",
+  "check": "‘Vers quatre heures du matin, Charles, bien enveloppé dans son manteau … La pluie ne tombait plus; le jour commençait à venir, et, sur les branches des pommiers sans feuilles, des oiseaux se tenaient immobiles … La plate campagne s’étalait à perte de vue, et les bouquets d’arbres autour des fermes faisaient … des taches d’un violet noir sur cette grande surface grise’(513–525). 소년 ‘il prit ses sabots à ses mains et se mit à courir devant lui’(536–537). 비는 그쳤으니 fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0202",
+  "at": 2,
+  "to": 2,
+  "alt": "공작이 두엄 위에서 모이를 쪼는 베르토 농장 마당, 문간에 나와 의사를 맞는 파란 드레스의 젊은 여자",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.68,
+   0.55
+  ],
+  "scene": "Early morning in January, Normandy in the 1830s–40s, wet grass and a pale low sun hidden by cloud: the Bertaux farm in the Pays de Caux: a well-kept Norman farmyard sloping uphill, planted with evenly spaced trees, a big steaming dunghill where hens, turkeys and five or six peacocks peck, long sheepfold, tall barn with walls smooth as a hand, a cart shed with two big carts and four ploughs, a pond with geese, the half-timbered farmhouse with its kitchen door; steam rises from the dunghill. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in his cloak and leather cap, has just ridden in and is getting down from his horse in the yard. On the doorstep of the farmhouse stands Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn, come out to receive him and show him into the kitchen, where a big fire is burning. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Emma small at the doorstep on the right.",
+  "check": "‘C’était une ferme de bonne apparence’(558), 마당 559–568(‘de la buée s’en élevait … cinq ou six paons’), ‘Une jeune femme, en robe de mérinos bleu garnie de trois volants, vint sur le seuil de la maison pour recevoir M. Bovary, qu’elle fit entrer dans la cuisine, où flambait un grand feu’(570–572), ‘les premières lueurs du soleil’(579), ‘Le cheval glissait sur l’herbe mouillée’(551). 부엌 불은 문 안쪽이라 보이지 않게 → fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0203",
+  "at": 3,
+  "to": 3,
+  "alt": "위층 방, 땀 흘리며 앓는 루오 영감 곁에서 부목을 깎는 샤를, 덧대개를 꿰매다 찔린 손가락을 입에 무는 엠마",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Morning in January, Normandy in the 1830s–40s, grey daylight in an upstairs bedroom of the Bertaux farmhouse: in a plain wooden bed old Rouault, a short, stout farmer of about fifty with white skin, blue eyes, a forehead gone bald and small gold earrings, in a farmer's blue smock over a waistcoat, gaiters and heavy shoes; his features plain and simply drawn, in his nightshirt, sweats under the covers, his cotton nightcap thrown far away, his broken leg stretched out; on a chair beside him a big carafe of brandy. At a table Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, his coat off, cuts a wooden lath into splints and smooths one with a piece of broken glass. A farm servant woman tears an old sheet into strips for bandages. Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn sits sewing little pads, and has just put a pricked finger to her lips. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘suant sous ses couvertures et ayant rejeté bien loin son bonnet de coton … une grande carafe d’eau-de-vie’(581–586), 부목 ‘Charles en choisit une, la coupa en morceaux et la polit avec un éclat de vitre, tandis que la servante déchirait des draps pour faire des bandes, et que mademoiselle Emma tâchait à coudre des coussinets … elle se piquait les doigts, qu’elle portait ensuite à sa bouche’(594–601). 하녀 외모는 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0204",
+  "at": 4,
+  "to": 5,
+  "alt": "닫집 침대 발치의 작은 식탁, 미네르바 소묘 아래서 은잔을 앞에 두고 마주 앉은 샤를과 엠마",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.52,
+    0.12,
+    0.88,
+    0.62
+   ]
+  },
+  "scene": "Late morning in January, Normandy in the 1830s–40s, cool grey light from the window: the ground-floor parlour of the Bertaux farmhouse: a big four-poster bed hung with printed calico showing Turks, a tall oak wardrobe facing the window, sacks of wheat standing upright in the corners, three stone steps up to the granary door, a green wall with flaking paint and, hung on a nail in the middle, a black-crayon drawing of a head of Minerva in a gilt frame. At a small table laid for two with silver cups, at the foot of the big bed, Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn sits opposite Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn; the room is chilly and she shivers a little as she eats, her lips slightly parted; her black hair, smooth and parted in the middle, shines. No writing anywhere. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Emma at the right of the table, the Minerva drawing on the wall above.",
+  "check": "4문단: 손톱·눈(599–606), ‘Deux couverts, avec des timbales d’argent, y étaient mis sur une petite table, au pied d’un grand lit à baldaquin … une tête de Minerve au crayon noir’(612–623). 루오 영감은 위층 침대에 있어 이 상에 없음(‘le médecin fut invité … à prendre un morceau’ 607–608). 5문단: ‘Comme la salle était fraîche, elle grelottait tout en mangeant, ce qui découvrait un peu ses lèvres charnues’(632–634), 머리 636–643. 그림 밑 ‘À mon cher papa’ 글자는 그리지 않음.",
+  "s": [
+   [
+    0.66,
+    0.4
+   ]
+  ]
+ },
+ {
+  "id": "bv0206",
+  "at": 6,
+  "to": 6,
+  "alt": "밀 자루 위로 몸을 숙였다 얼굴이 새빨개져 일어선 엠마가 어깨 너머로 샤를을 보며 채찍을 내민다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "Late morning in January, Normandy in the 1830s–40s, in the ground-floor parlour of the Bertaux farmhouse, among the upright sacks of wheat in the corner: through the window behind, the kitchen garden where the wind has knocked down the bean poles. Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn has just straightened up, her face flushed red, and looks at Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn over her shoulder, holding out to him his riding whip (a plain whip of dried bull's sinew), which had fallen between the wheat sacks and the wall. Charles, in his cloak, stands close behind her, his arm still half stretched out. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘il la trouva debout, le front contre la fenêtre, et qui regardait dans le jardin, où les échalas des haricots avaient été renversés par le vent’(647–650), 채찍 ‘entre les sacs et la muraille … Elle se redressa toute rouge et le regarda par-dessus l’épaule, en lui tendant son nerf de bœuf’(원고 2장 6문단 인용, 원전 655–663). 작별하러 나가는 길이라 샤를은 외투 차림(정함).",
+  "s": []
+ },
+ {
+  "id": "bv0207",
+  "at": 7,
+  "to": 7,
+  "alt": "눈 녹는 날 문간, 비둘기 목빛 비단 양산 아래 미소 짓는 엠마, 물방울이 하나씩 떨어진다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A day of thaw at the end of winter, Normandy in the 1830s–40s, soft white daylight, water dripping from the eaves and the bark of the trees in the Bertaux farmyard, patches of melting snow on the ground: Emma Rouault, a farmer's daughter of about twenty, slender, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, long hands with white almond-shaped nails, in a blue merino dress trimmed with three flounces and a white turned-down collar, a tortoiseshell eyeglass tucked between two buttons of her bodice like a man's; her features plain and simply drawn stands on the doorstep under a parasol of shot silk the colour of a pigeon's throat, open; the sun through the silk throws moving reflections over her white face and she smiles in the mild warmth. Drops of water fall one by one onto the stretched silk. A few steps away Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn in his cloak, about to leave. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Emma and the parasol at the centre.",
+  "check": "‘Une fois, par un temps de dégel, l’écorce des arbres suintait dans la cour, la neige sur les couvertures des bâtiments se fondait. Elle était sur le seuil; elle alla chercher son ombrelle, elle l’ouvrit. L’ombrelle, de soie gorge de pigeon, que traversait le soleil, éclairait de reflets mobiles la peau blanche de sa figure. Elle souriait là-dessous à la chaleur tiède; et on entendait les gouttes d’eau, une à une, tomber sur la moire tendue.’(698–704). ‘Elle le reconduisait toujours jusqu’à la première marche du perron’(원고). 비가 아니라 녹은 물방울 → fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0208",
+  "at": 8,
+  "to": 8,
+  "alt": "토트의 저녁, 그 여자를 미워하며 퍼붓는 엘로이즈 앞에서 지친 샤를, 탁자 위의 미사 책",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "An evening in winter in the dining-sitting room of the doctor's house at Tostes, Normandy in the 1830s–40s: canary-yellow wallpaper, white calico curtains edged with red, an oil lamp on the table, a small black missal lying on the table. Héloïse, Charles's first wife, a widow of forty-five, ugly, dry and thin as a stick, with a pimpled face and long thin bony arms; her features plain and simply drawn, in a plain dark dress and a white cap, stands railing at Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, who sits wearily at the table, his head lowered. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Ah! cette femme! cette femme!...’(718), ‘la main sur son livre de messe’(740), 방 1211–1216. 엘로이즈의 낮 옷은 정함. 때(저녁)는 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0209",
+  "at": 9,
+  "to": 9,
+  "alt": "장례를 마치고 돌아온 저녁, 침대 발치에 걸린 아내의 옷을 보며 책상에 기댄 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "Early spring, late afternoon turning to evening, Normandy in the 1830s–40s, in the bedroom of the doctor's house at Tostes: grey light from the window, the bed made and empty, and at the foot of the bed a dead woman's plain dark dress still hanging. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in black, back from the funeral, sits leaning on a desk, his chin on his hand, lost in painful thought. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Charles at the left, the hanging dress at the right.",
+  "check": "‘Quand tout fut fini au cimetière, Charles rentra chez lui … monta au premier, dans la chambre, vit sa robe encore accrochée au pied de l’alcôve; alors, s’appuyant contre le secrétaire, il resta jusqu’au soir perdu dans une rêverie douloureuse’(784–787). 봄(‘Au printemps’ 원고 2장 9문단 ‘이른 봄’). 피·죽음 장면은 그리지 않음.",
+  "s": []
+ }
+]

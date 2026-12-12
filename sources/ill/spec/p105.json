@@ -1,0 +1,135 @@
+[
+ {
+  "id": "p10500",
+  "at": 0,
+  "to": 0,
+  "alt": "동틀 녘, 불길에 휩싸인 여관을 뒤로하고 팔을 싸맨 파브리스가 말을 달려 다리를 떠난다",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dawn of 20 June 1815. In the middle distance the lone inn by the narrow wooden bridge is in flames, orange fire and thick smoke rising into the pale sky over the marsh. In the foreground, a quarter of a league away on the road, Fabrice del Dongo at seventeen, wounded (the same pale youth with chestnut hair in the worn braided hussar jacket, its sleeve slit and one arm bound in strips of linen torn from an old colonel's shirt, weak and very pale) rides away on his horse, turning in the saddle to look back. Calm, cold morning light. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "불이 실제로 보임(불티 효과). 대령·병사들은 그리지 않는다. 피 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Quand Fabrice fut à un quart de lieue, il tourna la tête; personne ne le suivait, la maison était en flammes« »la quantité de sang qu’il avait perdue l’avait délivré de toute la partie romanesque de son caractère« (ch5)"
+ },
+ {
+  "id": "p10501",
+  "at": 1,
+  "to": 1,
+  "alt": "존데르스 여관의 밤, 안주인과 두 딸이 촛불 아래 파브리스의 평복을 줄이고 새 장화 안감에 다이아몬드를 숨긴다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in a back room of the inn at Zonders, Belgium, lit by two candles. the stout hostess of the inn at Zonders and her two daughters (Flemish countrywomen of 1815 in plain dark dresses, aprons and white caps; the younger daughter, Aniken, is a slender girl): the mother bends over a pair of new boots, slipping small diamonds into their lining; the elder daughter sews a dark civilian coat in her lap; the younger, Aniken, looks across at the bed where Fabrice del Dongo at seventeen, wounded (the same pale youth with chestnut hair in the worn braided hussar jacket, its sleeve slit and one arm bound in strips of linen torn from an old colonel's shirt, weak and very pale) lies propped up, watching them, grateful. Only these people: the hostess, her two daughters and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "입맞춤은 그리지 않는다. 독일 장교 없음. 촛불만(불 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»achetez-moi des habits bourgeois, et, cette nuit, je pars sur mon cheval« »Où pourrais-je être mieux qu’ici?« (ch5)"
+ },
+ {
+  "id": "p10502",
+  "at": 2,
+  "to": 2,
+  "alt": "아미앵 여관 방, 앓아누운 파브리스가 신문을 펼쳐 자기가 지나온 곳을 찾는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Amiens, July 1815, a small inn room with a sloping ceiling and a window onto grey roofs, afternoon light. Fabrice del Dongo at seventeen in plain civilian clothes of 1815 (a pale, thin youth with chestnut hair, in a plain dark coat taken in for him, waistcoat, trousers and new boots, his arm healing), ill and thin, sits up in bed spreading several newspapers across the coverlet, searching them intently; a bowl and a medicine bottle on the chair. The newspaper text is not readable. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "신문 글자 읽히지 않게. 혼자.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ce qu’il avait vu était-ce une bataille, et en second lieu, cette bataille était-elle Waterloo? Pour la première fois de sa vie il trouva du plaisir à lire« (ch5)"
+ },
+ {
+  "id": "p10503",
+  "at": 3,
+  "to": 3,
+  "alt": "한밤, 사냥꾼 차림의 파브리스가 마른 해자로 내려가 지하실 작은 창으로 그리안타 성에 숨어든다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midnight, late summer of 1815, at the castle of Grianta, the del Dongo seat above Lake Como (a fifteenth-century fortress with sheer stone walls eighty feet high and six feet thick, old drawbridges and deep dry moats, ringed by old chestnut trees planted in Sforza times, a terrace and a dining-room balcony over a stone courtyard). Moonlight on the high walls; Fabrice del Dongo at seventeen dressed as a mountain hunter (a pale youth with chestnut hair in a rough short hunting jacket, gaiters, a game bag and a fowling-piece slung on his shoulder) has climbed down into the deep dry moat and squeezes through the small window of a cellar at the foot of the wall. The castle windows above are dark. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "해자에 물 없음. 어머니·고모의 눈물 장면은 그리지 않는다(창문 불빛 없음). 아스카니오 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Il descendit sans peine dans le fossé profond et pénétra dans le château par la petite fenêtre d’une cave« »J’aurais été une sorte d’ambassadeur auprès de Napoléon!« (ch5)"
+ },
+ {
+  "id": "p10504",
+  "at": 4,
+  "to": 4,
+  "alt": "한낮의 흙먼지 큰길, 헌병들에게 붙잡혀 온 열두 살 클렐리아가 마차에서 내리다 파브리스의 품에 떨어진다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A dusty highway on the road to Milan, eleven in the morning, crushing heat. The del Dongo travelling carriage has been drawn into the shade of a tree. Clélia Conti as a girl of about twelve (a slender, serious young girl in a plain travelling dress of 1815, dusty from the road, a handkerchief in her hand) has just stepped down from the carriage step at her father's angry call and stumbles into the arms of Fabrice del Dongo at seventeen in plain civilian clothes of 1815 (a pale, thin youth with chestnut hair, in a plain dark coat taken in for him, waistcoat, trousers and new boots, his arm healing), who smiles; she blushes and looks down. Behind her stands General Fabio Conti (a tall, dry man in plain civilian travelling clothes, without his uniform, giving himself airs of dignity) with an offended air between two gendarmes. In the carriage window Gina, Countess Pietranera at thirty-two (a beautiful, quick, vivid Milanese noblewoman in a simple dark high-waisted gown of 1815 and a light shawl) watches. Only these people: Clélia, Fabrice, General Conti, two gendarmes and Gina; no other people. Draw only the people and things named here; no other people.",
+  "check": "마차 문 장식·문장 금지. 클렐리아 얼굴은 작게, 아이답게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»la chaleur était accablante, quoiqu’il ne fût que onze heures du matin« »sur la grande route, couverte de poussière« »Ce serait une charmante compagne de prison« (ch5)"
+ },
+ {
+  "id": "p10505",
+  "at": 5,
+  "to": 5,
+  "alt": "그날 밤, 어머니가 농부 옷을 입힌 아들을 성 뒷문에서 몰래 떠나보낸다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night in Milan, at the back gate of the del Dongo palace opening on a dark lane, one lantern held low. the Marquise del Dongo, Fabrice's mother (a gentle Milanese noblewoman in her forties with dark-blond hair, mild eyes, in a plain dark high-waisted gown) embraces her son, Fabrice del Dongo at seventeen (a slender, pale youth with chestnut hair) dressed as a Lombard peasant in a coarse brown jacket, rough breeches and a broad felt hat pulled low; a cart with a peasant driver waits in the lane. Only these people: the Marquise, Fabrice and the cart driver; no other people. Draw only the people and things named here; no other people.",
+  "check": "경찰 총수 빈더·보르다 참사회원은 그리지 않는다. 등불 하나(불 효과 없음). 파브리스의 농부 옷은 이 컷에만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mon métier est de tout prendre au sérieux« »ne jamais lire, surtout aucun ouvrage imprimé après 1720, exception tout au plus pour les romans de Walter Scott« (ch5) 원고 5-5 어머니가 그날 밤 농부 옷을 입혀 로마냐노로"
+ },
+ {
+  "id": "p10506",
+  "at": 6,
+  "to": 6,
+  "alt": "로마냐노, 비 새는 낡은 궁전의 방에서 파브리스가 몰래 구한 신문을 읽으며 감탄한다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Romagnano in Piedmont, an old, half-empty palazzo whose roof lets in the rain: faded frescoes, a bucket under a leak, damp stains, grey daylight from a tall window. Fabrice del Dongo at seventeen in plain civilian clothes of 1815 (a pale, thin youth with chestnut hair, in a plain dark coat taken in for him, waistcoat, trousers and new boots, his arm healing) sits on a window seat reading a newspaper with rapt admiration, riding boots and a riding whip thrown on the floor beside him. The newspaper text is not readable. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "신문 제호·글자 금지. 비 효과 없음(실내, 양동이로만 암시).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Cela est aussi beau qu’Alfieri et le Dante!« (ch5) 원고 5-6: 비가 새는 낡은 궁전"
+ }
+]

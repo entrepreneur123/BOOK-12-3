@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml1200",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 램프 아래 펼쳐진 작은 초록 책, 삭은 분홍 서표가 끼인 두 쪽",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, night, lamplight. On a table lies open a small old book with a green binding; between two pages lies a faded, worn pink bookmark ribbon. No people, no readable text on the pages (only grey lines). Draw only the people and things named here; no other people.",
+  "check": "사람 없음. 책 속 이야기(가짜 차르)는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Diese Nacht ist mir das kleine grüne Buch wieder eingefallen« »Das Grün des Einbandes bedeutete etwas« (355)"
+ },
+ {
+  "id": "ml1201",
+  "at": 1,
+  "to": 1,
+  "alt": "1월 7일 아침, 잿빛 하늘 아래 언 들판을 헤매는 수색대와 개 흉내를 내며 앞서 달리는 어릿광대",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Burgundy, the fifteenth century, the morning of the seventh of January, bitter night frost, a grey closed sky over a flat frozen land with snow. A small search party in heavy cloaks and hoods walks close behind a muffled, trembling young page who leads the way; the Duke's fool, in a fool's dress, runs ahead on all fours like a dog and comes back. Far off a flat frozen pond, empty. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "시신·얼음 속 얼굴·상처 절대 금지(연못은 멀리 비어 있게). 노파는 이 그림에 없음. 눈은 땅에만(내리는 눈은 원문에 없음 → fx 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»am nächsten Morgen, dem siebenten Januar, einem Dienstag, fing das Suchen doch wieder an« »ein Page des Herzogs« »vermummt und eigentümlich unsicher« »die Luft war steif vom Nachtfrost« »des Herzogs Narr ... Er spielte den Hund, lief voraus, kam wieder und trollte eine Weile auf allen Vieren« (368)"
+ },
+ {
+  "id": "ml1202",
+  "at": 2,
+  "to": 2,
+  "alt": "7월 이른 아침, 울스고르 정원의 그늘진 정자, 포크로 붉고 금빛 까치밥나무 열매를 훑는 아벨로네와 맞은편에서 그녀의 책을 펼친 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, an early morning in July in the garden of Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields): cool clear shade in an arbour, light outside soft and airy. Abelone, Maman's youngest sister (an unmarried Danish woman of the late nineteenth century, no longer a girl, simply dressed in a light-coloured dress, hair simply put up; face kept simple and undetailed) sits at the arbour table stripping red and pale golden currants with a fork into a bowl lined with a dewy vine leaf; her hands are light in the shade; a closed book lies beside her. Across the table the youth Malte (a slim Danish adolescent of the late nineteenth century, home for the summer holidays from the noble academy at Sorø, a plain dark jacket; face small and undetailed) has picked up the book and opened it at random. Draw only the people and things named here; no other people.",
+  "check": "12장 p2–p3 같은 아침, 같은 정자(옷·자리 같게).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es muß dies eine von jenen Tagesfrühen gewesen sein, wie es solche im Juli giebt« »ihre Kühle macht den Schatten klar« (378); »Ihre im Schattigen hellen Hände ... vor der Gabel sprangen mutwillig die runden Beeren her, in die mit tauduffem Weinblatt ausgelegte Schale hinein ... rote und blonde« »ergriff ich ... das Buch, setzte mich an die andere Seite des Tisches« (379)"
+ },
+ {
+  "id": "ml1203",
+  "at": 3,
+  "to": 3,
+  "alt": "같은 정자, 책을 넘겨받아 편지 한 통을 소리 내어 읽는 밝은 옷의 아벨로네와 그녀를 바라보는 소년",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same July morning in the same arbour at Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields). Abelone, Maman's youngest sister (an unmarried Danish woman of the late nineteenth century, no longer a girl, simply dressed in a light-coloured dress, hair simply put up; face kept simple and undetailed) has taken the book back and reads a letter from it aloud, sitting very still in her light dress; the bowl of currants pushed aside. the youth Malte (a slim Danish adolescent of the late nineteenth century, home for the summer holidays from the noble academy at Sorø, a plain dark jacket; face small and undetailed) sits opposite, looking at her. Draw only the people and things named here; no other people.",
+  "check": "p2와 같은 자리·같은 빛. 베티네·시인은 그리지 않는다(책 속 사람).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie saß da in ihrem lichten Kleid« (384)"
+ },
+ {
+  "id": "ml1204",
+  "at": 4,
+  "to": 4,
+  "alt": "봄을 앞둔 일요일, 바람 잔 늦은 오후, 뤽상부르 공원 철책을 등지고 선 초록 띠 밀짚모자의 눈먼 신문팔이와 지나가는 말테, 멀리 생쉴피스 탑",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a Sunday toward spring, late afternoon, the day's wind has dropped, the light calm and pale. Outside the railings of the Luxembourg garden, a blind newspaper seller stands with his back to the railings, one hand brushing the stone ledge; he wears a cheap new straw hat with a green band and a Sunday necktie checked in yellow and violet. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) walks past, looking straight at him. In the distance the towers of Saint-Sulpice rise high in the still air; a few people stroll. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "눈먼 사람의 눈을 묘사하지 않는다(얼굴 작게). 신문 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»wenn er sich außen am Luxembourg-Garten langsam hin und zurück schiebt« »Er kehrt dem Gitter den Rücken, und seine Hand streift den Steinrand« (392); »es ging auf den Frühling zu. Der Tagwind hatte sich gelegt« »Es mußte ein Sonntag sein. Die Turmaufsätze von Saint-Sulpice« (395); »eine ohne Zweifel sonntägliche Halsbinde; sie war schräg in gelben und violetten Vierecken gemustert ... ein billiger neuer Strohhut mit einem grünen Band« (396)"
+ },
+ {
+  "id": "ml1205",
+  "at": 5,
+  "to": 5,
+  "alt": "생폴 저택의 발코니에 약한 무릎으로 꼿꼿이 선 왕 샤를 6세와 그를 올려다보는 아래의 백성",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris, the late fourteenth century. On a balcony of the royal Hôtel Saint-Pol stands King Charles VI alone, upright on weak knees, a broad, simple face with a thin smile (kept small and undetailed), in plain dark royal robes. Below in the street a silent crowd of common people look up at him. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "광기 연출(일그러진 얼굴·몸짓) 금지. 왕관은 원문에 없음 → 씌우지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In diesen aufgeklärten Augenblicken auf dem Balkon seines Hôtels von Saint-Pol« (409); »daß er hier stand auf seinen schwachen Knieen, aufrecht in allen diesen Augen« (410)"
+ },
+ {
+  "id": "ml1206",
+  "at": 6,
+  "to": 6,
+  "alt": "불안하게 비치는 삼위일체 병원의 홀, 비계 끝에 나선 은빛 갑옷의 성 미카엘과 앞자리에서 찬 손을 맞잡고 올려다보는 왕",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris, around 1400, the uneasily lit, strangely indefinite hall of the Hospital of the Trinity, a vaulted ceiling. A mystery play is being performed on a raised wooden stage with a railless scaffold built against a pillar; at the edge of the scaffold stands Saint Michael in mirror-bright silver armour. In the best seat in front sits King Charles VI, pressing his cold hands together, looking up. A few other spectators behind him in shadow. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "횃불이 닥치고 끌려 나가는 장면은 그리지 않는다(앞 순간). 요한 22세의 밀랍 인형도 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In diesem unruhig beleuchteten, merkwürdig unbestimmten Saal des Dreifaltigkeitshospitals saß er täglich an seinem besten Platz« »preßte nur die kalten Hände« »Monseigneur Sankt Michaël, oben, vorgetreten an den Rand des Gerüsts in seiner spiegelnden silbernen Rüstung« (424); »das geländerlose Gerüst eines Balkons« (414)"
+ }
+]

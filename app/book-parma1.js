@@ -60,7 +60,7 @@ window.BOOK = {
 6,
 8
 ],
-"qAt": 0,
+"qAt": 4,
 "p": [
 "⟦1796년 5월 15일, 보나파르트 장군은 로디 다리를 막 건너온 젊은 군대를 이끌고 밀라노에 들어왔다. 몇 세기 만에 카이사르와 알렉산드로스에게 후계자가 생겼음을 세상에 알린 군대였다.|Le 15 mai 1796, le général Bonaparte fit son entrée dans Milan à la tête de cette jeune armée qui venait de passer le pont de Lodi, et d’apprendre au monde qu’après tant de siècles César et Alexandre avaient un successeur.⟧ 그때까지 밀라노는 오스트리아 황제의 땅이었다. 황제를 대신해 다스리던 그의 사촌은 곡식 장사로 돈을 벌 생각에, 제 곳간이 찰 때까지 농부들이 곡식을 팔지 못하게 막았다. 프랑스군이 오기 여드레 전까지도 밀라노 사람들은 손바닥만 한 신문을 믿고, 프랑스군을 황제의 군대 앞에서 늘 달아나는 도적 떼로 여겼다.",
 "순한 신민이 된 밀라노 사람들의 큰일이란, 귀족 집 처녀가 시집갈 때 분홍 호박단 손수건에 축하 소네트를 찍어 주는 것이었다. 그런데 ⟪⟦1796년 5월 15일, 한 민족 전체가 그때까지 받들어 온 모든 것이 더없이 우스꽝스럽고 때로는 가증스럽다는 것을 깨달았다.|Un peuple tout entier s’aperçut, le 15 mai 1796, que tout ce qu’il avait respecté jusque-là était souverainement ridicule et quelquefois odieux.⟧⟫ 사흘 뒤 군대를 따라온 젊은 화가 그로가 카페 탁자에 뚱뚱한 통치자를 그려 두었다. 프랑스 병사가 총검으로 배를 찌르자 피 대신 곡식이 쏟아지는 그림이었다. 그림은 밤새 판화로 떠져 이튿날 이만 장이 팔렸다. 같은 날 육백만 프랑의 전쟁 분담금 공고가 붙었다. ⟦여섯 번 싸워 이기고 스무 개 지방을 정복한 이 군대에 없는 것은 신발과 바지와 웃옷과 모자뿐이었다.|venant de gagner six batailles et de conquérir vingt provinces, manquait seulement de souliers, de pantalons, d’habits et de chapeaux.⟧",
@@ -74,9 +74,9 @@ window.BOOK = {
 "성에서 후작과 맏아들은 서재에 틀어박혀 오스트리아의 빈으로 보낼 암호 편지를 만들었다. 길에서 센 프랑스군 병사 수를 사분의 일쯤 줄여 보고했는데, 빈은 그 편지를 반겼다. ⟦그는 수놓은 예복을 입고 훈장을 모두 단 다음이 아니면 결코 편지를 불러 주지 않았다.|il ne se permettait jamais de dicter une dépêche sans avoir revêtu le costume brodé, garni de tous ses ordres.⟧ 후작 부인은 아들의 무지에 놀랐고, 예수회에서 배운 신앙을 지나치게 진지하게 믿는 모습에 그 못지않게 놀랐다. 성의 삶은 쓸쓸했다. 파브리스는 날마다 사냥을 하거나 배를 타고 호수를 누볐고, 프랑스 편인 마부와 마구간 일꾼들과 친해졌다."
 ],
 "q": {
-"ko": "1796년 5월 15일, 보나파르트 장군은 로디 다리를 막 건너온 젊은 군대를 이끌고 밀라노에 들어왔다. 몇 세기 만에 카이사르와 알렉산드로스에게 후계자가 생겼음을 세상에 알린 군대였다.",
-"fr": "Le 15 mai 1796, le général Bonaparte fit son entrée dans Milan à la tête de cette jeune armée qui venait de passer le pont de Lodi, et d’apprendre au monde qu’après tant de siècles César et Alexandre avaient un successeur.",
-"who": "이야기꾼 · 소설의 첫 문장"
+"ko": "이 민족은 백 년 전부터 지루해하고 있었다.",
+"fr": "ce peuple s’ennuyait depuis cent ans.",
+"who": "이야기꾼 · 프랑스군을 반긴 밀라노 사람들"
 },
 "note": "로베르 중위가 가진 돈은 은화 한 닢이었다. 대리석 식당에서 초라한 차림을 감추려 애쓰던 그는 결국 산속에서 굶은 이야기를 털어놓았고, 웃음을 참던 소녀는 진지해졌다. 가장 숨기고 싶던 사정이 낯선 자리의 문을 여는 일은 지금도 드물지 않다. 그날 그의 예복은 잉크로 검게 칠한 신발 끈이었다."
 },

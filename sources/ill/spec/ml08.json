@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml0800",
+  "at": 0,
+  "to": 0,
+  "alt": "낮, 울스고르 박공 밑 큰 구석 방, 벽을 두른 깊은 회색 붙박이장이 열려 은실 예복들이 보이고, 그 위로 높이 난 창",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a daytime hour at Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields). The large corner room up in the gable, empty but for an old bust (perhaps of an admiral) on a stand: the walls all round are panelled with deep grey built-in cupboards, so that the window sits high above them in the white wall. Some cupboard doors stand open showing old eighteenth-century court liveries cold with woven silver thread. the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) has pulled one of the coats out and holds it to the light. Draw only the people and things named here; no other people.",
+  "check": "8장 p0–p2 같은 날·같은 방들. 소년은 우르네클로스터 때(4장)보다 어리게: malte_little(원문 나이 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»jener große Eckraum« »eine alte Büste, die, ich glaube, den Admiral Juel darstellte, aber die Wände waren ringsum mit tiefen grauen Wandschränken verschalt, derart, daß sogar das Fenster erst über den Schränken angebracht war« (161); »die ganz kalt waren von den eingewebten Silberfäden« (161)"
+ },
+ {
+  "id": "ml0801",
+  "at": 1,
+  "to": 1,
+  "alt": "옆 손님방, 초록 유리 조각을 이은 좁은 기둥 거울 앞에 가면을 쓰고 천을 터번처럼 감고 커다란 노란 망토를 두른 채 지팡이를 든 소년",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, the next guest room up in the gable of Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields). A narrow pier glass made of separate, unequally green pieces of glass stands between the windows. Before it stands the same little boy Malte in a mask, cloths wound round his head like a turban, a huge yellow cloak reaching to the floor, holding a stick, advancing with dignity; the mirror shows a dim, greenish, slightly delayed figure. Draw only the people and things named here; no other people.",
+  "check": "가면은 원문에 모양 묘사 없음 → 단순한 흰 얼굴 가면. 소년 얼굴은 가면 뒤라 안 보임.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in das nächste Fremdenzimmer lief, vor den schmalen Pfeilerspiegel, der aus einzelnen ungleich grünen Glasstücken zusammengesetzt war« (162); »allerhand Tücher, die ich in der Art eines Turbans um den Kopf wand, so daß der Rand der Maske, der unten in einen riesigen gelben Mantel hineinreichte« (163)"
+ },
+ {
+  "id": "ml0802",
+  "at": 2,
+  "to": 2,
+  "alt": "넘어진 작은 둥근 탁자와 깨진 도자기 앵무새, 마룻바닥에 번진 얼룩, 거울 앞에서 가면 속으로 허우적거리는 소년",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same guest room, a moment later. A small round table lies overturned; on the floor two broken porcelain parrots and the shards of a small scent bottle, a dark stain spreading over the parquet. The same little boy Malte, in the mask, turban and huge yellow cloak, struggles before the green pier glass to get out of the costume; in the mirror the large masked stranger looks stronger than he. Draw only the people and things named here; no other people.",
+  "check": "웃는 하인들(시버센 등)은 이 그림엔 넣지 않는다. 피처럼 보이는 얼룩 금지(어두운 물 얼룩).",
+  "w": 1280,
+  "h": 853,
+  "src": "»daß ich einen kleinen, runden Tisch umgeworfen hatte« (164); »denn jetzt war er der Stärkere, und ich war der Spiegel« (165)"
+ },
+ {
+  "id": "ml0803",
+  "at": 3,
+  "to": 3,
+  "alt": "가을 아침, 울스고르 현관, 낯선 하인을 데리고 도착한 키 큰 외삼촌 크리스티안 브라에 백작과 그를 맞는 아버지, 계단 위에서 보는 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, an autumn morning at Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields), grey light in the entrance hall. Count Christian Brahe, Maman's only brother, has just arrived: a tall gentleman in a dark travelling coat, taller than the father and seemingly older, accompanied by a foreign-looking manservant carrying a bag. Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) stands facing him; the two men exchange a few words. the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) watches from the stairs. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "어머니의 병·죽음·시신은 그리지 않는다. 외삼촌의 터키 복무는 옷에 드러내지 않음(원문은 소문). 의사들도 이 그림엔 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war im Herbst, man sollte schon in die Stadt ziehen« (171); »Er kam eines Morgens an in Begleitung eines fremdartigen Dieners, und es überraschte mich, zu sehen, daß er größer war als Vater und scheinbar auch älter. Die beiden Herren wechselten sofort einige Worte« (172)"
+ },
+ {
+  "id": "ml0804",
+  "at": 4,
+  "to": 4,
+  "alt": "밤, 우르네클로스터의 화랑, 오른쪽엔 밤을 담은 창, 왼쪽엔 어두운 초상들, 촛불을 높이 든 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, night at Urnekloster, Count Brahe's old castle (an old Danish castle remembered in fragments: tower rooms, high-hung balconies, narrow round stairways, a long deep gallery of dark old portraits). The long, deep gallery: on the right, tall windows full of night; on the left, dark old portraits in a row, among them a king with a fine braided lovelock and broad cheek, a widow with a string of pearls, and several small girls with a bird on the hand, a little dog, a ball, fruit and flowers beside them. the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed) holds his candle up as high as he can, his arm tired, the candlelight lighting the pictures from below. Draw only the people and things named here; no other people.",
+  "check": "소년 혼자(에리크는 p5에). 초상 속 인물은 그림으로만(실제 사람처럼 움직이지 않게). 크리스티네의 초상은 없다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»hinaufging mit meinem Licht, das sich zu fürchten schien« (175); »Ich fühlte auf der rechten Seite die Fenster mit der Nacht, und links mußten die Bilder sein. Ich hob mein Licht so hoch ich konnte« (176); »Christian der Vierte mit der schön geflochtenen Cadenette« (177); »diese kleinen Mädchen, die einen Vogel auf der Hand trugen« (178)"
+ },
+ {
+  "id": "ml0805",
+  "at": 5,
+  "to": 5,
+  "alt": "어두운 화랑, 촛불을 불어 끄려고 눈썹을 치켜올리고 몸을 내민 에리크와 뒤로 물러서는 소년",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night in the gallery of Urnekloster, Count Brahe's old castle (an old Danish castle remembered in fragments: tower rooms, high-hung balconies, narrow round stairways, a long deep gallery of dark old portraits). little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed) leans forward into the small light, eyebrows raised high, about to blow out the candle held by the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed); the boy steps back. Darkness all around; only the candle flame and the two boys. Draw only the people and things named here; no other people.",
+  "check": "촛불이 꺼지기 직전. 다음 순간 어둠이므로 그림은 이 순간만. 공포 연출 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da blies er mir das Licht aus. Ich sah, wie er sich vorstreckte, ins Helle hinein, mit ganz hochgezogenen Augenbrauen. Dann wars dunkel. Ich trat unwillkürlich zurück« (187)"
+ },
+ {
+  "id": "ml0806",
+  "at": 6,
+  "to": 6,
+  "alt": "아침, 화가 앞에 앉아 초상을 그리게 하는 연보랏빛 벨벳 옷의 에리크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a morning at Urnekloster, Count Brahe's old castle (an old Danish castle remembered in fragments: tower rooms, high-hung balconies, narrow round stairways, a long deep gallery of dark old portraits), clear morning light from a window. little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed) sits for his portrait in a suit of heliotrope (pale violet) velvet, one hand perhaps resting lightly on a small table with nothing on it. A painter, seen only from behind, stands at an easel; the canvas is turned away. Draw only the people and things named here; no other people.",
+  "check": "화가의 모습은 원문에 없음 → 뒷모습만. 탁자 위는 비어 있음(원문 »nichts hinzuzulegen auf den Tisch«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Großvater hatte jemanden kommen lassen, der dich malte. Jeden Morgen eine Stunde« (206); »Du trugst einen Anzug von heliotropfarbenem Samt« »nichts hinzuzulegen auf den Tisch zu deiner Hand, die sich vielleicht ein wenig stützte« (207)"
+ }
+]

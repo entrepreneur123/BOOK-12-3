@@ -1,0 +1,98 @@
+[
+ {
+  "id": "bv0700",
+  "at": 0,
+  "to": 0,
+  "alt": "첫추위의 해 질 녘 거실 창가, 수놓던 천을 무릎에 놓고 창밖으로 지나가는 레옹의 그림자를 바라보는 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "Dusk at the start of the first cold weather, late autumn, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn sits in her armchair by the window, her chin in her left hand, her unfinished tapestry dropped on her knees, watching the pavement; outside, behind the thin window curtain, the shadow of Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn glides past on his way to the inn, not turning his head. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Dès les premiers froids, Emma quitta sa chambre pour habiter la salle, longue pièce à plafond bas … Assise dans son fauteuil, près de la fenêtre, elle voyait passer les gens du village sur le trottoir. Léon, deux fois par jour, allait de son étude au Lion d’or … au crépuscule, lorsque, le menton dans sa main gauche, elle avait abandonné sur ses genoux sa tapisserie commencée, souvent elle tressaillait à l’apparition de cette ombre glissant tout à coup.’(3675–3685). 오메 집 카드놀이·시 낭독은 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0701",
+  "at": 1,
+  "to": 1,
+  "alt": "눈 내리는 2월 일요일, 짓다 만 아마 방적 공장 앞에서 모자를 눈썹까지 눌러쓴 샤를을 돌아보는 엠마",
+  "tr": "dark",
+  "fx": "snow",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A Sunday afternoon in February, Normandy in the 1830s–40s, snow falling, the sun only a pale glare in the haze: half a league from Yonville in the valley, a long, unfinished square building with many small windows and the sky showing through its roof timbers, a bunch of straw and ears of wheat with tricolour ribbons flapping on the gable; around it a waste ground with heaps of sand and stones and a few rusty cogwheels. Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn in a greatcoat over his clothes talks and explains, Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn in a bonnet and winter cloak on his arm; she has turned her head toward Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, who stands with his cap pulled down to his eyebrows and his thick lips trembling with cold. A step away Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn, pale with cold, raises his blue eyes to the clouds. Behind them Justin, the pharmacist's apprentice, a thin, timid boy of about fifteen, in shirtsleeves and a coarse sacking apron; his features plain and simply drawn, in a coat, carries umbrellas on his shoulder, and two small children of the pharmacist play. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Ce fut un dimanche de février, une après-midi qu’il neigeait. Ils étaient tous, M. et madame Bovary, Homais et M. Léon, partis voir, à une demi-lieue d’Yonville, dans la vallée, une filature de lin … Napoléon et Athalie … Justin les accompagnait, portant des parapluies sur son épaule.’(3822–3827), 공장 3829–3836, ‘Il avait sa casquette enfoncée sur ses sourcils, et ses deux grosses lèvres tremblotaient’(3846–3847), 레옹 3853–3858. 해 원반은 그리지 않음(AI 티 목록) — 안개 속 흐린 빛만. 눈이 내림 → snow.",
+  "s": []
+ },
+ {
+  "id": "bv0702",
+  "at": 2,
+  "to": 2,
+  "alt": "해 질 녘 거실, 초록 상자에서 금실 반짝이는 알제리 스카프를 꺼내 펼쳐 보이는 포목상 뢰르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "The next day at nightfall, winter, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square, a lamp just lit. Monsieur Lheureux, the draper and moneylender, a middle-aged man with a fat, soft, beardless face tinted like weak liquorice water, white hair, small sharp black eyes, always standing half-bowed as if greeting or inviting, in a dark coat; his features plain and simply drawn, half bowed, has set down his hat with a crape band by the door and laid a green cardboard box of goods on the table; he unfolds before Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn three Algerian scarves of silk shot with gold threads that glitter in the lamplight. She sits looking at them, holding back. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Le lendemain, à la nuit tombante, elle reçut la visite du sieur Lheureux, marchand de nouveautés’(3905–3906), 외모 3909–3917, ‘Après avoir laissé à la porte son chapeau garni d’un crêpe, il posa sur la table un carton vert’(3919–3920), ‘trois écharpes algériennes’(3938). 등불은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0703",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 난롯가, 배에 손을 얹고 쉬는 샤를의 이마에 의자 등 너머로 입 맞추는 엠마, 그 모습을 보는 레옹",
+  "tr": "fade",
+  "fx": "embers:22,64",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "A winter evening after dinner, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square, a small wood fire burning in the fireplace. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn sits in the corner by the fire, both hands on his stomach, both feet on the andirons, his cheeks red from digestion, his eyes moist with happiness; little Berthe, a toddler of about two with chubby cheeks and big blue eyes, in a small dress and knitted bootees crawls on the rug. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, slim, leans over the back of his armchair to kiss his forehead. By the door Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn, come to visit, watches, hopeless. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘lorsque Léon le voyait au coin du feu, après le dîner, les deux mains sur son ventre, les deux pieds sur les chenets, la joue rougie par la digestion, les yeux humides de bonheur, avec l’enfant qui se traînait sur le tapis, et cette femme à taille mince qui par-dessus le dossier du fauteuil venait le baiser au front: — Quelle folie! se disait-il’(4076–4082). 난롯불 → embers.",
+  "s": []
+ },
+ {
+  "id": "bv0704",
+  "at": 4,
+  "to": 4,
+  "alt": "4월 초 삼종 기도 무렵 성당 묘지, 판석 위에서 구슬치기하는 아이들과 사제관에서 나오는 부르니지앵 신부를 만난 엠마",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "An evening at the beginning of April, Normandy in the 1830s–40s, a mild wind, the sun low, its long rays slanting: the little churchyard around Yonville church, its old flat gravestones forming a continuous pavement covered in fine dust; a few boys play marbles on the stones, others sit astride the low wall swinging their clogs through tall nettles; swallows dart in and out of their yellow nests under the tiles of the eaves; the long bell rope hangs down by the church door. the Abbé Bournisien, the parish priest, a broad-chested man with a red face and a bristly greying beard, in a worn black cassock shiny at the elbows and frayed at the hem, with grease and snuff stains down the buttons, and white bands; his features plain and simply drawn comes out of the creaking presbytery door with a torn catechism in his hand, and the boys scatter into the church. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a bonnet and light shawl, waits by the porch. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘On était au commencement d’avril, quand les primevères sont écloses’(4207), 아이들 ‘jouaient aux billes sur les dalles du cimetière. D’autres, à califourchon sur le mur … avec leurs sabots les grandes orties’(4239–4242), ‘Des hirondelles … rentraient vite dans leurs nids jaunes, sous les tuiles du larmier’(4250–4252), ‘la grosse corde qui, tombant des hauteurs du clocher’(4248–4249), ‘la porte du presbytère grinça, l’abbé Bournisien parut; les enfants, pêle-mêle, s’enfuirent dans l’église … un catéchisme en lambeaux’(4263–4268), 석양 4280. 집에서 베르트를 밀치는 대목은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0705",
+  "at": 5,
+  "to": 5,
+  "alt": "장터 기둥 뒤에 숨어 흰 집의 네 개 초록 덧창을 돌아보는 레옹, 커튼이 아무도 건드리지 않은 듯 천천히 흔들린다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "A grey afternoon in spring, Normandy in the 1830s–40s, heavy clouds gathering in the west, the trees in fresh green leaf: under the tiled roof of the Yonville market hall, Léon Dupuis, a notary's clerk of about twenty, slim and pale, with fair blond hair falling straight and neatly combed, blue eyes and carefully kept long fingernails, in a neat dark frock coat, a white shirt collar and a cravat; his features plain and simply drawn, a cap in his hand and a light overcoat over his arm, has stopped and hides behind one of the wooden posts, looking back across the empty square at the doctor's house at Yonville, a white house with four green slatted shutters on the square, a back door onto a lane, and behind it a garden running down to the river, where at the end, by the water, stands a wooden arbour with a bench of rough poles, seen from the square; in an upstairs window the long curtain has slipped from its hook and slowly moves its long folds as though no one were touching it. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Léon in the left foreground behind the post, the house at the right.",
+  "check": "‘Quand il fut sous les halles, il s’arrêta, et il se cacha derrière un pilier, afin de contempler une dernière fois cette maison blanche avec ses quatre jalousies vertes. Il crut voir une ombre derrière la fenêtre, dans la chambre; mais le rideau, se décrochant de la patère comme si personne n’y touchait, remua lentement ses longs plis obliques’(4665–4669), ‘— Il va pleuvoir, dit Emma. — J’ai un manteau’(4634–4636), 구름 ‘Ils s’amoncelaient au couchant du côté de Rouen’(4692). 비는 이 뒤에야 내림(4696) → fx 없음.",
+  "s": []
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml1100",
+  "at": 0,
+  "to": 0,
+  "alt": "아침, 도시 셋집의 안뜰 쪽 방, 높은 촛불 두 줄과 꽃들 사이로 서둘러 들어서는 두 의사, 그 앞에 선 말테와 늙은 시버센",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Copenhagen, around 1900, morning, a rented flat in the city: an oppressive room facing the courtyard, other people's windows opposite. Two rows of tall candles burn among many flowers at the left edge of the picture; what lies between the candle rows is outside the frame. Two doctors have just come in, a little hurried: the front one ducks his head to look over his spectacles, the other is a full-faced, fair young man. Malte (a slim young Danish man around 1900, a plain dark suit and overcoat, a short beard; his face kept small, simple and undetailed) stands facing them; Sieversen, the old housekeeper (an elderly Danish woman servant in a plain dark dress and apron; face kept simple and undetailed) stands by the door. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "죽은 아버지·관대·손·얼굴을 화면에 넣지 않는다(촛불 두 줄과 꽃만 화면 끝에). 11장 p0–p1 같은 아침, 같은 방.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er war aufgebahrt in einem Hofzimmer zwischen zwei Reihen hoher Kerzen. Der Geruch der Blumen« (300); »dieses bedrückende Zimmer, das Fenster gegenüber hatte« »Sieversen war alt geworden« »Dann traten, etwas überstürzt, zwei Herren herein: das waren die Ärzte. Der vordere senkte seinen Kopf mit einem Ruck ... um uns über seine Gläser fort anzusehen« (301); »Sein Kollege war ein voller, dünnschaliger, blonder Mensch« (302)"
+ },
+ {
+  "id": "ml1101",
+  "at": 1,
+  "to": 1,
+  "alt": "같은 방, 촛대들을 한쪽으로 비켜 놓은 자리와 닫힌 안쪽 문, 물러서 기다리는 말테",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same morning in the same courtyard room in Copenhagen. Several of the tall candlesticks have been pushed aside and stand crowded together near a closed inner door; their flames lean. Malte (a slim young Danish man around 1900, a plain dark suit and overcoat, a short beard; his face kept small, simple and undetailed) stands alone a few steps back by the window, waiting, his back half turned. No doctors and no body visible; only candles, the closed door and the waiting man. Draw only the people and things named here; no other people.",
+  "check": "심장 찌르기·기구·몸·피를 그리지 않는다(촛불과 닫힌 문까지만, 원칙). 같은 방(앞 그림과 같은 창·꽃).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich verneigte mich und trat zurück ... Jemand rückte auch schon die Kerzen beiseite« (305); »Nun war das Herz durchbohrt, unser Herz, das Herz unseres Geschlechts« (313)"
+ },
+ {
+  "id": "ml1102",
+  "at": 2,
+  "to": 2,
+  "alt": "셋집의 좁은 방, 책상과 큰 흰 타일 난로 사이를 오가며 묶인 편지 뭉치를 불에 넣는 말테와 손에 든 오래 접힌 종이 한 장",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Copenhagen, around 1900, daytime, the narrow rooms of the rented flat in Dronningens Tværgade. A large white tiled stove with its door open, fire inside; bundled packets of letters, tied with string, char at their edges in the flames. Malte (a slim young Danish man around 1900, a plain dark suit and overcoat, a short beard; his face kept small, simple and undetailed) stands between the writing desk and the stove, holding in his hand an old, long-folded, worn sheet of paper. Seen from the side. Draw only the people and things named here; no other people.",
+  "check": "불은 난로 안에만(불티 fx는 난로 문 위치에). 종이에 읽히는 글자 금지. 크리스티안 4세는 그리지 않음(종이 속 이야기).",
+  "w": 1280,
+  "h": 853,
+  "src": "»in Dronningens Tværgade zu, in den engen Zimmern« »Ich ging zwischen dem Schreibtisch und dem großen weißen Kachelofen hin und her und verbrannte die Papiere des Jägermeisters ... die kleinen Pakete waren zu fest verschnürt und verkohlten nur an den Rändern« (316); »Ganz innen in seiner Brieftasche befand sich ein Papier, seit lange gefaltet, mürbe, gebrochen in den Bügen« (317)"
+ },
+ {
+  "id": "ml1103",
+  "at": 3,
+  "to": 3,
+  "alt": "밤, 우연히 묵게 된 낯선 방, 촛불 하나 켜 놓고 침대에 일어나 앉아 버티는 말테와 검은 창",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Around 1900, night, one of those chance rented rooms in some city, plain and indifferent. A single candle burns on a small table as if in an empty room. Malte (a slim young Danish man around 1900, a plain dark suit and overcoat, a short beard; his face kept small, simple and undetailed) sits upright in the bed, holding himself up, looking toward the black window. No one else. Draw only the people and things named here; no other people.",
+  "check": "나폴리 전차의 처녀(죽어 가는 사람)는 그리지 않는다. 촛불 하나.",
+  "w": 1280,
+  "h": 853,
+  "src": "»da ich aufsaß vor Todesangst und mich daran klammerte, daß das Sitzen wenigstens noch etwas Lebendiges sei: daß Tote nicht saßen. Das war immer in einem von diesen zufälligen Zimmern« »Es brannte so vor sich hin, wie in einem leeren Zimmer. Meine letzte Hoffnung war dann immer das Fenster« (325)"
+ },
+ {
+  "id": "ml1104",
+  "at": 4,
+  "to": 4,
+  "alt": "페테르부르크의 하얀 8월 밤, 닫힌 창 밖으로 밝은 집들, 어두운 방의 말털 소파에 앉아 얼굴에 스치는 바람을 느끼는 하급 관리",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Saint Petersburg, around 1900, an August night that never grows dark: through a tightly closed window the houses opposite stay pale and bright. Inside, a dark, sparse room: on a horsehair sofa sits Nikolai Kusmitsch, a minor civil servant, a thin, modest man in a plain worn jacket, eyes wide open, as if feeling a draught on his face and hands though the window is shut. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "바람은 보이지 않게(커튼 날림 금지: 창은 꼭 닫힘). 말테는 이 그림에 없음(이웃의 이야기).",
+  "w": 1280,
+  "h": 853,
+  "src": "»die überwachen Häuser, die nicht aufhörten hell zu sein in den unwahrscheinlichen Augustnächten« (331); »auf dem Roßhaarsofa« (333); »Es wehte plötzlich an seinem Gesicht ... Das Fenster war fest verschlossen. Und wie er da so mit weiten Augen im dunkeln Zimmer saß« (337)"
+ },
+ {
+  "id": "ml1105",
+  "at": 5,
+  "to": 5,
+  "alt": "밤, 작은 호텔 꼭대기 층 복도 끝에 나란히 붙은 두 문, 옆방 문틈으로 새는 등불",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Around 1900, night in a small hotel: the end of a narrow top-floor corridor where two doors stand side by side, the last two on the floor. Under the neighbour's door a thin line of warm lamplight. The corridor is otherwise dark and empty, quiet. No people visible. Draw only the people and things named here; no other people.",
+  "check": "학생·어머니는 말테의 상상(»vielleicht«)이라 그리지 않는다. 깡통 뚜껑은 p6에.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in dem kleinen Hotel« »Unsere Türen waren die letzten« (343); »Sie saß neben dem Licht ... Nun begriff ich das leise Gehen draußen auf dem Gang« (345)"
+ },
+ {
+  "id": "ml1106",
+  "at": 6,
+  "to": 6,
+  "alt": "빈 옆방, 벽난로 선반 위 거울 앞에 놓인 둥근 깡통과 그 뚜껑",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Around 1900, the empty neighbouring hotel room, dim grey light. On the mantelpiece, in front of a mirror, stands a plain round tin with its lid set neatly on top; the mirror shows a second, deceptively similar tin behind it. Nothing else on the mantel; no people. Draw only the people and things named here; no other people.",
+  "check": "사물만. 성자를 유혹하는 옛 그림은 그리지 않는다(비유).",
+  "w": 1280,
+  "h": 853,
+  "src": "»den Deckel auf seine Büchse gesetzt, wie es sich gehört« »daß sie auf dem Kamin stehn, die beiden, die die Büchse ausmachen. Ja, sie stehn sogar vor dem Spiegel, so daß dahinter noch eine Büchse entsteht« (347)"
+ }
+]

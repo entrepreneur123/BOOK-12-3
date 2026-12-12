@@ -1,0 +1,143 @@
+[
+ {
+  "id": "bv0800",
+  "at": 0,
+  "to": 0,
+  "alt": "샤를의 진료실, 골상학 두상 아래서 어머니와 며느리 일을 의논하는 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A grey day, Normandy in the 1830s–40s, in Charles's small consulting room at Yonville: a desk, an office armchair, a plaster phrenological head on a shelf above. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn sits at the desk, his elbows on it, red-eyed, worried; Charles's mother, Madame Bovary senior, a stern, thin provincial woman of about fifty-five in a dark, plain dress and a white cap; her features plain and simply drawn, just arrived, stands beside him talking firmly, laying down the law. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Charles s’alla réfugier dans son cabinet; et il pleura, les deux coudes sur la table, assis dans son fauteuil de bureau, sous la tête phrénologique. Alors il écrivit à sa mère pour la prier de venir, et ils eurent ensemble de longues conférences au sujet d’Emma.’(4904–4910), 소설 구독 끊기(4931–4935). 엠마의 각혈(4899–4900)은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0801",
+  "at": 1,
+  "to": 1,
+  "alt": "장날 아침 창가에 팔꿈치를 괸 엠마의 눈에 들어온 초록 비로드 프록코트에 노란 장갑의 신사 로돌프",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.62,
+   0.55
+  ],
+  "scene": "A Wednesday morning, market day, in summer, Normandy in the 1830s–40s: seen over the shoulder of Emma Bovary, a slender young woman with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a yellow summer dress with four flounces, long in the waist and full in the skirt; her features plain and simply drawn, who leans her elbows on the sill of an open ground-floor window: the square of Yonville crowded with market carts tipped back with their shafts in the air, stalls, a throng of country people; through the crowd Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn walks toward the doctor's house, followed by a peasant walking with his head down. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Rodolphe at the right of centre in the square.",
+  "check": "‘Madame Bovary mère partit un mercredi, qui était jour de marché à Yonville. La Place, dès le matin, était encombrée par une file de charrettes qui, toutes à cul et les brancards en l’air’(4941–4945), ‘Emma était accoudée à sa fenêtre (elle s’y mettait souvent: la fenêtre, en province, remplace les théâtres et la promenade) … elle aperçut un monsieur vêtu d’une redingote de velours vert. Il était ganté de gants jaunes … suivi d’un paysan marchant la tête basse’(4962–4968), 노란 여름 드레스(5043–5044). 사혈·대야·쓰러진 쥐스탱은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0802",
+  "at": 2,
+  "to": 2,
+  "alt": "강 건너 포플러 아래 풀밭을 걷던 로돌프가 지팡이로 흙덩이를 내리친다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "scene": "Late morning in summer, Normandy in the 1830s–40s: the meadow on the far side of the little river at Yonville, under a row of tall poplars, the village roofs small behind across the water. Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn walks slowly through the grass on his way back to La Huchette, thinking, and brings his walking stick down to smash a clod of earth in front of him. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Il fut bientôt de l’autre côté de la rivière (c’était son chemin pour s’en retourner à la Huchette); et Emma l’aperçut dans la prairie, qui marchait sous les peupliers, se ralentissant de temps à autre, comme quelqu’un qui réfléchit.’(5093–5096), ‘— Oh! je l’aurai! s’écria-t-il en écrasant, d’un coup de bâton, une motte de terre devant lui.’(5132–5133)",
+  "s": []
+ },
+ {
+  "id": "bv0803",
+  "at": 3,
+  "to": 4,
+  "alt": "공진회 날 텅 빈 읍사무소 2층 회의실 창가, 나란히 앉은 로돌프와 엠마 아래로 단상과 군중",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.3,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.12,
+    0.42,
+    0.46,
+    0.8
+   ]
+  },
+  "scene": "A sunny summer afternoon, the day of the agricultural show, Normandy in the 1830s–40s: inside the empty council room on the first floor of the Yonville town hall, an oval table, a plaster bust of the king on a stand. At an open window Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn and Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a summer dress and a bonnet, sit side by side on stools, he leaning toward her, talking low. Through the window, below in the square: a platform with red armchairs where gentlemen in black coats sit, Monsieur Lieuvain, the government councillor, in a black official coat with the cross of the Legion of Honour, speaking on the platform; his features plain and simply drawn standing at the front reading a speech, flags, and the crowd of country people standing or sitting on chairs, all small. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Rodolphe and Emma at the window at the left; the platform below at the right.",
+  "check": "‘Rodolphe, avec madame Bovary, était monté au premier étage de la mairie, dans la salle des délibérations, et, comme elle était vide … Il prit trois tabourets autour de la table ovale, sous le buste du monarque, et, les ayant approchés de l’une des fenêtres, ils s’assirent l’un près de l’autre.’(5574–5579), 단상 ‘dans les fauteuils en utrecht rouge’(5544–5545), 군중 5556–5559, 참사관의 훈장(5950). 4문단: 손이 얽힘(‘mollement, sans effort, leurs doigts se confondirent’ 5906–5907) — 손만 가까이(shots 4).",
+  "s": [
+   [
+    0.28,
+    0.6
+   ]
+  ]
+ },
+ {
+  "id": "bv0805",
+  "at": 5,
+  "to": 5,
+  "alt": "단상에 오른 작은 노파 카트린 르루, 일에 굳어 반쯤 벌어진 두 손으로 은메달을 받는다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Late afternoon in summer, the agricultural show, Normandy in the 1830s–40s: on the wooden platform in the square of Yonville, before rows of well-fed gentlemen in black coats seated in red armchairs, flags behind them, Catherine Leroux, a small, timid old farm servant, shrunken in her poor clothes, in heavy wooden clogs, a long blue apron, a plain close-fitting cap and a red bodice whose sleeves show two long, knotted, work-hardened hands held half open, her thin face wrinkled like a withered apple, her pale gaze calm; her features plain and simply drawn stands motionless, not knowing whether to go forward or run away; Monsieur Lieuvain, the government councillor, in a black official coat with the cross of the Legion of Honour, speaking on the platform; his features plain and simply drawn holds out to her a small silver medal. The crowd below, small. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Catherine Leroux at the centre.",
+  "check": "‘on vit s’avancer sur l’estrade une petite vieille femme de maintien craintif’(5933–5934), 외모 5934–5944, ‘les drapeaux, … les tambours, … les messieurs en habit noir et … la croix d’honneur du Conseiller, elle demeurait tout immobile, ne sachant s’il fallait s’avancer ou s’enfuir … Ainsi se tenait, devant ces bourgeois épanouis, ce demi-siècle de servitude.’(5949–5954), 25프랑 은메달(원고). 시상 순서는 오후 늦게(정함).",
+  "s": []
+ },
+ {
+  "id": "bv0806",
+  "at": 6,
+  "to": 6,
+  "alt": "여섯 주 뒤 해 질 녘 거실, 홀로 있던 엠마가 들어선 로돌프를 보고 창백해진다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Dusk in autumn, six weeks later, Normandy in the 1830s–40s: the long, low-ceilinged ground-floor sitting room of the Yonville house, a branching coral on the mantelpiece against the mirror, an armchair and a work-table by the window that looks onto the pavement of the square; the little muslin curtains along the panes thicken the twilight, and a last ray of sun strikes the gilt of the barometer on the wall and sets glints in the mirror among the branches of the coral. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, alone, has risen from her chair and gone pale. Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn stands just inside the door, not sitting down. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Six semaines s’écoulèrent. Rodolphe ne revint pas. Un soir, enfin, il parut … en entrant dans la salle, il aperçut Emma pâlir. Elle était seule. Le jour tombait. Les petits rideaux de mousseline, le long des vitres, épaississaient le crépuscule, et la dorure du baromètre, sur qui frappait un rayon de soleil, étalait des feux dans la glace, entre les découpures du polypier. Rodolphe resta debout’(6111–6132). 기압계는 9장 5문단까지 벽에 온전함. 샤를은 뒤에 들어오니(6199) 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0807",
+  "at": 7,
+  "to": 7,
+  "alt": "10월 초 안개 낀 언덕 위, 멈춰 선 두 말과 승마복의 엠마, 호수처럼 김을 올리는 골짜기와 아주 작아 보이는 마을",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "scene": "Early October, Normandy in the 1830s–40s, a morning of mist: on the top of a hill above Yonville, at the edge of a fir wood with reddish soil, two saddled horses have just stopped side by side. On one sits Emma Bovary in a riding habit: a long black cloth riding skirt held up at the train, a fitted black jacket, a man's tall hat with a long blue veil falling obliquely to her hips, black boots and white stockings, a riding crop in her hand; her features plain and simply drawn, her long blue veil fallen back; on the other Rodolphe Boulanger, owner of the château of La Huchette, a robust, broad-shouldered man of thirty-four with dark hair and a moustache and a hard, assured look, in a green velvet frock coat, yellow gloves and stout leather gaiters; his features plain and simply drawn. Below them the whole valley looks like an immense pale lake steaming into the air, clumps of trees standing out like black rocks, the tall lines of poplars rising above the mist; through a gap in the vapour, far off, the tiny roofs of Yonville, the gardens by the water and the church tower. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The riders small at the left, the valley filling the right.",
+  "check": "‘en haut, tout à coup, les chevaux s’arrêtèrent, et son grand voile bleu retomba. On était aux premiers jours d’octobre. Il y avait du brouillard sur la campagne … on apercevait au loin les toits d’Yonville, avec les jardins au bord de l’eau, les cours, les murs, et le clocher de l’église … jamais ce pauvre village où elle vivait ne lui avait semblé si petit … toute la vallée paraissait un immense lac pâle, s’évaporant à l’air. Les massifs d’arbres … comme des rochers noirs; et les hautes lignes des peupliers, qui dépassaient la brume’(6281–6297), 붉은 흙과 전나무(6299–6303). 숲속 장면은 그리지 않음(민감).",
+  "s": []
+ },
+ {
+  "id": "bv0808",
+  "at": 8,
+  "to": 8,
+  "alt": "그날 밤 방 안, 촛불 곁 거울 속 제 얼굴에 놀라는 엠마",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "That night, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville, one candle burning: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in a white dressing jacket, her hair still dressed in smooth black bands, stands alone before the mirror, startled by her own face: her eyes seem larger, blacker, deeper than ever. Calm, still. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Mais, en s’apercevant dans la glace, elle s’étonna de son visage. Jamais elle n’avait eu les yeux si grands, si noirs, ni d’une telle profondeur.’(6480–6481), ‘— J’ai un amant! un amant!’(원고 인용). 라 위셰트로 달려가는 새벽은 이 컷에 넣지 않음.",
+  "s": []
+ }
+]
