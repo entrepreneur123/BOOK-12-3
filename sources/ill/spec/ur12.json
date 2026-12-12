@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ur1200",
+  "at": 0,
+  "to": 0,
+  "alt": "일요일 햇빛 속 골목을 걷는 나들이옷의 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Sunday, a sunny October noon, a quiet festive street of the little town, houses with benches in the sun. {{hans}} [state hans_sunday: thin pale youth in his brushed Sunday clothes, white shirt collar, a hat] walks along, hands still marked from work. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Als Hans bei dem schönen Sonnenschein durch die Gassen schlenderte, hatte er seit Monaten zum erstenmal wieder eine Freude am Sonntag« »in ausgebürsteten Sonntagskleidern«"
+ },
+ {
+  "id": "ur1201",
+  "at": 1,
+  "to": 1,
+  "alt": "강을 따라 난 시골길, 잎 진 가로수 아래 비엘라흐로 걸어가는 네 젊은이",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A still, clear October Sunday afternoon: the river glittering blue, gold and white, nearly leafless maples and acacias along the road, mild October sun, cloudless pale-blue sky. Four young men walk down the country road along the river: {{hans}} [state hans_sunday: thin pale youth in his brushed Sunday clothes, white shirt collar, a hat], {{august}} [state august_apprentice, in Sunday clothes, smoking a cigar], {{journeyman_frankfurt}}, and {{journeyman_other}}. Only these four. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Spiegel des Flusses flimmerte blau, gold und weiß, durch die fast ganz entblätterten Ahorne und Akazien der Straßenalleen wärmte eine milde Oktobersonne herab, der hohe Himmel war wolkenlos hellblau« »so seien sie wenigstens vier Leute«"
+ },
+ {
+  "id": "ur1202",
+  "at": 2,
+  "to": 2,
+  "alt": "‘닻’ 주점 뜰의 아카시아와 철망 담쟁이 아래, 맥주잔을 내려놓으며 한 잔 더를 외치는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon sun in the garden of the Anker inn at Bielach: a modern brick cube with too many windows and colourful tin advertising signs, one acacia tree and a large wire trellis half overgrown with wild vine. The four sit at a table with beer glasses: {{hans}} [state hans_sunday: thin pale youth in his brushed Sunday clothes, white shirt collar, a hat] sets his empty glass down hard and calls out; {{august}}, {{journeyman_frankfurt}} and {{journeyman_other}} laugh. A waitress in town clothes. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Garten bestand aus einem Akazienbaum und aus einem großen Drahtgitter, das von wildem Wein einstweilen zur Hälfte überwachsen war« »ein moderner Backsteinwürfel mit zu vielen Fenstern ... farbigen Reklameschildern aus Blech« »einer städtisch angezogenen Kellnerin« »Noch eins, Fräulein!«"
+ },
+ {
+  "id": "ur1203",
+  "at": 3,
+  "to": 3,
+  "alt": "어둑한 갈색 술집, 박새 새장과 병맥주, 한스의 머리를 쓰다듬는 키 큰 주인 딸",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late afternoon in the old brown taproom of the Scharfes Eck: firm broad wall benches, an old-fashioned sideboard and a huge stove fading into half-darkness, a big wooden-barred cage with two titmice and a branch of red rowan berries pushed in. Bottles of beer on the table. {{innkeepers_daughter}} sets down a new bottle and quickly strokes {{hans}} [state hans_sunday: thin pale youth in his brushed Sunday clothes, white shirt collar, a hat]'s hair; {{august}}, {{journeyman_frankfurt}} and {{journeyman_other}} at the table. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es saß sich dämmerig und bequem in der alten braunen Wirtsstube auf den festen, breiten Wandbänken. Die altmodische Kredenz und der riesige Ofen verschwanden im Halbdunkel, in einem großen Käfig mit Holzstäben flatterten zwei Meisen« »fuhr ihm schnell mit der Hand übers Haar«"
+ },
+ {
+  "id": "ur1204",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁 햇살 속 마을을 혼자 비틀거리며 벗어나는 한스, 비뚤게 도는 듯한 집과 울타리",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening light, dazzling low sun, the edge of the village of Bielach with red-tiled and silver-grey thatched roofs among autumn-coloured fruit trees, dark mountain forest behind. {{hans}} [state hans_sunday: thin pale youth in his brushed Sunday clothes, white shirt collar, a hat] [hat pushed askew] staggers alone out of the village; houses, fences and gardens seem to turn crookedly past him. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»vom hellen Abendlicht geblendet« »Allein taumelte er die Vortreppe hinab und kam, er wußte nicht wie, zum Dorf hinaus. Häuser, Zäune und Gärten drehten sich schief und wirr an ihm vorüber« »Das Dorf lag mit roten Ziegeldächern und silbergrauen Strohdächern zwischen herbstfarbige Obstbäume gebettet, rückwärts vom dunklen Bergwalde überragt«"
+ },
+ {
+  "id": "ur1205",
+  "at": 5,
+  "to": 5,
+  "alt": "해 질 녘 젖은 풀밭, 사과나무 아래 홀로 누운 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dusk falling, autumn. A damp meadow below the village, a lone apple tree. {{hans}} [state hans_sunday: thin pale youth in his brushed Sunday clothes, white shirt collar, a hat] lies in the grass under the apple tree, seen from some distance, face hidden in his arm, hat beside him. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Unter einem Apfelbaum legte er sich in die feuchte Wiese« »Nach einer Stunde, es dunkelte schon«"
+ },
+ {
+  "id": "ur1206",
+  "at": 6,
+  "to": 6,
+  "alt": "차고 푸르스름한 가을밤, 아무도 없는 골짜기의 검은 강",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A cold, bluish autumn night, pale moonlight. The dark river flowing quietly down the valley between black fir hills; an empty bank with willows. No person, no body, nothing in the water. Calm and still. Draw only the people and things named here; no other people.",
+  "check": "죽음 장면: 사람·몸을 그리지 않는다. 빈 강과 밤뿐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die kalte, bläuliche Herbstnacht« »Nacht und Mondblässe so voll Frieden und tiefer Rast« »im dunklen Flusse talabwärts«"
+ },
+ {
+  "id": "ur1207",
+  "at": 7,
+  "to": 7,
+  "alt": "맑은 날 묘지, 프록코트에 실크해트를 쓰고 무덤가에서 수군거리는 선생들과 교장, 목사",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A bright day, churchyard of the little town. At an open grave, seen from a respectful distance: the teachers, {{rektor}} and {{pastor}} [as defined in ur01–ur03], all in frock coats and solemn top hats, stand a moment whispering to one another; the Latin teacher looks especially melancholy. No coffin shown open. Draw only the people and things named here; no other people.",
+  "check": "관이 열려 있거나 시신이 보이지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie erschienen sämtlich in Gehröcken und feierlichen Zylindern, begleiteten den Leichenzug und blieben am Grabe einen Augenblick stehen, untereinander flüsternd. Der Lateinlehrer sah besonders melancholisch aus«"
+ },
+ {
+  "id": "ur1208",
+  "at": 8,
+  "to": 8,
+  "alt": "묘지 문으로 떠나는 프록코트들, 푸른 하늘과 반짝이는 강, 아버지의 팔을 잡는 플라이크",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A cheerful blue sky spread over the little town; the river glittering in the valley; fir mountains softly blue in the distance. By the grave, seen from behind: {{flaig}} takes the arm of {{father}} [in black mourning clothes]; old {{anna}} stands near them weeping. Far off, a few frock coats leave through the churchyard gate. Only these. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Über dem Städtchen war ein fröhlich blauer Himmel ausgespannt, im Tale glitzerte der Fluß, die Tannenberge blauten weich und sehnlich in die Weite« »Der Schuhmacher deutete den durchs Kirchhoftor abziehenden Gehröcken nach« »nahm des Mannes Arm« »der alten Anna, die ununterbrochen heulte«"
+ }
+]
