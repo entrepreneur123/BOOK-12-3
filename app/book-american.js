@@ -636,6 +636,11 @@ window.BOOK = {
    "bgm": "amr_coppelia"
   },
   {
+   "t": "#3a3340",
+   "fx": "",
+   "bgm": "amr_coppelia"
+  },
+  {
    "t": "#3b352c",
    "fx": "",
    "bgm": "amr_estud"
