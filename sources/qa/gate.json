@@ -1,13 +1,6 @@
 {
  "_": "책 관문(scripts/qa/book_gate.py) 설정. waive: 책 → [기준, 이유, 맡은 세션] — 고치면 반드시 지운다. music_basis: \"책:곡\" → 1925년 이전 녹음이 아닌데 쓸 수 있는 근거(출처로 확인한 것만).",
  "waive": {
-  "demian": [
-   [
-    "read_ease",
-    "12-12 친절한 초반 다시 쓰는 중(_rework-friendly.md)",
-    "session_01CHbyEtW1K9xgsUNknt6aca"
-   ]
-  ]
  },
  "music_basis": {
   "gatsby:gb_entertainer": "FMA 곡 페이지 “Public Domain Mark 1.0”·파일 ID3 저작권 태그 PD Mark. 1900년대 자동 피아노 롤을 녹음한 사람(tomrjim·Jonathan Aizen, 앨범 설명)이 올리며 표시. 롤 연주 자체는 1925년 이전. 같은 파일이 Wikimedia Commons에 {{cc-zero}}",
