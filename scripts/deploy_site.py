@@ -260,6 +260,16 @@ def r2_put(key, path, tries=6):
     raise SystemExit(f'R2 올리기 실패 {key}: {err}')
 
 
+def r2_get(key):
+    """R2 객체 하나를 받아 바이트로(없으면 None). 다른 세션이 배포한 판의 목록(paths/<rel>.json)을 점검할 때 쓴다."""
+    req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/{urllib.parse.quote(key)}', headers={'Authorization': 'Bearer proxy-injected'})
+    try:
+        with urllib.request.urlopen(req, context=ctx, timeout=120) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return None
+        raise
+
 def shared_qa_key(qa_file):
     """점검 열쇠는 세션마다 새로 만들면 서로의 열쇠를 무효로 만든다 → R2의 _qa/key(서버가 내주지 않는 곳)에 하나만 두고 모두 같이 쓴다."""
     req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/_qa/key', headers={'Authorization': 'Bearer proxy-injected'})

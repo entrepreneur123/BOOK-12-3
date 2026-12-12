@@ -21,7 +21,14 @@ def get(path, extra=None):
         return e.code, dict(e.headers), e.read()
 st, h, b = get('/api/release'); rel = json.loads(b)
 print('release', rel['rel'], len(rel['books']), '권', st)
-pmap = json.loads(open(f'{R}/build/r2/paths/{rel["rel"]}.json').read())
+_pf = f'{R}/build/r2/paths/{rel["rel"]}.json'
+if os.path.exists(_pf):
+    pmap = json.loads(open(_pf).read())
+else:   # 다른 세션이 배포한 판: 목록을 R2에서 받는다
+    import deploy_site as d
+    raw = d.r2_get(f'paths/{rel["rel"]}.json')
+    if raw is None: raise SystemExit(f'paths/{rel["rel"]}.json 이 R2에 없음')
+    pmap = json.loads(raw)
 items = list(pmap.items())
 if '--sample' in sys.argv:
     random.seed(1); items = random.sample(items, int(sys.argv[sys.argv.index('--sample') + 1]))
