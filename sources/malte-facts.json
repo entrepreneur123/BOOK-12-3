@@ -1,0 +1,100 @@
+{
+ "_doc": "『말테의 수기』 after.facts·책 소개의 바깥 사실 근거(2026-12-12 확인, 스크래치 facts_check.md 요약).",
+ "items": [
+  {
+   "fact": "초판: 1910년 라이프치히 인젤 출판사, 두 권(‘Erstes/Zweites Bändchen’, 191·186쪽), 인쇄 Fr. Richter. 출간 월은 확인하지 못함(쓰지 않음).",
+   "src": [
+    "https://www.digitale-sammlungen.de/view/bsb00087913",
+    "https://www.digitale-sammlungen.de/view/bsb00087914",
+    "https://de.wikisource.org/wiki/Rainer_Maria_Rilke",
+    "https://en.wikipedia.org/wiki/The_Notebooks_of_Malte_Laurids_Brigge"
+   ]
+  },
+  {
+   "fact": "1904년 집필 시작, 1910년 1월 완성(라이프치히에서 인쇄용 원고 받아쓰기).",
+   "src": [
+    "https://de.wikipedia.org/wiki/Rainer_Maria_Rilke",
+    "https://library.oapen.org/bitstream/20.500.12657/39851/1/9781469656816_WEB.pdf",
+    "https://publikationen.ub.uni-frankfurt.de/opus4/files/57307/23_Rilke.pdf"
+   ]
+  },
+  {
+   "fact": "두 권의 경계: 1권은 일각수 융단 묘사(»… Abelone, ich bilde mir ein, du bist da …«, 1권 191쪽)로 끝나고, 2권 1쪽은 »Nun sind auch die Teppiche der Dame à la Licorne nicht mehr in dem alten Schloß von Boussac.«로 시작. 원작에는 장 제목·번호가 없음.",
+   "src": [
+    "https://api.digitale-sammlungen.de/ocr/bsb00087913/201",
+    "https://api.digitale-sammlungen.de/ocr/bsb00087914/11"
+   ]
+  },
+  {
+   "fact": "PG #2188은 어느 판을 옮겼는지 밝히지 않음(Release May 1, 2000; updated April 3, 2015).",
+   "src": [
+    "https://www.gutenberg.org/ebooks/2188"
+   ]
+  },
+  {
+   "fact": "이 책의 원문 인용 207개 모두 1910년 첫 판(MDZ 스캔·OCR)과 대조해 일치. 다른 것은 PG의 철자뿐: PG ‘giebt’(1910 ‘gibt’), PG ‘Francs’(1910 ‘Franks’) 등.",
+   "src": [
+    "https://www.digitale-sammlungen.de/view/bsb00087913",
+    "https://www.digitale-sammlungen.de/view/bsb00087914"
+   ]
+  },
+  {
+   "fact": "PG 첫머리의 제사(»Ich sehe seit einer Weile …« / »Diese Aufzeichnungen …« R.M.R, ‘Aus den Briefen vom Februar 1912’)는 소설의 일부가 아님: 1910년 1권은 표제지 다음 1쪽이 곧바로 머리말로 시작. 어느 편지인지는 확인하지 못함.",
+   "src": [
+    "https://www.digitale-sammlungen.de/view/bsb00087913"
+   ]
+  },
+  {
+   "fact": "첫 기록의 머리말은 1910년 판에서 ‘11. September, rue Toullier.’(PG는 ‘II. September, rue Toallier.’로 잘못 옮김).",
+   "src": [
+    "https://api.digitale-sammlungen.de/ocr/bsb00087913/11",
+    "https://suitefrancaise.labcd.unipi.it/wp-content/uploads/2024/12/10.-La-formation-de-Rilke.pdf"
+   ]
+  },
+  {
+   "fact": "릴케는 1902년 8월 파리로 왔고, 첫 숙소는 툴리에 거리 11번지의 작은 방(1902년 8월 말~10월 초).",
+   "src": [
+    "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke",
+    "https://suitefrancaise.labcd.unipi.it/wp-content/uploads/2024/12/10.-La-formation-de-Rilke.pdf",
+    "https://library.oapen.org/bitstream/20.500.12657/39851/1/9781469656816_WEB.pdf"
+   ]
+  },
+  {
+   "fact": "1905~1906년 약 여덟 달 로댕의 비서, 1906년 5월 로댕이 갑자기 끝냄.",
+   "src": [
+    "https://de.wikipedia.org/wiki/Rainer_Maria_Rilke"
+   ]
+  },
+  {
+   "fact": "릴케는 1875년 12월 4일 프라하에서 태어나 1926년 12월 29일 스위스 몽트뢰 위 글리옹의 발몽 요양원에서 죽음.",
+   "src": [
+    "https://de.wikipedia.org/wiki/Rainer_Maria_Rilke",
+    "https://en.wikipedia.org/wiki/Rainer_Maria_Rilke"
+   ]
+  },
+  {
+   "fact": "말테를 덴마크 사람으로 만든 까닭: 훌레비치(폴란드어 번역자)에게 보낸 편지 — 스칸디나비아의 분위기에서만 유령이 일어날 수 있는 일들 가운데 놓인다고. Small p. 7·47.",
+   "src": [
+    "https://library.oapen.org/bitstream/20.500.12657/39851/1/9781469656816_WEB.pdf"
+   ]
+  },
+  {
+   "fact": "이름 없는 인물들: 석고 가면의 음악가 = 베토벤(Small 779,2f), 극작가 = 입센(Small 782,20·785,22f, 릴케의 훌레비치 편지), 비극 여배우 = 엘레오노라 두세(Small 923,1).",
+   "src": [
+    "https://library.oapen.org/bitstream/20.500.12657/39851/1/9781469656816_WEB.pdf"
+   ]
+  },
+  {
+   "fact": "탕자 이야기는 루카 15장의 비유를 바꿔 쓴 것, 앙드레 지드 『돌아온 탕자』(1907)가 자극(Small 938,14f).",
+   "src": [
+    "https://library.oapen.org/bitstream/20.500.12657/39851/1/9781469656816_WEB.pdf"
+   ]
+  },
+  {
+   "fact": "저작권: 릴케 1926년 사망 → 한국(1962년 이전 사망)·EU(1996년 말)·미국(1931년 이전 발행) 모두 보호 만료.",
+   "src": [
+    "https://de.wikipedia.org/wiki/Rainer_Maria_Rilke"
+   ]
+  }
+ ]
+}
