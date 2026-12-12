@@ -1,0 +1,104 @@
+[
+ {
+  "id": "tm0800",
+  "at": 0,
+  "to": 0,
+  "alt": "눈이 녹아 물이 흐르는 정원, 문 앞에 선 마차. 내리자마자 투덜대는 붉은 얼굴의 남편과 그를 맞는 창백한 의사. 위층 한 창에는 커튼이 드리워 있다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Early March, a mild thaw: the snow is melting everywhere, eaves dripping, puddles and wet patches on the gravel paths, the garden beds still under straw mats. Wide view of the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky from the garden. One upstairs window has its curtain drawn. At the wooden gate on the road stands a carriage. On the path inside the gate, just arrived, Herr Klöterjahn (a broad, strong, short-legged merchant of middle height with a full red face, watery-blue eyes with very pale blond lashes, wide nostrils, moist lips and blond English side-whiskers, dressed entirely in the English fashion with roomy, comfortable English trousers; face drawn simply in a few lines, not glamorous), in a travelling coat, gesturing and complaining, facing Doktor Müller (a quiet, pale, unremarkable, melancholy doctor, plainly dressed in a dark suit of about 1900; face drawn simply in a few lines, not glamorous), who stands quietly with his hands clasped. No other people. Wide view, the two men small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문에 그가 의사와 말하는 곳은 정해져 있지 않음(마차에서 내려 커피를 청함) — 정원 길로 둠. 각혈은 그리지 않고 커튼 친 창으로만",
+  "w": 1280,
+  "h": 853,
+  "src": "T9 »Am 27., einem Tauwettertage, an dem alles sich erweichte, tropfte, plantschte, floß«; »Und siehe, Herr Klöterjahn erschien … Er stieg aus dem Wagen«; »Ich sehe auf mein Geld, mein Herr«; T12 »einem verhängten Fenster«"
+ },
+ {
+  "id": "tm0801",
+  "at": 1,
+  "to": 1,
+  "alt": "빨강·금빛·체크무늬로 휘감은 풍만한 하녀가 통통한 아기를 안고 정원 길을 걸어온다. 위층 창가에서 검은 옷의 작가가 내려다본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Same thawing day, wet and dripping, mild grey light. Closer view of the garden path in front of the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky. Walking towards the house from the carriage, the nursemaid (a buxom woman dressed all in red, tartan and gold braid, her red forearm bare; face drawn simply in a few lines, not glamorous), carrying on her bare arm little Anton (a fat, rosy-and-white, very healthy baby of about ten months, clean and freshly dressed), who is screaming lustily. Above, in an upper-floor window of the house, a dark figure looks down: Detlev Spinell (a tall, stately dark-haired man in his early thirties whose hair is already greying at the temples, with a round, white, slightly puffy, beardless boyish face, soft fawn-brown eyes, a short fleshy nose and unusually large feet; in a long black frock coat and a waistcoat dotted with colour; face drawn simply in a few lines, not glamorous), small, behind the glass. No other people. The maid and baby middle-sized at the lower left, the window small at the upper right. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "T9 »eine üppige, ganz in Rot, Schottisch und Gold gehüllte Person … auf ihrem Arme Anton Klöterjahn den Jüngeren … schrie«; »Vom Fenster seines Zimmers aus hatte der Schriftsteller Spinell die Ankunft des jungen Klöterjahn beobachtet … während er vom Wagen ins Haus getragen wurde«"
+ },
+ {
+  "id": "tm0802",
+  "at": 2,
+  "to": 3,
+  "alt": "노란 커튼이 드리운 방, 누런 어스름 속 책상에 몸을 숙이고 편지를 쓰는 작가. 사자 머리 서랍장과 작은 네모 거울",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "3": [
+    0.33,
+    0.42,
+    0.68,
+    0.82
+   ]
+  },
+  "scene": "Daytime, but the room is in a yellowish dusk because of the drawn yellow curtain. Inside Spinell's room at Einfried: old-fashioned, plain and distinguished, a massive chest of drawers mounted with metal lion heads, a tall wall mirror made of many small square panes set in lead, a bare bluish-lacquered floor with no carpet on which the stiff legs of the furniture cast clear shadows, a sofa, and a large writing desk near the window with a yellow curtain drawn across the window. At the large writing desk near the curtained window sits Detlev Spinell (a tall, stately dark-haired man in his early thirties whose hair is already greying at the temples, with a round, white, slightly puffy, beardless boyish face, soft fawn-brown eyes, a short fleshy nose and unusually large feet; in a long black frock coat and a waistcoat dotted with colour; face drawn simply in a few lines, not glamorous), bent over a big sheet of writing paper covered with small neat handwriting (illegible, no letters readable), a pen in his hand, one finger twisting a downy hair on his cheek, gazing into the air. No other people. Wide view of the room, the writer middle-sized, the yellow light filling the room. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "3문단 대상 = 책상 위 편지와 손(봉투에 담기 직전). 편지의 일곱 처녀 장면은 7장 tm0701 정원과 같은 곳이라 다시 그리지 않음",
+  "w": 1280,
+  "h": 853,
+  "src": "T10 »vor welches der Romancier einen gelben Vorhang gezogen hatte … In gelblicher Dämmerung saß er über die Platte des Sekretärs gebeugt und schrieb … Ein großer, starker Bogen … kleinen, sorgfältig gemalten und überaus reinlichen Handschrift«"
+ },
+ {
+  "id": "tm0804",
+  "at": 4,
+  "to": 4,
+  "alt": "같은 방, 편지를 움켜쥐고 고함치는 붉은 얼굴의 남편과 꼿꼿이 선 작가. 열린 문간에 손수건을 입에 댄 늙은 부인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Four o'clock in the afternoon, early spring, the yellow curtain still drawn, the room in yellowish light. Inside Spinell's room at Einfried: old-fashioned, plain and distinguished, a massive chest of drawers mounted with metal lion heads, a tall wall mirror made of many small square panes set in lead, a bare bluish-lacquered floor with no carpet on which the stiff legs of the furniture cast clear shadows, a sofa, and a large writing desk near the window with a yellow curtain drawn across the window; his own novel lies open on the sofa. In the middle of the room stands Herr Klöterjahn (a broad, strong, short-legged merchant of middle height with a full red face, watery-blue eyes with very pale blond lashes, wide nostrils, moist lips and blond English side-whiskers, dressed entirely in the English fashion with roomy, comfortable English trousers; face drawn simply in a few lines, not glamorous), his face furiously red, the crumpled big sheet of the letter in his left hand, jabbing the air with his right forefinger. Facing him, standing stiffly upright, Detlev Spinell (a tall, stately dark-haired man in his early thirties whose hair is already greying at the temples, with a round, white, slightly puffy, beardless boyish face, soft fawn-brown eyes, a short fleshy nose and unusually large feet; in a long black frock coat and a waistcoat dotted with colour; face drawn simply in a few lines, not glamorous). In the open doorway at the back appears Frau Spatz (an elderly lady who is hard of hearing, plainly dressed in dark clothes of about 1900; face drawn simply in a few lines, not glamorous), holding her handkerchief to her mouth. No other people. Middle-distance interior view, three figures. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "눈물은 그리지 않음(손수건만). 각혈 장면은 그리지 않음",
+  "w": 1280,
+  "h": 853,
+  "src": "T11 »Es war vier Uhr am Nachmittage … saß Herr Spinell auf dem Sofa und las in seinem eigenen Roman … hielt den großen, reinlich beschriebenen Bogen mit der linken Hand empor … stach beständig mit dem rechten Zeigefinger in die Luft … Die Rätin Spatz stand draußen. Sie hielt ihr Schnupftuch vor den Mund«"
+ },
+ {
+  "id": "tm0805",
+  "at": 5,
+  "to": 5,
+  "alt": "봄빛 금빛 오후의 정원 길, 유모차를 미는 빨간 옷의 하녀와 딸랑이를 쳐드는 흰 모자의 아기. 돌아서 가는 검은 옷의 작가",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Early spring, late afternoon: the snow is gone, the beds still under straw mats, trees and shrubs still bare, the gravel paths with a few damp patches; rich, low golden light and strong shadows, the dark branches sharp against a bright sky streaked with two thin clouds. Wide view of the garden of the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky with its grottoes and arbours. On the path, upright and facing us, the nursemaid (a buxom woman dressed all in red, tartan and gold braid, her red forearm bare; face drawn simply in a few lines, not glamorous), her right hand on her hip, with her left hand rocking a dainty little pram in which sits little Anton (a fat, rosy, very healthy baby in a white fleece jacket and a big white hat, sitting among cushions, holding up a bone teething ring and a tin rattle), laughing with his mouth wide open and holding the ring and rattle up into the light. In the foreground, already turned away and walking off with stiff, deliberately slow steps, his hands behind his back, Detlev Spinell (a tall, stately dark-haired man in his early thirties whose hair is already greying at the temples, with a round, white, slightly puffy, beardless boyish face, soft fawn-brown eyes, a short fleshy nose and unusually large feet; in a long black frock coat and a waistcoat dotted with colour; face drawn simply in a few lines, not glamorous) in a hat. No other people. Wide garden view, all figures small to middle size; the sun itself is hidden behind trees outside the picture. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문은 해 원반과 후광(Gloriole)을 그리지만 AI 티 목록(해 원반·후광 금지)에 따라 해는 화면 밖, 금빛 빛만",
+  "w": 1280,
+  "h": 853,
+  "src": "T12 »Noch waren die Beete mit Matten bedeckt, und Bäume und Sträucher waren noch nackt; aber der Schnee war fort … sattem, goldigem Licht, und das dunkle Geäst der Bäume stand scharf … Durchzogen von zwei schmalen, erleuchteten Wolkenstreifen … eine üppige, ganz in Rot, Gold und Schottisch gekleidete Person, die ihre Rechte in die schwellende Hüfte stemmte und mit der Linken ein grazil geformtes Wägelchen … So nahm er den Hut«"
+ }
+]

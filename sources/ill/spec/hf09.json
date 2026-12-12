@@ -19,7 +19,7 @@
   "id": "hf0901",
   "at": 1,
   "to": 1,
-  "alt": "숲 덤불 뒤, 총을 든 벅과 묻는 헉, 멀리 모자 없이 말을 타고 가는 젊은이",
+  "alt": "옥수수 광 옆 나무 밑, 둘이서만 이야기하는 벅과 헉",
   "tr": "fade",
   "fx": "",
   "amb": "",
@@ -28,8 +28,8 @@
    0.5
   ],
   "s": [],
-  "scene": "Daytime in thin woods. Buck, a boy of about thirteen or fourteen, a little bigger than Huck, plainly dressed, stands behind a bush holding a gun, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers stands beside him asking him something. Far off between the trees a young man on horseback, hatless, rides away. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
-  "check": "쏘는 순간은 그리지 않음. 하니 셰퍼드슨은 원문의 말 탄 젊은이로만."
+  "scene": "Daytime under the trees down by the corn-cribs of the Grangerford place, the two boys by themselves. Buck, a boy of about thirteen or fourteen, a little bigger than Huck, plainly dressed, answers carelessly, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers asks him earnestly. Nobody else in sight. Foreground grass suggested with a few strokes and left unfinished towards the edges. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "총을 쏘는 장면은 그리지 않음. 원작대로 집에 돌아온 뒤 옥수수 광 옆에서 묻는 장면."
  },
  {
   "id": "hf0902",

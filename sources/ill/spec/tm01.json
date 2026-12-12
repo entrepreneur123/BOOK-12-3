@@ -1,0 +1,142 @@
+[
+ {
+  "id": "tm0100",
+  "at": 0,
+  "to": 0,
+  "alt": "겨울 정오, 박공지붕 골목의 학교 문에서 쏟아져 나오는 아이들과 차도에서 기다리던 토니오",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. Wide view of a street in the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate: a paved schoolyard behind a latticed school gate, the old school building behind, gabled houses along the street. A crowd of schoolboys pours out of the gate and divides left and right: big boys with their bundles of books pressed against the left shoulder, rowing against the wind with the right arm; small boys trotting so that the icy slush splashes. In the middle ground, waiting on the roadway, Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder), smiling, stepping towards the gate; at the gate, among a few other boys, Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder). The two friends fairly small in the wide street. Draw only the people and things named here; no other people.",
+  "check": "fx snow = 원전의 ‘무른 우박(weicher Hagel)’. 입자는 작고 드물게, 젖은 진눈깨비처럼. 하늘의 해는 원반으로 그리지 않음(구름 뒤 젖빛). 효과 없음: 원문은 얼음도 눈도 아닌 무른 우박(»nicht Eis, nicht Schnee«)이라 눈 입자를 쓰지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Wintersonne stand nur als armer Schein, milchig und matt hinter Wolkenschichten über der engen Stadt. Naß und zugig war's in den giebeligen Gassen, und manchmal fiel eine Art von weichem Hagel, nicht Eis, nicht Schnee.« »Über den gepflasterten Hof und heraus aus der Gatterpforte strömten die Scharen der Befreiten« »der lange auf dem Fahrdamm gewartet hatte«"
+ },
+ {
+  "id": "tm0101",
+  "at": 1,
+  "to": 2,
+  "alt": "곡물 자루를 실은 마차가 지나는 젖은 거리, 팔짱을 끼고 걷는 열네 살의 두 소년",
+  "tr": "slide",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.62,
+   0.45
+  ],
+  "shots": {
+   "2": [
+    0.5,
+    0.18,
+    0.92,
+    0.72
+   ]
+  },
+  "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. A wet, windy street of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate at noon. On the left a heavy horse-drawn wagon loaded with grain sacks, each sack printed with a broad dark band (no legible letters). On the right half, walking towards the viewer side by side, Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder) and Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder); Hans has just slipped his arm under Tonio's and looks down at the pavement as he speaks; Tonio, silent, holds his head tilted to one side, looking into the distance. Both boys at middle distance, full figures, occupying the right half of the picture. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Getreidesäcke mit dem breiten schwarzen Firmendruck man Tag für Tag durch die Straßen kutschieren sah« »Plötzlich schob Hans seinen Arm unter den Tonios« »sagte Hans und blickte vor sich nieder auf das Trottoir«"
+ },
+ {
+  "id": "tm0103",
+  "at": 3,
+  "to": 3,
+  "alt": "늙은 호두나무 아래 분수가 솟는 정원, 그 위 창가 방에서 바이올린을 켜는 소년 토니오",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A memory picture of the Kröger house garden: the old walnut tree spreading its branches over a small garden fountain whose jet dances upward beneath them. Above, through the open window of an upstairs room, Tonio Kröger at fourteen (a slim boy with dark hair, a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, bareheaded, in a plain dark boy's jacket of the 1880s) walks about playing the violin as softly as he can, small in the window. Far off beyond the gables, a thin strip of the grey Baltic Sea. Quiet daylight. Draw only the people and things named here; no other people.",
+  "check": "회상 장면이라 계절은 정하지 않음(본문에 없음). 호두나무는 잎이 있어도 없어도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»wenn er mit seiner Geige (denn er spielte die Geige) in seinem Zimmer umherging und die Töne, so weich, wie er sie nur hervorzubringen vermochte, in das Plätschern des Springstrahles hinein erklingen ließ, der drunten im Garten unter den Zweigen des alten Walnußbaumes tänzelnd emporstieg« »und in der Ferne das Meer, die Ostsee«"
+ },
+ {
+  "id": "tm0104",
+  "at": 4,
+  "to": 4,
+  "alt": "성적표를 들고 근심하는 아버지, 그랜드피아노 앞의 검은 머리 어머니, 그 사이에 선 토니오",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.42
+  ],
+  "shots": {},
+  "scene": "A drawing room in the old Kröger house, quiet indoor daylight. On the left Consul Kröger (a tall, carefully dressed gentleman with pensive blue eyes and a wild flower in his buttonhole) stands holding a school report card (blank paper, no writing visible), frowning, angry and worried. On the right Consuelo Kröger (a beautiful, dark, fiery woman with black hair, quite unlike the other ladies of the northern town, in a plain dark dress of the 1880s) sits at a grand piano, turned lightly towards the room, unconcerned, a mandolin lying on a chair beside her. Between them, a little apart, Tonio Kröger at fourteen (a slim boy with dark hair, a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, bareheaded, in a plain dark boy's jacket of the 1880s) stands with lowered head. Medium-wide view, the three figures at middle distance. Draw only the people and things named here; no other people.",
+  "check": "성적표 장면 자체는 원전에 ‘늘 그랬다’는 서술로만 있음. 한 장면으로 모아 그림(지어낸 사건 아님, 반복 상황).",
+  "w": 1280,
+  "h": 853,
+  "src": "»sein Vater, ein langer, sorgfältig gekleideter Herr mit sinnenden blauen Augen, der immer eine Feldblume im Knopfloch trug, sich sehr erzürnt und bekümmert zeigte« »seiner schönen, schwarzhaarigen Mutter … waren die Zeugnisse grundeinerlei« »die so wunderbar den Flügel und die Mandoline spielte«"
+ },
+ {
+  "id": "tm0105",
+  "at": 5,
+  "to": 5,
+  "alt": "성벽 길의 앙상한 가로수 아래, 과일 사탕 봉지를 나눠 먹으며 걷는 두 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. The promenade along the old town ramparts (the Wälle): a raised path between rows of bare, wet trees, the roofs and pointed towers of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate beyond. Walking side by side away from the town, seen from a three-quarter front view at middle distance, Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder), talking eagerly, and Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder), listening politely; between them a small paper bag of fruit sweets from which they both eat. Draw only the people and things named here; no other people.",
+  "check": "말 책·사진은 한스의 말 속에만 있어 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie gingen und aßen gemeinsam aus einer Tüte Fruchtbonbons, die sie beim Krämer Iwersen in der Mühlenstraße für zehn Pfennige erstanden hatten. »Du mußt es lesen, Hans, es ist nämlich Don Carlos von Schiller«« »Ja, wir gehen nun also über die Wälle!«"
+ },
+ {
+  "id": "tm0106",
+  "at": 6,
+  "to": 6,
+  "alt": "가로수 길에서 이머탈과 팔짱 끼고 말 이야기를 하는 한스, 한 걸음 떨어져 턱을 다잡는 토니오",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.48
+  ],
+  "shots": {},
+  "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. The bare tree-lined avenue outside the town gate, a bench at the side of the path. Three boys walking: Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder) has his arm linked through the arm of Erwin Jimmerthal (a boy of fourteen with bow legs and narrow slit eyes, without a satchel, in a plain dark winter coat and cap), the two talking eagerly about riding; a step apart and slightly behind them walks Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder), silent, his chin trembling, his head bowed. The three at middle distance, Tonio on the left, the pair on the right. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mit seinen krummen Beinen und Schlitzaugen kam er ihnen, schon ohne Schulmappe, durch die Allee entgegen.« »Hans hatte Jimmerthal untergefaßt und redete mit einer geläufigen Teilnahme« »auch hatte er Mühe, sein Kinn in der Gewalt zu behalten, das beständig ins Zittern geriet« »eine Bank, die am Wege stand«"
+ },
+ {
+  "id": "tm0107",
+  "at": 7,
+  "to": 7,
+  "alt": "보리수 광장 저택의 정원 문 앞, 젖고 녹 묻은 손을 맞잡고 작별하는 두 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. The strong damp wind creaks in the bare branches. Hansen's villa on the Lindenplatz: a pretty villa behind a small front garden with a low latticed iron garden gate on hinges, bare lime trees around the square. In front of the latticed garden gate, which is wet and rusty, Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder) and Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder) shake hands in farewell, their clasped hands wet and rust-stained; Hans looks into Tonio's eyes with a sudden look of remorse. Medium view: the two boys and the gate in the middle, the villa behind its front garden. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie hielten ihre Mützen fest und beugten die Köpfe vor dem starken, feuchten Wind, der in dem kahlen Geäst der Bäume knarrte und stöhnte.« »am Lindenplatze, vor Großhändler Hansens Villa« »Ihre Hände, die sich drückten, waren ganz naß und rostig von der Gartenpforte. Als aber Hans in Tonios Augen sah, entstand etwas wie reuiges Besinnen in seinem hübschen Gesicht.«"
+ }
+]
