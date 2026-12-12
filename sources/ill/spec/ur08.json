@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ur0800",
+  "at": 0,
+  "to": 0,
+  "alt": "수도원 교실 책상 앞, 책을 밀어 둔 채 힘없이 웃는 한스와 그를 안쓰럽게 보는 젊은 조교",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late spring, a year at the seminary nearly over, Maulbronn monastery. Plain daylight from tall monastery windows. A bare seminary study room with old wooden desks; Homer and an algebra book pushed aside, closed. {{hans}} [state hans_seminary_decline: the same seminarian as in ur04–ur07, now thinner, pale, a weary humble smile] sits at his desk, chin on hand, with a gentle, humble, helpless smile. At the front stands Repetent {{wiedrich}}, looking at him with pity. Empty desks. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»warf den Homer dem Pentateuch und die Algebra dem Xenophon nach« »ein gutmütiges, demütiges Lächeln« »Repetent Wiedrich, ein freundlicher junger Lehrer, war der einzige, dem dies hilflose Lächeln weh tat« (5장 첫머리: 하일너가 떠난 뒤, ‘Gegen Sommersanfang’ 전)"
+ },
+ {
+  "id": "ur0801",
+  "at": 1,
+  "to": 1,
+  "alt": "위엄 있게 눈을 부라리는 원장 앞에서 공손하게 미소 짓는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late spring, Maulbronn seminary, plain daylight in a lesson room. {{ephorus}} [the Ephorus of Maulbronn as in ur04–ur07] stands before {{hans}} [state hans_seminary_decline: the same seminarian as in ur04–ur07, now thinner, pale, a weary humble smile]'s desk, glaring with majestic, threatening eyes; Hans looks up at him with a humble, submissive smile. Empty desks around. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vornehm indigniert war der Ephorus« »seinem majestätisch drohenden Augenrollen immer wieder sein demütig ergebenes Lächeln entgegenhielt« »Lächeln Sie nicht so bodenlos stupid«"
+ },
+ {
+  "id": "ur0802",
+  "at": 2,
+  "to": 2,
+  "alt": "먼지 낀 시골길 가장자리에 지쳐 쓰러진 어린 말",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The narrator's image from the text, painted as a quiet allegory: early summer, an empty dusty country road between wooded hills; at its edge an overdriven, slender young horse lies exhausted on its side in the grass, harness marks on its coat. Soft overcast light. No people. Draw only the people and things named here; no other people.",
+  "check": "원문의 비유를 그린 컷. 사람 없음. 말이 죽은 것처럼 보이지 않게(지쳐 누운 모습).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nun lag das überhetzte Rößlein am Weg und war nimmer zu brauchen.«"
+ },
+ {
+  "id": "ur0803",
+  "at": 3,
+  "to": 3,
+  "alt": "칠판 앞에서 분필과 자를 떨어뜨리고 무릎 꿇은 채 일어나지 못하는 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early summer, three weeks before the holidays, a mathematics lesson in the seminary, daylight. A large wall blackboard with a half-drawn geometric figure in chalk. {{hans}} [state hans_seminary_decline: the same seminarian as in ur04–ur07, now thinner, pale, a weary humble smile] kneels on the wooden floor in front of the blackboard, a piece of chalk and a wooden ruler fallen beside him, unable to rise. The mathematics professor (a seminary teacher in a dark frock coat) stands by the lectern. Empty desks. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»in der Mathematikstunde aufgefordert, an der Wandtafel eine geometrische Figur zu zeichnen« »ließ beides fallen und als er sich darnach bückte, blieb er selber am Boden knien und konnte nicht wieder aufstehen«"
+ },
+ {
+  "id": "ur0804",
+  "at": 4,
+  "to": 4,
+  "alt": "기차 창밖으로 멀어지는 수도원과 다가오는 슈바르츠발트의 검푸른 전나무 산들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early summer, hot summer glow, bright afternoon. Seen from a small railway compartment window: fruitful orchards of the Baden borderland, beyond them the bluish-black fir mountains of the Black Forest, cut by many brook valleys, looking cool and shady. In the compartment {{hans}} [state hans_seminary_decline: the same seminarian as in ur04–ur07, now thinner, pale, a weary humble smile] sits by the window with his small travel bag (Reisesack) on the seat beside him. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hinter dem mit seinem kleinen Reisesack abfahrenden Seminaristen versank das Kloster« »die bläulich schwarzen Tannenberge des Schwarzwaldes ... in der heißen Sommerglut noch blauer, kühler«"
+ },
+ {
+  "id": "ur0805",
+  "at": 5,
+  "to": 5,
+  "alt": "고향 역, 우산과 여행 가방을 든 여윈 한스를 살피는 아버지",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early summer day at the small railway station of Hans's home town in the Black Forest valley, fir hills behind. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] stands on the platform holding an umbrella and his small travel bag. {{father}} stands facing him, looking him over with a strange, searching, uneasy gaze. Only the two of them. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nun stand er da, mit Schirm und Reisesack, und wurde vom Papa betrachtet« »fand ihn nun zwar gemagert und schwächlich« »mit sonderbar prüfenden Blicken«"
+ },
+ {
+  "id": "ur0806",
+  "at": 6,
+  "to": 6,
+  "alt": "여름 숲 이끼 위에 무거운 머리로 누운 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer, fine weather, midday light filtering into a fir and beech forest near the town. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] lies on the moss on his back, one arm over his forehead, eyes half closed, heavy-headed. A few woodland flowers and a beetle near his hand. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bei gutem Wetter lag er stundenlang im Walde draußen« »Meistens lag er träge im Moos, hatte einen schweren Kopf«"
+ },
+ {
+  "id": "ur0807",
+  "at": 7,
+  "to": 7,
+  "alt": "작은 뜰의 햇볕 아래, 펴지 못한 책을 무릎에 둔 채 홀로 앉은 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer, sunny afternoon, the small garden behind the Giebenrath house, two fir trees, a fence. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] sits alone in the sun, a closed book lying on his knees, eyes tired, looking at nothing. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»saß im kleinen Garten an der Sonne« »Mit Lesen konnte er sich nicht helfen, da ihm dabei immer bald Kopf und Augen schmerzten«"
+ },
+ {
+  "id": "ur0808",
+  "at": 8,
+  "to": 8,
+  "alt": "뜰의 전나무 아래 앉아 옛 노래를 흥얼거리는 한스, 창가에서 놀라 듣는 아버지",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Summer, soft late-day light, the little garden behind the house. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] sits on the ground under the fir tree, dreamy and absent, humming to himself. Behind, at an open window of the house, {{father}} stands listening, alarmed. Nothing else in Hans's hands. Draw only the people and things named here; no other people.",
+  "check": "죽음 생각 문단: 나뭇가지·줄 등 방법이 보이는 것은 절대 그리지 않는다. 노래하는 장면만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In träger Dämmerstimmung saß er einmal im Gärtchen unter der Tanne und summte« »Sein Vater aber stand nahe am Fenster, hörte zu und hatte einen großen Schrecken«"
+ }
+]
