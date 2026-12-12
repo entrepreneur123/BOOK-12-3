@@ -1,0 +1,245 @@
+[
+ {
+  "id": "pa1300",
+  "at": 0,
+  "to": 0,
+  "alt": "대학 현관 홀 탁자의 서명 종이와 액자 사진 둘, 학생들을 이끄는 매캔",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The entrance hall of the university college: on a table, between two framed photographs (blurred, no recognizable faces), a long sheet of paper with signatures; MacCann, a squat university student with a blunt chin and a straw-coloured goatee, in a shooting jacket and breeches leads students to the table; Cranly, Stephen's friend, a tall university student with stiff black upright hair, a pale priestlike face with a wide winged nose, shadows below the eyes and along the jaws, long bloodless lips, in a dark overcoat and a soft hat stands by; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick points at a photograph. Continuity (source 원작 5장, pg.txt 7319-7350, 7442-7447): after the physics lecture, daytime; no legible text, the Tsar's face not recognizable.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1301",
+  "at": 1,
+  "to": 1,
+  "alt": "열띠게 말하는 매캔, 만세를 외치는 템플, 돌아서는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same hall: MacCann, a squat university student with a blunt chin and a straw-coloured goatee, in a shooting jacket and breeches speaks with heat, tugging his goatee; Temple, a gipsy-like university student with dark untidy hair cheers; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick turns away from the table. A few students around. Continuity (source 원작 5장, pg.txt 7442-7556): same afternoon.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.05,
+    0.05,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1302",
+  "at": 2,
+  "to": 2,
+  "alt": "핸드볼 경기장 담 앞에서 이야기하는 데이빈과 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A walled handball alley in the college grounds: Davin, a sturdy young country student, open-faced and plain, in a rough tweed coat and good strong boots and Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick stand talking against the high wall, Davin earnest, Stephen with his ashplant; a grey handball on the ground. Continuity (source 원작 5장, pg.txt 7674-7775): same afternoon, grey.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1303",
+  "at": 3,
+  "to": 3,
+  "alt": "거리를 나란히 걷는 린치와 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Dublin street in the afternoon: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick walks talking beside Lynch, a university student with a long, slender, flattened skull under a long pointed cap, and narrow, glinting eyes, who walks with his hands in his pockets. Brick houses, railings. Continuity (source 원작 5장, pg.txt 7787-7846): afternoon, overcast.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1304",
+  "at": 4,
+  "to": 4,
+  "alt": "머리에 바구니를 거꾸로 인 푸줏간 소년을 가리키는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same street: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick points with his ashplant at a butcher's boy passing with a basket slung inverted on his head; Lynch, a university student with a long, slender, flattened skull under a long pointed cap, and narrow, glinting eyes looks. Continuity (source 원작 5장, pg.txt 8124-8181): same afternoon ('a basket which a butcher's boy had slung inverted on his head').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1305",
+  "at": 5,
+  "to": 5,
+  "alt": "말하며 걷는 스티븐과 손톱을 들여다보는 린치",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same walk, along the railings of a square: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick talking, Lynch, a university student with a long, slender, flattened skull under a long pointed cap, and narrow, glinting eyes glancing at his own fingernails with a grin. Overcast, the high veiled sky. Continuity (source 원작 5장, pg.txt 8195-8258): same afternoon.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1306",
+  "at": 6,
+  "to": 6,
+  "alt": "가랑비 내리는 도서관 주랑, 계단에 선 스티븐과 문 가까이 아가씨들 틈의 그녀",
+  "tr": "slide",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "the steps and colonnade of the National Library in Kildare Street, Dublin, about 1902, a fine rain falling: students shelter under the arcade; near the door a few young women stand together, among them Emma (E. C.), now a young woman of about twenty, in a plain dark coat and a modest hat of about 1902, seen from a little distance; Lynch, a university student with a long, slender, flattened skull under a long pointed cap, and narrow, glinting eyes beside him under the arcade; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick stands on the steps in the rain, glancing at her from time to time. Continuity (source 원작 5장, pg.txt 8260-8281, 8439-8441): afternoon, fine rain; Lynch with Stephen ('A fine rain began to fall from the high veiled sky').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain",
+  "shots": {
+   "6": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1307",
+  "at": 7,
+  "to": 7,
+  "alt": "새벽 어스름의 방, 깨어나 누운 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dawn in a small bare bedroom: pale first light at the window; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick lies awake in bed, eyes open, lips moving. Continuity (source 원작 5장, pg.txt 8320-8354): towards dawn; Stephen alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1308",
+  "at": 8,
+  "to": 8,
+  "alt": "침대에서 찢은 담뱃갑 마분지에 작은 글씨로 시를 적는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same bed in early light: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick lies back, writing small verses with a pencil on the rough cardboard of a torn-open cigarette packet (writing not legible). Continuity (source 원작 5장, pg.txt 8385-8394): same dawn ('a pencil and then a cigarette packet').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.2,
+    0.2,
+    0.8,
+    0.9
+   ]
+  }
+ }
+]

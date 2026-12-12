@@ -1,0 +1,218 @@
+[
+ {
+  "id": "pa1400",
+  "at": 0,
+  "to": 0,
+  "alt": "3월 하순 저녁 도서관 계단에서 지팡이에 기대어 집 모서리를 도는 새들을 보는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "the steps and colonnade of the National Library in Kildare Street, Dublin, about 1902, a late March evening: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick stands on the steps leaning wearily on his ashplant, looking up; birds fly round and round the jutting shoulder of a house in Molesworth Street, dark darting bodies against a limp-hung sky of smoky tenuous blue. Continuity (source 원작 5장, pg.txt 8589-8614): late March evening, clear, no rain.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1401",
+  "at": 1,
+  "to": 1,
+  "alt": "주랑 기둥 아래에서 날아가는 새들을 올려다보는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Closer: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick under the colonnade, ashplant in hand, face lifted to the birds wheeling above; the columns rise like an ancient temple's. No winged man drawn. Continuity (source 원작 5장, pg.txt 8625-8640): same evening.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.15,
+    0.05,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1402",
+  "at": 2,
+  "to": 2,
+  "alt": "어스름의 주랑, 떠드는 템플과 딕슨, 크랜리의 인사에 고개 숙이며 나서는 그녀",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The library colonnade at dusk: Temple, a gipsy-like university student with dark untidy hair talking loudly in a little group with Dixon, a quiet, well-mannered medical student; Emma (E. C.), now a young woman of about twenty, in a plain dark coat and a modest hat of about 1902, seen from a little distance passes out of the library and bows in reply to a greeting from Cranly, Stephen's friend, a tall university student with stiff black upright hair, a pale priestlike face with a wide winged nose, shadows below the eyes and along the jaws, long bloodless lips, in a dark overcoat and a soft hat; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick watches from a pillar. Fading light. Continuity (source 원작 5장, pg.txt 8792-9025): same evening, getting dark.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1403",
+  "at": 3,
+  "to": 3,
+  "alt": "어두운 거리를 말없이 나란히 걷는 크랜리와 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night, a quiet Dublin street with gas lamps: Cranly, Stephen's friend, a tall university student with stiff black upright hair, a pale priestlike face with a wide winged nose, shadows below the eyes and along the jaws, long bloodless lips, in a dark overcoat and a soft hat and Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick walk side by side in silence, seen from a little behind. Continuity (source 원작 5장, pg.txt 9172-9257): night after leaving the library.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1404",
+  "at": 4,
+  "to": 4,
+  "alt": "가로등 아래 멈춰 서서 이야기하는 크랜리와 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Under a gas lamp: Cranly, Stephen's friend, a tall university student with stiff black upright hair, a pale priestlike face with a wide winged nose, shadows below the eyes and along the jaws, long bloodless lips, in a dark overcoat and a soft hat faces Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick, questioning him gravely; Stephen answers. Dark street around. Continuity (source 원작 5장, pg.txt 9275-9506): same night.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.05,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1405",
+  "at": 5,
+  "to": 5,
+  "alt": "펨브로크의 나무 우거진 밤길, 담 너머 부엌 불빛 아래를 함께 걷는 두 사람",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tree-lined road in the township of Pembroke at night: Cranly, Stephen's friend, a tall university student with stiff black upright hair, a pale priestlike face with a wide winged nose, shadows below the eyes and along the jaws, long bloodless lips, in a dark overcoat and a soft hat and Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick walk on, small figures; from behind a garden wall the light of a kitchen window where a servant is singing (not seen). Quiet villas, gas lamps. Continuity (source 원작 5장, pg.txt 9508-9676): same night ('They had walked on towards the township of Pembroke').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1406",
+  "at": 6,
+  "to": 6,
+  "alt": "4월 그라프턴 거리에서 그녀와 마주쳐 악수하는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Grafton Street, Dublin, an April day: among a few passers-by, Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick shakes hands with Emma (E. C.), now a young woman of about twenty, in a plain dark coat and a modest hat of about 1902, seen from a little distance. Shop fronts, no legible signs. Continuity (source 원작 5장, pg.txt 9859-9870): April 15, daytime.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1407",
+  "at": 7,
+  "to": 7,
+  "alt": "헌 옷을 개켜 챙기는 어머니, 그 곁에 선 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A poor room at home in late April: Mrs Dedalus, Stephen's mother, now a tired woman in her forties, dark hair going grey drawn back in a knot, in a faded plain dark dress folds secondhand clothes into a small travelling bag on the bed; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick stands by the window. Plain light. Continuity (source 원작 5장, pg.txt 9889-9897): April 26 ('Mother is putting my new secondhand clothes in order'); no departure scene beyond this.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ }
+]

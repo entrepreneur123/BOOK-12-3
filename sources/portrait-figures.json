@@ -1,0 +1,218 @@
+{
+ "_note": "『젊은 예술가의 초상』(James Joyce, 1916, Project Gutenberg #4217) 삽화 고정 묘사(그림 세션용). en을 프롬프트에 글자 그대로 넣는다(명세 scene에 이미 들어 있음). src는 원작 근거(원작 장, pg.txt 줄), chosen은 원문에 외모 묘사가 없어 같은 사람으로 보이게 한 번 정한 것. 시대: 1880년대 초(클롱고즈)~1902년 무렵(대학)의 아일랜드, 가스등·말이 끄는 전차·증기 기차. 스티븐은 장마다 나이 단계 키를 쓴다(stephen_baby → stephen_clongowes(·_eton) → stephen_blackrock → stephen_belvedere → stephen_student). 안경: 클롱고즈의 안경은 원작 1장 끝(책 4장)에서 깨진 것만 원문에 있으므로 스티븐에게 안경을 그리지 않는다. 실존 인물(파넬·마이클 대빗·콘미 신부·빅토리아 여왕·러시아 황제 니콜라이 2세·토머스 무어 동상)은 얼굴을 또렷이 그리지 않는다(파넬은 그리지 않음, 황제 사진은 읽히지 않는 액자 속 흐린 형태). 회초리·폭행 장면은 손·소매·그늘로 간접, 매춘부 장면은 가스등 거리의 먼 실루엣과 문간, 지옥 설교·환영은 설교단·어두운 예배당·떨리는 소년(괴물·불 고문 금지), 바닷가 소녀는 멀리서 옷 입은 모습(노출 강조 금지). 10장의 사제는 ‘지도 신부(the director)’ — 벨비디어 교장(the rector)과 같은 사람으로 단정하지 않는다.",
+ "stephen_baby": {
+  "en": "Stephen as a very small child of about two or three, round-faced, with short soft dark-brown hair, in a plain white pinafore over a short frock of the early 1880s",
+  "src": "Once upon a time ... a nicens little boy named baby tuckoo (원작 1장, pg 55-57) / When you wet the bed ... the oilsheet (65-67)",
+  "chosen": "나이·옷·머리색은 원문에 없다. 아기 말투와 방수포로 두세 살로 정하고, 머리색(짙은 갈색)은 같은 사람으로 보이게 한 번 정한 것 — 뒤 단계 모두 같은 머리색."
+ },
+ "stephen_clongowes": {
+  "en": "Stephen Dedalus, a small, thin boy of about six or seven, the smallest of his class, with short dark-brown hair and pale, weak, watery eyes, in a Clongowes junior boarder's dress of the early 1880s: a dark jacket buttoned high, a white turned-down collar, dark knee-breeches, long black stockings and black boots",
+  "src": "He felt his body small and weak amid the throng of the players and his eyes were weak and watery (원작 1장, pg 120-121) / Class of Elements (409)",
+  "chosen": "원문은 나이를 말하지 않는다. 가장 낮은 학년(Elements, 기초반)이고 몸이 작다는 데서 여섯~일곱 살로 정함. 교복 모양은 원문에 없어 1880년대 기숙학교 남아 옷으로 한 번 정한 것. 안경 없음(책 4장 1문단부터 ‘깨진 안경’ 상태도 안경 없음)."
+ },
+ "stephen_eton": {
+  "en": "Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar",
+  "src": "The deep low collar and the Eton jacket made him feel queer and oldish (원작 1장, pg 1022-1023)",
+  "chosen": "책 3장(크리스마스) 전용."
+ },
+ "stephen_blackrock": {
+  "en": "Stephen Dedalus, a slight, quiet boy of about eleven, with the same short dark-brown hair, in a dark jacket, knickerbockers, long black stockings and a schoolboy's cap",
+  "src": "블랙록의 여름, 클롱고즈로 돌아가지 않음(원작 2장, pg 2362-2499). 나이는 원문에 없음",
+  "chosen": "원작 2장 첫머리(블랙록·더블린 이사·어린이 파티)는 클롱고즈 뒤, 벨비디어 앞이라 열한 살 안팎으로 정함. 옷은 한 번 정한 것. 책 5장 전체."
+ },
+ "stephen_belvedere": {
+  "en": "Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar",
+  "src": "벨비디어 두 해째 성령강림절 연극(원작 2장, pg 2820) / —Sixteen, father. (원작 3장, pg 5471)",
+  "chosen": "책 6~11장. 열여섯은 책 9장 고해에서만 원문에 있다. 6~7장은 열넷~열다섯, 8~11장은 열여섯 무렵으로 그린다. 옷은 한 번 정한 것(집안이 기울어 가는 처지라 조금 해진)."
+ },
+ "stephen_student": {
+  "en": "Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick",
+  "src": "leaning wearily on his ashplant (원작 5장, pg 8590) / Stephen raised his cap (7903) / my new secondhand clothes (9889)",
+  "chosen": "나이는 원문에 없다. 대학생(유니버시티 칼리지)이라 스물 안팎으로 정함. 물푸레나무 지팡이·모자는 원문, 해진 외투는 집안 처지(전당표 상자, 6514)와 헌 옷(9889)에 맞춰 정한 것. 책 12~14장."
+ },
+ "father": {
+  "en": "Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat",
+  "src": "his father looked at him through a glass: he had a hairy face (원작 1장, pg 59-60) / waxed out his moustache ends (911) / Mr Dedalus put up his eyeglass (971)",
+  "chosen": "‘hairy face’는 아이 눈에 보인 것이라 콧수염과 짙은 구레나룻으로 정함. 나이 변화(원작 5장)는 원문 근거가 약해 같은 얼굴로 둔다."
+ },
+ "mother": {
+  "en": "Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar",
+  "src": "His mother had a nicer smell than his father (원작 1장, pg 83) / she had put up her veil double to her nose to kiss him: and her nose and eyes were red (164-166)",
+  "chosen": "외모는 원문에 없다. 옷·머리는 한 번 정한 것."
+ },
+ "mother_veil": {
+  "en": "Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair, in a dark travelling dress and bonnet, her veil put up double to her nose, her nose and eyes red",
+  "src": "she had put up her veil double to her nose to kiss him: and her nose and eyes were red (원작 1장, pg 164-166)",
+  "chosen": "책 1장 6문단(작별 회상) 전용."
+ },
+ "mother_late": {
+  "en": "Mrs Dedalus, Stephen's mother, now a tired woman in her forties, dark hair going grey drawn back in a knot, in a faded plain dark dress",
+  "src": "scrub his neck and root into the folds of his ears (원작 5장, pg 6549) / 여러 아이·잦은 이사(6114-6144)",
+  "chosen": "나이 든 모습은 원문 묘사가 없다. 스티븐이 대학생인 시기(책 11·12·14장)에 맞춰 한 번 정한 것."
+ },
+ "dante": {
+  "en": "Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress",
+  "src": "They were older than his father and mother (원작 1장, pg 86-87) / she was a spoiled nun (1279)",
+  "chosen": "외모는 원문에 없다. ‘수녀원에서 나온 사람’이라는 말에 맞춰 검은 옷·엄한 자세로 정함."
+ },
+ "dante_dream": {
+  "en": "Dante (Mrs Riordan), the same elderly, upright woman with grey hair drawn tightly back, in a maroon velvet dress with a green velvet mantle hanging from her shoulders",
+  "src": "Dante in a maroon velvet dress and with a green velvet mantle hanging from her shoulders walking proudly and silently past the people (원작 1장, pg 894-896)",
+  "chosen": "책 2장 9문단(꿈) 전용."
+ },
+ "uncle_charles": {
+  "en": "Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat",
+  "src": "Uncle Charles was a hale old man with a well tanned skin, rugged features and white side whiskers (원작 2장, pg 2363-2364) / put on his tall hat (2353)",
+  "chosen": "실내 장면(책 1·3장)에서는 모자를 벗은 모습으로 쓴다."
+ },
+ "casey": {
+  "en": "Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit",
+  "src": "looking up at his dark fierce face. But his dark eyes were never fierce (원작 1장, pg 1277-1278) / the fingers could not be straightened out (920)",
+  "chosen": "나이·수염은 원문에 없어 그리지 않는다(맨 얼굴, 중년)."
+ },
+ "eileen": {
+  "en": "Eileen Vance, a little girl of the neighbouring house, about Stephen's age, in a light 1880s child's frock",
+  "src": "The Vances lived in number seven ... Eileen (원작 1장, pg 94-96) / Eileen had long white hands (1287 부근)",
+  "chosen": "외모는 원문에 없다(손만 ‘길고 흰’)."
+ },
+ "wells": {
+  "en": "Wells, a bigger, older Clongowes boy in the same dark boarder's jacket, white collar and knee-breeches",
+  "src": "That was mean of Wells to shoulder him into the square ditch (원작 1장, pg 208-209)",
+  "chosen": "외모는 원문에 없다. 스티븐보다 크고 나이 많은 아이로만."
+ },
+ "fleming": {
+  "en": "Fleming, a Clongowes boy of Stephen's class in the same dark boarder's jacket and white collar",
+  "src": "Fleming said: —Are you not well? (원작 1장, pg 612-613)",
+  "chosen": "외모는 원문에 없다."
+ },
+ "athy": {
+  "en": "Athy, a Clongowes boy from the third of grammar, a little older than Stephen, lying in the other infirmary bed in a nightshirt",
+  "src": "He was a fellow out of the third of grammar (원작 1장, pg 706) / his name was Athy (782)",
+  "chosen": "외모는 원문에 없다."
+ },
+ "brother_michael": {
+  "en": "Brother Michael, the infirmary lay brother, a tall man in a plain black habit, with reddish hair mixed with grey, a queer, gentle look and a long back like the long back of a tramhorse",
+  "src": "He had reddish hair mixed with grey and a queer look (원작 1장, pg 694-695) / He had a long back like the long back of a tramhorse (722)",
+  "chosen": "옷(검은 수사복)은 한 번 정한 것."
+ },
+ "arnall": {
+  "en": "Father Arnall, the Jesuit Latin master, a middle-aged, clean-shaven priest in a black soutane",
+  "src": "Father Arnall wrote a hard sum on the board (원작 1장, pg 258)",
+  "chosen": "나이·면도는 원문에 없다. 한 번 정한 것."
+ },
+ "arnall_retreat": {
+  "en": "Father Arnall, the same Jesuit priest, older now, his pale face drawn, a heavy cloak about his shoulders over a black soutane",
+  "src": "He wore about his shoulders a heavy cloak; his pale face was drawn and his voice broken with rheum (원작 3장, pg 4181-4182)",
+  "chosen": "책 8·9장 피정 설교자."
+ },
+ "dolan": {
+  "en": "Father Dolan, the prefect of studies, a Jesuit in a black soutane, with a whitegrey, not young face, a bald whitegrey head with fluff at the sides of it, steel-rimmed spectacles and no-coloured eyes",
+  "src": "Father Dolan's whitegrey not young face, his baldy whitegrey head with fluff at the sides of it, the steel rims of his spectacles and his no-coloured eyes (원작 1장, pg 1946-1948)",
+  "chosen": "회초리 장면에서는 얼굴보다 소매와 손으로(민감 장면 원칙)."
+ },
+ "rector": {
+  "en": "the rector of Clongowes, a Jesuit priest in a black soutane, seated at his desk, a kindly, smiling man, his face simplified and not a portrait",
+  "src": "The rector looked at him again in silence. Then he smiled (원작 1장, pg 2232) / He saw the rector sitting at a desk writing. There was a skull on the (2181-2182)",
+  "chosen": "외모 묘사는 원문에 없다. 실존 인물(콘미 신부)을 닮게 그리지 않는다."
+ },
+ "heron": {
+  "en": "Vincent Heron, Stephen's classmate and rival at Belvedere, a boy with a bird-like face: a shock of pale hair lying on his forehead like a ruffled crest, a narrow bony forehead, a thin hooked nose between close-set, prominent light eyes, carrying a cane",
+  "src": "his rival's flushed and mobile face, beaked like a bird's ... A shock of pale hair lay on the forehead like a ruffled crest: the forehead was narrow and bony and a thin hooked nose stood out between the closeset prominent eyes which were light and inexpressive (원작 2장, pg 2947-2951) / poke the ground with his cane (2911)",
+  "chosen": "옷은 stephen_belvedere와 같은 학생 정장."
+ },
+ "ec": {
+  "en": "the girl E. C., a girl of about Stephen's age, a shawl thrown about her head like a cowl over a fine party dress with a sash and long black stockings",
+  "src": "She had thrown a shawl about her and ... above her cowled head (원작 2장, pg 2661-2663) / her fine dress and sash and long black stockings (2689-2690)",
+  "chosen": "얼굴은 두건 그늘에 가린 채 선 몇 개로. 책 5장 6문단."
+ },
+ "emma_young_woman": {
+  "en": "Emma (E. C.), now a young woman of about twenty, in a plain dark coat and a modest hat of about 1902, seen from a little distance",
+  "src": "She too stood silently among her companions (원작 5장, pg 8277-8278) / Met her today point blank in Grafton Street (9859)",
+  "chosen": "자란 뒤의 외모는 원문에 없다. 늘 조금 떨어진 거리에서 작게."
+ },
+ "mike_flynn": {
+  "en": "Mike Flynn, an old athletics trainer, with a flabby stubble-covered face, mild lustreless blue eyes and long stained fingers, wearing an old pair of blue canvas shoes and holding a watch",
+  "src": "his trainer's flabby stubble-covered face ... the long stained fingers through which he rolled his cigarette ... the mild lustreless blue eyes (원작 2장, pg 2389-2391) / an old pair of blue canvas shoes (2384) / watch in hand (2379)",
+  "chosen": "옷은 원문에 없다(낡은 외투)."
+ },
+ "tate": {
+  "en": "Mr Tate, the English master at Belvedere, a man in a dark suit",
+  "src": "—This fellow has heresy in his essay (원작 2장, pg 3052 부근) / Mr Tate and Vincent Heron stood at the window (원작 3장, 4761)",
+  "chosen": "외모는 원문에 없다."
+ },
+ "capuchin": {
+  "en": "an old Capuchin friar with a long grey beard, in a brown habit",
+  "src": "he saw a long grey beard and the brown habit of a capuchin (원작 3장, pg 5354-5355)",
+  "chosen": "고해소 안에서는 격자 너머 흐린 옆모습만."
+ },
+ "director": {
+  "en": "the director of Belvedere (a Jesuit priest, not the rector), standing in the window embrasure with his back to the light, his face in total shadow, the waning daylight touching his deeply grooved temples and the curves of his skull, in a black soutane, dangling and looping a blind cord",
+  "src": "The director stood in the embrasure of the window, his back to the light, leaning an elbow on the brown crossblind ... slowly dangling and looping the cord of the other blind ... The priest's face was in total shadow, but the waning daylight from behind him touched the deeply grooved temples and the curves of the skull (원작 4장, pg 5786-5793)",
+  "chosen": "한국어 본문 표기 ‘지도 신부’. 벨비디어 교장(the rector, 책 8장 3문단)과 같은 사람으로 단정하지 않는다."
+ },
+ "dean": {
+  "en": "the dean of studies, an English Jesuit, a lean, grey priest in a worn black soutane, kneeling on the flagstone at a large grate",
+  "src": "by its leanness and greyness he knew that it was the dean of studies lighting the fire (원작 5장, pg 6922-6923) / Kneeling thus on the flagstone to kindle the fire (6938) / 영국에서 온 개종자(7105 부근)",
+  "chosen": "얼굴은 선 몇 개로, 노인처럼 과장하지 않는다."
+ },
+ "cranly": {
+  "en": "Cranly, Stephen's friend, a tall university student with stiff black upright hair, a pale priestlike face with a wide winged nose, shadows below the eyes and along the jaws, long bloodless lips, in a dark overcoat and a soft hat",
+  "src": "crowned on the brows by its stiff black upright hair ... It was a priestlike face, priestlike in its pallor, in the wide winged nose, in the shadowings below the eyes and along the jaws, priestlike in the lips that were long and bloodless and faintly smiling (원작 5장, pg 6682-6686) / under the wide falling leaf of a soft hat (7328)",
+  "chosen": "키는 원문에 없어 한 번 정한 것."
+ },
+ "davin": {
+  "en": "Davin, a sturdy young country student, open-faced and plain, in a rough tweed coat and good strong boots",
+  "src": "his friend Davin, the peasant student (원작 5장, pg 6755) / his friend's well-made boots (6764)",
+  "chosen": "얼굴·옷감은 원문에 없다. 시골 출신이라는 데서 한 번 정한 것."
+ },
+ "lynch": {
+  "en": "Lynch, a university student with a long, slender, flattened skull under a long pointed cap, and narrow, glinting eyes",
+  "src": "The long slender flattened skull beneath the long pointed cap brought before Stephen's mind the image of a hooded reptile. The eyes, too, were reptile-like in glint (원작 5장, pg 7863-7866)",
+  "chosen": "뱀 같은 캐리커처로 과장하지 않는다."
+ },
+ "maccann": {
+  "en": "MacCann, a squat university student with a blunt chin and a straw-coloured goatee, in a shooting jacket and breeches",
+  "src": "a squat figure in a shooting jacket and breeches and with a fair goatee (원작 5장, pg 6655) / the strawcoloured goatee which hung from his blunt chin (7424)",
+  "chosen": ""
+ },
+ "temple": {
+  "en": "Temple, a gipsy-like university student with dark untidy hair",
+  "src": "The gipsylike student (원작 5장, pg 7432)",
+  "chosen": "머리는 한 번 정한 것. 민족 캐리커처 금지."
+ },
+ "dixon": {
+  "en": "Dixon, a quiet, well-mannered medical student",
+  "src": "원작 5장 주랑 장면(8792 부근)",
+  "chosen": "외모는 원문에 없다."
+ },
+ "bird_girl": {
+  "en": "a girl standing alone and still in midstream on the wide strand, gazing out to sea, seen from far away so that she is small in the picture: a slim figure in a slate-blue dress with the skirt gathered up about her as she wades, long fair hair; nothing of her body is emphasised",
+  "src": "A girl stood before him in midstream, alone and still, gazing out to sea ... Her slateblue skirts were kilted boldly about her waist ... But her long fair hair was girlish (원작 4장, pg 6427-6439)",
+  "chosen": "민감 장면 원칙: 원문은 치마를 허리께로 걷어 올려 다리가 드러나 있으나, 그림은 멀리서 옷 입은 작은 모습으로만(가까이·아래에서 올려다보는 구도·맨살 강조 금지)."
+ },
+ "place_clongowes": {
+  "en": "Clongowes Wood College in County Kildare in the early 1880s: an old grey castle-like house with battlements, wide flat playgrounds under a pale grey sky, an avenue of lime trees",
+  "src": "the hall of the castle (원작 1장, pg 164) / the wide playgrounds (4184) / the main avenue of limes (4185)",
+  "chosen": "성의 모양(총안 흉벽)은 한 번 정한 것. 실제 건물 사진처럼 그리지 않는다."
+ },
+ "place_square_ditch": {
+  "en": "the square ditch at Clongowes: a square pool of cold, slimy water with a scum on it, set in the ground beside the playground",
+  "src": "had cold slimy water next his skin ... A fellow had once seen a big rat jump into the scum (원작 1장, pg 208-212)",
+  "chosen": "쥐는 그리지 않는다(원문은 다른 아이가 본 일)."
+ },
+ "place_belvedere": {
+  "en": "Belvedere College, a Jesuit day school in a tall Georgian brick house in Dublin in the 1890s",
+  "src": "벨비디어(원작 2~4장)",
+  "chosen": "실제 건물 사진처럼 그리지 않는다."
+ },
+ "place_library": {
+  "en": "the steps and colonnade of the National Library in Kildare Street, Dublin, about 1902",
+  "src": "the steps of the colonnade (원작 5장, pg 8311) / The colonnade above him made him think vaguely of an ancient temple (8626)",
+  "chosen": "기둥 줄과 계단만, 건물 전체·글자 간판 없이."
+ },
+ "place_bull": {
+  "en": "the Bull Wall at Dollymount on Dublin Bay: a long low stone breakwater reached by a wooden bridge, with a wide, flat sandy strand at low tide beyond it",
+  "src": "the thin wooden bridge (원작 4장, pg 6221) / He set off abruptly for the Bull (6179) / the strand ... the tide was ... running out fast along the foreshore (6398-6401)",
+  "chosen": ""
+ }
+}
