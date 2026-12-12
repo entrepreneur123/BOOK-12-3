@@ -1,0 +1,153 @@
+{
+ "_doc": "『말테의 수기』 인물·장소 고정 묘사(생성 프롬프트에 en을 글자 그대로 되풀이). 원전(Project Gutenberg #2188, 1910)에 있는 외모만 쓰고, 없는 것은 그 시대 덴마크·파리의 수수한 옷차림으로 둔다(‘원문에 없음’이라 src에 적음). 원작에 연도가 없다: 파리의 현재는 전차·자동차가 다니는 거리(»Elektrische Bahnen«, »Automobile«)라 1900년 무렵 옷, 어린 시절은 그보다 한 세대 앞(19세기 끝 무렵)으로 둔다. 얼굴은 어느 인물이든 묘사하지 않는다(화풍 A의 어두운 명암 덩어리, 뒷모습·옆모습·작게). 죽어 가는 몸·시신·상처·피는 어느 그림에도 그리지 않는다(rule).",
+ "malte_paris": {
+  "en": "Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed)",
+  "src": "»Ich bin achtundzwanzig« (34); »mein Anzug, den ich täglich trage, anfängt, gewisse Stellen zu bekommen, obwohl gegen meine Schuhe sich das und jenes einwenden ließe. Zwar mein Kragen ist rein, meine Wäsche auch« »eine Hand, die vier- bis fünfmal täglich gewaschen wird« »mein Bart sieht etwas vernachlässigt aus« (75); »ein Ausländer« (75), »Dieser junge, belanglose Ausländer, Brigge« (52). 덴마크 사람: 울스고르·코펜하겐·소뢰의 기억(16, 221, 270). 머리색·키는 원문에 없음.",
+  "rule": "1·2·3·5·6·11장(파리의 현재)과 2장 끝. 혼자 다닌다(같이 다니는 사람 없음). 옷은 언제나 같은 낡은 양복, 사치품 금지. 얼굴 클로즈업 금지, 뒷모습·옆모습·작은 인물."
+ },
+ "malte_young": {
+  "en": "Malte (a slim young Danish man around 1900, a plain dark suit and overcoat, a short beard; his face kept small, simple and undetailed)",
+  "src": "아버지의 죽음 때 외국에서 돌아옴(300–316), 베네치아 살롱(449–459 »in den letzten Jahren«), 오랑주 극장(427). 나이·옷은 원문에 없음 → malte_paris에서 낡은 옷만 뺀 수수한 차림.",
+  "rule": "11장 p0–p3(아버지가 죽은 셋집·혼자 지낸 밤), 13장 p0·p3. 파리의 수기 시기와 같은 사람으로 보이게(수염 같게)."
+ },
+ "malte_boy": {
+  "en": "the boy Malte (a slender Danish boy of twelve or thirteen in the late nineteenth century, a plain dark boy's suit with a white collar, short hair; face small and undetailed)",
+  "src": "»Zwölf Jahre oder höchstens dreizehn muß ich damals gewesen sein« (53, 우르네클로스터). 옷·머리는 원문에 없음.",
+  "rule": "4장 전부, 8장 p4–p6(같은 우르네클로스터 체류: 174 »Er kam nie« 뒤 크리스티네의 초상을 찾던 밤). 어머니가 죽은 무렵과 그 이듬해(8장 p0–p3, 9장 p1)는 우르네클로스터보다 앞이라 malte_little."
+ },
+ "malte_child": {
+  "en": "the small boy Malte (a small Danish child of about six in the late nineteenth century, in the simple light, girlish house dress small boys then wore; face small and undetailed)",
+  "src": "»in dem kleinen, mädchenhaften Hauskleid, das ich ohnehin trug« (158); 아주 어릴 때 »Wie klein ich damals noch gewesen sein muß« (150, 가정교사 Mademoiselle·창살 침대 »Gitterbett« 153). 정확한 나이는 원문에 없음(‘여섯 살쯤’은 그림용 어림).",
+  "rule": "6장 p4(어머니가 불을 들고 오는 밤의 기억), 7장 p3–p6, 9장 p6. 잠자리에서는 흰 잠옷."
+ },
+ "malte_little": {
+  "en": "the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed)",
+  "src": "어머니가 살아 있던 어린 날(247–265 슐린 집안 방문, 266 생일). 나이는 원문에 없음(우르네클로스터 열두세 살보다 앞, 어머니 생전).",
+  "rule": "7장 p0–p1(어머니의 마지막 몇 해), 8장 p0–p3(울스고르 옷장 놀이·어머니가 죽은 가을), 9장 p1(그 이듬해), 10장 p0–p4(겨울 장면은 장면 줄에 외투를 더함). 치맛자락 사이로 빠져나갈 만큼 작다(»zwischen allen den Kleidern kam man unten durch wie ein Hund« 253)."
+ },
+ "malte_youth": {
+  "en": "the youth Malte (a slim Danish adolescent of the late nineteenth century, home for the summer holidays from the noble academy at Sorø, a plain dark jacket; face small and undetailed)",
+  "src": "»auf die Adels-Akademie ... zu Sorö« »schließlich kamen die Ferien« (221–222); »dieses Jahr in Sorö« (374, 12장). 나이는 원문에 없음.",
+  "rule": "9장 p2, 12장 p2–p3. 소년 말테보다 키가 크다."
+ },
+ "maman": {
+  "en": "Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed)",
+  "src": "»meine zarte und schlanke Mutter« (55); 마지막 몇 해 아무도 만나지 않고 작은 은 거름망을 지님 »das kleine, dichte, silberne Sieb« (140). 머리색·옷 색은 원문에 없음.",
+  "rule": "6장 p4, 7장, 9장 p6(레이스: 어머니 생전의 기억), 10장 p0–p3에 나온다. 7장 p5만 궁정 예복(maman_ball). 8장 p3의 병·죽음은 그리지 않는다(어머니 없음)."
+ },
+ "maman_ball": {
+  "en": "Maman, Malte's mother (a slender, delicate Danish lady, hair put up for a ball, in a great court gown with bare arms, a white fur slipping from her shoulders; face kept simple and undetailed)",
+  "src": "»Maman kam herein in der großen Hofrobe, die sie gar nicht in acht nahm, und lief beinah und ließ ihren weißen Pelz hinter sich fallen und nahm mich in die bloßen Arme« (155).",
+  "rule": "7장 p5만."
+ },
+ "maman_young": {
+  "en": "Maman as a young woman (a slender, delicate young Danish lady in a light summer dress; face kept simple and undetailed)",
+  "src": "어머니가 들려준 이야기(147–148, 잉에보르를 묻은 뒤의 목요일 테라스, »Es war mitten im Sommer«), 아버지도 그 자리에 있었음 »Dein Vater, Malte, liebte keine Tiere«. 옷은 원문에 없음.",
+  "rule": "7장 p2만."
+ },
+ "father": {
+  "en": "Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat)",
+  "src": "»mit seiner breiten gedämpften Stimme« (63); »der leidenschaftlich war und auf Konsequenz und Klarheit angelegt« (70); »Sein schönes Gesicht« (300); 말테와 »ein fast kühles Verhältnis« (54). 키·머리색은 원문에 없음(외삼촌이 »größer war als Vater« 172).",
+  "rule": "4장(우르네클로스터), 7장 p2(어머니가 들려준 테라스), 8장 p3, 10장 p0–p3. 7장 p5만 father_uniform. 11장의 죽은 아버지는 그리지 않는다(촛불 두 줄·닫힌 문만)."
+ },
+ "father_uniform": {
+  "en": "Malte's father in the uniform of the royal Master of the Hunt (Jägermeister), with the broad watered-silk blue ribbon of the Order of the Elephant across his chest; face kept simple and undetailed",
+  "src": "»Er war in der Jägermeisteruniform mit dem schönen, breiten, gewässerten blauen Band des Elefanten« (155).",
+  "rule": "7장 p5만(문가에 서서 맥을 짚음)."
+ },
+ "chamberlain": {
+  "en": "(never drawn: the chamberlain Christoph Detlev Brigge, Malte's paternal grandfather, a huge old man in a dark-blue uniform)",
+  "src": "»Meinem Großvater noch, dem alten Kammerherrn Brigge« (15); »groß über seine dunkelblaue Uniform hinausquellend, mitten auf dem Fußboden« (20).",
+  "rule": "2장 그림 어디에도 그의 몸·얼굴·손을 그리지 않는다(죽어 가는 몸). 행렬·빈 방·개·저택 바깥·마을로만 보여 준다."
+ },
+ "count_brahe": {
+  "en": "Count Brahe, Malte's maternal grandfather (a very old, small, shrunken, hard-of-hearing and imperious gentleman, grey, thin white claw-like fingers, a fixed mask-like smile; face kept simple and undetailed)",
+  "src": "»der ungeheure Lehnsessel meines Großvaters ... in dem der Greis nur einen geringen Raum einnahm« »diesen schwerhörigen und herrischen alten Herrn« (58); »dessen Finger wie eine weiße Kralle« »lächelte sein maskenhaftes Lächeln« (66); »die große Maske des Alten ... mit ihrem grauen Lächeln« (73).",
+  "rule": "4장(우르네클로스터의 저녁 식탁: 앉아 있을 때는 식탁 위쪽 끝의 거대한 안락의자에 작게 파묻힘, 장면 줄에 적음; p5–p6은 일어서 있음). 7장 p2 테라스의 노인은 이 묘사를 쓰지 않고 ‘안락의자의 노인’으로만."
+ },
+ "count_brahe_study": {
+  "en": "Count Brahe (an old gentleman in a Nile-green silk dressing gown that flutters as he paces; face kept simple and undetailed)",
+  "src": "»wehte mit seinem nilgrünen, seidenen Schlafrock« (275); »der alte Herr« (274). 코펜하겐 브레드가데 시절(270), 우르네클로스터보다 앞선 때.",
+  "rule": "10장 p5–p6만. 우르네클로스터의 백작과 같은 사람이되 덜 늙게."
+ },
+ "christine": {
+  "en": "Christine Brahe (a slender woman in a long, light-coloured dress, walking slowly, step by step, like an invalid, calm and unheeding; painted as quietly and solidly as the living people, not transparent, no glow, no mist, nothing frightening; face small and undetailed)",
+  "src": "»eine schlanke, hellgekleidete Dame und kam langsam auf uns zu« »langsam und teilnahmlos ... Schritt für Schritt« (64); »langsam wie eine Kranke« (73); »vor langer, langer Zeit in ihrem zweiten Kindbett gestorben« (70). 옷의 시대는 원문에 없음 → 시대 표시 없이 밝은 긴 옷.",
+  "rule": "4장 p5·p8에서만 보인다(p6에는 이미 맞은편 문으로 사라짐). 8장에서는 초상이 없다(그리지 않음). 공포물 연출(빛, 안개, 비침, 일그러진 얼굴) 금지."
+ },
+ "mathilde": {
+  "en": "Mathilde Brahe, a distant cousin of Malte's mother (a woman of indefinite age, very stout, soft and heavy, poured carelessly into loose, light-coloured dresses, tired vague movements, eyes always moist; face kept simple and undetailed)",
+  "src": "»eine Person von unbestimmtem Alter, eine entfernte Cousine meiner Mutter« »außerordentlich stark, von einer weichen, trägen Fülle, die gleichsam achtlos in ihre losen, hellen Kleider hineingegossen war; ihre Bewegungen waren müde und unbestimmt, und ihre Augen flossen beständig über« (55).",
+  "rule": "4장 p4–p6의 저녁에는 식탁에 없다(»Eines Abends fehlte Mathilde Brahe« 62). p7 새벽 침대 곁의 ‘하얀 무언가’가 그녀. p8 마지막 저녁에는 울부짖으며 뛰쳐나간 뒤라 없다."
+ },
+ "major": {
+  "en": "the old Major, a distant relative (an old, grey-haired man with a hard, sun-browned face marked by a few black powder spots, a dark old coat; face kept simple and undetailed)",
+  "src": "»ein alter Mann, dessen hartes und verbranntes Gesicht einige schwarze Flecke zeigte ... die Folgen einer explodierten Pulverladung ... als Major seinen Abschied genommen« (55); »der braune Major« (63); »Sein braunes, altes, fleckiges Gesicht ... sein grauer Kopf« (72).",
+  "rule": "말테 옆자리. 4장 p4에서 식당을 나간 뒤 그 저녁(p5–p6)에는 없다."
+ },
+ "erik": {
+  "en": "little Erik (a frail, thin boy about Malte's age but smaller, a finely pleated ruff collar round a thin pale neck, a long chin, narrow tightly closed lips, beautiful dark brown eyes of which only one moves while the other stays turned to one corner; face kept simple and undetailed)",
+  "src": "»der kleine Sohn einer Cousine, ein Knabe, etwa gleichaltrig mit mir, aber kleiner und schwächlicher. Aus einer gefältelten Krause stieg sein dünner, blasser Hals und verschwand unter einem langen Kinn. Seine Lippen waren schmal und fest geschlossen ... von seinen schönen dunkelbraunen Augen war nur das eine beweglich« (57).",
+  "rule": "4장·8장 p5–p6. 8장 p6(초상을 그리게 앉은 아침)만 »einen Anzug von heliotropfarbenem Samt« (207) = 연보랏빛 벨벳 옷."
+ },
+ "abelone": {
+  "en": "Abelone, Maman's youngest sister (an unmarried Danish woman of the late nineteenth century, no longer a girl, simply dressed in a light-coloured dress, hair simply put up; face kept simple and undetailed)",
+  "src": "»Abelone (Mamans jüngste Schwester)« (148); »Sie kam mir alt vor verhältnismäßig« (220); »in ihrem lichten Kleid« (384); 노래 »eine strahlende, himmlische Männlichkeit« (218). 머리색·얼굴은 원문에 없음.",
+  "rule": "9장 p1–p2, 12장 p2–p3(울스고르). 10장 p5–p6의 아벨로네는 그보다 앞선 처녀 시절(abelone_girl). 9장 p3–p5의 융단 앞 아벨로네는 말테의 상상이라 그리지 않는다."
+ },
+ "abelone_girl": {
+  "en": "the young girl Abelone (a very young Danish girl of a noble household in Copenhagen, a plain light dress, hair simply done; face kept simple and undetailed)",
+  "src": "»Abelone muß als ganz junges Mädchen eine Zeit gehabt haben« »Brahes wohnten damals in der Stadt, in der Bredgade« (270).",
+  "rule": "10장 p5–p6만."
+ },
+ "grandmother": {
+  "en": "Margarete Brigge, Malte's paternal grandmother (a tall, very old, unapproachable lady, upright, in dark old-fashioned clothes; face kept simple and undetailed)",
+  "src": "»Frau Margarete Brigge war immer schon ... eine hochgewachsene, unzugängliche Greisin« »die eigentliche Herrin auf Ulsgaard« (209–210). 옷은 원문에 없음.",
+  "rule": "9장 p0만. 곁의 »eine alternde Komtesse Oxe« (210)는 sophie_oxe."
+ },
+ "sophie_oxe": {
+  "en": "Sophie Oxe, the grandmother's companion (an ageing unmarried countess, plainly dressed; face kept simple and undetailed)",
+  "src": "»eine Art Gesellschafterin, eine alternde Komtesse Oxe« (210); »schloß sich die Kammerherrin mit Sophie Oxe ganz in ihren Zimmern ein« (213).",
+  "rule": "9장 p0만."
+ },
+ "sieversen": {
+  "en": "Sieversen, the old housekeeper (an elderly Danish woman servant in a plain dark dress and apron; face kept simple and undetailed)",
+  "src": "»Sieversen, die Haushälterin« (155); 웃던 하인들 »Das war Sieversen, die gute Sieversen, und das Hausmädchen und der Silberdiener« (166); 11장 »Sieversen war alt geworden ... mit ihren roten Augen« (301).",
+  "rule": "8장 p2 글에는 웃는 하인들 가운데 나오지만 그림에는 넣지 않음. 11장 p0(늙은 모습)."
+ },
+ "vera": {
+  "en": "Vera Schulin, a daughter of the Schulin family (a warm, laughing young woman in a plain dark winter dress; face kept simple and undetailed)",
+  "src": "»Wjera Schulin ... die warm und lachend herausgelaufen war« (251); »Halt, hier wird nicht ausgekniffen« (254); »Schaf« (256). 본문 표기 ‘베라’. 외모는 원문에 없음.",
+  "rule": "10장 p1–p3."
+ },
+ "countess_schulin": {
+  "en": "the Countess Schulin, mistress of the house and mother of grown daughters (a lady in a plain dark dress, standing and looking about, unsure where to search; face kept simple and undetailed)",
+  "src": "»Diese Schulins waren ein mächtiges Geschlecht selbständiger Frauen« (252); »Aber die Gräfin unterb…« (259); »Mama riecht ... sie riecht mit den Ohren« (262); »Die Gräfin war aufgestanden und wußte nicht, wo sie suchen sollte« (263). 나이·옷은 원문에 없음.",
+  "rule": "10장 p3만."
+ },
+ "sten": {
+  "en": "Sten, the Count's old valet from Jutland (an old manservant in plain dark livery; face kept simple and undetailed)",
+  "src": "»Sten, des Grafen alter, jütländischer Kammerdiener, dessen Aufgabe es war, wenn der Großvater aufsprang, die Hände schnell über die einzelnen losen Blätter zu legen« (275).",
+  "rule": "10장 p5만."
+ },
+ "ulsgaard": {
+  "en": "Ulsgaard, the Brigge family's long, old manor house in the Danish countryside (a long low-lying old country house with a gabled roof and a small white room up in the gable, surrounded by park and fields)",
+  "src": "»Das lange, alte Herrenhaus« (16); »in dem alten langen Herrenhaus ... in dem weißen Zimmer oben im Giebel« (29); »die Felder von Ulsgaard« (29); 공원과 금사슬나무 »in den Park ... auf einen Goldregen zu« (222). 벽 색·층수는 원문에 없음.",
+  "rule": "2장(여름), 8장 p0–p3, 9장 p0–p2, 12장 p2–p3. 저택은 ‘길고 오래된’ 것이 핵심: 성·탑을 붙이지 않는다(그건 우르네클로스터)."
+ },
+ "urnekloster": {
+  "en": "Urnekloster, Count Brahe's old castle (an old Danish castle remembered in fragments: tower rooms, high-hung balconies, narrow round stairways, a long deep gallery of dark old portraits)",
+  "src": "»in dem alten Schlosse« »die Turmzimmer, die hoch aufgehängten Balkone ... enge, rundgebaute Stiegen« (53); »am Ende der tiefen Galerie ... die dunklen alten Bildnisse« (58).",
+  "rule": "4장, 8장 p4–p6."
+ },
+ "urnekloster_hall": {
+  "en": "the dining hall at Urnekloster (a high, probably vaulted room whose height sinks into darkness and whose corners are never lit, no windows visible, candles burning in heavy many-armed candlesticks on a long table, a door at the far back in half-darkness and another door in the opposite side wall)",
+  "src": "»jener Saal, in dem wir uns zum Mittagessen zu versammeln pflegten, jeden Abend um sieben Uhr. Ich habe diesen Raum niemals bei Tage gesehen, ich erinnere mich nicht einmal, ob er Fenster hatte ... brannten die Kerzen in den schweren Armleuchtern« »Dieser hohe, wie ich vermute, gewölbte Raum ... mit seiner dunkelnden Höhe, mit seinen niemals ganz aufgeklärten Ecken« (54); 뒤쪽 어스름의 늘 잠긴 문과 맞은편 벽의 문(64).",
+  "rule": "늘 저녁 일곱 시 뒤 촛불(낮 장면 금지, 창 그리지 않음). 4장 p1–p6, p8."
+ },
+ "paris_room": {
+  "en": "Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs)",
+  "src": "»in meiner kleinen Stube« »fünf Treppen hoch« (37, 52); »Ich sitze in meinem Zimmer bei der Lampe ... diesen Lehnstuhl ... in seinem grünen Bezug« »den Ofen« (84); 창을 열고 잠 »bei offenen Fenster zu schlafen« (2). 1장(툴리에 거리)의 방과 3장 이후 방이 같은 방이라는 말은 원문에 없음 → 같은 모습으로 둠(검수 때 확인).",
+  "rule": "가구는 바꾸지 않는다(초록 안락의자·작은 난로·램프·책상·좁은 침대·창 하나). 2장 p7부터 트렁크 하나와 책 상자 하나(»mit einem Koffer und mit einer Bücherkiste« 29)를 방 한쪽에 둔다."
+ }
+}

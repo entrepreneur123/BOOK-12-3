@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml0600",
+  "at": 0,
+  "to": 0,
+  "alt": "병상의 날, 다섯 층 위 방의 침대, 이불 단에 삐져나온 털실 한 올과 떨어지는 빵 부스러기, 난로 앞 석탄 한 조각",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a sickbed day, dull even daylight. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs), trunk and book crate in the corner. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) lies ill in the narrow bed, only his head and one hand visible on the pillow, in a nightshirt. Close in the foreground: a small woollen thread sticking out from the hem of the blanket; a crumb of bread falling from the bed to the floor; a piece of coal lying before the small stove. Draw only the people and things named here; no other people.",
+  "check": "아픈 사람이되 죽어 가는 모습 금지(평범한 병상). 털실·빵 부스러기·석탄은 원문 그대로 작은 사물.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich liege in meinem Bett, fünf Treppen hoch« (103); »ein kleiner Wollfaden, der auf dem Saum der Decke heraussteht« »dieses Krümchen Brot, das jetzt von meinem Bette fällt« »das Stück Kohle ... das vor dem Ofen liegt« (104)"
+ },
+ {
+  "id": "ml0601",
+  "at": 1,
+  "to": 1,
+  "alt": "봄 같은 아침, 텅 비고 넓은 생미셸 대로, 위층 창이 열리며 반짝이고, 앞서 걷는 검은 모자의 키 크고 마른 남자와 뒤따르는 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a morning that begins like spring, mild fresh wind, clear light. The Boulevard Saint-Michel, empty and wide on its gentle slope; upstairs a window casement opens and its glint flashes across the street; a carriage with bright red wheels passes; horses in glinting harness on the dark, freshly watered, clean roadway; in front of a café sleek-haired waiters scrub the doorway and one throws yellowish sand under the tables. Ahead walks a tall, gaunt man in a dark overcoat and a soft black hat on short, pale-blond hair, his coat collar turned up; Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) follows some way behind. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "봄 같은 날(원문 »wie Frühling in Bildern«). 남자의 경련은 그리지 않는다(아직 걷는 모습, 옷깃만 세움). 해 원반·빛 번짐 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Boulevard St-Michel war leer und weit, und es ging sich leicht auf seiner leisen Neigung. Fensterflügel oben öffneten sich mit gläsernem Aufklang, und ihr Glänzen flog wie ein weißer Vogel über die Straße. Ein Wagen mit hellroten Rädern kam vorüber« »auf dem dunkel gespritzten Fahrdamm« (108); »Glattgekämmte Kellner« »gelblichen Sand unter die Tische« (109); »ein großer hagerer Mann in einem dunklen Überzieher und mit einem weichen, schwarzen Hut auf dem kurzen, fahlblonden Haar« (111)"
+ },
+ {
+  "id": "ml0602",
+  "at": 2,
+  "to": 2,
+  "alt": "센강 다리 위, 지팡이를 떨어뜨리고 날아오르려는 듯 두 팔을 벌린 마른 남자와 몰려드는 사람들, 뒤에 선 말테",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, the same spring-like day. On a stone bridge over the Seine, sky, houses and water behind: the tall, gaunt man in the dark overcoat and soft black hat has stopped; his walking stick has fallen to the ground and he spreads his arms wide as if about to fly up. Passers-by are already hurrying toward him and closing round him. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) stands a few steps behind, alone, empty-handed. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "발작의 몸부림·얼굴 일그러짐을 그리지 않는다(팔을 벌린 순간, 멀리서). 다친 사람 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»so betraten wir die Brücke« »sein Blick schwankte über Himmel, Häuser und Wasser hin« »Der Stock war fort, er spannte die Arme aus, als ob er auffliegen wollte« »Denn schon waren viele Leute um ihn, und ich sah ihn nicht mehr« (114)"
+ },
+ {
+  "id": "ml0603",
+  "at": 3,
+  "to": 3,
+  "alt": "달밤, 판테온 안, 외로운 성녀가 지붕과 문과 작은 등잔 곁에서 달빛 아래 잠든 도시와 강을 지키는 큰 벽 그림 앞에 선 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a night with moonlight. Inside the Panthéon, dim: on a great wall a large, pale, quiet wall painting shows a solitary saintly woman standing by a roof and a door, inside a lamp with a modest circle of light, and beyond her the sleeping city, the river and the distance in moonlight. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) stands small before it, seen from behind. Draw only the people and things named here; no other people.",
+  "check": "원문은 ‘성녀를 판테온에서 보았다’만 말함(벽화라는 말 없음): 벽의 큰 그림으로 두되 실제 작품을 베끼지 않는다. 그림 속 그림의 글자·서명 금지. 검수 때 이 해석이 괜찮은지 다시 볼 것.",
+  "w": 1280,
+  "h": 853,
+  "src": "»weil ich die Heilige gesehen habe im Pantheon, die einsame, heilige Frau und das Dach und die Tür und drin die Lampe mit dem bescheidnen Lichtkreis und drüben die schlafende Stadt und den Fluß und die Ferne im Mondschein. Die Heilige wacht über der schlafenden Stadt« (116)"
+ },
+ {
+  "id": "ml0604",
+  "at": 4,
+  "to": 4,
+  "alt": "어린 날의 밤, 물건 없이 어두운 방에 불을 켜 들고 들어와 ‘나야, 무서워하지 마’ 하는 어머니와 침대의 아이",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a night in childhood: a dark child's room with almost nothing to be seen, a closed door, a dull window. Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) has just come in and holds a lit candle before her, its small light falling on familiar simple things. In the bed sits up the small boy Malte (a small Danish child of about six in the late nineteenth century, in the simple light, girlish house dress small boys then wore; face small and undetailed) in a white nightshirt, looking at her. Draw only the people and things named here; no other people.",
+  "check": "편지 초안 속 부름(어머니는 기억 속 인물). 촛불 하나만, 불티 효과 넣지 않음. 어머니 옷은 figures maman(무도회 옷 아님).",
+  "w": 1280,
+  "h": 853,
+  "src": "»O Nacht ohne Gegenstände. O stumpfes Fenster hinaus, O sorgsam verschlossene Türen« »Du zündest ein Licht an ... Und du hälst es vor dich und sagst: ich bin es, erschrick nicht« (124)"
+ },
+ {
+  "id": "ml0605",
+  "at": 5,
+  "to": 5,
+  "alt": "낮, 날마다 지나는 석고 가게 문 옆에 걸린 흰 석고 가면 둘",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, daytime, a plain street. Beside the door of a plaster-cast maker's shop hang two white plaster masks, one above the other: above, the smooth face of a young woman, eyes closed, with a faint knowing smile; below it, a hard, deeply knotted, heavy male face with closed eyes and tight-set mouth. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) passes on the pavement, seen from behind, glancing at them. Draw only the people and things named here; no other people.",
+  "check": "가면은 석고 물건으로만(시신·물·죽음 연출 금지). 아래 가면이 누구인지 글자로 쓰지 않는다. 간판 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Mouleur, an dem ich jeden Tag vorüberkomme, hat zwei Masken neben seiner Tür ausgehängt. Das Gesicht der jungen Ertränkten ... weil es lächelte ... Und darunter sein wissendes Gesicht. Diesen harten Knoten aus fest zusammengezogenen Sinnen« (125)"
+ },
+ {
+  "id": "ml0606",
+  "at": 6,
+  "to": 6,
+  "alt": "공원, 덤불이 물러난 잔디밭 가에서 낡은 외투의 작은 남자가 빵 조각을 내밀고 꼼짝 않고 서 있고 참새가 그 손 높이에서 파닥임",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a park in daylight. Where the bushes step back and the path curves a little round a lawn, a small, modest man in an old overcoat stands quite still with a lot of empty space around him, his left hand holding out a small piece of worn sweet bread; two or three sparrows hop near and one flutters at the height of his hand. A few onlookers stand at a respectful distance. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "극작가(창가)는 그리지 않는다(이 문단의 첫 장면만). 사람 수 적게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Büsche treten zurück, der Weg wendet sich ein wenig um den Rasenplatz herum: da stehen sie« »diese unscheinbaren Männer von kleiner, in jeder Beziehung bescheidener Gestalt« »in der schiefen Tasche des alten Überziehers« »zwei, drei Vögel da, Spatzen« »ein kleines Stück abgenutzten süßen Brotes« (131)"
+ }
+]

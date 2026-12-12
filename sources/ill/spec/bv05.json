@@ -1,0 +1,114 @@
+[
+ {
+  "id": "bv0500",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 녘 보비에사르 성의 대리석 현관, 후작의 팔에 이끌려 들어서는 엠마, 어둠에 잠긴 조상들의 초상",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Nightfall in late September, Normandy in the 1830s–40s, at the château of La Vaubyessard: a very high vestibule paved with marble flagstones, echoing like a church, a straight staircase rising opposite, on the dark wood panelling big gilt frames of ancestral portraits sunk in shadow, from one of which only a pale forehead and two eyes looking out can be made out. the Marquis d'Andervilliers, a tall, elderly nobleman in a dark coat; his features plain and simply drawn gives his arm to Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn in her best dress and a shawl, leading her in; Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn follows a step behind, in his best black coat, a little awkward. No writing on the frames. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Ils arrivèrent à la nuit tombante, comme on commençait à allumer des lampions dans le parc’(1750–1751), ‘Il était pavé de dalles en marbre, très haut, et le bruit des pas … y retentissait comme dans une église. En face montait un escalier droit … de grands cadres dorés portaient, au bas de leur bordure, des noms écrits en lettres noires’(1776–1785) — 이름 글자는 그리지 않음. 초상의 ‘창백한 이마, 바라보는 두 눈’(원고 5장 0문단). 9월 말(원고 4장 9문단 ‘9월 말’).",
+  "s": []
+ },
+ {
+  "id": "bv0501",
+  "at": 1,
+  "to": 1,
+  "alt": "일곱 시 식당, 냅킨을 아이처럼 등 뒤로 묶고 접시에 몸을 숙인 늙은 공작을 바라보는 엠마",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "Seven o'clock in the evening, Normandy in the 1830s–40s, in the dining room of La Vaubyessard, lit by many candles: a long table with fine white linen, flowers, silver, crayfish and quail, a stately butler in silk stockings and white cravat serving, a big porcelain stove with brass bands and on it a statue of a woman draped to the chin. At the head of the table, alone among the ladies, sits the old Duc de Laverdière, a bent old man bowed over his full plate, his napkin tied behind his neck like a child's, red-rimmed eyes, a little pigtail of hair tied with a black ribbon; his features plain and simply drawn. Halfway down the table Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in her best evening dress, looks at him, a glass of iced champagne at her lips. A few other diners, small and indistinct. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The old duke at the far left end of the table, Emma at the right.",
+  "check": "‘À sept heures, on servit le dîner’(1812), 식탁과 집사 ‘en bas de soie, en culotte courte, en cravate blanche’(1826–1830), ‘Sur le grand poêle de porcelaine à baguette de cuivre, une statue de femme drapée jusqu’au menton’(1830–1832), 공작 1836–1845, 얼음 샴페인(원고). 소스 흘리는 모습은 점잖게 생략. 촛불만 → fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0502",
+  "at": 2,
+  "to": 2,
+  "alt": "무도회 몸단장, 두 촛대 사이 거울 속의 엠마와 어깨에 입 맞추려다 밀려나는 샤를",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.45
+  ],
+  "scene": "Evening, Normandy in the 1830s–40s, in a guest bedroom of the château: a tall mirror between two candlesticks. Emma Bovary at the ball, slender, with smooth black hair in bands swelling softly over the ears with a bluish sheen, a rose with false dewdrops trembling in the knot at the back, dark eyes, in a pale saffron-yellow ball gown trimmed with three bunches of small pompon roses mixed with green leaves, bare shoulders; her features plain and simply drawn stands before the mirror, seen partly from behind and in the glass. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, in black evening coat and trousers with foot-straps, has just tried to kiss her shoulder; she turns away from him: 'Let me be, you're crushing me.' Through the door, faintly, the sound of violins. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Il la voyait par derrière, dans la glace, entre deux flambeaux’(1878–1879), 옷차림 1879–1884, ‘Charles vint l’embrasser sur l’épaule. — Laisse-moi! dit-elle, tu me chiffonnes.’(1886–1888), 바짓단 끈(원고 ‘sous-pieds’). 유리창을 깨는 장면·창밖 농부들(1955–1960)은 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0503",
+  "at": 3,
+  "to": 3,
+  "alt": "새벽 세 시 코티용, 자작에게 이끌려 왈츠로 도는 엠마, 휘스트 판 곁에 서서 구경하는 샤를",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Three o'clock in the morning, Normandy in the 1830s–40s, in the ballroom gallery of La Vaubyessard, lamps and candles burning low, panelled walls: the Viscount, a slender young nobleman in black evening dress, his white waistcoat cut very open as if moulded to his chest; his features plain and simply drawn waltzes with Emma Bovary at the ball, slender, with smooth black hair in bands swelling softly over the ears with a bluish sheen, a rose with false dewdrops trembling in the knot at the back, dark eyes, in a pale saffron-yellow ball gown trimmed with three bunches of small pompon roses mixed with green leaves, bare shoulders; her features plain and simply drawn; they turn and everything turns around them; she is breathless, nearly falling, and for an instant rests her head against his chest. Only about a dozen people still dance, small and blurred. Far back, through an open door into a card room, Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn stands watching a game of whist at a table of grave elderly gentlemen. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Emma and the Viscount at the centre.",
+  "check": "‘À trois heures du matin, le cotillon commença … il n’y avait plus que les hôtes du château, une douzaine de personnes’(1992–1995), 자작 1997–1998, ‘Ils tournaient: tout tournait autour d’eux, les lampes, les meubles, les lambris … haletante, elle faillit tomber, et, un instant, s’appuya la tête sur sa poitrine’(2003–2011), 샤를 ‘cinq heures d’affilée, debout … à regarder jouer au whist’(원고 5장 3문단). 빙빙 도는 흐림은 그리지 않음(얕은 심도 흐림 금지).",
+  "s": []
+ },
+ {
+  "id": "bv0504",
+  "at": 4,
+  "to": 4,
+  "alt": "티부르빌 언덕 아래 길, 끊어진 마구를 고치던 샤를이 말 다리 사이에서 초록 비단 담배 케이스를 줍는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "Late morning, a grey late-September day, Normandy in the 1830s–40s, on a country road a quarter of a league past the heights of Thibourville: the Bovarys' small two-wheeled gig has stopped, the little horse standing between shafts too wide for it, a corded box tied on behind. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn bends down between the horse's legs and picks up from the road a cigar case edged with green silk, with a coat of arms embroidered in the middle like a carriage door. Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, in her bonnet and shawl, sits in the gig looking away down the road toward the horizon, where some horsemen with cigars are small dark shapes already gone. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Charles and the horse at the centre, the cigar case in his hand.",
+  "check": "‘Ils étaient sur les hauteurs de Thibourville, lorsque devant eux, tout à coup, des cavaliers passèrent en riant, avec des cigares à la bouche. Emma crut reconnaître le Vicomte’(2078–2080), ‘Un quart de lieue plus loin, il fallut s’arrêter pour raccommoder, avec de la corde, le reculement qui était rompu. Mais Charles … vit quelque chose par terre, entre les jambes de son cheval; et il ramassa un porte-cigares tout bordé de soie verte et blasonné à son milieu comme la portière d’un carrosse’(2084–2090), 작은 말·넓은 끌채·뒤에 묶은 상자(2071–2076). 새틴 구두·하녀 해고는 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0505",
+  "at": 5,
+  "to": 5,
+  "alt": "토트의 방, 파리 지도 위를 손끝으로 걷는 엠마, 곁에 놓인 초록 비단 담배 케이스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A grey winter afternoon at Tostes, Normandy in the 1830s–40s, in the Bovarys' bedroom: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn sits alone at a small table by the window with a big folded map of Paris spread open before her, its streets a pale web of lines and little white squares for the houses, no lettering; with the tip of her finger she follows a boulevard, stopping at each corner. Beside the map lies a cigar case edged with green silk, with a coat of arms embroidered in the middle like a carriage door, just taken out from among the linen of the open wardrobe behind her. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Elle s’acheta un plan de Paris, et, du bout de son doigt, sur la carte, elle faisait des courses dans la capitale. Elle remontait les boulevards, s’arrêtant à chaque angle, entre les lignes des rues, devant les carrés blancs qui figurent les maisons’(2193–2196), ‘elle allait prendre dans l’armoire, entre les plis du linge où elle l’avait laissé, le porte-cigares en soie verte’(2159–2161). 지도 글자는 그리지 않음. 계절(겨울)은 정함(이듬해 7월 전).",
+  "s": []
+ },
+ {
+  "id": "bv0506",
+  "at": 6,
+  "to": 6,
+  "alt": "이사 짐을 꾸리다 결혼 부케를 벽난로 불에 던지는 엠마, 종이 꽃잎이 검은 나비처럼 날아오른다",
+  "tr": "dark",
+  "fx": "embers:62,62",
+  "amb": "fire",
+  "f": [
+   0.58,
+   0.55
+  ],
+  "scene": "Late winter, shortly before the move in March, Normandy in the 1830s–40s, in the Bovarys' bedroom at Tostes, half packed, drawers pulled out of a chest: Emma Bovary, a slender young married woman in her early twenties, with smooth, glossy black hair parted in the middle in two flat bands that cover all but the tips of her ears and are gathered into a thick knot at the back, brown eyes that look black under her dark lashes, pink cheekbones and full lips, in a plain, well-kept day dress of a muted colour with a white collar; her features plain and simply drawn, visibly pregnant under her loose dress, kneels before the fireplace, where a small fire burns, and watches Emma's own wedding bouquet of orange-blossom buds gone yellow with dust, on wire stems, with paper petals, little cardboard berries and satin ribbons edged with silver, fraying burning: it flared faster than dry straw and is now like a red bush on the ashes, the wires twisting, the paper flowers curling up and lifting like black butterflies toward the chimney. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them. The fire at the centre-right of the picture.",
+  "check": "‘Un jour qu’en prévision de son départ elle faisait des rangements dans un tiroir, elle se piqua les doigts à quelque chose. C’était un fil de fer de son bouquet de mariage. Les boutons d’oranger étaient jaunes de poussière, et les rubans de satin, à liséré d’argent, s’effiloquaient par le bord. Elle le jeta dans le feu. Il s’enflamma plus vite qu’une paille sèche. Puis ce fut comme un buisson rouge sur les cendres … les corolles de papier, racornies, se balançant le long de la plaque comme des papillons noirs, enfin s’envolèrent par la cheminée. Quand on partit de Tostes, au mois de mars, madame Bovary était enceinte.’(2572–2585). 벽난로 불이 보임 → embers.",
+  "s": []
+ }
+]

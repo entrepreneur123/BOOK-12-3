@@ -1,0 +1,173 @@
+[
+ {
+  "id": "p10300",
+  "at": 0,
+  "to": 0,
+  "alt": "워털루 근처 진창길, 대포 소리 쪽으로 가는 파브리스가 작은 수레를 모는 종군 상인 마르고에게 길을 묻는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "18 June 1815, morning after a night of rain, near Waterloo: the rolling farmland near Waterloo in Belgium on 18 June 1815 (muddy lanes after a night of rain, hedges, small woods, ploughed fields, rows of willows, smoke of cannon low over the fields). A muddy lane between hedges; low grey cloud, distant smoke on the horizon. Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte) sits on her little cart, reins in hand, looking kindly at Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), who has reined in his poor horse beside her to ask the way. Only these people: Margot and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "종군 상인 여자는 마르고 한 명(다른 상인 여자들은 멀리 작게도 그리지 않음). 시체·병사 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Tu n’as pas encore la poigne assez ferme pour les coups de sabre qui vont se donner aujourd’hui« »la cantinière touchée par la pâleur et les beaux yeux de Fabrice« (ch3)"
+ },
+ {
+  "id": "p10301",
+  "at": 1,
+  "to": 1,
+  "alt": "수레 곁 아침 식사, 파브리스가 금화를 내밀자 마르고가 혀를 차고, 밭 건너 다른 여자가 소리쳐 부른다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same grey morning beside the lane. Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte) stands by her little cart, a loaf and a tin cup in hand, and pushes back the gold coin that Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) holds out, scolding him; his horse grazes nearby. In the background a woman crossing the wet field calls out with a raised arm. Cannon smoke low on the horizon. Only these people: Margot, Fabrice and the woman in the field; no other people. Draw only the people and things named here; no other people.",
+  "check": "금화는 하나. 멀리 부르는 여자는 작게. 같은 장소·같은 시간.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Apprends que, quand le brutal gronde, on ne montre jamais d’or« »Holà, hé! lui cria cette femme; holà! Margot! ton 6^{e} léger est sur la droite« (ch3)"
+ },
+ {
+  "id": "p10302",
+  "at": 2,
+  "to": 2,
+  "alt": "진창 샛길, 말에서 내려 넋이 빠진 파브리스에게 마르고가 말없이 독한 술 한 잔을 내민다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Later that morning on a narrow muddy side-lane through a thicket. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) has dismounted and stands frozen, white-faced, holding his horse's bridle. Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte) has jumped down from her little cart and silently holds out a small glass of brandy to him. At the very edge of the picture, at the lower left corner, only a pair of bare feet and a rumpled trouser leg lie across the lane, the rest out of frame and hidden by the cart wheel. Only these people: Fabrice and Margot; no other people. Draw only the people and things named here; no other people.",
+  "check": "시체의 얼굴·상처·피는 그리지 않는다: 화면 끝에 맨발 한 쌍과 바짓단만, 수레바퀴에 가려짐. 악수하는 순간은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»donne-lui une poignée de main pour voir s’il te la rendra« »Ce qui lui faisait horreur surtout c’était cet œil ouvert« »lui présenta, sans mot dire, un verre d’eau-de-vie qu’il avala d’un trait« (ch3)"
+ },
+ {
+  "id": "p10303",
+  "at": 3,
+  "to": 3,
+  "alt": "풀밭 모퉁이를 장군 넷과 경기병 호위대가 달려가고, 파브리스의 말이 제멋대로 그 뒤에 따라붙는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midday on the battlefield, open meadow edged by a wood, cannon smoke drifting across. A group of four generals in gold-laced hats with an escort of about twenty hussars gallops round the corner of the meadow; Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), on a spirited officer's horse just bought, is carried along behind them; ahead a water-filled ditch where one general's horse has splashed, mud flying. Figures small, seen from a little above, movement and noise. Only these people: the four generals, the hussar escort and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "네 원수를 특정해 그리지 않는다(누가 누군지 모름). 얼굴 작게. 쓰러진 병사 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il ne put deviner lequel des quatre généraux était le maréchal Ney« »Nous avouerons que notre héros était fort peu héros en ce moment« (ch3)"
+ },
+ {
+  "id": "p10304",
+  "at": 4,
+  "to": 4,
+  "alt": "갈아엎은 밭 위로 포탄에 흙이 검게 튀어 오르고, 호위대 사이에서 파브리스가 말을 조심스레 몰며 바라본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon, a great ploughed field crossed at a gallop. Low smoke hangs over the furrows; ahead, small black fountains of earth burst up where cannon-balls strike, clods flying. On the ground, far off and indistinct under the smoke, lie scattered red coats, dropped muskets and a fallen shako, no faces, no blood. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) rides in the midst of the hussar escort, watching the bursting earth with wonder, reining his horse so as not to tread on anything. Only these people: Fabrice and the hussar escort; no other people. Draw only the people and things named here; no other people.",
+  "check": "시체·부상자는 연기 속 흩어진 붉은 천·총·모자로만(얼굴·피 금지). 경기병 둘이 떨어지는 순간은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Les habits rouges! les habits rouges! criaient avec joie les hussards de l’escorte« »la terre volant en miettes noires« »J’ai vu le feu!« (ch3)"
+ },
+ {
+  "id": "p10305",
+  "at": 5,
+  "to": 5,
+  "alt": "호위대의 마지막 병사가 빈 술병을 공중으로 던지며 파브리스에게 고맙다고 외친다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Late afternoon, a halt at the edge of a field, smoke beyond. A line of mounted hussars of the escort; Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) has just passed round a bottle of brandy; the last hussar throws the empty bottle high into the air with a laugh, and the others turn friendly faces towards Fabrice, who sits taller in his saddle, relieved. Only these people: Fabrice and the hussars of the escort; no other people. Draw only the people and things named here; no other people.",
+  "check": "다리를 자르는 광경은 그리지 않는다. 병은 공중에. 경기병들의 콧수염은 누런 빛(»tous avaient des moustaches jaunes«).",
+  "w": 1280,
+  "h": 853,
+  "src": "»La bouteille circula; le dernier qui la prit la jeta en l’air après avoir bu. --Merci, camarade!« »c’était un de ces cœurs de fabrique trop fine qui ont besoin de l’amitié de ce qui les entoure« (ch3)"
+ },
+ {
+  "id": "p10306",
+  "at": 6,
+  "to": 6,
+  "alt": "술에 취한 파브리스가 눈을 부릅뜨지만, 보이는 것은 달려가는 장군들과 투구에 늘어진 말총뿐이다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening light, a sunken lane opening onto the field. The escort shouts and waves their sabres; galloping past along the ridge, small and indistinct, goes a group of generals with dragoons whose helmets trail long horsehair crests that hide the riders' faces. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), flushed with brandy, stares hard after them. Behind Fabrice the escort now follows the general Count d'A*** (a tall, thin French general of 1815 with a dry, hard face and a fierce eye, in a general's uniform with a gold-laced hat), seen from behind. Only these people: Fabrice, the escort, the distant generals and dragoons, and the tall thin general; no other people. Draw only the people and things named here; no other people.",
+  "check": "황제는 그리지 않는다(누가 황제인지 알 수 없음). 로베르 장군은 뒷모습, 파브리스와 마주 보지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il ne vit que des généraux qui galopaient … Les longues crinières pendantes que portaient à leurs casques les dragons de la suite l’empêchèrent de distinguer les figures« »le général qu’ils suivaient était grand, mince, et avait la figure sèche et l’œil terrible« (ch3)"
+ },
+ {
+  "id": "p10307",
+  "at": 7,
+  "to": 7,
+  "alt": "해 질 녘 버드나무 줄 아래, 말을 빼앗긴 파브리스가 나무에 등을 기대고 운다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Sunset haze over the meadows near Waterloo, smoke thinning. A long row of pollarded willows along a ditch. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), on foot, his horse gone, leans his back against a willow trunk and weeps, his sabre on the grass. Far off, small and vanishing behind the willows, a few horsemen ride away. Only these people: Fabrice and the distant riders; no other people. Draw only the people and things named here; no other people.",
+  "check": "경기병 넷이 쓰러지는 장면·피투성이 장군은 그리지 않는다. 해 원반 금지(낮게 깔린 빛만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Il était plaisant de courir après des voleurs au milieu d’un champ de bataille« »appuyé contre un saule, il se mit à pleurer à chaudes larmes« (ch3)"
+ },
+ {
+  "id": "p10308",
+  "at": 8,
+  "to": 8,
+  "alt": "저물녘 숲, 파브리스가 아침의 그 마르고와 수레를 다시 만나 수레에 기어올라 곯아떨어진다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Dusk in a wood near the battlefield, French infantrymen resting among the trees in the distance. Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte)'s little cart stands under the trees with her small horse; Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), exhausted, climbs into the back of the cart and falls asleep curled among sacks while Margot holds the reins, looking at him. Blue twilight, no fire. Only these people: Margot, Fabrice and a few distant resting infantrymen; no other people. Draw only the people and things named here; no other people.",
+  "check": "모닥불 없음(원문에 없음). 아침의 말이 수레 곁에 매여 있다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»La guerre n’était donc plus ce noble et commun élan d’âmes amantes de la gloire« (ch3) 원고 3-8 숲에서 아침의 말과 수레, 마르고를 다시 만남"
+ }
+]

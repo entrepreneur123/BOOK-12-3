@@ -1,0 +1,173 @@
+[
+ {
+  "id": "p10800",
+  "at": 0,
+  "to": 0,
+  "alt": "불 밝힌 파르마 극장, 검은 옷의 파브리스가 3층 좌석에서 골도니 희극의 여주인 역 마리에타를 바라본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening in the lit theatre of Parma. From a box on the third tier, dressed simply in black like a man in mourning, Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) leans on the parapet looking down. On the bright stage below, in a Goldoni comedy, Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl) plays the young hostess in a simple eighteenth-century costume with an apron, laughing first at her own pretty lines; two other actors stand near her, small. Only these people: Fabrice, Marietta and two actors on stage (the audience as dim shapes); no other people. Draw only the people and things named here; no other people.",
+  "check": "파브리스는 사제복을 벗은 검은 옷. 질레티는 이 무대에 없다. 객석은 흐린 덩어리.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il était simplement vêtu de noir comme un homme en deuil. Au théâtre il prit une loge du troisième rang pour n’être pas vu; l’on donnait La Jeune Hôtesse, de Goldoni« »c’était une jeune fille naïve qui riait la première des jolies choses que Goldoni mettait dans sa bouche« (ch8)"
+ },
+ {
+  "id": "p10801",
+  "at": 1,
+  "to": 1,
+  "alt": "마을 광장의 줄 위, 키다리에 지독히 마른 떠돌이 배우 질레티가 줄을 타며 사람들 앞에서 떠벌린다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A sunny afternoon in a village square near Parma: a rope stretched between two posts above a small crowd of villagers. On the rope stands Giletti (an actor and rope-dancer of a travelling company, absurdly tall and horribly thin, his face deeply pitted by smallpox, his eyes slightly crossed, in a shabby coat), balancing with a pole, mouth open as he boasts and shouts down at the crowd. Only these people: Giletti and the village crowd; no other people. Draw only the people and things named here; no other people.",
+  "check": "파브리스·마리에타 없음. 마맛자국은 얼굴을 작게 해서 몇 점으로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Giletti, lequel à la ville jouait les troisièmes rôles de valet, et dans les villages dansait sur la corde« »démesurément grand, il était horriblement maigre, fort marqué de la petite vérole et un peu louche« (ch8)"
+ },
+ {
+  "id": "p10802",
+  "at": 2,
+  "to": 2,
+  "alt": "볼로냐의 여관 방, 쾌활해진 모스카가 밀정의 보고서를 읽다가 표정이 굳는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Bologna, an inn room in the morning, a travelling trunk open, a window on red roofs. Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast) sits by the window reading a report from his agent; the cheerful look on his face is turning to alarm. A courier in a dusty coat waits at the door. Only these people: Mosca and the courier; no other people. Draw only the people and things named here; no other people.",
+  "check": "보고서 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»toutes les fois que le mérite d’un amant pâlit, cet amant doit voyager« (ch8)"
+ },
+ {
+  "id": "p10803",
+  "at": 3,
+  "to": 3,
+  "alt": "공작 부인이 등불을 끈 어두운 방에서 홀로 운다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in the Duchess's bedroom in the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind). The lamp has just been put out; only grey moonlight from a window. Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl) sits on the edge of a chaise longue, seen from the side and a little from behind, her face in her hands, weeping. Only these people: the Duchess; no other people. Draw only the people and things named here; no other people.",
+  "check": "등불 꺼짐. 얼굴 가림. 셰키나·모스카 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Le pauvre comte, ajouta-t-elle d’un air léger, craint le ridicule; tous les hommes sont ainsi« »elle trouvait quelque chose d’horrible dans l’idée de faire l’amour avec ce Fabrice qu’elle avait vu naître« (ch8)"
+ },
+ {
+  "id": "p10804",
+  "at": 4,
+  "to": 4,
+  "alt": "마조레 호숫가 벨지라테, 파브리스가 어머니와 고요한 호수를 바라보며 멀리 있는 공작 부인을 떠올린다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Belgirate, a large Piedmontese village on the western shore of Lake Maggiore, a calm summer evening. On a lakeside terrace Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes) stands looking out over the still water towards the far shore, lost in thought; the Marquise del Dongo, Fabrice's mother (a gentle Milanese noblewoman in her forties with dark-blond hair, mild eyes, in a plain dark high-waisted gown) sits near him with her embroidery, watching her son. Mountains beyond, soft light. Only these people: Fabrice and the Marquise; no other people. Draw only the people and things named here; no other people.",
+  "check": "원문에는 누이 하나도 있으나 그리지 않는다. 해 원반·반사 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fabrice trouva sa mère et une des ses sœurs à Belgirate, gros village piémontais, sur la rive droite du lac Majeur« (ch8)"
+ },
+ {
+  "id": "p10805",
+  "at": 5,
+  "to": 5,
+  "alt": "자정의 코모 호숫가, 하인으로 변장한 파브리스가 호수로 튀어나온 바위에 앉아 운다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midnight on Lake Como, a narrow path along the shore; lake and sky perfectly still, a few dull stars, the dark mountains doubled faintly in the water. Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) sits alone on a rock jutting out into the lake, his hat beside him, tears on his face, gazing over the water. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "밤·잔잔한 물. 어머니의 마차는 그리지 않는다. 달 원반 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il était déguisé en domestique de la casa del Dongo« »Fabrice avait un cœur italien; j’en demande pardon pour lui« (ch8)"
+ },
+ {
+  "id": "p10806",
+  "at": 6,
+  "to": 6,
+  "alt": "새벽, 알프스의 눈 덮인 봉우리에 첫 빛이 들고, 하인 차림의 파브리스가 호숫가 길을 걷는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Dawn over Lake Como: the first light touches the snow-covered peaks of the Alps above the dark wooded hills, the lake still grey. On the shore path Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) walks towards the viewer, small, hands behind his back, frowning in thought. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "해 원반 금지(봉우리에 닿은 빛만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»La pensée du privilège avait desséché cette plante toujours si délicate qu’on nomme le bonheur« (ch8)"
+ },
+ {
+  "id": "p10807",
+  "at": 7,
+  "to": 7,
+  "alt": "밤, 그리안타 성당 앞 작은 광장. 낡은 종탑 2층의 길고 좁은 창에 블라네스 신부의 작은 등불이 켜져 있다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night at Grianta, the little square before the church. the ancient bell tower of the little church of Grianta (a tall square stone campanile above a small village square, a long narrow window on its second storey, at the top a plank-built cage that serves the old priest as an observatory, with great bells below it): on its second storey the long narrow window glows with the faint light of the old priest's small lantern. Below, Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) stands still in the empty square, looking up in amazement. Starry sky. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "창의 불빛은 아주 작게(빛 번짐 금지). 신부는 아직 보이지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fabrice entrait alors sur la petite place de l’église; ce fut avec un étonnement allant jusqu’au délire qu’il vit, au second étage de l’antique clocher, la fenêtre étroite et longue éclairée par la petite lanterne de l’abbé Blanès« (ch8)"
+ },
+ {
+  "id": "p10808",
+  "at": 8,
+  "to": 8,
+  "alt": "종탑 꼭대기 관측실, 나무 의자에 앉은 블라네스 신부가 동트기 전 파브리스에게 앞날을 이른다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Before dawn inside the old priest's observatory at the top of the bell tower (a cramped plank-walled cage with a wooden armchair, a long telescope made of a cardboard tube, a small mural quadrant, a star chart stretched over a large terracotta orange-tree pot with a tiny lamp burning inside it and a little tin pipe carrying off the smoke, playing cards scribbled with figures). the Abbé Blanès, parish priest of Grianta (a very old, thin village priest of over eighty in a worn black cassock, sitting in his wooden armchair) sits in his wooden armchair, one hand raised in solemn warning, speaking; Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) kneels on the planks before him, listening intently. The tiny lamp glows inside the terracotta pot under the star chart; beyond the open plank walls the sky is still dark. Only these people: the Abbé Blanès and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "작은 등불 하나(불 효과 없음). 별자리 그림에 글자 금지. 예언의 내용(감옥·죄)을 그림으로 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Probablement tu n’en sortiras que par un crime, mais, grâce au ciel, ce crime ne sera pas commis par toi« »L’abbé Blanès était son véritable père« (ch8)"
+ }
+]

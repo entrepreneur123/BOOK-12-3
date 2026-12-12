@@ -1,0 +1,315 @@
+{
+ "_doc": "『파르마의 수도원 1』(parma1, 그림 접두어 p1; 원작 제1부 제1~13장 → 앱 1~13장) 인물·장소 고정 묘사. 생성 프롬프트에는 en을 글자 그대로 되풀이한다. 근거는 원전 프랑스어(Project Gutenberg #796 『La Chartreuse de Parme』)뿐이며, src의 ‘ch3’ = 원작 제3장(= 앱 3장). 원전에 있는 외모만 쓴다: 파브리스의 창백한 얼굴과 밤색 머리(ch3 »moi qui suis si pâle et qui ai des cheveux châtains«), 후작 부인의 짙은 금발과 천사 같은 눈(ch1), 대공의 바랜 금빛 머리·콧수염·큰 구레나룻(ch6), 라베르시의 새까만 머리(ch6), 질레티의 키·마맛자국·사시(ch8) 등. 원전에 없는 것(지나·모스카·클렐리아·마리에타 등의 머리색·눈색)은 쓰지 않고 1796~1820년대 이탈리아 귀족·군인·성직자·서민의 수수한 옷차림으로 둔다. 얼굴 묘사가 없는 인물은 얼굴 클로즈업 금지, 작게·옆모습·뒷모습. 파브리스와 지나는 시기별로 키를 나눈다(fabrice_child → fabrice_boy → fabrice_youth → fabrice_hussar → fabrice_wounded → fabrice_civil → fabrice_monsignore → fabrice_servant → fabrice_bologna; gina_girl → gina_countess → gina_widow → gina_duchess → gina_duchess_mourning). 나폴레옹은 얼굴을 그리지 않는다(멀리·작게, 또는 아예 화면 밖). 전투·칼부림·처형은 피가 흥건한 장면 없이 연기·흩어진 장비·뒷모습으로. 질레티의 죽음은 그리지 않는다. 원작 제2부(파르네세 탑의 감금·클렐리아와의 사랑·수도원 등)의 일은 1권에 그리지 않는다. 『파르마의 수도원 2』(parma2, 접두어 p2)도 이 파일을 이어 쓴다: 그때 2부 근거로 키를 더한다(예: fabrice_prisoner, clelia_young_woman, farnese_tower_cell). 1권의 키는 고치지 말고 새 키를 더할 것.",
+ "fabrice_child": {
+  "en": "Fabrice del Dongo as a boy of about twelve (a slight, pale Lombard noble boy with chestnut hair, wearing the small hussar officer's uniform with a braided jacket that his aunt had made for him)",
+  "src": "ch1 »Elle l’avait créé de son autorité officier de hussards, et Fabrice, âgé de douze ans, portait cet uniforme.« 머리·안색은 ch3 »moi qui suis si pâle et qui ai des cheveux châtains«.",
+  "rule": "1장 8문단(예수회 학교 시절)만. 제복 색은 원전에 없음 → 바랜 짙은 천과 끈 장식으로만."
+ },
+ "fabrice_boy": {
+  "en": "Fabrice del Dongo as a boy of eleven or twelve at Grianta (a slight, pale Lombard boy with chestnut hair, in a plain short country jacket and breeches)",
+  "src": "ch2 »Il était le chef de toutes les grandes expéditions des petits paysans de Grianta et de la Cadenabia«; 머리·안색 ch3.",
+  "rule": "2장 1문단(호수 밤 낚시줄)만. 얼굴 작게."
+ },
+ "fabrice_youth": {
+  "en": "Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots)",
+  "src": "ch3 »la pâleur et les beaux yeux de Fabrice«, »tu en as dix-sept. C’était la vérité«; ch2 1814~15 그리안타.",
+  "rule": "2장 4~8문단(그리안타·파리). 수염 없음."
+ },
+ "fabrice_hussar": {
+  "en": "Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side)",
+  "src": "ch2 »je vais te donner les habits d’un hussard mort avant-hier dans la prison« »elle rétrécissait les habits du hussard«; ch3 »lui portait l’uniforme de hussard« »je ne connais personne au 4^{e} régiment de hussards dont je porte l’uniforme«.",
+  "rule": "2장 9문단~4장 7문단. 군모(샤코)는 원전에 없음 → 맨머리 또는 작고 수수한 모자. 4장 4문단부터 곧은 큰 칼(»sabre de grosse cavalerie«)로 바뀜. 제복 색·연대 표지를 지어내지 않는다."
+ },
+ "fabrice_wounded": {
+  "en": "Fabrice del Dongo at seventeen, wounded (the same pale youth with chestnut hair in the worn braided hussar jacket, its sleeve slit and one arm bound in strips of linen torn from an old colonel's shirt, weak and very pale)",
+  "src": "ch4 »qui coupe la manche de Fabrice et entre profondément dans son bras« »prenez une de mes chemises«; ch5 »sentit son bras serré par des bandes et fort chaud«.",
+  "rule": "4장 8문단 끝·5장 0~1문단. 피는 그리지 않거나 붕대의 옅은 얼룩 정도. 어느 팔인지 원전에 없음 → 왼팔로 고정."
+ },
+ "fabrice_civil": {
+  "en": "Fabrice del Dongo at seventeen in plain civilian clothes of 1815 (a pale, thin youth with chestnut hair, in a plain dark coat taken in for him, waistcoat, trousers and new boots, his arm healing)",
+  "src": "ch5 Zonders 여관 »achetez-moi des habits bourgeois« (원고 5-1: 딸들이 밤새 줄이고 새 장화 안감에 다이아몬드).",
+  "rule": "5장 1~2·4~6문단. 5장 3문단은 사냥꾼 차림(fabrice_hunter), 5장 5문단 밤은 농부 옷(5장 cut에 따로 묘사)."
+ },
+ "fabrice_hunter": {
+  "en": "Fabrice del Dongo at seventeen dressed as a mountain hunter (a pale youth with chestnut hair in a rough short hunting jacket, gaiters, a game bag and a fowling-piece slung on his shoulder)",
+  "src": "ch5 루가노에서 산길로 그리안타에 숨어듦(원고 5-3: 밀수꾼 같은 사냥꾼 차림).",
+  "rule": "5장 3문단만."
+ },
+ "fabrice_monsignore": {
+  "en": "Fabrice del Dongo at twenty-three as a young Monsignore (a tall, slender young man with chestnut hair, clean-shaven, in the plain black cassock and short black cloak of a young Roman prelate of the 1820s, violet stockings and black buckled shoes)",
+  "src": "ch6 »il ne doit paraître à Parme qu’avec les bas violets«; ch7 »Le prince vit entrer un grand jeune homme, que, sans ses bas violets, il eût pris pour quelque jeune officier«; ch11 질레티 »tu n’es plus protégé ici par tes bas violets«.",
+  "rule": "7장~11장 7문단(카살마조레 식당까지). 8장 0문단 저녁 극장에서는 사제복을 벗고 상복 입은 사람처럼 검은 옷(ch8 »il était simplement vêtu de noir comme un homme en deuil«) → fabrice_bologna의 옷과 같게. 11장 3문단 발굴터에서는 빌린 낡은 홑총(»un vieux fusil à un coup«)을 든다. 11장 4문단부터 어깨·얼굴을 다침(피 묘사 금지, 뺨에 멍과 붕대 정도)."
+ },
+ "fabrice_country": {
+  "en": "Fabrice del Dongo at twenty-three dressed as a well-to-do country townsman (a tall, slender young man with chestnut hair, in a borrowed coarse shirt, a plain brown coat and waistcoat, breeches and a round hat, a bandage at one shoulder and a bruise on his cheek)",
+  "src": "ch11 »Il ouvrit sans façon l’armoire du mari et donna une de ses chemises à Fabrice qui bientôt fut habillé en riche bourgeois de campagne«.",
+  "rule": "11장 8문단~12장 2문단(포강·페라라·볼로냐 성당). 옷 색은 원전에 없음 → 수수한 갈색."
+ },
+ "fabrice_servant": {
+  "en": "Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat)",
+  "src": "ch8 »il était déguisé en domestique de la casa del Dongo«.",
+  "rule": "8장 5~9장 끝. 하인 옷 색은 원전에 없음 → 수수한 짙은 색."
+ },
+ "fabrice_bologna": {
+  "en": "Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat)",
+  "src": "ch12 신학생 »Joseph Bossi« 여권; ch13 »il aperçut un jeune homme tout en noir« (산조반니 성당 추기경 무덤 앞).",
+  "rule": "12장 3문단~13장(조제프 보시 여권). 13장 3문단부터 파르마에서는 붉은 영국식 가발(_props.red_wig)과 짙은 콧수염·구레나룻(»avait arboré des moustaches et des favoris«)."
+ },
+ "gina_girl": {
+  "en": "Gina del Dongo at thirteen, who looked eighteen (a tall, lively Milanese noble girl just fetched from her convent school, in a simple light high-waisted gown of 1796)",
+  "src": "ch1 »Gina, qui pouvait avoir alors treize ans, mais qui en paraissait dix-huit, vive et franche« »avait envoyé prendre au couvent où elle était pensionnaire en ce temps-là, Gina del Dongo, sœur de son mari«.",
+  "rule": "1장 3~4문단만. 머리색·눈색은 원전에 없음."
+ },
+ "gina_countess": {
+  "en": "Gina, the young Countess Pietranera (a beautiful, quick, laughing young Milanese noblewoman in an elegant high-waisted Empire gown of about 1810, her hair dressed simply)",
+  "src": "ch1 »elle fit la folie d’épouser le comte Pietranera« »la comtesse était devenue l’une des femmes les plus brillantes de la cour du prince Eugène, vice-roi d’Italie«.",
+  "rule": "1장 8문단(1808년 무렵)만. 1815년은 gina_1815."
+ },
+ "gina_1815": {
+  "en": "Gina, Countess Pietranera at thirty-two (a beautiful, quick, vivid Milanese noblewoman in a simple dark high-waisted gown of 1815 and a light shawl)",
+  "src": "ch2 1814년 서른한 살; ch5 아들을 숨기는 어머니와 함께 밀라노로; ch6 1815년 스칼라 극장에서 모스카를 만남.",
+  "rule": "5장 3~5문단, 6장 0~5문단. 상복을 벗었는지 원전에 없음 → 짙고 수수한 색(검정은 피함), 장신구 거의 없음."
+ },
+ "gina_widow": {
+  "en": "Gina, the widowed Countess Pietranera at thirty-one (a beautiful, vivid Milanese noblewoman in a plain black high-waisted mourning gown of 1814)",
+  "src": "ch2 »La comtesse, qui, dans ses habits de deuil, éclipsait de bien loin toutes ses rivales« »Comme elle avait trente et un ans elle se croyait arrivée au moment de la retraite«.",
+  "rule": "2장 3~8문단(1814~15 그리안타). 2장 5문단 폭풍 장면은 젖은 상복."
+ },
+ "gina_duchess": {
+  "en": "Gina, Duchess Sanseverina (a beautiful, quick, vivid woman in her middle thirties, in an elegant high-waisted silk gown of the late 1810s with a cashmere shawl)",
+  "src": "ch6 산세베리나 공작과 결혼, 파르마 궁정; 나이는 원작 연표로 서른셋~서른여덟(ch2 1814년 서른한 살).",
+  "rule": "6장 6~9문단, 7~9장, 11~13장. 10장 2문단부터 공작의 상(_gina_duchess_mourning)."
+ },
+ "gina_duchess_mourning": {
+  "en": "Gina, Duchess Sanseverina in deep mourning (a beautiful, vivid woman in her late thirties in a black silk high-waisted gown and black lace)",
+  "src": "ch10 »Fabrice trouva le portier et tous les domestiques du palais Sanseverina chargés des insignes du plus grand deuil« »Cet excellent homme qu’on appelait mon mari vient de mourir à Baden«.",
+  "rule": "10장 2문단~11장 2문단. 하인들도 깊은 상복."
+ },
+ "marquise_young": {
+  "en": "the young Marquise del Dongo (a gentle Milanese noblewoman with dark-blond hair framing an oval face and mild, angelic eyes, in a high-waisted gown of 1796)",
+  "src": "ch1 »vous l’avez connue avec ses yeux si beaux et d’une douceur angélique et ses jolis cheveux d’un blond foncé qui dessinaient si bien l’ovale de cette figure charmante«.",
+  "rule": "1장 3~6문단."
+ },
+ "marquise": {
+  "en": "the Marquise del Dongo, Fabrice's mother (a gentle Milanese noblewoman in her forties with dark-blond hair, mild eyes, in a plain dark high-waisted gown)",
+  "src": "ch1 짙은 금발; ch2·ch5·ch8 아들을 숨기고 돕는 어머니.",
+  "rule": "2장 4문단, 5장 3·5문단, 8장 4문단."
+ },
+ "marquis": {
+  "en": "the Marquis del Dongo (a stiff, grave Milanese nobleman with powdered hair, in an old-fashioned embroidered chamberlain's coat hung with the plaques and ribbons of his orders)",
+  "src": "ch1 »il ne se permettait jamais de dicter une dépêche sans avoir revêtu le costume brodé, garni de tous ses ordres« »le marquis avait-il reçu la plaque d’un ordre renommé: c’était la cinquième qui ornait son habit de chambellan«; 분 바른 머리 »ces figures poudrées, le frère, le neveu Ascagne« (ch6).",
+  "rule": "1장 9문단, 2장 2문단. 9장에서는 멀리 성 안뜰의 작은 인물로만(얼굴 없음)."
+ },
+ "ascanio": {
+  "en": "Ascanio del Dongo, Fabrice's elder brother (a heavy, pasty-faced young man with powdered hair, dressed as stiffly as his father)",
+  "src": "ch2 »sa tante jetait de l’eau sur ses cheveux poudrés« »sa grosse figure blafarde«.",
+  "rule": "1장 9문단(소년 시절은 열두~열네 살, 분 바른 머리 그대로), 2장 5문단."
+ },
+ "robert_lt": {
+  "en": "Lieutenant Robert (a young French officer of 1796, thin and nervous, in a threadbare dark coat with woollen epaulettes, its cloth sewn to the lining of the sleeves to hold together, brand-new yellow nankeen trousers, shoes whose soles are pieces of hat tied on with blackened string)",
+  "src": "ch1 »un magnifique pantalon de nankin tout neuf« »Ses épaulettes d’officier étaient en laine, et le drap de son habit était cousu à la doublure des manches« »les semelles de ses souliers étaient en morceaux de chapeau … tenaient au-dessus des souliers par des ficelles« »à teindre en noir avec de l’encre les malheureuses ficelles«.",
+  "rule": "1장 2~4문단. 1장 6문단(1799, 대대장)은 같은 사람의 조금 나은 군복."
+ },
+ "robert_general": {
+  "en": "the general Count d'A*** (a tall, thin French general of 1815 with a dry, hard face and a fierce eye, in a general's uniform with a gold-laced hat)",
+  "src": "ch3 »le général qu’ils suivaient était grand, mince, et avait la figure sèche et l’œil terrible. Ce général n’était autre que le comte d’A..., le lieutenant Robert du 15 mai 1796«; 장군들 »chapeaux bordés«.",
+  "rule": "3장 6~7문단. 파브리스는 그를 알아보지 못한다(둘이 마주 보는 구도 금지)."
+ },
+ "margot": {
+  "en": "Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte)",
+  "src": "ch3 »la cantinière« »sa petite voiture« »Margot!«; ch4 »la petite charrette et Cocotte«.",
+  "rule": "3장 0~2·8문단, 4장 0·5~6문단. 나이·머리색은 원전에 없음. 4장 5문단부터 수레와 코코트를 잃고 걸어감(눈이 붉음)."
+ },
+ "aubry": {
+  "en": "Corporal Aubry (a gruff, practical French infantry corporal of 1815 in a worn shako and greatcoat with a musket)",
+  "src": "ch4 »le caporal Aubry«.",
+  "rule": "4장 1~6문단. 외모 묘사는 원전에 없음 → 얼굴 작게."
+ },
+ "old_major": {
+  "en": "an old white-haired French battalion commander of 1815 on foot before his men",
+  "src": "ch4 »le chef de bataillon qui le remplaça dans le commandement, vieillard à cheveux blancs, fit faire halte au régiment«.",
+  "rule": "4장 0문단만."
+ },
+ "colonel_le_baron": {
+  "en": "old Colonel Le Baron (an elderly French cavalry colonel of 1815 with white moustaches and a most honest face, on horseback, one arm in a sling made of a handkerchief stained dark, the other hand also bandaged)",
+  "src": "ch4 »il avait des moustaches blanches, et l’air le plus honnête du monde; le mouchoir qui soutenait son bras gauche était plein de sang, et sa main droite aussi était enveloppée« »Le colonel Le Baron, du 6^{e} dragons«.",
+  "rule": "4장 8문단만. 붕대의 얼룩은 짙은 색으로만(선홍 피 금지)."
+ },
+ "jailer_wife": {
+  "en": "the jailer's wife at B. (a handsome Flemish woman of thirty-six in a plain dark dress and white cap)",
+  "src": "ch2 »c’était la femme du geôlier, belle Flamande de trente-six ans, qui se chargeait de les faire parvenir«.",
+  "rule": "1권 명세에는 넣지 않았다(2장 9문단은 장대비 속 말 사기 장면). 2권 회상 등에 쓸 때만."
+ },
+ "zonders_women": {
+  "en": "the stout hostess of the inn at Zonders and her two daughters (Flemish countrywomen of 1815 in plain dark dresses, aprons and white caps; the younger daughter, Aniken, is a slender girl)",
+  "src": "ch5 Zonders 여관 »les filles de l’hôtesse se mirent à fondre en larmes« (원고 5-1 뚱뚱한 안주인과 두 딸, 막내 아니켄); ch13 »cette jeune Aniken de l’auberge de Zonders«.",
+  "rule": "5장 1문단만. 입맞춤은 그리지 않는다."
+ },
+ "clelia": {
+  "en": "Clélia Conti as a girl of about twelve (a slender, serious young girl in a plain travelling dress of 1815, dusty from the road, a handkerchief in her hand)",
+  "src": "ch5 »une jeune fille de quatorze à quinze ans qui pleurait timidement sous son mouchoir« »la beauté si singulière de cette jeune fille de douze ans« (원고는 열두 살).",
+  "rule": "5장 4문단만(1권). 2권에서 젊은 여인으로 새 키를 만든다. 머리색·눈색은 원전에 없음."
+ },
+ "fabio_conti": {
+  "en": "General Fabio Conti (a tall, dry man in plain civilian travelling clothes, without his uniform, giving himself airs of dignity)",
+  "src": "ch5 »un grand homme sec qui affectait des airs de dignité comme un préfet suivant une procession« »Où est ton uniforme de général?«.",
+  "rule": "5장 4문단만(1권)."
+ },
+ "mosca": {
+  "en": "Count Mosca (a Parmesan minister of about forty-five with large features, a simple, cheerful, unpretentious air and powdered hair, in a dark well-cut coat of the late 1810s with a minister's star on the breast)",
+  "src": "ch6 »Mosca pouvait avoir quarante ou quarante-cinq ans; il avait de grands traits, aucun vestige d’importance, et un air simple et gai« »porter de la poudre dans les cheveux« »des cheveux … qui sans le secours de la poudre paraîtraient gris«.",
+  "rule": "6장~13장. 7장부터 쉰 고개(»le comte avait atteint la cinquantaine«). 훈장 별은 수수하게 하나."
+ },
+ "prince": {
+  "en": "Ranuce-Ernest IV, Prince of Parma (a tall, somewhat heavy sovereign with faded-blond hair, moustaches and enormous whiskers, a small nose, an intelligent, firm bearing, in a uniform with a broad yellow sash of his order)",
+  "src": "ch6 »un homme d’une taille élevée, mais un peu épaisse; ses cheveux, ses moustaches, ses énormes favoris étaient d’un beau blond … filasse« »un tout petit nez presque féminin« »l’air d’un homme d’esprit et d’un caractère ferme«; »le grand cordon jaune passé par-dessus l’habit … je prends toujours un uniforme«.",
+  "rule": "6장 3·9문단, 7장 2·4문단, 12장 4문단. 밤 침실 장면(6장 3문단)은 실내복."
+ },
+ "princess": {
+  "en": "the Princess Clara-Paolina, reigning princess of Parma (a shy, unhappy, stiffly dressed lady of the court in a formal gown, among potted tropical plants)",
+  "src": "ch6 »Clara-Paolina, la princesse régnante, … emprisonnée dans l’étiquette la plus surannée, se regardait comme la plus malheureuse des femmes« »La princesse était réellement savante en ce genre; elle avait de fort belles serres avec force plantes des tropiques«.",
+  "rule": "6장 6문단만. 외모 묘사 없음 → 얼굴 작게."
+ },
+ "raversi": {
+  "en": "the Marchesa Raversi (a tall, mannish lady of the court with very black hair, rouged cheeks and diamonds worn even in daytime)",
+  "src": "ch6 »Cette dame, grande virago aux cheveux fort noirs, remarquable par les diamants qu’elle portait dès le matin, et par le rouge dont elle couvrait ses joues«.",
+  "rule": "6장 6문단(배경)만."
+ },
+ "landriani": {
+  "en": "Archbishop Landriani of Parma (a timid, learned, honest old prelate with long white hair, in an archbishop's violet cassock and skullcap)",
+  "src": "ch6 »Le vieux prélat en longs cheveux blancs était encore plus timide … que la princesse« (대주교 란드리아니); ch7 »Un del Dongo attendre dans mon antichambre!«.",
+  "rule": "7장 3문단, 10장 6문단, 12장 4문단. 옷 색은 대주교의 보랏빛으로(원전에 없음, 직위의 관습)."
+ },
+ "blanes": {
+  "en": "the Abbé Blanès, parish priest of Grianta (a very old, thin village priest of over eighty in a worn black cassock, sitting in his wooden armchair)",
+  "src": "ch2 »l’abbé Blanès … curé de Grianta« »une longue lunette à tuyau de carton«; ch8 »L’abbé Blanès a plus de quatre-vingt-trois ans« »il trouva l’abbé sur son fauteuil de bois à sa place accoutumée«.",
+  "rule": "2장 0문단(1800년대, 일흔 줄), 8장 7~9장 3문단. 얼굴은 주름 몇 줄로 단순하게."
+ },
+ "marietta": {
+  "en": "Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl)",
+  "src": "ch8 »une jeune fille naïve qui riait la première des jolies choses que Goldoni mettait dans sa bouche« »la petite Marietta«; ch11 질레티가 찢은 »son châle bleu«.",
+  "rule": "8장 0문단(무대 의상), 11장 3~4, 12장 6, 13장 0문단. 머리색은 원전에 없음."
+ },
+ "mammacia": {
+  "en": "Marietta's old 'mother' (an elderly woman of the travelling company in a dark shawl and cap)",
+  "src": "ch8 »une mammacia, vieille femme qui lui servait de mère«; ch11 »cette femme âgée qu’elle faisait passer pour sa mère«.",
+  "rule": "11장 0·3·5문단."
+ },
+ "giletti": {
+  "en": "Giletti (an actor and rope-dancer of a travelling company, absurdly tall and horribly thin, his face deeply pitted by smallpox, his eyes slightly crossed, in a shabby coat)",
+  "src": "ch8 »démesurément grand, il était horriblement maigre, fort marqué de la petite vérole et un peu louche«; ch11 »le grand escogriffe Giletti«.",
+  "rule": "8장 1문단, 11장 3~4문단. 그의 죽음·피는 그리지 않는다(11장 5문단부터 화면에 없음)."
+ },
+ "ludovic": {
+  "en": "Ludovic, once a coachman of the Duchess (a sturdy man of the people with a fortnight's beard, in a coarse torn shirt, short linen breeches once dyed black reaching barely to the knee, shoes and a battered hat)",
+  "src": "ch11 »il avait pour tout vêtement une grosse chemise déchirée et une culotte de toile, jadis teinte en noir, qui lui arrivait à peine aux genoux; une paire de souliers et un mauvais chapeau … il ne s’était pas fait la barbe depuis quinze jours«.",
+  "rule": "11장 7문단~13장. 12장부터 수염을 깎고 조금 나은 옷(원전 묘사 없음 → 수수한 평민 옷)."
+ },
+ "fausta": {
+  "en": "La Fausta (a celebrated, capricious and very beautiful prima donna of the 1820s in full evening dress, much admired)",
+  "src": "ch13 »Vouloir et ne pas vouloir, adorer et détester en un jour, n’être contente que dans l’inconstance … la Fausta« »ce miracle de beauté« »l’admirable cantatrice« »elle était en grande toilette, et vingt adorateurs … lui faisaient cortège«.",
+  "rule": "13장 2~5문단. 외모 묘사 없음 → 얼굴 작게."
+ },
+ "count_m": {
+  "en": "Count M*** (a young, very rich and violent nobleman with terrible moustaches and huge whiskers)",
+  "src": "ch13 »des moustaches et des favoris presque aussi terribles que ceux du comte M***« »environné de huit ou dix buli … revêtus de sa livrée«.",
+  "rule": "13장 2·4·7문단. 4문단은 신학생의 낡은 검은 옷(»prit l’habit noir râpé d’un jeune élève en théologie«)으로 무덤 뒤에 숨음."
+ },
+ "buli": {
+  "en": "Count M***'s hired bravoes (rough men in the Count's livery coats)",
+  "src": "ch13 »huit ou dix buli (sorte de coupe-jarrets), revêtus de sa livrée«.",
+  "rule": "13장 2·5·6문단. 칼을 휘두르는 순간·상처는 그리지 않는다."
+ },
+ "chekina": {
+  "en": "Chékina, the Duchess's favourite young maid (a young Italian lady's maid of the 1820s in a plain dress, apron and cap)",
+  "src": "ch7 »une jeune fille nommée Chékina, l’une des femmes de chambre de la duchesse et sa favorite«.",
+  "rule": "7장 7문단만."
+ },
+ "english_valet": {
+  "en": "a handsome young valet very neatly dressed in the English style (riding coat, top boots, round hat), riding a groom's horse at a walk and leading by the bridle a fine, rather thin thoroughbred",
+  "src": "ch9 »un valet de chambre très proprement vêtu à l’anglaise, et monté sur un cheval de suite, qui s’avançait au petit pas en tenant en main un beau cheval de race, peut-être un peu trop maigre«; ch10 »ce valet de chambre était si joli dans son habit à l’anglaise«.",
+  "rule": "9장 5문단 끝(배경), 10장 0~1문단."
+ },
+ "grianta_castle": {
+  "en": "the castle of Grianta, the del Dongo seat above Lake Como (a fifteenth-century fortress with sheer stone walls eighty feet high and six feet thick, old drawbridges and deep dry moats, ringed by old chestnut trees planted in Sforza times, a terrace and a dining-room balcony over a stone courtyard)",
+  "src": "ch1 »La famille del Dongo le fit construire au quinzième siècle … on y voyait encore des ponts-levis et des fossés profonds, à la vérité privés d’eau; mais avec ces murs de quatre-vingts pieds de haut et de six pieds d’épaisseur«; ch2 »ce château vénérable s’élevant majestueusement au milieu des vieux châtaigniers plantés du temps des Sforce«; ch5 »le fossé profond … la petite fenêtre d’une cave«; ch9 식당 발코니·안뜰.",
+  "rule": "1·2·5·9장. 성 이름·문장·글자를 그리지 않는다."
+ },
+ "grianta_belltower": {
+  "en": "the ancient bell tower of the little church of Grianta (a tall square stone campanile above a small village square, a long narrow window on its second storey, at the top a plank-built cage that serves the old priest as an observatory, with great bells below it)",
+  "src": "ch8 »au second étage de l’antique clocher, la fenêtre étroite et longue éclairée par la petite lanterne de l’abbé Blanès … la cage de planches qui formait son observatoire« »la petite place de l’église«; ch9 큰 종(»la grosse cloche«).",
+  "rule": "2·8·9장."
+ },
+ "blanes_observatory": {
+  "en": "the old priest's observatory at the top of the bell tower (a cramped plank-walled cage with a wooden armchair, a long telescope made of a cardboard tube, a small mural quadrant, a star chart stretched over a large terracotta orange-tree pot with a tiny lamp burning inside it and a little tin pipe carrying off the smoke, playing cards scribbled with figures)",
+  "src": "ch2 »une longue lunette à tuyau de carton«; ch8 »la petite lunette d’un quart de cercle mural« »il écrivit un chiffre sur une carte à jouer« »Cette carte du ciel était tendue sur un grand vase de terre cuite qui avait appartenu jadis à un oranger du château. Dans l’ouverture, au fond du vase, brûlait la plus exiguë des lampes, dont un petit tuyau de fer-blanc conduisait la fumée hors du vase«.",
+  "rule": "8장 8문단, 9장 0·3문단. 작은 등불 하나뿐(불 효과 없음)."
+ },
+ "lake_como": {
+  "en": "Lake Como seen from the shore near Grianta and Cadenabbia (a long deep-blue lake between steep wooded hills with chestnut and wild cherry trees, little villages and church towers half hidden in the trees, and beyond the hills the snow-covered peaks of the Alps)",
+  "src": "ch2 »l’œil étonné aperçoit les pics des Alpes, toujours couverts de neige« »le son lointain de la cloche de quelque petit village caché sous les arbres« »les bouquets de châtaigniers et de cerisiers sauvages«; ch9 »les deux branches du lac«.",
+  "rule": "2·8·9장."
+ },
+ "dongo_palace_milan": {
+  "en": "the del Dongo palace in Milan (a grand palazzo with a marble dining room, a long table laid with silver)",
+  "src": "ch1 »dans une salle à manger toute de marbre, douze laquais et des valets de chambre vêtus avec ce qui me semblait alors le comble de la magnificence«.",
+  "rule": "1장 3~4·6문단."
+ },
+ "parma_citadel": {
+  "en": "the citadel of Parma (a grim fortress whose immense tower, about a hundred and eighty feet high, can be seen from far off across the great plain, rising above the trees at the edge of the town)",
+  "src": "ch6 »cette fameuse citadelle de Parme, terreur de toute la Lombardie. Comme elle est fort élevée, cent quatre-vingts pieds, dit-on, on l’aperçoit de fort loin au milieu de cette plaine immense« »l’esplanade de l’immense tour«; ch13 »les belles allées de grands arbres qui s’étendent sous la haute tour de la citadelle«.",
+  "rule": "6장 7문단(창밖 멀리), 13장 5문단(배경). 1권에서는 탑 안·감방을 그리지 않는다(2부의 일)."
+ },
+ "sanseverina_palace": {
+  "en": "the Palazzo Sanseverina in Parma (a fine palazzo with a large drawing room hung with silk, tall windows, a courtyard for carriages and a garden behind)",
+  "src": "ch10 공작이 남긴 저택(원고 10-2); ch11 »on entendit le bruit de la voiture du comte qui entrait dans la cour, et presque en même temps lui-même parut dans le salon«; ch13 정원 뒷문(원고 13-6).",
+  "rule": "6~13장."
+ },
+ "parma_court": {
+  "en": "the ducal palace of Parma (gilded state rooms in an old-fashioned etiquette, velvet chairs, tall mirrors and candelabra)",
+  "src": "ch6 »l’étiquette la plus surannée« »sa chaise de velours cramoisi«.",
+  "rule": "6·7·12장."
+ },
+ "scala": {
+  "en": "the Teatro alla Scala in Milan (tiers of dim boxes with red hangings around the lit stage, the audience talking in their boxes)",
+  "src": "ch6 »louer une loge au troisième rang« »la loge des secondes où il espérait voir arriver la comtesse« (스칼라 극장).",
+  "rule": "6장 1~2·4문단."
+ },
+ "waterloo_fields": {
+  "en": "the rolling farmland near Waterloo in Belgium on 18 June 1815 (muddy lanes after a night of rain, hedges, small woods, ploughed fields, rows of willows, smoke of cannon low over the fields)",
+  "src": "ch3 »une grande pièce de terre labourée« »une longue rangée de saules« »chemin creux« 전날 »la pluie à verse«.",
+  "rule": "3~4장. 피·시신의 얼굴은 그리지 않는다."
+ },
+ "san_petronio": {
+  "en": "the vast Gothic interior of San Petronio in Bologna (soaring brick piers, cool grey light, a stone floor, side chapels with a Madonna)",
+  "src": "ch12 »était entré dans l’immense église de Saint-Pétrone. Il y trouva une fraîcheur délicieuse« »les marches du vaste péristyle en pierre qui s’élève sur la grande place en avant de la façade de Saint-Pétrone«.",
+  "rule": "12장 0~2문단."
+ },
+ "san_giovanni_parma": {
+  "en": "the church of San Giovanni in Parma (a dim chapel with the tomb of an archbishop of the del Dongo family and a cardinal's marble statue kneeling on its tomb)",
+  "src": "ch13 »Saint-Jean où se trouvait le tombeau de son grand-oncle, l’archevêque Ascanio del Dongo« »derrière un des tombeaux que ornent la troisième chapelle à droite … par-dessous le bras d’un cardinal que l’on a représenté à genoux sur sa tombe; cette statue ôtait la lumière au fond de la chapelle«; ch7 종증조부 대주교의 무덤에 먼저 기도(원고 7-0).",
+  "rule": "7장 0문단, 13장 3~4문단. 비문 글자를 읽을 수 있게 그리지 않는다."
+ },
+ "_props": {
+  "pearl_purse": {
+   "en": "a small purse embroidered with pearls",
+   "src": "ch2 »une petite bourse ornée de perles; c’était tout ce qu’elle possédait au monde«",
+   "rule": "2장 6문단."
+  },
+  "young_chestnut": {
+   "en": "a young horse-chestnut tree planted by his mother the winter he was born, beside the great fountain in the family forest",
+   "src": "ch2 »ce jeune marronnier que ma mère, l’hiver de ma naissance, planta elle-même au bord de la grande fontaine dans notre forêt«",
+   "rule": "2장 7문단: 작은 새잎(1815년 3월). 9장 5문단: 스물세 해 자란 큰 나무, 부러져 마른 가지 하나."
+  },
+  "red_wig": {
+   "en": "a handsome English wig of the brightest red hair",
+   "src": "ch13 »une belle perruque anglaise avec des cheveux du plus beau rouge«",
+   "rule": "13장 3~6문단."
+  },
+  "gilded_chair": {
+   "en": "a gilded sedan chair painted in a bizarre way, one of the grotesque chairs masquers use at carnival",
+   "src": "ch13 »une chaise à porteurs dorée et peinte d’une façon bizarre: c’était une de ces chaises grotesques dont les masques se servent pendant le carnaval«",
+   "rule": "13장 6문단."
+  }
+ }
+}

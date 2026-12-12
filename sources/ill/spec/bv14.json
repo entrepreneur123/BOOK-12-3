@@ -1,0 +1,98 @@
+[
+ {
+  "id": "bv1400",
+  "at": 0,
+  "to": 0,
+  "alt": "서재 책상에서 흐느끼며 장례 지시를 적는 샤를, 문가에서 바라보는 오메와 신부",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "Evening of the same day, March, Normandy in the 1830s–40s, in Charles's small consulting room at Yonville, one candle on the desk, the plaster phrenological head on the shelf: Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, red-eyed, sits writing his instructions for the funeral, sobbing. In the doorway stand Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn and the Abbé Bournisien, the parish priest, a broad-chested man with a red face and a bristly greying beard, in a worn black cassock shiny at the elbows and frayed at the hem, with grease and snuff stains down the buttons, and white bands; his features plain and simply drawn, uneasy. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "장례 지시 ‘Je veux qu’on l’enterre dans sa robe de noces, avec des souliers blancs, une couronne … une grande pièce de velours vert. Je le veux. Faites-le.’(13636–13641), ‘— Est-ce que cela vous regarde? s’écria Charles’(13646), 신부에게 ‘당신네 하느님이 지긋지긋하오’(원고). 시신은 그리지 않음. 저녁·촛불은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv1401",
+  "at": 1,
+  "to": 1,
+  "alt": "밤샘의 방, 두 촛불 아래 마주 앉은 채 잠든 오메와 신부, 마지막 작별을 하러 들어온 샤를, 안개가 스미는 창",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Late at night, a soft night with a few stars, mist drifting in at the open window, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville: two tall candles burn at the head of the bed, their wax dripping in big drops onto the sheets; on the bed, under a white satin gown that shimmers like moonlight, the shape of the dead woman lies still, seen from the foot of the bed, her face not visible. In two armchairs facing each other, Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn and the Abbé Bournisien, the parish priest, a broad-chested man with a red face and a bristly greying beard, in a worn black cassock shiny at the elbows and frayed at the hem, with grease and snuff stains down the buttons, and white bands; his features plain and simply drawn have fallen asleep, bellies forward, faces puffy, frowning. Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn has come in quietly and stands looking at the candles. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Seen from afar; nothing of the body but the white gown.",
+  "check": "‘Ils étaient en face l’un de l’autre, le ventre en avant, la figure bouffie, l’air renfrogné, après tant de désaccord se rencontrant enfin dans la même faiblesse humaine’(13843–13845), ‘Charles, en entrant, ne les réveilla point. C’était la dernière fois.’(13848–13849), ‘des tourbillons de vapeur bleuâtre se confondaient au bord de la croisée avec le brouillard qui entrait. Il y avait quelques étoiles, et la nuit était douce. La cire des cierges tombait par grosses larmes sur les draps du lit … Des moires frissonnaient sur la robe de satin, blanche comme un clair de lune’(13850–13858), 두 촛불(13679–13680). 얼굴 없음.",
+  "s": []
+ },
+ {
+  "id": "bv1402",
+  "at": 2,
+  "to": 2,
+  "alt": "장례가 끝난 밤 묘지, 전나무 사이 새 무덤 위에 무릎 꿇고 흐느끼는 견습생 쥐스탱",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "Midnight in March, a still night, Normandy in the 1830s–40s, in the small churchyard of Yonville: old gravestones flat in the grass, a few young fir trees, a freshly filled grave. Between the firs a boy kneels on the grave weeping: Justin, the pharmacist's apprentice, a thin, timid boy of about fifteen, in shirtsleeves and a coarse sacking apron; his features plain and simply drawn, a coat thrown over his shirt. Darkness, a faint light from the sky, the dark mass of the church beyond. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Justin small at the centre.",
+  "check": "‘Sur la fosse, entre les sapins, un enfant pleurait agenouillé’(14168), ‘Il reconnut Justin’(14172), ‘Minuit sonna’(14160), 로돌프·레옹은 자고 있음(14163–14165) — 그리지 않음. 낮의 매장(돌멩이 소리)·루오 영감의 기절은 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv1403",
+  "at": 3,
+  "to": 3,
+  "alt": "엠마의 자단 책상 비밀 칸을 발로 부수자 쏟아진 편지 다발과 튀어나온 남자 초상, 수염 자란 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "An evening, months later, Normandy in the 1830s–40s, in the Bovarys' bedroom at Yonville, kept exactly as it was, a single candle: before a small rosewood writing desk whose secret compartment has been kicked open, letters tied in bundles lie scattered on the floor, and a small framed portrait of a dark-haired man with a moustache has fallen out face up. Charles Bovary as a widower in his thirties, heavy-set, with a broad, mild face grown haggard, a long untrimmed beard and uncombed hair, in shabby, rumpled black mourning clothes; his features plain and simply drawn stands over them, stunned. No writing legible. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘le compartiment secret d’un bureau de palissandre dont Emma se servait’(14435–14436), ‘d’un coup de pied. Le portrait de Rodolphe lui sauta en plein visage, au milieu des billets doux bouleversés’(14441–14442), ‘cet homme à barbe longue, couvert d’habits sordides’(14449–14450). 그녀의 방은 그대로(14260–14262). 편지 글자 금지.",
+  "s": []
+ },
+ {
+  "id": "bv1404",
+  "at": 4,
+  "to": 4,
+  "alt": "8월 저녁 일곱 시, 재스민 핀 정자 벤치에 기대 눈을 감은 샤를의 손에 쥔 긴 검은 머리 한 타래, 아빠를 부르러 온 베르트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Seven o'clock on a hot evening in August, Normandy in the 1830s–40s: the arbour at the end of the Bovarys' garden by the river, the jasmine in flower, lilies in bloom, the sky still blue, light through the trellis making patterns of shadow on the sand. Charles Bovary as a widower in his thirties, heavy-set, with a broad, mild face grown haggard, a long untrimmed beard and uncombed hair, in shabby, rumpled black mourning clothes; his features plain and simply drawn sits on the bench, his head leaning back against the trellis, his eyes closed, his mouth open, holding in his hands a long lock of black hair. little Berthe, a girl of about five to seven with fair hair and blue eyes, in a plain child's smock-dress, in shoes without laces and a torn smock, has come to fetch him for dinner and stands before him, about to push him gently, thinking he is playing. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘il faisait très chaud, on était au mois d’août’(14470), 정자 ‘leurs ombres sur le sable, le jasmin embaumait, le ciel était bleu, des cantharides bourdonnaient autour des lis en fleur’(14505–14506), ‘À sept heures, la petite Berthe … vint le chercher pour dîner. Il avait la tête renversée contre le mur, les yeux clos, la bouche ouverte, et tenait dans ses mains une longue mèche de cheveux noirs. — Papa, viens donc! dit-elle.’(14510–14515). 쓰러지는 순간은 그리지 않음. 장날의 로돌프는 이 컷에 넣지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv1405",
+  "at": 5,
+  "to": 5,
+  "alt": "손님이 넘쳐 나는 약국, 붉고 푸른 유리병 앞 계산대에서 가슴에 레지옹 도뇌르 붉은 리본을 단 오메",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "A bright day, some years later, Normandy in the 1830s–40s: Homais's pharmacy facing the Lion d'Or across the square: a shop front with big red and green glass jars in the window, a long gilt signboard across the whole width, a counter with great brass scales, a glazed door at the back leading to the laboratory, busy and prosperous, customers crowding at the counter, small and indistinct. Behind the counter with its great brass scales stands Monsieur Homais, the pharmacist, a man of about forty with a self-satisfied, rather plump face lightly marked by smallpox, in a velvet cap with a gold tassel, a dark frock coat and green leather slippers; his features plain and simply drawn, the small red ribbon of the Legion of Honour pinned on the breast of his frock coat, very pleased with himself. The big red and green glass jars stand in the window. No writing on the signboard. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Il fait une clientèle d’enfer; l’autorité le ménage et l’opinion publique le protège. Il vient de recevoir la croix d’honneur.’(14532–14535), 약국 2694–2709. 베르트의 방적 공장은 이 컷에 넣지 않음.",
+  "s": []
+ }
+]

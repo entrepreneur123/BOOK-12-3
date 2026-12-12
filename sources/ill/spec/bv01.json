@@ -1,0 +1,143 @@
+[
+ {
+  "id": "bv0100",
+  "at": 0,
+  "to": 0,
+  "alt": "루앙 중학교 자습실, 교장 뒤를 따라 들어와 문 뒤 구석에 선 키 큰 새 학생 샤를",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.72,
+   0.55
+  ],
+  "scene": "An afternoon in late October, grey daylight through tall plain windows, in the study hall of the boys' secondary school in Rouen, Normandy in the 1830s–40s: rows of worn wooden desks, boys of about thirteen to fifteen in plain dark school jackets rising from their desks, some just woken up; at a raised desk the master of studies, a young man in a black frock coat. The door has just opened: the headmaster, a stout man in a black frock coat; his features plain and simply drawn comes in, followed by a school servant carrying a big desk. Behind the door, half hidden in the corner, stands the new boy: Charles Bovary at fifteen, a tall, awkward country boy, taller than all the other pupils, his hair cut straight across his forehead like a village choirboy's, in a tight green cloth jacket with black buttons, too narrow at the armholes, red wrists showing below the cuffs, blue stockings, yellowish trousers hitched up high by braces, and heavy, badly polished hobnailed shoes; his features plain and simply drawn; he holds his new cap and looks sensible and very embarrassed. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The new boy at the right, near the door.",
+  "check": "학기 시작 ‘vers la fin d’octobre, à l’époque de la foire Saint-Romain’(350). ‘le Proviseur entra, suivi d’un nouveau habillé en bourgeois et d’un garçon de classe qui portait un grand pupitre. Ceux qui dormaient se réveillèrent, et chacun se leva’(118–121), ‘Resté dans l’angle, derrière la porte, si bien qu’on l’apercevait à peine’(129–130), 자습 감독 Roger(125). 차림 129–138. 낮(‘à deux heures, quand la cloche sonna’ 142 — 그 전). 빛은 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0101",
+  "at": 1,
+  "to": 2,
+  "alt": "‘일어나요.’ 일어서는 새 학생의 무릎에서 모자가 떨어지고 반 전체가 웃는 교실",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "2": [
+    0.12,
+    0.12,
+    0.62,
+    0.78
+   ]
+  },
+  "scene": "Afternoon, late October, a plain classroom of the Rouen school, Normandy in the 1830s–40s: benches and desks, a teacher's raised chair on a low platform at the front. The teacher, a man in a black frock coat, has just said 'Stand up'. In the middle of the room Charles Bovary at fifteen, a tall, awkward country boy, taller than all the other pupils, his hair cut straight across his forehead like a village choirboy's, in a tight green cloth jacket with black buttons, too narrow at the armholes, red wrists showing below the cuffs, blue stockings, yellowish trousers hitched up high by braces, and heavy, badly polished hobnailed shoes; his features plain and simply drawn stands up awkwardly, and from his knees his cap falls to the floor: an ugly new schoolboy's cap: egg-shaped, stiffened with whalebone, three round rolls at the base, then lozenges of velvet and rabbit fur divided by a red band, a cardboard polygon covered with braid embroidery on top, and a little tassel of gold threads hanging on a long thin cord; its peak shines. All around him the boys of the class in dark school jackets are laughing, some banging their desks. Just under the teacher's platform stands the empty 'lazy bench'. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Charles in the centre, the cap on the floor at his feet, the teacher at the upper left.",
+  "check": "‘— Levez-vous, dit le professeur. Il se leva; sa casquette tomba. Toute la classe se mit à rire.’(168–170). 모자 159–166(새것, 챙 반짝임). 2문단: ‘banc de paresse … au pied de la chaire’(208–209), 아이들의 고함(197–202). 기도 뒤(152) 수업 시간이라 낮.",
+  "s": [
+   [
+    0.3,
+    0.4
+   ]
+  ]
+ },
+ {
+  "id": "bv0103",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 자습실, 사전으로 낱말을 하나하나 찾으며 애써 공부하는 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Evening in the school study hall in Rouen, late October, Normandy in the 1830s–40s: dark windows, a few oil lamps hanging over the long rows of desks, a few boys bent over their work in the background, small and dim. In the foreground Charles Bovary at fifteen, a tall, awkward country boy, taller than all the other pupils, his hair cut straight across his forehead like a village choirboy's, in a tight green cloth jacket with black buttons, too narrow at the armholes, red wrists showing below the cuffs, blue stockings, yellowish trousers hitched up high by braces, and heavy, badly polished hobnailed shoes; his features plain and simply drawn sits very straight at his desk, his sleeve-protectors on, his papers carefully squared, looking up every word in a thick dictionary, working hard. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Le soir, à l’Étude, il tira ses bouts de manches de son pupitre, mit en ordre ses petites affaires, régla soigneusement son papier. Nous le vîmes qui travaillait en conscience, cherchant tous les mots dans le dictionnaire’(233–236). 등불은 정함. 문단 뒤쪽 아버지의 내력(징병 비리·지참금)은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0104",
+  "at": 4,
+  "to": 4,
+  "alt": "큰 축일, 성당 종 줄에 온몸으로 매달려 종소리에 실려 오르는 시골 소년 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A great feast day in a small village on the border of the Pays de Caux and Picardy, Normandy in the 1830s–40s, mild daylight falling from the belfry openings into the base of an old village church tower: stone walls, a wooden ladder, the great bell rope hanging down. Charles Bovary as a sturdy, rosy-cheeked country boy of about ten with strong hands and hair cut straight across his forehead, in a coarse shirt and worn breeches, barefoot; his features plain and simply drawn hangs from the great rope with his whole body, his feet off the floor, carried up by the swing of the bell. Beside him the old sexton, a stooped man in a black coat, watches. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘aux grandes fêtes, suppliait le bedeau de lui laisser sonner les cloches, pour se pendre de tout son corps à la grande corde et se sentir emporter par elle dans sa volée. Aussi poussa-t-il comme un chêne. Il acquit de fortes mains, de belles couleurs.’(319–323), ‘courir sans souliers’(292). 마을: 코 지방과 피카르디 경계(원고 1장 3문단). 까마귀 쫓기(315–316)는 이 컷에 넣지 않음. 종지기 외모는 정함.",
+  "s": []
+ },
+ {
+  "id": "bv0105",
+  "at": 5,
+  "to": 5,
+  "alt": "여름 저녁 신부의 방, 촛불 둘레를 도는 나방, 잠든 아이와 배에 손을 얹고 코 고는 신부",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A warm summer evening after the Angelus, in the village priest's small upstairs room, Normandy in the 1830s–40s: a plain table with a Latin grammar open, a single tallow candle on it with gnats and moths circling round the flame, dark window. Charles Bovary as a sturdy, rosy-cheeked country boy of about twelve with strong hands and hair cut straight across his forehead, in a coarse shirt and a plain jacket; his features plain and simply drawn, has fallen asleep with his head on the book. Opposite him the old village priest, a heavy old man in a black cassock, dozes in his chair with his hands folded on his belly and his mouth open, snoring. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘le curé envoyait chercher son élève après l’Angélus … On montait dans sa chambre … les moucherons et les papillons de nuit tournoyaient autour de la chandelle. Il faisait chaud, l’enfant s’endormait; et le bonhomme, s’assoupissant les mains sur son ventre, ne tardait pas à ronfler, la bouche ouverte.’(330–335). 열두 살(326). 신부 외모·책은 정함. 촛불뿐이라 fx 없음.",
+  "s": []
+ },
+ {
+  "id": "bv0106",
+  "at": 6,
+  "to": 6,
+  "alt": "여름 저녁, 오드로베크 강 위 염색공 집 창가에 팔꿈치를 괴고 시골 냄새를 맡으려는 의학생 샤를",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "A fine summer evening in Rouen, Normandy in the 1830s–40s, warm and still, the sky clear and reddening low over the roofs, the sun itself hidden behind the roofs: seen from inside a cheap fourth-floor student room, a window open over the Eau-de-Robec, a narrow canal-like river flowing below between little bridges and iron railings, its water streaked yellow, violet and blue with the dyers' colours; skeins of cotton hang drying on poles sticking out from the attics opposite; a few workmen crouch on the bank washing their arms. Charles Bovary as a medical student of about eighteen in Rouen, tall and grown thin, with a long, mournful face and short hair, in a plain, worn dark frock coat and a loosely tied cravat; his features plain and simply drawn leans his elbows on the windowsill, seen from behind and a little to the side, his nostrils open as if to breathe the smell of the countryside. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "어머니가 얻어 준 방 ‘au quatrième, sur l’Eau-de-Robec, chez un teinturier’(372–373). ‘Dans les beaux soirs d’été … il ouvrait sa fenêtre et s’accoudait. La rivière, qui fait de ce quartier de Rouen comme une ignoble petite Venise, coulait en bas, sous lui, jaune, violette ou bleue, entre ses ponts et ses grilles. Des ouvriers, accroupis au bord, lavaient leurs bras … des écheveaux de coton séchaient à l’air … le soleil rouge se couchant … il ouvrait les narines’(386–397). 해 원반은 그리지 않음(AI 티 목록).",
+  "s": []
+ },
+ {
+  "id": "bv0107",
+  "at": 7,
+  "to": 7,
+  "alt": "밤마다 드나든 선술집, 대리석 탁자에서 도미노를 치는 샤를",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Night in a dirty little public room of a Rouen tavern, Normandy in the 1830s–40s, lit by an oil lamp: smoke-stained walls, small marble-topped tables, a counter with bottles. Charles Bovary as a medical student of about eighteen in Rouen, tall and grown thin, with a long, mournful face and short hair, in a plain, worn dark frock coat and a loosely tied cravat; his features plain and simply drawn, his coat open, sits at a marble table slapping down dominoes (little bones marked with black dots) with two other students in dark frock coats, glasses of punch beside them. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Il prit l’habitude du cabaret, avec la passion des dominos. S’enfermer chaque soir dans un sale appartement public, pour y taper sur des tables de marbre de petits os de mouton marqués de points noirs’(423–425), 펀치·베랑제(원고 1장 7문단, 원전 427–433). 함께 치는 학생 둘은 정함. 시험·토트 개업은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "bv0108",
+  "at": 8,
+  "to": 8,
+  "alt": "토트의 밤, 이불 밑에서 길고 앙상한 팔을 꺼내 침대 가에 앉은 샤를의 목에 감는 첫 아내",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Night, in the bedroom of the doctor's house at Tostes, Normandy in the 1830s–40s, one candle on the night table: a plain bed with curtains. Héloïse, Charles's first wife, a widow of forty-five, ugly, dry and thin as a stick, with a pimpled face and long thin bony arms; her features plain and simply drawn, in a white nightcap and nightgown, half sits up in bed and wraps her long thin arms round the neck of Charles Bovary, a country doctor of about thirty, tall and heavy-set, with a broad, mild, ordinary face, thick lips, small eyes, short brown hair and side-whiskers, in a plain dark frock coat, a waistcoat and a loosely knotted cravat; his features plain and simply drawn, who sits on the edge of the bed in his shirt and waistcoat, his coat thrown on a chair, tired and patient; she is complaining. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Le soir, quand Charles rentrait, elle sortait de dessous ses draps ses longs bras maigres, les lui passait autour du cou, et, l’ayant fait asseoir au bord du lit, se mettait à lui parler de ses chagrins’(479–482). ‘laide, sèche comme un cotret’(원고). 잠자리 모자는 정함. 돈·혼처 이야기는 그리지 않음.",
+  "s": []
+ }
+]

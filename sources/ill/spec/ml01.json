@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ml0100",
+  "at": 0,
+  "to": 0,
+  "alt": "9월 11일 늦여름 낮, 생자크 거리의 높고 따뜻한 담을 더듬으며 걷는 임신부와 멀리 둥근 지붕의 육군 병원, 지도를 든 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, 11 September, late summer, a warm dry afternoon, flat hazy daylight. The rue Saint-Jacques: a long high wall warmed by the sun, along which a heavily pregnant woman in a plain dark dress walks slowly, now and then touching the wall with her hand. Beyond, down the street, a large building with a dome (the military hospital of Val-de-Grâce). On the near pavement Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) stands with a folded street plan in his hand, seen from behind. Draw only the people and things named here; no other people.",
+  "check": "첫 장면(때 9월 11일 = 본문 첫 문장). 쓰러지는 사람과 둘러선 사람들은 그리지 않는다(그는 그 자리를 떴음 »das ersparte mir den Rest«). 병원은 건물만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eine schwangere Frau ... an einer hohen, warmen Mauer entlang, nach der sie manchmal tastete« »rue Saint-Jacques, ein großes Gebäude mit einer Kuppel ... Val-de-grâce, Hôspital militaire« »Ich suchte auf meinem Plan« »Alle Städte riechen im Sommer« (0)"
+ },
+ {
+  "id": "ml0101",
+  "at": 1,
+  "to": 1,
+  "alt": "문 위에 ‘야간 숙소’ 글씨 자국이 남은 창 흐린 집, 그 앞에 멈춰 선 유모차",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, the same late-summer afternoon, flat light. A strange, 'blind' old house with dull, clouded windows; above its door faded lettering (rendered as illegible marks, no readable words) and a small price board beside the entrance. In front of it on the pavement a stationary old pram; inside it a plump baby sleeps with its mouth open, seen small. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) reads the board from a step away, in profile. Draw only the people and things named here; no other people.",
+  "check": "글자는 읽히지 않게(그림 속 글자 금지). 아이 이마의 부스럼은 그리지 않는다(멀리 작게). 같은 날 같은 빛.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eigentümlich starblindes Haus gesehen, es war im Plan nicht zu finden, aber über der Tür stand noch ziemlich leserlich: Asyle de nuit. Neben dem Eingang waren die Preise« (0); »ein Kind in einem stehenden Kinderwagen: es war dick, grünlich ... Das Kind schlief, der Mund war offen« (1)"
+ },
+ {
+  "id": "ml0102",
+  "at": 2,
+  "to": 2,
+  "alt": "밤, 창을 열어 둔 작은 방, 침대에 누운 말테와 창밖을 지나는 전차 불빛",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, the same night, late; dark blue night with the street lamps' glow. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs): the window stands wide open onto the street; below, a lit electric tram passes and its light sweeps across the ceiling. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) lies awake in the narrow bed, seen from the side in shadow. No one else in the room; the street below has only the tram. Draw only the people and things named here; no other people.",
+  "check": "창은 열려 있음(원문). 소리 장면이라 거리에 여자아이·개·사람을 그리지 않는다(소리만). 수탉도 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Daß ich es nicht lassen kann, bei offenen Fenster zu schlafen. Elektrische Bahnen rasen läutend durch meine Stube« (2)"
+ },
+ {
+  "id": "ml0103",
+  "at": 3,
+  "to": 3,
+  "alt": "말테가 떠올린 큰불의 한순간: 불길 뒤로 소리 없이 기우는 높은 담과 멈춰 선 소방수들",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, night: an image Malte recalls of a great fire at its moment of utmost tension. A high wall with fire flaring up behind it leans forward silently; a black cornice pushes out at the top; the water jets have dropped, firemen in brass helmets have stopped climbing their ladders; a few onlookers stand motionless, shoulders hunched, waiting for the crash. Everything still. No one injured, no bodies. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "비유 장면(원문 »Ich glaube, bei großen Bränden ...«)이지만 문단이 그 장면을 이름. 고요가 주제라 환경음(fire)은 넣지 않음. 불티 fx 위치는 그림 위 불길 쪽으로 잴 것.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Wasserstrahlen fallen ab, die Feuerwehrleute klettern nicht mehr, niemand rührt sich. Lautlos schiebt sich ein schwarzes Gesimse voroben, und eine hohe Mauer, hinter welcher das Feuer auffährt, neigt sich, lautlos« »mit hochgeschobenen Schultern« (3)"
+ },
+ {
+  "id": "ml0104",
+  "at": 4,
+  "to": 4,
+  "alt": "낮, 다섯 층 위 작은 방의 책상에서 쓰던 편지를 앞에 두고 앉은 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late summer, a day indoors, plain grey daylight from the single window. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs). Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) sits at the table with a half-written letter and a pen before him, not writing, looking at the page. Seen from the side and a little behind. Draw only the people and things named here; no other people.",
+  "check": "방 모습은 figures paris_room 고정(초록 안락의자·작은 난로·램프·좁은 침대). 편지에 읽히는 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich habe heute einen Brief geschrieben, dabei ist es mir aufgefallen, daß ich erst drei Wochen hier bin« »Ich will auch keinen Brief mehr schreiben« (5); »Ich lerne sehen« (4, 6)"
+ },
+ {
+  "id": "ml0105",
+  "at": 5,
+  "to": 5,
+  "alt": "파리 거리를 오가는 많은 사람들, 그 사이에 서서 얼굴들을 바라보는 말테",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, late summer, a grey daytime street. A great many people walk past along the pavement: workmen, women in shawls, clerks, an old man, a child; their faces are rendered only as simple shadowed masses, none detailed. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) stands still at the edge of the pavement among them, seen from behind, watching the faces. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "문단 주제(얼굴들)를 거리의 사람들로. 개·장갑 같은 비유 소품은 넣지 않는다. 얼굴 묘사 금지가 이 그림의 핵심.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es giebt eine Menge Menschen, aber noch viel mehr Gesichter, denn jeder hat mehrere« (7)"
+ },
+ {
+  "id": "ml0106",
+  "at": 6,
+  "to": 6,
+  "alt": "텅 빈 노트르담데샹 거리 모퉁이, 앞으로 고꾸라져 두 손에 얼굴을 묻은 여자를 멀리서 보는 말테",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, an empty street corner, the rue Notre-Dame-des-Champs, dull daylight, nobody else in the street. A poor woman in a dark shawl sits hunched completely forward, her face buried in her two hands, seen from the side and from a distance so that face and hands are only a dark small shape. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) approaches on the far pavement, walking softly. Draw only the people and things named here; no other people.",
+  "check": "얼굴이 손에 남는 대목은 그리지 않는다(여자가 몸을 일으키기 전의 순간, 멀리서). 얼굴 없는 머리·상처 금지. 거리는 비어 있어야 함.",
+  "w": 1280,
+  "h": 853,
+  "src": "»sie war ganz in sich hineingefallen, vornüber in ihre Hände. Es war an der Ecke rue Notre-Dame-des-Champs. Ich fing an, leise zu gehen« (9); »Die Straße war zu leer« (10)"
+ },
+ {
+  "id": "ml0107",
+  "at": 7,
+  "to": 7,
+  "alt": "대성당 정면 앞 광장으로 종을 울리며 달려드는 작은 승합마차들과 덮개를 젖힌 삯마차",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, daytime, the open square before the west front of the cathedral of Notre-Dame on the Île de la Cité, grey sky. Several small horse-drawn omnibuses with bells hurry across the square toward the great hospital building beside it (the Hôtel-Dieu); an open hired cab drives up with its folding hood thrown back. The vehicles' passengers are not visible. No crowds. Draw only the people and things named here; no other people.",
+  "check": "죽어 가는 사람을 그리지 않는다(마차 안은 보이지 않게). 대성당은 정면만 정확히, 병원은 그 옆의 큰 건물.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Fassade der Kathedrale von Paris ... von einem der vielen Wagen, die so schnell wie möglich über den freien Plan dort hinein müssen ... kleine Omnibusse, die fortwährend läuten« »Aber ich habe auch offene Droschken ankommen sehen, Zeitdroschken mit aufgeklapptem Verdeck, die nach der üblichen Taxe fuhren« (11)"
+ },
+ {
+  "id": "ml0108",
+  "at": 8,
+  "to": 8,
+  "alt": "저물녘, 섬 위에 길게 누운 오래된 큰 병원 오텔디외의 바깥, 줄지은 창들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, dusk, the old great hospital Hôtel-Dieu on the Île de la Cité seen from outside: a long, massive building with row upon row of identical windows, a few of them lit, the river wall below. No people at the windows, no one in the foreground. Draw only the people and things named here; no other people.",
+  "check": "‘침대 559개’는 창의 줄로만. 병실 안·환자·침대 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Dieses ausgezeichnete Hôtel ist sehr alt, schon zu König Chlodwigs Zeiten starb man darin in einigen Betten. Jetzt wird in 559 Betten gestorben. Natürlich fabrikmäßig« (12)"
+ }
+]

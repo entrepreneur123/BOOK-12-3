@@ -188,14 +188,14 @@
      "id": "bovary",
      "t": "마담 보바리",
      "n": 36,
-     "status": "started",
+     "status": "text-done",
      "session": "session_01CHbyEqjNe4vorVpLZGPWV2"
     },
     {
      "id": "malte",
      "t": "말테의 수기",
      "n": 42,
-     "status": "started",
+     "status": "text-done",
      "session": "session_01CHbyEsRJWfD31Le6ggkQzG"
     },
     {
@@ -210,21 +210,52 @@
      "id": "catalonia",
      "t": "카탈로니아 찬가",
      "n": 46,
-     "status": "started",
-     "session": "session_01CHbyEtWgEz4WbpvUs6N8ze"
+     "status": "text-done",
+     "session": "session_01CHbyEtWgEz4WbpvUs6N8ze",
+     "done": "12-12 글 14장(1938 초판 순서)·인용 210·음악 4·명세 114컷 배포(20261212-035310)"
     },
     {
      "id": "parma1",
      "t": "파르마의 수도원 1",
      "n": 48,
-     "status": "started",
-     "session": "session_01CHbyEqani4Vs834uEK5RuC"
+     "status": "text-done",
+     "session": "session_01CHbyEqani4Vs834uEK5RuC",
+     "done": "12-12 글 13장(원작 제1부)·인용 190·음악 5·명세 108컷 배포(20261212-035841)"
     },
     {
      "id": "unterm",
      "t": "수레바퀴 아래서",
      "n": 50,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEusjYWNNT4xURhxgUc"
+    },
+    {
+     "id": "othello",
+     "t": "오셀로",
+     "n": 53,
+     "status": "started",
+     "session": "session_01CHbyEuLwdXWNWofb4NK67i"
+    },
+    {
+     "id": "parma2",
+     "t": "파르마의 수도원 2",
+     "n": 49,
+     "status": "started",
+     "session": "session_01CHbyEsb96ub9A3X99FkF8P"
+    },
+    {
+     "id": "budden1",
+     "t": "부덴브로크 가의 사람들 1",
+     "n": 56,
+     "status": "started",
+     "session": "session_01CHbyEthZaswMBDDBctU5WJ"
+    },
+    {
+     "id": "sons1",
+     "t": "아들과 연인 1",
+     "n": 59,
+     "status": "started",
+     "session": "session_01CHbyEqp1T4eq9CfcPBZJxC"
     }
    ]
   }
