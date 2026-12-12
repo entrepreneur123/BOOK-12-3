@@ -1,0 +1,65 @@
+[
+ {
+  "w": "주 시험",
+  "ch": 1,
+  "k": "시대",
+  "d": "슈바벤의 재능 있는 소년들이 신학교에 들어가려고 해마다 수도에서 치르던 시험. 붙으면 나라 돈으로 공부한다.",
+  "src": "»durchs Landexamen ins Seminar« »In wenigen Wochen sollte das »Landexamen« wieder stattfinden. So heißt die jährliche Hekatombe ... nach der Hauptstadt« »durchlaufen auf Staatskosten«"
+ },
+ {
+  "w": "튀빙겐 신학원",
+  "ch": 1,
+  "k": "시대",
+  "d": "튀빙겐 대학에 딸린 개신교 신학 기숙 학원. 신학교를 마친 소년들이 이곳을 거쳐 목사나 교사가 된다.",
+  "src": "»von da ins Tübinger Stift und von dort entweder auf die Kanzel oder aufs Katheder« / 튀빙겐 개신교 신학원(Evangelisches Stift Tübingen)은 튀빙겐 대학의 개신교 신학생 기숙 학원(1536년 세움)."
+ },
+ {
+  "w": "경건파",
+  "ch": 1,
+  "k": "종교",
+  "d": "17세기 말 독일 루터교에서 일어난 신앙 운동. 교리보다 경건한 삶과 성경 읽기 모임을 중시했다. 플라이크가 그 신자다.",
+  "src": "»dem frommen Pietisten« »In den Versammlungen der Stundenbrüder ... als ein gewaltiger Ausleger der Heiligen Schrift« (2장) / 경건주의(Pietismus): 슈페너 『경건한 소원』(1675) 이후의 루터교 갱신 운동."
+ },
+ {
+  "w": "견진",
+  "ch": 1,
+  "k": "종교",
+  "d": "개신교에서 어려서 세례받은 아이가 스스로 신앙을 고백하고 정식 교인이 되는 예식. 한스는 얼마 전 이 예식을 치렀다.",
+  "src": "»durfte Hans jeden Morgen, eine Stunde vor Schulbeginn, den Konfirmandenunterricht besuchen« »magere, überarbeitete Neukonfirmierte« »an den Konfirmationssonntag, der kürzlich gewesen war«"
+ },
+ {
+  "w": "김나지움",
+  "ch": 2,
+  "k": "시대",
+  "d": "대학으로 이어지는 인문계 중등학교. 나라가 학비를 대는 신학교와 달리 부잣집이 아니면 보내기 어려웠다.",
+  "src": "»für begabte Knaben, ihre Eltern müßten denn reich sein, nur einen einzigen schmalen Pfad« »auf Staatskosten« »Aufs Gymnasium! Du meinst wohl, ich sei Kommerzienrat.«"
+ },
+ {
+  "w": "상업 고문관",
+  "ch": 2,
+  "k": "시대",
+  "d": "큰 상공업자에게 주던 명예 칭호. 아버지는 ‘내가 그만한 부자냐’는 뜻으로 말한다.",
+  "src": "»Aufs Gymnasium! Du meinst wohl, ich sei Kommerzienrat.« / Kommerzienrat: 독일 여러 나라가 이름난 상공업자에게 주던 명예 칭호(1919년 이후 폐지)."
+ },
+ {
+  "w": "아오리스트",
+  "ch": 2,
+  "k": "말뜻",
+  "d": "고대 그리스어 동사의 시제 꼴 하나. 지난 일을 한 번 일어난 일로 나타내며, 불규칙한 꼴이 많아 외우기 까다롭다.",
+  "src": "»Zum Schluß wollte man einen unregelmäßig gebildeten Aorist von ihm wissen« / 그리스어 문법의 부정과거(aorist)."
+ },
+ {
+  "w": "누가복음",
+  "ch": 3,
+  "k": "종교",
+  "d": "신약성경의 네 복음서 가운데 하나로, 처음에 그리스어로 쓰였다. 목사는 이 책으로 한스에게 신약의 그리스어를 가르친다.",
+  "src": "»die Einführung in das neutestamentliche Griechisch« »Wir könnten ein paar Kapitel Lukas zusammen lesen« »eine griechische Textausgabe des Lukasevangeliums«"
+ },
+ {
+  "w": "호메로스",
+  "ch": 3,
+  "k": "인물",
+  "d": "『일리아스』와 『오디세이아』를 지었다고 전하는 고대 그리스 시인. 교장 선생은 그 옛 이오니아 방언이 아주 독특하다고 말한다.",
+  "src": "»Nächst dem Hebräischen wird dir im Seminar namentlich Homer eine neue Welt erschließen« »Die Sprache Homers, der alte jonische Dialekt samt der homerischen Prosodie ist etwas ganz Eigentümliches«"
+ }
+]

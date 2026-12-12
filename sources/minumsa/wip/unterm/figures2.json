@@ -1,0 +1,81 @@
+{
+ "_doc": "『수레바퀴 아래서』 2번 작업자 범위(앱 4~7장, 원작 3·4장)에서 처음 나오는 인물·장소의 고정 묘사 후보. 원전(PG #49908)에 있는 외모만 영어로, 없는 것은 1900년 무렵 슈바벤의 수수한 옷차림. src = 원전 근거. hans_* 는 1번 작업자의 {{hans}} 뒤에 붙이는 상태 묘사.",
+ "hans_seminar": {
+  "en": "now a seminarist at Maulbronn: a plain black short jacket of the seminary boys, dark trousers, a white shirt collar; no cap indoors",
+  "src": "»So sah man denn unter den vierzig Schwarzröckchen mancherlei Verschiedenheit an Tuch und Schnitt« (신입생 모두 검은 웃옷); »Die Ausrüstung war in den Hauptstücken bei allen dieselbe«",
+  "rule": "4~7장 신학교 장면 전부. 4장(9월)은 아직 앳되고 단정. 5장 11월부터 조금 마르고 창백하게(»zu mager und zu blaß«는 크리스마스 때 남의 눈에)."
+ },
+ "hans_winter": {
+  "en": "home for the Christmas holidays: a new suit, the green seminarist's cap on his head, a winter coat; thin and pale",
+  "src": "»in einem neuen Anzug, die grüne Seminaristenmütze auf dem Kopf« »Man fand ihn schlecht aussehend, zu mager und zu blaß«",
+  "rule": "5장 마지막 문단(크리스마스 방학, 고향의 언 강)에만. 초록 모자는 이때 처음 나옴 — 다른 장에 임의로 씌우지 않는다."
+ },
+ "hans_gaunt": {
+  "en": "grown as tall and as thin as Heilner, looking almost older than him; the edges of the forehead sharpened, eyes lying deeper, an unhealthy complexion, bony thin limbs and shoulders; same black seminary jacket, now short at the wrists",
+  "src": "»An Größe und Magerkeit kam er Heilner nun gleich, ja er sah jetzt fast älter als jener aus. Die früher zart durchscheinenden Kanten der Stirn hatten sich herausgearbeitet und die Augen lagen tiefer, das Gesicht war von ungesunder Farbe, Glieder und Schultern waren knochig und hager.« »streckten an Armen und Beinen hoffnungsvoll die Knöchel aus den nicht mitgewachsenen Kleidern« (동기들 일반)",
+  "rule": "7장 3문단부터(늦겨울~봄). 그 앞(4~6장)은 hans_seminar. 손목이 드러나는 짧은 소매는 원문이 ‘많은 동기’에 대해 한 말이라 약하게만."
+ },
+ "heilner": {
+  "en": "Hermann Heilner (a Swabian seminarist boy of fourteen from a good Black Forest family, slim and tall for his age, a narrow, sharp-featured, handsome serious face, in the plain black seminary jacket, dark trousers, white collar; lively gestures)",
+  "src": "»ein Schwarzwälder aus gutem Hause« »Er war an Leib und Seele über sein Alter entwickelt« »Von hinten sahen seine Schultern und der schmale, scharfe Kopf eigentümlich ernst und unknabenhaft aus« »den beiden ernsthaften, schmalen Knabengesichtern, welche beide hübsch« »An Größe und Magerkeit kam er [Hans] Heilner nun gleich« — 머리색은 원전에 없음",
+  "rule": "소품: 바이올린(4장), 작은 검은 공책과 연필(5장 숲 호수), 검은 밀랍 천 표지 공책 ‘Lieder eines Mönches’(5장 끝~6장), 작은 자(Lineal, 7장). 머리색은 원문에 없으니 짙은 갈색으로 고정. 5장 싸움 뒤: 찢어진 셔츠 깃, 바지 무릎 구멍, 붉은 눈."
+ },
+ "lucius": {
+  "en": "Emil Lucius (a small, unfinished-looking seminarist boy with an oddly grown-up, dry face like an old peasant's, thin pale-blond hair carefully combed and parted, always neat and tidy, black seminary jacket)",
+  "src": "»ein verstecktes, blaßblondes Männlein, zäh, fleißig und trocken wie ein greiser Bauer. Trotz seiner unfertigen Statur und Züge machte er nicht den Eindruck eines Knaben« »sah stets proper aus, kämmte und scheitelte sein dünnes blondes Haar mit Sorgfalt« »sein bisher selbstzufriedenes Krämergesicht«",
+  "rule": "소품: 문법책, 학교에서 빌린 가장 낡은 연습용 바이올린(»die schlechteste der Übungsgeigen«), 악보대."
+ },
+ "hartner": {
+  "en": "Otto Hartner (a broad, stately, well-built seminarist boy, a Stuttgart professor's son, well dressed, calm self-assured bearing)",
+  "src": "»Er war breit und stattlich gewachsen und gut gekleidet und imponierte der Stube durch sein festes, tüchtiges Auftreten«",
+  "rule": "검은 웃옷이 다른 아이들보다 좋은 천."
+ },
+ "hamel": {
+  "en": "Karl Hamel (a sturdy seminarist boy a year older than the others, son of a village mayor from the Swabian Alb, plain black seminary jacket)",
+  "src": "»der Sohn eines kleinen Dorfschulzen aus der Alb« »Er war um ein Jahr älter als die andern« »seine Körperkraft in einer Rauferei zu erproben« — 외모 묘사 없음",
+  "rule": "이 범위 그림에는 거의 나오지 않음."
+ },
+ "wenger": {
+  "en": "Otto Wenger (an ordinary seminarist boy, black seminary jacket)",
+  "src": "»ein Maulheld und kleiner Geist namens Otto Wenger« — 외모 묘사 없음"
+ },
+ "hindinger": {
+  "en": "Hindinger, called Hindu (a small, light, modest blond seminarist boy, a tailor's son, black seminary jacket)",
+  "src": "»ein bescheidenes blondes Männlein, namens Hindinger, mit Spitznamen Hindu genannt, Sohn eines Schneidermeisters« »so klein und leicht er war«",
+  "rule": "6장 0문단에만 살아 있는 모습. 죽음은 그리지 않는다(빈 얼음판·덮인 들것만)."
+ },
+ "hindinger_father": {
+  "en": "Hindinger's father, a tailor from the Allgäu (terribly thin and pointed, a small thin troubled face, a greenish-shimmering old black frock coat, narrow shabby trousers, an old-fashioned fantastically curved top hat held in his hand)",
+  "src": "»eine rechte Schneidersfigur, entsetzlich mager und spitzig, und trug einen grünlich spielenden schwarzen Bratenrock und enge dürftige Hosen, in der Hand einen veralteten Festhut« »Sein kleines, dünnes Gesicht« »setzte er seinen phantastisch geschweiften Zylinder auf«",
+  "rule": "관 곁에서는 모자를 손에, 묘지로 갈 때 씀."
+ },
+ "ephorus": {
+  "en": "the Ephorus, head of the Maulbronn seminary (a dignified elderly Protestant clergyman-scholar of about 1900 in a black frock coat, white collar, a self-assured, somewhat vain bearing)",
+  "src": "»Die Lehrer standen in Gehröcken da, der Ephorus hielt eine Ansprache« »Sein Hauptfehler war eine starke Eitelkeit« — 얼굴·나이 묘사 없음",
+  "rule": "얼굴은 수수하게. 수염 등 원문에 없는 특징을 더하지 않는다."
+ },
+ "heilner_father": {
+  "en": "Heilner's father (a gentleman of about 1900 in a dark travelling coat and hat)",
+  "src": "»holte ihn sein inzwischen herzugereister Vater ab« »reiste abends mit seinem Vater auf Nichtwiederkommen ab« — 외모 묘사 없음"
+ },
+ "seminarists": {
+  "en": "seminarist boys of about fourteen in plain black short jackets and dark trousers, from town and country, about a fifth of them wearing spectacles",
+  "src": "»unter den vierzig Schwarzröckchen« »Annähernd der fünfte Teil dieser Jugendblüte trug Brillen«"
+ },
+ "maulbronn": {
+  "en": "the Cistercian monastery of Maulbronn among wooded hills and small still lakes: a picturesque gate in a high wall opening onto a wide, very quiet square with a running fountain and old serious trees, old solid stone houses on both sides, at the back the front of the great church with its graceful late-Romanesque porch called 'Paradise', a needle-pointed little turret riding on the mighty church roof; an intact cloister with a fountain chapel and a great stone basin",
+  "src": "»zwischen waldigen Hügeln und kleinen stillen Seen das große Zisterzienserkloster Maulbronn« »durch ein malerisches, die hohe Mauer öffnendes Tor auf einen weiten und sehr stillen Platz. Ein Brunnen läuft dort, und es stehen alte ernste Bäume da« »spätromanischen Vorhalle, Paradies genannt« »ein nadelspitzes, humoristisches Türmchen« »der großen, edlen Schale des Kreuzgangbrunnens«"
+ },
+ "hellas": {
+  "en": "the 'Hellas' room of the seminary: a study room with ten desks, numbered bookshelves, standing lamps, and a cool bare dormitory with ten narrow beds in a row, a small chair between each two beds, a bell rope hanging at a pillar, a large oil lantern hanging from the ceiling, three windows",
+  "src": "»sein numeriertes Büchergestell« »drehte an der Stehlampe« »den kühlen, kahlen Schlafsaal« »zwischen je zwei Betten stand ein Stühlchen mit den Kleidern darauf, am Pfeiler hing der Strick herab« »eine große Erdöllaterne« »durch die drei Fenster in den Schlafsaal der Stube Hellas«"
+ },
+ "waldsee": {
+  "en": "the forest pond near Maulbronn: a melancholy brown pond surrounded by reeds and overhung by old, withering leafy crowns, low rushes on the bank, a small wooden sluice with a plank walk over the water",
+  "src": "»den Waldsee, einen melancholischen braunen Weiher, von Röhricht umfaßt und von alten, welkenden Laubkronen überhangen« »in den niederen Strandbinsen« »auf dem Brettersteg der kleinen Stellfalle«"
+ },
+ "ephorus_study": {
+  "en": "the Ephorus's official room: the beautiful picturesque oriel room of the old abbot's lodging in the monastery",
+  "src": "»auf sein Amtszimmer rufen, die schöne malerische Erkerstube der alten Abtswohnung«"
+ }
+}

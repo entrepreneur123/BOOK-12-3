@@ -1,0 +1,102 @@
+[
+ {
+  "n": "헤르만 하일너",
+  "o": "Hermann Heilner",
+  "r": "시인 기질의 동기",
+  "ch": 4,
+  "main": 1,
+  "a": [
+   "하일너"
+  ],
+  "d": "한스와 같은 헬라스 방의 동기. 슈바르츠발트의 좋은 집안 아이로, 첫날부터 시인으로 소문났고 바이올린을 켠다.",
+  "src": "»Hermann Heilner, ein Schwarzwälder aus gutem Hause. Man wußte schon am ersten Tag, er sei ein Dichter und Schöngeist« »besaß eine schöne Violine«"
+ },
+ {
+  "n": "에밀 루치우스",
+  "o": "Emil Lucius",
+  "r": "구두쇠 동기",
+  "ch": 4,
+  "main": 0,
+  "a": [
+   "루치우스"
+  ],
+  "d": "헬라스 방 동기. 늙은 농부처럼 질기고 부지런하며, 수건 한 장까지 아껴 이득을 챙긴다.",
+  "src": "»Emil Lucius, ein verstecktes, blaßblondes Männlein, zäh, fleißig und trocken wie ein greiser Bauer« »einen so raffinierten Geizkragen und Egoisten«"
+ },
+ {
+  "n": "오토 하르트너",
+  "o": "Otto Hartner",
+  "r": "교수의 아들",
+  "ch": 4,
+  "main": 0,
+  "a": [
+   "하르트너"
+  ],
+  "d": "헬라스 방 동기로 슈투트가르트 교수의 아들. 재능 있고 침착하며 몸가짐이 반듯하다.",
+  "src": "»Otto Hartner, ein Stuttgarter Professorensohn, begabt, ruhig, selbstsicher und im Benehmen tadellos«"
+ },
+ {
+  "n": "카를 하멜",
+  "o": "Karl Hamel",
+  "r": "한 살 많은 동기",
+  "ch": 4,
+  "main": 0,
+  "a": [
+   "하멜"
+  ],
+  "d": "알프 지방 작은 마을 촌장의 아들. 한스에게 거세게 우정을 청했지만, 한스가 물러서자 다른 친구를 사귄다.",
+  "src": "»Karl Hamel, der Sohn eines kleinen Dorfschulzen aus der Alb« »Er war um ein Jahr älter als die andern« »Karl Hamel hatte ihm deutlich und stürmisch seine Freundschaft angetragen, da war er erschrocken zurückgewichen«"
+ },
+ {
+  "n": "원장",
+  "o": "Ephorus",
+  "r": "신학교 원장",
+  "ch": 4,
+  "main": 0,
+  "d": "마울브론 신학교의 우두머리. 입학식에서 학생 하나하나와 악수하며 그들을 받아들인다.",
+  "src": "»der Ephorus hielt eine Ansprache« »ward vom Ephorus mit einem Handschlag aufgenommen und verpflichtet«"
+ },
+ {
+  "n": "오토 벵거",
+  "o": "Otto Wenger",
+  "r": "허풍쟁이 동기",
+  "ch": 5,
+  "main": 0,
+  "a": [
+   "벵거"
+  ],
+  "d": "헬라스 방 동기. 입만 큰 허풍쟁이로, 하일너에게 시비를 걸어 주먹다짐을 벌인다.",
+  "src": "»ein Maulheld und kleiner Geist namens Otto Wenger, fing Streit mit ihm an«"
+ },
+ {
+  "n": "힌딩거",
+  "o": "Hindinger",
+  "r": "재단사의 아들",
+  "ch": 6,
+  "main": 0,
+  "a": [
+   "힌두"
+  ],
+  "d": "헬라스 방의 수수한 금발 소년, 별명 힌두. 알고이 재단사의 아들로, 루치우스와 책상을 나란히 썼다.",
+  "src": "»ein bescheidenes blondes Männlein, namens Hindinger, mit Spitznamen Hindu genannt, Sohn eines Schneidermeisters irgendwo in der Allgäuer Diaspora« »Als Pultnachbar des sparsamen Kammervirtuosen Lucius«"
+ },
+ {
+  "n": "마이어 교수",
+  "o": "Professor Meyer",
+  "r": "신학교 교수",
+  "ch": 6,
+  "main": 0,
+  "d": "힌딩거를 찾으러 나선 신학생들을 앞장서 이끈 교수.",
+  "src": "»Herr Professor Meyer wird Sie führen« »Erschrocken und flüsternd brach man auf, den Professor an der Spitze«"
+ },
+ {
+  "n": "힌딩거의 아버지",
+  "o": "der Vater Hindinger",
+  "r": "알고이의 재단사",
+  "ch": 6,
+  "main": 0,
+  "w": "힌딩거의 아버지|가 왔다",
+  "d": "아들의 장례에 온 끔찍이 마른 재단사. 관 곁에 홀로 서서 원장과 교수들 앞에 어쩔 줄 몰라 한다.",
+  "src": "»Am zweiten Tage kam der Vater Hindinger an« »eine rechte Schneidersfigur, entsetzlich mager und spitzig« »in einer fortwährenden Verlegenheit und Hochachtung vor dem Ephorus und den Herren Professoren«"
+ }
+]

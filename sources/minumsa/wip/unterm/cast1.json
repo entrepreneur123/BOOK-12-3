@@ -1,0 +1,117 @@
+[
+ {
+  "n": "한스 기벤라트",
+  "o": "Hans Giebenrath",
+  "r": "주인공, 마을의 수재",
+  "ch": 1,
+  "main": 1,
+  "d": "중개상 요제프의 외아들. 어머니를 일찍 잃었고, 마을에서 혼자 주 시험에 나가는 영리하고 여린 소년.",
+  "a": [
+   "한스"
+  ],
+  "src": "»Hans Giebenrath war ohne Zweifel ein begabtes Kind« »Sie war seit Jahren tot« »Hans Giebenrath war der einzige Kandidat, den das Städtlein ... zu entsenden dachte«"
+ },
+ {
+  "n": "요제프 기벤라트",
+  "o": "Joseph Giebenrath",
+  "r": "한스의 아버지, 중개상",
+  "ch": 1,
+  "main": 1,
+  "d": "이웃과 다를 것 없는 평범한 시민. 돈을 진심으로 우러러보고, 밤늦게 공부하는 외아들을 흐뭇해한다.",
+  "src": "»Herr Joseph Giebenrath, Zwischenhändler und Agent« »einer aufrichtigen, herzlichen Verehrung des Geldes« »sah dies Studieren aber doch mit wohlgefälligem Stolze an«"
+ },
+ {
+  "n": "교장 선생",
+  "o": "der Rektor",
+  "r": "라틴어 학교 교장",
+  "ch": 1,
+  "main": 0,
+  "d": "한스에게 그리스어 특별 수업을 하는, 모두가 두려워하는 교장. 시험 전날에는 공부하지 말고 쉬라고 한다.",
+  "src": "»die griechische Extralektion beim Rektor« »der gefürchtete Herrscher mit ungewöhnlicher Milde, »darfst du nichts mehr arbeiten«"
+ },
+ {
+  "n": "목사",
+  "o": "der Stadtpfarrer",
+  "r": "마을의 목사",
+  "ch": 1,
+  "main": 0,
+  "d": "한스에게 라틴어와 종교를 복습시키는 새 시대의 목사. 부활도 믿지 않는다는 소문이 돈다.",
+  "src": "»um sechs war dann der Herr Stadtpfarrer so freundlich, eine Repetitionsstunde in Latein und Religion zu geben« »ein Neumodischer und stand im Ruf, er glaube nicht einmal an die Auferstehung«"
+ },
+ {
+  "n": "담임 선생",
+  "o": "der Klassenlehrer",
+  "r": "한스의 담임",
+  "ch": 1,
+  "main": 0,
+  "d": "교장에게 한스가 시험에 붙겠느냐고 묻는 한스 반의 담임 교사.",
+  "src": "»»Was halten Sie von Giebenrath; er wird doch durchkommen?« sagte der Klassenlehrer einmal zum Rektor.«"
+ },
+ {
+  "n": "수학 선생",
+  "o": "der Mathematiklehrer",
+  "r": "한스의 수학 교사",
+  "ch": 1,
+  "main": 0,
+  "d": "일주일에 두 번 저녁 식사 뒤 한스에게 한 시간씩 수학을 더 가르치는 교사.",
+  "src": "»zweimal in der Woche fand nach dem Abendessen noch eine einstündige Unterweisung beim Mathematiklehrer statt«"
+ },
+ {
+  "n": "플라이크",
+  "o": "Flaig",
+  "r": "구두장이, 경건파 신자",
+  "ch": 1,
+  "main": 1,
+  "d": "한스가 예전에 이따금 저녁 한때를 보내던 독실한 구두 장인. 시험에 떨어져도 부끄러울 것 없다고 말해 준다.",
+  "src": "»der Schuhmachermeister Flaig, bei dem er früher zuweilen eine Abendstunde verbracht hatte« »dem frommen Pietisten« »Durchzufallen sei keine Schande«"
+ },
+ {
+  "n": "아우구스트",
+  "o": "August",
+  "r": "한스의 옛 학교 친구",
+  "ch": 1,
+  "main": 0,
+  "d": "한스와 물레바퀴를 만들고 토끼장을 고치던 단짝. 한 해 전 학교를 그만두고 기계공 견습생이 되었다.",
+  "src": "»sein Schulfreund August. Der hatte ihm geholfen das Wasserrad zu bauen und den Hasenstall zu flicken« »August war vor einem Jahr aus der Schule getreten und Mechanikerlehrling geworden«"
+ },
+ {
+  "n": "친척 아주머니",
+  "o": "die Tante",
+  "r": "슈투트가르트의 친척",
+  "ch": 2,
+  "main": 0,
+  "d": "시험 동안 한스 부자를 재워 주는 수다스러운 아주머니. 한스가 싫어하는 초콜릿을 사 준다.",
+  "w": "친척 아주머니| 집에 묵었다",
+  "src": "»Man logierte bei einer Tante« »die Freundlichkeit und Gesprächigkeit der Tante« »überreichte sie ihm eine Tafel Schokolade ... obwohl er Schokolade nicht mochte«"
+ },
+ {
+  "n": "괴핑겐에서 온 소년",
+  "o": "der Göppinger",
+  "r": "함께 시험 친 소년",
+  "ch": 2,
+  "main": 0,
+  "d": "검은 옷의 수줍은 응시생. 떨어져도 공부를 계속할 거라며 한스에게 김나지움 이야기를 꺼낸다.",
+  "w": "소년|을 만났다",
+  "src": "»einen schwarz gekleideten, schüchternen Buben, der von Göppingen hergekommen war« »Gehst du aufs Gymnasium, falls du durchfällst?« »Ich studiere auf alle Fälle«"
+ },
+ {
+  "n": "안나",
+  "o": "Anna",
+  "r": "늙은 가정부",
+  "ch": 2,
+  "main": 0,
+  "d": "한스의 집 살림을 맡은 늙은 가정부. 시험을 치르고 혼자 돌아온 한스를 맞는다.",
+  "src": "»»Ist's schön gewest in Stuttgart?« fragte die alte Anna.« »Er freute sich auf die alte Magd«"
+ },
+ {
+  "n": "에마 게슬러",
+  "o": "Emma Geßler",
+  "r": "감독관 게슬러의 딸",
+  "ch": 2,
+  "main": 0,
+  "d": "한스와 동갑으로 마을에서 가장 맵시 있던 여학생. 두 해 전 한스가 말 한번 붙이지 못하고 좋아했다.",
+  "w": "에마|가 먼 옛일처럼",
+  "src": "»am Häuschen des Inspektors Geßlers vorüber, dessen Tochter Emma er vor zwei Jahren auf dem Eis so gern den Hof gemacht hätte. Sie war das zierlichste und eleganteste Schulmädel der Stadt gewesen, gleich alt wie er« »Es war nie dazu gekommen, er hatte sich zu sehr geniert.«",
+  "_note": "원작 6장(앱 10장)의 에마는 플라이크의 조카(하일브론에서 온 아가씨)로 이 에마 게슬러와 다른 사람(orig6 169행 »das ist meine Nichte aus Heilbronn«). 원작 5장(orig5 308~309행)에 에마 게슬러가 다시 나온다."
+ }
+]

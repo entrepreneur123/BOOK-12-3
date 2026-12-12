@@ -1,0 +1,88 @@
+{
+ "_doc": "작업자 3(앱 8~12장 = 원작 5~7장)이 처음 내는 인물·상태. 원전에 있는 외모만, 없으면 1900년 무렵 슈바벤 소도시의 수수한 옷차림.",
+ "hans_seminary_decline": {
+  "en": "the same seminarian Hans as in the seminary chapters, now thinner and pale, with a gentle, humble, helpless smile",
+  "src": "»dem hilflosen Lächeln des schmalen Knabengesichts« »ein gutmütiges, demütiges Lächeln« (5장)",
+  "rule": "8장 0~4문단(신학교·기차). 신학교 시절 옷은 4~7장 작업자의 hans 상태를 따른다."
+ },
+ "hans_home": {
+  "en": "Hans Giebenrath, thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded",
+  "src": "»fand ihn nun zwar gemagert und schwächlich« (5장); »der blasse Exseminarist« »Sie nahm sein schmales Gesicht zwischen ihre Hände« (6장)",
+  "rule": "8장 5문단~11장 3문단(집에 돌아온 뒤 견습 전). 역에서는 우산과 작은 여행 가방(»mit Schirm und Reisesack«). 밖에 나갈 때 모자를 쓰기도 함(»nahm er seinen Hut«, 6장)."
+ },
+ "hans_apprentice": {
+  "en": "Hans Giebenrath, a thin pale youth in a brand-new blue linen work suit and a blue half-woollen cap, his hands blackened with oil and iron",
+  "src": "»einen blauen Leinenanzug und eine blaue, halbwollene Mütze« »daß seine Hände schon ganz schwarz waren« »neben den schwarzen und geflickten Monturen der anderen lächerlich neu und blau« (7장)",
+  "rule": "11장 2~7문단. 처음 입을 때는 손이 깨끗함, 작업장에서는 손이 검고 저녁엔 손바닥이 붉게 부음. 옷은 끝까지 새것처럼 파랗다."
+ },
+ "hans_sunday": {
+  "en": "Hans Giebenrath, a thin pale youth in brushed Sunday clothes with a white shirt collar and a hat",
+  "src": "»den Hut ein wenig schief auf dem Kopf, mit weißen Hemdkragen und in ausgebürsteten Sonntagskleidern« (도제들의 일요일 옷차림) »hatte den Hut noch etwas kühner schief gesetzt« (한스, 7장)",
+  "rule": "12장. 비엘라흐에서 취한 뒤로 모자가 비뚤어짐. 손엔 일한 흔적. 12장 6문단 뒤로 한스를 그리지 않는다."
+ },
+ "hans_child": {
+  "en": "little Hans Giebenrath at about eight to ten years old, a slight, plainly dressed small-town boy",
+  "src": "»machte der achtjährige Knabe die Bekanntschaft« (5장, 기억 장면)",
+  "rule": "9장 기억 컷(1·4·5문단)만."
+ },
+ "emma": {
+  "en": "Emma, Flaig's niece from Heilbronn (a lively young woman of eighteen or nineteen, not tall but well built and full-figured, a round face, dark warm laughing eyes, a pretty mouth, sun-browned round neck, loose crisp dark curls at the nape, in a close-fitting blue dress/blue skirt with a tight bodice, low shoes and black stockings)",
+  "src": "»ein Mädchen in einem blauen Rock« »Sie war vielleicht achtzehn oder neunzehn Jahre alt ... nicht groß, aber wohlgebaut und von vollen Formen. Lustig und gescheit waren im runden Gesicht die dunklen, warm blickenden Augen und der hübsche, küssige Mund« »einen Halbschuh mit schwarzem Strumpf« »einen ins blaue Tuch hinein verschwindenden, gebräunten, runden Hals« »im Schatten loser, krauser Löckchen« »ihre Figur im engen blauen Kleid« »ein Gewirre dunkler Haare« (6장)",
+  "rule": "10장만(11장 첫머리에 이미 떠남). 얼굴은 그리되 AI 미인 얼굴 금지."
+ },
+ "emma_gessler": {
+  "en": "Emma Geßler, the inspector's daughter, grown tall, with angular movements, an unchildlike modern pinned-up hairstyle and a long skirt, trying to look ladylike",
+  "src": "»jetzt war sie gewachsen, hatte eckige Bewegungen und trug eine unkindliche, moderne Frisur ... Auch die langen Kleider« (5장)",
+  "rule": "9장 0문단 멀리 작게. 1장 작업자가 어린 에마 게슬러를 정했으면 같은 사람으로, 세 해 자란 모습. 플라이크의 조카 에마와 다른 사람."
+ },
+ "wiedrich": {
+  "en": "Repetent Wiedrich (a friendly young seminary tutor of about twenty-five, in a plain dark frock coat)",
+  "src": "»Repetent Wiedrich, ein freundlicher junger Lehrer« — 외모 묘사 없음",
+  "rule": "8장 0문단."
+ },
+ "porsch": {
+  "en": "old Porsch, an ancient mechanic with snow-white hair, barefoot but wearing starched shirt cuffs, a shabby coat, a tipsy, preaching air",
+  "src": "»den uralten Mechaniker Porsch, der immer Manschetten trug, auch wenn er barfuß ging« »sein schneeweißes Haar« (5장)",
+  "rule": "9장 5문단(기억, 조금 덜 늙음)·6문단(더 늙음)."
+ },
+ "rechtenheil": {
+  "en": "Hermann Rechtenheil, a frail orphan boy of about ten, one leg much too short, walking with a stick, thin, a colourless suffering face with a prematurely bitter mouth and a too-pointed chin, poor clothes",
+  "src": "»Weil sein eines Bein viel zu kurz war, mußte er beständig am Stock gehen ... Er war schmal und hatte ein farbloses Leidensgesicht mit vorzeitig herbem Munde und allzu spitzem Kinn« (5장)",
+  "rule": "9장 4문단 기억 컷. 나이는 원작에 없음(한스와 놀던 아이)."
+ },
+ "liese": {
+  "en": "Liese, a kindly middle-aged working woman of the tannery household, plain dress and apron, a headscarf, motherly",
+  "src": "»die Liese ging in dem merkwürdigen Hause umher wie eine Fee, allen Kindern, Vögeln, Katzen und Hündlein eine Schützerin und Mutter« — 외모·나이 묘사 없음",
+  "rule": "9장 7문단, 10장 1문단(나숄트네 리제). 나이는 원작에 없음: 어린 한스 때부터 있었으니 중년 이상으로 고정."
+ },
+ "schuler": {
+  "en": "Master Schuler, a sturdy master mechanic in a leather apron over dark work clothes, sleeves rolled up, big hard hands",
+  "src": "»streckte ihm eine große, harte und warme Hand entgegen« »regierte die Zange und schlug zwischenein mit dem handlichen Schmiedehammer« (7장) — 다른 외모 묘사 없음",
+  "rule": "11장."
+ },
+ "august_apprentice": {
+  "en": "August, Hans's old school friend, now first apprentice mechanic, grown much bigger and broader, in black, oil-stained work clothes",
+  "src": "»August, der jetzt erster Lehrling geworden und mächtig auseinandergegangen und gewachsen war« (6장); »rauchte nebenher wie ein schlechter Ofen« (7장)",
+  "rule": "11장은 작업복, 12장은 나들이옷에 여송연. 기본 얼굴은 1장 작업자의 august를 따른다."
+ },
+ "journeyman_frankfurt": {
+  "en": "a young journeyman mechanic who had worked in Frankfurt, boastful, in Sunday clothes; on the road he carries his coat on a stick over his shoulder",
+  "src": "»Also in Frankfurt, wo ich damals gewesen bin« »Der Geselle zog den Rock aus und trug ihn am Stock auf der Achsel« (7장) — 얼굴 묘사 없음",
+  "rule": "12장."
+ },
+ "journeyman_other": {
+  "en": "a journeyman from another workshop, in plain Sunday clothes",
+  "src": "»ein Kollege aus einer andern Werkstatt« (7장) — 외모 묘사 없음",
+  "rule": "12장."
+ },
+ "innkeepers_daughter": {
+  "en": "the innkeeper's daughter of the Scharfes Eck (a tall, finely built young woman with a healthy strong face and calm brown eyes)",
+  "src": "»Sie war eine große, schön gewachsene Person mit einem gesunden, kräftigen Gesicht und ruhigen, braunen Augen« (7장)",
+  "rule": "12장 3문단."
+ },
+ "father_states": {
+  "en": "(state notes for {{father}})",
+  "src": "»den manchmal ein wenig gichtleidenden Vater« (5장); »legte er ein lang nicht mehr gebrauchtes, starkes Meerrohr bereit« (7장)",
+  "rule": "12장 8문단 장례식: 검은 상복(원작에 옷 묘사는 없음, 시대 관습). 회초리는 그리지 않는다."
+ }
+}
