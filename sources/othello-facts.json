@@ -1,0 +1,50 @@
+{
+ "_note": "『오셀로』 책을 덮으며 facts·책 소개·저작권 줄의 바깥 사실 근거(2026-12-12 독립 검수자가 웹으로 확인).",
+ "facts": [
+  {
+   "t": "이탈리아 소설에서 온 이야기",
+   "basis": "Giraldi Cinthio, Gli Hecatommithi (1565), decade 3 story 7; only Disdemona is named.",
+   "urls": [
+    "https://internetshakespeare.uvic.ca/m/doc/Cinthio_M/index.html",
+    "https://en.wikipedia.org/wiki/Othello"
+   ]
+  },
+  {
+   "t": "1604년의 궁정 공연",
+   "basis": "Revels Accounts: performance by the King's Men at the Banqueting House, Whitehall, 1 November 1604.",
+   "urls": [
+    "https://www.nationalarchives.gov.uk/md/news/christmas-1604-ledger-shows-shakespeare-top-of-the-bill/"
+   ]
+  },
+  {
+   "t": "두 가지 옛 판본",
+   "basis": "Quarto 1622, First Folio 1623; Folio has c.160 lines absent from Q1, including the willow song.",
+   "urls": [
+    "https://www.folger.edu/explore/shakespeares-works/othello/",
+    "https://collation.folger.edu/2021/10/three-chords-and-the-truth/"
+   ]
+  },
+  {
+   "t": "두 편의 오페라",
+   "basis": "Rossini, Otello (1816); Verdi, Otello (1887).",
+   "urls": [
+    "https://www.britannica.com/topic/Otello-opera-by-Verdi"
+   ]
+  },
+  {
+   "t": "무어인(1장 서술)",
+   "basis": "Moor: Muslim people of NW Africa (Berber/Arab); in early modern English also used loosely for Africans / dark-skinned people (OED 'Moor' n.2; Merriam-Webster).",
+   "urls": [
+    "https://www.merriam-webster.com/dictionary/Moor"
+   ]
+  },
+  {
+   "t": "원전 판",
+   "basis": "PG #1531 = PG Shakespeare Team modern-spelling text (same series as Hamlet #1524). PG #1127 is the First Folio in original spelling, not used.",
+   "urls": [
+    "https://www.gutenberg.org/ebooks/1531",
+    "https://www.gutenberg.org/ebooks/1127"
+   ]
+  }
+ ]
+}
