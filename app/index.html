@@ -636,6 +636,12 @@ input[type=range]{width:100%;height:40px;accent-color:#3a6df0}
 body.busy::before{content:'';position:fixed;top:0;left:0;z-index:80;height:2px;width:36%;background:var(--ink);animation:busy 1s ease-in-out infinite}
 @keyframes busy{from{transform:translateX(-100%)}to{transform:translateX(280%)}}
 @media (prefers-reduced-motion:reduce){body.busy::before{animation:none;width:100%;opacity:.5}}
+/* 무단 복제 줄이기(12-12): 책의 글·그림은 고르기·길게 눌러 저장·끌어 옮기기·인쇄를 막는다(입력 칸만 예외).
+   웹은 화면 캡처 자체를 막을 수 없다: 그것은 앱(안드로이드 FLAG_SECURE, iOS 녹화 감지)에서 한다 — PLAYBOOK 11절 ‘무단 복제 막기’ */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+img{-webkit-user-drag:none;-webkit-touch-callout:none}
+@media print{body>*{display:none!important}body::after{content:'오래된 문장의 책은 인쇄할 수 없어요.';display:block;padding:48px;font:16px/1.6 sans-serif}}
 </style>
 <script>/* 리더로 바로 들어오는 주소: 첫 화면부터 어둡게, 흰 앱 틀(위 막대·아래 탭)을 한 프레임도 보이지 않는다(route가 리더를 띄우면 뗌) */if(/^#read-/.test(location.hash))document.documentElement.classList.add('dr')</script>
 <style>html.dr,html.dr body{background:#16161a}html.dr #top,html.dr .tabs,html.dr .view{visibility:hidden}</style>
@@ -865,10 +871,14 @@ function layout(){
 }
 const frac=()=>{const m=scroller.scrollHeight-scroller.clientHeight;return m>0?scroller.scrollTop/m:0};
 function tint(){reader.style.setProperty('--tint',S.th==='scene'?SC[cur].t:'');reader.style.setProperty('--tx',S.th==='scene'?SC[cur].t:'');paint(stage.querySelector('.scene:last-of-type img'))}
+let stB=null;   /* 무대(.stage)의 그림이 어느 책의 것인지 */
 function openAt(i,f){
  cur=Math.max(0,Math.min(PAGES.length-1,i));closeGloss(false);
  const c=PAGES[cur];
- stage.innerHTML=stageHTML(c,cur);bd.innerHTML='';SWAP.forEach(clearTimeout);SWAP.clear();clearTimeout(settleT);TOK++;WANT=-1;lastStart=0;VEL=0;
+ /* 움직임 끄기·줄이기에서 그림 있는 장으로 넘어가면 옛 그림을 새 그림이 디코드될 때까지 둔다(startPic이 한 번에 바꾼다): 그림 자리가 비는 프레임이 없게 */
+ if(!moving()&&stB===B&&(c.pics||[]).length&&stage.querySelector('.scene'))[...stage.children].forEach(e=>{if(!e.classList.contains('scene'))e.remove()});
+ else{stage.innerHTML=stageHTML(c,cur);bd.innerHTML=''}
+ stB=B;SWAP.forEach(clearTimeout);SWAP.clear();clearTimeout(settleT);TOK++;WANT=-1;lastStart=0;VEL=0;
  txt.className='txt'+(c.cover?' cv':'');txt.innerHTML=pageHTML(c,cur);
  PARA=[...txt.querySelectorAll('p[data-k]')];NOTE=txt.querySelector('.note');TURN=PARA.map(p=>p.querySelector('em.turn'));
  reader.classList.toggle('mv',moving()&&!!seenIO);if(seenIO){seenIO.disconnect();PARA.forEach(p=>seenIO.observe(p))}
@@ -1074,7 +1084,10 @@ function prePic(c,ms){const x=c&&(c.pics||[])[0];
 /* 그림 있는 장이면 첫 그림이 무대에 오를 때까지(ms 안) 기다린다 */
 function stageIn(ms){const c=PAGES[cur],t0=performance.now();if(!(c&&c.pics&&c.pics.length))return Promise.resolve();
  return new Promise(r=>{const f=()=>stage.querySelector('.scene')||performance.now()-t0>ms?r():requestAnimationFrame(f);f()})}
-let turnT=0;function turn(i){if(!moving()||reader.hidden||i===cur)return openAt(i);if(turnT)return;turnT=1;reader.classList.add('leave');
+let turnT=0;function turn(i){if(reader.hidden||i===cur)return openAt(i);if(turnT)return;turnT=1;
+ /* 움직임 끄기·줄이기: 사라지는 0.25초 없이, 다음 장 첫 그림을 디코드해 둔 뒤 바로 연다(12-12: 그림 자리가 비는 프레임이 생기던 것) */
+ if(!moving())return void prePic(PAGES[i],1400).then(()=>{turnT=0;if(!reader.hidden)openAt(i)});
+ reader.classList.add('leave');
  const t0=performance.now();
  prePic(PAGES[i],1400).then(()=>setTimeout(()=>{turnT=0;if(!reader.hidden)openAt(i);reader.classList.remove('leave')},Math.max(0,250-(performance.now()-t0))))}
 function step(d){const i=cur+d;if(i<0)return;if(i>PAGES.length-1)return toast('마지막 장이에요');turn(i)}
@@ -1658,7 +1671,13 @@ window.addEventListener('hashchange',route);
 Object.defineProperty(window,'__app',{value:Object.freeze({get cur(){return cur},get PAGES(){return PAGES}})});
 /* 미리 받기: 책으로 가는 링크에 손가락·마우스가 닿으면 그 책을, 쉬는 틈에 읽던 책과 대표 책을 */
 const preOf=e=>{const a=e.target.closest&&e.target.closest('a[href^="#book-"],a[href^="#read-"],a[href^="#end-"]'),m=a&&a.getAttribute('href').match(/^#(?:book|read|end)-([a-z][a-z0-9]*)/);if(m&&BOOKS[m[1]]&&BOOKS[m[1]]._src)need(m[1]).catch(()=>{})};
-document.addEventListener('pointerdown',preOf,{passive:true});document.addEventListener('mouseover',preOf,{passive:true});
+document.addEventListener('pointerdown',preOf,{passive:true});
+/* 무단 복제 줄이기: 입력 칸 밖에서는 복사·잘라내기를, 그림과 리더에서는 오른쪽 단추·길게 누름 메뉴(이미지 저장)를, 그림은 끌어 옮기기를 받지 않는다 */
+const typing=t=>t&&t.closest&&t.closest('input,textarea');
+document.addEventListener('copy',e=>{if(!typing(e.target)){e.preventDefault();toast('책의 글과 그림은 복사할 수 없어요')}});
+document.addEventListener('cut',e=>{if(!typing(e.target))e.preventDefault()});
+document.addEventListener('contextmenu',e=>{const t=e.target;if(t&&t.closest&&t.closest('img,.reader'))e.preventDefault()});
+document.addEventListener('dragstart',e=>{if(e.target&&e.target.tagName==='IMG')e.preventDefault()});document.addEventListener('mouseover',preOf,{passive:true});
 const last0=store.get('last','');   /* 처음 온 사람(읽던 책 없음)은 대표 책만 */
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>[last0,IDS.filter(id=>BOOKS[id].banner).pop()].forEach(id=>id&&BOOKS[id]&&BOOKS[id]._src&&need(id).catch(()=>{})));
 setBook(store.get('last','')||IDS[0]);applySet();route();
