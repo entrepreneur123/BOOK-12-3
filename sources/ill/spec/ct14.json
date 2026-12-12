@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ct1400",
+  "at": 0,
+  "to": 0,
+  "alt": "아침 이발소, 팁을 금한다는 글자 없는 게시문 아래서 면도를 받는 나",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona barber's shop in the morning: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes, rumpled and tired after a night outdoors, sits in the barber's chair with lather on his cheeks while a barber in a white coat shaves him; on the wall above the mirror a small notice is pasted up (a blank sheet, no words). Morning sun through the window. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct1401",
+  "at": 1,
+  "to": 1,
+  "alt": "영국 영사관에서 만난 아내·맥네어·코트먼, 스마일리의 죽음을 전하는 굳은 얼굴들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A plain waiting room in the British Consulate at ten in the morning: the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness, John McNair, the I.L.P. Representative in Barcelona, a middle-aged Scot in a dark civilian suit and Stafford Cottman, an English boy of eighteen, slim, in a worn civilian jacket stand close with the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes; McNair is speaking quietly, the others' faces fall. Wooden benches, a tall window, summer light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.15,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1402",
+  "at": 2,
+  "to": 2,
+  "alt": "가게 1층 감옥, 100명 가까이 갇힌 방에서 단정한 군복으로 다가오는 코프",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The so-called jail, the ground floor of a shop: murky light through drawn corrugated steel shutters, bare stone floor, one bench, ragged blankets, grimy walls with rough scrawled marks (illegible, no letters); close on a hundred poor people crowd the room, women unwrapping small packets of food, a boy of about twelve, a man with an amputated leg on a crutch. Through the crowd Georges Kopp, a stout Belgian militia commander in his late thirties with a plump, fresh-coloured face and a thick neck with fat folds at the back, in a neat officer's tunic, breeches and boots, neatly shaved, his uniform neat, elbows his way toward the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes and the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness in the foreground. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.15,
+    0.7,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1403",
+  "at": 3,
+  "to": 3,
+  "alt": "택시를 잡아 부두 근처 전쟁부로 달려가는 나",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona street near the harbour in the late afternoon: a taxi has pulled up before a large government building; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes hurries out of it toward the entrance; masts and cranes of the quays visible at the end of the street. Hot, slanting light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.3,
+    0.2,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1404",
+  "at": 4,
+  "to": 4,
+  "alt": "경찰청장 사무실 앞, 잠시 망설이다 건너와 악수하는 작은 장교",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A corridor outside the office of the Chief of Police: plain-clothes men lounge along the wall watching. A little slip of an officer in a smart uniform, with large eyes, hesitates a moment, then steps across and shakes hands with the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes. Their clasped hands at the centre; dim official light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.75,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct1405",
+  "at": 5,
+  "to": 5,
+  "alt": "버려진 공터의 긴 풀숲에 누워 밤을 보내는 나와 맥네어와 코트먼",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.68
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night at the edge of a derelict building-lot: long grass, a broken wall, the dark shapes of buildings beyond; three men lie in the grass trying to sleep, collars turned up against an unseasonably cold night — the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes, John McNair, the I.L.P. Representative in Barcelona, a middle-aged Scot in a dark civilian suit and Stafford Cottman, an English boy of eighteen, slim, in a worn civilian jacket. Moonless, city glow on the sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.4,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct1406",
+  "at": 6,
+  "to": 6,
+  "alt": "바뉼스 바닷가, 스페인 쪽을 바라보는 나와 아내",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Banyuls, a small French seaside town, a quiet summer day: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes and the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness sit on a low wall above the harbour, looking south along the coast toward the mountains of the Spanish border. Fishing boats, calm sea, warm light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.3,
+    0.3,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1407",
+  "at": 7,
+  "to": 7,
+  "alt": "보트 트레인 창밖의 남부 영국, 들꽃 덮인 철길 둔덕과 버드나무 시내",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Southern England from the window of a boat-train, early summer: railway cuttings smothered in wild flowers, deep meadows where great shining horses graze, slow-moving streams bordered by willows, the green rounded heads of elms, a cottage garden with larkspurs; far away a faint haze where London begins. Soft, peaceful, sleepy light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIV): late June 1937, Barcelona, then France and England: summer; the narrator hunted, sleeping out by night ('slept in some long grass at the edge of a derelict building-lot'; 'It was a cold night for the time of year') and by day dressed 'to look as bourgeois as possible', thin, a small dressing on his neck, whispering voice; his wife, McNair and Cottman with him; Kopp in prison ('had kept his uniform neat and had even contrived to shave'); the jail is the ground floor of a shop where 'close on a hundred people were penned'; the last paragraph is southern England seen from the boat-train.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ }
+]
