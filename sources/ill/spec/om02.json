@@ -24,12 +24,12 @@
   "fx": "",
   "amb": "",
   "f": [
-   0.69,
-   0.224
+   0.6,
+   0.45
   ],
-  "scene": "Inside a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair and a place on the dirt floor to cook with charcoal. On the brown leaf wall hang two small coloured religious pictures, one of the Sacred Heart of Jesus and one of the Virgin; a shelf in the corner with a folded clean shirt. Late daylight through the open door. The mast with its furled sail leans against the wall. No people. Wide view, the figures fairly small in the space.",
-  "check": "숯 자리에 냄비가 그려짐(본문 다음 문단은 ‘노란 밥 한 솥도 없었다’) — 한도가 풀리면 빈 숯 자리로 다시",
-  "s": []
+  "scene": "Inside a one-room shack built of flattened, overlapping brown royal-palm leaves, with a bed, a table, one chair. On the dirt floor a small bare ring of old cold charcoal ashes where one cooks: empty, nothing on it, no pot, no pan, no food anywhere. On the brown leaf wall hang two small coloured religious pictures, one of the Sacred Heart of Jesus and one of the Virgin; a shelf in the corner with a folded clean shirt. Late daylight through the open door. The mast with its furled sail leans against the wall. No people. Wide view.",
+  "s": [],
+  "check": ""
  },
  {
   "id": "om0202",

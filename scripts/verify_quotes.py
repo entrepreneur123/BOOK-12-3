@@ -16,7 +16,7 @@ PAGE, CPM = 650, 500
 
 def norm(s):
     s = unicodedata.normalize("NFC", s).replace("…", " ")
-    s = re.sub(r"[»«>›‹<\"“”„‚‘’'\-–—_]", " ", s)
+    s = re.sub(r"[»«>›‹<\"“”„‚‘’'\-–—_=]", " ", s)   # = : Gutenberg 전사의 자간 강조 표시(=단어=, 토마스 만 #38692)
     return re.sub(r"\s+", " ", s).strip().lower()
 
 def norm_ja(s):
