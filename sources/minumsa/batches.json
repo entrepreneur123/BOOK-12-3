@@ -115,13 +115,15 @@
      "id": "faust1",
      "t": "파우스트 1",
      "n": 21,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyErL1VTScjfUgMguggB"
     },
     {
      "id": "werther",
      "t": "젊은 베르테르의 슬픔",
      "n": 25,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyErMuqgRpGtjCS8bb1w"
     }
    ]
   }
