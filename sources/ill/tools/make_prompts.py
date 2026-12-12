@@ -58,10 +58,22 @@ def clean(sc):
     for a, b in STRIP: sc = re.sub(a, b, sc)
     return re.sub(r'  +', ' ', sc).strip()
 
+# 그림 접두어 → styles-v2.json의 책 열쇠(새 책을 넣으면 여기에도 한 줄)
+PREFIX = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman',
+          'ne': 'n1984', 'af': 'animal', 'hf': 'huck', 'kf': 'kafka', 'hm': 'hamlet', 'ip': 'iphigenie', 'dc': 'commedia',
+          'tm': 'mann', 'wt': 'werther', 'f1': 'faust', 'f2': 'faust', 'pg': 'goriot', 'wm': 'wmeister', 'am': 'american',
+          'cw': 'callwild', 'hd': 'heart', 'nh': 'hawthorne'}
+
 def prompt(row, variant=None):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))
-    book = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman', 'ne': 'n1984', 'af': 'animal', 'hf': 'huck', 'kf': 'kafka', 'hm': 'hamlet', 'ip': 'iphigenie'}[row['id'][:2]]
-    variant = variant or st[book].get('_use', 'F')   # 책마다 고른 화풍(styles-v2.json의 _use), 없으면 F
+    pre = row['id'][:2]
+    book = PREFIX.get(pre)
+    if not book or book not in st:
+        sys.exit(f"make_prompts: 접두어 '{pre}'의 화풍이 없음 — PREFIX(make_prompts.py)와 styles-v2.json에 책을 더할 것")
+    variant = variant or st[book].get('_use') or 'F'   # 책마다 고른 화풍(styles-v2.json의 _use), 없으면 F
+    if variant not in st[book]:
+        sys.exit(f"make_prompts: {book}의 화풍 '{variant}'가 없음 — 견본으로 화풍을 고른 뒤 styles-v2.json {book}._use에 적을 것"
+                 f" (있는 안: {', '.join(k for k in st[book] if not k.startswith('_'))})")
     return st[book][variant] + '\n\nScene: ' + row['scene']
 
 if __name__ == '__main__':

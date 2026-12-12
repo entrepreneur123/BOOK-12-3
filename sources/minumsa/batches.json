@@ -110,9 +110,10 @@
      "id": "goriot",
      "t": "고리오 영감",
      "n": 18,
-     "status": "started",
+     "status": "text-done",
      "session": "session_01CHbyEu89wv8sbPcLLomxb5",
-     "note": "12-12 01:44 글 먼저 배포 20261212-014455-a30ce4. 조율 확인: 인용 183 불일치 0, 표시 없는 문장 8곳 원전(PG #55860) 맞음. 음악 2곡(미 해군 군악대, 연도 없음) 교체 요청 중"
+     "note": "12-12 01:44 글 먼저 배포 20261212-014455-a30ce4. 조율 확인: 인용 183 불일치 0, 표시 없는 문장 8곳 원전(PG #55860) 맞음. 음악 2곡(미 해군 군악대, 연도 없음) 교체 요청 중",
+     "done": "12-12 글·음악·명세 배포, 친절한 앞부분 다듬기(20261212-021216)·음악 교체(LOC PD)"
     },
     {
      "id": "faust1",
@@ -120,7 +121,7 @@
      "n": 21,
      "status": "text-done",
      "session": "session_01CHbyErL1VTScjfUgMguggB",
-     "done": "12-12 01:35 UTC 글 먼저 배포 20261212-013549-c19355 — 조율 확인: 인용 239 불일치 0, 표시 없는 문장 8곳 원전(PG #2229) 대조 맞음, 음악 5곡 1905~1923 빅터 녹음 겹침 0. 그림 90컷은 그림 줄(화풍 후보 A 레치·코르넬리우스 윤곽선 동판화 추천)"
+     "done": "12-12 친절한 앞부분 다듬기 배포(20261212-021946)"
     },
     {
      "id": "werther",
@@ -134,36 +135,83 @@
      "id": "iphigenie",
      "t": "이피게니에 · 스텔라",
      "n": 26,
-     "status": "started",
-     "session": "session_01CHbyEsb9rJnATsPjhgGa6D"
+     "status": "text-done",
+     "session": "session_01CHbyEsb9rJnATsPjhgGa6D",
+     "done": "12-12 글·음악 5·명세 82컷 배포(20261212-021108, 친절한 앞부분 포함)"
     },
     {
      "id": "callwild",
      "t": "야성의 부름",
      "n": 30,
-     "status": "started",
-     "session": "session_01CHbyEtvELJvR3moREms7wz"
+     "status": "text-done",
+     "session": "session_01CHbyEtvELJvR3moREms7wz",
+     "done": "12-12 글·음악 5·명세 98컷 배포(20261212-014831)"
     },
     {
      "id": "american",
      "t": "아메리칸",
      "n": 31,
-     "status": "started",
-     "session": "session_01CHbyEtUM6YSS2YdzwPsc1Z"
+     "status": "text-done",
+     "session": "session_01CHbyEtUM6YSS2YdzwPsc1Z",
+     "done": "12-12 글·음악 6·명세 106컷 배포(20261212-022834)"
     },
     {
      "id": "faust2",
      "t": "파우스트 2",
      "n": 22,
-     "status": "started",
-     "session": "session_01CHbyEumXz8rj7kp2sctnXc"
+     "status": "text-done",
+     "session": "session_01CHbyEumXz8rj7kp2sctnXc",
+     "done": "12-12 글·음악 4(+1권 4)·명세 88컷 배포(20261212-023640)"
     },
     {
      "id": "wmeister1",
      "t": "빌헬름 마이스터의 수업시대 1",
      "n": 23,
-     "status": "started",
-     "session": "session_01CHbyErS2Q1Pk9SQmqfcqRg"
+     "status": "text-done",
+     "session": "session_01CHbyErS2Q1Pk9SQmqfcqRg",
+     "done": "12-12 글·음악 5·명세 87컷 배포(20261212-024833)"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "started": "2026-12-12",
+   "books": [
+    {
+     "id": "wmeister2",
+     "t": "빌헬름 마이스터의 수업시대 2",
+     "n": 24,
+     "status": "started"
+    },
+    {
+     "id": "bovary",
+     "t": "마담 보바리",
+     "n": 36,
+     "status": "started"
+    },
+    {
+     "id": "malte",
+     "t": "말테의 수기",
+     "n": 42,
+     "status": "started"
+    },
+    {
+     "id": "portrait",
+     "t": "젊은 예술가의 초상",
+     "n": 45,
+     "status": "started"
+    },
+    {
+     "id": "catalonia",
+     "t": "카탈로니아 찬가",
+     "n": 46,
+     "status": "started"
+    },
+    {
+     "id": "parma1",
+     "t": "파르마의 수도원 1",
+     "n": 48,
+     "status": "started"
     }
    ]
   }

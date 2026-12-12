@@ -14,6 +14,9 @@
   ④ 파일: site_check 없는 파일 0
   ⑤ 깜빡임 0(12-12 사용자: “장면 넘어갈 때 화면 깜빡임 같은 자잘한 오류 절대 없게”): 화면 코드(app/index.html, 책 줄 빼고)가
      바뀌면 `--ui`로 scripts/qa/flicker.js(폰·패드 가로, 움직임 줄이기 폰)를 통과시켜 sources/qa/ui_ok.json에 그 해시를 남겨야 한다
+     (해시는 책 줄과 subset_fonts가 만드는 /*FONTS*/ 규칙을 뺀 화면 코드)
+  ⑥ 글꼴(12-12): 앱에 쓰인 글자 가운데 원본 글꼴에 있는 글자는 모두 서브셋(munjang-buri·Pretendard 조각)에 들어 있어야 한다
+     (여러 세션이 합칠 때 subset_fonts를 빠뜨리면 그 글자만 시스템 글꼴로 튀어 보임)
 예외는 sources/qa/gate.json의 waive에 ‘책: [기준, 이유, 맡은 세션]’으로만 둔다(이유 없이는 안 됨, 고치면 지운다).
 하나라도 예외 없이 어기면 종료 코드 1(배포 거부).
 """
@@ -38,9 +41,38 @@ def norm(s):
 
 
 def ui_hash():
-    """화면 코드의 해시: 책 목록 줄(<script src="book-…">)은 빼고(새 책을 넣을 때마다 다시 돌리지 않게)"""
+    """화면 코드의 해시: 책 목록 줄(<script src="book-…">)과 subset_fonts가 만드는 글꼴 규칙(/*FONTS*/…)은 빼고
+    (새 책·새 글자 때마다 깜빡임 시험을 다시 돌리지 않게)"""
     t = open(f'{R}/app/index.html', encoding='utf-8').read()
-    return hashlib.sha256(re.sub(r'<script src="book-[\w-]+\.js"></script>\n?', '', t).encode()).hexdigest()[:16]
+    t = re.sub(r'<script src="book-[\w-]+\.js"></script>\n?', '', t)
+    t = re.sub(r'/\*FONTS\*/.*?/\*/FONTS\*/', '', t, flags=re.S)
+    return hashlib.sha256(t.encode()).hexdigest()[:16]
+
+
+def font_gaps():
+    """⑥ 글꼴: 앱에 쓰인 글자 가운데 원본 글꼴에는 있는데 저장소의 서브셋에 빠진 글자(합치기 뒤 subset_fonts를 안 돌린 경우)"""
+    sys.path.insert(0, f'{R}/scripts')
+    import subset_fonts as sf
+    from fontTools.ttLib import TTFont
+    if not all(os.path.isdir(f'{sf.SRC}/{k}') for k in sf.PKGS):
+        sf.fetch()
+    used = {ord(c) for c in sf.used_chars()}
+    out = []
+    srcs = {os.path.basename(p): p for p in __import__('glob').glob(f'{sf.SRC}/maruburi/package/**/*.*', recursive=True)}
+    for w, name in ((400, 'Regular'), (600, 'SemiBold')):
+        src = next(srcs[k] for k in (f'MaruBuri-{name}.woff2', f'MaruBuri-{name}.ttf') if k in srcs)
+        have = set(TTFont(f'{R}/app/fonts/munjang-buri-{w}.woff2').getBestCmap())
+        miss = (used & set(TTFont(src).getBestCmap())) - have
+        if miss:
+            out.append(f'munjang-buri-{w}에 {len(miss)}자 없음({"".join(chr(c) for c in sorted(miss)[:12])}…)')
+    # Pretendard: 쓰인 글자를 담은 조각이 index.html에 걸려 있고 파일이 있는가
+    html = open(f'{R}/app/index.html', encoding='utf-8').read()
+    css = open(f'{sf.SRC}/pretendard/package/dist/web/variable/pretendardvariable-dynamic-subset.css', encoding='utf-8').read()
+    for fn, rng in re.findall(r'url\(\./woff2-dynamic-subset/([^)]+)\)[^}]*?unicode-range:([^;}]+)', css):
+        need = any(a <= c <= b for a, b in sf.parse_ranges(rng) for c in used)
+        if need and (f'fonts/pretendard/{fn}' not in html or not os.path.exists(f'{R}/app/fonts/pretendard/{fn}')):
+            out.append(f'Pretendard 조각 {fn} 빠짐')
+    return out
 
 
 def ui_test():
@@ -147,6 +179,9 @@ def main():
         okh = None
     if okh != ui_hash():
         fails.append('ui: 화면 코드(app/index.html)가 깜빡임 시험을 통과한 판과 다름 — python3 scripts/qa/book_gate.py --ui 로 시험·기록')
+    # ⑥ 글꼴: 빠진 글자 0
+    for g in font_gaps():
+        fails.append(f'글꼴: {g} — python3 scripts/subset_fonts.py 를 돌려 커밋')
     for w in warns:
         print('예외 ', w)
     for f in fails:
