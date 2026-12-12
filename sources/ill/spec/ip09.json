@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0900",
+  "at": 0,
+  "to": 0,
+  "alt": "손님을 기다리며 서성이는 스텔라",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early afternoon of a spring day. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) alone, walking up and down impatiently, one hand pressed to her heart. Draw only the people and things named here; no other people, no text.",
+  "check": "2막 = 점심 뒤(time_rule). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich kann sie kaum erwarten.«"
+ },
+ {
+  "id": "ip0901",
+  "at": 1,
+  "to": 1,
+  "alt": "좀머 부인의 두 손을 잡는 스텔라, 곁의 루치에",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early afternoon. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) holding both hands of Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s), looking at her warmly; Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) standing beside them. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich fühle im ersten Anblick Vertrauen und Ehrfurcht gegen Sie.«"
+ },
+ {
+  "id": "ip0902",
+  "at": 2,
+  "to": 2,
+  "alt": "그 사람을 이야기하는 스텔라, 듣는 좀머 부인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) speaking with shining eyes and lively hands; Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) sitting, listening, sorrowful. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie machen uns glücklich und elend!«"
+ },
+ {
+  "id": "ip0903",
+  "at": 3,
+  "to": 3,
+  "alt": "창밖 정원을 가리키며 함께 살자고 청하는 스텔라",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall, a window open to a blossoming garden. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) pointing out to the garden, speaking earnestly to Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) and Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s). Draw only the people and things named here; no other people, no text.",
+  "check": "미나의 무덤은 이 그림에 그리지 않음(말로만). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wir wollen zusammen bleiben!«"
+ },
+ {
+  "id": "ip0904",
+  "at": 4,
+  "to": 4,
+  "alt": "작은 방의 문을 열고 초상을 보여 주는 스텔라, 놀라는 좀머 부인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon. The doorway of a small cabinet room: Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) opening the door and showing the wall; inside, an oval oil portrait of a young man with black eyes, brown curls and a serious expression, in a gilt frame on the wall; Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) starting back with a hand at her mouth; Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) behind. Draw only the people and things named here; no other people, no text.",
+  "check": "초상: figures fernando_portrait. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»STELLA eröffnet ihr Kabinett und führt sie hinein.« »MADAME SOMMER. Gott!«"
+ },
+ {
+  "id": "ip0905",
+  "at": 5,
+  "to": 5,
+  "alt": "창백해진 어머니를 붙드는 루치에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall, the cabinet door now shut. Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) holding her mother Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s), who is pale and swaying. Draw only the people and things named here; no other people, no text.",
+  "check": "스텔라는 작은 방 안(그리지 않음). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was fehlt Ihnen, meine Mutter? Wie blaß!«"
+ },
+ {
+  "id": "ip0906",
+  "at": 6,
+  "to": 6,
+  "alt": "두 여인을 지나쳐 가는 페르난도",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face), led by a manservant in plain livery, walking past Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) and Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) towards the cabinet, looking over their heads; Madame Sommer turned away, her face hidden. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fernando vorbei, über sie hinsehend.«"
+ }
+]

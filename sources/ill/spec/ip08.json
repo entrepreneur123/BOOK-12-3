@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0800",
+  "at": 0,
+  "to": 0,
+  "alt": "봄날 아침 시골 역참에 도착한 모녀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A spring morning. the parlour of a small German country posthouse inn of the 1770s: whitewashed walls, dark wooden beams, a long wooden table with a white cloth, wooden benches and chairs, a window looking across the road to a quiet manor house with a garden. In the doorway, Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) and Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) just arrived, Lucie carrying a travelling bag; the postmistress (a brisk woman in a black mourning dress with a white apron and cap) greeting them. Draw only the people and things named here; no other people, no text.",
+  "check": "「스텔라」 첫 장면 — 아침(time_rule.stella). 마부·소년은 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Im Posthause.« »Madame Sommer, Lucie, in Reisekleidern.« »Sie kommen beizeiten«"
+ },
+ {
+  "id": "ip0801",
+  "at": 1,
+  "to": 1,
+  "alt": "식탁에 앉아 옛일을 떠올리는 좀머 부인과 루치에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Spring morning light through the window. the parlour of a small German country posthouse inn of the 1770s: whitewashed walls, dark wooden beams, a long wooden table with a white cloth, wooden benches and chairs, a window looking across the road to a quiet manor house with a garden. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) sitting at the end of the table, her hand at her brow, lost in memories; Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) sitting beside her, watching her. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Damals war's anders!«"
+ },
+ {
+  "id": "ip0802",
+  "at": 2,
+  "to": 2,
+  "alt": "맞은편 저택을 이야기하는 역참 여주인",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Spring morning. the parlour of a small German country posthouse inn of the 1770s: whitewashed walls, dark wooden beams, a long wooden table with a white cloth, wooden benches and chairs, a window looking across the road to a quiet manor house with a garden. the postmistress (a brisk woman in a black mourning dress with a white apron and cap) standing by the window and pointing across to the manor; Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) and Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) at the table with a bowl of soup. A small girl, Annchen (a small girl of about eight in a simple village dress), beside the postmistress. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wem ist das Haus da drüben?« »Unserer Frau Baronesse.«"
+ },
+ {
+  "id": "ip0803",
+  "at": 3,
+  "to": 3,
+  "alt": "‘내 운명을 그린 그림’ — 혼잣말하는 좀머 부인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Spring morning. Close view in the inn parlour: Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) turning her face aside, stricken; the postmistress (a brisk woman in a black mourning dress with a white apron and cap) still talking beside her. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Bild meines ganzen Schicksals!«"
+ },
+ {
+  "id": "ip0804",
+  "at": 4,
+  "to": 4,
+  "alt": "딸을 붙잡고 당부하는 어머니",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Spring day. the parlour of a small German country posthouse inn of the 1770s: whitewashed walls, dark wooden beams, a long wooden table with a white cloth, wooden benches and chairs, a window looking across the road to a quiet manor house with a garden. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) holding Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) by the arm and speaking low; Annchen (a small girl of about eight in a simple village dress) waiting at the door. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Daß du nichts verrätst!«"
+ },
+ {
+  "id": "ip0805",
+  "at": 5,
+  "to": 5,
+  "alt": "창가에서 맞은편 저택을 바라보는 페르난도",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late morning. In the inn parlour, Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) standing at the window, seen from behind, looking out; through the window, seen from the inn window: a quiet manor house with all its windows shut, a long gallery along the front, old trees and a garden, a stone fountain running from its pipes. Draw only the people and things named here; no other people, no text.",
+  "check": "창밖 저택은 창문이 모두 닫힘. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»FERNANDO ans Fenster tretend. So seh ich dich wieder? Himmlischer Anblick!«"
+ },
+ {
+  "id": "ip0806",
+  "at": 6,
+  "to": 6,
+  "alt": "점심상에 마주 앉은 페르난도와 루치에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midday. the parlour of a small German country posthouse inn of the 1770s: whitewashed walls, dark wooden beams, a long wooden table with a white cloth, wooden benches and chairs, a window looking across the road to a quiet manor house with a garden, the table laid for a meal. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) and Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) sitting at opposite ends of the table, he leaning forward and listening, she talking frankly. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Den Tisch dazwischen, wie ich's wohl leiden kann.« »wer lebt, verliert«"
+ }
+]

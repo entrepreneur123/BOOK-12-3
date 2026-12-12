@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ip0300",
+  "at": 0,
+  "to": 0,
+  "alt": "거듭 청혼하는 왕과 징표를 말하는 여사제",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) stepping forward with an outstretched hand, insisting; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) answering with a calm, raised hand. The temple steps behind them. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Komm, folge mir, und theile was ich habe« »Das Zeichen ist, daß du noch hier verweilst«"
+ },
+ {
+  "id": "ip0301",
+  "at": 1,
+  "to": 1,
+  "alt": "바다 쪽을 가리키며 보내 달라고 청하는 이피게니에, 차갑게 돌아선 왕",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) pointing through the trees towards the glimpse of the sea, pleading; Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) turning half away with a hard face. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»O sendetest du mich auf Schiffen hin!«"
+ },
+ {
+  "id": "ip0302",
+  "at": 2,
+  "to": 2,
+  "alt": "의무를 선언하고 떠나는 토아스, 남겨진 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) walking away along the path between the trees, his back turned, one hand raised in a curt gesture; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing still by the temple steps, stricken. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Thu' deine Pflicht, ich werde meine thun«"
+ },
+ {
+  "id": "ip0303",
+  "at": 3,
+  "to": 3,
+  "alt": "홀로 제단 앞에서 ‘제 손을 피에서 지켜 주소서’ 비는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) alone before the stone altar at the temple steps, her open hands held out and then turned away, praying, head bowed. Light filtering through the leaves. Draw only the people and things named here; no other people, no text.",
+  "check": "제단에 피·칼 없음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»O enthalte vom Blut meine Hände!«"
+ },
+ {
+  "id": "ip0304",
+  "at": 4,
+  "to": 4,
+  "alt": "사슬에 묶여 숲으로 끌려온 오레스트와 필라데스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Another part of the sacred grove: Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) and Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak), both with iron chains on their wrists, standing among the trees; Orest's head bowed, calm and resigned; Pylades looking about watchfully. Draw only the people and things named here; no other people, no text.",
+  "check": "사슬: figures state_rule.chains(3장 4~6문단 둘 다 묶임). 파수꾼은 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es ist der Weg des Todes, den wir treten«"
+ },
+ {
+  "id": "ip0305",
+  "at": 5,
+  "to": 5,
+  "alt": "체념한 오레스트와 그 곁에서 말하는 필라데스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Close view under the trees: Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak), chained, sitting on a stone with his head in his hand; Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak), chained, crouching beside him and speaking to him earnestly. Draw only the people and things named here; no other people, no text.",
+  "check": "사슬 있음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich bin noch nicht, Orest, wie du bereit«"
+ },
+ {
+  "id": "ip0306",
+  "at": 6,
+  "to": 6,
+  "alt": "파수꾼에게서 들은 이야기를 전하는 필라데스, 듣는 오레스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak), chained, standing and talking with a lively gesture; Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak), chained, leaning against a tree trunk, sceptical. Between the trees, far off, the temple portico. Draw only the people and things named here; no other people, no text.",
+  "check": "사슬 있음. 여사제는 아직 오지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wohl uns, daß es ein Weib ist!«"
+ },
+ {
+  "id": "ip0307",
+  "at": 7,
+  "to": 7,
+  "alt": "필라데스의 사슬을 풀어 주는 여사제",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. In the grove: Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) taking the chains off the wrists of Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak), who looks at her with surprise and joy. The chains hanging loose in her hands. Draw only the people and things named here; no other people, no text.",
+  "check": "필라데스만 사슬을 풂. 오레스트는 이 그림에 없음(물러감). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Woher du seist und kommst, o Fremdling, sprich! … (Sie nimmt ihm die Ketten ab.)«"
+ }
+]

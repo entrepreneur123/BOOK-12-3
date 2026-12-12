@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0500",
+  "at": 0,
+  "to": 0,
+  "alt": "오레스트의 사슬을 풀어 주는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Before the temple steps: Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) unfastening the chains from the wrists of Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak), who stands rigid and gloomy, looking past her. Draw only the people and things named here; no other people, no text.",
+  "check": "오레스트의 사슬을 이 그림에서 풂. 이후 사슬 없음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Unglücklicher, ich löse deine Bande«"
+ },
+ {
+  "id": "ip0501",
+  "at": 1,
+  "to": 1,
+  "alt": "오레스트에게 가족의 생사를 다급히 묻는 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) leaning forward, both hands reaching towards Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak), asking urgently; Orest answering with a grave, guarded face. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Lebt er? Lebt Elektra?« »Sie leben.«"
+ },
+ {
+  "id": "ip0502",
+  "at": 2,
+  "to": 2,
+  "alt": "어두운 얼굴로 집안의 일을 털어놓는 오레스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) speaking with his head bowed and his hand over his eyes; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) listening, horrified. The trees close around them. Draw only the people and things named here; no other people, no text.",
+  "check": "미케네의 살해 장면·단검 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Und Klytämnestra fiel durch Sohnes Hand«"
+ },
+ {
+  "id": "ip0503",
+  "at": 3,
+  "to": 3,
+  "alt": "‘내가 오레스트요!’ 진실을 밝히는 오레스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) standing upright and facing Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery), one hand on his breast, declaring himself; she stares at him, her hands rising to her face. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»zwischen uns Sei Wahrheit! Ich bin Orest!«"
+ },
+ {
+  "id": "ip0504",
+  "at": 4,
+  "to": 4,
+  "alt": "누이를 밀어내는 오레스트, 팔을 뻗는 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) pushing Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) away with both arms, his face wild; she reaches out to him with open arms. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Laß! Hinweg! Ich rathe dir, berühre nicht die Locken!«"
+ },
+ {
+  "id": "ip0505",
+  "at": 5,
+  "to": 5,
+  "alt": "정신을 잃었다 깨어난 오레스트의 환영 — 화해한 조상들의 행렬",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) half lying on the ground under the trees, raising himself on one arm, gazing at a vision: a faint, pale procession of ancient Greek figures, men and women, old and young, walking peacefully side by side among the trees, drawn very lightly, transparent and dreamlike. Draw only the people and things named here; no other people, no text.",
+  "check": "환영은 흐릿하게. 저승 괴물·불 금지. 탄탈로스의 사슬은 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wer ist die Schaar, die herrlich mit einander Wie ein versammelt Fürstenhaus sich freut?«"
+ },
+ {
+  "id": "ip0506",
+  "at": 6,
+  "to": 6,
+  "alt": "누이와 친구의 품에서 광기가 풀리는 오레스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Orest (a young Greek man with curly hair, a thin scar splitting one eyebrow, pale and haggard, in a travel-worn short tunic and cloak) embracing Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery), his face calm at last; Pylades (a young Greek man of Orest's age, alert and steady, short hair, in a travel-worn short tunic and cloak) with one hand on Orest's shoulder. Clear daylight between the trees. Draw only the people and things named here; no other people, no text.",
+  "check": "비·무지개는 오레스트의 비유일 뿐 — 그리지 않음, fx 없음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faß Uns kräftig an; wir sind nicht leere Schatten« »Es löset sich der Fluch, mir sagt's das Herz«"
+ }
+]

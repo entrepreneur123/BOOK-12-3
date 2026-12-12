@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip1200",
+  "at": 0,
+  "to": 0,
+  "alt": "달빛 드는 작은 방, 초상을 떼려는 스텔라",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, moonlight through the window of a small cabinet room in Stella's manor, no candle. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) standing before an oval oil portrait of a young man with black eyes, brown curls and a serious expression, in a gilt frame on the wall, trying to loosen the frame from the wall. Draw only the people and things named here; no other people, no text.",
+  "check": "5막 밤·달빛(time_rule). 달 원반은 창밖에 작게 또는 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Stellas Kabinett. Im Mondenschein.«"
+ },
+ {
+  "id": "ip1201",
+  "at": 1,
+  "to": 1,
+  "alt": "의자 앞에 엎드려 우는 스텔라, 바닥의 작은 칼",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, moonlight. The small cabinet room. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) collapsed in tears before a chair; a small knife lying on the floor; the portrait still on the wall. Draw only the people and things named here; no other people, no text.",
+  "check": "칼은 작게, 바닥에. 자해 암시 금지. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»das Messer fällt, sie stürzt mit einem Ausbruch von Tränen vor den Stuhl nieder«"
+ },
+ {
+  "id": "ip1202",
+  "at": 2,
+  "to": 2,
+  "alt": "밤의 홀에서 홀로 괴로워하는 페르난도",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, a dim hall in Stella's manor in moonlight. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) standing alone, holding his forehead with one hand; on the table beside him a small pair of pistols lying flat, untouched. Draw only the people and things named here; no other people, no text.",
+  "check": "권총은 탁자 위에 놓인 채만(state_rule.pistol). 쥐지 않음. 촛불은 원문에 없음 → 달빛만. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Saal. Fernando.« »Jede fordert mich ganz – Und ich?«"
+ },
+ {
+  "id": "ip1203",
+  "at": 3,
+  "to": 3,
+  "alt": "마음을 정했다며 말하는 체칠리에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, the hall in moonlight. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) standing calmly before Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face), speaking with quiet resolve; he listens, stunned. Draw only the people and things named here; no other people, no text.",
+  "check": "권총 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fernando – ich bin entschlossen – ich verlasse dich!«"
+ },
+ {
+  "id": "ip1204",
+  "at": 4,
+  "to": 4,
+  "alt": "의자에 몸을 던진 페르난도의 손을 잡는 체칠리에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, the hall in moonlight. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) slumped in an armchair; Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) beside him, taking his hand, about to tell a story. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er wirft sich in einen Sessel.« »CÄCILIE tritt zu ihm und nimmt ihn bei der Hand. Es war einmal ein Graf«"
+ },
+ {
+  "id": "ip1205",
+  "at": 5,
+  "to": 5,
+  "alt": "탁자에 엎드려 흐느끼는 페르난도, 이야기를 잇는 체칠리에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, the hall. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) sobbing with his arms spread over the table; Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) standing beside him, one hand on his shoulder, speaking. Draw only the people and things named here; no other people, no text.",
+  "check": "백작 전설 장면은 그리지 않음(말로만). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fernando liegt schluchzend mit den Armen übern Tisch gebreitet.«"
+ },
+ {
+  "id": "ip1206",
+  "at": 6,
+  "to": 6,
+  "alt": "세 사람이 함께 — ‘우리는 당신 거예요’",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, the hall in moonlight, the cabinet door open. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) embracing both Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) and Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s); the two women each holding one of his hands. Draw only the people and things named here; no other people, no text.",
+  "check": "권총·칼 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»FERNANDO beide umarmend. Mein! Mein!« »Wir sind dein!«"
+ }
+]

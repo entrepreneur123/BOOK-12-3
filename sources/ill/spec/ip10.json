@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip1000",
+  "at": 0,
+  "to": 0,
+  "alt": "비너스 그림 앞에서 페르난도의 목에 매달린 스텔라",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A spring day. a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall: a painting of Venus on the wall. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) embracing Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) before the painting. Draw only the people and things named here; no other people, no text.",
+  "check": "비너스 그림은 옷을 입은 단정한 고전 여신상 그림으로(노출 금지). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vor das Gemälde einer Venus tretend.« »Er ist wieder da!«"
+ },
+ {
+  "id": "ip1001",
+  "at": 1,
+  "to": 1,
+  "alt": "풀어 내린 금발을 팔에 감는 페르난도",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) holding a comb, the long fair hair of Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) rolling down over her shoulders, his arm wound in it; she laughing and scolding. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er zieht ihr den Kamm aus den Haaren, und sie rollen tief herunter.« »Rinaldo wieder in den alten Ketten!«"
+ },
+ {
+  "id": "ip1002",
+  "at": 2,
+  "to": 2,
+  "alt": "주인의 손에 입 맞추는 관리인",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. the steward (a stout, talkative man in his forties in a plain brown coat) bending to kiss the hands of Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face), who draws his hand away. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»VERWALTER ihm die Hände küssend. Sie sind wieder da?«"
+ },
+ {
+  "id": "ip1003",
+  "at": 3,
+  "to": 3,
+  "alt": "좀머 부인을 알아보고 고개를 돌리는 페르난도",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) standing near the door; Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) turning his face away from her in shock. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gott, es ist meine Frau!«"
+ },
+ {
+  "id": "ip1004",
+  "at": 4,
+  "to": 4,
+  "alt": "‘그게 나요’ — 그녀 발 앞에 엎드린 페르난도",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) seated, having just told her story; Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) kneeling at her feet, his head bowed. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»FERNANDO zu ihren Füßen. Ich bin's!«"
+ },
+ {
+  "id": "ip1005",
+  "at": 5,
+  "to": 5,
+  "alt": "눈물로 안긴 체칠리에, 문가에 들어선 루치에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) weeping on the shoulder of Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face); Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) entering through the door and stopping. Draw only the people and things named here; no other people, no text.",
+  "check": "이 장면부터 좀머 부인 = 체칠리에(같은 인물 묘사). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Lucie tritt auf.« »O meine Tochter!«"
+ },
+ {
+  "id": "ip1006",
+  "at": 6,
+  "to": 6,
+  "alt": "홀로 남아 괴로워하는 페르난도",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a light, simply furnished drawing-room in Stella's manor of the 1770s, a door to a small cabinet room, a painting of Venus on the wall, empty but for Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face), standing alone with his hands pressed to his chest, head thrown back in torment. Draw only the people and things named here; no other people, no text.",
+  "check": "칼·무기 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»O meine Schuld, meine Schuld wird schwer in diesen Augenblicken über mir!«"
+ }
+]
