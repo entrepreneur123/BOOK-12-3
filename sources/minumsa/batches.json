@@ -202,8 +202,9 @@
      "id": "portrait",
      "t": "젊은 예술가의 초상",
      "n": 45,
-     "status": "started",
-     "session": "session_01CHbyErgYXEj1CVJmG8CvAS"
+     "status": "text-done",
+     "session": "session_01CHbyErgYXEj1CVJmG8CvAS",
+     "done": "12-12 글 14장·인용 217·음악 5(빅터 1915~17)·명세 128컷 배포(20261212-034548)"
     },
     {
      "id": "catalonia",
@@ -218,6 +219,12 @@
      "n": 48,
      "status": "started",
      "session": "session_01CHbyEqani4Vs834uEK5RuC"
+    },
+    {
+     "id": "unterm",
+     "t": "수레바퀴 아래서",
+     "n": 50,
+     "status": "started"
     }
    ]
   }
