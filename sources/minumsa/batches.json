@@ -93,8 +93,23 @@
      "id": "hawthorne",
      "t": "너새니얼 호손 단편선",
      "n": 14,
+     "status": "text-done",
+     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw",
+     "done": "12-12 00:44 UTC 글 먼저 배포 20261212-004420-20b99b — 조율 확인: 인용 200 불일치 0, 표시 없는 문장 15곳 원전 대조 맞음, 음악 6곡 다른 책과 같은 곡 0, 운영 아이패드 가로 오류 0. 그림 77컷+초상 21은 그림 줄"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "started": "2026-12-12",
+   "note": "글 줄(끝나는 대로 한 권씩 이어 띄움)",
+   "books": [
+    {
+     "id": "goriot",
+     "t": "고리오 영감",
+     "n": 18,
      "status": "started",
-     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw"
+     "session": "session_01CHbyEu89wv8sbPcLLomxb5"
     }
    ]
   }

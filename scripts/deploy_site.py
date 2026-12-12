@@ -332,10 +332,20 @@ def main_r2():
     cur_key = 'current.json' if BRANCH == 'main' else 'current-qa.json'
     qa_file = f'{R}/build/qa_key'
     qa_key = shared_qa_key(qa_file)
-    proj = call('GET', f'/pages/projects/{PROJECT}')
+    # 프로젝트 설정은 바꾼 직후 잠깐 빈 채로 읽힐 때가 있다(12-12 호손 세션: env_vars []). 빈 채로 읽고 SALT를 새로 만들면
+    # 후기 기기 토큰 해시가 모두 바뀐다(자기 후기 지우기·횟수 제한이 깨짐) → 여러 번 읽고, SALT를 둔 적이 있으면(R2 _meta/salt-set) 절대 새로 만들지 않는다.
+    salt_was_set = r2_get('_meta/salt-set') is not None
+    for t in range(6):
+        proj = call('GET', f'/pages/projects/{PROJECT}')
+        dc = proj.get('deployment_configs') or {}
+        if all(((dc.get(e) or {}).get('env_vars') or {}).get('SALT') for e in ('production', 'preview')) or (t >= 2 and not salt_was_set):
+            break
+        time.sleep(5)
     cfg = {}
     for env in ('production', 'preview'):
         cur = (proj.get('deployment_configs') or {}).get(env) or {}
+        if salt_was_set and not (cur.get('env_vars') or {}).get('SALT'):
+            raise SystemExit(f'프로젝트 설정({env})에 SALT가 안 보임: 바꾼 직후라 늦게 읽힌 것일 수 있다. 1분 뒤 다시 돌린다(SALT는 새로 만들지 않음).')
         ev = {'QA_KEY': {'type': 'secret_text', 'value': qa_key}}
         if not (cur.get('env_vars') or {}).get('SALT'):
             ev['SALT'] = {'type': 'secret_text', 'value': secrets.token_hex(24)}
@@ -345,11 +355,22 @@ def main_r2():
                     'd1_databases': {**{k: {'id': v['id']} for k, v in (cur.get('d1_databases') or {}).items()}, 'DB': {'id': REVIEWS_DB}},
                     'r2_buckets': {'BOOKS': {'name': BUCKET}}, 'env_vars': ev}
     call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
-    after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
-    for env in ('production', 'preview'):
-        evs = after[env].get('env_vars') or {}
-        if 'SALT' not in evs or 'QA_KEY' not in evs or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET:
-            raise SystemExit(f'프로젝트 설정 확인 실패({env}): {sorted(evs)} {after[env].get("r2_buckets")}')
+    for t in range(8):   # 바꾼 직후에는 빈 채로 읽힐 수 있어 몇 번 다시 읽는다
+        after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
+        bad = [env for env in ('production', 'preview')
+               if not {'SALT', 'QA_KEY'} <= set(after[env].get('env_vars') or {})
+               or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET]
+        if not bad:
+            break
+        time.sleep(5)
+    else:
+        evs = after[bad[0]].get('env_vars') or {}
+        raise SystemExit(f'프로젝트 설정 확인 실패({bad[0]}): {sorted(evs)} {after[bad[0]].get("r2_buckets")}')
+    if not salt_was_set:   # 이제부터는 SALT를 절대 새로 만들지 않는다는 표시(서버는 _meta/를 내주지 않음)
+        mk = f'{R}/build/salt-set'
+        os.makedirs(os.path.dirname(mk), exist_ok=True)
+        open(mk, 'w').write('SALT는 Pages 비밀값으로 있다. 새로 만들지 말 것.\n')
+        r2_put('_meta/salt-set', mk)
     os.makedirs(os.path.dirname(qa_file), exist_ok=True)
     open(qa_file, 'w').write(qa_key)
     os.chmod(qa_file, 0o600)
