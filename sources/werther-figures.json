@@ -1,0 +1,98 @@
+{
+ "_doc": "『젊은 베르테르의 슬픔』 인물·장소 고정 묘사(생성 프롬프트에 글자 그대로 되풀이). 원전(PG #2407·#2408, 1787년 판)에 있는 외모만 쓰고, 없는 것은 1770년대 독일의 수수한 시민 옷차림. src = 원전 근거. 상태 규칙(rule)을 장마다 지킬 것.",
+ "werther": {
+  "en": "Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig)",
+  "src": "»meinen blauen einfachen Frack, in dem ich mit Lotten zum erstenmale tanzte« »so gelbe Weste und Beinkleider dazu« (2부 9월 6일); »gestiefelt, im blauen Frack mit gelber Weste« (끝). 얼굴·머리는 원전에 묘사 없음 → 단정한 시대 머리.",
+  "rule": "1771년 5월부터 이 옷. 1772년 9월 6일에 낡은 옷을 똑같은 새 옷으로 바꿈(겉모습은 같게, 9장 뒤로는 새 옷이라 덜 낡게). 얼굴 클로즈업 금지, 뒷모습·옆모습 위주."
+ },
+ "lotte": {
+  "en": "Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast)",
+  "src": "»ein Mädchen von schöner Gestalt, mittlerer Größe, die ein simples weißes Kleid, mit blaßroten Schleifen an Arm und Brust, anhatte« »die schwarzen Augen« »die frischen, muntern Wangen«",
+  "rule": "분홍 리본 흰 드레스는 무도회 날(3장)의 옷. 다른 장은 같은 사람으로 보이되 수수한 1770년대 집안 옷(흰색·옅은 색). 1772년 2월 결혼 뒤(7장 뒤)는 왼손에 결혼반지(10장 12월 4일 원문 Trauring). 머리 색은 원문에 없음: 검은 눈에 맞춘 짙은 머리로 고정."
+ },
+ "albert": {
+  "en": "Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back)",
+  "src": "»Seine gelassene Außenseite« »In Ordnung und Emsigkeit in Geschäften habe ich wenig seinesgleichen gesehen« — 외모 묘사 없음",
+  "rule": "늘 차분한 자세."
+ },
+ "amtmann": {
+  "en": "the old Amtmann S., Lotte's father (an elderly country official of the 1770s, grey hair, plain coat)",
+  "src": "»der Alte« »dem Alten zuzureden« — 외모 묘사 없음"
+ },
+ "children": {
+  "en": "Lotte's younger brothers and sisters (six children from about eleven down to two years old, plainly dressed 1770s country children)",
+  "src": "»sechs Kinder von eilf zu zwei Jahren« (무도회 날 현관); 모두 여덟 동생 »ihrer acht Geschwister«"
+ },
+ "wahlheim_mother": {
+  "en": "a young village woman, the schoolmaster's daughter, in a plain skirt, apron and kerchief, a small basket on her arm",
+  "src": "»eine junge Frau ... mit einem Körbchen am Arm« »des Schulmeisters Tochter«"
+ },
+ "philipps": {
+  "en": "a boy of about four with lively black eyes",
+  "src": "»ein Knabe von ungefähr vier Jahren« »aus seinen schwarzen Augen«"
+ },
+ "baby_hans": {
+  "en": "a baby of about half a year",
+  "src": "»ein anderes, etwa halbjähriges ... Kind«"
+ },
+ "farmhand": {
+  "en": "a young farmhand of the 1770s in a coarse linen shirt, waistcoat and breeches",
+  "src": "»ein Bauerbursch« — 외모 묘사 없음",
+  "rule": "1부에서는 온화한 얼굴, 2부 12월에는 붙잡힌 사람(손이 묶인 모습만, 폭력 묘사 없음)."
+ },
+ "pastor": {
+  "en": "the old pastor of St. (a very old, half-deaf country clergyman in a black coat, a knotted walking stick)",
+  "src": "»saß der gute alte Mann auf einer Bank vor der Haustür« »vergaß seinen Knotenstock« »halb tauben Ohren«"
+ },
+ "friederike": {
+  "en": "Friederike, the pastor's daughter (a quick, well-grown brunette)",
+  "src": "»eine rasche, wohlgewachsene Brünette«"
+ },
+ "schmidt": {
+  "en": "Herr Schmidt (a refined but silent young man of brownish complexion)",
+  "src": "»ein feiner, doch stiller Mensch« »des Herrn Angesicht, das ohnedies einer bräunlichen Farbe war«"
+ },
+ "fraeulein_b": {
+  "en": "Fräulein von B. (a young noblewoman with blue eyes, in a modest court dress of the 1770s)",
+  "src": "»Sie hat viel Seele, die voll aus ihren blauen Augen hervorblickt«"
+ },
+ "count_c": {
+  "en": "Count C. (a dignified nobleman of the 1770s in a dark court coat)",
+  "src": "외모 묘사 없음"
+ },
+ "heinrich": {
+  "en": "Heinrich (a man in a shabby green coat, black hair pinned up in two rolls at the sides and the rest in a thick braid hanging down his back, a quiet sad face)",
+  "src": "»einen Menschen in einem grünen, schlechten Rocke« »seine schwarzen Haare waren mit Nadeln in zwei Rollen gesteckt, und die übrigen in einen starken Zopf geflochten, der ihm den Rücken herunter hing«"
+ },
+ "servant_boy": {
+  "en": "Werther's servant boy (a lad in plain livery)",
+  "src": "»seinem Burschen« »Werthers Knaben«"
+ },
+ "wahlheim": {
+  "en": "the hillside village of Wahlheim: a small square before a little church, shaded by two broad lime trees, closed in by farmhouses, barns and yards, a view down over the whole valley",
+  "src": "»zwei Linden, die mit ihren ausgebreiteten Ästen den kleinen Platz vor der Kirche bedecken, der ringsum mit Bauerhäusern, Scheunen und Höfen eingeschlossen ist« »übersieht man auf einmal das ganze Tal«",
+  "rule": "1771년 5~9월 잎 무성. 1772년 12월(11장)은 잎 없이 서리, 낮은 교회 묘지 담 너머 눈 덮인 묘비."
+ },
+ "well": {
+  "en": "the spring before the town: down a little hill to a vaulted opening where about twenty stone steps lead down to the clearest water welling from marble rock, a low wall round the top, tall trees shading the place",
+  "src": "»vor einem Gewölbe, da wohl zwanzig Stufen hinabgehen, wo unten das klarste Wasser aus Marmorfelsen quillt.  Die kleine Mauer ... die hohen Bäume«"
+ },
+ "lodge": {
+  "en": "the Amtmann's house at the prince's hunting lodge: a courtyard behind a gate, a well-built house with outside steps up to the door",
+  "src": "»vor dem Hoftore« »durch den Hof nach dem wohlgebauten Hause ... die vorliegenden Treppen«"
+ },
+ "garden": {
+  "en": "the garden terrace under tall chestnut trees looking over the valley and the gentle river, and an avenue closed in by high walls of beech that grows darker and ends in a small enclosed bower; tall lime trees below by the garden door",
+  "src": "»auf der Terrasse unter den hohen Kastanienbäumen« »wie hohe Buchenwände einen endlich einschließen« »im Schatten der hohen Lindenbäume ... nach der Gartentür«"
+ },
+ "nut_trees": {
+  "en": "the parsonage yard of St. shaded by two tall walnut trees, a bench before the house door",
+  "src": "»in den mit zwei hohen Nußbäumen überschatteten Pfarrhof« »auf einer Bank vor der Haustür«",
+  "rule": "1771년 7월(4장)에는 서 있음. 1772년 9월(9장)에는 베어져 그루터기만."
+ },
+ "silhouette": {
+  "en": "a small black paper silhouette portrait of a young woman in profile, framed, hanging on the wall",
+  "src": "»ihren Schattenriß gemacht« »Lottens Schattenriß von der Wand zu nehmen«",
+  "rule": "1771년 7월 24일 뒤 베르테르의 방 벽에."
+ }
+}

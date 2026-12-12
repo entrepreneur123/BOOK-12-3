@@ -1,0 +1,116 @@
+[
+ {
+  "id": "wt1100",
+  "at": 0,
+  "to": 0,
+  "alt": "겨울, 책상 위에 쌓인 편지 묶음과 봉인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "December 1772, winter. A winter light on a desk: bundles of old letters tied with ribbon, a quill, sealing wax. No people. Draw only the people and things named here; no other people.",
+  "check": "엮은이 시작: 사람 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Folge seiner hinterlaßnen Briefe«"
+ },
+ {
+  "id": "wt1101",
+  "at": 1,
+  "to": 1,
+  "alt": "첫눈 덮인 발하임, 잎 없이 서리 앉은 보리수와 눈 덮인 묘비, 술집 앞에 모인 마을 사람들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "December 1772, winter. A clear winter day after the first heavy snow. the hillside village of Wahlheim: a small square before a little church, shaded by two broad lime trees, closed in by farmhouses, barns and yards, a view down over the whole valley — the great lime trees bare and frosted, the low churchyard wall with hedges stripped of leaves, snow-covered gravestones showing through the gaps. Villagers gather in front of the inn, small; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) arriving. No blood shown, no body. Draw only the people and things named here; no other people.",
+  "check": "살인 흔적(피)은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die starken Bäume standen ohne Laub und bereift ... die Grabsteine sahen mit Schnee bedeckt durch die Lücken hervor« »vor welcher das ganze Dorf versammelt war«"
+ },
+ {
+  "id": "wt1102",
+  "at": 2,
+  "to": 2,
+  "alt": "무장한 사람들에게 끌려오는 머슴과 그 앞에 선 베르테르",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "December 1772, winter. Winter, snow on the ground before the Wahlheim inn. A small troop of armed village men leads a young farmhand of the 1770s in a coarse linen shirt, waistcoat and breeches, hands bound, his face quiet; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) steps towards him. Muted. Draw only the people and things named here; no other people.",
+  "check": "폭력·피 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Man erblickte von fern einen Trupp bewaffneter Männer« »Dieser sah ihn still an, schwieg«"
+ },
+ {
+  "id": "wt1103",
+  "at": 3,
+  "to": 3,
+  "alt": "해 질 녘 눈 녹는 길을 걸어 돌아가는 로테와 알베르트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "December 1772, winter. A mild winter evening, thaw beginning, wet snow on the road. Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) and Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) walk home side by side; Lotte glances back over her shoulder. Wide view. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Weil es ein gelinder Abend war und das Wetter anfing, sich zum Tauen zu neigen, ging Lotte mit Alberten zu Fuße zurück«"
+ },
+ {
+  "id": "wt1104",
+  "at": 4,
+  "to": 4,
+  "alt": "달빛 아래 물에 잠긴 골짜기, 바위 위에 선 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "December 1772, winter. Night after eleven, sudden thaw: from a rock, the flooded valley under the moon, swirling water over fields, meadows and hedges, a single willow half under water, storm clouds breaking. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands small on the rock, far back from the edge. Draw only the people and things named here; no other people.",
+  "check": "벼랑 끝에 선 자세 금지(뒤로 물러선 모습).",
+  "w": 1280,
+  "h": 853,
+  "src": "»vom Fels herunter die wühlenden Fluten in dem Mondlichte wirbeln zu sehen« »kaum daß ich die Weide erkannte«"
+ },
+ {
+  "id": "wt1105",
+  "at": 5,
+  "to": 5,
+  "alt": "크리스마스 선물을 손보는 로테와 들어서는 알베르트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "December 1772, winter. The Sunday evening before Christmas. Lotte's parlour, candlelight: Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) (wedding ring) arranges little toys for the children's Christmas on a table; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) walks up and down; at the door Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) enters.  Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie beschäftigte sich, einige Spielwerke in Ordnung zu bringen« »Albert trat in die Stube«"
+ }
+]
