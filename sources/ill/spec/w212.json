@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w21200",
+  "at": 0,
+  "to": 0,
+  "alt": "장례 날 저녁, 하늘색 휘장과 밀랍 횃불의 지난날의 홀, 베일 덮인 관 곁에서 타조 깃털 부채를 부치는 하늘색·은빛 옷의 소년 넷",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening of the funeral. the Hall of the Past in Natalie's house: reached through a broad corridor and bronze doors, narrower at the top than at the bottom in the Egyptian manner, with two granite sphinxes lying before them; inside, arches set into the walls holding larger sarcophagi, smaller openings in the piers between adorned with cinerary caskets and vessels, the rest of the walls and the vault divided into fields of various sizes painted with serene figures among wreaths and ornaments, the architecture faced with beautiful yellow marble shading into reddish, light-blue stripes imitating lapis lazuli; four large marble candelabra in the corners and four smaller ones round a finely worked sarcophagus in the middle, large enough for a young person of middle height; high half-round openings on both sides under the cornice; for the funeral the walls of the hall are hung almost from top to bottom with sky-blue tapestries, so that only the socle and the frieze show; large wax torches burn on the four candelabra in the corners and, in proportion, on the four smaller ones round the central sarcophagus. On the central sarcophagus rests a small figure entirely covered by a veil. Beside it stand four boys dressed in sky-blue and silver, holding broad fans of ostrich feathers, seeming to waft air toward the veiled figure. The company sits on chairs facing it, small and seen from behind: Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s), Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s), Lothario, Natalie's elder brother (a well-made nobleman of the 1780s in boots and a plain frock-coat, fully recovered from his wound, with the calm air of a man who knows what he has to do), Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat), the Marchese Cipriani (a man not yet advanced in years, a well-built, pleasing Lombard figure, in a fine dark travelling coat of the 1780s). Wide view of the whole glowing hall. Only these people: the four boys, the seated company seen from behind (Wilhelm, Natalie, Therese, Lothario, Jarno, the Marchese); no other people. Draw only the people and things named here; no other people.",
+  "check": "베일 아래는 보이지 않음. 합창대는 보이지 않음(»zwei unsichtbare Chöre«). 횃불·촛불은 그림 속 빛으로만, fx 없음. 아베는 의자에 앉아 있어도 됨(원문 »stand von seinem Sessel auf«)이나 이 그림에서는 넣지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Am Abend lud der Abbe zu den Exequien Mignons ein … Mit himmelblauen Teppichen waren die Wände fast von oben bis unten bekleidet … brannten große Wachsfackeln … Neben diesem standen vier Knaben, himmelblau mit Silber gekleidet, und schienen einer Figur, die auf dem Sarkophag ruhte, mit breiten Fächern von Straußenfedern Luft zuzuwehn« (B8 K8)"
+ },
+ {
+  "id": "w21201",
+  "at": 1,
+  "to": 1,
+  "alt": "아베가 베일을 걷자 모두 관으로 다가가고, 홀로 의자에 남은 빌헬름; 멀리 천사 옷을 입고 잠든 듯 누운 아이",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same evening, the same hall: the Hall of the Past in Natalie's house: reached through a broad corridor and bronze doors, narrower at the top than at the bottom in the Egyptian manner, with two granite sphinxes lying before them; inside, arches set into the walls holding larger sarcophagi, smaller openings in the piers between adorned with cinerary caskets and vessels, the rest of the walls and the vault divided into fields of various sizes painted with serene figures among wreaths and ornaments, the architecture faced with beautiful yellow marble shading into reddish, light-blue stripes imitating lapis lazuli; four large marble candelabra in the corners and four smaller ones round a finely worked sarcophagus in the middle, large enough for a young person of middle height; high half-round openings on both sides under the cornice; for the funeral the walls of the hall are hung almost from top to bottom with sky-blue tapestries, so that only the socle and the frieze show; large wax torches burn on the four candelabra in the corners and, in proportion, on the four smaller ones round the central sarcophagus. Behind the sarcophagus the Abbé (a cleric of uncertain origin who is taken for a French clergyman, in a plain black clerical coat and white bands of the 1780s) has lifted the veil; Mignon's small body lying on the sarcophagus as if asleep in the most peaceful position, in her angel's clothes (a long, light white robe, a golden band in her hair, large golden wings), a wreath of roses on her head, seen only from a distance. The company has risen and stepped up round it, small figures at the far side: Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s), Lothario, Natalie's elder brother (a well-made nobleman of the 1780s in boots and a plain frock-coat, fully recovered from his wound, with the calm air of a man who knows what he has to do), Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat), the Marchese Cipriani (a man not yet advanced in years, a well-built, pleasing Lombard figure, in a fine dark travelling coat of the 1780s). In the near foreground Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) alone remains sitting in his chair, bent forward, unable to compose himself, seen from behind and half profile. Wide view, the child far away. Only these people: the Abbé, the company round the sarcophagus, Wilhelm in the foreground; no other people. Draw only the people and things named here; no other people.",
+  "check": "아이는 멀리·작게, 얼굴 클로즈업 금지, 잠든 듯 평온. 소년 넷은 이미 물러감 »Die Knaben waren schon fern«. 빌헬름은 일어서지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er hub den Schleier auf, und das Kind lag in seinen Engelkleidern wie schlafend in der angenehmsten Stellung. Alle traten herbei … Nur Wilhelm blieb in seinem Sessel sitzen« (B8 K8)"
+ },
+ {
+  "id": "w21202",
+  "at": 2,
+  "to": 2,
+  "alt": "관 곁에서 몸을 일으켜 두 손을 하늘로 드는 후작, 그를 바라보는 일행",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same evening, the same hall: the Hall of the Past in Natalie's house: reached through a broad corridor and bronze doors, narrower at the top than at the bottom in the Egyptian manner, with two granite sphinxes lying before them; inside, arches set into the walls holding larger sarcophagi, smaller openings in the piers between adorned with cinerary caskets and vessels, the rest of the walls and the vault divided into fields of various sizes painted with serene figures among wreaths and ornaments, the architecture faced with beautiful yellow marble shading into reddish, light-blue stripes imitating lapis lazuli; four large marble candelabra in the corners and four smaller ones round a finely worked sarcophagus in the middle, large enough for a young person of middle height; high half-round openings on both sides under the cornice; for the funeral the walls of the hall are hung almost from top to bottom with sky-blue tapestries, so that only the socle and the frieze show; large wax torches burn on the four candelabra in the corners and, in proportion, on the four smaller ones round the central sarcophagus. Beside the sarcophagus the Marchese Cipriani (a man not yet advanced in years, a well-built, pleasing Lombard figure, in a fine dark travelling coat of the 1780s) has straightened up from looking closely and raises both hands toward heaven, his face full of grief and recognition; the Abbé (a cleric of uncertain origin who is taken for a French clergyman, in a plain black clerical coat and white bands of the 1780s) stands behind the sarcophagus; Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s), Lothario, Natalie's elder brother (a well-made nobleman of the 1780s in boots and a plain frock-coat, fully recovered from his wound, with the calm air of a man who knows what he has to do) and Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) turn toward him in astonishment. The child on the sarcophagus is only a low white shape with golden wings, mostly hidden by the people. Medium-wide view. Only these people: the Marchese, the Abbé, Natalie, Therese, Lothario, Jarno; no other people. Draw only the people and things named here; no other people.",
+  "check": "팔의 십자가 문신은 그리지 않음(소매 내린 채, 아이는 거의 가려짐). 빌헬름은 화면 밖 의자에(넣지 않음). 관 뚜껑을 덮는 젊은이 넷도 이 그림에는 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Marchese betrachtete diese neue Erscheinung ganz in der Nähe. ›O Gott!‹ rief er aus, indem er sich aufrichtete und seine Hände gen Himmel hob, ›armes Kind! Unglückliche Nichte!‹« (B8 K8)"
+ },
+ {
+  "id": "w21203",
+  "at": 3,
+  "to": 3,
+  "alt": "며칠 뒤 저녁, 놀랄 만큼 수수한 차림의 백작 부인이 와 앉은 가운데 원고를 읽는 아베",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days later, in the evening, candlelight in a drawing room of Natalie's house. the Abbé (a cleric of uncertain origin who is taken for a French clergyman, in a plain black clerical coat and white bands of the 1780s) reads aloud from a handwritten manuscript; around him sit the Countess, Natalie's sister (the same young noblewoman with beautiful eyes, now strikingly simply dressed in a plain gown, her figure much changed), close beside Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), and Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s), Lothario, Natalie's elder brother (a well-made nobleman of the 1780s in boots and a plain frock-coat, fully recovered from his wound, with the calm air of a man who knows what he has to do) and Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s), who hardly dares to look at the Countess. Warm, quiet interior, medium-wide view. Only these people: the Abbé, the Countess, Natalie, Therese, Lothario, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "후작은 이미 자러 감 »Der Marchese war beizeiten zu Bette gegangen« → 그리지 않음. 원고 글씨 읽히지 않게. 백작 부인 옷은 수수하게(1권의 비단·반지 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Noch selbigen Abend ward man durch die Ankunft der Gräfin überrascht … Wie sonderbar einfach war ihr Anzug und wie verändert ihre Gestalt! … Der Marchese war beizeiten zu Bette gegangen … der Abbe brachte ein Manuskript hervor« (B8 K9)"
+ },
+ {
+  "id": "w21204",
+  "at": 4,
+  "to": 4,
+  "alt": "원고 속 이야기: 산속 호수, 급류가 쏟아지는 곳 가까이 물 위에 떠 있는 아이의 작은 모자",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A scene from the manuscript's story, long ago in Lombardy (time of day not stated). a lake among mountains in Lombardy: a mountain torrent plunging down into the lake, stretches of flat pebbly shore. Near the place where the torrent pours into the lake, a child's small hat floats alone on the water. No one is in sight. Wide, still landscape. Only these things: the lake, the torrent, the floating hat; no people. Draw only the things named here; no people.",
+  "check": "사람 없음. 아이가 물에 빠지는 장면·몸 금지. 아우구스틴·스페라타의 정원·배 장면은 같은 문단이지만 이 그림에는 넣지 않음. 백합은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»man fand seinen Hut auf dem Wasser schwimmen, nicht weit von dem Orte, wo ein Gießbach sich in den See stürzt« (B8 K9)"
+ },
+ {
+  "id": "w21205",
+  "at": 5,
+  "to": 5,
+  "alt": "원고 속 이야기: 낮, 자갈 깔린 얕은 호숫가에서 작은 바구니를 들고 몸을 굽혀 무언가를 줍는 스페라타",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A scene from the manuscript's story, by day. a lake among mountains in Lombardy: a mountain torrent plunging down into the lake, stretches of flat pebbly shore. On a flat pebbly shore Sperata (a young woman of a Lombard lakeside village of the 18th century in a plain dress, seen only small, from behind or in profile, her face not shown) stoops with a small basket on her arm, searching among the pebbles at the water's edge; the contents of the basket are not visible. Far off along the shore, two or three villagers stand with folded hands as she passes. Wide landscape, all figures small. Only these people: Sperata, two or three tiny villagers far off; no other people. Draw only the people and things named here; no other people.",
+  "check": "뼈를 그리지 않음(바구니 안 보이지 않게). 스페라타 얼굴 금지 — 작게, 뒷모습. 예배당의 시신·아우구스틴은 이 그림에 넣지 않음. 낮 근거 »So war sie auch des Tages unermüdet an den Stellen …«.",
+  "w": 1280,
+  "h": 853,
+  "src": "»So war sie auch des Tages unermüdet an den Stellen, wo das kiesige Ufer flach in die See ging; sie sammelte in ein Körbchen alle Knochen, die sie fand … man stand mit gefalteten Händen, wenn sie vorbeiging« »Ich kann jetzt nicht bei ihr bleiben, ich habe noch einen sehr weiten Weg zu machen« (B8 K9)"
+ }
+]
