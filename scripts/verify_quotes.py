@@ -99,7 +99,7 @@ def check(path, local=None):
     b = load(path)
     nz = norm_ja if b.get("lang") == "ja" else norm
     ref = nz(source(b, local))
-    orig = lambda q: q.get("de") or q.get("en") or q.get("ja") or q.get("it") or q.get("ru") or q.get("fr") or ""
+    orig = lambda q: q.get(b.get("lang") or "") or q.get("de") or q.get("en") or q.get("ja") or q.get("it") or q.get("ru") or q.get("fr") or ""
     segs, bad_br = [], []
     for c in b["ch"]:
         for p in c["p"]:
