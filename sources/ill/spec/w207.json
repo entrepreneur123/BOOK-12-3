@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w20700",
+  "at": 0,
+  "to": 0,
+  "alt": "로타리오의 성으로 돌아온 빌헬름을 맞는 야르노, 회랑과 새 건물 너머로 우뚝한 옛 탑",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Daytime, the time of year not stated. Before Lothario's house on the far slope of a hill: an old, irregular castle with a few towers and gables, joined to still more irregular new buildings by galleries and covered passages, no rampart or moat, no formal gardens or avenues, a vegetable and fruit garden reaching right up to the houses, a cheerful little village some way off, fields in excellent order; the old tower with its many passages and side buildings rises prominently. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) comes out to meet Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), who has just dismounted beside his horse. Only these people: Jarno and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "로타리오는 숙부의 영지로 떠나 없음. 아베도 이 그림에 없음. 탑의 창은 어둡게, 안을 보이지 않음. 깃발·문장 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Als er nach Lotharios Gut zurückkam, fand er eine große Veränderung. Jarno kam ihm entgegen mit der Nachricht, daß der Oheim gestorben« »der Turm mit den vielen Gängen und Seitengebäuden« (B7 K9; B7 K6)"
+ },
+ {
+  "id": "w20701",
+  "at": 1,
+  "to": 1,
+  "alt": "어느 저녁, 이제 비밀 속으로 이끌겠다며 내일 해 뜨기 전에 채비하라고 이르는 야르노",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening some days later; candle-light. A room in the castle. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat), standing, speaks to Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) seriously, one hand on Wilhelm's shoulder. Only these people: Jarno and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "탑·두루마리는 아직 없음. 촛불 하나(불 효과 없음). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Eines Abends sagte Jarno zu ihm: \"Wir können Sie nun so sicher als den Unsern ansehen, daß es unbillig wäre, wenn wir Sie nicht tiefer in unsere Geheimnisse einführten … morgen früh vor Sonnenaufgang sein Sie angezogen und bereit.\"« (B7 K9)"
+ },
+ {
+  "id": "w20702",
+  "at": 2,
+  "to": 2,
+  "alt": "예배당이었던 탑의 방, 색유리로 들어온 아침 해에 눈부셔 작은 의자에서 손으로 눈을 가린 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next morning at sunrise. the tower room in Lothario's castle, once a chapel: in place of the altar a large table on a few steps, hung with a green cloth, above it a drawn curtain in a frame; along the sides finely made cabinets closed with fine wire grilles like library cases, holding many rolled scrolls instead of books; coloured glass windows; a single small armchair against the partition by the tapestry-hung entrance. The rising sun falls through the coloured glass windows straight towards Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), who sits in the small armchair, shading his eyes with his hand. The curtain above the green table is closed. No one else in the room. Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "십자가·성상·제단 장식 없음. 두루마리 이름표 글씨 읽히지 않게. 색유리는 단순한 색 조각(성인 그림 없음). 야르노는 문 밖에 남음(그리지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Saal, in dem er sich nunmehr befand, schien ehemals eine Kapelle gewesen zu sein; anstatt des Altars stand ein großer Tisch auf einigen Stufen, mit einem grünen Teppich behangen … die aufgehende Sonne fiel durch die farbigen Fenster Wilhelmen grade entgegen« »er konnte nur die Hand vor die Augen halten« (B7 K9)"
+ },
+ {
+  "id": "w20703",
+  "at": 3,
+  "to": 3,
+  "alt": "초록 탁자 위 커튼이 열리고 어두운 틀 안에서 나선 평범한 차림의 사내, 그를 알아보는 빌헬름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same early morning, sunlight through coloured glass. In the tower room in Lothario's castle, once a chapel: in place of the altar a large table on a few steps, hung with a green cloth, above it a drawn curtain in a frame; along the sides finely made cabinets closed with fine wire grilles like library cases, holding many rolled scrolls instead of books; coloured glass windows; a single small armchair against the partition by the tapestry-hung entrance, the curtain above the green table has opened, showing within a frame an empty dark opening; from it steps a stranger of the 1770s, a travelling gentleman in a plain dark coat and hat, greeting Wilhelm. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) has half risen from the small armchair, recognising him. Only these people: the stranger and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "시골 목사·장교는 같은 문단에 있으나 이 그림엔 한 사람만(낯선 사람). 할아버지의 미술품·‘앓는 왕자’ 그림 그리지 않음. 사내의 정체 암시 금지, 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Indem eröffnete sich mit einem kleinen Geräusche der Vorhang über dem Altar und zeigte innerhalb eines Rahmens eine leere, dunkle öffnung. Es trat ein Mann hervor in gewöhnlicher Kleidung« »Wilhelm erkannte leicht den Fremden, der in jener bedeutenden Nacht sich mit ihm im Gasthause unterhalten hatte« (B7 K9)"
+ },
+ {
+  "id": "w20704",
+  "at": 4,
+  "to": 4,
+  "alt": "활짝 열린 커튼 안에 갑옷을 갖춘 덴마크의 늙은 왕(햄릿 아버지의 유령)이 서 있고, 그 앞에서 넋을 잃은 빌헬름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same morning. In the tower room in Lothario's castle, once a chapel: in place of the altar a large table on a few steps, hung with a green cloth, above it a drawn curtain in a frame; along the sides finely made cabinets closed with fine wire grilles like library cases, holding many rolled scrolls instead of books; coloured glass windows; a single small armchair against the partition by the tapestry-hung entrance, the curtain above the green table is torn wide open, and within the frame stands the old King of Denmark, the Ghost of Hamlet's father, in full armour (a tall, noble figure in armour, a helmet with the visor lowered, behind which only shadowed eye-holes can be glimpsed), motionless. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands before the steps, deeply moved, as if hearing his own father's voice. Only these people: the armoured figure and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "투구 면갑은 내림 — 얼굴 절대 보이지 않음(그림자 속 눈자리만). 연기·천·뚜껑문 없음. 누구인지 암시 금지. 아베·두루마리는 다음 순간 → 이 그림에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Vorhang riß sich voneinander, und in voller Rüstung stand der alte König von Dänemark in dem Raume. \"Ich bin der Geist deines Vaters\"« »er glaubte die Stimme seines Vaters zu hören, und doch war sie es auch nicht« (B7 K9)"
+ },
+ {
+  "id": "w20705",
+  "at": 5,
+  "to": 5,
+  "alt": "휘장 사이로 얼굴을 내민 펠릭스에게 달려가 끌어안는 빌헬름, 초록 탁자 뒤에서 손뼉 치며 기뻐하는 아베",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same morning, sunlight through the coloured windows. In the tower room in Lothario's castle, once a chapel: in place of the altar a large table on a few steps, hung with a green cloth, above it a drawn curtain in a frame; along the sides finely made cabinets closed with fine wire grilles like library cases, holding many rolled scrolls instead of books; coloured glass windows; a single small armchair against the partition by the tapestry-hung entrance, near the tapestry-hung entrance Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) kneels and clasps Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) to his heart; the child has just run out from between the hangings. Behind them, standing behind the green table on the steps, the Abbé, a clergyman whom people take for a French priest (in plain dark clerical dress of the 1780s) claps his hands together in joy. The small scroll lies open on the green cloth; the wire-grilled cabinets of rolled scrolls line the walls. Only these people: Wilhelm, Felix and the Abbé; no other people. Draw only the people and things named here; no other people.",
+  "check": "두루마리·이름표 글씨 읽히지 않게. 아베 얼굴 작게. 커튼 안은 닫힘(유령 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Felix ist Ihr Sohn! Bei dem Heiligsten, was unter uns verborgen liegt, schwör ich Ihnen\"« »rief der Abbe, indem er vor Freuden die Hände zusammenschlug« »sah ein Kindergesicht schalkhaft durch die Teppiche des Eingangs hervorgucken: es war Felix … sein Vater stürzte ihm entgegen, nahm ihn in die Arme und drückte ihn an sein Herz« (B7 K9)"
+ }
+]
