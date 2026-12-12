@@ -1,0 +1,13 @@
+{
+ "_doc": "『빌헬름 마이스터의 수업시대 1』 after.facts·intro의 바깥 사실과 확인처(2026-12-12 글 세션). 원작 사실은 Project Gutenberg #2335~#2339(원작 1~5권)로 확인.",
+ "facts": [
+  {"t": "1795~96년, 네 권으로", "p": "괴테는 이 소설을 1795년부터 1796년까지 베를린의 출판업자 요한 프리드리히 웅거에게서 네 권으로 펴냈다. 여덟 개의 ‘권’(Buch)이 두 권씩 묶였다.",
+   "src": "Wilhelm Meisters Lehrjahre 초판 서지(Berlin: Johann Friedrich Unger, 1795–1796, 4 Bände) — de.wikipedia.org/wiki/Wilhelm_Meisters_Lehrjahre, 각 대학 도서관 목록의 초판 기록"},
+  {"t": "사라졌다 돌아온 첫 원고", "p": "괴테는 그보다 앞서 『빌헬름 마이스터의 연극적 사명』이라는 원고를 쓰다 멈추었다. 이 원고는 괴테의 벗 바르바라 슐테스 집안이 베껴 둔 사본으로 남아 있다가 1910년 취리히에서 발견되었다.",
+   "src": "Gustav Billeter, Mittheilungen über die wiedergefundene erste Fassung von Wilhelm Meisters Lehrjahren (Zürich: Rascher, 1910); Harry Maync 엮음 『Wilhelm Meisters theatralische Sendung. Nach der Schultheß'schen Abschrift』(Cotta, 1911) — 오스트리아 학술원·DLA 마르바흐 목록"},
+  {"t": "시대의 세 경향", "p": "독일 낭만주의 비평가 프리드리히 슐레겔은 1798년 잡지 『아테네움』에 프랑스 혁명, 피히테의 학문론과 함께 괴테의 『마이스터』를 그 시대의 가장 큰 경향으로 꼽았다.",
+   "src": "Friedrich Schlegel, Athenäum-Fragment 216 (1798): »Die Französische Revolution, Fichtes Wissenschaftslehre, und Goethes Meister sind die größten Tendenzen des Zeitalters.«"},
+  {"t": "미뇽의 노래와 오페라", "p": "미뇽의 노래 「레몬꽃 피는 그 나라를 아시나요」에는 베토벤·슈베르트·슈만·볼프 같은 작곡가들이 곡을 붙였다. 프랑스 작곡가 앙브루아즈 토마는 이 소설을 바탕으로 오페라 「미뇽」(1866년 파리 초연)을 썼고, 이 책의 음악에도 그 서곡이 흐른다.",
+   "src": "Kennst du das Land 가곡: Beethoven op. 75 no. 1, Schubert D 321, Schumann op. 79 no. 29, Wolf Goethe-Lieder no. 9 (en.wikipedia.org/wiki/Kennst_du_das_Land); Ambroise Thomas, Mignon, Opéra-Comique 1866-11-17 (en.wikipedia.org/wiki/Mignon_(opera)); 녹음은 sources/music.json wm_mignon1·2"}
+ ]
+}

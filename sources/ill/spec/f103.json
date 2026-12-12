@@ -2,7 +2,7 @@
  {
   "id": "f10300",
   "at": 0,
-  "to": 0,
+  "to": 1,
   "alt": "잠옷에 밤 모자를 쓰고 등불을 든 바그너와, 언짢게 돌아앉은 파우스트",
   "tr": "fade",
   "fx": "",
@@ -23,12 +23,18 @@
   "check": "»Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.« 빛은 바그너의 등잔 하나(2장 끝에서 달은 가려졌고 등잔은 꺼져 감). 구도: 파우스트 왼쪽, 바그너 오른쪽.",
   "w": 1280,
   "h": 853,
-  "src": "»(Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.)« »Wenn ihr’s nicht fühlt, ihr werdet’s nicht erjagen,«"
+  "src": "»(Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.)« »Wenn ihr’s nicht fühlt, ihr werdet’s nicht erjagen,«",
+  "s": [
+   [
+    0.55,
+    0.55
+   ]
+  ]
  },
  {
   "id": "f10301",
-  "at": 1,
-  "to": 1,
+  "at": 2,
+  "to": 2,
   "alt": "등불을 든 채 문가로 물러나는 바그너, 책상 곁에 선 파우스트",
   "tr": "fade",
   "fx": "",
@@ -46,8 +52,8 @@
  },
  {
   "id": "f10302",
-  "at": 2,
-  "to": 2,
+  "at": 3,
+  "to": 4,
   "alt": "바그너가 나간 뒤 다시 어두워진 서재에 홀로 선 파우스트",
   "tr": "dark",
   "fx": "",
@@ -61,12 +67,18 @@
   "check": "»Faust (allein).« 바그너가 나간 뒤의 불빛은 원전에 없음 → 책상의 흐린 등잔(»die trübe Lampe«, 933행)이 다시 낮게 타는 것으로 둔다(가정). 걱정(Sorge)의 가면들은 비유 → 그리지 않는다.",
   "w": 1280,
   "h": 853,
-  "src": "»(Faust allein.)« »Ein Donnerwort hat mich hinweggerafft.« »Die Sorge nistet gleich im tiefen Herzen,«"
+  "src": "»(Faust allein.)« »Ein Donnerwort hat mich hinweggerafft.« »Die Sorge nistet gleich im tiefen Herzen,«",
+  "s": [
+   [
+    0.5,
+    0.6
+   ]
+  ]
  },
  {
   "id": "f10303",
-  "at": 3,
-  "to": 3,
+  "at": 5,
+  "to": 5,
   "alt": "희미한 등잔 아래 선반의 해골과 아버지의 낡은 기구들을 마주한 파우스트",
   "tr": "push",
   "fx": "",
@@ -84,8 +96,8 @@
  },
  {
   "id": "f10304",
-  "at": 4,
-  "to": 4,
+  "at": 6,
+  "to": 7,
   "alt": "검푸른 창 앞에서 한 손에 작은 유리병, 다른 손에 수정 잔을 든 파우스트",
   "tr": "push",
   "fx": "",
@@ -99,12 +111,18 @@
   "check": "민감: 잔은 손에 들고 바라보는 데까지만 — 입에 대거나 마시는 모습 금지(작업 기준). »kristallne reine Schale«, »Der vielen Bilder künstlich reiche Pracht«, »Mit brauner Flut«. 창은 아직 어둠(부활절 아침 전). 바다·불수레는 환상 → 그리지 않는다.",
   "w": 1280,
   "h": 853,
-  "src": "»Ist jenes Fläschchen dort den Augen ein Magnet?« »Nun komm herab, kristallne reine Schale! Hervor aus deinem alten Futterale,« »Mit brauner Flut erfüllt er deine Höhle.«"
+  "src": "»Ist jenes Fläschchen dort den Augen ein Magnet?« »Nun komm herab, kristallne reine Schale! Hervor aus deinem alten Futterale,« »Mit brauner Flut erfüllt er deine Höhle.«",
+  "s": [
+   [
+    0.55,
+    0.5
+   ]
+  ]
  },
  {
   "id": "f10305",
-  "at": 5,
-  "to": 5,
+  "at": 8,
+  "to": 9,
   "alt": "부활절 새벽의 첫 잿빛이 드는 창가, 잔을 내린 채 눈물짓는 파우스트",
   "tr": "fade",
   "fx": "",
@@ -118,6 +136,12 @@
   "check": "종소리와 합창은 들릴 뿐(»Glockenklang und Chorgesang«) → 천사·합창단을 그리지 않는다. 잔은 입에서 떨어져 아래로 든 상태(»Zieht mit Gewalt das Glas von meinem Munde«), 마시는 모습 금지. 시간: 부활절 첫 종 = 새벽의 첫 잿빛.",
   "w": 1280,
   "h": 853,
-  "src": "»Glockenklang und Chorgesang.« »Christ ist erstanden!« »Welch tiefes Summen, welch heller Ton Zieht mit Gewalt das Glas von meinem Munde?« »Die Träne quillt, die Erde hat mich wieder!«"
+  "src": "»Glockenklang und Chorgesang.« »Christ ist erstanden!« »Welch tiefes Summen, welch heller Ton Zieht mit Gewalt das Glas von meinem Munde?« »Die Träne quillt, die Erde hat mich wieder!«",
+  "s": [
+   [
+    0.55,
+    0.45
+   ]
+  ]
  }
 ]
