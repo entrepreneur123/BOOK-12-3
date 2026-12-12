@@ -1,0 +1,192 @@
+[
+ {
+  "id": "w20400",
+  "at": 0,
+  "to": 0,
+  "alt": "로타리오의 병상 곁에서 책을 읽어 주는 빌헬름, 침대 곁을 떠나지 않는 리디에, 서류를 든 야르노",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days after the duel; daylight. Lothario's bedroom in the castle. Lothario wounded in a pistol duel (the same well-made man, pale, propped on pillows in bed, the wound hidden under his shirt and the bedclothes); he has raised a hand to stop the reading. Lydie, a pretty, passionate young woman (in a light gown of the 1780s) sits close by the bed, holding his other hand. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) sits on a chair with an open book. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) stands at the foot of the bed with a bundle of papers. Only these people: Lothario, Lydie, Wilhelm and Jarno; no other people. Draw only the people and things named here; no other people.",
+  "check": "상처·붕대 보이지 않음(위치가 원전에 없음). 총알·기와는 말뿐 → 그리지 않음. 계획서 글씨 읽히지 않게. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Man hatte einigemal dem Kranken vorgelesen; Wilhelm leistete diesen kleinen Dienst mit Freuden. Lydie kam nicht vom Bette hinweg … ja er bat, daß man nicht weiterlesen möchte« »daß die Kugel keinen gefährlichern Weg genommen hat« (B7 K3)"
+ },
+ {
+  "id": "w20401",
+  "at": 1,
+  "to": 1,
+  "alt": "베개에 기대어 이야기하는 로타리오와, 바다 건너에서 받은 편지의 말을 떠올려 들려주는 야르노",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same day. Closer view at the bedside. Lothario wounded in a pistol duel (the same well-made man, pale, propped on pillows in bed, the wound hidden under his shirt and the bedclothes), speaking earnestly. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) has sat down on the edge of a chair at the bedside, quoting from memory with a slight smile. Lydie, a pretty, passionate young woman (in a light gown of the 1780s) and Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) are partly visible at the edge of the picture. Only these people: Lothario, Jarno, Lydie and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "아메리카·바다·과수원은 말뿐 → 창밖 풍경으로 넣지 않음. 편지 실물 없음(야르노가 기억으로 인용). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Lothario … \"Ich werde zurückkehren und in meinem Hause, in meinem Baumgarten, mitten unter den Meinigen sagen: Hier oder nirgend ist Amerika!\"« (B7 K3)"
+ },
+ {
+  "id": "w20402",
+  "at": 2,
+  "to": 2,
+  "alt": "‘죽는다’는 말에 침대 앞에 무너져 로타리오의 팔에 매달려 우는 리디에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same day. Lothario wounded in a pistol duel (the same well-made man, pale, propped on pillows in bed, the wound hidden under his shirt and the bedclothes), looking down kindly at Lydie, a pretty, passionate young woman (in a light gown of the 1780s), who has thrown herself down at the side of the bed and clings to his arms, weeping bitterly. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) rises from his chair; Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands back by the window. Only these people: Lothario, Lydie, Jarno and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "백작(형제단)은 말뿐 → 그리지 않음. 외과의는 문단에 없으므로 넣지 않음. 리디에 얼굴은 팔에 묻혀 보이지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Als Lydie ihren Freund von Sterben reden hörte, stürzte sie vor seinem Bette nieder, hing an seinen Armen und weinte bitterlich« »\"Hier oder nirgend ist Herrnhut!\"« (B7 K3)"
+ },
+ {
+  "id": "w20403",
+  "at": 3,
+  "to": 3,
+  "alt": "둘만 남은 큰 홀, 백작이 누구냐고 다그치는 빌헬름과 담담히 답하는 야르노",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, daylight. a great old hall in Lothario's castle hung with old portraits of knights and ladies in armour and ruffs (the portraits dim and indistinct). Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands agitated, one hand raised in question; Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) answers him calmly, arms folded. A few papers in Jarno's hand. Only these people: Wilhelm and Jarno; no other people. Draw only the people and things named here; no other people.",
+  "check": "백작·백작 부인은 그리지 않음(말로만). 거울은 비유 → 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Um 's Himmels willen!\" rief Wilhelm, als sie in dem Saal allein waren, \"was ist das mit dem Grafen?\"« »\"Den Sie sehr wohl kennen\", versetzte Jarno. \"Sie sind das Gespenst, das ihn in die Arme der Frömmigkeit jagt\"« (B7 K3)"
+ },
+ {
+  "id": "w20404",
+  "at": 4,
+  "to": 4,
+  "alt": "빌헬름의 배우 넋두리에 안락의자에 몸을 던지고 웃음을 터뜨리는 야르노",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, in the same hall. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) has thrown himself into an armchair and is laughing heartily, head tilted back; Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands before him, taken aback, mid-complaint. Only these people: Jarno and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "배우들 무리·무대 그리지 않음(말로만). 아마존 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»rief er aus, warf sich in einen Sessel und lachte fort« »Alle Fehler des Menschen verzeih ich dem Schauspieler, keine Fehler des Schauspielers verzeih ich dem Menschen« (B7 K4)"
+ },
+ {
+  "id": "w20405",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁 식탁에서 하프 타는 노인의 처지를 조용히 들려주는 작고 나이 든 의사, 귀 기울이는 빌헬름과 야르노",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, candles on the supper table. A dining room in the castle. the good, old, little doctor (a small, elderly man of frail health, fond of country life and fresh air, in a plain dark coat of the 1780s) sits at the table speaking gravely and quietly; Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) and Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) listen. Only these people: the doctor, Wilhelm and Jarno; no other people. Draw only the people and things named here; no other people.",
+  "check": "하프 타는 노인·그의 과거·여인·아이·미뇽·펠릭스는 그리지 않음(의사의 짐작, 말로만). 촛불은 탁자 위 몇 개(불 효과 없음). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Medikus kam; es war der gute, alte, kleine Arzt … doch ließen sie nichts merken, als sie abends zu Tische kamen« (B7 K4)"
+ },
+ {
+  "id": "w20406",
+  "at": 6,
+  "to": 6,
+  "alt": "이튿날 아침 성문 앞, 마차에 오르기를 머뭇거리며 눈물 고인 채 늙은 하인에게 인사를 맡기는 리디에, 함께 타는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The next morning, daylight. Before the castle door a travelling carriage stands with a coachman on the box. Lydie, a pretty, passionate young woman (in a light gown of the 1780s) hesitates at the carriage step, tears in her eyes, turning back to speak to Lothario's old servant (a good-natured elderly manservant of the 1780s in plain livery) at the door. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), in travelling clothes, waits to help her in. Only these people: Lydie, the old servant, Wilhelm and the coachman; no other people. Draw only the people and things named here; no other people.",
+  "check": "테레제는 이 그림에 없음. 새의 그림자는 비유 → 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Wagen stand vor der Türe, Lydie zauderte einen Augenblick hineinzusteigen. \"Grüßt Euren Herrn nochmals\", sagte sie zu dem alten Bedienten … Tränen standen ihr im Auge« (B7 K4)"
+ },
+ {
+  "id": "w20407",
+  "at": 7,
+  "to": 7,
+  "alt": "밤새 달린 마차가 아침에 작고 아담한 시골집 앞에 서고, 문을 연 여인을 보다가 빌헬름의 품에 쓰러지는 리디에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The following morning after a night drive, early light. The carriage has stopped before Therese's small country house: new, as small as a house can be, painted white and red, spotlessly clean and orderly, a steep narrow staircase, a tiny garden so thickly planted that one can hardly turn round in it, firewood sawn, split and stacked so precisely in the yard that it looks part of the building. Therese, a young woman, well-built without being tall, quick and lively in her movements, with clear, open blue eyes (in a plain, neat house dress of the 1780s) has stepped out of the house door and opened the carriage door. Lydie, a pretty, passionate young woman (in a light gown of the 1780s), half out of the carriage, has fainted back into the arms of Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s). The coachman sits on the box. Only these people: Therese, Lydie, Wilhelm and the coachman; no other people. Draw only the people and things named here; no other people.",
+  "check": "밤길·달빛은 지난 일 → 아침 장면. 리디에의 기절은 조용히(과장된 몸짓 금지). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Morgens schienen ihr die Gegenstände bekannt … Der Wagen hielt vor einem kleinen, artig gebauten Landhause stille; ein Frauenzimmer trat aus der Türe und öffnete den Schlag. Lydie sah sie starr an … und lag ohnmächtig in Wilhelms Armen« (B7 K4)"
+ },
+ {
+  "id": "w20408",
+  "at": 8,
+  "to": 8,
+  "alt": "작고 정갈한 다락방에서 로타리오 이야기를 하다 오른눈에 눈물 한 방울이 맺힌 테레제",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Later that morning, daylight. A small, spotlessly clean mansard room in Therese's new little house. Therese, a young woman, well-built without being tall, quick and lively in her movements, with clear, open blue eyes (in a plain, neat house dress of the 1780s) sits upright, speaking frankly, a single tear glistening in her right eye. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) sits opposite her, listening. Only these people: Therese and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "리디에는 이 그림에 없음(그를 보려 하지 않음). 눈물은 오른눈 한 방울(사마귀 흔적 그리지 않음). 테레제 머리색 쓰지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wilhelm ward in ein Mansardzimmerchen geführt; das Haus war neu und so klein … äußerst reinlich und ordentlich« »Wohlgebaut, ohne groß zu sein … ihren hellen, blauen, offnen Augen« »in ihrem rechten Auge blinkte eine schöne Träne« (B7 K5)"
+ },
+ {
+  "id": "w20409",
+  "at": 9,
+  "to": 9,
+  "alt": "밭과 과수원을 돌며 이웃 영지의 관리인에게 하나하나 일러 주는 테레제와 감탄하는 빌헬름, 멀리 희고 붉은 작은 집",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, daylight. Fields, meadows and small orchards around Therese's small country house: new, as small as a house can be, painted white and red, spotlessly clean and orderly, a steep narrow staircase, a tiny garden so thickly planted that one can hardly turn round in it, firewood sawn, split and stacked so precisely in the yard that it looks part of the building, the little white-and-red house in the background with its precisely stacked firewood. Therese, a young woman, well-built without being tall, quick and lively in her movements, with clear, open blue eyes (in a plain, neat house dress of the 1780s) walks briskly, pointing out something to the neighbouring estate's steward (a countryman of the 1780s in a plain coat and gaiters), who listens with hat in hand. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) follows a step behind, marvelling. Only these people: Therese, the steward and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "통풍 앓는 늙은 이웃은 말뿐 → 그리지 않음. 아마존·로타리오의 신부 상상 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sie machten einen Spaziergang durch äcker, Wiesen und einige Baumgärten. Therese bedeutete den Verwalter in allem« »das Brennholz so akkurat gesägt, gespalten und geschränkt … das Häuschen war weiß und rot angestrichen« (B7 K5)"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w20600",
+  "at": 0,
+  "to": 0,
+  "alt": "덧문 하나만 열린 텅 빈 극장 무대, 새 배경 천을 깁는 늙은 바르바라와 그 곁 바닥에서 책을 함께 읽는 미뇽과 펠릭스, 들어서는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Daytime, the town theatre silent and empty. the empty theatre stage by day: the house silent, one shutter open letting in just enough light for work, lengths of canvas for a new painted scene spread out, a turf bench (a stage prop) at one side. On the stage old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) sits sewing the canvas, her face still bent over her work. Beside her on the floor sit Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, grown much paler and thinner and Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s), both holding one book; Mignon reads aloud and Felix repeats the words. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) has just come onto the stage from the wings. Only these people: Barbara, Mignon, Felix and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "빛은 덧문 하나로만(일할 만큼). 객석은 어둡고 비어 있음. 무대 틀(프로시니엄 아치) 강조 금지. 미뇽은 아직 회색 선원 옷(흰 여자 옷·날개는 2권 8장 이후). 바르바라 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»alles war still, das Haus schien leer, doch sah er einen Laden offen. Als er auf die Bühne kam, fand er Aureliens alte Dienerin beschäftigt, Leinwand zu einer neuen Dekoration zusammenzunähen … Felix und Mignon saßen neben ihr auf der Erde; beide hielten ein Buch, und indem Mignon laut las, sagte ihr Felix alle Worte nach« (B7 K8)"
+ },
+ {
+  "id": "w20601",
+  "at": 1,
+  "to": 1,
+  "alt": "편지를 떨어뜨리고 무대의 잔디 벤치에 쓰러진 빌헬름, 편지를 주워 미뇽에게 읽히는 펠릭스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same day, the same dim stage. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) has fallen onto the turf bench, lying there with his face in his arm. Before him on the stage floor Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) has picked up the dropped letter and tugs at Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, grown much paler and thinner, who kneels beside him and reads it aloud; she glances anxiously towards Wilhelm. Only these people: Wilhelm, Felix and Mignon; no other people. Draw only the people and things named here; no other people.",
+  "check": "바르바라는 서류를 가지러 나감 → 그리지 않음. 마리아네·죽음 그리지 않음. 편지 글씨 읽히지 않게. 둥근 천장 광·칼은 미뇽의 말뿐 → 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»er ließ den Brief fallen, stürzte auf eine Rasenbank und blieb eine Zeitlang liegen. Mignon bemühte sich um ihn. Indessen hatte Felix den Brief aufgehoben und zerrte seine Gespielin so lange, bis diese nachgab und zu ihm kniete und ihm vorlas« (B7 K8)"
+ },
+ {
+  "id": "w20602",
+  "at": 2,
+  "to": 2,
+  "alt": "자정 넘은 숙소, 바구니에서 꺼낸 샴페인으로 잔 셋을 채운 늙은 바르바라와 벌떡 일어나 탁자를 내리치는 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Past midnight, a single candle on the table. Wilhelm's lodging in the town, the door half open. On the table stand a champagne bottle just uncorked and three full glasses, one of them untouched and foaming; a small basket beside them. old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap) sits unmoved, her own glass already empty. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) has sprung up and strikes the table with his fist. Only these people: Barbara and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "아이들은 이 그림에 없음(밤). 마리아네의 환영·유령 그리지 않음. 촛불 하나(불 효과 없음). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mitternacht war vorbei, als etwas an der halboffnen Türe rauschte und die Alte mit einem Körbchen hereintrat« »als die Alte wirklich den Stöpsel springen ließ und die drei Gläser vollschenkte … Dieses dritte Glas soll zum Andenken meiner unglücklichen Freundin ungenossen verschäumen« »\"Sibylle! Furie!\" rief Wilhelm aus, indem er aufsprang und mit der Faust auf den Tisch schlug« (B7 K8)"
+ },
+ {
+  "id": "w20603",
+  "at": 3,
+  "to": 3,
+  "alt": "바르바라의 회상: 그날 밤, 처음 만난 날처럼 장교 옷을 입고 촛불 켠 방에서 빌헬름을 기다리는 마리아네",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Barbara's memory: a night years ago, candle-light, at the usual hour. Mariane's room in a modest town lodging of the 1770s: a bed behind curtains, a window to the street, a few candles lit, a staircase outside the door. Mariane, a young actress with blond hair, dressed for the afterpiece as a young officer (a red uniform coat, a little white satin waistcoat, a plumed hat and a small sword), seen small and from the side, stands near the window to the street, cheerful and expectant, waiting. In the doorway old Barbara, Mariane's elderly servant and housekeeper (an old woman of the 1770s in a dark plain dress, apron and white cap), who has come in from watching on the stairs, stops in surprise. Only these people: Mariane and Barbara; no other people. Draw only the people and things named here; no other people.",
+  "check": "마리아네 얼굴 클로즈업 금지(작게·옆모습). 노르베르크 그리지 않음. 임신은 드러나지 않게. 빌헬름은 오지 않았으므로 없음. 무덤·죽음 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nachts zur gewöhnlichen Stunde erwarteten wir Sie ganz gewiß. Ich paßte schon an der Treppe … Ich fand sie zu meiner Verwunderung in ihrer Offizierstracht, sie sah unglaublich heiter und reizend aus« (B7 K8)"
+ },
+ {
+  "id": "w20604",
+  "at": 4,
+  "to": 4,
+  "alt": "아침, 숙소의 거울 앞에서 펠릭스를 들어 올려 자기와 닮은 데를 찾는 빌헬름, 탁자 위 풀린 지갑과 연필 쪽지들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some mornings later, daylight. Wilhelm's lodging. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) holds Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) up in his arms before a tall wall mirror, searching the reflection for a likeness between them; the child looks happily into the glass. Both seen from the side, the reflection small and soft. On the table behind them lies a pocket-book with its ribbon untied, little pencilled slips of paper spilled out. Only these people: Wilhelm and Felix; no other people. Draw only the people and things named here; no other people.",
+  "check": "쪽지 글씨 읽히지 않게. 거울 속 얼굴은 작고 흐리게(두 얼굴을 또렷이 비교하는 클로즈업 금지). 바르바라·멜리나 부인·노르베르크 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»er löste das Band, und es fielen ihm kleine Zettelchen, mit Bleistift von seiner eigenen Hand geschrieben« »das Kind mochte gern vor den Spiegel gehoben sein, und ohne sich es zu gestehen, trug Wilhelm ihn gern vor den Spiegel und suchte dort ähnlichkeiten zwischen sich und dem Kinde auszuspähen« (B7 K8)"
+ },
+ {
+  "id": "w20605",
+  "at": 5,
+  "to": 5,
+  "alt": "‘곁에 두어 달라’ 비는 창백한 미뇽, 그녀의 손을 잡은 펠릭스, 몸을 숙여 타이르는 빌헬름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, Wilhelm's lodging. Mignon, the same black-haired, brown-complexioned child of twelve or thirteen (long black hair wound round her head in braids), now in a new little waistcoat of grey cloth with sailor's trousers, blue taffeta facings and blue ribbons, grown much paler and thinner stands before Wilhelm, pleading, holding Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) by the hand. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) bends down to her, explaining gently. Only these people: Mignon, Felix and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "하프 타는 노인은 미뇽의 말뿐 → 그리지 않음. 바르바라·마차 출발 장면 그리지 않음. 미뇽 얼굴 클로즈업 금지, 내력 암시 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Meister!\" sagte sie, \"behalte mich bei dir, es wird mir wohltun und weh.\"« »\"Ich bin gebildet genug\", versetzte sie, \"um zu lieben und zu trauern.\"« »aber laß mir deinen Felix!« (B7 K8)"
+ }
+]

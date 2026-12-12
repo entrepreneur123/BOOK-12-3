@@ -1,0 +1,192 @@
+[
+ {
+  "id": "w20200",
+  "at": 0,
+  "to": 0,
+  "alt": "늙어 가는 아버지의 책상 곁에서 서류를 함께 보아 주는 필로와, 곁에 선 딸",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some years after her mother's death; time of day not stated. Her father's study. her father (a German nobleman in court service of the mid-18th century, a lover of natural history and a hunter, in a sober dark coat and a wig), old and frail now, sits at his desk with account books and papers; Philo, a gentleman no longer young, a man of intellect, heart and talents (in a sober gentleman's coat and a wig of the mid-18th century) stands beside him, pointing to a paper and advising him. the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap) sits a little apart by the window with sewing in her lap. Only these people: the father, Philo and the woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "필로의 숨은 잘못은 그리지 않음. 서류 글씨 읽히지 않게. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Philo, so will ich ihn nennen, war schon in gewissen Jahren und meinem Vater, dessen Kräfte abzunehmen anfingen, in gewissen Geschäften von der größten Beihülfe« (B6)"
+ },
+ {
+  "id": "w20201",
+  "at": 1,
+  "to": 1,
+  "alt": "조용한 방에 마주 앉아 속사정을 털어놓는 필로와 그 말을 들으며 굳어 가는 그녀",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Time of day not stated. A quiet sitting room. Philo, a gentleman no longer young, a man of intellect, heart and talents (in a sober gentleman's coat and a wig of the mid-18th century) sits leaning forward in a chair, speaking low, his hands clasped, confiding; opposite him the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap) listens, very still, her eyes lowered as if turned inward. Subdued grey daylight. Only these people: Philo and the woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘작은 구름’은 비유 → 실제 구름·어둠 효과 그리지 않음. 흉악범·괴물의 상상 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Philo konnte mir nichts mehr verhehlen: er vertraute mir nach und nach seine äußern und innern Verbindungen« »Der Gedanke: \"Du bist nicht besser als er\", stieg wie eine kleine Wolke vor mir auf, breitete sich nach und nach aus und verfinsterte meine ganze Seele« (B6)"
+ },
+ {
+  "id": "w20202",
+  "at": 2,
+  "to": 2,
+  "alt": "작은 탁자에 기대어 눈물 젖은 얼굴을 두 손에 묻은 여인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Time of day not stated; plain light in a simple room. the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap) sits at a small table, leaning on it, her tear-wet face hidden in both hands. Nothing else on the table. Medium view from the side. Only these people: the woman alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "십자가·성상·빛줄기·천사 그리지 않음(끌림은 마음속). 날개·새·강아지·물살은 비유 → 그리지 않음. 얼굴은 손에 가려 보이지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Nun, Allmächtiger! so schenke mir Glauben!\" flehte ich einst in dem größten Druck des Herzens. Ich lehnte mich auf einen kleinen Tisch, an dem ich saß, und verbarg mein beträntes Gesicht in meinen Händen« (B6)"
+ },
+ {
+  "id": "w20203",
+  "at": 3,
+  "to": 3,
+  "alt": "앓는 벗의 방 벽에 걸린 우아한 틀의 헤른후트 그림들을 알아보는 그녀와, 이야기를 멈춘 여자 벗들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Time of day not stated. The room of a sick woman friend: the friend sits up in an armchair with a shawl, two or three women acquaintances around her, who have just broken off their conversation. the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap) has just come in and stands looking with surprise at the wall, where several small devotional pictures hang in delicate frames (their subjects small and indistinct). Only these people: the sick friend, two or three women acquaintances and the woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "헤른후트 그림의 주제(상처·어린 양 등)를 또렷이 그리지 않음 — 작은 액자들로만. 찬송가집·진첸도르프 책 글씨 없음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Einst besuchte ich in einer freien Stunde eine kranke Freundin. Ich traf mehrere Bekannte dort an … erblickte aber zu meiner großen Verwunderung an der Wand einige herrnhutische Bilder, in zierlichen Rahmen« (B6)"
+ },
+ {
+  "id": "w20204",
+  "at": 4,
+  "to": 4,
+  "alt": "숙부의 성 혼례식, 노래 속에 손을 내주는 신부를 바라보며 그녀 곁에서 깊이 한숨짓는 필로",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime. A hall of grave, harmonious proportions in the uncle's small castle: halls and rooms of grave, harmonious proportions built by an Italian architect, paintings hung on the walls, a library and a natural-history cabinet in locked glass cases along the walls, a garden with a large garden hall. At the far end a clergyman joins the hands of a young bride and a young bridegroom of rank, small in the distance; at the side a group of singers sing without instruments. In the foreground among a few standing guests stands the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap), and beside her Philo, a gentleman no longer young, a man of intellect, heart and talents (in a sober gentleman's coat and a wig of the mid-18th century), sighing deeply, his face turned towards the couple. Only these people: the clergyman, the bride, the bridegroom, the singers, a few guests, the woman and Philo; no other people. Draw only the people and things named here; no other people.",
+  "check": "숙부는 그리지 않음(문단이 이 순간 그를 말하지 않음). 금박·화려함 과장 금지(‘진지하고 조화로운’). 신부 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Hochzeit wurde auf des Oheims Schloß ausgerichtet« »eine vortreffliche Vokalmusik überraschte uns … Ich stand neben Philo, und statt mir Glück zu wünschen, sagte er mit einem tiefen Seufzer: \"Als ich die Schwester sah die Hand hingeben, war mir's, als ob man mich mit siedheißem Wasser begossen hätte.\"« (B6)"
+ },
+ {
+  "id": "w20205",
+  "at": 5,
+  "to": 5,
+  "alt": "유리 장에 담긴 서재와 표본실 사이, 조카에게 차분히 이야기하는 숙부",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening of the wedding days, after the guests have gone to their pleasures. A room of the uncle's small castle: halls and rooms of grave, harmonious proportions built by an Italian architect, paintings hung on the walls, a library and a natural-history cabinet in locked glass cases along the walls, a garden with a large garden hall, its walls lined with locked glass cases of books and natural-history specimens. her uncle, her father's much younger half-brother (an upright, strict nobleman of the mid-18th century with a clear, decided bearing, in a fine but sober dark coat and a wig) stands speaking calmly, one hand open in explanation; the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap) sits listening attentively. Only these people: the uncle and the woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘채석장과 건축가’는 비유 → 채석장·돌 그리지 않음. 표본은 유리 장 속 작게. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»meinem Oheim … der, wenn alles andere in sein Teil gegangen war, sich mit mir besonders zu unterhalten pflegte« »Das Naturalienkabinett, das, wie die Bibliothek, in verschlossenen Glasschränken zugleich die Wände der Zimmer verzierte« (B6)"
+ },
+ {
+  "id": "w20206",
+  "at": 6,
+  "to": 6,
+  "alt": "손님들이 거의 떠난 저녁, 그림 걸린 방에서 반주 없이 라틴어 성가를 부르는 합창단과 귀 기울이는 그녀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening near the end of the stay, warm candle-light. A room of the uncle's small castle: halls and rooms of grave, harmonious proportions built by an Italian architect, paintings hung on the walls, a library and a natural-history cabinet in locked glass cases along the walls, a garden with a large garden hall hung with paintings (dim, their subjects indistinct). A small choir of singers stands in a half-circle singing from sheets, with no instrument anywhere. Seated listening in the foreground: the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap), deeply moved, and beside her her uncle, her father's much younger half-brother (an upright, strict nobleman of the mid-18th century with a clear, decided bearing, in a fine but sober dark coat and a wig). Only these people: the singers, the woman and the uncle; no other people. Draw only the people and things named here; no other people.",
+  "check": "악기 없음(‘ohne alle Begleitung irgendeines Instruments’). 악보 글씨 읽히지 않게. 그림 속 그림은 흐릿하게. 훈장은 떠날 때 받으므로 이 그림엔 아직 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»als er eines Abends zu uns sagte: \"Die Tanzmusik hat sich entfernt …\"« »ein Chor Menschenstimmen sich ohne alle Begleitung irgendeines Instruments hören ließ« »Alles waren lateinische geistliche Gesänge« (B6)"
+ },
+ {
+  "id": "w20207",
+  "at": 7,
+  "to": 7,
+  "alt": "열이 오르면서도 집안일과 장례 준비를 남의 일처럼 차분히 정리하는 늙은 아버지와 곁의 딸",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Some time later; time of day not stated. Her father's room. her father (a German nobleman in court service of the mid-18th century, a lover of natural history and a hunter, in a sober dark coat and a wig), old and frail now and feverish, sits in an armchair with a blanket over his knees and papers on a little table before him, giving orders calmly and even cheerfully. Beside him stands the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap), the small enamelled cross of her foundation hanging from a large diamond on a ribbon at her breast, listening. Only these people: the father and the woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "아버지의 죽음·임종·시신 그리지 않음(살아서 차분히 정리하는 모습). 미혼 자매의 죽음·관 그리지 않음. 아기·세례식 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»erst nach einigen Tagen bemerkte man eine Art Fieber« »Nie werde ich die Ruhe des Geistes … vergessen, womit er die Angelegenheiten seines Hauses, die Besorgung seines Begräbnisses, als wie das Geschäft eines andern … vornahm« »Sollt ich zu sterben scheuen? Ich habe einen gnädigen Gott, das Grab erweckt mir kein Grauen« (B6)"
+ },
+ {
+  "id": "w20208",
+  "at": 8,
+  "to": 8,
+  "alt": "잠 못 드는 밤, 어두운 방에서 침대 가에 앉아 제 몸을 옷처럼 낯설게 바라보는 듯한 그녀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night (light not stated: a dim room, a faint night-light). Her bedroom. the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap), the small enamelled cross of her foundation hanging from a large diamond on a ribbon at her breast, sits wakeful on the edge of her bed in a night-robe, hands in her lap, gazing quietly ahead. The room is plain and still. Only these people: the woman alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘몸이 옷처럼’은 비유 → 유체 이탈·빛나는 영혼 그리지 않음. 의사·제부의 낙마·여동생의 죽음·아이들 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»In den vielen schlaflosen Nächten habe ich besonders etwas empfunden … Es war, als wenn meine Seele ohne Gesellschaft des Körpers dächte; sie sah den Körper selbst als ein ihr fremdes Wesen an, wie man etwa ein Kleid ansieht« (B6)"
+ },
+ {
+  "id": "w20209",
+  "at": 9,
+  "to": 9,
+  "alt": "이모의 옷장에서 꺼낸 헌 옷을 누더기 입은 아이에게 맞추어 주는 맏조카딸, 아버지의 총장 앞에서 엽총을 살피는 맏조카",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Years later, daytime. The aunt's house: an open wardrobe and linen press, old clothes laid out. the eldest niece as a girl (a calm, noble-looking girl of a German noble family, always busy, in a plain girl's gown of the 1760s-70s) kneels cutting and pinning an old gown of her aunt's to fit a small ragged village child who stands patiently. In the background, beside a handsome gun cabinet, the eldest nephew as a boy (a gentle, sensible boy of a German noble family in a boy's coat of the 1760s-70s) examines a hunting gun, its muzzle pointed at the floor. the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap), the small enamelled cross of her foundation hanging from a large diamond on a ribbon at her breast, watches from an armchair. Only these people: the eldest niece, the ragged child, the eldest nephew and the woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "총은 바닥을 향함(누구에게도 겨누지 않음). 아베·숙부 없음. 아이들이 2권 뒤에서 누구로 밝혀지는지 암시하지 않음(얼굴 작게, 특정 인물과 닮게 그리지 않음). 진주·둘째 딸은 문단에 없어 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»mein Vater hatte einen sehr schönen Gewehrschrank hinterlassen, und der Kleine hatte nicht eher Ruhe, bis ich ihm ein paar Pistolen und eine Jagdflinte schenkte« »wenn sie meine Kleider- und Wäschschränke plünderte … sie irgendeinem zerlumpten Kinde anzupassen« (B6)"
+ }
+]

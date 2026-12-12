@@ -1,0 +1,192 @@
+[
+ {
+  "id": "w20300",
+  "at": 0,
+  "to": 0,
+  "alt": "봄 뇌우가 산 위로 지나간 뒤 잿빛 하늘에 걸린 무지개, 그쪽으로 말을 몰며 서글프게 바라보는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Full spring, late in the day after an early thunderstorm: the storm has broken over the mountains and the rain has moved off over the plain; the sun shines out again and on the dark grey ground of the retreating clouds stands a brilliant rainbow. A country road through green spring fields at the foot of the mountains. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), riding a horse, small in the middle distance, rides towards the rainbow, looking up at it with melancholy; a travelling bag strapped behind his saddle. Wet road shining. Wide landscape, the rider small. Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "비는 이미 멀리 들판 쪽(빗줄기가 화면 전체에 내리지 않음 → fx 없음). 영화 같은 역광·과포화 무지개 금지(옛 수채의 엷은 무지개). 빌헬름은 짧은 머리, 손 붕대 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein frühzeitiges Gewitter … ging stürmisch an den Bergen nieder, der Regen zog nach dem Lande, die Sonne trat wieder in ihrem Glanze hervor, und auf dem grauen Grunde erschien der herrliche Bogen. Wilhelm ritt ihm entgegen und sah ihn mit Wehmut an« (B7 K1)"
+ },
+ {
+  "id": "w20301",
+  "at": 1,
+  "to": 1,
+  "alt": "말 곁을 성큼성큼 걸어오던 사내가 모자를 벗어 정수리의 삭발 자리를 보여 주는 산길",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same afternoon after the storm, the road beginning to climb into the hills, a steep footpath branching off up the slope. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), riding a horse, has reined in and looks down. Walking with a strong stride beside the horse is a well-made man whose dress and venerable air make him look like a clergyman (a plain dark coat of the 1770s, a modest hat), who has just taken off his hat to show the tonsure on his crown, smiling a little. Only these people: Wilhelm and the man on foot; no other people. Draw only the people and things named here; no other people.",
+  "check": "사내를 아베와 같은 얼굴로 그리지 않음(원작은 동일인인지 밝히지 않음). 삭발 자리는 정수리의 작은 둥근 자리. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein Fußgänger eingeholt, der sich zu ihm gesellte, mit starkem Schritte neben dem Pferde blieb« »\"Heute betriegen Sie sich wenigstens nicht\", sagte der andere, indem er den Hut abnahm und die Tonsur sehen ließ« »ging er einen steilen Pfad« (B7 K1)"
+ },
+ {
+  "id": "w20302",
+  "at": 2,
+  "to": 2,
+  "alt": "산마루에서 내려다본 건너편 비탈, 탑과 박공의 옛 성에 회랑으로 이어진 불규칙한 새 건물들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Later the same day, clear air after the storm. From the top of the hill: on the slope opposite lies Lothario's house on the far slope of a hill: an old, irregular castle with a few towers and gables, joined to still more irregular new buildings by galleries and covered passages, no rampart or moat, no formal gardens or avenues, a vegetable and fruit garden reaching right up to the houses, a cheerful little village some way off, fields in excellent order. In the foreground on the ridge Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), riding a horse, small, seen from behind, reins in to look across. Only these people: Wilhelm alone, small; no other people. Draw only the people and things named here; no other people.",
+  "check": "성벽·해자·정원 대로·분수 없음(원전 ‘Keine Spur von Wall und Graben’). 깃발·문장 없음. 아우렐리에의 유령 같은 형상 그리지 않음(외침만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»war er auf die Höhe des Berges gekommen und sah an dessen Abhang an der andern Seite ein wunderliches Gebäude liegen … Ein altes, unregelmäßiges Schloß mit einigen Türmen und Giebeln … durch Galerien und bedeckte Gänge« (B7 K1)"
+ },
+ {
+  "id": "w20303",
+  "at": 3,
+  "to": 3,
+  "alt": "기사와 귀부인들의 옛 초상이 걸린 큰 홀, 옆문에서 편지를 접으며 나오는 로타리오에게 아우렐리에의 편지를 내미는 빌헬름",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same evening (light not stated: the soft light of a large old room). a great old hall in Lothario's castle hung with old portraits of knights and ladies in armour and ruffs (the portraits dim and indistinct). From a side door steps Lothario (a well-made man of the 1780s in boots and a plain frock-coat), folding a letter he holds in his hand, friendly. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) comes towards him holding out a folded, sealed letter. Only these people: Lothario and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "늙은 하인은 홀까지 안내만 하고 나감 → 그리지 않음. 편지 봉인·겉봉 글씨 읽히지 않게. 로타리오 얼굴 클로즈업 금지(외모 묘사 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»führte Wilhelmen in einen großen, alten Saal … die Ritter und Frauen, deren alte Abbildungen an der Wand umher hingen« »als endlich aus einer Seitentür ein wohlgebildeter Mann in Stiefeln und einem schlichten überrocke heraustrat … Er faltete, indem er dieses sprach, einen Brief« (B7 K1)"
+ },
+ {
+  "id": "w20304",
+  "at": 4,
+  "to": 4,
+  "alt": "열린 문 너머 서재에서 편지를 몇 번이고 읽는 로타리오, 문턱의 빌헬름, 벽지로 가린 문으로 들어서는 성직자",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same evening. Through an open door from the hall into Lothario's cabinet: Lothario (a well-made man of the 1780s in boots and a plain frock-coat) stands at a writing desk with sealed letters beside him, reading an opened letter again. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) has stepped onto the threshold, about to speak. At that moment a door hidden in the wall-hangings of the cabinet opens and the Abbé, a clergyman whom people take for a French priest (in plain dark clerical dress of the 1780s) enters. Only these people: Lothario, Wilhelm and the Abbé; no other people. Draw only the people and things named here; no other people.",
+  "check": "아베의 얼굴은 작게(외모 묘사 없음), 산길의 사내와 같게 그리지 않음. 편지 글씨 읽히지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»wo er, wie Wilhelm recht gut durch die offne Türe sehen konnte, erst noch einige Briefe siegelte und überschrieb, dann Aureliens Brief eröffnete und las … ging auf die Schwelle los … als eine Tapetentüre des Kabinetts sich öffnete und der Geistliche hereintrat« (B7 K1)"
+ },
+ {
+  "id": "w20305",
+  "at": 5,
+  "to": 5,
+  "alt": "밤, 아늑한 손님방에서 가방을 열자 잠옷과 함께 나온 유령의 베일을 손에 든 빌헬름, 벽에는 난파선 동판화",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night of the same day; a dim room (light not stated). A pleasant small guest room in the castle, its walls hung with framed English engravings. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), his coat off, stands by an open travelling bag on a chair, holding up a grey gauze veil with words embroidered in black letters along its hem (letters tiny and illegible) that came out with his night things. On the wall beside him one framed engraving shows a ship running aground, a father and his daughters awaiting the incoming waves (small, monochrome, faces indistinct). Only these people: Wilhelm alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "베일 글씨(‘Flieh! Jüngling, flieh!’)는 읽히지 않게. 동판화 속 여인을 아마존처럼 크게·또렷이 그리지 않음(작은 판화). 시중드는 소년은 이미 나감. 유령 형상 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er wollte sich ausziehen und öffnete seinen Mantelsack; mit seinen Nachtsachen brachte er zugleich den Schleier des Geistes hervor, den Mignon eingepackt hatte« »die englischen Kupfer … ein unglücklich strandendes Schiff vorgestellt: ein Vater mit seinen schönen Töchtern erwartete den Tod von den hereindringenden Wellen« (B7 K1)"
+ },
+ {
+  "id": "w20306",
+  "at": 6,
+  "to": 6,
+  "alt": "새벽 꿈: 어릴 적 정원의 연못 건너편에서 오른손을 내민 아마존, 그 손가락을 따라 물을 가로지르는 펠릭스, 굳어 선 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A dream towards morning, rendered softly and a little hazily. A garden Wilhelm knew as a boy: avenues, hedges and flower beds, a pond, a garden-house; an avenue of tall trees encircles it. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands rooted on the near bank. In the pond Felix, a little boy of about three (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1770s-80s) glides straight through the water towards the far bank, following the outstretched right hand of the beautiful Amazon as Wilhelm dreams her (a young noblewoman with gentle, noble, quiet, compassionate features, a fine slender figure, a white veil on her head), who walks along the far bank. Far away in the avenue, tiny, Wilhelm's father, Wilhelm's father (a prosperous German merchant of the 1770s, middle-aged, in a sober dark coat and a modest wig), here in a house-gown, walks with Mariane, a young actress with blond hair (at home in a white muslin negligee, sometimes a red ribbon round her head). Only these people: Wilhelm, Felix, the Amazon, and tiny far off the father and Mariane; no other people. Draw only the people and things named here; no other people.",
+  "check": "꿈이므로 부드럽고 흐릿하게. 아이는 물에 빠진 고통이 아니라 손가락을 따라 미끄러지듯(익사 장면 금지). ‘불꽃 같은 물방울’은 그리지 않음(fx 없음). 하프 타는 노인·필리네·프리드리히·아우렐리에는 이 그림에 넣지 않음. 마리아네·아마존 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er fand sich in einem Garten, den er als Knabe öfters besucht hatte … Das Kind lief grade auf einen Teich los … Nun sah er die schöne Amazone an der andern Seite des Teichs, sie streckte ihre rechte Hand gegen das Kind aus und ging am Ufer hin, das Kind durchstrich das Wasser in gerader Richtung auf den Finger zu« (B7 K1)"
+ },
+ {
+  "id": "w20307",
+  "at": 7,
+  "to": 7,
+  "alt": "아침 식탁의 아베에게 뛰어들어 팔을 붙잡고 울부짖는 젊은 여인, 밀쳐진 늙은 하인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The next morning, bright sunlight. The breakfast hall of the castle, a table laid. the Abbé, a clergyman whom people take for a French priest (in plain dark clerical dress of the 1780s) has risen from the table; Lydie, a pretty, passionate young woman (in a light gown of the 1780s) has just burst in and seizes his arm, weeping and crying out, having pushed aside Lothario's old servant (a good-natured elderly manservant of the 1780s in plain livery), who stumbles back in the doorway. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands up at the table in astonishment. A window behind them. Only these people: the Abbé, Lydie, the old servant and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "로타리오·야르노는 아직 이 그림에 없음(문단 끝 계단 장면은 생략). 총·결투 그리지 않음. 얼굴 클로즈업 금지(리디에는 머리색 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Knabe lud Wilhelmen zum Frühstück ein; dieser fand den Abbe schon im Saale« »als die Türe mit Heftigkeit sich aufriß, ein junges Frauenzimmer hereinstürzte und den alten Bedienten, der sich ihr in den Weg stellte, zurückstieß. Sie eilte gerade auf den Abbe zu und konnte, indem sie ihn beim Arm faßte, vor Weinen und Schluchzen kaum die wenigen Worte hervorbringen« (B7 K2)"
+ },
+ {
+  "id": "w20308",
+  "at": 8,
+  "to": 8,
+  "alt": "가죽 가방에 기구를 챙기는 젊은 외과의, 가방에 매달린 금빛 은빛 무늬의 끈을 보고 숨을 멈춘 빌헬름, 곁의 야르노",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same morning, outside the door of Lothario's cabinet in the castle. a young surgeon of the 1780s (in a plain dark coat) packing instruments into a leather bag from which hangs a band of lively, clashing colours with a strange pattern of gold and silver figures; he is just leaving. Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stares, breath held, at the band hanging from the bag. Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) stands beside Wilhelm. Only these people: the young surgeon, Wilhelm and Jarno; no other people. Draw only the people and things named here; no other people.",
+  "check": "로타리오는 문 안(보이지 않음). 끈의 무늬에 글자·문장 없음. 피 묻은 기구 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»trat der junge Wundarzt aus dem Zimmer … steckte einige Instrumente in seine lederne Tasche zusammen. Wilhelm betrachtete das Band, das von der Tasche herunterhing … Lebhafte, widersprechende Farben, ein seltsames Muster, Gold und Silber in wunderlichen Figuren« (B7 K2)"
+ },
+ {
+  "id": "w20309",
+  "at": 9,
+  "to": 9,
+  "alt": "로타리오의 방에서 나와 결투의 사정을 조용히 들려주는 아베와 귀 기울이는 빌헬름, 방으로 들어가는 야르노",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same morning, outside the door of Lothario's cabinet. the Abbé, a clergyman whom people take for a French priest (in plain dark clerical dress of the 1780s) has just stepped out of the room and speaks quietly to Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), who listens. Behind them Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) goes in through the door at the Abbé's sign. Only these people: the Abbé, Wilhelm and Jarno; no other people. Draw only the people and things named here; no other people.",
+  "check": "무도회 다툼·결투·대령·그 부인 그리지 않음(이야기로만). 로타리오는 방 안(보이지 않음). 아베 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Abbe trat aus dem Zimmer, winkte Jarno zu, an seiner Statt hineinzugehen, und sagte zu Wilhelmen: \"Der Baron läßt Sie ersuchen, hierzubleiben\"« »Bei einem Balle gab es einen öffentlichen Bruch … den Baron herausforderte und heute verwundete; doch ist der Obrist, wie ich höre, noch schlimmer dabei gefahren« »Von diesem Augenblicke an ward unser Freund im Hause, als gehöre er zur Familie, behandelt« (B7 K2)"
+ }
+]

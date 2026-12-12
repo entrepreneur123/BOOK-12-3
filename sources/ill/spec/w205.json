@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w20500",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁, 언덕 위 큰 떡갈나무 그늘에 앉은 사냥꾼 청년 차림의 테레제와 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening of the same day, low warm light. A hill near Therese's house crowned by a great oak whose shade spreads wide. Under the oak sit Therese dressed as a neat young huntsman's lad (a hunter's coat, a waistcoat, breeches and boots of the 1780s; the same clear, open blue eyes), without a gun, and Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), turned towards her. Wide landscape view, the figures small to medium. Only these people: Therese and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "테레제는 총을 메지 않음(이번 산책엔 총 언급 없음). 영화 같은 노을 역광 테두리 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»als sich gegen Abend seine Tür öffnete und ein junger, artiger Jägerbursche … hereintrat … erkannte Wilhelm Theresen an ihren schönen Augen« »stiegen sie den Hügel hinan und lagerten sich bei einer großen Eiche, die ihren Schatten weit umher verbreitete« (B7 K6)"
+ },
+ {
+  "id": "w20501",
+  "at": 1,
+  "to": 1,
+  "alt": "테레제의 회상: 어머니가 집 안 극장 무대에서 여주인공을 연기하는 동안 무대 옆에서 촛불 심지를 자르는 소녀 테레제",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Therese's memory: an evening years ago, candle-light. A small private theatre built in her parents' country house, a few rows of spectators seen from behind, small and indistinct. On the little stage Therese's mother (a beautiful, witty, restless noblewoman, here in a heroine's stage costume) plays a leading part, gesturing grandly; beside her Lydie as a girl (a pretty girl dressed up in a stage costume for a second role). At the edge of the stage Therese as a girl (a plain, practical girl in a simple dress and apron, a pair of candle-snuffers in her hand), trims the wick of one of the footlight candles, turned away from the play. Only these people: the mother, Lydie as a girl, Therese as a girl and a few indistinct spectators; no other people. Draw only the people and things named here; no other people.",
+  "check": "아버지·어머니의 남자들·은밀한 만남 그리지 않음. 촛불은 무대 촛불(불 효과 없음). 얼굴 클로즈업 금지. 아치형 무대 틀 강조 금지(작은 나무 무대).",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein Theater ward erbauet … Lydie … mußte die zweiten Rollen übernehmen … indes meine Mutter sich die ersten Liebhaberinnen, Heldinnen und Schäferinnen aller Art vorbehielt« »Deswegen blieb ich auch sehr selten unter den Zuschauern; ich putzte ihnen immer die Lichter« (B7 K6)"
+ },
+ {
+  "id": "w20502",
+  "at": 2,
+  "to": 2,
+  "alt": "테레제의 회상: 남자 옷에 엽총을 메고 영지 경계에서 사냥 일행을 맞는 젊은 테레제, 그녀를 알아보는 로타리오",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Therese's memory, some years ago; daylight, season not stated. The edge of a forest at an estate boundary. Therese dressed as a neat young huntsman's lad (a hunter's coat, a waistcoat, breeches and boots of the 1780s; the same clear, open blue eyes), a hunting gun slung on her back, stands with the estate's huntsman to meet a hunting party arriving on horseback: Lothario (a well-made man of the 1780s in boots and a plain frock-coat), on horseback, leans down attentively; beside him a young nobleman of the party (a nephew of her mistress) gestures towards her, joking. Two or three more riders small behind. Only these people: Therese, the huntsman, Lothario, the young nobleman and two or three riders; no other people. Draw only the people and things named here; no other people.",
+  "check": "총은 등에 멤(겨누지 않음). 사냥감·사냥개는 원전에 없음 → 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich zog meine Mannskleider an, nahm die Flinte auf den Rücken und ging mit unserm Jäger hinaus, um die Gesellschaft an der Grenze zu erwarten. Sie kam, Lothario kannte mich nicht gleich; einer von den Neffen meiner Wohltäterin stellte mich ihm als einen geschickten Forstmann vor« (B7 K6)"
+ },
+ {
+  "id": "w20503",
+  "at": 3,
+  "to": 3,
+  "alt": "테레제의 회상: 발코니에서 부르는 그녀에게 돌아서서 손을 흔들고는 말을 달려 떠나는 로타리오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Therese's memory, shortly before the wedding day; daylight. The country house of her mistress, seen from the courtyard. On a balcony Therese, a young woman, well-built without being tall, quick and lively in her movements, with clear, open blue eyes (in a plain, neat house dress of the 1780s) leans forward, calling out. Below, Lothario (a well-made man of the 1780s in boots and a plain frock-coat), on horseback, has turned in the saddle and throws her a wave of the hand as he rides quickly away. Only these people: Therese and Lothario; no other people. Draw only the people and things named here; no other people.",
+  "check": "보석함·메달의 초상은 이 그림에 없음(또는 아주 작게도 그리지 않음). 생탈방 부인(어머니) 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Ich bin der unglücklichste aller Menschen!\" rief er aus, indem er das Bild in das Kästchen zurückwarf … Er warf sich auf sein Pferd, ich lief auf den Balkon und rief ihm nach; er kehrte sich um, warf mir eine Hand zu; entfernte sich eilig« (B7 K6)"
+ },
+ {
+  "id": "w20504",
+  "at": 4,
+  "to": 4,
+  "alt": "해 진 뒤 정원 문, 로타리오의 편지를 쥔 채 두 어린 소녀와 함께 벤치에서 일어나 집으로 들어가는 리디에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Back in the present, dusk just after sunset. Therese's tiny, thickly planted garden behind Therese's small country house: new, as small as a house can be, painted white and red, spotlessly clean and orderly, a steep narrow staircase, a tiny garden so thickly planted that one can hardly turn round in it, firewood sawn, split and stacked so precisely in the yard that it looks part of the building. Therese dressed as a neat young huntsman's lad (a hunter's coat, a waistcoat, breeches and boots of the 1780s; the same clear, open blue eyes), without a gun, and Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) come in through the garden gate. On a bench Lydie, a pretty, passionate young woman (in a light gown of the 1780s), a letter in her hand, has risen to avoid them and turns towards the house; two little girls (pupils of Therese, in plain children's dresses) stand by her. Only these people: Therese, Wilhelm, Lydie and the two little girls; no other people. Draw only the people and things named here; no other people.",
+  "check": "테레제는 사냥꾼 차림 그대로(원전이 산책 뒤 옷을 갈아입었다고 하지 않음 — 5장 [0]과 같은 차림, 총 없음). 편지 글씨 없음. 탑은 문단 끝의 귀로 → 이 그림에 넣지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»sie kamen zur Gartentüre herein und sahen Lydien auf einer Bank sitzen; sie stand auf, wich ihnen aus und begab sich ins Haus zurück; sie hatte ein Papier in der Hand, und zwei kleine Mädchen waren bei ihr« (B7 K6)"
+ },
+ {
+  "id": "w20505",
+  "at": 5,
+  "to": 5,
+  "alt": "성의 큰 홀, 거의 나은 로타리오가 아이들을 맡기자고 말하고, 야르노의 한마디에 굳은 빌헬름",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some days later, back at Lothario's castle; daylight. a great old hall in Lothario's castle hung with old portraits of knights and ladies in armour and ruffs (the portraits dim and indistinct). Lothario (a well-made man of the 1780s in boots and a plain frock-coat), recovered and standing, speaks earnestly; Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat) leans against a table, saying his blunt word; Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s) stands stiffly, hurt, forcing a smile. Only these people: Lothario, Jarno and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "로타리오는 거의 나음(붕대·침대 없음). 아우렐리에의 무덤·노파·아이들 그리지 않음(말로만). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Als Wilhelm nach dem Schlosse kam, fand er den edlen Lothario auf dem Wege der völligen Besserung … Jarno allein war geblieben« »\"überhaupt dächte ich\", versetzte Jarno, \"Sie entsagten kurz und gut dem Theater, zu dem Sie doch einmal kein Talent haben.\"« (B7 K7)"
+ }
+]
