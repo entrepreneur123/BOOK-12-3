@@ -1,0 +1,191 @@
+[
+ {
+  "id": "ct1300",
+  "at": 0,
+  "to": 0,
+  "alt": "카페 구석에서 소곤대는 나와 아내, 옆 테이블의 신문 든 남자",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona café in June, early evening: in a corner table, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat and the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness lean their heads together, whispering; at the next table a man sits behind an open newspaper (blank pages), his face hidden. Dim, warm light, mirrors, suspicion. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct1301",
+  "at": 1,
+  "to": 1,
+  "alt": "티비다보 근처 마우린 요양소의 테라스, 야윈 나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The terrace of a large villa used as a sanatorium in the suburbs near Tibidabo, the queer-shaped mountain behind: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits in a wicker chair in the summer shade, very thin, looking down over the city toward the sea haze. Pines, warm light. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1302",
+  "at": 2,
+  "to": 2,
+  "alt": "전역 서류를 주머니에 넣고 바라본 바르바스트로의 오래된 돌다리",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Barbastro on a summer afternoon: pleasant winding streets, an old stone bridge over a river, wine shops; the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat stands on the bridge looking at the town like a tourist, a folded paper in his pocket. Warm golden light, peace. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.2,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1303",
+  "at": 3,
+  "to": 3,
+  "alt": "호텔 라운지, 내 목에 팔을 두르고 상냥하게 웃으며 “나가요!” 속삭이는 아내",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.48
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The lounge of the Hotel Continental late at night: soft lamps, armchairs, a few other guests reading in the background. The narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness has risen and put an arm round the neck of the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, smiling sweetly for the benefit of the others while she hisses into his ear; his face shows dawning alarm. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.3,
+    0.15,
+    0.75,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "ct1304",
+  "at": 4,
+  "to": 4,
+  "alt": "어두운 길을 나란히 걸으며 낮은 목소리로 사정을 전하는 아내",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dark Barcelona street at night, outside the hotel: the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness and the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat walk close together along the pavement under a dim lamp, she speaking low and urgently, he listening, stunned. Empty street, long shadows. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1305",
+  "at": 5,
+  "to": 5,
+  "alt": "해 질 무렵 우에스카를 향해 움직이는 먼 전선의 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The front before Huesca at dusk in June, seen from far away: a long, thin line of small dark figures of militiamen moving forward across the plain toward Huesca seen across the plain about four kilometres away, a small compact town of pale buildings glittering small and clear like a city of dolls' houses; a low haze of dust; nothing close, no one hurt. A wide, sad sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.35,
+    0.85,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "ct1306",
+  "at": 6,
+  "to": 6,
+  "alt": "지붕 없이 벽 넷만 남은 불탄 교회 폐허, 돌더미 사이 우묵한 곳에 누운 나",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.7
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in the ruins of a church gutted and burnt in the revolution: four roofless, blackened stone walls around piles of rubble, open to a warm starry sky. In a hollow among broken masonry, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat lies curled up asleep, his jacket pulled round him. Still and silent; old soot marks on the walls, no fire. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XIII): June 1937, Barcelona and the road to the front for discharge: summer, warm nights ('fortunately it was a warm night'); the narrator thin and weak, 'my voice was gone, seemingly for good', a small dressing on his neck, in his worn militia clothes throughout the chapter (he comes back from the front on the night of paragraph 3 and hides that same night); his wife stays at the Hotel Continental; after paragraph 3 he is hunted and the P.O.U.M. is suppressed; the ruined church is 'four roofless walls surrounding piles of rubble'. No arrests or violence shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.3,
+    0.45,
+    0.75,
+    0.95
+   ]
+  }
+ }
+]

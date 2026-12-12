@@ -1,0 +1,137 @@
+[
+ {
+  "id": "ct1100",
+  "at": 0,
+  "to": 0,
+  "alt": "아무도 없는 거리에 쌓인 보도블록 바리케이드",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A narrow Barcelona street in May sunshine, seen as an eyewitness would: a barricade built of stacked paving-stones across the street, an empty café chair on its side, steel shutters down on every shop; no one in sight. Hard light and shadow. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XI): looking back at 3-7 May 1937 in Barcelona: sunny May streets, barricades of paving-stones, shutters down; the Telephone Exchange is a large building on the Plaza de Cataluña; police guards come in lorries ('three lorry-loads of armed Civil Guards', in fact Assault Guards); newspapers and posters are drawn only as blank grey or coloured shapes, no words, no faces of real people; the narrator does not appear except as witness. No maps with words.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct1101",
+  "at": 1,
+  "to": 1,
+  "alt": "트럭 세 대로 와서 전화국 앞에 선 무장 경비대",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.57,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Plaza de Cataluña, 3 May 1937, seen from across the square: three open lorries have pulled up before a large office building (the Telephone Exchange); uniformed armed police guards in plain grey-blue uniforms and caps with long rifles, without any badges, insignia or lettering jump down with rifles. At the upper windows, workers in shirtsleeves look down. Sunlit, distant, tense. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XI): looking back at 3-7 May 1937 in Barcelona: sunny May streets, barricades of paving-stones, shutters down; the Telephone Exchange is a large building on the Plaza de Cataluña; police guards come in lorries ('three lorry-loads of armed Civil Guards', in fact Assault Guards); newspapers and posters are drawn only as blank grey or coloured shapes, no words, no faces of real people; the narrator does not appear except as witness. No maps with words.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.2,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1102",
+  "at": 2,
+  "to": 2,
+  "alt": "경찰의 공격이라 여긴 것에 맞서 바리케이드 뒤에 선 노동자들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Behind a barricade of paving-stones in a working-class street: a few workers in overalls and shirtsleeves with old rifles keep watch over the top, tired and wary, a loaf and an empty tin beside them. Afternoon light, empty street beyond. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XI): looking back at 3-7 May 1937 in Barcelona: sunny May streets, barricades of paving-stones, shutters down; the Telephone Exchange is a large building on the Plaza de Cataluña; police guards come in lorries ('three lorry-loads of armed Civil Guards', in fact Assault Guards); newspapers and posters are drawn only as blank grey or coloured shapes, no words, no faces of real people; the narrator does not appear except as witness. No maps with words.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.2,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1103",
+  "at": 3,
+  "to": 3,
+  "alt": "탁자에 펼쳐진 엇갈린 신문들, 글자 없는 회색 단",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A table under a plain lamp: several newspapers lie spread and overlapping, their columns drawn only as grey bars and blank blocks (no words, no pictures, no mastheads), one folded over another. Night, still life, the rest of the room dark. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XI): looking back at 3-7 May 1937 in Barcelona: sunny May streets, barricades of paving-stones, shutters down; the Telephone Exchange is a large building on the Plaza de Cataluña; police guards come in lorries ('three lorry-loads of armed Civil Guards', in fact Assault Guards); newspapers and posters are drawn only as blank grey or coloured shapes, no words, no faces of real people; the narrator does not appear except as witness. No maps with words.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.2,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1104",
+  "at": 4,
+  "to": 4,
+  "alt": "해 질 무렵, 창살 낀 감옥 창 아래의 빈 거리",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.55,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk in a Barcelona street: the blank stone wall of a prison building with small barred windows high up, a closed iron door; the street empty, a single lamp just lit. Quiet and cold. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source XI): looking back at 3-7 May 1937 in Barcelona: sunny May streets, barricades of paving-stones, shutters down; the Telephone Exchange is a large building on the Plaza de Cataluña; police guards come in lorries ('three lorry-loads of armed Civil Guards', in fact Assault Guards); newspapers and posters are drawn only as blank grey or coloured shapes, no words, no faces of real people; the narrator does not appear except as witness. No maps with words.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.1,
+    0.8,
+    0.7
+   ]
+  }
+ }
+]

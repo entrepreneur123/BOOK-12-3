@@ -1,0 +1,163 @@
+{
+ "_note": "『카탈루냐 찬가』(George Orwell, Homage to Catalonia, 1938, 원작 14장 = 앱 14장) 삽화 고정 묘사(그림 세션용). en을 프롬프트에 글자 그대로 넣는다. src는 원작 근거(괄호 안은 원작 장 번호), chosen은 원문에 없어 같은 사람으로 보이게 한 번 정한 것. 모든 얼굴은 단순하게(사진 같지 않게), 오웰·그 아내·코프 등 실존 인물의 사진을 닮게 그리지 않는다(콧수염 같은 오웰 사진의 특징을 주지 않음). 깃발·벽·포스터·신문·지도·신분증·소총의 찍힌 표시에는 글자·숫자·문장(紋章)·망치와 낫·갈고리십자가를 넣지 않는다(no letters). 폭력(부상·죽음·폭탄·목의 총상·J.C.I. 아이들·불탄 교회)은 멀리서·그늘·실루엣·뒤의 정적으로, 피 묘사 없음. 'Civil Guards'는 오웰의 정오표대로 실제로는 Assault Guards이므로 그림에서는 표지 없는 제복 경찰로만 그린다.",
+ "narrator": {
+  "en": "the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness",
+  "src": "Even a man as tall as I am cannot wear a long Mauser down his trouser-leg without discomfort (X) / I was old enough to remember the Great War (II, '세계대전을 기억할 만한 나이') / I had come to Spain with some notion of writing newspaper articles (I)",
+  "chosen": "The text gives height only ('as tall as I am'). Age mid-thirties (Orwell was 33), hair colour and clean-shaven face chosen neutrally; deliberately no moustache and no resemblance to photographs of Orwell. At the front he is unshaven (see continuity lines), but the base face stays the same."
+ },
+ "narrator_civil_1936": {
+  "en": "in plain civilian clothes, a worn tweed jacket, grey flannel trousers and an open-necked shirt",
+  "src": "the day before I joined the militia (I)",
+  "chosen": "Used only in 1장 문단 0~2, before uniforms were issued ('By degrees they were issuing the recruits with uniforms', I). Cut of the clothes chosen."
+ },
+ "narrator_militia": {
+  "en": "wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat",
+  "src": "Practically everyone in the army wore corduroy knee-breeches ... Some wore puttees ... Everyone wore a zipper jacket, but some of the jackets were of leather ... nearly every man wore a red or red and black handkerchief round his throat (I) / my new leather cartridge-boxes (I) / My leather jacket was in tatters, my woollen cap had lost its shape (IX)",
+  "chosen": "Leather jacket and woollen cap are his own (IX); red handkerchief colour chosen (red, not red-and-black, so it reads differently from the Anarchist youths in 10장). No party badge on the cap (badges would carry letters). Leather cartridge-boxes only where a spec names them (1장 문단 11) or at the front."
+ },
+ "narrator_winter": {
+  "en": "bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap",
+  "src": "I was wearing a thick vest and pants, a flannel shirt, two pull-overs, a woollen jacket, a pigskin jacket, corduroy breeches, puttees, thick socks, boots, a stout trench-coat, a muffler, lined leather gloves, and a woollen cap. Nevertheless I was shivering like a jelly (III)",
+  "chosen": "Used for the winter mountain chapters 3~4 (January–mid February 1937). Trench-coat colour: drab khaki-brown."
+ },
+ "narrator_sling": {
+  "en": "his left arm in a white cloth sling, the hand bandaged",
+  "src": "Towards the end of March I got a poisoned hand that had to be lanced and put in a sling (VI) / While my arm was in the sling I spent several blissful days wandering (VI)",
+  "chosen": "The text does not say which hand; left chosen once and kept (6장 문단 5~6 only)."
+ },
+ "narrator_scarecrow": {
+  "en": "back from 115 days at the front and looking like a scarecrow: his leather jacket in tatters, his woollen cap out of shape and sliding over one eye, his boots worn to splayed-out uppers, dirty and unshaven",
+  "src": "I was conscious of looking like a scarecrow. My leather jacket was in tatters, my woollen cap had lost its shape and slid perpetually over one eye, my boots consisted of very little beyond splayed-out uppers ... we were dirty and unshaven (IX)",
+  "chosen": "9장 문단 1~3 (arrival). From 9장 문단 4 on he has washed and shaved but still wears the worn militia clothes (chosen); new boots never come ('there were no boots in the whole Spanish army big enough for my feet', IX)."
+ },
+ "narrator_wounded": {
+  "en": "pale and weak, a white field bandage wound round his neck, his right arm hanging limp or in a sling",
+  "src": "our stretcher-bearer, had brought a bandage ... the bullet had gone clean through my neck (XII) / my right arm was paralysed (XII) / my arm in a sling (XII) / my voice had disappeared almost completely (XII)",
+  "chosen": "12장 문단 5~7. Never show the wound itself or any blood: only the clean bandage."
+ },
+ "narrator_convalescent": {
+  "en": "thin and weak after his wound, a small white dressing at the front of his neck, his voice gone so that he speaks only in a whisper",
+  "src": "I was extremely weak, my voice was gone, seemingly for good (XIII) / For about two months I could not speak much above a whisper (XII)",
+  "chosen": "13장. The small dressing (rather than a full bandage, about a month after the wound) is chosen; still in his worn militia clothes when travelling to the front for discharge (13장 문단 2)."
+ },
+ "narrator_hiding": {
+  "en": "dressed to look like a respectable English visitor: a plain dark civilian jacket and trousers, a collar and tie, polished shoes",
+  "src": "By night we were criminals, but by day we were prosperous English visitors ... a shave, a bath, and a shoe-shine do wonders with your appearance. The safest thing at present was to look as bourgeois as possible (XIV)",
+  "chosen": "14장 only (in 13장 he arrives from the front in his militia clothes and goes into hiding the same night, so 13장 keeps narrator_militia). The text does not say when or how he changed clothes; at night (long grass) the same clothes, rumpled. Not shabby: the text says he deliberately looked bourgeois."
+ },
+ "wife": {
+  "en": "the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness",
+  "src": "this time my wife was in Barcelona (VI) / my wife was sitting in the lounge. She got up and came towards me in what struck me as a very unconcerned manner (XIII)",
+  "chosen": "The book never names or describes her. Everything about her look is chosen, neutral, and must not resemble photographs of any real person."
+ },
+ "kopp": {
+  "en": "Georges Kopp, a stout Belgian militia commander in his late thirties with a plump, fresh-coloured face and a thick neck with fat folds at the back, in a neat officer's tunic, breeches and boots",
+  "src": "Georges Kopp, the stout Belgian _commandante_, was riding a black horse (II) / Even the fat folds at the back of his neck were pale (VII) / His plump fresh-coloured face looked much as usual, and in that filthy place he had kept his uniform neat and had even contrived to shave (XIV)",
+  "chosen": "Age and tunic cut chosen. No cap unless the spec says so."
+ },
+ "kopp_stick": {
+  "en": "a walking stick cocked behind his back",
+  "src": "Kopp glanced out of the window, cocked his stick behind his back, said: 'Let us investigate,' (X)",
+  "chosen": "10장 only."
+ },
+ "benjamin": {
+  "en": "Benjamin, a short young militia captain of about twenty-five with stiff black hair and a pale, eager, very dirty face, in a militia zipper jacket and corduroy breeches",
+  "src": "known to everyone as Benjamin, and by birth a Polish Jew, but speaking French as his native language ... He was a short youth of about twenty-five, with stiff black hair and a pale eager face which at this period of the war was always very dirty (II)",
+  "chosen": "Clothes chosen (the general militia look). No ethnic caricature of any kind."
+ },
+ "williams": {
+  "en": "Williams, the other English militiaman, a man of about thirty of medium build with dark hair, in the militia multiform",
+  "src": "Williams, the other English militiaman (I) / Williams, with a damaged leg (XIII)",
+  "chosen": "Not described in the text; age, build and hair chosen neutrally."
+ },
+ "williams_wife": {
+  "en": "Williams's Spanish wife, a gentle, dark-eyed young woman, visibly expecting a baby, in a plain dark dress",
+  "src": "a Spanish girl, the wife of Williams ... She was a gentle, dark-eyed, intensely feminine creature ... At this time she was carrying a baby (I)",
+  "chosen": "Dress chosen."
+ },
+ "ramon": {
+  "en": "Ramón, Williams's young Spanish brother-in-law, slight and dark-haired, in a zipper jacket and corduroy breeches",
+  "src": "including one Spaniard (Ramon, Williams's brother-in-law) (IV) / young Ramon is snoring with his nose flattened between my shoulder-blades (VIII)",
+  "chosen": "Build, hair and clothes chosen."
+ },
+ "smillie": {
+  "en": "Bob Smillie, a strongly built young Scot of about twenty with short brown hair, in the militia multiform",
+  "src": "Bob Smillie--the grandson of the famous miners' leader (IV) / Bob Smillie was only twenty-two years old and physically he was one of the toughest people I have met (XIV)",
+  "chosen": "Hair colour chosen. In 7장 the source says 'the blood streaming down his face': draw his face in shadow, no blood."
+ },
+ "italian": {
+  "en": "a tough-looking Italian militiaman of twenty-five or six with reddish-yellow hair and powerful shoulders, a peaked leather cap pulled fiercely over one eye, in a militia zipper jacket",
+  "src": "He was a tough-looking youth of twenty-five or six, with reddish-yellow hair and powerful shoulders. His peaked leather cap was pulled fiercely over one eye. He was standing in profile to me, his chin on his breast, gazing with a puzzled frown at a map (I)",
+  "chosen": "Zipper jacket from the general militia dress (I). Face: candour and ferocity, a puzzled frown, simply drawn."
+ },
+ "lieutenant": {
+  "en": "the drill lieutenant, a stout, fresh-faced, pleasant young officer in a plain militia officer's jacket",
+  "src": "The lieutenant who instructed us was a stout, fresh-faced, pleasant young man who had previously been a Regular Army officer (I)",
+  "chosen": "Jacket chosen; no rank badges with letters."
+ },
+ "jorge": {
+  "en": "Jorge Roca, the militia battalion commander, a Spaniard in his thirties, dark-haired, in militia clothes with a pair of wire-cutters",
+  "src": "Jorge Roca, our battalion commander (VII) / He had our only pair of wire-cutters (VII, Jorge)",
+  "chosen": "Not described; age and hair chosen. Only seen at night in 7장, mostly as a dark shape."
+ },
+ "mcnair": {
+  "en": "John McNair, the I.L.P. representative in Barcelona, a middle-aged Scot in a dark civilian suit",
+  "src": "John McNair, the I.L.P. representative in Barcelona (X)",
+  "chosen": "Not described; age and suit chosen."
+ },
+ "cottman": {
+  "en": "Stafford Cottman, an English boy of eighteen, slim, in a worn civilian jacket",
+  "src": "Stafford Cottman, a boy of eighteen (XIII)",
+  "chosen": "Build and jacket chosen."
+ },
+ "militia_boys": {
+  "en": "militia boys of sixteen or seventeen from the Barcelona back streets in ragged, mismatched militia clothes: corduroy breeches, zipper jackets of different colours and materials, assorted caps, red or red-and-black handkerchiefs round their throats",
+  "src": "boys of sixteen or seventeen from the back streets of Barcelona (I) / The kinds of cap were about as numerous as their wearers ... nearly every man wore a red or red and black handkerchief round his throat (I) / this mob of ragged children carrying worn-out rifles (II)",
+  "chosen": "Ordinary Spanish boys, each face different; no caricature."
+ },
+ "guards": {
+  "en": "uniformed armed police guards in plain grey-blue uniforms and caps with long rifles, without any badges, insignia or lettering",
+  "src": "tall men in grey or blue uniforms, with long rifles slung over their shoulders (X, Valencia guards) / Should be 'Assault Guards' all the way through (X, errata footnote)",
+  "chosen": "One plain grey-blue uniform for all guards (Barcelona and Valencia) so the reader sees simply 'the police'."
+ },
+ "mauser": {
+  "en": "a long, rusty 1896 German Mauser bolt-action rifle with a worn wooden stock (no readable marks)",
+  "src": "It was a German Mauser dated 1896--more than forty years old! It was rusty, the bolt was stiff, the wooden barrel-guard was split (II)",
+  "chosen": "The date stamp is never drawn as readable numbers."
+ },
+ "militia_column": {
+  "en": "a straggling P.O.U.M. militia column of men and boys in mismatched clothes, corduroy breeches and zipper jackets, carrying old rifles and blanket rolls",
+  "src": "A militia column at that time was an extraordinary-looking rabble (I) / The _centuria_, eighty men and several dogs, wound raggedly up the road (II)",
+  "chosen": "Blanket rolls chosen ('most of the men had only one blanket', III)."
+ },
+ "red_flag": {
+  "en": "a plain red flag with no letters, symbols or emblems",
+  "src": "beside the red flag (II) / draped with red flags (I)",
+  "chosen": "No letters or emblems on any flag."
+ },
+ "redblack_flag": {
+  "en": "a plain Anarchist flag divided diagonally into red and black halves, with no letters, symbols or emblems",
+  "src": "the red and black flag of the Anarchists (I)",
+  "chosen": "Diagonal division (the usual form); no letters."
+ },
+ "fascist_flag": {
+  "en": "a small plain flag of red-yellow-red stripes with no emblem",
+  "src": "the tiny outline of a parapet and a red-and-yellow flag--the Fascist position (II) / the Fascists generally flew the monarchist flag (red-yellow-red) (III)",
+  "chosen": "Plain stripes only, no emblem."
+ },
+ "catalan_flag": {
+  "en": "a plain Catalan flag of four red stripes on yellow, with no emblem",
+  "src": "They had hauled down their red flag and hoisted the Catalan national flag (X)",
+  "chosen": "Stripes only."
+ },
+ "position": {
+  "en": "a hilltop militia position: a low parapet partly of sand-bags and partly of lumps of grey limestone, loopholes, and dug-outs burrowing into the ground like rat-holes, with litter of tins round about",
+  "src": "a parapet that was partly sand-bags and partly lumps of limestone ... dug-outs running into the ground like rat-holes (II) / littered with tin cans and crusted with dung (III)",
+  "chosen": "Used for the mountain positions (2~4장); the Huesca plain trenches (6~8, 12장) are earth trenches with sand-bag parapets on flat ground."
+ },
+ "huesca": {
+  "en": "Huesca seen across the plain about four kilometres away, a small compact town of pale buildings glittering small and clear like a city of dolls' houses",
+  "src": "Four kilometres from our new trenches Huesca glittered small and clear like a city of dolls' houses (IV)",
+  "chosen": "No recognisable real landmarks drawn in detail; a small tower may rise among the roofs (church bells are mentioned in VI)."
+ }
+}
