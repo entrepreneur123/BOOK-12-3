@@ -1,0 +1,142 @@
+[
+ {
+  "id": "f10800",
+  "at": 0,
+  "to": 0,
+  "alt": "낮의 거리, 젊어진 파우스트가 내민 팔을 뿌리치고 지나가는 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A street of an old German town of the sixteenth century in daylight: half-timbered gabled houses, cobbles, and the portal of a large church at the end of the street. On the left Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) has just offered his arm with a bow; on the right Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) walks past him, eyes cast down, drawing her arm away. Both fairly small in the long street. Wide view. Draw only the people and things named here; no other people.",
+  "check": "8장부터 파우스트는 젊은 모습(마녀의 약). »Faust. Margarete vorübergehend.« 그레트헨은 고해하고 성당에서 나오던 길(»Als du jüngst aus dem Dom gegangen«, »Sie kam von ihrem Pfaffen«) → 거리 끝에 성당 정문. 시각은 원전에 없음 → 낮(가정).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust. Margarete vorübergehend.« »Mein schönes Fräulein, darf ich wagen, Meinen Arm und Geleit Ihr anzutragen?« »Bin weder Fräulein, weder schön, Kann ungeleitet nach Hause gehn.«"
+ },
+ {
+  "id": "f10801",
+  "at": 1,
+  "to": 1,
+  "alt": "같은 거리에서 메피스토펠레스를 다그치는 젊은 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.1,
+    0.18,
+    0.46,
+    0.85
+   ]
+  },
+  "scene": "A street of an old German town of the sixteenth century in daylight: half-timbered gabled houses, cobbles, and the portal of a large church at the end of the street. Closer: on the left Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) urges with a demanding gesture; on the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) shrugs, glancing towards the church. Gretchen is gone. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "구도: 파우스트 왼쪽(다그침), 메피스토 오른쪽. 그레트헨은 이미 가고 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hör, du mußt mir die Dirne schaffen!« »Über die hab ich keine Gewalt!«"
+ },
+ {
+  "id": "f10802",
+  "at": 2,
+  "to": 2,
+  "alt": "저녁 어스름의 작고 깨끗한 방에서 땋은 머리를 묶어 올리는 그레트헨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Evening twilight in Gretchen's room, the last soft light at the window. Gretchen's small, clean room: a bed with a curtain, a leather armchair beside the bed, a clothes chest (wardrobe) that locks, a small mirror, a table with a cloth, sand strewn on the floor, a window. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) stands by the window braiding her plaits and pinning them up, lost in thought. Wide view, the figure fairly small in the tidy room. Draw only the people and things named here; no other people.",
+  "check": "»Ein kleines reinliches Zimmer« »MARGARETE (ihre Zöpfe flechtend und aufbindend.)« 어스름: »Willkommen, süßer Dämmerschein«. 어머니는 그리지 않는다. 파우스트의 감탄은 다음 그림(빈 방).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Abend. Ein kleines reinliches Zimmer« »MARGARETE (ihre Zöpfe flechtend und aufbindend.)« »Willkommen, süßer Dämmerschein, Der du dies Heiligtum durchwebst!«"
+ },
+ {
+  "id": "f10803",
+  "at": 3,
+  "to": 3,
+  "alt": "어스름의 빈 방, 침대 곁 가죽 의자에 앉아 침대 휘장을 들추는 젊은 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Evening twilight in Gretchen's room, the last soft light at the window, a little darker. Gretchen's small, clean room: a bed with a curtain, a leather armchair beside the bed, a clothes chest (wardrobe) that locks, a small mirror, a table with a cloth, sand strewn on the floor, a window. Gretchen is not there. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) sits in the leather armchair beside the bed and lifts one corner of the bed curtain, his face moved. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Er hebt einen Bettvorhang auf.« »auf den ledernen Sessel am Bette«. 탁자 보·모래 바닥은 방 묘사대로. 메피스토는 망을 보러 나가 있음(그리지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»O liebe Hand! so göttergleich! Die Hütte wird durch dich ein Himmelreich.« »Armsel’ger Faust! ich kenne dich nicht mehr.«"
+ },
+ {
+  "id": "f10804",
+  "at": 4,
+  "to": 4,
+  "alt": "밤, 등불을 들고 들어와 답답하다며 창을 여는 그레트헨",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in Gretchen's room, dark outside the window, lit only by the small lamp she carries. Gretchen's small, clean room: a bed with a curtain, a leather armchair beside the bed, a clothes chest (wardrobe) that locks, a small mirror, a table with a cloth, sand strewn on the floor, a window, the clothes chest shut and locked. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) sets down the lamp and opens the window, fully dressed, with an uneasy look. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»MARGARETE (mit einer Lampe.) Es ist so schwül, so dumpfig hie (sie macht das Fenster auf)«. 보석 상자는 이미 잠긴 옷장 안(»Er stellt das Kästchen in den Schrein und drückt das Schloß wieder zu«) → 보이지 않음. 옷 벗는 모습은 그리지 않는다(옷을 입은 채). 노래 속 툴레의 왕·잔은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Er stellt das Kästchen in den Schrein und drückt das Schloß wieder zu.)« »MARGARETE (mit einer Lampe.) Es ist so schwül, so dumpfig hie (sie macht das Fenster auf)«"
+ },
+ {
+  "id": "f10805",
+  "at": 5,
+  "to": 5,
+  "alt": "등불 곁 작은 거울 앞에서 첫 보석 상자의 목걸이를 걸어 보는 그레트헨",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night in Gretchen's room, lamplight. Gretchen's small, clean room: a bed with a curtain, a leather armchair beside the bed, a clothes chest (wardrobe) that locks, a small mirror, a table with a cloth, sand strewn on the floor, a window, the clothes chest standing open. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) stands before the small mirror wearing a heavy gold necklace; on the table beside the lamp lies the first jewel box, open, a little key hanging on its ribbon, earrings and chains glinting in it. Wide view. Draw only the people and things named here; no other people.",
+  "check": "첫 번째 보석 상자: »Da hängt ein Schlüsselchen am Band« »Ein Schmuck! Mit dem könnt eine Edelfrau Am höchsten Feiertage gehn.« »(Sie putzt sich damit auf und tritt vor den Spiegel.)« 이 상자는 6문단에서 신부가 가져간다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Sie eröffnet den Schrein, ihre Kleider einzuräumen, und erblickt das Schmuckkästchen.)« »Da hängt ein Schlüsselchen am Band« »(Sie putzt sich damit auf und tritt vor den Spiegel.)«"
+ },
+ {
+  "id": "f10806",
+  "at": 6,
+  "to": 6,
+  "alt": "산책길을 생각에 잠겨 서성이는 파우스트에게 씩씩대며 다가오는 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A tree-lined walk outside the town, plain daylight (time of day not given). Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) paces up and down in thought on the left; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) strides up from the right, furious, gesturing. Both small on the long path. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Faust in Gedanken auf und ab gehend. Zu ihm Mephistopheles.« 첫 보석은 신부가 가져감(»Die Kirche hat einen guten Magen«) — 어머니·신부는 이야기 속에만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust in Gedanken auf und ab gehend. Zu ihm Mephistopheles.« »Ich möcht mich gleich dem Teufel übergeben, Wenn ich nur selbst kein Teufel wär!«"
+ }
+]

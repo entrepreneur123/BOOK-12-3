@@ -1,0 +1,142 @@
+[
+ {
+  "id": "f10400",
+  "at": 0,
+  "to": 0,
+  "alt": "부활절 날, 성문 밖으로 쏟아져 나오는 온갖 나들이객",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Easter day in early spring, a clear sky, bare fields just greening with very few flowers, the river freed from ice. Wide view of an old walled German town of the sixteenth century with a dark arched town gate in its wall. Out of the gate stream walkers of every kind, all small figures: journeymen arguing which way to go, students following housemaids in their Sunday best, burghers in dark coats, and a few soldiers marching past singing. Beyond the fields a river with a few small coloured boats. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Spaziergänger aller Art ziehen hinaus.« 직공·대학생·하녀·시민·병사는 원전의 무리 그대로. 터키 전쟁은 말로만 → 그리지 않는다. 파우스트·바그너는 다음 문단부터.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vor dem Tor« »Spaziergänger aller Art ziehen hinaus.« »Wenn hinten, weit, in der Türkei, Die Völker aufeinander schlagen.«"
+ },
+ {
+  "id": "f10401",
+  "at": 1,
+  "to": 1,
+  "alt": "언덕에서 돌아본 성문과 쏟아져 나오는 사람들, 녹은 강과 먼 산을 바라보는 파우스트와 바그너",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Easter day in early spring, a clear sky, bare fields just greening with very few flowers, the river freed from ice. On a low hill in the foreground, seen from behind and the side, Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) and Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap) look back over the fields: below, the dark gate of an old walled German town of the sixteenth century with a dark arched town gate in its wall pours out a stream of tiny bright-clothed people; streams and the river run free of ice; far off, rugged grey mountains where the last winter has withdrawn. The two figures small. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Vom Eise befreit sind Strom und Bäche« »Der alte Winter, in seiner Schwäche, Zog sich in rauhe Berge zurück.«. 꽃은 드묾(»Doch an Blumen fehlt’s im Revier«) → 차려입은 사람들이 색을 맡는다. 바그너는 밤 옷이 아니라 낮의 학자 옷.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vom Eise befreit sind Strom und Bäche Durch des Frühlings holden, belebenden Blick;« »Hier bin ich Mensch, hier darf ich’s sein!«"
+ },
+ {
+  "id": "f10402",
+  "at": 2,
+  "to": 2,
+  "alt": "보리수 아래 농부들의 춤, 술 단지를 바치는 늙은 농부와 파우스트",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Easter day in early spring, a clear sky, bare fields just greening with very few flowers, the river freed from ice. A big linden tree on the green outside the town; under it peasants dance in a ring to a fiddle; a shepherd dressed up in a bright jacket with ribbons and a wreath swings a girl in a plain dress by the arm. In front, an old white-haired peasant holds out a full earthenware jug to Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap), with Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap) beside him; villagers gather round. Figures small. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Bauern unter der Linde. Tanz und Gesang.« »Der Schäfer putzte sich zum Tanz, Mit bunter Jacke, Band und Kranz« »ALTER BAUER.« »So nehmet auch den schönsten Krug«. 열병 이야기는 회상 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bauern unter der Linde. Tanz und Gesang.« »Der Schäfer putzte sich zum Tanz, Mit bunter Jacke, Band und Kranz,« »Dem Helfer half der Helfer droben.«"
+ },
+ {
+  "id": "f10403",
+  "at": 3,
+  "to": 3,
+  "alt": "사람들에게서 벗어나 언덕 위 바위 곁에 앉은 파우스트와 곁에 선 바그너",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Easter day in early spring, a clear sky, bare fields just greening with very few flowers, the river freed from ice, the afternoon moving on. A few steps further up the slope stands a large grey stone; Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) sits on it, looking down, his face heavy; Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap) stands beside him. Far below on the green, tiny figures of the crowd throw their caps in the air. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Nur wenig Schritte noch hinauf zu jenem Stein, Hier wollen wir von unsrer Wandrung rasten.« »Die Mützen fliegen in die Höh;« 아버지의 ‘검은 부엌’·연금술은 회상 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nur wenig Schritte noch hinauf zu jenem Stein,« »Der Menge Beifall tönt mir nun wie Hohn.« »Ich habe selbst den Gift an Tausende gegeben.«"
+ },
+ {
+  "id": "f10404",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁 해의 붉은 빛 속에 반짝이는 숲 속 오두막들을 가리키는 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same Easter day at sunset: the sun low in the west, a warm red-gold evening glow. From the hilltop Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap), standing, points towards the setting sun; Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap) beside him. Below, small cottages surrounded by green woods shimmer in the evening light. The two figures small against the large sky. Wide view. Draw only the people and things named here; no other people.",
+  "check": "해 질 녘: »Betrachte, wie in Abendsonne-Glut Die grünumgebnen Hütten schimmern.« 종달새·독수리·두루미는 가정의 말(»wenn …«) → 그리지 않는다. 날개 달린 파우스트도 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Betrachte, wie in Abendsonne-Glut Die grünumgebnen Hütten schimmern.« »Vor mir den Tag und hinter mir die Nacht, Den Himmel über mir und unter mir die Wellen.«"
+ },
+ {
+  "id": "f10405",
+  "at": 5,
+  "to": 5,
+  "alt": "해가 진 뒤 언덕길에서 이야기하는 파우스트와 바그너",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.12,
+    0.2,
+    0.48,
+    0.82
+   ]
+  },
+  "scene": "Just after sunset on the same day, the sky fading from rose to grey. On the hill path, closer: on the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap), speaking, a hand pressed to his chest; on the right Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap), listening, a little shocked. Fields and the town far below in the dusk. Wide view, the two figures fairly large. Draw only the people and things named here; no other people.",
+  "check": "해 지고 어스름(다음 문단에서 »Ergraut ist schon die Welt«). 구도: 파우스트 왼쪽(말하는 사람), 바그너 오른쪽. 마법 외투·정령은 말뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Von Buch zu Buch, von Blatt zu Blatt!« »Zwei Seelen wohnen, ach! in meiner Brust, Die eine will sich von der andern trennen;«"
+ },
+ {
+  "id": "f10406",
+  "at": 6,
+  "to": 6,
+  "alt": "잿빛 어스름과 안개 속, 밭과 그루터기 사이를 큰 원을 그리며 다가오는 검은 푸들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Grey dusk of the same day: the world gone grey, the air cold, mist settling over the fields. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) has stopped on the path and stares into the distance; Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a plain dark scholar's gown and cap) stands beside him. Across the sown field and the stubble a black poodle runs towards them in a wide snail-shell spiral. No flame anywhere. Wide view, all figures small. Draw only the people and things named here; no other people.",
+  "check": "»Ergraut ist schon die Welt, Die Luft gekühlt, der Nebel fällt!« »Siehst du den schwarzen Hund durch Saat und Stoppel streifen?« 불꽃 소용돌이(»Feuerstrudel«)는 파우스트만 보는 것이고 바그너는 »Ich sehe nichts als einen schwarzen Pudel« → 불은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ergraut ist schon die Welt, Die Luft gekühlt, der Nebel fällt!« »Siehst du den schwarzen Hund durch Saat und Stoppel streifen?« »Bemerkst du, wie in weitem Schneckenkreise Er um uns her und immer näher jagt?«"
+ }
+]

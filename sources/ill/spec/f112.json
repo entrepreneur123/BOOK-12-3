@@ -1,0 +1,142 @@
+[
+ {
+  "id": "f11200",
+  "at": 0,
+  "to": 0,
+  "alt": "발푸르기스의 밤, 늦게 뜬 붉은 달 아래 도깨비불을 따라 산길을 오르는 파우스트와 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Walpurgis night in the Harz mountains near Schierke and Elend: rocky slopes, birches and spruces, twisting roots like snakes across the path, a late, dim, waning red moon low in the sky. Up the rocky path climb Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side), leaning on a knotted walking stick, and Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot); ahead of them hovers a will-o'-the-wisp, a small wandering flame of pale light that lights their way. Trees seem to sweep past. Wide view, the figures small. Draw only the people and things named here; no other people.",
+  "check": "»Harzgebirg Gegend von Schierke und Elend« »Wie traurig steigt die unvollkommne Scheibe Des roten Monds mit später Glut heran« → 늦은 이지러진 붉은 달, 흐린 빛. »Knotenstock« 지팡이, »Irrlicht« 도깨비불. 도깨비불은 작은 떠도는 불빛(사람 모양 아님).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Genügt mir dieser Knotenstock.« »Wie traurig steigt die unvollkommne Scheibe Des roten Monds mit später Glut heran« »Erlaub, daß ich ein Irrlicht bitte!«"
+ },
+ {
+  "id": "f11201",
+  "at": 1,
+  "to": 1,
+  "alt": "폭풍이 몰아치는 산, 골짜기의 흐린 붉은 빛과 멀리 산꼭대기로 몰려가는 작은 마녀들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Walpurgis night in the Harz mountains near Schierke and Elend: rocky slopes, birches and spruces, twisting roots like snakes across the path, a late, dim, waning red moon low in the sky, and now a storm tearing through the trees. Deep in the gorge glimmers a murky glow like dawn (Mammon lighting his palace in the mountain). High on the far slopes, tiny, fully clothed witches in long skirts and hoods, far away, ride on broomsticks, sticks, pitchforks and goats towards the summit of the Brocken. In the foreground Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) grips Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) by the arm and pulls him aside towards the bushes by the path. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Ein morgenrötlich trüber Schein!« »Wie im Berg der Mammon glüht.« 바람(amb wind): »Wie rast die Windsbraut durch die Luft!« — 발푸르기스 폭풍 문단. 원전의 벗은 젊은 마녀(»nackt und bloß«)는 그리지 않는다 — 마녀는 모두 옷을 입고 작게, 멀리.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wie seltsam glimmert durch die Gründe Ein morgenrötlich trüber Schein!« »Wie rast die Windsbraut durch die Luft!« »Die Hexen zu dem Brocken ziehn,«"
+ },
+ {
+  "id": "f11202",
+  "at": 2,
+  "to": 2,
+  "alt": "산비탈에 줄지어 타오르는 수백 개의 모닥불, 고물 파는 마녀의 좌판과 지나가는 릴리트",
+  "tr": "slide",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same Walpurgis night on a mountainside: a long row of bonfires burning up the slope, small clothed figures dancing, chattering, cooking and drinking around them. In the foreground a junk-dealing witch (an old woman in ragged dark clothes) sits behind a stall of old knives, cups and trinkets. Past it walks Lilith, a pale woman with very long, beautiful loose hair, in a long dark gown. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) leads Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) by the arm. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "»Ein Hundert Feuer brennen in der Reihe Man tanzt, man schwatzt, man kocht, man trinkt, man liebt« → fx embers, amb fire. »TRÖDELHEXE.« 좌판. 릴리트: 아름다운 머리칼(»Nimm dich in acht vor ihren schönen Haaren«), 옷을 입힘. 정상의 악마(사탄)는 그리지 않는다. 마녀·사람 모두 옷을 입힌다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein Hundert Feuer brennen in der Reihe Man tanzt, man schwatzt, man kocht, man trinkt, man liebt« »Daß in der großen Welt man kleine Welten macht.« »Lilith ist das.«"
+ },
+ {
+  "id": "f11203",
+  "at": 3,
+  "to": 3,
+  "alt": "모닥불 너머 멀리 홀로 선 창백한 아가씨의 환영을 바라보는 파우스트",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.65,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same Walpurgis night among the bonfires, the dancers small and blurred behind. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) has stepped out of the dance and stands staring; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) beside him tugs at his sleeve. Far away, alone in the darkness, stands a pale, ghostly apparition resembling Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework), very pale, her eyes fixed and staring, moving slowly as if her feet were bound; a single thin red line around her throat. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Ein blasses, schönes Kind allein und ferne stehen« »Es ist ein Zauberbild, ist leblos, ein Idol.« »Ein einzig rotes Schnürchen … Nicht breiter als ein Messerrücken!« → 목의 붉은 줄은 가늘게만(상처·피 금지). 젊은 마녀와 붉은 쥐는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mephisto, siehst du dort Ein blasses, schönes Kind allein und ferne stehen?« »Fürwahr, es sind die Augen einer Toten,« »Wie sonderbar muß diesen schönen Hals Ein einzig rotes Schnürchen schmücken,«"
+ },
+ {
+  "id": "f11204",
+  "at": 4,
+  "to": 4,
+  "alt": "언덕 위 엉성한 막간극 무대의 요정들과 위에서부터 밝아 오는 구름과 안개",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same Walpurgis night on a hilltop: a small, rough stage of planks set up among rocks; on it and around it a crowd of tiny, indistinct fairy and spirit figures, and a little orchestra of small players with fiddles and pipes. Above, the trailing clouds and veils of mist are beginning to brighten from above. Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) and Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) watch from the side, small. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Walpurgisnachtstraum« »Oberons und Titanias goldne Hochzeit« »Intermezzo« 요정·정령은 작고 흐리게(누구인지 알아볼 필요 없음, 옷 입힘). 끝: »Wolkenzug und Nebelflor Erhellen sich von oben.«",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wolkenzug und Nebelflor Erhellen sich von oben. Luft im Laub und Wind im Rohr, Und alles ist zerstoben.«"
+ },
+ {
+  "id": "f11205",
+  "at": 5,
+  "to": 5,
+  "alt": "흐린 날의 들판에서 메피스토펠레스에게 울부짖는 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.1,
+    0.18,
+    0.46,
+    0.85
+   ]
+  },
+  "scene": "An overcast, dull grey day on an open field, low heavy clouds, flat empty land. On the left Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) cries out with both fists clenched; on the right Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands unmoved, arms folded. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Trüber Tag. Feld« »Faust. Mephistopheles.« 흐린 낮, 비는 없음. 구도: 파우스트 왼쪽(외치는 사람), 메피스토 오른쪽. 감옥의 그레트헨은 말뿐 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Trüber Tag. Feld« »Im Elend! Verzweifelnd!« »Sie ist die erste nicht.« »Drangen wir uns dir auf, oder du dich uns?«"
+ },
+ {
+  "id": "f11206",
+  "at": 6,
+  "to": 6,
+  "alt": "밤의 열린 들판, 처형대 바위 곁을 검은 말 두 마리를 타고 바람처럼 지나가는 두 사람",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Night on an open field, dark sky. Two black horses gallop past like the wind, carrying Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) and Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot). In the middle distance on a low mound stands a stone platform (the Rabenstein), around which a few vague, shadowy shapes float up and down and bow, too dim to make out. No gallows, no bodies. Wide view, riders small. Draw only the people and things named here; no other people.",
+  "check": "»Nacht, offen Feld« »Faust, Mephistopheles, auf schwarzen Pferden daherbrausend.« »Was weben die dort um den Rabenstein? … Schweben auf, schweben ab, neigen sich, beugen sich.« 처형 도구·시신 금지, 형체는 흐린 그림자만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust, Mephistopheles, auf schwarzen Pferden daherbrausend.« »Was weben die dort um den Rabenstein?« »Schweben auf, schweben ab, neigen sich, beugen sich.« »Vorbei! Vorbei!«"
+ }
+]

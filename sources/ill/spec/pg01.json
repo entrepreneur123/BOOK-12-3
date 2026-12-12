@@ -1,0 +1,143 @@
+[
+ {
+  "id": "pg0100",
+  "at": 0,
+  "to": 1,
+  "alt": "라탱 지구와 생마르소 사이, 가파른 뇌브생트주느비에브 거리 아래의 누런 하숙집",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.6
+  ],
+  "shots": {
+   "1": [
+    0.45,
+    0.3,
+    1.0,
+    0.98
+   ]
+  },
+  "scene": "A grey, overcast day, late November 1819, cold and damp, in a forgotten quarter of Paris: the steep, silent rue Neuve-Sainte-Geneviève drops sharply downhill between gloomy old houses and high walls that look like prison walls; the paving stones are dry and grass grows along the foot of the walls; no carriage in sight. Near the bottom of the slope, standing at a right angle to the street with its front turned toward a little garden, is the Maison Vauquer boarding house: a three-storey house of rubble stone with mansard attics, washed a mean yellow, five small-paned windows on each floor with slatted shutters all raised to different heights, iron bars on the ground-floor side windows; in front, a small garden with a sanded path bordered by geraniums, oleanders and pomegranate trees in big blue-and-white faience pots, a flaking plaster statue of Cupid under an arch painted to look like green marble, ivy covering the neighbouring wall, espaliered fruit trees and vines, and at the far end a clump of lime trees over a round table painted green. In the street wall, a plain narrow gate with a small blank signboard above it. Far off above the roofs, the grey domes of the Val-de-Grâce and the Panthéon. No people in the street. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Seen from higher up the slope, the yellow house small in the lower right.",
+  "check": "1819년 11월 말(900–901행 ‘vers la fin du mois de novembre 1819’). 비탈 ‘par une pente si brusque et si rude que les chevaux la montent ou la descendent rarement’(51–53), 두 돔 54행, ‘les pavés sont secs ... l'herbe croît le long des murs ... les murailles y sentent la prison’(57–61). 정면은 거리가 아니라 작은 뜰 쪽(72–73 ‘La façade de la pension donne sur un jardinet ... tombe à angle droit sur la rue’). 간판 글자(79–81)는 쓰지 않음. 사람 없음.",
+  "s": [
+   [
+    0.72,
+    0.64
+   ]
+  ]
+ },
+ {
+  "id": "pg0102",
+  "at": 2,
+  "to": 2,
+  "alt": "기름 먹은 식탁보가 덮인 긴 식탁, 때 낀 판벽과 끈적한 찬장의 하숙집 식당",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Inside the boarding house on a grey morning, late November 1819, cold and damp, thin grey daylight through small-paned windows: the boarding-house dining room: walls panelled in wood with patches of grime, sticky sideboards with chipped, tarnished carafes and stacks of thick blue-rimmed plates, a pigeon-holed box for napkins, a little weather-house barometer with a monk figure, a tortoiseshell wall clock inlaid with brass, a green stove, Argand oil lamps, a long table covered with greasy oilcloth, rickety chairs, little foot-warmers, and a red-tiled floor. Everything worn, greasy and economical; the stove is cold. Through an open doorway, a glimpse of the next room, a small parlour with horsehair chairs, a round marble table and wallpaper printed with scenes of an old Greek tale, its stone fireplace cold and clean with two vases of artificial flowers. No people. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "냄새는 그리지 않음. 식당 물건 161–183행(‘toile cirée’ 175, ‘quinquets d'Argand’ 174, ‘poêle vert’ 173). 응접실 135–150행(‘étoffe de crin’, ‘marbre Sainte-Anne’, 텔레마코스 벽지 140–143, 늘 깨끗한 벽난로 146–148, ‘deux vases pleins de fleurs artificielles’ 148–149). 빛(흐린 아침)은 정함. 사람 없음.",
+  "s": []
+ },
+ {
+  "id": "pg0103",
+  "at": 3,
+  "to": 3,
+  "alt": "이른 아침, 슬리퍼를 끌며 식당에 들어서는 보케 부인과 서둘러 아침상을 차리는 실비",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "About seven in the morning, late November 1819, cold and damp, the first dim grey light in the boarding-house dining room with its long oilcloth-covered table, sticky sideboards and green stove. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn shuffles in from a side door, her false hair askew under her cap. At the sideboard Sylvie, the fat cook, a heavy woman in a coarse working dress, an apron and a plain kerchief cap; her features plain and simply drawn hurries to set out the boarders' breakfast: bowls of milk, bread, coffee pot. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘vers sept heures du matin’(189–190), ‘bonnet de tulle sous lequel pend un tour de faux cheveux mal mis ... pantoufles grimacées’(193–194), 실비가 서둘러 아침을 냄(224–225). 원전의 고양이는 이 문단에 없어 그리지 않음. 새벽빛은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0104",
+  "at": 4,
+  "to": 4,
+  "alt": "꼭대기 층 좁은 방, 낡은 프록코트 차림으로 법전을 펴 놓은 학생 라스티냐크",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "A grey late-November day, 1819, in Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls, under the sloping attic ceiling, grey light from a small window. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn sits at the little table over an open law book, pen in hand, lost in thought. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "4층(troisième) 학생 방, 법학생(249–252), 집에서 연 1,200프랑(252)·외모와 평소 옷(400–409). 방 가구는 원전에 없어 정함. 고리오는 같은 층이지만 이 그림에 없음.",
+  "s": []
+ },
+ {
+  "id": "pg0105",
+  "at": 5,
+  "to": 5,
+  "alt": "식물원 길을 회색 그림자처럼 걷는 푸아레, 그 팔에 기댄 초록 차양의 미쇼노 양",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "A grey, chilly late-autumn afternoon, 1819, in a long, straight alley of the Jardin des Plantes in Paris, bare trees and clipped hedges, a gravel path. Poiret, a shrivelled old retired clerk with a bulbous face and a scrawny turkey neck, in an old limp cap, holding a cane with a yellowed ivory knob, a faded frock coat with flapping skirts, almost empty knee breeches, blue stockings on shaky legs, a dirty white waistcoat and a crumpled coarse muslin shirt frill with a cord-like cravat; his features plain and simply drawn walks along like a grey shadow, offering his arm to Mademoiselle Michonneau, an old spinster, thin and angular as a skeleton, with a shrunken face and a cold, pale stare, wearing a dirty green taffeta eyeshade bound with brass wire over her tired eyes and a shawl with thin, drooping fringes over a dull, faded gown; her features plain and simply drawn. The two old boarders are small and stiff in the long empty alley. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "미쇼노 차양·숄(301–305), 푸아레 ‘s'étendre comme une ombre grise le long d'une allée au Jardin-des-Plantes’(322–323). 둘이 팔을 끼고 식물원에 가는 것은 1569–1571행(‘Poiret offrit son bras à mademoiselle Michonneau’). 계절(늦가을, 잎 진 나무)은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0106",
+  "at": 6,
+  "to": 6,
+  "alt": "집에서 가장 좋은 방, 쿠튀르 부인 곁에 앉은 창백한 빅토린",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "scene": "A pale grey day, late November 1819, cold and damp, in the best room of the boarding house on the first floor: cheap yellow calico curtains, varnished wooden armchairs, a small table. Madame Couture, an elderly widow, in a plain black gown and a white cap; her features plain and simply drawn sits by the window and lays a motherly hand on the arm of Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn, who sits beside her looking down, pale and patient. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "쿠튀르 부인과 빅토린이 2층(premier) 가장 좋은 방(232–234, 513–515). 방의 노란 옥양목 커튼·니스 칠 나무 안락의자는 고리오가 처음 들었을 때 꾸민 것(518–520행 ‘rideaux en calicot jaune, de fauteuils en bois verni’). 빅토린 외모 356–371. 아버지 집은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0107",
+  "at": 7,
+  "to": 7,
+  "alt": "자정 무렵, 혼자만 가진 열쇠로 하숙집 문을 여는 보트랭",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Near midnight, late November 1819, cold and damp, a dark, empty street outside the boarding house; the open lattice gate of the day has been replaced by a solid wooden night door in the garden wall. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat, wearing a wide-brimmed hat and carrying an iron walking cane; his features plain and simply drawn has just turned a key in the lock and is stepping in; his broad back and the iron cane are seen in the faint light. Darkness all around, the yellow house a dim shape behind the wall. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Dark night scene with very little light.",
+  "check": "‘A la nuit tombante, la porte à claire-voie est remplacée par une porte pleine’(95–96), ‘à rentrer vers minuit, à l'aide d'un passe-partout que lui avait confié madame Vauquer’(441–443). 모자·쇠 지팡이는 3372–3374행. 빛(희미함)은 원전에 없어 정함 — 가로등·달 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0108",
+  "at": 8,
+  "to": 8,
+  "alt": "열여덟 명의 저녁 식탁, 문 쪽 끝자리의 고리오 영감 머리 위에 떨어진 빛",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.72,
+   0.5
+  ],
+  "scene": "Evening, late November 1819, cold and damp, the boarding-house dining room lit by the yellow light of the Argand oil lamps, the windows black. At the long oilcloth-covered table about eighteen boarders and day-boarders eat in a dull, mechanical way, most of them indistinct in the dimness. Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn sits glancing shyly between Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn and Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn, neither of whom looks at her. At the bottom end of the table, near the serving door, sits old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn, keeping his hat on, alone in his thoughts; the strongest lamplight falls on his head, as if a painter had put all the light of the picture on him. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘les dix-huit convives’(2790–2791, 저녁엔 18명까지 269–271), 빅토린이 둘 사이에 남몰래 눈길(463–466), 고리오 자리는 ‘au bas bout de la table, près de la porte par laquelle on servait’(1699–1700), 식탁에서도 모자(1752–1754), ‘un peintre aurait ... fait tomber toute la lumière du tableau’(499–500). 아르강 램프 174행.",
+  "s": []
+ }
+]

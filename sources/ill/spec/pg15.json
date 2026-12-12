@@ -1,0 +1,98 @@
+[
+ {
+  "id": "pg1500",
+  "at": 0,
+  "to": 0,
+  "alt": "밤 아홉 시, 텅 빈 방의 끈 바닥 침상 위, 두 촛불 사이에 놓인 주검과 곁을 지키는 신부",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Nine o'clock at night, February 1820, Goriot's bare attic room, very dark. The body of the old man, covered with a sheet up to the chest, his face calm and at peace, lies on a webbed bed frame between two candles. A priest in a black cassock sits beside it on a straw chair, reading his breviary. Draw only what is named; no other people. Wide view, the figures fairly small in the space. Quiet, distant, no detail of death.",
+  "check": "‘Vers neuf heures du soir, le corps fut placé sur un fond sanglé, entre deux chandelles, dans cette chambre nue, et un prêtre vint s'asseoir auprès de lui’(9901–9904). 비앙숑이 가난한 이의 관에 넣는 것은 이튿날(9918) — 그리지 않음. 기도서는 정함.",
+  "s": []
+ },
+ {
+  "id": "pg1501",
+  "at": 1,
+  "to": 1,
+  "alt": "오후 세 시, 하숙집 문 앞 텅 빈 거리, 검은 천을 겨우 덮고 의자 두 개 위에 놓인 관",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "scene": "Three o'clock in the afternoon the next day, February 1820, a grey sky, the deserted rue Neuve-Sainte-Geneviève outside the narrow garden gate of the Maison Vauquer. A plain pauper's coffin, barely covered by a black cloth, rests on two chairs by the gate; beside it a cheap holy-water sprinkler stands untouched in a plate of silvered copper full of holy water. The gate is not even hung with black. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn has just come down the street and stops, holding back tears. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "문지기들의 말(9935–9938), 뉘싱겐이 쪽지를 불에 던짐(9944–9945), ‘Eugène revint vers trois heures ... il aperçut à cette porte bâtarde la bière à peine couverte d'un drap noir, posée sur deux chaises dans cette rue déserte. Un mauvais goupillon, auquel personne n'avait encore touché, trempait dans un plat de cuivre argenté plein d'eau bénite. La porte n'était pas même tendue de noir’(9946–9951).",
+  "s": []
+ },
+ {
+  "id": "pg1502",
+  "at": 2,
+  "to": 2,
+  "alt": "보케 부인 손에 들린 금테 메달, ‘어떻게 그걸 가져갔습니까?’",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "The same moment at the gate, grey afternoon, the coffin on its two chairs under the black cloth. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn stands holding a small round gold-rimmed medallion holding locks of very fine baby hair, hung on a thin chain braided of ash-blonde hair in her hand; Sylvie, the fat cook, a heavy woman in a coarse working dress, an apron and a plain kerchief cap; her features plain and simply drawn beside her shrugs. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn turns on them, indignant, reaching out for the medallion. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘il vit entre les mains de madame Vauquer le médaillon à cercle d'or où étaient les cheveux des deux filles. --Comment avez-vous osé prendre ça? ... --Pardi! fallait-il l'enterrer avec? répondit Sylvie, c'est en or’(9957–9962), 영구차가 오자 관을 열어 가슴에 얹음(9963–9966). 메달의 이름 글자는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1503",
+  "at": 3,
+  "to": 3,
+  "alt": "생테티엔뒤몽 성당의 낮고 어두운 작은 예배당, 관을 따라온 라스티냐크와 크리스토프뿐",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Late afternoon, February 1820, a small, low, dark side chapel in the church of Saint-Étienne-du-Mont, a few candles, old stone. The plain coffin stands on trestles. Two priests in surplices and a choirboy chant a short service. Behind the coffin stand only Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn and Christophe, the house servant, a sturdy young Savoyard in shirtsleeves, a coarse waistcoat and big heavy shoes; his features plain and simply drawn, Christophe with his cap in his hands. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Rastignac et Christophe accompagnèrent seuls, avec deux croque-morts, le char ... à Saint-Étienne-du-Mont’(9970–9975), ‘une petite chapelle basse et sombre’(9975–9976), 신부 둘·복사(9980–9987), 70프랑의 기도·20분(9985–9990), 크리스토프 ‘c'était un brave et honnête homme’(9983–9984). 촛불 수는 정함. 빈 문장 마차(9999)는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1504",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁 여섯 시 페르라셰즈, 흙 몇 삽 덮인 무덤 앞에 팔짱을 끼고 선 라스티냐크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "Six o'clock in the evening, February 1820, the cemetery of Père-Lachaise at dusk, the light failing, low clouds. Before a freshly filled grave stands Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn, arms folded, looking at the grave and then up at the clouds. Beside him Christophe, the house servant, a sturdy young Savoyard in shirtsleeves, a coarse waistcoat and big heavy shoes; his features plain and simply drawn is turning to go. Two gravediggers with their spades walk away among the tombs. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘A six heures’(10001), 딸들 집 하인들은 신부와 함께 사라짐(10002–10004), ‘deux fossoyeurs’ 팁, 크리스토프에게 20수를 빌림(10005–10009), ‘Le jour tombait, il n'y avait plus qu'un crépuscule’(10010), ‘Il se croisa les bras et contempla les nuages. Christophe le quitta’(10014–10015).",
+  "s": []
+ },
+ {
+  "id": "pg1505",
+  "at": 5,
+  "to": 5,
+  "alt": "홀로 묘지 높은 곳에 올라, 불빛이 켜지기 시작한 파리를 내려다보는 라스티냐크(뒷모습)",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Dusk, February 1820, the high ground of the cemetery of Père-Lachaise. Seen from behind, Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stands alone among the tombs, looking down over Paris spread out along both banks of the Seine, where the first lights are beginning to shine; in the distance, between the column of the Place Vendôme and the dome of the Invalides, his gaze rests on the fine quarters of the rich. Draw only what is named; no other people. Wide view, the figures fairly small in the space. The city large and wide, the young man a small dark figure.",
+  "check": "‘fit quelques pas vers le haut du cimetière et vit Paris tortueusement couché le long des deux rives de la Seine, où commençaient à briller les lumières. Ses yeux s'attachèrent presque avidement entre la colonne de la place Vendôme et le dôme des Invalides’(10015–10019), ‘A nous deux maintenant!’(10021–10022).",
+  "s": []
+ }
+]

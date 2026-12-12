@@ -1,0 +1,95 @@
+[
+ {
+  "id": "pg1000",
+  "at": 0,
+  "to": 0,
+  "alt": "1월 어느 저녁 식탁, ‘우리가 그 관리를 죽였나?’ 일어서며 묻는 비앙숑",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A winter evening in January 1820, the boarding-house dining room after dinner under the Argand oil lamps, plates and walnut shells on the oilcloth. Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn, rising from the table, bends toward Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn and asks his question half in jest; Rastignac, still seated, answers without smiling. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "사교계 생활·노름(5226–5260), 1월 말까지 하숙(5239), ‘Nous avons donc tué le mandarin? lui dit un jour Bianchon en sortant de table’(5290–5291), ‘Pas encore, répondit-il, mais il râle’(5293), 하숙인들이 호두를 먹음(5301).",
+  "s": []
+ },
+ {
+  "id": "pg1001",
+  "at": 1,
+  "to": 1,
+  "alt": "겨울 저녁 식당, 빅토린을 다정히 바라보는 라스티냐크, 문간에 나타난 보트랭",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "The same winter evening, January 1820, the boarding-house dining room under the oil lamps, the green stove warm. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn sits close to Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn at the table, looking at her tenderly; she answers with a shy smile and a nod. In the doorway behind them looms Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘si demain vous étiez riche et heureuse ... vous aimeriez encore le jeune homme pauvre’(5398–5400), 빅토린의 미소(5395–5396), 보트랭이 문간에 나타남(5415), 지폐 석 장(5439–5440)은 그리지 않음. 원전에는 쿠튀르 부인이 난롯가에서 졸며 뜨개질함(5377–5378)·보케 부인도 있으나 문단에 없어 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1002",
+  "at": 2,
+  "to": 3,
+  "alt": "햇볕 드는 식물원 외진 길의 벤치, 미쇼노와 푸아레에게 말하는 공도로",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {
+   "3": [
+    0.6,
+    0.2,
+    1.0,
+    0.8
+   ]
+  },
+  "scene": "A sunny winter afternoon, late January 1820, a lonely alley of the Jardin des Plantes, bare trees, sunlight on the gravel. On a bench in the sun sit Mademoiselle Michonneau, an old spinster, thin and angular as a skeleton, with a shrunken face and a cold, pale stare, wearing a dirty green taffeta eyeshade bound with brass wire over her tired eyes and a shawl with thin, drooping fringes over a dull, faded gown; her features plain and simply drawn and Poiret, a shrivelled old retired clerk with a bulbous face and a scrawny turkey neck, in an old limp cap, holding a cane with a yellowed ivory knob, a faded frock coat with flapping skirts, almost empty knee breeches, blue stockings on shaky legs, a dirty white waistcoat and a crumpled coarse muslin shirt frill with a cord-like cravat; his features plain and simply drawn, listening to Gondureau, a police chief disguised as a respectable retired man of private means, very neatly dressed in a plain dark coat and a round hat, watchful; his features plain and simply drawn, who leans toward them speaking low. Far away at the end of the alley, small, Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn walks by with books under his arm. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Deux jours après ... sur un banc, au soleil, dans une allée solitaire du Jardin-des-Plantes’(5563–5564), 트롱프라모르·자크 콜랭(5623, 5649), ‘Je vous remettrai un flacon’(5762, 미래형 — 이 자리에서 약병을 건네지 않음, 약병은 그날 밤 국장 사무실에서 받음 6459), 3천 프랑 흥정, 퀴비에 강의에서 돌아오던 비앙숑이 말을 엿들음(5801–5805). 원고 3문단은 ‘작은 병을 건넸다’고 적었으나 원전은 ‘주겠다’ → 약병 그리지 않음.",
+  "s": [
+   [
+    0.8,
+    0.5
+   ]
+  ]
+ },
+ {
+  "id": "pg1004",
+  "at": 4,
+  "to": 4,
+  "alt": "노래하며 들어온 보트랭, 달아나는 빅토린, 창백해진 라스티냐크",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same afternoon, the boarding-house dining room in grey daylight. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn has come in, cheerful and loud, still singing. Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn hurries out through the far door, flushed. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stands by the table, white and stricken, as if he saw a pool of blood before him. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘pendant la matinée’ 델핀 때문에 절망(5865), 한 시간째 빅토린과(5870), 보트랭의 노래 ‘Ma Fanchette est charmante’(5886), 빅토린이 달아남, ‘L'affaire est faite’(5904), ‘tremper ses mouillettes de pain beurré dans son café’(5907–5909), ‘tomba sur une chaise en pâlissant’(5925–5926) — 이 순간에는 고리오·비앙숑 등이 이미 들어와 있으므로(5916–5917) 그림은 빅토린이 달아나는 순간으로, 라스티냐크는 선 채 창백하게. 시간은 원전 ‘같은 날’ 낮.",
+  "s": []
+ },
+ {
+  "id": "pg1005",
+  "at": 5,
+  "to": 5,
+  "alt": "초라한 방 벽난로 위의 붉은 가죽 상자, 초를 켜 들고 비밀을 털어놓는 고리오",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "scene": "The same evening, late January 1820, Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls, untidy, lit only by a thin wax taper that old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn holds up, beaming with secret joy. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn paces with folded arms. On the mantelpiece stands a small box of red morocco leather stamped in gold with a coat of arms, holding a Breguet watch. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘allumait son rat-de-cave à une des lampes’(5935–5936), ‘sa pauvre chambre en désordre’(5954), ‘une boîte en maroquin rouge, sur laquelle étaient imprimées en or les armes de Rastignac’(5955–5957), 아르투아 거리 아파트 이야기(5960–5990), ‘Eugène était muet et se promenait, les bras croisés’(5953), ‘une montre de Breguet’(6015). 문장 무늬는 작게, 글자 없이.",
+  "s": []
+ }
+]

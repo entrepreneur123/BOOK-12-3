@@ -1,0 +1,95 @@
+[
+ {
+  "id": "pg0900",
+  "at": 0,
+  "to": 0,
+  "alt": "뤽상부르 공원, 궁 앞을 거닐며 ‘중국의 늙은 관리’를 묻는 라스티냐크와 비앙숑",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "An afternoon in December 1819, the Luxembourg garden in Paris, grey sky, bare trees, gravel walks, the long façade of the Luxembourg palace behind. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn and Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn walk slowly side by side in front of the palace, Bianchon answering seriously. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "아침 식탁의 빅토린 눈길(4540–4560)은 그리지 않음. ‘le Luxembourg’, 궁 앞 산책(4580–4590), 루소의 중국 관리 질문(4600–4605), ‘Notre bonheur, mon cher, tiendra toujours entre la plante de nos pieds et notre occiput’(4637–4639), 비앙숑 4시 출석(4651). 나무·하늘은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0901",
+  "at": 1,
+  "to": 1,
+  "alt": "델핀의 편지지에 코를 대고 향기를 맡는 고리오",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "Later the same afternoon, December 1819, in the boarding house, by a small-paned window in grey light. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn holds a letter close to his nose, eyes half shut, breathing in its scent with delight. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stands beside him, the opened envelope in his hand. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "비앙숑의 말(미쇼노·푸아레와 신사, 4645–4650)은 그리지 않음. ‘Quand Eugène revint à la pension, il trouva le père Goriot qui l'attendait’(4653–4654), 편지 서명 ‘D. DE N.’(4670), ‘Cela sent-il bon! Ses doigts ont touché ça, pourtant!’(4673–4674). 하숙집 안 어느 방인지는 원전에 없어 창가로 정함. 글자는 쓰지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0902",
+  "at": 2,
+  "to": 2,
+  "alt": "토요일 저녁, 이탈리아 그림이 걸린 작은 살롱의 난롯가, 슬픈 델핀",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "Saturday evening, December 1819, a small salon with Italian paintings in the Nucingen house in the rue Saint-Lazare, decorated like a fashionable café, lit by lamps and the fire. Delphine de Nucingen, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips and fair delicate skin, in a white cashmere gown with a Persian pattern; her features plain and simply drawn sits on a little sofa before the fire, sad, trying to smile; Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn sits beside her holding her hand. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘maisons légères, à colonnes minces ... des stucs’(4776–4779), ‘un petit salon à peintures italiennes, dont le décor ressemblait à celui des cafés’(4780–4781), ‘Les chaînes d'or sont les plus pesantes’(4804–4805), ‘sa robe en cachemire blanc à dessins perses’(4818), ‘une causeuse devant le feu’(4838–4839). 램프 빛은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0903",
+  "at": 3,
+  "to": 3,
+  "alt": "팔레루아얄 9번지 도박장, 룰렛 탁자 위 붉은색에 건 돈, 흰머리 노신사",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same evening, an upstairs gaming room at number 9 in the Palais-Royal, lit by hanging lamps, a long green table with a roulette wheel, a croupier with a rake drawing in gold and notes. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stands at the table, stunned, a heap of winnings being pushed toward him on the red. Beside him an old gentleman with white hair, respectable-looking, speaks into his ear. A few regular gamblers watch, dim and indistinct. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘au numéro NEUF’(4906), ‘le garçon de salle le mène devant une longue table’(4909–4910), ‘un vieillard respectable à cheveux blancs’(4914–4915), 21번에 100프랑(4917), ‘un râteau’(4924), ‘la rouge’(4926), ‘Vous avez sept mille deux cents francs à vous’(4930). 조명은 정함. 숫자는 쓰지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0904",
+  "at": 4,
+  "to": 5,
+  "alt": "밤의 마차 안, 7천 프랑을 받고 울며 끌어안는 델핀, 얼굴을 손에 묻다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.1,
+    0.1,
+    0.6,
+    0.8
+   ]
+  },
+  "scene": "Night, inside a closed carriage in the streets of Paris, faint light through the windows. Delphine de Nucingen, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips and fair delicate skin, in a white cashmere gown with a Persian pattern; her features plain and simply drawn, a cloak over her shoulders, has thrown her arms round Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn, tears of joy on her cheeks; a bundle of banknotes lies on the seat between them. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘quand la portière fut refermée’(4941), ‘Des larmes de joie coulèrent en abondance sur ses joues’(4944–4945), ‘Anastasie et moi nous l'avons égorgé’(4988–4989), ‘Voilà la vie de la moitié des femmes de Paris’(4994–4995), ‘Elle se mit le visage dans ses mains’(5008). 망토는 정함. 5문단은 얼굴을 손에 묻은 델핀으로.",
+  "s": [
+   [
+    0.35,
+    0.45
+   ]
+  ]
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "id": "wt0300",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁, 창가에서 해를 보며 편지 앞에서 망설이는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. Evening, mid-June. In his room Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands at the window looking at how high the sun still stands; on the table a half-written letter, a quill and a plate of bread and butter. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»gehe doch alle Augenblick' ans Fenster, zu sehen, wie hoch die Sonne noch steht« »will mein Butterbrot zu Nacht essen und dir schreiben«"
+ },
+ {
+  "id": "wt0301",
+  "at": 1,
+  "to": 1,
+  "alt": "무더운 해 질 녘, 넓게 베어 낸 숲길을 달리는 마차, 지평선의 희뿌연 구름",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. A sultry June evening, the sun a quarter of an hour above the mountains, whitish-grey sultry little clouds gathering round the horizon. A light hired carriage drives through a wide, cleared forest towards a hunting lodge. Inside, small and indistinct: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) and two young women in ball dresses. Wide view. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»durch den weiten, ausgehauenen Wald nach dem Jagdhause fuhren« »Die Sonne war noch eine Viertelstunde vom Gebirge« »in weißgrauen, dumpfichten Wölkchen rings am Horizonte«"
+ },
+ {
+  "id": "wt0302",
+  "at": 2,
+  "to": 2,
+  "alt": "현관 방에서 검은 빵을 잘라 동생들에게 나눠 주는 로테",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. Early evening light through the door. In the front hall of the hunting lodge house: Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast), holding a round loaf of black bread against her and cutting a slice for each of Lotte's younger brothers and sisters (six children from about eleven down to two years old, plainly dressed 1770s country children) who reach their small hands up around her. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands in the doorway, seen from behind or in profile. Gloves and a fan not yet in her hands. Draw only the people and things named here; no other people.",
+  "check": "이 책의 대표 장면. 빵은 ‘검은 빵’(호밀빵). 아이는 여섯, 2~11세.",
+  "w": 1280,
+  "h": 853,
+  "src": "»in dem Vorsaale wimmelten sechs Kinder von eilf zu zwei Jahren um ein Mädchen« »Sie hielt ein schwarzes Brot und schnitt ihren Kleinen rings herum jedem sein Stück«"
+ },
+ {
+  "id": "wt0303",
+  "at": 3,
+  "to": 3,
+  "alt": "‘친척 아저씨’에게 손을 내미는 막내 루이와 웃는 로테",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. The front hall, evening. The youngest little boy Louis gives his hand to Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig), who bends down to him; Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast), now holding her gloves and fan, smiles playfully. Behind, a girl of about eleven (Sophie) with the other children; a little blonde girl of about six. Only Lotte, Werther and the children. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Louis, gib dem Herrn Vetter eine Hand\"« »ihre Handschuhe und den Fächer« »Sophien ... einem Mädchen von ungefähr elf Jahren« »eine kleine, naseweise Blondine ... von ungefähr sechs Jahren«"
+ },
+ {
+  "id": "wt0304",
+  "at": 4,
+  "to": 4,
+  "alt": "해 질 녘 마차 안, 책 이야기를 하는 로테와 빠져든 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. Inside the carriage at dusk, the forest passing outside. Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) with her fan speaks animatedly; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) opposite listens, absorbed; beside them the two other young women in ball dresses sit stiff, looking away.  Draw only the people and things named here; no other people.",
+  "check": "큰 남동생 둘은 숲 어귀에서 이미 내렸음 → 마차 뒤에 아이 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Base fragte, ob sie mit dem Buche fertig wäre« »diese die Zeit über mit offenen Augen, als säßen sie nicht da«"
+ },
+ {
+  "id": "wt0305",
+  "at": 5,
+  "to": 5,
+  "alt": "불 밝힌 무도회장에서 줄 지어 춤추는 사람들 속의 로테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. Night, a lit ballroom of a country pleasure house, candles in sconces, musicians small at one end. Rows of couples in 1770s dress dance an English country dance; in the middle Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) dances with her whole heart, light and free; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) in the line nearby.  Draw only the people and things named here; no other people.",
+  "check": "반짝임·후광 금지, 촛불 빛은 따뜻하고 낮게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Lotte und ihr Tänzer fingen einen Englischen an« »Tanzen muß man sie sehen!«"
+ },
+ {
+  "id": "wt0306",
+  "at": 6,
+  "to": 6,
+  "alt": "춤 대열 속에서 손가락을 들어 로테를 어르는 나이 든 부인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. The ballroom, the third English dance. As Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) and Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) pass down the line, a lady with a kindly face that is no longer quite young looks at Lotte smiling and lifts a warning finger. Other dancers around, simplified. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»kommen wir an eine Frau ... Sie sieht Lotten lächelnd an, hebt einen drohenden Finger auf und nennt den Namen Albert zweimal«"
+ },
+ {
+  "id": "wt0307",
+  "at": 7,
+  "to": 7,
+  "alt": "덧문 닫은 방에서 둥글게 앉아 숫자 세기 놀이를 하는 사람들과 가운데 선 로테",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. A room with shutters closed and curtains drawn, candles; lightning glimpsed at the edge of a shutter. A circle of young people on chairs; Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) walks round the inside of the circle with her arm stretched out, playing the counting game; laughter. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) among the circle. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein Zimmer anzuweisen, das Läden und Vorhänge hätte« »einen Kreis von Stühlen zu stellen« »sie ging mit ausgestrecktem Arm im Kreise herum«"
+ },
+ {
+  "id": "wt0308",
+  "at": 8,
+  "to": 8,
+  "alt": "비 그친 창가, 팔꿈치를 짚고 서서 베르테르의 손에 손을 얹는 로테",
+  "tr": "fade",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. At an open window after the storm: thunder far off, a fine rain rustling over the dark land, warm air. Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) leans on her elbows at the window and lays her hand on Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig)'s hand. Seen from inside the room, both in half profile, the rainy landscape beyond. Draw only the people and things named here; no other people.",
+  "check": "비는 창밖에만. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wir traten ans Fenster.  Es donnerte abseitwärts, und der herrliche Regen säuselte auf das Land« »sie legte ihre Hand auf die meinige und sagte: \"Klopstock!\"«"
+ },
+ {
+  "id": "wt0309",
+  "at": 9,
+  "to": 9,
+  "alt": "해돋이, 물방울 떨어지는 숲길을 돌아오는 마차",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a sultry June day 1771. The most glorious sunrise: a dripping forest and refreshed fields. The carriage returns along the forest road; inside, the two companions doze; Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) and Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) are awake, looking at each other. Wide view, the carriage fairly small. Draw only the people and things named here; no other people.",
+  "check": "해 원반 금지, 아침빛으로만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war der herrlichste Sonnenaufgang.  Der tröpfelnde Wald und das erfrischte Feld umher!  Unsere Gesellschafterinnen nickten ein.«"
+ }
+]

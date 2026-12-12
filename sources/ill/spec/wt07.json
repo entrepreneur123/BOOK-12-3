@@ -1,0 +1,97 @@
+[
+ {
+  "id": "wt0700",
+  "at": 0,
+  "to": 0,
+  "alt": "10월, 낯선 궁정 도시에 들어서는 마차",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "winter 1771 to February 1772. October 1771, grey autumn day. A travelling coach enters a small, stiff baroque residence town of the 1770s with a palace, wide formal streets. Wide view. Two figures inside the coach only suggested. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gestern sind wir hier angelangt.  Der Gesandte ist unpaß«"
+ },
+ {
+  "id": "wt0701",
+  "at": 1,
+  "to": 1,
+  "alt": "공사관 사무실, 서류를 돌려주는 깐깐한 공사와 선 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "winter 1771 to February 1772. Winter day in an embassy office: tall windows, ink and papers. A precise, dry elderly envoy in a wig and dark coat hands back a written sheet to Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig), pointing at a word. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»da ist er imstande, mir einen Aufsatz zurückzugeben«"
+ },
+ {
+  "id": "wt0702",
+  "at": 2,
+  "to": 2,
+  "alt": "가로수 산책길에서 B 아가씨와 이야기하는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "winter 1771 to February 1772. A clear winter afternoon on a formal promenade. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) walks talking with Fräulein von B. (a young noblewoman with blue eyes, in a modest court dress of the 1770s); in the distance, an elderly lady in old-fashioned dress watches from an upper window of a tall house.  Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich lernte neulich auf dem Spaziergange ein Fräulein von B. kennen« »von ihrem Stockwerk herab über die bürgerlichen Häupter wegzusehen«"
+ },
+ {
+  "id": "wt0703",
+  "at": 3,
+  "to": 3,
+  "alt": "눈과 우박이 창을 때리는 시골 여관 방에서 로테에게 편지를 쓰는 베르테르",
+  "tr": "fade",
+  "fx": "snow",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "winter 1771 to February 1772. 20 January, a storm of snow and hail. In the poor little room of a peasant inn Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) writes a letter at a rough table, a small window battered by snow. Only he. Draw only the people and things named here; no other people.",
+  "check": "눈은 창밖에만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»hier in der Stube einer geringen Bauernherberge, in die ich mich vor einem schweren Wetter geflüchtet habe« »da Schnee und Schloßen wider mein Fensterchen wüten«"
+ },
+ {
+  "id": "wt0704",
+  "at": 4,
+  "to": 4,
+  "alt": "벽에 걸린 로테의 실루엣 앞에 선 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "winter 1771 to February 1772. February, grey daylight. In his lodging in the residence town, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands before a small black paper silhouette portrait of a young woman in profile, framed, hanging on the wall, not taking it down. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»hatte mir vorgenommen, feierlichst an demselben Lottens Schattenriß von der Wand zu nehmen ... Nun seid ihr ein Paar, und ihr Bild ist noch hier!«"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "t": "잡지에 다섯 번",
+  "claim": "1903-06-20~07-18 Saturday Evening Post 5주 연속, 750달러",
+  "url": "https://www.thehenryford.org/explore/blog/the-call-of-the-wild-at-the-henry-ford/",
+  "quote": "The magazine paid Jack London a sum of $750 for his story / The Call of the Wild was published in five consecutive issues from June 20, 1903 to July 18, 1903."
+ },
+ {
+  "t": "인세 없는 베스트셀러",
+  "claim": "1903년 7월 맥밀런, 판권 2,000달러 일시불·인세 없음, 삽화 Philip R. Goodwin·Charles Livingston Bull",
+  "url": "https://www.smithsonianmag.com/history/gold-fever-deadly-cold-and-amazing-true-adventures-jack-london-wild-180973316/ ; https://en.wikipedia.org/wiki/The_Call_of_the_Wild ; https://exhibits.lib.usu.edu/items/show/3274",
+  "quote": "He offered $2,000 for the full rights. / never received a penny in royalties for The Call of the Wild / The first edition, by Macmillan, released in July 1903 / illustrated by Philip R. Goodwin and Charles Livingston Bull"
+ },
+ {
+  "t": "작가가 넘은 고개",
+  "claim": "1897년 7월 샌프란시스코 출항, 8월 7일 다이이 상륙, 칠쿠트 넘음, 스튜어트강 어귀에서 월동, 1898년 봄 괴혈병으로 떠남, 금을 캐지 못함",
+  "url": "https://www.nps.gov/klgo/learn/historyculture/writers.htm",
+  "quote": "sailed for the Klondike from San Francisco on July 25, 1897 / He landed on the Dyea beach on August 7 / packed over the Chilkoot Pass / reached the mouth of the Stewart River ... where he spent the winter / That spring, ill with scurvy, he left for the 'Outside' / London mined no gold"
+ },
+ {
+  "t": "벅의 모델",
+  "claim": "도슨의 본드 형제(마셜·루이스)의 개, 세인트버나드·콜리 혼종, 런던이 편지로 확인(편지 원문 문구는 확인 못 해 옮기지 않음)",
+  "url": "https://www.smithsonianmag.com/history/gold-fever-deadly-cold-and-amazing-true-adventures-jack-london-wild-180973316/ ; https://en.wikipedia.org/wiki/Marshall_Latham_Bond",
+  "quote": "Jack befriended two brothers, Louis and Marshall Bond / The dog's name was Jack, and he was the model for Buck / a large St. Bernard/Collie"
+ },
+ {
+  "t": "(본문 밖) 잭 런던 생몰",
+  "claim": "1876-01-12 샌프란시스코 출생, 1916-11-22 글렌엘런 목장에서 사망 → 한국·전 세계 저작권 만료",
+  "url": "https://jacklondonpark.com/jack-london-biography/",
+  "quote": "Jack London was born on January 12, 1876 / On November 22, 1916, 40-year-old Jack London died"
+ },
+ {
+  "t": "(본문 밖) 판본",
+  "claim": "Project Gutenberg #215는 판 표기가 없다. 7개 장 제목과 첫머리 제사(존 마이어스 오하라 「Atavism」 첫 연)가 있는 단행본 형태의 본문이다(1903년 맥밀런 초판과 글자까지 같은지는 대조하지 못함).",
+  "url": "https://www.gutenberg.org/ebooks/215 ; https://en.wikipedia.org/wiki/John_Myers_O%27Hara",
+  "quote": "The first stanza of his poem Atavism (1902) is used as the epigraph to Jack London's The Call of the Wild"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "wt0400",
+  "at": 0,
+  "to": 0,
+  "alt": "아침, 발하임 여관 텃밭에서 완두콩을 따는 베르테르와 멀리 보이는 사냥 별장",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. Early morning at sunrise, summer. In the little inn garden at Wahlheim Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) picks sugar peas into a bowl, a small Homer in his coat pocket; below, the valley with its river, and far off the hunting lodge. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»im Wirtsgarten mir meine Zuckererbsen selbst pflücke« »Wie oft habe ich das Jagdhaus ... gesehn!«"
+ },
+ {
+  "id": "wt0401",
+  "at": 1,
+  "to": 1,
+  "alt": "바닥에서 아이들과 뒹구는 베르테르와 못마땅한 얼굴의 의사",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. Summer day, a room in the Amtmann's house. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) lies on the floor among Lotte's younger brothers and sisters (six children from about eleven down to two years old, plainly dressed 1770s country children), some crawling over him, he tickles them amid noise; card houses on the floor. A town doctor in a formal coat and lace cuffs stands by, looking down disapprovingly, plucking at his ruffles. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»fand mich auf der Erde unter Lottens Kindern« »unterm Reden seine Manschetten in Falten legt« »baute den Kindern ihre Kartenhäuser wieder«"
+ },
+ {
+  "id": "wt0402",
+  "at": 2,
+  "to": 2,
+  "alt": "호두나무 두 그루 그늘의 목사관, 의자에 앉은 늙은 목사와 그 곁의 로테",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. An afternoon about four o'clock, summer. the parsonage yard of St. shaded by two tall walnut trees, a bench before the house door. the old pastor of St. (a very old, half-deaf country clergyman in a black coat, a knotted walking stick) sits on the bench; Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) sits beside him talking with raised voice; a girl of about ten, Lotte's sister, nearby; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands. In the background Friederike, the pastor's daughter (a quick, well-grown brunette) and Herr Schmidt (a refined but silent young man of brownish complexion) come through the garden. Draw only the people and things named here; no other people.",
+  "check": "목사 부인은 그려도 되나 그 밖의 사람 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wir kamen gegen vier dahin.  Lotte hatte ihre zweite Schwester mitgenommen.« »zwei hohen Nußbäumen« »Jungfer Pfarrerin mit dem sogenannten Herrn Schmidt durch den Garten«"
+ },
+ {
+  "id": "wt0403",
+  "at": 3,
+  "to": 3,
+  "alt": "샘 계단에서 물잔을 든 꼬마 말헨이 로테에게 먼저 마시라고 내미는 모습",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. Evening at the spring before the town, summer. the spring before the town: down a little hill to a vaulted opening where about twenty stone steps lead down to the clearest water welling from marble rock, a low wall round the top, tall trees shading the place. Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) sits on the low wall; a young girl Mariane stands by; little Malchen comes up the steps carefully carrying a glass of water and holds it out to Lotte. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands watching. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Lotte setzte sich aufs Mäuerchen« »Malchen mit einem Glase Wasser sehr beschäftigt heraufstieg« »nein, Lottchen, du sollst zuerst trinken!«"
+ },
+ {
+  "id": "wt0404",
+  "at": 4,
+  "to": 4,
+  "alt": "떠나는 마차 문밖으로 몸을 내밀어 뒤돌아보는 로테의 모자, 길가에 선 베르테르",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. Summer evening at Wahlheim. A carriage drives away along the road; from its window a woman's bonnet leans out, turning back. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands alone at the roadside watching it go; three young men (W., Selstadt, Audran) stand a little apart, sketched.  Draw only the people and things named here; no other people.",
+  "check": "로테 얼굴은 보이지 않게(모자만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»da standen um die Kutsche der junge W., Selstadt und Audran und ich« »sah Lottens Kopfputz sich zum Schlage herauslehnen«"
+ },
+ {
+  "id": "wt0405",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁, 클라비어를 치는 로테 곁에 선 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. A summer evening in the Amtmann's parlour, candle light: Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) plays a simple melody at a small clavichord; Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands a little behind, listening, his face turned away. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»sie hat eine Melodie, die sie auf dem Klaviere spielet mit der Kraft eines Engels« »Die Irrung und Finsternis meiner Seele zerstreut sich«"
+ },
+ {
+  "id": "wt0406",
+  "at": 6,
+  "to": 6,
+  "alt": "하인이 돌아온 방, 벽의 실루엣과 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "summer, late June to July 1771. Evening in Werther's room: Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) grasps the shoulders of Werther's servant boy (a lad in plain livery) who has just returned from Lotte's house; on the wall a small black paper silhouette portrait of a young woman in profile, framed, hanging on the wall. Only these two. Draw only the people and things named here; no other people.",
+  "check": "7월 26일 자석 산 이야기는 상상: 배와 산은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich schickte meinen Diener hinaus« »Darauf habe ich denn ihren Schattenriß gemacht«"
+ }
+]
