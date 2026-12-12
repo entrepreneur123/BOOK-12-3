@@ -59,7 +59,8 @@ def call(method, path, body=None, ctype='application/json', tries=8):
         if d.get('success'):
             return d.get('result')
         codes = {x.get('code') for x in d.get('errors') or []}
-        if codes & {971, 429, 0, 7500, 500, 502, 503} and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
+        # 8000009 = 방금 만든 배포를 아직 못 찾음(읽기 지연, 12-12 토마스 만 세션) → 읽기(GET)라면 기다렸다 다시
+        if (codes & {971, 429, 0, 7500, 500, 502, 503} or (method == 'GET' and 8000009 in codes)) and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
             time.sleep(min(60, 5 * 2 ** t))
             continue
         raise SystemExit(f'Cloudflare API 오류 {method} {path}: {d.get("errors")}')
