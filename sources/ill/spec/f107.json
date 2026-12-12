@@ -1,0 +1,135 @@
+[
+ {
+  "id": "f10700",
+  "at": 0,
+  "to": 0,
+  "alt": "라이프치히 아우어바흐의 지하 술집, 둥근 천장 아래 술 마시는 네 젊은이와 계단을 내려오는 파우스트와 메피스토펠레스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Auerbach's cellar in Leipzig: a low vaulted cellar tavern of whitewashed stone, a long heavy wooden table with benches, pewter tankards and glasses, lit by a few candles on the table (light source assumed). Around the table four merry young drinking companions — Frosch, Brander, Siebel and Altmayer (young men in plain sixteenth-century student and burgher dress, doublets and caps): one pours a glass of wine over another's head, one shouts, one holds his ears. On the left, coming down the cellar steps, Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) leads Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap). Wide view, figures fairly small. Draw only the people and things named here; no other people.",
+  "check": "»Auerbachs Keller in Leipzig« »Zeche lustiger Gesellen.« 네 사람(Frosch·Brander·Siebel·Altmayer) 외모 없음 → 수수한 옷. 불빛은 원전에 없어 식탁의 촛불로 둔 가정. 파우스트는 아직 늙은 모습(약은 이 장 끝).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zeche lustiger Gesellen.« »Will keiner trinken? keiner lachen?« »Mit wenig Witz und viel Behagen«"
+ },
+ {
+  "id": "f10701",
+  "at": 1,
+  "to": 1,
+  "alt": "식탁 곁에 서서 벼룩 노래를 부르는 메피스토펠레스와 박수 치는 젊은이들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Auerbach's cellar in Leipzig: a low vaulted cellar tavern of whitewashed stone, a long heavy wooden table with benches, pewter tankards and glasses, lit by a few candles on the table (light source assumed). Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands at the head of the table singing, one hand raised as if conducting; four merry young drinking companions — Frosch, Brander, Siebel and Altmayer (young men in plain sixteenth-century student and burgher dress, doublets and caps) laugh, clap and lift their tankards; one squints at his limping foot. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) sits a little apart at the end of the bench. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Was hinkt der Kerl auf einem Fuß?« → 한쪽 발을 저는 자세. 노래 속 왕·벼룩은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was hinkt der Kerl auf einem Fuß?« »Es lebe die Freiheit! Es lebe der Wein!«"
+ },
+ {
+  "id": "f10702",
+  "at": 2,
+  "to": 2,
+  "alt": "송곳으로 식탁 가장자리에 구멍을 뚫는 메피스토펠레스와 잔을 든 젊은이들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Auerbach's cellar in Leipzig: a low vaulted cellar tavern of whitewashed stone, a long heavy wooden table with benches, pewter tankards and glasses, lit by a few candles on the table (light source assumed). Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) bends over the table edge boring holes with a hand drill; one of the young men rolls little wax plugs; four merry young drinking companions — Frosch, Brander, Siebel and Altmayer (young men in plain sixteenth-century student and burgher dress, doublets and caps) wait with their glasses held under the holes, astonished. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) watches from the side. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Schafft einen Bohrer an!« »Verschafft ein wenig Wachs, die Pfropfen gleich zu machen!« »Mephistopheles bohrt; einer hat indessen die Wachspfropfen gemacht«.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Schafft einen Bohrer an!« »Trauben trägt der Weinstock! Hörner der Ziegenbock;« »Uns ist ganz kannibalisch wohl, Als wie fünfhundert Säuen!«"
+ },
+ {
+  "id": "f10703",
+  "at": 3,
+  "to": 3,
+  "alt": "메피스토펠레스와 파우스트가 사라진 뒤, 서로의 코를 쥔 채 어리둥절한 네 젊은이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Auerbach's cellar in Leipzig: a low vaulted cellar tavern of whitewashed stone, a long heavy wooden table with benches, pewter tankards and glasses, lit by a few candles on the table (light source assumed). four merry young drinking companions — Frosch, Brander, Siebel and Altmayer (young men in plain sixteenth-century student and burgher dress, doublets and caps) stand around the table in a muddle, each holding another's nose in his fist, their knives hanging loosely in their other hands, blinking in bewilderment. The cellar steps on the left are empty. A little spilt wine on the floor. Wide view. Draw only the people and things named here; no other people.",
+  "check": "사라진 뒤의 장면(»Er verschwindet mit Faust«). 흘린 술의 불꽃과 포도밭 환상은 그리지 않는다. 칼은 들고만 있고 겨누지 않음(폭력 강조 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Er faßt Siebeln bei der Nase. Die andern tun es wechselseitig und heben die Messer.)« »Und merkt euch, wie der Teufel spaße!« »War das deine Nase?«"
+ },
+ {
+  "id": "f10704",
+  "at": 4,
+  "to": 4,
+  "alt": "마녀의 부엌, 낮은 화덕 위 끓는 가마솥과 원숭이들, 들어선 파우스트와 메피스토펠레스",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The witch's kitchen: on a low hearth a great cauldron over a real fire, steam rising from it in which vague shapes waver; walls and ceiling hung with the strangest witch's household things — jars, pots, sieves, bundles of herbs, old books; a tall mirror stands at one side. long-tailed monkeys (a female skimming the cauldron, a male and young ones warming themselves by the fire). Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands on the left with a look of disgust; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) beside him, at ease. Firelight and steam. Wide view, figures fairly small. Draw only the people and things named here; no other people.",
+  "check": "»Auf einem niedrigen Herd steht ein großer Kessel über dem Feuer … Eine Meerkatze sitzt bei dem Kessel … Der Meerkater mit den Jungen sitzt darneben und wärmt sich.« 화덕의 실제 불 → fx embers, amb fire. 마녀는 아직 집에 없음(그리지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Auf einem niedrigen Herd steht ein großer Kessel über dem Feuer. In dem Dampfe, der davon in die Höhe steigt, zeigen sich verschiedene Gestalten.« »Und schafft die Sudelköcherei Wohl dreißig Jahre mir vom Leibe?«"
+ },
+ {
+  "id": "f10705",
+  "at": 5,
+  "to": 5,
+  "alt": "마법의 거울 속 안개 같은 여인의 모습에 넋을 잃은 파우스트, 넘친 솥에서 굴뚝으로 치솟는 불길",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The witch's kitchen: on a low hearth a great cauldron over a real fire, steam rising from it in which vague shapes waver; walls and ceiling hung with the strangest witch's household things — jars, pots, sieves, bundles of herbs, old books; a tall mirror stands at one side. long-tailed monkeys (a female skimming the cauldron, a male and young ones warming themselves by the fire), the young ones rolling a large ball across the floor. On the left Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands rapt before the tall mirror, in which appears, soft and misty, the image of a beautiful woman lying at rest, fully clothed in a long pale gown, her features vague. Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) sprawls in an armchair playing with a feather whisk. On the right the neglected cauldron boils over and a great flame shoots up the chimney. Wide view. Draw only the people and things named here; no other people.",
+  "check": "거울 속 여인은 원전에서 누워 있는 모습(»hingestreckt«) — 반드시 긴 옷을 입히고 안개처럼 흐리게(나체·관능 금지). »Faust sieht immerfort in den Spiegel. Mephistopheles, sich in dem Sessel dehnend und mit dem Wedel spielend«. 큰 불길 »welche zum Schornstein hinaus schlägt«. 마녀는 다음 문단 그림에.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was seh ich? Welch ein himmlisch Bild Zeigt sich in diesem Zauberspiegel!« »(Faust sieht immerfort in den Spiegel. Mephistopheles, sich in dem Sessel dehnend und mit dem Wedel spielend, fährt fort zu sprechen.)« »es entsteht eine große Flamme, welche zum Schornstein hinaus schlägt«"
+ },
+ {
+  "id": "f10706",
+  "at": 6,
+  "to": 6,
+  "alt": "바닥에 그린 원 안에서 큰 책을 펼친 마녀와, 작은 불꽃이 이는 잔을 받는 늙은 파우스트",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The witch's kitchen: on a low hearth a great cauldron over a real fire, steam rising from it in which vague shapes waver; walls and ceiling hung with the strangest witch's household things — jars, pots, sieves, bundles of herbs, old books; a tall mirror stands at one side, broken pots and shards on the floor. In a circle drawn on the floor stands the old witch of the kitchen (a gaunt old woman, wild grey hair, ragged dark clothes, holding a skimming ladle), reading from a great open book that one of the monkeys holds up as a lectern while another holds a torch; long-tailed monkeys (a female skimming the cauldron, a male and young ones warming themselves by the fire). Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands at the edge of the circle raising a bowl to his lips from which a small light flame flickers up; Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) stands by, no horns, no tail, no claws. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Die Hexe … zieht einen Kreis … Meerkatzen … die ihr zum Pult dienen und die Fackel halten« »wie sie Faust an den Mund bringt, entsteht eine leichte Flamme«. 메피스토: »Wo siehst du Hörner, Schweif und Klauen?« → 뿔·꼬리·발톱·말발굽 금지. 파우스트는 이 장까지 늙은 모습(젊어진 모습은 8장부터).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wo siehst du Hörner, Schweif und Klauen?« »(Die Hexe, mit vielen Zeremonien, schenkt den Trank in eine Schale, wie sie Faust an den Mund bringt, entsteht eine leichte Flamme.)« »Du siehst, mit diesem Trank im Leibe, Bald Helenen in jedem Weibe.«"
+ }
+]

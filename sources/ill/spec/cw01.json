@@ -1,0 +1,245 @@
+[
+ {
+  "id": "cw0100",
+  "at": 0,
+  "to": 0,
+  "alt": "햇살 드는 넓은 베란다에 엎드린 벅, 곁에 펼쳐 보지 않은 신문 한 부",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A sun-warmed wide wooden veranda of a big Californian country house, 1897, seen from a little distance across the lawn. Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, lies at ease on the boards in the warm sun, head up, calm and royal; a folded newspaper lies unopened on the boards a little way from him. Tall poplars, soft autumn light. No people. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): afternoon, sunny, warm; only Buck; the newspaper folded, no legible print; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0101",
+  "at": 1,
+  "to": 1,
+  "alt": "나무들 사이에 반쯤 숨은 밀러 판사네 큰 집, 네 면을 두른 베란다와 뒤쪽의 마구간·포도 시렁·과수원·시멘트 수조",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A big 1890s country house standing back from a dusty road in the Santa Clara Valley, half hidden among tall poplars, glimpses of a wide cool veranda running around all four sides. Behind it, on a more spacious scale: great stables, rows of vine-clad servants' cottages, long grape arbors, green pastures, orchards and berry patches, and a big cement water tank glinting. Wide view from a low rise, golden autumn haze, distant brown hills. No people in sight. Continuity (source I): late morning, sun; no figures; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.05,
+    0.15,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0102",
+  "at": 2,
+  "to": 2,
+  "alt": "창밖을 내다보는 퍼그 투츠와 털 없는 개 이사벨에게 짖어 대는 폭스테리어 떼, 그 곁을 거들떠보지 않고 지나는 벅",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The side of the big house: a pack of about twenty fox terriers yelping up at a ground-floor window, where a small Japanese pug (Toots) and a small Mexican hairless dog (Ysabel) look out from behind the glass. In the foreground Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, walks past the terriers without a glance, head high. Lawn, gravel path, poplar shade. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): daytime; no people (housemaids not in this 문단); fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.2,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "cw0103",
+  "at": 3,
+  "to": 3,
+  "alt": "겨울밤 서재의 활활 타는 난롯불 앞, 판사의 발치에 엎드린 벅",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A wintry night in Judge Miller's library, 1890s: a roaring fire in a big stone fireplace, bookshelves in warm shadow, a leather armchair. Judge Miller, an elderly Californian gentleman of the 1890s with white hair and a short white beard, in a dark frock coat, sits reading by the fire, seen from the side; at his feet lies Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, stretched out on the rug, firelight on his coat. Quiet, warm, deep shadows. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): winter night (the only cold-season picture of California), firelight only; Judge and Buck only; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "3": [
+    0.2,
+    0.3,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0104",
+  "at": 4,
+  "to": 4,
+  "alt": "넓은 잔디밭에 왕처럼 당당히 선 140파운드의 벅",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A portrait of Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, standing squarely on a sunny lawn in right royal fashion, head lifted, the dignity of a well-fed country aristocrat; his coat still damp and glossy from the swimming tank behind him. Poplars and the corner of the veranda soft in the background. No people. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): morning sun after a swim; only Buck; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.25,
+    0.15,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0105",
+  "at": 5,
+  "to": 5,
+  "alt": "과수원에서 복권 쪽지를 들여다보는 정원사 일꾼 마누엘, 아무것도 모른 채 곁에 선 벅",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the orchard of Judge Miller's place: Manuel, a lean gardener's helper in a faded work shirt, patched trousers and a battered straw hat, stands under a fruit tree with a rake leaning against him, staring at a small slip of lottery paper in his hand (no legible marks), lost in calculation. A few steps away Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, stands trustingly, unaware. Dappled autumn light, fallen leaves. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): afternoon; Manuel and Buck only; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.2,
+    0.7,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0106",
+  "at": 6,
+  "to": 6,
+  "alt": "밤의 작은 간이역 칼리지 파크, 낯선 사내 앞에서 벅의 목걸이 밑으로 밧줄을 감는 마누엘",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night at a tiny rural flag station (College Park): a plank platform, a single lantern on a post, rails running into darkness. Manuel, a lean gardener's helper in a faded work shirt, patched trousers and a battered straw hat, crouches beside Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, doubling a stout rope around the dog's neck under the collar; the kidnapper, a rough stranger in a shabby dark coat and slouch hat, stands over them, one hand open as coins pass. Buck stands quietly, trusting. Seen from a little distance, faces in shadow. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): night, lantern light only, no moon; Manuel, the stranger and Buck only; rope now around Buck's neck; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.3,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0107",
+  "at": 7,
+  "to": 7,
+  "alt": "멀리 깃발 신호로 멈춘 밤 기차, 축 늘어진 개를 화물칸에 밀어 넣는 두 사내의 실루엣",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Seen from far down the line at night: a dark train stopped at the little flag station, steam drifting, the open door of the baggage car lit by a lantern; two men silhouetted heaving the limp body of a big dog up into the car. Small figures, no detail of the struggle, no faces. Dark fields and trees. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): night, lantern and the train's lamp; Manuel and the stranger as silhouettes; Buck unconscious, rope on; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.35,
+    0.25,
+    0.9,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "cw0108",
+  "at": 8,
+  "to": 8,
+  "alt": "덜컹이는 어두운 화물칸, 밧줄에 묶여 분노에 찬 눈을 뜬 벅과 물린 손을 등 뒤로 감추고 직원에게 둘러대는 사내",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside a dim, swaying 1890s railway baggage car: trunks and crates, a hanging lantern. Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, a rope around his neck, lies on the floorboards with eyes open and full of the anger of a kidnapped king. the kidnapper, a rough stranger in a shabby dark coat and slouch hat, stands hiding one hand behind his back, talking to a baggageman in a cap who holds up a lantern. No blood shown. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): night, moving train, lantern light; the stranger, the baggageman, Buck; fall 1897, Judge Miller's place in the Santa Clara Valley, California: warm, green, no snow ('the sun-kissed Santa Clara Valley'); Buck healthy, 140 pounds, wearing his heavy brass collar the whole chapter (filed off only in 장 2); no harness, no sled.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.1,
+    0.3,
+    0.6,
+    0.95
+   ]
+  }
+ }
+]

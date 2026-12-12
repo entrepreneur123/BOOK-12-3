@@ -1,0 +1,44 @@
+{
+ "_doc": "『파우스트 1』 after.facts·intro·readings의 바깥 사실 근거(2026-12-12, 쓴 사람이 아닌 검수자가 출처 확인).",
+ "facts": [
+  {
+   "t": "1808년의 제1부",
+   "claim": "『파우스트』 제1부는 1808년 출판, 1790년 『Faust. Ein Fragment』가 먼저 나옴",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goethe%27s_Faust",
+    "https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die."
+   ]
+  },
+  {
+   "t": "예순 해의 작업",
+   "claim": "Urfaust 1772~1775년 무렵(1770년대 초) 시작, 제2부 1831년 완성·봉인, 괴테 사후 1832년 출판",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goethe%27s_Faust",
+    "https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die."
+   ]
+  },
+  {
+   "t": "실제 파우스트",
+   "claim": "요한 게오르크 파우스트(1480년 무렵~1541년 무렵), 1587년 요한 슈피스 판 『Historia von D. Johann Fausten』",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Johann_Georg_Faust",
+    "https://de.wikipedia.org/wiki/Historia_von_D._Johann_Fausten"
+   ]
+  },
+  {
+   "t": "그레트헨 비극의 그림자",
+   "claim": "하녀 주잔나 마르가레타 브란트, 영아 살해로 1772년 1월 14일 프랑크푸르트에서 처형. 괴테는 1771~1772년 그 도시에서 변호사로 일하며 재판 기록을 접함. 그레트헨의 본보기로 널리 거론",
+   "sources": [
+    "https://de.wikipedia.org/wiki/Susanna_Margaretha_Brandt"
+   ]
+  },
+  {
+   "t": "민중본의 계약(after.readings[0])",
+   "claim": "1587년 민중본에서 파우스트는 24년 뒤 몸과 영혼을 넘기기로 계약",
+   "sources": [
+    "https://sites.pitt.edu/~dash/faust.html",
+    "https://en.wikipedia.org/wiki/Historia_von_D._Johann_Fausten_(chapbook)"
+   ]
+  }
+ ]
+}

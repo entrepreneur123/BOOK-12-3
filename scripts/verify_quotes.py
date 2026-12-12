@@ -2,7 +2,7 @@
 """원문 인용 검증 + 분량 계산 (책마다 같은 방식).
 사용법: python3 scripts/verify_quotes.py [app/book-<id>.js [원전.txt]]   (인자 없으면 app/book-*.js 전부)
 - 책 파일을 node로 읽어 데이터 구조 그대로 검사한다(정규식으로 JS를 긁지 않음).
-- ⟦한국어|원문⟧ 의 원문과 인용 카드의 원문(q.de / q.en / q.ja / q.it / q.ru)이 원전에 글자 그대로 있는지 확인
+- ⟦한국어|원문⟧ 의 원문과 인용 카드의 원문(q.de / q.en / q.ja / q.it / q.ru / q.fr)이 원전에 글자 그대로 있는지 확인
   (따옴표·작은따옴표·줄표·말줄임표·공백·대소문자 차이만 무시). q 원문의 "…"는 생략 표시라 앞뒤 조각을 각각 대조.
 - 원전을 주지 않으면 책 데이터의 sourceUrl(원전이 여럿이면 sourceUrls 배열, 차례로 이어 붙임) (Project Gutenberg·Gutenberg Australia·Faded Page(캐나다) 텍스트, zeno.org HTML, 일본어는 아오조라 문고 XHTML)을 내려받는다(캐시 ~/.cache/oraedoen-src/).
 - 일본어(lang 'ja'): 아오조라 문고 XHTML에서 본문만 꺼내 후리가나(ruby)와 입력자 주를 떼고, 공백·줄바꿈은 모두 무시하고 대조한다.
@@ -111,7 +111,7 @@ def check(path, local=None):
     b = load(path)
     nz = norm_ja if b.get("lang") == "ja" else norm
     ref = nz(source(b, local))
-    orig = lambda q: q.get("de") or q.get("en") or q.get("ja") or q.get("it") or q.get("ru") or ""
+    orig = lambda q: q.get(b.get("lang") or "") or q.get("de") or q.get("en") or q.get("ja") or q.get("it") or q.get("ru") or q.get("fr") or ""
     segs, bad_br = [], []
     for c in b["ch"]:
         for p in c["p"]:

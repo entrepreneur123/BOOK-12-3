@@ -1,0 +1,268 @@
+{
+ "_note": "『야성의 부름』(Jack London, 1903, Project Gutenberg #215) 삽화 고정 묘사(그림 세션용). en을 프롬프트에 글자 그대로 넣는다. src는 원작 근거(장 번호는 원작 장), chosen은 원문에 없어 같은 개·같은 사람으로 보이게 한 번 정한 것. 개·늑대·무스는 해부학적으로 실제 동물로(귀엽거나 만화 같지 않게, 사람 표정 금지). 폭력 장면(컬리·스피츠·돌리·데이브·빌리·손턴의 죽음, 몽둥이질, 이햇족 습격, 늑대 싸움)은 멀리서·그늘·실루엣·뒤의 정적으로, 피 묘사 없음. 프랑수아·우편 몰이꾼·요리사는 원작의 'half-breed' 표현을 그림으로 옮기지 않고 평범한 북부 사람으로 그린다(피부·얼굴 과장 금지). 이햇족은 그리지 않거나 숲으로 흩어지는 흐릿한 먼 그림자로만(깃털·물감 칠 같은 캐리커처 금지). 손턴의 큰 검은 개는 원작 이름이 인종 비하어이므로 절대 쓰지 않고 'the huge black dog'로만 부른다. 기온 'fifty below zero'·'sixty below zero'는 화씨(섭씨 약 -46·-51도).",
+ "buck": {
+  "en": "Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest",
+  "src": "his father, Elmo, a huge St. Bernard ... his mother, Shep, had been a Scotch shepherd dog ... one hundred and forty pounds (I) / tide-water dog, strong of muscle and with warm, long hair (I) / But for the stray brown on his muzzle and above his eyes, and for the splash of white hair that ran midmost down his chest, he might well have been mistaken for a gigantic wolf ... His muzzle was the long wolf muzzle ... his head, somewhat broader, was the wolf head on a massive scale (VII)",
+  "chosen": "Coat colour is not named in the text; 'mistaken for a gigantic wolf' fixes it as grizzled gray-brown like a timber wolf, with the brown marks and white chest splash from VII used from the first picture on so he is always the same dog. Ears half-dropped (shepherd), tail long and bushy. Healthy state = chapters 1-7 of the book (원작 I-IV)."
+ },
+ "buck_collar": {
+  "en": "a heavy brass collar around his neck",
+  "src": "they succeeded in filing the heavy brass collar from off his neck (I) / Manuel doubled a piece of stout rope around Buck's neck under the collar (I)",
+  "chosen": "Add after the buck string only in 장 1 and 장 2 문단 0 (the collar is filed off in 장 2 문단 1). Never a collar after that."
+ },
+ "buck_worn": {
+  "en": "Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now worn down from 140 to 115 pounds, footsore and dead tired, his long grizzled coat dull and flat",
+  "src": "Buck's one hundred and forty pounds had dwindled to one hundred and fifteen ... They were all terribly footsore (V)",
+  "chosen": "장 8 (Skaguay, early spring)."
+ },
+ "buck_gaunt": {
+  "en": "Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now starved to a walking skeleton, every rib and bone outlined through loose hide wrinkled in folds, his once beautiful long coat limp, draggled and matted, without gloss",
+  "src": "All the stiffness and gloss had gone out of his beautiful furry coat. The hair hung down, limp and draggled, or matted with dried blood ... each rib and every bone in his frame were outlined cleanly through the loose hide that was wrinkled in folds of emptiness (V)",
+  "chosen": "The dried blood is left out on purpose (sensitivity rule: no blood detail). 장 9 and 장 10 문단 0 (start of recovery: 'the flesh came back to cover his bones')."
+ },
+ "buck_splendid": {
+  "en": "Buck, a magnificent 150-pound St. Bernard and shepherd cross with a long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, in perfect condition without an ounce of spare flesh, his long grizzled coat shining with the sheen of silk, the mane down his neck and across his shoulders half-bristled, great breast and heavy forelegs, muscles in tight rolls under the skin",
+  "src": "He was in perfect condition, without an ounce of superfluous flesh, and the one hundred and fifty pounds ... His furry coat shone with the sheen of silk. Down the neck and across the shoulders, his mane ... half bristled ... The great breast and heavy fore legs ... the muscles showed in tight rolls underneath the skin (VI)",
+  "chosen": "장 10 문단 1부터 장 11 끝까지 (recovered; 'his muscles swelled out, and the flesh came back to cover his bones', VI)."
+ },
+ "buck_wolf": {
+  "en": "Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf",
+  "src": "he might well have been mistaken for a gigantic wolf, larger than the largest of the breed ... His muzzle was the long wolf muzzle, save that it was larger than the muzzle of any wolf; and his head, somewhat broader, was the wolf head on a massive scale (VII) / a great, gloriously coated wolf, like, and yet unlike, all other wolves (VII)",
+  "chosen": "장 12 전체."
+ },
+ "judge_miller": {
+  "en": "Judge Miller, an elderly Californian gentleman of the 1890s with white hair and a short white beard, in a dark frock coat",
+  "src": "No physical description in the text; only 'the Judge', his library fire, his inseparable companion Elmo (I).",
+  "chosen": "Everything visible is chosen and deliberately plain: white hair, short white beard, dark frock coat. Seen small or from the side; never a close portrait."
+ },
+ "miller_family": {
+  "en": "the Judge's family in plain 1890s Californian dress: grown sons in shirt-sleeves, two daughters, Mollie and Alice, in long light summer dresses, and small grandsons",
+  "src": "Judge Miller's boys took their morning plunge ... he escorted Mollie and Alice, the Judge's daughters ... he carried the Judge's grandsons on his back (I)",
+  "chosen": "clothes and colours chosen; faces small and simple."
+ },
+ "manuel": {
+  "en": "Manuel, a lean gardener's helper in a faded work shirt, patched trousers and a battered straw hat",
+  "src": "Manuel, one of the gardener's helpers ... He loved to play Chinese lottery ... the wages of a gardener's helper do not lap over the needs of a wife and numerous progeny (I)",
+  "chosen": "Appearance chosen; no ethnic caricature. Shown at a distance or in shadow (night scene)."
+ },
+ "kidnapper": {
+  "en": "the kidnapper, a rough stranger in a shabby dark coat and slouch hat",
+  "src": "a solitary man ... the stranger said gruffly (I) / His hand was wrapped in a bloody handkerchief, and the right trouser leg was ripped from knee to ankle (I)",
+  "chosen": "coat and hat chosen. From 장 2 문단 0: add 'his hand wrapped in a handkerchief, his right trouser leg ripped from knee to ankle' (blood left out)."
+ },
+ "saloon_keeper": {
+  "en": "the saloon-keeper, a heavy man with a bulging face, in shirt-sleeves and a stained apron",
+  "src": "the bulging face of the saloon-keeper that peered in at him by the sickly light of a tallow candle (I)",
+  "chosen": "shirt-sleeves and apron chosen."
+ },
+ "red_sweater_man": {
+  "en": "the man in the red sweater, a stout, thick-armed man in a red wool sweater that sags generously at the neck, dark trousers, bareheaded",
+  "src": "A stout man, with a red sweater that sagged generously at the neck (I) / brought a hatchet and a club (I)",
+  "chosen": "bareheaded, dark trousers. He carries a short heavy club in the yard scenes."
+ },
+ "perrault": {
+  "en": "Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins",
+  "src": "a little weazened man who spat broken English (I) / Perrault was a French-Canadian, and swarthy (I) / resolutely thrusting his little weazened face into the frost (III) / a pair of Perrault's moose-hide moccasins (III) / As courier for the Canadian Government, bearing important despatches (II)",
+  "chosen": "fur cap and dark capote chosen. On the trail he often goes ahead packing snow on webbed snowshoes, or carries a long pole across thin ice (II, III)."
+ },
+ "francois": {
+  "en": "François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand",
+  "src": "a black-faced giant called François ... a French-Canadian half-breed, and twice as swarthy (I) / the lash of François's whip (I) / François, swinging an axe (II) / François, guiding the sled at the gee-pole (II)",
+  "chosen": "Drawn as an ordinary northern man of the 1890s, respectfully, no exaggerated features; 'half-breed' is not translated into any visual cue. Capote with sash, fur cap and black moustache chosen."
+ },
+ "curly": {
+  "en": "Curly, a big, good-natured black Newfoundland dog with a heavy, curly coat",
+  "src": "Curly, a good-natured Newfoundland (I) / a husky dog the size of a full-grown wolf, though not half so large as she (II)",
+  "chosen": "black colour chosen (the name suggests the curly coat)."
+ },
+ "spitz": {
+  "en": "Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail",
+  "src": "a big, snow-white fellow from Spitzbergen (I) / He saw Spitz run out his scarlet tongue in a way he had of laughing (II) / the big white dog ... the snow-white throat (III)",
+  "chosen": "pointed face, upright ears, curled tail chosen (spitz type). Lead dog of the team until his death (장 5)."
+ },
+ "dave": {
+  "en": "Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled",
+  "src": "a gloomy, morose fellow ... 'Dave' he was called (I) / Dave was wheeler or sled dog (II)",
+  "chosen": "dark-gray coat chosen."
+ },
+ "billee": {
+  "en": "Billee, a good-natured gray-and-white husky with a soft, appeasing look",
+  "src": "'Billee' and 'Joe' ... two brothers, and true huskies both ... Billee's one fault was his excessive good nature (II)",
+  "chosen": "gray-and-white chosen (same coat as his brother Joe so they read as brothers). From 장 4 문단 3 on: 'one ear chewed and torn' ('with an ear chewed and rent to ribbons', III)."
+ },
+ "joe": {
+  "en": "Joe, a gray-and-white husky, brother of Billee, sour, with a perpetual snarl and a malignant eye",
+  "src": "Joe was the very opposite, sour and introspective, with a perpetual snarl and a malignant eye ... mane bristling, ears laid back, lips writhing and snarling (II)",
+  "chosen": "From 장 4 문단 3 on Joe has only one eye: write 'Joe, ... one eye lost and closed by a scar' ('Joe had lost an eye', III)."
+ },
+ "joe_oneeye": {
+  "en": "Joe, a gray-and-white husky, brother of Billee, sour, with a perpetual snarl, one eye lost and closed by a scar",
+  "src": "Joe had lost an eye (III)",
+  "chosen": "Use from 장 4 문단 3 to the end instead of joe."
+ },
+ "billee_torn": {
+  "en": "Billee, a good-natured gray-and-white husky with a soft, appeasing look, one ear chewed and torn",
+  "src": "Billee, the good-natured, with an ear chewed and rent to ribbons (III)",
+  "chosen": "Use from 장 4 문단 3 on instead of billee."
+ },
+ "sol_leks": {
+  "en": "Sol-leks, an old husky, long and lean and gaunt, tawny-gray, with a battle-scarred face and a single eye, his left eye blind and closed",
+  "src": "an old husky, long and lean and gaunt, with a battle-scarred face and a single eye ... He was called Sol-leks, which means the Angry One ... He did not like to be approached on his blind side (II)",
+  "chosen": "tawny-gray coat and left = blind side chosen."
+ },
+ "pike": {
+  "en": "Pike, a sly, rangy black-and-tan husky",
+  "src": "Pike, one of the new dogs, a clever malingerer and thief (II)",
+  "chosen": "black-and-tan chosen. Limping from 장 8 ('limping in earnest', V)."
+ },
+ "dub": {
+  "en": "Dub, an awkward, heavy-footed, rough-coated brown husky",
+  "src": "Dub, an awkward blunderer who was always getting caught (II)",
+  "chosen": "brown rough coat chosen. Hind leg hurt after 장 4 문단 3; wrenched shoulder-blade in 장 8."
+ },
+ "dolly": {
+  "en": "Dolly, a slim, cream-and-reddish female husky",
+  "src": "Dolly, the last husky added to the team at Dyea (III) / Dolly, who had never been conspicuous for anything, went suddenly mad (III)",
+  "chosen": "coat chosen."
+ },
+ "teek_koona": {
+  "en": "Teek and Koona, two native huskies, one wolf-gray and one sable",
+  "src": "At the Rink Rapids two native huskies, Teek and Koona, were added (IV)",
+  "chosen": "Teek wolf-gray, Koona sable (chosen). Join in 장 6 문단 2."
+ },
+ "huskies": {
+  "en": "wolfish northern huskies the size of full-grown wolves, thick-coated, pointed muzzles, upright ears",
+  "src": "a husky dog the size of a full-grown wolf (II) / these wolfish creatures (II) / the wild wolf husky breed (III)",
+  "chosen": "generic camp dogs, mixed grays, blacks and tans."
+ },
+ "starving_huskies": {
+  "en": "starving, skeleton-thin huskies with draggled hides and blazing eyes",
+  "src": "They were mere skeletons, draped loosely in draggled hides, with blazing eyes and slavered fangs (III)",
+  "chosen": "Le Barge raid only (장 4 문단 2); seen as a dark mass in driving snow, no blood."
+ },
+ "mail_driver": {
+  "en": "the Scottish mail-train driver, a lean, weathered northern dog-driver with a reddish-brown beard, in a fur cap, a blanket capote and moccasins",
+  "src": "A Scotch half-breed took charge of him and his mates (IV) / The Scotch half-breed called a halt (IV) / His driver lingered a moment to get a light for his pipe (IV)",
+  "chosen": "Drawn as an ordinary northern man; 'half-breed' not turned into a visual cue. Beard colour and clothes chosen. Smokes a short pipe."
+ },
+ "mail_cook": {
+  "en": "the mail-train cook, a stocky man in a blanket coat and fur cap",
+  "src": "the half-breed cook shouted at him, 'Hey, you Buck, wake up!' (IV)",
+  "chosen": "appearance chosen; ordinary northern man."
+ },
+ "hairy_man": {
+  "en": "the hairy man of Buck's ancestral vision, a short-legged, long-armed early human with long matted hair and a sloping brow, hairy chest, shoulders and arms, a ragged fire-scorched animal skin hanging part way down his back, crouching forward on bent knees, gripping a stick with a heavy stone bound to its end",
+  "src": "shorter of leg and longer of arm, with muscles that were stringy and knotty ... The hair of this man was long and matted, and his head slanted back under it from the eyes ... clutching ... a stick with a heavy stone made fast to the end. He was all but naked, a ragged and fire-scorched skin hanging part way down his back, but on his body there was much hair ... He did not stand erect, but with trunk inclined forward from the hips, on legs that bent at the knees (IV)",
+  "chosen": "Seen in firelight, small, often from the side; the skin covers his loins (modesty)."
+ },
+ "hal": {
+  "en": "Hal, a beardless youth of nineteen or twenty in a new city-bought outfit, a broad belt fairly bristling with cartridges around his waist with a big Colt's revolver and a hunting-knife strapped on it",
+  "src": "Hal was a youngster of nineteen or twenty, with a big Colt's revolver and a hunting-knife strapped about him on a belt that fairly bristled with cartridges. This belt was the most salient thing about him (V) / said Hal, with his beardless lips (V)",
+  "chosen": "new outfit chosen. After the Five Fingers trade (장 9 문단 1) the revolver is gone; only the knife remains on the belt."
+ },
+ "charles": {
+  "en": "Charles, a middle-aged, light-complexioned man with weak, watery eyes and a mustache twisted fiercely up over a limply drooping lip, in a new mackinaw coat",
+  "src": "Charles was a middle-aged, lightish-colored man, with weak and watery eyes and a mustache that twisted fiercely and vigorously up, giving the lie to the limply drooping lip it concealed (V)",
+  "chosen": "mackinaw coat chosen. Stiff and slow by 장 9 ('his great stiffness')."
+ },
+ "mercedes": {
+  "en": "Mercedes, a pretty, soft young woman in an 1890s travelling costume, a long dark wool skirt, a fitted jacket and a small fur-trimmed hat",
+  "src": "She was Charles's wife and Hal's sister (V) / She was pretty and soft ... she weighed one hundred and twenty pounds (V)",
+  "chosen": "costume chosen. In 장 9 her clothes are worn and dusty; she rides on top of the load."
+ },
+ "thornton": {
+  "en": "John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a faded gray flannel shirt, suspenders, heavy trousers and a battered felt hat",
+  "src": "No physical description in the text. 'They [Hans and Pete] were of the same large type as Thornton, living close to the earth, thinking simply and seeing clearly' (VI) / John Thornton froze his feet in the previous December (VI)",
+  "chosen": "Only 'large type' is from the text; age, beard, clothes chosen. In winter scenes use thornton_winter. Face kept simple, mostly side or three-quarter view."
+ },
+ "thornton_winter": {
+  "en": "John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a heavy wool mackinaw coat, a fur cap and fur mittens",
+  "src": "see thornton; 'Buck seized his mittened hand' (VI)",
+  "chosen": "winter version of thornton (장 10 문단 4 Circle City, 장 11)."
+ },
+ "skeet": {
+  "en": "Skeet, a little red female Irish setter with a silky, feathered coat",
+  "src": "Skeet was a little Irish setter who early made friends with Buck ... as a mother cat washes her kittens, so she washed and cleansed Buck's wounds (VI)",
+  "chosen": "red colour chosen (usual for the breed)."
+ },
+ "black_dog": {
+  "en": "the huge black dog, half bloodhound and half deerhound, long-legged and rough-coated, with eyes that laughed and a boundless good nature",
+  "src": "a huge black dog, half bloodhound and half deerhound, with eyes that laughed and a boundless good nature (VI)",
+  "chosen": "The original's name for this dog is a racial slur: NEVER write it in any prompt, caption, alt or file name. Always 'the huge black dog'."
+ },
+ "hans": {
+  "en": "Hans, a big, fair-bearded prospector in a blue flannel shirt and a felt hat",
+  "src": "When Thornton's partners, Hans and Pete, arrived on the long-expected raft ... They were of the same large type as Thornton (VI) / 'Py Jingo!' was Hans's contribution (VI)",
+  "chosen": "fair beard and blue shirt chosen (to tell him from Pete)."
+ },
+ "pete": {
+  "en": "Pete, a big, dark-haired, clean-shaven prospector in a red flannel shirt and a felt hat",
+  "src": "Pete ... of the same large type as Thornton (VI)",
+  "chosen": "clean-shaven, dark hair, red shirt chosen."
+ },
+ "burton": {
+  "en": "'Black' Burton, a heavy, scowling, evil-tempered man in a dark coat",
+  "src": "'Black' Burton, a man evil-tempered and malicious (VI)",
+  "chosen": "build and coat chosen; the nickname is not turned into skin colour."
+ },
+ "matthewson": {
+  "en": "Matthewson, a prosperous Bonanza King, a heavy man in a fur coat with a gold watch-chain",
+  "src": "Matthewson, a Bonanza King, he of the seven hundred vaunt ... slammed a sack of gold dust of the size of a bologna sausage down upon the bar (VI)",
+  "chosen": "build, fur coat, watch-chain chosen."
+ },
+ "obrien": {
+  "en": "Jim O'Brien, an older mining man, a Mastodon King, gray-whiskered, in a buffalo-fur coat",
+  "src": "The face of Jim O'Brien, a Mastodon King and old-time comrade (VI) / thumping down a plethoric sack by the side of Matthewson's (VI)",
+  "chosen": "age, whiskers and coat chosen."
+ },
+ "skookum_king": {
+  "en": "the Skookum Benches king, a newly rich, excitable mining man in a too-new fur coat",
+  "src": "a member of the latest dynasty, a king of the Skookum Benches ... 'Gad, sir! Gad, sir!' (VI)",
+  "chosen": "appearance chosen."
+ },
+ "wild_brother": {
+  "en": "the wild brother, a long, lean, gray timber wolf in poor condition, his head barely reaching Buck's shoulder",
+  "src": "a long, lean, timber wolf (VII) / Buck made three of him in weight, while his head barely reached Buck's shoulder ... he was in poor condition (VII) / One wolf, long and lean and gray ... the wild brother (VII)",
+  "chosen": ""
+ },
+ "old_wolf": {
+  "en": "an old wolf, gaunt and battle-scarred",
+  "src": "Then an old wolf, gaunt and battle-scarred, came forward (VII)",
+  "chosen": "grizzled gray chosen."
+ },
+ "wolf_pack": {
+  "en": "a pack of gray timber wolves, lean and long-legged",
+  "src": "the wolf pack had at last crossed over from the land of streams and timber ... they poured in a silvery flood (VII)",
+  "chosen": ""
+ },
+ "moose_bull": {
+  "en": "a great bull moose standing over six feet at the shoulder, with huge palmated antlers branching to fourteen points and seven feet across the tips, small burning eyes, and a feathered arrow-end protruding from his side just forward of the flank",
+  "src": "chief among them was a great bull ... standing over six feet from the ground ... his great palmated antlers, branching to fourteen points and embracing seven feet within the tips. His small eyes burned with a vicious and bitter light ... From the bull's side, just forward of the flank, protruded a feathered arrow-end (VII)",
+  "chosen": "The arrow is shown only as a small feathered shaft end, no wound detail."
+ },
+ "yeehats": {
+  "en": "",
+  "src": "The Yeehats were dancing about the wreckage of the spruce-bough lodge ... they fled in terror to the woods (VII)",
+  "chosen": "RULE: do not depict them. If unavoidable, only as two or three distant, indistinct dark shapes disappearing between tree trunks — no feathers, no face paint, no costume details, no weapons raised. Prefer Buck and the wrecked spruce-bough lodge."
+ },
+ "sled": {
+  "en": "a long, narrow wooden freight sled on runners with a gee-pole projecting forward on its right side, the load lashed under canvas",
+  "src": "François, guiding the sled at the gee-pole (II) / The huskies had chewed through the sled lashings and canvas coverings (III) / The runners are froze fast. Throw your weight against the gee-pole, right and left (V)",
+  "chosen": "Klondike-type runner sled (no basket handlebar). Mail sleds (장 6 문단 4-장 7) carry canvas mail sacks; Hal's sled (장 8-9) is piled mountainous and top-heavy."
+ },
+ "harness": {
+  "en": "the dogs harnessed in single file, one behind another on a long central towline, each in a leather breast-band harness of straps and buckles, the wheel dog nearest the sled and the leader at the front",
+  "src": "an arrangement of straps and buckles. It was a harness (II) / Dave was wheeler or sled dog, pulling in front of him was Buck, then came Sol-leks; the rest of the team was strung out ahead, single file, to the leader (II) / The dogs sprang against the breast-bands (V)",
+  "chosen": "Team order 장 3-5: Spitz (lead) ... Sol-leks, Buck, Dave (wheel). 장 6 on: Buck (lead), Pike right behind him ('Pike, who pulled at Buck's heels', IV) ... Sol-leks, Dave (wheel). 장 7 문단 2: Sol-leks at the wheel. 장 9 문단 6: Pike lead, Joe and Teek, Sol-leks wheel. Mail teams wear small bells ('the bells tinkled merrily', IV)."
+ },
+ "season_light": {
+  "en": "",
+  "src": "Klondike daylight by season. Late fall (장 3-4): 'the fall ice was very thin, and where there was swift water, there was no ice at all' (II); winter (장 3-7): 'Always, they broke camp in the dark, and the first gray of dawn found them hitting the trail ... always they pitched camp after dark' (II), mail train 'under way an hour or so before the darkness fell which gave warning of dawn' (IV), 'the aurora borealis flaming coldly overhead, or the stars leaping in the frost dance' (III), 'the wan white moonlight' (III); spring (장 8-10): 'It was dawn by three in the morning, and twilight lingered till nine at night. The whole long day was a blaze of sunshine' (V), 'The Yukon was straining to break loose the ice ... Air-holes formed' (V); summer (장 12): 'shivered under the midnight sun on naked mountains' (VII), 'the dim twilight of the summer midnights' (VII); fall (장 12): 'the sun dropped to its bed in the northwest (the darkness had come back and the fall nights were six hours long)' (VII), 'a full moon rose high over the trees ... lighting the land till it lay bathed in ghostly day' (VII).",
+  "chosen": "Winter scenes use low, brief, slanting daylight, blue twilight, moonlight or aurora — never a bright summer noon. No sun disc and no sunset glare in any picture (AI-tell list). Temperatures: fifty / sixty below zero Fahrenheit = frost haze, rime on fur and beards, visible breath."
+ },
+ "dog_rule": {
+  "en": "Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions",
+  "src": "these wolfish creatures (II); the book is told through a dog's eyes but the dogs are animals",
+  "chosen": "Append to every prompt with dogs or wolves."
+ }
+}

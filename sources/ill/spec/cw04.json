@@ -1,0 +1,218 @@
+[
+ {
+  "id": "cw0400",
+  "at": 0,
+  "to": 0,
+  "alt": "썰매 길의 캠프에서 벅에게 이를 드러내는 스피츠, 침착하게 버티는 벅",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A winter trail camp on the Yukon at dusk: snow, the sled, spruce; Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, stands bristling with teeth bared at Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, who stands quiet and composed, refusing the fight. Other dogs lying in the snow watch. Blue dusk, cold. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): dusk; Spitz, Buck, the team; Perrault and François small in the background; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0401",
+  "at": 1,
+  "to": 1,
+  "alt": "휘몰아치는 눈과 어둠 속 르바지 호숫가, 깎아지른 바위벽 아래 벅의 잠자리를 차지한 스피츠",
+  "tr": "fade",
+  "fx": "snow",
+  "f": [
+   0.55,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bleak, miserable camp on the shore of Lake Le Barge at night: driving snow slanting through darkness, a sheer perpendicular rock wall rising behind; sleeping robes spread on the lake ice, a small sunken fire-hole in the ice, nearly out. Under the sheltering rock Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, lies snug in a nest in the snow; Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, back from his ration, hurls himself at him. Dim blue darkness, wind. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): night, driving snow and cutting wind, darkness ('Driving snow, a wind that cut like a white-hot knife, and darkness'); fire sunk through the ice ('left them to eat supper in the dark'); Perrault and François as dim shapes; team of nine; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind",
+  "shots": {
+   "1": [
+    0.3,
+    0.35,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0402",
+  "at": 2,
+  "to": 2,
+  "alt": "눈보라 속 캠프로 몰려든 굶주린 허스키 떼, 몽둥이를 휘두르는 두 사람의 실루엣",
+  "tr": "push",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same night in the driving snow: the camp suddenly alive with starving, skeleton-thin huskies with draggled hides and blazing eyes, a dark seething mass swarming over a capsized grub-box; Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, and François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, as silhouettes swinging clubs; the team dogs swept back against the rock wall; at the side Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, lunges at Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, from behind. Everything half lost in snow and darkness; no blood, no close detail. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): night, driving snow; Perrault, François, the team, eighty to a hundred starving huskies; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind",
+  "shots": {
+   "2": [
+    0.1,
+    0.2,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0403",
+  "at": 3,
+  "to": 3,
+  "alt": "새벽에 절룩이며 캠프로 돌아온 개들, 물어뜯긴 가죽 줄과 썰매를 내려다보는 프랑수아",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Daybreak at the wrecked camp under the rock wall on Lake Le Barge: the wounded team limps warily back over the ice from the forest; François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, kneels, looking over a dog, the end of his whip chewed short; Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, holds up a pair of chewed moose-hide moccasins; chewed harness and cut sled lashings lie scattered. Joe, a gray-and-white husky, brother of Billee, sour, with a perpetual snarl, one eye lost and closed by a scar, Billee, a good-natured gray-and-white husky with a soft, appeasing look, one ear chewed and torn, Dub, an awkward, heavy-footed, rough-coated brown husky, limping on a hind leg; Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, with a torn shoulder. No blood. Gray dawn, snow stopped. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): daybreak, snow has stopped, gray; Perrault, François, team of nine wounded; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.25,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0404",
+  "at": 4,
+  "to": 4,
+  "alt": "화씨 영하 50도의 서티마일강, 얼음에 덮인 데이브와 벅을 불가에서 뛰게 하는 두 사람",
+  "tr": "slide",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Thirty Mile River, fifty below zero (Fahrenheit): black open water rushing between rims of shelf ice, frost-smoke rising from it, frowning shores. On the shore ice a fire of driftwood blazes; Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, and François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, keep Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, and Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, both coated solidly with ice, running round and round the fire, sweating and thawing, so close the flames singe their fur. The sled wet and iced behind. Dim short daylight. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): dim short day, extreme cold, open water and thin rim ice; Perrault, François, the team; Buck and Dave just pulled from the river; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "4": [
+    0.2,
+    0.25,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0405",
+  "at": 5,
+  "to": 5,
+  "alt": "가죽신을 잊은 아침 벌렁 누워 네 발을 허공에 휘젓는 벅, 웃는 페로",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Morning at a snowy river camp: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, lies on his back in the snow, his four feet waving appealingly in the air, refusing to budge; Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, his little weazened face twisted into a grin; François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, reaches into the sled pack where four small leather dog-moccasins lie. The team waiting in harness. Gray morning light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): morning; Perrault, François, team; Buck's feet sore, the moccasins made from François's moccasin tops; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.25,
+    0.3,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0406",
+  "at": 6,
+  "to": 6,
+  "alt": "펠리의 강 가운데 섬들 사이, 거친 얼음 물길을 가로질러 달아나는 벅과 한 걸음 뒤의 미친 돌리",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the Pelly, wide view: wooded islands in the frozen Yukon, a back channel filled with rough jumbled ice; across it Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, races in panic, and one leap behind runs Dolly, a slim, cream-and-reddish female husky, wild-eyed, frothing at the mouth. Far off on the main river a small figure, François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, waits with an axe held ready at his side. Distant, no violence shown. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): morning, harnessing-up time; François far, Buck, Dolly; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.25,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "cw0407",
+  "at": 7,
+  "to": 7,
+  "alt": "기진해 썰매에 기댄 벅, 스피츠에게 떨어지는 채찍과 말을 주고받는 페로와 프랑수아",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Beside the loaded sled on the river ice: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, leans against the sled, exhausted, sobbing for breath; a few paces off Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, slinks away as the long lash of the whip of François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, curls toward him; Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, stands by talking, pointing at Spitz. Dolly is not shown. Pale cold morning. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source III): the same morning; Perrault, François, Buck, Spitz, the team; Dolly dead off-picture; early winter on the Yukon, Lake Le Barge to the Pelly: deep cold ('the thermometer registering fifty below zero', Fahrenheit), short dark days, snow and river ice, open water on the Thirty Mile; no tent ('The tent they had discarded at Dyea'); team of nine, Spitz in lead, Sol-leks, Buck, Dave at the wheel; Buck healthy but footsore; after the Le Barge raid (from 문단 3) Joe has one eye, Billee a torn ear, Dub a lame hind leg; Dolly dies at the Pelly.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.15,
+    0.25,
+    0.85,
+    0.9
+   ]
+  }
+ }
+]

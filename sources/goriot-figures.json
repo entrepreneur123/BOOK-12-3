@@ -1,0 +1,237 @@
+{
+ "_note": "『고리오 영감』 인물·사물 고정 묘사(2026-12-12, 명세 세션). 삽화 프롬프트(sources/ill/spec/pg*.json의 scene)에 en을 글자 그대로 되풀이한다. en=프롬프트에 붙이는 묘사, src=원전 근거(프랑스어 원문 인용, 행 번호는 Project Gutenberg 원문 줄 번호로 scratchpad src/goriot.txt·seg01~10과 같다), chosen=원전에 없어 같은 사람으로 보이게 정한 것. 얼굴은 모두 평범하고 단순하게(미화 금지).",
+ "rastignac_student": {
+  "en": "Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn",
+  "src": "‘un visage tout méridional, le teint blanc, des cheveux noirs, des yeux bleus’(400–401), ‘une vieille redingote, un mauvais gilet, la méchante cravate noire, flétrie, mal nouée de l'Étudiant, un pantalon à l'avenant et des bottes ressemelées’(406–409), ‘leurs boucles noires’(4717, 그의 머리), ‘sa taille mince’(4719–4720), 나이 ‘son âge, vingt et un’(4917)",
+  "chosen": "옷 빛깔(낡은 짙은 회갈색)은 정하지 않고 ‘낡음’만. 1장~3장, 4장 1문단, 6장(새 옷 전)까지. 3장 3문단 밤 공부 때도 이 차림에 실내화(998행 ‘se mit en pantoufles, prit une méchante redingote’)."
+ },
+ "rastignac_calling": {
+  "en": "Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn",
+  "src": "‘sans parapluie, en habit noir, gilet blanc, gants jaunes et bottes cirées’(2154–2155), ‘à deux heures et demie un habit noir’(1931–1932), ‘pouvait sortir quelquefois mis comme l'est un jeune homme élégant’(404–405)",
+  "chosen": "3장 2문단 첫 무도회(원전에 옷 묘사 없음)에도 이 차림을 씀. 4장 2문단~5장(레스토·보세앙 방문)의 차림. 4장 3문단은 장화에 흙이 조금 묻음(1928–1929 ‘une légère teinte de boue’)."
+ },
+ "rastignac_dressed": {
+  "en": "Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn",
+  "src": "‘il remit sa nouvelle toilette du matin, qui le métamorphosait complétement.--Je vaux bien monsieur de Trailles ... j'ai l'air d'un gentilhomme!’(3885–3887), ‘bien mis, bien ganté, bien botté’(3916–3917), ‘Il était si beau, si jeune, et d'une élégance de si bon goût!’(3982–3983)",
+  "chosen": "바뀌는 곳: 7장 6문단(재단사, 3882–3887행)부터 끝까지 낮 차림. 옷 빛깔·모양은 원전에 없어 정함(짙은 프록코트·밝은 조끼·흰 넥타이)."
+ },
+ "rastignac_evening": {
+  "en": "Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in black evening dress: a black tailcoat, a white waistcoat, a white cravat and white gloves; his features plain and simply drawn",
+  "src": "‘Quand il eut essayé ses habits du soir’(3885) — 저녁 옷을 맞춤. 마지막 무도회 장면(13장 2~4문단)과 그 새벽 귀가(14장 0문단). 8·9장의 극장·저녁 초대는 낮 차림(rastignac_dressed)으로 둠 — 원전이 그날 옷을 갈아입었다고 하지 않음",
+  "chosen": "연미복·흰 조끼·흰 넥타이는 1819년 무렵 저녁 정장으로 정함(원전에 모양 묘사 없음)."
+ },
+ "goriot_young": {
+  "en": "Jean-Joachim Goriot as a younger man in the 1790s, a sturdy, broad, plain-mannered grain and vermicelli merchant with a round face and a long square nose, his own unpowdered hair, in a plain brown cloth coat, waistcoat and breeches with a tradesman's apron; his features plain and simply drawn",
+  "src": "‘Jean-Joachim Goriot était, avant la révolution, un simple ouvrier vermicellier’(2990–2991), ‘rue de la Jussienne, près de la Halle-aux-Blés’(2993), ‘sa simple et obscure boutique sur le pas de laquelle il demeurait pendant ses heures d'oisiveté, l'épaule appuyée au montant de la porte’(3019–3021), ‘son long nez carré ... la face lunaire’(564–565)",
+  "chosen": "옷·앞치마·머리(분 없음)는 정함. 6장 3문단에만."
+ },
+ "goriot_1813": {
+  "en": "Monsieur Goriot in 1813, a retired vermicelli merchant in his sixties who looks barely forty, stout and well fed, with a pear-shaped belly, fleshy calves, a round, moon-like, naively good-natured face, a long square nose and puffy, drooping lower eyelids; his hair dressed in 'pigeon wings' and powdered white, making five points on his low forehead; in a cornflower-blue coat, a white piqué waistcoat with a heavy gold chain hung with charms across the belly, and a white shirt frill fastened with two diamond pins joined by a little chain; his features plain and simply drawn",
+  "src": "‘Habituellement vêtu d'un habit bleu-barbeau, il prenait chaque jour un gilet de piqué blanc, sous lequel fluctuait son ventre piriforme et proéminent, qui faisait rebondir une lourde chaîne d'or garnie de breloques’(531–534), ‘sur son jabot dormant deux épingles unies par une chaînette, et dont chacune était montée d'un gros diamant’(530–531), ‘le larmier des yeux de Goriot fût retourné, gonflé, pendant’(560), ‘son mollet charnu, saillant ... son long nez carré ... la face lunaire et naïvement niaise’(562–565), ‘Ses cheveux en ailes de pigeon, que le coiffeur ... vint lui poudrer tous les matins, dessinaient cinq pointes sur son front bas’(566–568), ‘soixante-deux ans qui ne paraissait pas en avoir quarante’(857–858)",
+  "chosen": "나이는 원전이 69세(513행)·62세(857행)로 엇갈려 ‘예순 대’로만 씀. 2장 0~5문단(1813~1816년 무렵, 분은 셋째 해 끝까지 발랐음 833–836행)."
+ },
+ "goriot_1819": {
+  "en": "old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn",
+  "src": "‘congédia son perruquier et ne mit plus de poudre ... ses cheveux, ils étaient d'un gris sale et verdâtre’(835–839), ‘une redingote de drap marron grossier, un gilet en poil de chèvre, et un pantalon gris en cuir de laine’(851–853), ‘calicot à quatorze sous l'aune’(848), ‘Il devint progressivement maigre; ses mollets tombèrent; sa figure ... se rida démesurément; son front se plissa, sa mâchoire se dessina’(853–855), ‘un septuagénaire hébété, vacillant, blafard. Ses yeux bleus si vivaces prirent des teintes ternes et gris-de-fer ... leur bordure rouge’(860–863), ‘l'abaissement de sa lèvre inférieure’(865)",
+  "chosen": "바뀌는 곳: 2장 6문단(넷째 해, 꼭대기 방)부터 12장까지. 식탁에서도 모자를 씀(1752–1754행) — 장면마다 적음."
+ },
+ "goriot_dying": {
+  "en": "old Goriot gravely ill, an emaciated old man in a plain linen nightshirt, lying in a poor narrow bed, his white hair dishevelled, his face pale, drawn and exhausted, his eyes dull and red-rimmed; his features plain and simply drawn",
+  "src": "‘une tête dont les cheveux blancs étaient épars’(9404), ‘cette face convulsée, blanche et profondément débile’(9090–9091), ‘des yeux ternes’(9095), ‘sur la bordure rouge’(9290), ‘yeux vitreux’(8576), 침대 ‘grabat’(8412, 9093)",
+  "chosen": "바뀌는 곳: 13장 0문단(2월 18일 앓아누움)부터. 원전의 ‘경련한 얼굴’은 그리지 않고 지치고 창백하게만(조용히, 멀리서). 잠옷은 정함."
+ },
+ "vauquer": {
+  "en": "Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn",
+  "src": "‘attifée de son bonnet de tulle sous lequel pend un tour de faux cheveux mal mis ... ses pantoufles grimacées’(193–194), ‘Sa face vieillotte, grassouillette, du milieu de laquelle sort un nez à bec de perroquet; ses petites mains potelées, sa personne dodue comme un rat d'église, son corsage trop plein et qui flotte’(195–197), ‘ses yeux ridés’(201), ‘L'embonpoint blafard de cette petite femme’(205), ‘Son jupon de laine tricotée, qui dépasse sa première jupe faite avec une vieille robe’(207–208), ‘Agée d'environ cinquante ans’(211)",
+  "chosen": "1813년(2장)에도 같은 모습으로 씀(원전 48세, 558–559행)."
+ },
+ "vautrin": {
+  "en": "Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn",
+  "src": "‘âgé d'environ quarante ans, qui portait une perruque noire, se teignait les favoris’(237–239), ‘les épaules larges, le buste bien développé, les muscles apparents, des mains épaisses, carrées et fortement marquées aux phalanges par des bouquets de poils touffus et d'un roux ardent. Sa figure, rayée par des rides prématurées’(420–424), ‘un certain regard profond et plein de résolution’(435)",
+  "chosen": "옷(짙은 프록코트·조끼)은 원전에 없어 정함. 가발은 검정, 구레나룻은 물들인 짙은 색."
+ },
+ "vautrin_out": {
+  "en": "Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat, wearing a wide-brimmed hat and carrying an iron walking cane; his features plain and simply drawn",
+  "src": "‘son chapeau à larges bords et prenant une canne en fer avec laquelle il faisait souvent des moulinets’(3372–3374), 밤 귀가 ‘à l'aide d'un passe-partout’(442)",
+  "chosen": "외출·귀가 때(1장 7문단)."
+ },
+ "vautrin_unmasked": {
+  "en": "Jacques Collin, called Trompe-la-Mort, the man known as Vautrin, a powerfully built man of about forty with broad shoulders and a deep chest, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, his black wig knocked off to reveal short, brick-red hair, his face flushed, in a plain dark frock coat and waistcoat; his features plain and simply drawn",
+  "src": "‘fit sauter la perruque ... Accompagnées de cheveux rouge-brique et courts’(6866–6869), ‘ses yeux brillèrent comme ceux d'un chat sauvage’(6876)",
+  "chosen": "바뀌는 곳: 11장 4문단(체포)부터. ‘지옥 불이 비춘 듯’은 빛 효과로 그리지 않고 붉은 얼굴로만."
+ },
+ "victorine": {
+  "en": "Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn",
+  "src": "‘une très-jeune personne’(233–234), ‘une blancheur maladive semblable à celle des jeunes filles attaquées de chlorose’(356–357), ‘Sa physionomie roussâtre, ses cheveux d'un blond fauve, sa taille trop mince’(362–363), ‘Ses yeux gris mélangés de noir exprimaient une douceur, une résignation chrétiennes. Ses vêtements simples, peu coûteux’(364–366), ‘ces joues déjà légèrement creusées’(371)",
+  "chosen": "옷 빛깔(짙은 색)·흰 깃은 정함."
+ },
+ "couture": {
+  "en": "Madame Couture, an elderly widow, in a plain black gown and a white cap; her features plain and simply drawn",
+  "src": "‘veuve d'un Commissaire-Ordonnateur de la République française’(232–233), ‘La vieille dame’(6334) — 외모 묘사 없음",
+  "chosen": "검은 옷·흰 모자는 정함."
+ },
+ "michonneau": {
+  "en": "Mademoiselle Michonneau, an old spinster, thin and angular as a skeleton, with a shrunken face and a cold, pale stare, wearing a dirty green taffeta eyeshade bound with brass wire over her tired eyes and a shawl with thin, drooping fringes over a dull, faded gown; her features plain and simply drawn",
+  "src": "‘un crasseux abat-jour en taffetas vert, cerclé par du fil d'archal’(301–302), ‘Son châle à franges maigres et pleurardes semblait couvrir un squelette, tant les formes qu'il cachait étaient anguleuses’(303–305), ‘Son regard blanc donnait froid, sa figure rabougrie menaçait’(310–311), 체포 날 ‘grêle, sèche et froide autant qu'une momie ... abat-jour’(7020–7022)",
+  "chosen": "숄 아래 옷(바랜 칙칙한 옷)은 정함."
+ },
+ "poiret": {
+  "en": "Poiret, a shrivelled old retired clerk with a bulbous face and a scrawny turkey neck, in an old limp cap, holding a cane with a yellowed ivory knob, a faded frock coat with flapping skirts, almost empty knee breeches, blue stockings on shaky legs, a dirty white waistcoat and a crumpled coarse muslin shirt frill with a cord-like cravat; his features plain and simply drawn",
+  "src": "‘la tête couverte d'une vieille casquette flasque, tenant à peine sa canne à pomme d'ivoire jauni ... les pans flétris de sa redingote qui cachait mal une culotte presque vide, et des jambes en bas bleus ... son gilet blanc sale et son jabot de grosse mousseline recroquevillée ... sa cravate cordée autour de son cou de dindon’(324–330), ‘sa face bulbeuse’(333)"
+ },
+ "sylvie": {
+  "en": "Sylvie, the fat cook, a heavy woman in a coarse working dress, an apron and a plain kerchief cap; her features plain and simply drawn",
+  "src": "‘la grosse Sylvie’(224, 5895, 7208) — 뚱뚱하다는 것 말고 외모 없음",
+  "chosen": "옷은 정함."
+ },
+ "christophe": {
+  "en": "Christophe, the house servant, a sturdy young Savoyard in shirtsleeves, a coarse waistcoat and big heavy shoes; his features plain and simply drawn",
+  "src": "‘garçon de peine’(265), ‘le tapage de ses gros souliers’(1000), ‘Le Savoyard’(7539)",
+  "chosen": "셔츠 바람·거친 조끼는 정함."
+ },
+ "bianchon": {
+  "en": "Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn",
+  "src": "‘Horace Bianchon ... un étudiant en médecine, ami de Rastignac’(1637–1638), ‘monsieur l'interne à Cochin’(8429) — 외모 묘사 없음",
+  "chosen": "얼굴·갈색 머리·옷은 모두 정함."
+ },
+ "beauseant": {
+  "en": "the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn",
+  "src": "‘cette jeune femme’(976), ‘Vous avez les plus jolies couleurs que j'aie vues jamais’(2684–2685), ‘des éclairs sortirent de ses yeux fiers’(2700), ‘en recourbant son cou et jetant un regard de reine’(2755)",
+  "chosen": "머리 빛깔(짙은 갈색)·옷은 정함."
+ },
+ "beauseant_ball": {
+  "en": "the Vicomtesse de Beauséant, a young great lady with proud eyes and dark hair, dressed all in white, with no ornament at all in her simply braided hair, calm and still as marble; her features plain and simply drawn",
+  "src": "‘Vêtue de blanc, sans aucun ornement dans ses cheveux simplement nattés, elle semblait calme’(8861–8862), ‘une Niobé de marbre’(8864–8865)",
+  "chosen": "13장(마지막 무도회)만. 보석·꽃 장식 금지."
+ },
+ "anastasie": {
+  "en": "Anastasie de Restaud, Goriot's elder daughter, a tall, well-made young woman with a full, rounded figure, black hair, large black eyes, a beautiful hand and a pretty foot, quick and lively in her movements, in a fashionable dark silk gown; her features plain and simply drawn",
+  "src": "‘grande et bien faite ... de grands yeux noirs, une main magnifique, un pied bien découpé, du feu dans les mouvements ... les formes pleines et rondes’(1015–1020), ‘une autre fille, grande et bien faite, brune, à cheveux noirs et à l'œil vif’(796–797), ‘Une grande brune, l'œil vif et bien coupé, joli pied, taille souple’(8611–8612)",
+  "chosen": "낮 옷(짙은 비단)은 정함."
+ },
+ "anastasie_ball1": {
+  "en": "Anastasie de Restaud, a tall, well-made young woman with a full, rounded figure, black hair, large black eyes and a beautiful hand, in a ball gown, peach blossoms in her hair and a bouquet of fresh flowers at her side, holding a fan; her features plain and simply drawn",
+  "src": "‘coiffée avec des fleurs de pêcher, elle avait au côté le plus beau bouquet de fleurs, des fleurs naturelles’(1408–1410), ‘la liste des cavaliers écrite sur l'éventail’(1026)",
+  "chosen": "3장 2문단 보세앙 저택 무도회만. 드레스 빛깔은 정하지 않음."
+ },
+ "anastasie_peignoir": {
+  "en": "Anastasie de Restaud, a tall, well-made young woman with a full, rounded figure, black hair loosely and carelessly dressed, large black eyes, in a white cashmere morning gown with pink ribbon bows and soft slippers, as if just come from her bath; her features plain and simply drawn",
+  "src": "‘peignoir en cachemire blanc, à nœuds roses, coiffée négligemment ... elle avait sans doute pris un bain’(1900–1902), ‘ses pieds étaient jolis dans les pantoufles’(1911–1912)",
+  "chosen": "4장 3~5문단만."
+ },
+ "anastasie_diamonds": {
+  "en": "Anastasie de Restaud, a tall, well-made young woman with a full, rounded figure, black hair and large black eyes, in a gold-embroidered ball gown, wearing all her family diamonds; her features plain and simply drawn",
+  "src": "‘magnifique avec tous ses diamants étalés’(8985–8986), ‘une robe lamée’(8640, 고리오가 값을 치른 금실 드레스)",
+  "chosen": "13장 4문단만. 다이아몬드는 반짝이는 빛 효과 없이 작은 흰 점으로."
+ },
+ "delphine": {
+  "en": "Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn",
+  "src": "‘Elle a les cils blancs’, ‘Elle a de grosses mains’, ‘Elle a le visage en long’(4118–4130), ‘svelte, fine comme une hirondelle. L'enivrante douceur de ses yeux, le tissu délicat et soyeux de sa peau ... ses blonds cheveux’(4366–4369), ‘vos jolies lèvres rouges, votre teint blanc’(4298–4299), ‘une jolie blonde, mince de taille, gracieuse’(790–791)",
+  "chosen": "낮 옷(밝은 비단)은 정함. 2장 4문단의 ‘첫 방문객’도 이 여인(790–791행 ‘la même’ 딸)으로 그리되 얼굴은 흐릿하게."
+ },
+ "delphine_home": {
+  "en": "Delphine de Nucingen, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips and fair delicate skin, in a white cashmere gown with a Persian pattern; her features plain and simply drawn",
+  "src": "‘sa robe en cachemire blanc à dessins perses’(4818)",
+  "chosen": "9장 2문단(생라자르 거리 저택)만."
+ },
+ "delphine_ball": {
+  "en": "Delphine de Nucingen, a slender young woman light as a swallow, with blonde hair dressed high, very fair eyelashes, a long face and fair delicate skin, in a pale ball gown with a necklace; her features plain and simply drawn",
+  "src": "‘coiffée, chaussée, n'ayant plus que sa robe de bal à mettre’(8746), ‘un collier’(8767)",
+  "chosen": "드레스 빛깔(옅은 색)은 정함. 13장 2·4문단."
+ },
+ "delphine_dressing": {
+  "en": "Delphine de Nucingen, a slender young woman light as a swallow, with very fair eyelashes, a long face and fair delicate skin, her blonde hair already dressed high for a ball and her satin dancing shoes on, wearing only a light dressing gown over her underdress; her features plain and simply drawn",
+  "src": "‘la trouva coiffée, chaussée, n'ayant plus que sa robe de bal à mettre’(8745–8746)",
+  "chosen": "13장 1문단만. 실내복은 정함(원전은 ‘드레스만 남았다’고만 함)."
+ },
+ "maxime": {
+  "en": "Count Maxime de Trailles, a tall, slim dandy with beautiful, well-curled blond hair, light eyes and a pale complexion, in a frock coat tightly fitted at the waist and fine, clean boots; his features plain and simply drawn",
+  "src": "‘les beaux cheveux blonds et bien frisés de Maxime’(1925–1926), ‘des bottes fines et propres’(1927), ‘une redingote qui lui serrait élégamment la taille’(1929–1930), ‘ce dandy, mince et grand, à l'œil clair, au teint pâle’(1933–1934)"
+ },
+ "restaud": {
+  "en": "the Comte de Restaud, a stiff, cold young nobleman with a small order ribbon on his dark coat, short dark hair; his features plain and simply drawn",
+  "src": "‘un jeune homme décoré qui conduisait un tilbury’(1882–1883), ‘sans chapeau’(1962), ‘son air froidement cérémonieux’(1981–1982), 14장 ‘avec froideur’(9559)",
+  "chosen": "머리·옷은 정함."
+ },
+ "nucingen": {
+  "en": "the Baron de Nucingen, a thick-set, heavy Alsatian banker with a round face and a shrewd look, in a dark coat; his features plain and simply drawn",
+  "src": "‘épais Alsacien dont la figure ronde annonçait une dangereuse finesse’(4314–4315), ‘cette grosse souche d'Alsacien’(4473–4474)",
+  "chosen": "옷은 정함."
+ },
+ "gondureau": {
+  "en": "Gondureau, a police chief disguised as a respectable retired man of private means, very neatly dressed in a plain dark coat and a round hat, watchful; his features plain and simply drawn",
+  "src": "‘le prétendu rentier de la rue de Buffon’(5579), ‘un agent de la rue de Jérusalem à travers son masque d'honnête homme’(5581–5582), ‘il est très-proprement couvert’(5823–5824), 체포 때 ‘Le premier était le chef de la police de sûreté’(6852) = 같은 사람(6452–6455)",
+  "chosen": "얼굴·모자는 정함."
+ },
+ "langeais": {
+  "en": "the Duchesse de Langeais, an elegant great lady with an impertinent, sweeping gaze, in a fashionable silk gown and a hat; her features plain and simply drawn",
+  "src": "‘des flots de malignité par ses regards’(2477–2478), ‘un de ces regards impertinents qui enveloppent un homme des pieds à la tête’(2504–2505) — 외모 묘사 없음",
+  "chosen": "옷·모자는 정함."
+ },
+ "ajuda": {
+  "en": "the Marquis d'Ajuda-Pinto, a handsome, rich Portuguese nobleman, elegantly dressed; his features plain and simply drawn",
+  "src": "‘un des plus célèbres et des plus riches seigneurs portugais’(2242–2243), ‘le beau Portugais’(2264–2265)"
+ },
+ "franchessini": {
+  "en": "Colonel Franchessini, a strikingly handsome man like a living antique statue, in evening dress; his features plain and simply drawn",
+  "src": "‘un Antinoüs vivant’(8950), ‘le beau colonel Franchessini’(8969)"
+ },
+ "lady_brandon": {
+  "en": "Lady Brandon, a beautiful woman like a fairy, in a ball gown; her features plain and simply drawn",
+  "src": "‘une fée, elle enchantait le regard’(8952)"
+ },
+ "ambermesnil": {
+  "en": "the so-called Comtesse de l'Ambermesnil, a showy woman of thirty-six in a new dress and a feathered hat; her features plain and simply drawn",
+  "src": "‘femme de trente-six ans’(601–602), 팔레루아얄에서 ‘des chapeaux à plumes’ 등을 삼(627–629)",
+  "chosen": "얼굴은 정하지 않음."
+ },
+ "aunt_marcillac": {
+  "en": "Madame de Marcillac, Rastignac's old aunt, a dignified old lady who was once presented at court, in an old-fashioned dark gown and a lace cap; her features plain and simply drawn",
+  "src": "‘Sa tante, madame de Marcillac, autrefois présentée à la cour’(966–967), ‘la vieille dame’(973)",
+  "chosen": "옷·레이스 모자는 정함."
+ },
+ "rastignac_family": {
+  "en": "Rastignac's family, plain provincial gentry in simple, much-worn country clothes: his father, a country baron, his mother, two sisters of about eighteen and seventeen with slightly reddened hands, two younger brothers of about fifteen and ten, and an old aunt in a dark gown",
+  "src": "‘Son père, sa mère, ses deux frères, ses deux sœurs, et une tante’(938–939), ‘papa, maman, grand'tante, deux sœurs (dix-huit et dix-sept ans), deux petits frères (quinze et dix ans)’(3524–3525), ‘papa est baron’(3534), ‘des mains toujours un peu trop rouges’(3223)",
+  "chosen": "얼굴·옷은 정함(소박한 시골 옷)."
+ },
+ "vermeil_set": {
+  "en": "a silver-gilt (vermeil) dish and a small silver-gilt porringer whose lid is carved with two turtle-doves billing",
+  "src": "‘un plat et une petite écuelle dont le couvercle représentait deux tourterelles qui se becquetaient’(547–548), ‘vermeil’(1072, 1088), 3장 ‘ces objets richement sculptés’(1072–1073)",
+  "chosen": "1813년 짐 풀 때(2장)는 온전함 → 3장 4~5문단 밤에 비틀어 둥근 은막대로 만듦 → 3장 6문단 아침에 도핀 거리 금은방에 팔림(1272–1275행). 그 뒤 장면에는 나오지 않음."
+ },
+ "vermeil_bar": {
+  "en": "a rough, round bar of crushed silver-gilt, the remains of the twisted dish and porringer",
+  "src": "‘prit la masse d'argent, la mit sur la table après y avoir étendu sa couverture, et l'y roula pour l'arrondir en barre’(1081–1083), ‘la barre ronde’(1085), ‘un ustensile de ménage en vermeil, assez joliment tortillé’(1274–1275)"
+ },
+ "hair_medallion": {
+  "en": "a small round gold-rimmed medallion holding locks of very fine baby hair, hung on a thin chain braided of ash-blonde hair",
+  "src": "‘une chaîne tressée avec des cheveux blond-cendré, sans doute ceux de madame Goriot. Il lut d'un côté du médaillon: Anastasie; et de l'autre: Delphine ... Les boucles contenues étaient d'une telle finesse qu'elles devaient avoir été prises pendant la première enfance des deux filles’(9732–9736), ‘le médaillon à cercle d'or où étaient les cheveux des deux filles’(9958–9959)",
+  "chosen": "양면의 이름(Anastasie/Delphine)은 글자이므로 그리지 않는다. 14장 5문단 고리오의 가슴 → 15장 1~2문단 보케 부인 손 → 라스티냐크가 관을 열어 다시 가슴에(9962–9965행). 1813년 금 담뱃갑 속 ‘un médaillon plein de cheveux’(534–535)와 같은 물건인지는 원전이 밝히지 않음."
+ },
+ "breguet_box": {
+  "en": "a small box of red morocco leather stamped in gold with a coat of arms, holding a Breguet watch",
+  "src": "‘une boîte en maroquin rouge, sur laquelle étaient imprimées en or les armes de Rastignac’(5955–5957), ‘une montre de Breguet’(6015)",
+  "chosen": "10장 5문단 벽난로 위 → 14장 4문단 비앙숑에게 맡겨 전당포로(9516–9531행)."
+ },
+ "maison_facade": {
+  "en": "the Maison Vauquer boarding house: a three-storey house of rubble stone with mansard attics, washed a mean yellow, five small-paned windows on each floor with slatted shutters all raised to different heights, iron bars on the ground-floor side windows; in front, a small garden with a sanded path bordered by geraniums, oleanders and pomegranate trees in big blue-and-white faience pots, a flaking plaster statue of Cupid under an arch painted to look like green marble, ivy covering the neighbouring wall, espaliered fruit trees and vines, and at the far end a clump of lime trees over a round table painted green",
+  "src": "‘une allée sablée, bordée de géraniums, de lauriers-roses et de grenadiers plantés dans de grands vases en faïence bleue et blanche’(76–78), ‘une porte bâtarde, surmontée d'un écriteau’(79), ‘une arcade peinte en marbre vert ... une statue représentant l'Amour ... vernis écaillé’(83–86), ‘un manteau de lierre’(98), ‘espaliers et de vignes’(100–101), ‘un couvert de tilleuls’(104), ‘une table ronde peinte en vert’(109), ‘élevée de trois étages et surmontée de mansardes, est bâtie en moellons et badigeonnée avec cette couleur jaune’(112–114), ‘Les cinq croisées ... de petits carreaux ... jalousies dont aucune n'est relevée de la même manière’(115–117), ‘barreaux en fer, grillagés’(119)",
+  "chosen": "간판 글자 ‘MAISON-VAUQUER’ 및 ‘Pension bourgeoise des deux sexes et autres’(79–80)는 그림에 쓰지 않음(빈 간판). 낮에는 창살문, 밤에는 막힌 문(81–82, 95–96)."
+ },
+ "dining_room": {
+  "en": "the boarding-house dining room: walls panelled in wood with patches of grime, sticky sideboards with chipped, tarnished carafes and stacks of thick blue-rimmed plates, a pigeon-holed box for napkins, a little weather-house barometer with a monk figure, a tortoiseshell wall clock inlaid with brass, a green stove, Argand oil lamps, a long table covered with greasy oilcloth, rickety chairs, little foot-warmers, and a red-tiled floor",
+  "src": "‘entièrement boisée’(161), ‘buffets gluants ... carafes échancrées, ternies ... piles d'assiettes en porcelaine épaisse, à bords bleus’(164–166), ‘boîte à cases numérotées’(167), ‘baromètre à capucin’(171), ‘un cartel en écaille incrustée de cuivre; un poêle vert, des quinquets d'Argand’(173–174), ‘longue table couverte en toile cirée’(174–175), ‘chaises estropiées’(176–177), ‘chaufferettes misérables’(178), ‘Le carreau rouge’(183)",
+  "chosen": "식당 문 곁(내놓는 문 쪽)이 고리오 자리(1699–1700행). 겨울 저녁엔 램프, 4시 무렵엔 ‘deux lampes fumeuses’(1580–1581)."
+ },
+ "goriot_room": {
+  "en": "Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace",
+  "src": "‘La fenêtre était sans rideaux; le papier de tenture ... se recroquevillait en laissant apercevoir le plâtre jauni par la fumée’(4385–4388), ‘un mauvais lit, n'avait qu'une maigre couverture et un couvre-pied ouaté fait avec les bons morceaux des vieilles robes de madame Vauquer’(4389–4391), ‘Le carreau était humide et plein de poussière’(4391), ‘une de ces vieilles commodes en bois de rose à ventre renflé, qui ont des mains en cuivre tordu’(4392–4394), ‘un pot à eau dans sa cuvette et tous les ustensiles nécessaires pour se faire la barbe’(4395–4396), ‘Dans un coin, les souliers; à la tête du lit, une table de nuit sans porte ni marbre’(4396–4397), ‘au coin de la cheminée, où il n'y avait pas trace de feu, se trouvait la table carrée, en bois de noyer’(4398–4400), ‘Un méchant secrétaire sur lequel était le chapeau du bonhomme, un fauteuil foncé de paille et deux chaises’(4400–4402), ‘une mauvaise bande d'étoffes à carreaux rouges et blancs’(4403–4404)",
+  "chosen": "12장 0~3문단(2월)에는 이탄 불이 조금 탐(8027–8028 ‘en remuant son feu de mottes’). 14장에는 벽에서 물이 흐를 만큼 축축함(9106)."
+ },
+ "rastignac_room": {
+  "en": "Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls",
+  "src": "4층(troisième) 학생 방(249–252), ‘sa pauvre chambre en désordre’(5954), 델핀 ‘quelle horreur!’(8400) — 가구 묘사 없음",
+  "chosen": "가구는 모두 정함."
+ }
+}

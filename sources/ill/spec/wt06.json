@@ -1,0 +1,135 @@
+[
+ {
+  "id": "wt0600",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁, 바위 위에서 강과 골짜기를 내려다보는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. Late August evening, the last red light. From a rock high over the river, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) seen small from behind looks over the fertile valley to the hills, wooded mountains, a gentle river between reeds reflecting clouds. Only he. Wide landscape, sombre mood. Draw only the people and things named here; no other people.",
+  "check": "원문은 아름다운 풍경을 ‘괴물’로 느끼는 마음: 풍경 자체를 괴기하게 그리지 말 것.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wenn ich sonst vom Felsen über den Fluß bis zu jenen Hügeln das fruchtbare Tal überschaute«"
+ },
+ {
+  "id": "wt0601",
+  "at": 1,
+  "to": 1,
+  "alt": "아침, 펼친 책을 덮고 창밖을 보는 베르테르",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. An August morning. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits idle at his table, books pushed away, looking out of the window. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Bücher ekeln mich an« »ich kann nicht müßig sein und kann doch auch nichts tun«"
+ },
+ {
+  "id": "wt0602",
+  "at": 2,
+  "to": 2,
+  "alt": "과수원 배나무 위에서 장대로 배를 따 내려보내는 베르테르와 아래에서 받는 로테",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. A glorious summer day in Lotte's orchard. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits high in a pear tree holding a long fruit-picking pole; below, Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast) reaches up to take the pears he lets down. On a garden bench lies an opened little parcel with a pale pink bow and two tiny books. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich sitze oft auf den Obstbäumen in Lottens Baumstück mit dem Obstbrecher, der langen Stange« »Sie steht unten und nimmt sie ab« »eine der blaßroten Schleifen« »zwei Büchelchen in Duodez«"
+ },
+ {
+  "id": "wt0603",
+  "at": 3,
+  "to": 3,
+  "alt": "달밤, 외딴 숲의 굽은 나무에 앉아 쉬는 베르테르",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. Deep night, a high full moon. In a lonely wood Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) sits on a crooked tree trunk, exhausted, his coat torn by thorns. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»wenn der hohe Vollmond über mir steht, im einsamen Walde auf einen krumm gewachsenen Baum mich setze«"
+ },
+ {
+  "id": "wt0604",
+  "at": 4,
+  "to": 4,
+  "alt": "해 질 녘 밤나무 테라스에서 골짜기를 내려다보는 베르테르와 너도밤나무 길",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. 10 September at sunset. the garden terrace under tall chestnut trees looking over the valley and the gentle river, and an avenue closed in by high walls of beech that grows darker and ends in a small enclosed bower; tall lime trees below by the garden door. Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stands alone on the terrace under the tall chestnut trees watching the sun go down over the valley and river for the last time. Only he. Draw only the people and things named here; no other people.",
+  "check": "해 원반 금지, 지는 빛만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich stand auf der Terrasse unter den hohen Kastanienbäumen und sah der Sonne nach«"
+ },
+ {
+  "id": "wt0605",
+  "at": 5,
+  "to": 5,
+  "alt": "달빛 비치는 테라스 끝, 어두운 정자에 앉은 세 사람",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. Night of 10 September, moon just risen behind a bushy hill. the garden terrace under tall chestnut trees looking over the valley and the gentle river, and an avenue closed in by high walls of beech that grows darker and ends in a small enclosed bower; tall lime trees below by the garden door. Inside the dark enclosed bower at the end of the beech avenue sit Lotte (a young woman of fine figure and medium height, dark hair simply put up, black eyes, fresh lively cheeks, in a simple white dress with pale pink bows at the arm and breast), Albert (a calm, composed young man of the 1770s, neatly dressed in a plain dark brown coat, his own hair neatly tied back) beside her, and Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) standing restlessly; moonlight lights the terrace at the end of the beech walls, the three in deep shadow. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»als der Mond hinter dem buschigen Hügel aufging« »dem düstern Kabinette« »die schöne Wirkung des Mondenlichtes, das am Ende der Buchenwände die ganze Terrasse vor uns erleuchtete«"
+ },
+ {
+  "id": "wt0606",
+  "at": 6,
+  "to": 6,
+  "alt": "달빛 아래 보리수 그늘 속 정원 문 쪽으로 사라지는 흰 옷",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "late August to 10 September 1771. Moonlit night. From the terrace above, Werther (a young man of the 1770s, slim, his own unpowdered hair tied back at the nape, a plain blue tailcoat, a yellow waistcoat and yellow knee-breeches, white stockings or riding boots, no wig) stretches out his arms; far below in the shadow of tall lime trees a white dress glimmers towards the garden door, about to vanish. Wide view, figures small. Draw only the people and things named here; no other people.",
+  "check": "1부 끝 장면.",
+  "w": 1280,
+  "h": 853,
+  "src": "»sah noch dort unten im Schatten der hohen Lindenbäume ihr weißes Kleid nach der Gartentür schimmern, ich streckte meine Arme aus, und es verschwand«"
+ }
+]

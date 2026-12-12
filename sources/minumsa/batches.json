@@ -35,9 +35,9 @@
      "id": "n1984",
      "t": "1984",
      "session": "session_01CHbyEqJQDzwbC4g2T73J1S",
-     "status": "images",
+     "status": "done",
      "n": 77,
-     "note": "글·음악(홀스트 4) 배포. 남음: 삽화 49컷+초상(12-12 00:10 UTC부터)"
+     "note": "글·음악(홀스트 4) 배포. 12-12 01:25 UTC 그림 완료 배포 20261212-012533-630067(삽화 70장·초상 12) — 조율 확인: 인용 176 불일치 0, site_check 없는 파일 0, 운영 아이패드 가로 오류 0, 얼굴 가린 ne0900·ne1300 눈으로 확인. 남은 작은 점: ne0201 흰 셔츠, 몇 컷 윈스턴 나이(PLAYBOOK 10절)"
     }
    ]
   },
@@ -131,19 +131,22 @@
      "id": "iphigenie",
      "t": "이피게니에 · 스텔라",
      "n": 26,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEsb9rJnATsPjhgGa6D"
     },
     {
      "id": "callwild",
      "t": "야성의 부름",
      "n": 30,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEtvELJvR3moREms7wz"
     },
     {
      "id": "american",
      "t": "아메리칸",
      "n": 31,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEtUM6YSS2YdzwPsc1Z"
     }
    ]
   }

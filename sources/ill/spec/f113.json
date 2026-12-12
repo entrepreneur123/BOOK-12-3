@@ -1,0 +1,142 @@
+[
+ {
+  "id": "f11300",
+  "at": 0,
+  "to": 0,
+  "alt": "동트기 전 어둠, 열쇠 꾸러미와 등불을 들고 감옥의 작은 쇠문 앞에 선 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Before dawn, deep darkness. A damp stone passage of an old prison; in its wall a small iron door. Before it stands Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side), holding a bunch of keys and a lamp, about to grasp the lock, his face shaken. Wide view, the figure small, the lamp the only light. Draw only the people and things named here; no other people.",
+  "check": "»Faust mit einem Bund Schlüssel und einer Lampe, vor einem eisernen Türchen.« »Hier wohnt sie hinter dieser feuchten Mauer« → 동트기 전 어둠, 빛은 등불 하나. 안의 노래는 소리 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Faust mit einem Bund Schlüssel und einer Lampe, vor einem eisernen Türchen.« »Der Menschheit ganzer Jammer faßt mich an« »(Er ergreift das Schloß. Es singt inwendig.)«"
+ },
+ {
+  "id": "f11301",
+  "at": 1,
+  "to": 1,
+  "alt": "등불이 비춘 축축한 감방, 사슬에 묶여 짚 자리에서 무릎 꿇고 비는 그레트헨과 몸을 굽힌 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "Before dawn. a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp, the lamp Faust holds. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework), pale, her braids loosened, with chains on her wrists, kneels on the straw bed shrinking back and pleading; Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) bends towards her with the keys, reaching for the chains. Wide view, both small in the dark cell. Draw only the people and things named here; no other people.",
+  "check": "»MARGARETE (sich auf dem Lager verbergend).« »(Er faßt die Ketten, sie aufzuschließen.)« »MARGARETE (auf den Knien).« 사슬은 아직 채워져 있음. 아기는 그녀의 말 속에만 → 그리지 않는다. 폭력 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Ketten klirren hört, das Stroh, das rauscht.« »(Er faßt die Ketten, sie aufzuschließen.)« »Bin ich doch noch so jung, so jung! Und soll schon sterben!«"
+ },
+ {
+  "id": "f11302",
+  "at": 2,
+  "to": 2,
+  "alt": "사슬이 풀려 떨어지고 벌떡 일어선 그레트헨, 무릎 꿇은 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Before dawn, lamplight. a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) has sprung up from the straw, her face suddenly bright, the chains fallen at her feet; Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) kneels before her, the lamp set on the floor. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Sie springt auf. Die Ketten fallen ab.)« → 이 문단부터 사슬은 바닥에. »FAUST (wirft sich nieder).«.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gretchen! Gretchen!« »Das war des Freundes Stimme! (Sie springt auf. Die Ketten fallen ab.)« »Du bist’s! O sag es noch einmal!«"
+ },
+ {
+  "id": "f11303",
+  "at": 3,
+  "to": 3,
+  "alt": "파우스트에게서 고개를 돌린 그레트헨과 손을 뻗은 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Before dawn, lamplight. a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp, the fallen chains on the straw. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) turns away from him, one hand at her mouth; Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) reaches out a hand towards her, urging her to come. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»(Sie wendet sich von ihm.)« 손이 젖어 있다는 말(»Ach, aber sie ist feucht!«)은 그녀의 환각 → 손에 피를 그리지 않는다. 어머니·아기의 죽음 금지(말로만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»O weh! deine Lippen sind kalt, Sind stumm.« »(Sie wendet sich von ihm.)« »Meine Mutter hab ich umgebracht, Mein Kind hab ich ertränkt.«"
+ },
+ {
+  "id": "f11304",
+  "at": 4,
+  "to": 4,
+  "alt": "열린 쇠문을 가리키는 파우스트와 짚 자리에 앉아 고개를 젓는 그레트헨",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {
+   "4": [
+    0.08,
+    0.25,
+    0.45,
+    0.88
+   ]
+  },
+  "scene": "Still before dawn, lamplight. a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp, the small iron door standing open on the right. On the left Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) sits on the straw shaking her head; on the right Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) points to the open door. Wide view, both fairly large. Draw only the people and things named here; no other people.",
+  "check": "»Die Tür steht offen!« 구도: 그레트헨 왼쪽(마지막 말 »Ich darf nicht fort«), 파우스트 오른쪽. 무덤들은 말로만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Du kannst! So wolle nur! Die Tür steht offen!« »Ich darf nicht fort; für mich ist nichts zu hoffen.«"
+ },
+ {
+  "id": "f11305",
+  "at": 5,
+  "to": 5,
+  "alt": "열린 문으로 첫 새벽빛이 들고, 문밖에 나타난 메피스토펠레스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The first grey light of dawn now comes in through the open iron door, mixing with the yellow lamplight. a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) stands in the straw, staring past them, lost; Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side) tries to take her arm; in the doorway outside appears Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot), beckoning sharply. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Tag! Ja, es wird Tag!« → 새벽빛. 감방 창은 원전에 없음 → 열린 문으로 드는 빛으로. »MEPHISTOPHELES (erscheint draußen).« 광장·종·처형은 그녀의 말 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Tag! Ja, es wird Tag! der letzte Tag dringt herein;« »MEPHISTOPHELES (erscheint draußen).« »Auf! oder ihr seid verloren.«"
+ },
+ {
+  "id": "f11306",
+  "at": 6,
+  "to": 6,
+  "alt": "밝아 오는 새벽빛 아래 짚 위에 무릎 꿇고 기도하는 그레트헨, 문가로 사라지는 두 사람",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Dawn growing: pale clear light falls into the cell from above and through the open iron door. a damp prison cell behind a small iron door: a bed of straw on the floor, chains, the faint light of a lamp. Margarete (Gretchen), a young, poor, devout townswoman (red lips, bright cheeks, eyes often cast down, her hair in braids, in a plain dark bodice and skirt with a white apron, hands roughened by housework) kneels on the straw with folded hands, praying, her face lifted towards the light; at the open door Mephistopheles as a young nobleman (a lean man with a sharp, sardonic face, in a red coat trimmed with gold, a short cape of stiff silk, a cock's feather on his hat, a long pointed rapier at his side; he limps slightly on one foot) drags Faust made young again, a man of about thirty (a short dark beard, an intent face, in a plain dark doublet and short cloak of a sixteenth-century German gentleman, a sword at his side), who looks back at her, out into the dawn. Only light from above — no angels, no figures in the sky. Wide view. Draw only the people and things named here; no other people.",
+  "check": "»Mein Pferde schaudern, Der Morgen dämmert auf.« »STIMME (von oben). Ist gerettet!« → 위에서 오는 빛만(천사 금지). »(Verschwindet mit Faust.)« 처형은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gericht Gottes! dir hab ich mich übergeben!« »Sie ist gerichtet!« »STIMME (von oben). Ist gerettet!« »Her zu mir! (Verschwindet mit Faust.)«"
+ }
+]

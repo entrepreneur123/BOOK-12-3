@@ -28,7 +28,7 @@
    "ch": 1,
    "at": 1,
    "to": 1,
-   "alt": "계단참 벽의 거대한 포스터 아래로, 발목을 짚으며 일곱 층 계단을 천천히 오르는 윈스턴",
+   "alt": "계단참 벽의 거대한 포스터 아래로, 난간을 짚고 쉬어 가며 일곱 층 계단을 천천히 오르는 윈스턴",
    "tr": "push",
    "fx": "",
    "f": [
@@ -371,7 +371,7 @@
    "w": 1280,
    "h": 853,
    "uuid": "",
-   "scene": "",
+   "scene": "(sample B_linocut_diary_raw)",
    "check": "벽감에서 일기를 쓰는 같은 장면(ne0106) 다시 씀",
    "img": "ne0106"
   },
@@ -410,7 +410,7 @@
    "s": [],
    "live": [],
    "w": 1280,
-   "h": 853,
+   "h": 1057,
    "uuid": "",
    "scene": "A dream landscape: a summer evening, slanting sun gilding an old close-bitten pasture with a footpath and molehills; across the field a ragged hedge of elm trees, their leaves stirring in dense masses. Far off in the middle of the field, a small dark-haired young woman seen from behind flings her garment aside with one sweeping movement of her arm; she is a tiny distant figure in simple flat shapes, no detail of the body.",
    "check": ""
@@ -604,7 +604,7 @@
    "ch": 5,
    "at": 2,
    "to": 2,
-   "alt": "텅 빈 밤나무 카페, 진 잔을 앞에 두고 말없이 앉은 세 노인과 시작하지 않은 체스판",
+   "alt": "텅 빈 밤나무 카페, 진 잔을 앞에 두고 말없이 앉은 세 노인과 체스판",
    "tr": "dark",
    "fx": "",
    "f": [
@@ -714,7 +714,7 @@
    "ch": 6,
    "at": 3,
    "to": 3,
-   "alt": "잡동사니 가득한 고물상, 등잔을 든 노인 앞에서 산호가 든 둥근 유리 문진을 집어 든 윈스턴",
+   "alt": "잡동사니 가득한 고물상, 고물상 노인 앞에서 산호가 든 둥근 유리 문진을 집어 든 윈스턴",
    "tr": "push",
    "fx": "",
    "f": [

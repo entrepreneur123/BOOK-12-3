@@ -1,0 +1,123 @@
+[
+ {
+  "id": "f10300",
+  "at": 0,
+  "to": 0,
+  "alt": "잠옷에 밤 모자를 쓰고 등불을 든 바그너와, 언짢게 돌아앉은 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "shots": {
+   "0": [
+    0.08,
+    0.22,
+    0.46,
+    0.85
+   ]
+  },
+  "scene": "The same night in the study, the moon hidden, the only light the lamp Wagner carries. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. On the left, at the desk, Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) turns unwillingly half away, speaking over his shoulder. On the right, in the doorway, Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a dressing gown and a nightcap, holding a lamp), the lamp lighting his face from below. Wide view, both figures fairly small. Draw only the people and things named here; no other people.",
+  "check": "»Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.« 빛은 바그너의 등잔 하나(2장 끝에서 달은 가려졌고 등잔은 꺼져 감). 구도: 파우스트 왼쪽, 바그너 오른쪽.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.)« »Wenn ihr’s nicht fühlt, ihr werdet’s nicht erjagen,«"
+ },
+ {
+  "id": "f10301",
+  "at": 1,
+  "to": 1,
+  "alt": "등불을 든 채 문가로 물러나는 바그너, 책상 곁에 선 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same night study lit only by Wagner's lamp. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Wagner, Faust's assistant (a younger scholar with a careful, earnest face, in a dressing gown and a nightcap, holding a lamp) stands at the door on the right, about to go, raising his lamp in a polite farewell; Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands at the desk on the left with a heavy face, not looking at him. Wide view. Draw only the people and things named here; no other people.",
+  "check": "같은 밤, 같은 옷. 바그너는 »morgen, als am ersten Ostertage« 다시 묻겠다며 나감. 화형·십자가는 말로만 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mein Freund, die Zeiten der Vergangenheit Sind uns ein Buch mit sieben Siegeln.« »Zwar weiß ich viel, doch möcht’ ich alles wissen.«"
+ },
+ {
+  "id": "f10302",
+  "at": 2,
+  "to": 2,
+  "alt": "바그너가 나간 뒤 다시 어두워진 서재에 홀로 선 파우스트",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {},
+  "scene": "The same night study after Wagner has left: very dark, the window black (the moon still hidden), only a small lamp burning low on the desk. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands alone in the middle of the room among the heaped books, small and stooped, as if shrunk. Wide view, the room swallowing the figure. Draw only the people and things named here; no other people.",
+  "check": "»Faust (allein).« 바그너가 나간 뒤의 불빛은 원전에 없음 → 책상의 흐린 등잔(»die trübe Lampe«, 933행)이 다시 낮게 타는 것으로 둔다(가정). 걱정(Sorge)의 가면들은 비유 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»(Faust allein.)« »Ein Donnerwort hat mich hinweggerafft.« »Die Sorge nistet gleich im tiefen Herzen,«"
+ },
+ {
+  "id": "f10303",
+  "at": 3,
+  "to": 3,
+  "alt": "희미한 등잔 아래 선반의 해골과 아버지의 낡은 기구들을 마주한 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same dark night study, a small lamp burning low. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Closer on the shelves: a hollow skull grinning on a shelf, beside it his father's old instruments — brass wheels, toothed combs, rollers and bows, covered with smoke and dust — and walls of books. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands before them, looking the skull in the face. Wide view. Draw only the people and things named here; no other people.",
+  "check": "해골: »Was grinsest du mir, hohler Schädel, her?« 기구: »Mit Rad und Kämmen, Walz und Bügel.« 밤, 등잔 하나.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Was grinsest du mir, hohler Schädel, her?« »Ihr Instrumente freilich spottet mein, Mit Rad und Kämmen, Walz und Bügel.«"
+ },
+ {
+  "id": "f10304",
+  "at": 4,
+  "to": 4,
+  "alt": "검푸른 창 앞에서 한 손에 작은 유리병, 다른 손에 수정 잔을 든 파우스트",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late in the same night, towards morning: the window behind is a deep night blue, a small lamp burns low on the desk. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands before the window holding in one hand a small glass vial taken down from the shelf, and in the other an old crystal cup, engraved all over with many little pictures, filled with a brown liquid. He looks at the cup, holding it at chest height. An old open case lies on the desk. Wide view. Draw only the people and things named here; no other people.",
+  "check": "민감: 잔은 손에 들고 바라보는 데까지만 — 입에 대거나 마시는 모습 금지(작업 기준). »kristallne reine Schale«, »Der vielen Bilder künstlich reiche Pracht«, »Mit brauner Flut«. 창은 아직 어둠(부활절 아침 전). 바다·불수레는 환상 → 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ist jenes Fläschchen dort den Augen ein Magnet?« »Nun komm herab, kristallne reine Schale! Hervor aus deinem alten Futterale,« »Mit brauner Flut erfüllt er deine Höhle.«"
+ },
+ {
+  "id": "f10305",
+  "at": 5,
+  "to": 5,
+  "alt": "부활절 새벽의 첫 잿빛이 드는 창가, 잔을 내린 채 눈물짓는 파우스트",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The first grey of Easter morning just showing at the painted window, the lamp on the desk pale beside it. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) stands by the window, the crystal cup lowered and held away from his body, his face turned towards the window and the sound outside, tears on his face. Wide view. Draw only the people and things named here; no other people.",
+  "check": "종소리와 합창은 들릴 뿐(»Glockenklang und Chorgesang«) → 천사·합창단을 그리지 않는다. 잔은 입에서 떨어져 아래로 든 상태(»Zieht mit Gewalt das Glas von meinem Munde«), 마시는 모습 금지. 시간: 부활절 첫 종 = 새벽의 첫 잿빛.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Glockenklang und Chorgesang.« »Christ ist erstanden!« »Welch tiefes Summen, welch heller Ton Zieht mit Gewalt das Glas von meinem Munde?« »Die Träne quillt, die Erde hat mich wieder!«"
+ }
+]

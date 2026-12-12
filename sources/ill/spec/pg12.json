@@ -1,0 +1,95 @@
+[
+ {
+  "id": "pg1200",
+  "at": 0,
+  "to": 1,
+  "alt": "아르투아 거리 새 아파트, 촛불 아래 난롯가 소파에서 일어서는 델핀, 낡은 지갑을 꺼내는 고리오",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.0,
+    0.15,
+    0.5,
+    0.9
+   ]
+  },
+  "scene": "That same evening, February 1820, a small new salon on the third floor of a handsome new house in the rue d'Artois, lit by candles, a fire in the fireplace, pretty new furniture and carpets. Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn rises from a little sofa at the corner of the fire and sets her hand-screen on the mantelpiece, smiling. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn, radiant with happiness, has led in Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn by the arm. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "고리오가 삯마차로 데리러 옴(7185–7200), ‘un appartement situé au troisième étage, sur le derrière d'une maison neuve et de belle apparence’(7270–7271), ‘à la lumière des bougies, Delphine, qui se leva d'une causeuse, au coin du feu, mit son écran sur la cheminée’(7278–7279). 1문단: ‘un mauvais portefeuille en cuir tout usé’(7393–7394), 연금을 팜(7410–7419). 미쇼노 쫓겨남·타유페르 아들 죽음(7028–7180)은 그리지 않음.",
+  "s": [
+   [
+    0.25,
+    0.53
+   ]
+  ]
+ },
+ {
+  "id": "pg1202",
+  "at": 2,
+  "to": 2,
+  "alt": "이튿날 정오, 고리오의 방, 지참금 이야기를 하는 델핀 앞에 무릎을 꿇는 고리오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "The next day at noon, February 1820, Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, cold grey daylight from the curtainless window, a small peat fire smouldering in the grate. Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn, in a dark pelisse and bonnet, stands near the window, distressed. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn has dropped heavily to his knees on the tiled floor before her, his hands joined, begging her forgiveness. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Le lendemain ... vers midi’(7781–7783), 델핀이 마차로 옴(7783–7790), 라스티냐크는 불 없는 옆방에서 엿들음(7796–7800, 그리지 않음), 뉘싱겐의 투기(7820–7900), ‘L'argent, c'est la vie. Monnaie fait tout’(7897–7898), ‘sur le carreau de sa chambre’ 무릎(7963). 이탄 불은 이어지는 8027–8028행(‘en remuant son feu de mottes’). 펠리스·보닛은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg1203",
+  "at": 3,
+  "to": 3,
+  "alt": "서로를 할퀴는 두 자매, 그 사이에 무릎 꿇은 고리오",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same noon in Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, the small peat fire, cold grey light. Anastasie de Restaud, Goriot's elder daughter, a tall, well-made young woman with a full, rounded figure, black hair, large black eyes, a beautiful hand and a pretty foot, quick and lively in her movements, in a fashionable dark silk gown; her features plain and simply drawn, in a bonnet and dark cloak, and Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn, in a dark pelisse, face each other in fury. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn, on his knees between his two daughters, raises his hands to them, his face wild with pain. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "레스토 부인 도착(7989–7995), 다이아몬드·곱세크(8060–8090), ‘Je ne les ai pas, Nasie. Plus, plus rien’(8157), 두 자매 다툼(8165–8240), 고리오가 손으로 입을 막고 무릎 꿇음(8240–8262), ‘Oh! ma tête! elle bout!’(8287). 망토·보닛은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg1204",
+  "at": 4,
+  "to": 4,
+  "alt": "총 맞은 듯 침대에 쓰러진 고리오, 조끼를 푸는 델핀, 문 쪽으로 달아나는 아나스타지",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "scene": "The same room a few minutes later. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn has fallen back across his poor bed as if struck by a bullet. Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn bends over him, unbuttoning his waistcoat. Anastasie de Restaud, Goriot's elder daughter, a tall, well-made young woman with a full, rounded figure, black hair, large black eyes, a beautiful hand and a pretty foot, quick and lively in her movements, in a fashionable dark silk gown; her features plain and simply drawn turns away toward the door, her face pale and hard. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stands just inside the doorway, a folded bill of exchange in his hand. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "보트랭에게 써 준 어음을 고쳐 1만 2천 프랑 고리오 앞 어음으로(8290–8296), 아나스타지의 분노(8300–8320), ‘en tombant sur son lit comme frappé par une balle’(8324–8325), ‘son père dont le gilet fut rapidement défait par Delphine’(8330–8331), ‘Tu as tué notre père, Nasie!’(8336), 아나스타지가 달아남. 뒤의 용서·배서(8339–8380)는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1205",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁 식탁, 버릇대로 빵 냄새를 맡는 고리오와 불길한 몸짓의 비앙숑",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "Evening, February 1820, the boarding-house dining room under the Argand oil lamps, few diners now. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn lifts a piece of bread to his nose and sniffs it by old habit, his eyes empty and absent. Beside him Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn watches closely and makes a small grave gesture toward Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "고리오가 일어나 식탁에 앉음(8420–8428), ‘Quand il lui vit prendre son pain et le sentir pour juger de la farine ... une absence totale de ce que l'on pourrait nommer la conscience de l'acte, fit un geste sinistre’(8424–8427), 비앙숑 ‘flambé’·장액성 졸중(8437–8450). 이탈리앵 극장의 델핀(8457–8524)은 그리지 않음. 하숙인은 이 무렵 10명 남짓(7211–7215).",
+  "s": []
+ }
+]
