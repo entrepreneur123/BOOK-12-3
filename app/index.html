@@ -720,7 +720,7 @@ const stats=b=>{const t=pagesOf(b).reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,
 /* 책마다 따로 저장(데미안은 1판과 같은 이름을 그대로 써서 읽던 위치가 이어진다) */
 const kk=(k,b=B)=>b.id==='demian'?k:k+':'+b.id;
 const readHref=(n,b=B)=>`#read-${b.id}-${n}`;
-const orig=q=>q.de||q.en||q.ja||q.it||q.ru||'';
+const orig=q=>(B&&q[B.lang])||q.de||q.en||q.ja||q.it||q.ru||q.fr||q.la||'';
 /* 여러 권으로 나눈 책(BOOK.vol={n,of,prev,next}): 앞뒤 권 */
 const volOf=(b,k)=>b.vol&&b.vol[k]&&BOOKS[b.vol[k]];
 let B,PAGES,SC,TR;
