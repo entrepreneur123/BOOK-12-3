@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hf0800",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 사방이 하얀 짙은 안개 속에 홀로 카누를 젓는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night in solid white fog. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat sits alone in a canoe with a paddle, peering ahead; nothing can be seen around him. Almost the whole picture is left as bare paper, the fog, with only the canoe and a faint sapling or two near by. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0801",
+  "at": 1,
+  "to": 1,
+  "alt": "별이 밝은 밤, 나뭇잎과 흙투성이 뗏목 위에서 무릎에 머리를 묻고 잠든 짐",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night, the fog all gone, the stars shining. On a raft littered up with leaves, branches and dirt, Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured sits asleep with his head down between his knees, his right arm hanging over the steering-oar; the other oar is smashed off. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat is just paddling up alongside in the canoe. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0802",
+  "at": 2,
+  "to": 2,
+  "alt": "웃지 않고 천천히 오두막으로 걸어 들어가는 짐, 나뭇잎 사이에 남아 앉은 헉",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night on the raft under the stars. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured has got up slowly and walks away towards the little plank wigwam without a word, his back straight. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat is left sitting among the leaves and dirt on the raft, ashamed. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0803",
+  "at": 3,
+  "to": 3,
+  "alt": "밤, 뗏목 위를 서성이며 어둠 속 기슭을 살피는 짐과 괴로워 앉은 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night on the raft. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured stands, fidgeting, peering eagerly out into the dark towards the far shore. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat sits apart near the wigwam, troubled in his mind. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0804",
+  "at": 4,
+  "to": 4,
+  "alt": "밤, 카누의 헉과 총을 든 두 남자가 탄 작은 배가 마주 서다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night on the river. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat, alone in the canoe, has stopped, facing a skiff with two men in it holding guns, plainly dressed. Further off in the dark, the raft with its little wigwam. No one else in sight. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "두 남자의 외모는 원문에 없음(일반 묘사)."
+ },
+ {
+  "id": "hf0805",
+  "at": 5,
+  "to": 5,
+  "alt": "짙은 밤, 화로 문을 줄지어 번득이며 뗏목을 덮쳐 오는 거대한 증기선",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A dark night on the river. A big steamboat bears down straight on a small raft, looming big and scary, with a long row of wide-open furnace doors along her side drawn as a row of open spaces like teeth, and her monstrous bows hanging right over the raft. On the raft Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, small, are about to jump. No glow; ink only. Wide view, the figures not too large in the picture.",
+  "check": "부딪혀 부서지는 순간은 그리지 않음."
+ }
+]

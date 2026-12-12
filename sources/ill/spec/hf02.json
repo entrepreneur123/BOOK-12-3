@@ -1,0 +1,146 @@
+[
+ {
+  "id": "hf0200",
+  "at": 0,
+  "to": 0,
+  "alt": "기름과 진흙투성이 새 옷을 닦아 주는 서운한 얼굴의 과부댁, 나무라는 왓슨 아줌마",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Morning inside the widow's house. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, his new clothes smeared with grease and clay, stands still while the Widow Douglas, a kindly, neatly dressed middle-aged lady in a plain dark dress, looking sorry rather than angry, cleans the grease and clay off them. Beside them Miss Watson, a rather thin, stiff old maid in a plain dark dress, wearing spectacles scolds him. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0201",
+  "at": 1,
+  "to": 1,
+  "alt": "숲속에 혼자 앉아 오래 생각에 잠긴 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Back in the woods by day. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers sits alone at the foot of a tree, chin in hand, having a long think. Only trees around him. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0202",
+  "at": 2,
+  "to": 2,
+  "alt": "멀리 강둑에서 무엇인가를 묻고 돌아서는 작은 사람들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A far view of a lonely bank of the wide river, about twelve miles above the town. On the high bank a few small, distant men with spades stand around a fresh low mound of earth, a grave they have just made, and turn to go. Nothing else is shown; no body is visible. The river and sky left almost bare. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 떠오른 시신은 그리지 않고 강둑에 묻는 먼 모습만."
+ },
+ {
+  "id": "hf0203",
+  "at": 3,
+  "to": 3,
+  "alt": "숲에서 뛰쳐나간 소년들 앞, 골짜기의 어린 주일학교 소풍과 달려오는 선생님",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime. A band of village boys of about Huck's age, plainly dressed and carrying lath swords and broomsticks, among them Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers and Tom Sawyer, a lively white boy of about Huck's age, plainly dressed, rush out of the woods and down a hill into a hollow, where there is only a Sunday-school picnic of very small children with doughnuts and jam; their teacher is charging in towards the boys. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0204",
+  "at": 4,
+  "to": 4,
+  "alt": "숲에서 낡은 양철 램프를 땀 나도록 문지르는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "In the woods by day. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, alone and sweating, kneels and rubs an old tin lamp with an iron ring beside him, waiting for a genie that never comes. Only trees around him. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0205",
+  "at": 5,
+  "to": 5,
+  "alt": "겨울, 시골 학교 교실 긴 의자에서 석판에 셈을 하는 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Winter. A plain village schoolroom with a few wooden benches. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers sits on a bench working at a slate, slowly getting on. A few other pupils sit on the benches, seen from behind. No legible writing anywhere. Wide view, the figures not too large in the picture.",
+  "check": "다른 학생들의 외모는 원문에 없어 뒷모습만."
+ },
+ {
+  "id": "hf0206",
+  "at": 6,
+  "to": 6,
+  "alt": "새 눈 위 디딤판 곁에서 십자가 박힌 발자국을 들여다보는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Morning. Fresh snow about an inch deep covers the ground of the front garden beside a high board fence with a stile. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, having just climbed over the stile, stoops down to look at a line of boot-tracks in the snow which come up from the quarry, stand about the stile and go on around the garden fence; in the left heel-print is the small mark of a cross. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0207",
+  "at": 7,
+  "to": 7,
+  "alt": "숨이 턱에 닿은 헉과 종이에 무언가를 적는 대처 판사",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside Judge Thatcher's house. Judge Thatcher, a grave, plainly dressed gentleman, sits at a desk writing something on a sheet of paper, looking up kindly at Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, who stands before him all out of breath. No legible writing anywhere. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "판사의 외모는 원문에 없음(일반 묘사)."
+ },
+ {
+  "id": "hf0208",
+  "at": 8,
+  "to": 8,
+  "alt": "밤, 무릎 꿇고 털뭉치에 귀를 대는 짐을 지켜보는 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night, a plain dim room. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured kneels on the floor and puts his ear against a hair-ball as big as a fist lying before him, with a small coin under it, listening carefully. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers crouches beside him, watching. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "장소는 원문에 없어 꾸미지 않음."
+ }
+]

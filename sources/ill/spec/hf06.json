@@ -1,0 +1,130 @@
+[
+ {
+  "id": "hf0600",
+  "at": 0,
+  "to": 0,
+  "alt": "동굴 입구 안에서 내다보는 짐과 헉, 밖엔 미친 듯 쏟아지는 비와 휘는 나무들",
+  "tr": "fade",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the mouth of a big cavern in a steep rocky ridge on the island, its door big enough to roll a hogshead in. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured, standing up straight in it, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sit and look out. Outside it has gone dark; rain thrashes down so thick that the trees a little way off look dim, and a blast of wind bends them down. Blankets and their things lie at the back of the cavern. Wide view, the figures not too large in the picture.",
+  "check": "번개는 빛 번짐 없이 선으로만, 하늘은 비움."
+ },
+ {
+  "id": "hf0601",
+  "at": 1,
+  "to": 1,
+  "alt": "밤, 카누를 타고 떠내려온 소나무 널빤지 뗏목 조각을 붙잡는 짐과 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night on the flooded river. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, in the canoe, catch hold of a little section of a lumber raft drifting by: a square of nice pine planks, about twelve feet wide and fifteen or sixteen feet long. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0602",
+  "at": 2,
+  "to": 2,
+  "alt": "날이 밝은 강 위로 기울어 떠내려오는 2층 목조 집, 위층 창으로 들어가는 짐과 카누의 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Early daylight on the wide flooded river. A two-storey frame house floats down, tilted over considerably. The canoe is tied at an upstairs window; Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured is climbing in at the window, and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers waits in the canoe below. Nothing inside the house can be seen. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 집 안의 죽은 사람은 보이지 않음(창 밖에서만)."
+ },
+ {
+  "id": "hf0603",
+  "at": 3,
+  "to": 3,
+  "alt": "동굴 안에서 담요를 덮고 앓아누운 짐, 곁에 앉아 지키는 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the rocky cavern, dim. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured lies sick under his blanket on the floor, laid up and weak. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sits beside him, watching over him, guilty and quiet. No snake in the picture. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "뱀은 그리지 않음."
+ },
+ {
+  "id": "hf0604",
+  "at": 4,
+  "to": 4,
+  "alt": "어둠 속 판잣집 창으로 들여다보는 여장한 헉, 촛불 아래 뜨개질하는 마흔쯤의 여인",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "After dark at the edge of a small river town. A little frame shanty with a lit window. Outside it, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, wearing over them a shortened calico gown, his trouser-legs turned up out of sight, and a sun-bonnet tied under his chin, peeps in at the window. Inside, a woman about forty years old, plainly dressed, sits knitting by a candle on a pine table. Wide view, the figures not too large in the picture.",
+  "check": "헉의 고정 묘사 뒤에 원작 10장의 여장(줄인 옥양목 드레스·바짓단 걷음·햇빛 가리개 모자)을 덧붙임. 로프터스 부인은 원문에 나이만 있음(일반 묘사)."
+ },
+ {
+  "id": "hf0605",
+  "at": 5,
+  "to": 5,
+  "alt": "촛불 켠 판잣집 안, 수다를 떠는 로프터스 부인과 여자애로 꾸민 채 듣는 헉",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the little shanty by candlelight. Mrs. Judith Loftus, a woman about forty years old, plainly dressed, talks on and on from her chair with her knitting in her lap. Opposite her, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, wearing over them a shortened calico gown and a sun-bonnet, sits very still, listening hard. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf0606",
+  "at": 6,
+  "to": 6,
+  "alt": "실타래를 감던 로프터스 부인이 납덩이를 떨어뜨리고, 두 다리를 딱 붙여 받는 헉",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the shanty by candlelight. Mrs. Judith Loftus, a woman about forty years old, plainly dressed, holding a hank of yarn, has just dropped a lump of lead into the lap of Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, wearing over them a shortened calico gown and a sun-bonnet, who claps his knees together on it. She watches him closely. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf0607",
+  "at": 7,
+  "to": 7,
+  "alt": "불빛 하나 없는 밤, 섬 끝 그늘 속으로 소리 없이 미끄러져 가는 짐과 헉의 뗏목",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night, no light shown anywhere. A low raft loaded with everything they own slips along in the shade past the foot of the wooded island, dead still. On it, small and dark, Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers crouch without a word, the canoe trailing behind. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": "원작에서 헉이 이때 여자 옷을 벗었는지 분명하지 않아, 어둠 속 작은 모습에 기본 고정 묘사를 씀."
+ }
+]
