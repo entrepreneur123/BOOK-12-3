@@ -1,0 +1,245 @@
+[
+ {
+  "id": "pa1100",
+  "at": 0,
+  "to": 0,
+  "alt": "저물녘 부엌 식탁에 둘러앉은 동생들, 잼 병 찻잔과 흩어진 빵 껍질",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A bare kitchen at twilight: a group of Stephen's younger brothers and sisters sit round the table at the end of tea; small glass jars and jampots serve as teacups, discarded crusts and lumps of sugared bread lie scattered, little wells of tea on the board; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands in the doorway. Last daylight at the window. Continuity (source 원작 4장, pg.txt 6114-6144): twilight; children and Stephen, no parents ('the small glass jars and jampots which did service for teacups').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1101",
+  "at": 1,
+  "to": 1,
+  "alt": "어스름 속에서 함께 노래하는 동생들",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same kitchen growing dark: the younger children sing together round the table, faces turned to one another; Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar listens by the wall. Continuity (source 원작 4장, pg.txt 6146-6156): dusk; children singing 'Oft in the Stilly Night'.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1102",
+  "at": 2,
+  "to": 2,
+  "alt": "클론타프 성당 문과 술집 사이를 오가다 바닷가 쪽으로 걸음을 재촉하는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A road in Clontarf in the afternoon: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar walks quickly away from a church door and a public house, toward the sea road. Grey sky, low houses, nobody else close. Continuity (source 원작 4장, pg.txt 6169-6190): afternoon, a day of clouds; Stephen alone; his father is inside the pub, not shown; no legible pub sign.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1103",
+  "at": 3,
+  "to": 3,
+  "alt": "나무다리 위에서 둘씩 짝지어 건너오는 그리스도 형제회 수사들, 바다 위 얼룩진 구름",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "the Bull Wall at Dollymount on Dublin Bay: a long low stone breakwater reached by a wooden bridge, with a wide, flat sandy strand at low tide beyond it. On the wooden bridge Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar walks out toward the sea while a squad of Christian Brothers in black come toward him two by two, making the bridge tremble; above the bay, dappled seaborne clouds drift westward. Continuity (source 원작 4장, pg.txt 6192-6291): afternoon, cloudy, light wind, no rain ('A day of dappled seaborne clouds').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1104",
+  "at": 4,
+  "to": 4,
+  "alt": "멀리 방파제 바위 아래 물속의 또래들이 스티븐을 부르고, 방파제 위에 선 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The granite blocks of the Bull Wall seen from above: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands on the breakwater, looking down; far below and small, a few youths of his own age bob in the grey-green water among the rocks, only heads and arms above the water, calling up to him; wet towels lie on the stones. Seen from a distance, no bodies shown. Continuity (source 원작 4장, pg.txt 6299-6349): same afternoon, cool, cloudy; the swimmers are naked in the text ('that medley of wet nakedness') — so they are drawn only far away, in the water ('—Come along, Dedalus! Bous Stephanoumenos! Bous Stephaneforos!').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.05,
+    0.05,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1105",
+  "at": 5,
+  "to": 5,
+  "alt": "바다 위 넓은 하늘을 향해 고개를 든 스티븐, 멀리 해를 향해 나는 새 한 마리",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The end of the Bull Wall: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands with his face lifted to the wide sky over the sea; far off, a single seabird flies toward the light. Much empty sky. No winged man, no sun disc. Continuity (source 원작 4장, pg.txt 6385-6388): same afternoon, broken clouds, veiled light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.05,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1106",
+  "at": 6,
+  "to": 6,
+  "alt": "썰물 진 모래톱 개울 한가운데 홀로 서서 바다를 보는 소녀, 멀리서 바라보는 스티븐",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The wide flat strand at low tide under veiled grey sunlight: shallow streams and warm isles of sand; far off, a girl standing alone and still in midstream on the wide strand, gazing out to sea, seen from far away so that she is small in the picture: a slim figure in a slate-blue dress with the skirt gathered up about her as she wades, long fair hair; nothing of her body is emphasised. In the near foreground, small and seen from behind, Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar, barefoot with his shoes slung over his shoulder. A few tiny figures of children far away. Continuity (source 원작 4장, pg.txt 6398-6441): later afternoon, low tide, veiled grey sunlight; sensitive: the girl small and far, clothed.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.05,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1107",
+  "at": 7,
+  "to": 7,
+  "alt": "모래벌을 가로질러 바다 쪽으로 걸어가는 스티븐, 멀리 물을 젓는 소녀",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same strand: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar strides away across the sands toward the sea, arms a little raised; far behind him, very small, the girl still standing in the stream stirring the water with her foot. Continuity (source 원작 4장, pg.txt 6443-6467): same afternoon light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1108",
+  "at": 8,
+  "to": 8,
+  "alt": "저녁 모래 언덕 위, 잿빛 하늘 끝의 초승달 테두리와 밀려드는 밀물",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening on the crest of a sandhill: Stephen Dedalus, a slim, pale schoolboy of fourteen to sixteen with the same short dark-brown hair, in a dark, rather worn schoolboy's suit of the 1890s with a stiff white collar stands small against the pale waste of skyline where the rim of a young moon is embedded like a silver hoop in grey sand; the tide flows in fast with a low whisper, islanding a few last figures in distant pools. No bright moon disc, no glow. Continuity (source 원작 4장, pg.txt 6493-6502): evening ('A rim of the young moon cleft the pale waste of skyline').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ }
+]

@@ -62,7 +62,7 @@ def clean(sc):
 PREFIX = {'dm': 'demian', 'gb': 'gatsby', 'sd': 'siddhartha', 'nn': 'ningen', 'c1': 'crime', 'c2': 'crime', 'om': 'oldman',
           'ne': 'n1984', 'af': 'animal', 'hf': 'huck', 'kf': 'kafka', 'hm': 'hamlet', 'ip': 'iphigenie', 'dc': 'commedia',
           'tm': 'mann', 'wt': 'werther', 'f1': 'faust', 'f2': 'faust', 'pg': 'goriot', 'wm': 'wmeister', 'w2': 'wmeister', 'am': 'american',
-          'cw': 'callwild', 'hd': 'heart', 'nh': 'hawthorne'}
+          'cw': 'callwild', 'hd': 'heart', 'nh': 'hawthorne', 'pa': 'portrait'}
 
 def prompt(row, variant=None):
     st = json.load(open(os.path.join(ROOT, 'styles-v2.json'), encoding='utf-8'))

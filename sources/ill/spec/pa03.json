@@ -1,0 +1,299 @@
+[
+ {
+  "id": "pa0300",
+  "at": 0,
+  "to": 0,
+  "alt": "높이 쌓아 붉게 타는 난롯불, 담쟁이를 감은 샹들리에 아래 차려진 크리스마스 식탁",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dining room of a comfortable family house in Bray, County Wicklow, on Christmas Day in the early 1880s: a great fire banked high and red flames in the grate; under the ivy-twined branches of a chandelier the Christmas table is spread with white cloth, plates and glasses, still without the dishes. Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar stands by the table. Red holly and green ivy on the mantel. Continuity (source 원작 1장, pg.txt 900-905, 1020-1026): Christmas, late afternoon going dark, indoors; fire roaring; table waiting for the covered dishes ('A great fire, banked high and red, flamed in the grate and under the ivytwined branches of the chandelier the Christmas table was spread').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "0": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0301",
+  "at": 1,
+  "to": 1,
+  "alt": "난롯가 안락의자의 단테 아주머니와 케이시 씨, 그 사이의 스티븐, 거울 앞에서 콧수염을 매만지는 아버지",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room by the hearth: Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress and Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit sit in easychairs at either side of the fire; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar sits on a chair between them, feet on the fender; Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat stands with his back to the glowing fire, waxing his moustache ends before the pierglass over the mantelpiece; Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat sits far away in the shadow of the window. Continuity (source 원작 1장, pg.txt 907-945): same evening; all five present, mother not yet in; whisky glasses on the mantel ('Dante and Mr Casey, who sat in the easychairs at either side of the hearth, Stephen, seated on a chair between them').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "1": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0302",
+  "at": 2,
+  "to": 2,
+  "alt": "식사 기도를 하는 스티븐, 물방울 맺힌 무거운 뚜껑을 들어 올리는 아버지와 칠면조",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Christmas table with everyone seated: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat at the head lifts a heavy metal dish cover beaded with drops of steam, showing a plump roast turkey; ham and celery on the table; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar stands at his place having said grace; Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar, Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress, Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit and Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat at the table. Ivy and holly overhead. Continuity (source 원작 1장, pg.txt 994-1018): Christmas dinner, lamplight and firelight; father, mother, Dante, Mr Casey, uncle Charles, Stephen; little brothers and sisters are in the nursery, not here ('the heavy cover pearled around the edge with glistening' ... 'the plump turkey').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0303",
+  "at": 3,
+  "to": 3,
+  "alt": "칠면조를 앞에 두고 이야기를 꺼내는 아버지, 굳은 얼굴로 대꾸하는 단테 아주머니",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the Christmas table: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat, carving knife in hand, tells a story with a grin; across the table Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress sits stiffly and answers with a hard face. Plates of turkey, candles, holly. Continuity (source 원작 1장, pg.txt 1058-1064): same dinner; the quarrel begins ('—That was a good answer our friend made to the canon').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.1,
+    0.9,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "pa0304",
+  "at": 4,
+  "to": 4,
+  "alt": "칠면조 접시를 사이에 두고 맞선 아버지·케이시 씨와 단테 아주머니, 말리는 어머니",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Christmas table, the quarrel rising: Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat has half risen, red-faced, shouting; Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit leans forward; Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress sits upright and unyielding; Mrs Dedalus, Stephen's mother, a gentle, slight woman with dark hair drawn back in a low knot, in a plain dark dress of the 1880s with a high collar lays a pleading hand on the table; Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat raises his hands mildly; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar looks from one to another. Food left on plates. Continuity (source 원작 1장, pg.txt 1069-1130): same dinner; all six at table ('Were we to desert him at the bidding of the').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.05,
+    0.05,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0305",
+  "at": 5,
+  "to": 5,
+  "alt": "식탁 건너 단테 아주머니에게 외치는 케이시 씨",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view across the Christmas table: Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit leans forward and calls across the table at Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress, who glares back; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar between them in the foreground, half turned. Continuity (source 원작 1장, pg.txt 1185-1206): same dinner ('cried Mr Casey to her from across the table').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.3,
+    0.05,
+    0.95,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "pa0306",
+  "at": 6,
+  "to": 6,
+  "alt": "식탁 너머 케이시 씨의 얼굴을 다정하게 올려다보는 스티븐",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view: Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar looks up with affection at Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit, whose dark fierce-looking face rests over his joined hands. Firelight and lamplight. Continuity (source 원작 1장, pg.txt 1265-1295): same dinner, just after Dante says she will defend her church and Mr Casey offers to tell the story of the famous spit ('Stephen looked with affection at Mr Casey's face which stared across the table over his joined hands'). Eileen is not drawn (only remembered).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.05,
+    0.85,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "pa0307",
+  "at": 7,
+  "to": 7,
+  "alt": "두 손을 모으고 아클로의 일을 들려주는 케이시 씨와 귀 기울이는 사람들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the table, quieter for a moment: Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit sits with his joined hands on the cloth, telling a story; Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat laughs aloud; Uncle Charles, Stephen's father's uncle, a hale old man with a well-tanned skin, rugged features and white side whiskers, in an old-fashioned dark coat and a tall hat sways his head to and fro; Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress stiff with anger; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar watches Mr Casey's face. The story itself (the old woman, the station) is not drawn. Continuity (source 원작 1장, pg.txt 1297-1374): same dinner; told story only, no spitting shown ('Mr Casey ... stared across the table over his joined hands').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.1,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "pa0308",
+  "at": 8,
+  "to": 8,
+  "alt": "주먹으로 식탁을 내리치는 케이시 씨, 맞서 외치는 단테 아주머니",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The table in uproar: Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit, face flushed with anger, brings his fist down on the cloth; Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress cries out across from him; Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat sneers back in his chair; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar's cheek flushes as he looks on. Glasses rattling. Continuity (source 원작 1장, pg.txt 1376-1446): same dinner ('Mr Casey raised his clenched fist and brought it down on the table').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.05,
+    0.05,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa0309",
+  "at": 9,
+  "to": 9,
+  "alt": "의자를 밀치고 일어나 문간에서 돌아서는 단테 아주머니, 카펫 위를 굴러가는 냅킨 고리",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The dining room: Dante (Mrs Riordan), an elderly, severe, upright woman with grey hair drawn tightly back, in a plain black high-collared dress has shoved her chair aside and stands at the doorway, turned round violently, her cheeks flushed and quivering; on the carpet a napkin ring rolls slowly toward the foot of an easychair; the others at the table half risen. Continuity (source 원작 1장, pg.txt 1457-1474): same dinner ('her napkinring which rolled slowly along the carpet and came to rest').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.05,
+    0.05,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa0310",
+  "at": 10,
+  "to": 10,
+  "alt": "두 손에 얼굴을 묻고 흐느끼는 케이시 씨, 눈물이 가득한 아버지를 올려다보는 스티븐",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The ruined Christmas table, firelight: Mr Casey, a friend of Stephen's father, a man with a dark, fierce-looking face, dark eyes that are never fierce, and three fingers of one hand cramped and bent, in a dark suit sits with his face in his hands, sobbing; Simon Dedalus, Stephen's father, a lively, talkative Irish gentleman with a dark moustache waxed out at the ends and bushy side whiskers, a monocle on a cord at one eye, in a dark frock coat beside him, his eyes full of tears; Stephen Dedalus, a small, thin boy of about seven with short dark-brown hair, dressed up in an Eton jacket with a deep, low white collar raises a terror-stricken face toward his father. Dante gone, the door shut. Continuity (source 원작 1장, pg.txt 1476-1484): same evening, fire still burning behind ('Stephen, raising his terrorstricken face, saw that his father's eyes were full of tears').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "10": [
+    0.1,
+    0.05,
+    0.9,
+    0.85
+   ]
+  }
+ }
+]

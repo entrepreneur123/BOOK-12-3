@@ -1,0 +1,122 @@
+{
+ "_note": "『젊은 예술가의 초상』 after.facts·intro·readings·plot 의 원전 밖 사실 검수 (2026-12-12). 틀림 1건(트리에스테를 ‘이탈리아’라 함). 나머지는 출처로 확인. Wikipedia 의 Egoist 영국판 설명에는 ‘미국 낱장’ 언급이 없어 버펄로 대학 조이스 서지(Slocum & Cahoon A12 계열)로 확인.",
+ "items": [
+  {
+   "claim": "after.facts[0]: 1914년 2월~1915년 9월 런던 잡지 『에고이스트』 연재",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[0]: 에즈라 파운드가 원고를 잡지에 소개",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[1]: 1916년 12월 뉴욕 B. W. 휩시 출판사에서 첫 책",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man",
+    "https://library.buffalo.edu/jamesjoyce/catalog/ii-a-portrait-of-the-artist/iib1a.html"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[1]: 영국판은 이듬해(1917) 에고이스트 출판사가 미국에서 찍은 낱장으로",
+   "ok": true,
+   "sources": [
+    "https://library.buffalo.edu/jamesjoyce/catalog/ii-a-portrait-of-the-artist/iib1a.html",
+    "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[2]: 『영웅 스티븐』 1904년 시작, 버리고 새로 씀, 사후 1944년 출간",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man",
+    "https://en.wikipedia.org/wiki/James_Joyce"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[3]: 소설 끝 ‘더블린, 1904. 트리에스테, 1914.’",
+   "ok": true,
+   "sources": [
+    "Project Gutenberg #4217 pg.txt 끝(일기 4월 27일 다음 줄 ‘Dublin, 1904 / Trieste, 1914’)"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[3]: 1904년 10월 노라 바너클과 아일랜드를 떠남",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Joyce"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "after.facts[3]: ‘이탈리아 트리에스테’에서 영어를 가르치며 마무리",
+   "ok": false,
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Joyce",
+    "https://en.wikipedia.org/wiki/Trieste"
+   ],
+   "fix": "트리에스테는 1914년 당시 오스트리아-헝가리 땅(1920년 이탈리아에 편입). ‘이탈리아’를 빼거나 ‘당시 오스트리아-헝가리의 항구 도시 트리에스테에서 영어를 가르치며’로."
+  },
+  {
+   "claim": "intro[1]: 조이스 1882년 더블린 출생",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Joyce"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "intro[1]: 클롱고즈·벨비디어·더블린의 대학(유니버시티 칼리지 더블린)",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Joyce"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "intro[1]: 스물두 살에 아일랜드를 떠나 평생 바깥에서 삶",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/James_Joyce"
+   ],
+   "fix": "사실(1904년 10월, 만 22세). 1909·1912년 잠깐 더블린에 다녀간 일은 있으나 ‘평생 바깥에서 살면서도’는 허용 범위."
+  },
+  {
+   "claim": "intro[1]: 잡지 연재 뒤 1916년 뉴욕에서 책으로",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "readings[2]: 파넬 몰락 — 19세기 말 아일랜드가 민족과 교회 사이에서 갈라짐",
+   "ok": true,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Charles_Stewart_Parnell"
+   ],
+   "fix": null
+  },
+  {
+   "claim": "plot·readings 의 줄거리 사실(도랑·양호실·크리스마스 식탁·회초리·블랙록·코크 경매·처치 거리 고해·불 방파제·턴디시·청원·그물·부활절 의무·침묵 망명 교활)",
+   "ok": true,
+   "sources": [
+    "Project Gutenberg #4217 (pg.txt 147, 1315-1361, 2063, 3399, 5355, 6308-6387, 7082, 7685-7753, 9247, 일기)"
+   ],
+   "fix": null
+  }
+ ],
+ "_note2": "2026-12-12: 이 표는 고치기 전 원고(첫 조립본)를 사실 검수한 기록이다. ok:false 항목의 fix는 집필자·조율이 반영했고(턴디시는 14장 일기를 미리 말하지 않게, 그리스도 형제회 풀이는 크리스천 브러더스로 합쳐 지움, 트리에스테는 당시 오스트리아-헝가리), 최종 문장은 app/book-portrait.js에 있다."
+}

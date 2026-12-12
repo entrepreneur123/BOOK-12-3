@@ -1,0 +1,218 @@
+[
+ {
+  "id": "pa1200",
+  "at": 0,
+  "to": 0,
+  "alt": "부엌 식탁에서 묽은 차를 마시는 스티븐, 팔꿈치 곁의 전당표 상자, 목을 씻겨 주는 어머니",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A poor kitchen in the morning: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick without coat sits at the table over a jar of watery tea and fried bread crusts, a box of pawn tickets at his elbow; Mrs Dedalus, Stephen's mother, now a tired woman in her forties, dark hair going grey drawn back in a knot, in a faded plain dark dress stands behind him scrubbing his neck with a cloth over a basin; a kitchen clock on the wall. Continuity (source 원작 5장, pg.txt 6510-6555): morning, about twenty past ten; mother and Stephen; no legible pawn tickets.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.1,
+    0.05,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1201",
+  "at": 1,
+  "to": 1,
+  "alt": "뒷문으로 나서는 스티븐, 높은 담장이 이어진 뒷골목",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A back lane behind poor houses on a wet morning: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick slips out of a back door; a high wall runs along the lane (the madhouse beyond is not shown); puddles, wet leaves. Continuity (source 원작 5장, pg.txt 6557-6603): morning, wet after rain; Stephen alone.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1202",
+  "at": 2,
+  "to": 2,
+  "alt": "운하 다리 곁을 걷는 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Dublin canal bank in a grey morning: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick walks along with his ashplant; a lock gate, bare trees, wet towpath. Nobody else close. Continuity (source 원작 5장, pg.txt 6646-6691): morning, about eleven, grey; Stephen alone (MacCann and Cranly only in his mind, not drawn).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1203",
+  "at": 3,
+  "to": 3,
+  "alt": "회색 트리니티 건물 곁, 우스꽝스러운 시인 동상 앞에 선 스티븐",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "College Green, Dublin, grey day: Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick stands before a droll bronze statue of a poet on a pedestal (face simplified, unrecognisable); the grey heavy block of a college front at the side. A few distant passers-by. Continuity (source 원작 5장, pg.txt 6745-6789): morning, grey ('the droll statue of the national poet of Ireland'); no legible inscriptions.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.1,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1204",
+  "at": 4,
+  "to": 4,
+  "alt": "어두운 시골길 끝 창에 불 켜진 오두막, 문간에 선 젊은 여자와 우유잔을 든 젊은이",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A story told by Davin: night in the Ballyhoura hills, a long lonely road, a little cottage with a light in the window; at the open door a young woman with her hair hanging down, a shawl around her, holds out a big mug of milk to Davin, a sturdy young country student, open-faced and plain, in a rough tweed coat and good strong boots, who stands on the road. Very dark, the cottage light warm. Continuity (source 원작 5장, pg.txt 6813-6865): night, pitch dark, dew; the woman modestly covered (no undress shown).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1205",
+  "at": 5,
+  "to": 5,
+  "alt": "먼지 낀 창의 차가운 잿빛 빛, 큰 벽난로 앞에 무릎 꿇고 불을 피우는 학감 신부",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The empty physics theatre in chilly grey light through dusty windows: the dean of studies, an English Jesuit, a lean, grey priest in a worn black soutane, kneeling on the flagstone at a large grate kneels at the large grate, kindling a fire with twisted papers and candle-butts among the coals; Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick stands beside, watching. Tiered benches empty. Continuity (source 원작 5장, pg.txt 6910-6968): morning, chilly grey light; dean and Stephen only.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "5": [
+    0.15,
+    0.15,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "pa1206",
+  "at": 6,
+  "to": 6,
+  "alt": "막 붙은 불 앞에서 마주 보며 이야기하는 학감 신부와 스티븐",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same grate, the small fire now catching: the dean of studies, an English Jesuit, a lean, grey priest in a worn black soutane, kneeling on the flagstone at a large grate rises from his knees and talks to Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick, gesturing as if pouring from a funnel; both in the grey light, firelight on their lower faces. Continuity (source 원작 5장, pg.txt 7073-7098): same morning.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "6": [
+    0.15,
+    0.05,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "pa1207",
+  "at": 7,
+  "to": 7,
+  "alt": "학생들을 맞으러 나가는 학감 신부, 벽난로 곁에 홀로 남은 스티븐",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The physics theatre: the dean of studies, an English Jesuit, a lean, grey priest in a worn black soutane, kneeling on the flagstone at a large grate walks away toward the door to greet students coming in (small figures in the doorway); Stephen Dedalus, a thin university student of about twenty with the same dark-brown hair grown a little longer, pale, in a shabby dark overcoat over a dark suit and a cap, carrying an ashplant walking stick remains alone by the fireplace, thoughtful. Continuity (source 원작 5장, pg.txt 7124-7158): same morning.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ }
+]
