@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ur0500",
+  "at": 0,
+  "to": 0,
+  "alt": "10월 말 한낮, 숲속 갈색 연못의 수문 널다리에 앉아 시를 쓰는 하일너, 다가오는 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late October, a half-bright midday, still cool air; brown leaves drift down and settle on the water. {{waldsee}} {{heilner}} sits on the plank walk of the little sluice, a small black notebook on his lap and a sharpened pencil in his mouth, an open book lying beside him. {{hans}} {{hans_seminar}} approaches slowly along the bank. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»in einer halbhellen Mittagstunde spät im Oktober« »Er sah den Dichterjüngling auf dem Brettersteg der kleinen Stellfalle sitzen, sein Heftlein im Schoß und den gespitzten Bleistift nachdenklich in den Mund gesteckt. Ein Buch lag aufgeschlagen daneben.« »ein braunes Blatt ... auf den bräunlichen Wasserspiegel sank«"
+ },
+ {
+  "id": "ur0501",
+  "at": 1,
+  "to": 1,
+  "alt": "널다리에 나란히 누워 하늘의 구름을 보는 두 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "shots": {},
+  "scene": "The same midday. {{heilner}} and {{hans}} {{hans_seminar}} lie side by side on their backs on the plank over the water; above them only a few overhanging autumn treetops and a light-blue sky with calmly floating islands of cloud. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Beide hatten sich der Länge nach auf den Rücken gelegt, so daß ihnen von der herbstlichen Umgebung kaum noch ein paar überhängende Wipfel sichtbar blieben und statt dessen der lichtblaue Himmel mit ruhig schwimmenden Wolkeninseln hervortrat.«"
+ },
+ {
+  "id": "ur0502",
+  "at": 2,
+  "to": 2,
+  "alt": "배를 깔고 턱을 괸 채 공부를 비웃는 하일너와 듣는 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same place. {{heilner}} lies on his belly on the plank, chin propped in both hands, elbows on the boards, talking scornfully; {{hans}} {{hans_seminar}} sits beside him, legs dangling over the brown water, listening, thoughtful. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er lag nun bäuchlings, das Kinn in beide Hände gebohrt, mit aufgestützten Ellenbogen.« »ließ die Beine überm Wasser baumeln« »höhnte er weiter«"
+ },
+ {
+  "id": "ur0503",
+  "at": 3,
+  "to": 3,
+  "alt": "싸움 뒤 등불 앞에 서서 감추지 않고 우는 하일너, 다가선 하르트너",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening, lamplight in the Hellas study room. {{heilner}}, after a fight, his shirt collar torn and a hole in his trouser knee, stands leaning against his desk with his hands in his trouser pockets, his paled face turned towards the lamp, tears running down unhidden. {{seminarists}} stand round him staring; {{hartner}} has stepped in front of him. Draw only the people and things named here; no other people.",
+  "check": "벵거는 이미 나간 뒤(그리지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»hatte rote Augen, einen zerrissenen Hemdkragen und ein Loch im Hosenknie« »Heilner lehnte sich an sein Pult, drehte an der Stehlampe, steckte die Hände in die Hosentaschen« »das blaß gewordene Gesicht der Lampe zugewendet; er wischte die Tränen nicht ab« »bis Hartner sich vor ihn hinstellte«"
+ },
+ {
+  "id": "ur0504",
+  "at": 4,
+  "to": 4,
+  "alt": "어둡고 싸늘한 복도 창턱, 처음으로 마주 보는 두 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night, a dark, frosty dormitory corridor, faint light from the cloister below. {{heilner}} sits on a deep stone window sill; {{hans}} {{hans_seminar}} stands close by the window. Heilner has reached out his arm and holds Hans by the shoulder; their two serious, narrow boyish faces are turned to each other. Draw only the people and things named here; no other people.",
+  "check": "입맞춤 자체는 그리지 않는다(어깨를 잡고 마주 보는 순간까지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er sah ihn im dunkeln, frostigen Dorment auf einem der tiefen Fenstersimse sitzen« »Langsam streckte Hermann Heilner seinen Arm aus, faßte Hans an der Schulter und zog ihn zu sich her« »den beiden ernsthaften, schmalen Knabengesichtern«"
+ },
+ {
+  "id": "ur0505",
+  "at": 5,
+  "to": 5,
+  "alt": "저녁 공부 시간, 한스의 책을 빼앗는 하일너와 이마를 짚은 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late autumn evening, lamplight at Hans's desk in the Hellas study room. {{heilner}} has come over and pulled the book away from {{hans}} {{hans_seminar}}, holding it out of reach, talking. Hans, tired, presses a hand to his forehead (headache). Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»daß Hermann, wenn er das Büffeln satt hatte, zu ihm herüberkam, ihm das Buch wegzog und ihn in Anspruch nahm« »Daß das alte Kopfweh wiederkam«"
+ },
+ {
+  "id": "ur0506",
+  "at": 6,
+  "to": 6,
+  "alt": "11월 폭풍 치는 저녁, 외딴 연습실에서 쓰러진 악보대와 흩어진 악보, 루치우스와 하일너",
+  "tr": "push",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A dark, stormy November evening; through the window storm clouds and leafless trees bending, an oil lamp lit. In a remote little practice room: a music stand kicked over, sheets of music flying across the floor; {{lucius}} with his old school violin bends to pick up the music; {{heilner}} stands in fury. Draw only the people and things named here; no other people.",
+  "check": "amb wind: 창밖 폭풍이 보여야 함.",
+  "w": 1280,
+  "h": 853,
+  "src": "»stürmische, dunkle Novembertage« »der Sturm große rollende Wolkenberge« »fand er den strebsamen Lucius dort vor einem Notenpult« »stieß er ihm das Notengestell mit einem Fußtritt um, daß die Blätter ins Zimmer stoben« »Lucius bückte sich nach den Noten«"
+ },
+ {
+  "id": "ur0507",
+  "at": 7,
+  "to": 7,
+  "alt": "징계 뒤 복도, 창가에 숨은 한스 곁을 지나는 창백한 하일너",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "November daytime, grey light, a monastery corridor after the lesson, boys crowding noisily further off. {{hans}} {{hans_seminar}} presses himself unhappily into a window niche, eyes down. {{heilner}}, pale and proud, has stopped beside him for a moment, hands in his trouser pockets. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»als alles lärmend die Gänge erfüllte, allein und gemieden« »Unglücklich und schamhaft drückte er sich in ein Fenster und wagte nicht aufzublicken« »Einen Augenblick blieb er neben Giebenrath stehen. Er sah blaß und hochmütig aus« »die Hände in den Hosensäcken«"
+ },
+ {
+  "id": "ur0508",
+  "at": 8,
+  "to": 8,
+  "alt": "크리스마스 방학, 고향의 꽁꽁 언 강가에 선 새 옷과 초록 모자의 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Christmas holidays, a clear frosty winter day in Hans's small home town; the river frozen smooth and full of skaters. {{hans}} {{hans_winter}} stands on the bank in the cold, thin and pale. Draw only the people and things named here; no other people.",
+  "check": "고향 마을·강 모습은 1~3장 그림과 같게. 스케이트를 탄다는 말은 원문에 없음 — 한스는 강가에 서 있게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Fluß war blank gefroren und an den Feiertagen voll von Schlittschuhläufern. Hans war fast den ganzen Tag draußen, in einem neuen Anzug, die grüne Seminaristenmütze auf dem Kopf« »zu mager und zu blaß«"
+ }
+]

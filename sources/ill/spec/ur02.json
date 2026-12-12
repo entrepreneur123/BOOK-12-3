@@ -1,0 +1,192 @@
+[
+ {
+  "id": "ur0200",
+  "at": 0,
+  "to": 0,
+  "alt": "이른 아침 작은 역, 가방과 우산을 쩔쩔매는 아버지와 조용한 한스, 배웅 나온 교장",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Early morning at the small railway station of {{town}}. {{father}} (state: black frock coat, a small stiff suitcase in one hand, an umbrella clamped under his arm) fidgets nervously; {{hans}} (state: dark suit, no luggage of his own) stands seemingly calm, pale; {{rektor}} has come to see them off. A station master in uniform on the platform. Only these four. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Herr Rektor hatte sich, trotz der frühen Stunde, selber auf den Bahnhof bemüht« »Herr Giebenrath stak im schwarzen Gehrock« »seinen kleinen, steifen Koffer bald in der linken, bald in der rechten Hand. Den Regenschirm hielt er einmal unter den Arm« »vom Stationsvorstand«"
+ },
+ {
+  "id": "ur0201",
+  "at": 1,
+  "to": 1,
+  "alt": "슈투트가르트 공원 벤치, 초콜릿을 잔디밭에 던지는 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Afternoon, warm dusty air, Stuttgart, about 1900. In a large public garden with a fountain, fenced ornamental flower beds and a small pond with goldfish, {{hans}} (state: dark suit, ill at ease) sits alone on a bench and flings a small bar of chocolate in silver paper far onto the lawn. Strollers, a bicycle and a pram far off in the background, small and indistinct. Draw only the people and things named here; no other people.",
+  "check": "이 그림만 수도 슈투트가르트(도시 공원). 장면 속 군중은 멀리 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eine große Allee und Gartenanlage« »Dort lief ein Springbrunnen, blühten umzäunte Zierbeete und schwammen Goldfische in einem kleinen künstlichen Weiher« »Fahrrädern, Krankenfahrstühlen und Kinderwagen« »eine warme, staubige Luft« »schleuderte seine Schokolade weit weg in den Rasen«"
+ },
+ {
+  "id": "ur0202",
+  "at": 2,
+  "to": 2,
+  "alt": "아침 식탁 둘레에서 한스를 위해 기도하는 플라이크와 식구·직공들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Early morning, back home in {{town}}. In the shoemaker's plain living room {{flaig}} (state: work clothes, cap off, head bowed) stands at the table with a pot of morning soup, praying aloud; around the table in a circle stand his wife, his children, two journeymen and two young apprentices, hands folded. Only this household. Draw only the people and things named here; no other people.",
+  "check": "식구 수는 원문에 없음: 아내와 어린아이 몇. 직공 둘·견습생 둘.",
+  "w": 1280,
+  "h": 853,
+  "src": "»der sprach vor der Morgensuppe sein Gebet, die Familie samt den Gesellen und beiden Lehrlingen stand im Kreis um den Tisch«"
+ },
+ {
+  "id": "ur0203",
+  "at": 3,
+  "to": 3,
+  "alt": "창백한 소년들로 가득한 큰 시험장, 라틴어 문제를 받아 적는 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Morning, Stuttgart, a large examination hall filled with rows of pale boys of about fourteen in dark suits at desks, writing. At the front a professor in a frock coat dictates. In the middle {{hans}} (state: black confirmation suit) writes, relieved. Only the boys and the professor. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»in dem großen, von blassen Knaben erfüllten Raume« »Als aber der Professor gekommen war, Ruhe gebot und den Text zur lateinischen Stilübung diktierte«"
+ },
+ {
+  "id": "ur0204",
+  "at": 4,
+  "to": 4,
+  "alt": "무더운 시험장, 옆자리 아이가 내민 쪽지를 피해 등을 돌리는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Hot and sultry late morning in the same examination hall. {{hans}} (state: thick black confirmation suit, sweating, headache) turns his back on a bold boy at the next desk who pushes a slip of paper towards him; a supervising professor in a frock coat walks the aisle, wiping his face with a handkerchief. Rows of other boys writing. Only these. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Von zehn Uhr an wurde es schwül und heiß im Saal« »einen dreisten Nebensitzer, der ihm ein Blatt Papier mit einer Frage zuschob« »wandte dem Frager den Rücken« »Sogar der Aufsichtsprofessor ... fuhr sich mehrmals mit dem Sacktuch übers Gesicht« »Hans schwitzte in seinem dicken Konfirmationsanzug«"
+ },
+ {
+  "id": "ur0205",
+  "at": 5,
+  "to": 5,
+  "alt": "커다란 초록 탁자 앞 프록코트의 세 노신사와 떨리는 손의 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Afternoon, two o'clock, an oral examination room. {{hans}} (state: black confirmation suit) sits before a large green table; across it three old, serious gentlemen in frock coats; an open book lies on the table with Hans's trembling hand laid on it. Only these four. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zehn Minuten lang saß er vor drei Herren an einem großen grünen Tisch« »die große, grüne Tischfläche, die drei alten, ernsten Herren in Gehröcken, das aufgeschlagene Buch und seine zitternd daraufgelegte Hand«"
+ },
+ {
+  "id": "ur0206",
+  "at": 6,
+  "to": 6,
+  "alt": "해 진 뒤 장밋빛 하늘, 높은 덤불 사이 깊은 강에 등을 대고 떠가는 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Evening just after sunset: the sun already behind the mountains still lights the late sky rosy; small swift swallows cut through it; golden circles of evening flies over the water. Far outside {{town}}, {{river}} flows deep and slow between high bushes; {{hans}} floats on his back downstream, only his head and thin shoulders above the water (bathing trunks). His clothes lie on the bank. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "에마는 기억 속 인물이라 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»zur ›Waage‹, wo das Wasser tief und langsam zwischen hohem Gebüsch dahinfließt« »Auf dem Rücken liegend, ließ er sich wieder flußab treiben« »in goldigen Kreisen schwärmenden Abendfliegen« »den Späthimmel von kleinen, raschen Schwalben durchschnitten und von der schon verschwundenen Sonne hinter den Bergen hervor rosig beglänzt« »die ... Badehose«"
+ },
+ {
+  "id": "ur0207",
+  "at": 7,
+  "to": 7,
+  "alt": "비 오는 일요일, 창턱에 앉아 막 닦은 마룻바닥을 노려보는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Sunday, a thunderstorm with pouring rain outside the window. In his small room {{hans}} (state: plain home clothes, face twisted with anger and grief) sits on the window sill staring at the freshly scrubbed floorboards; a Latin reader lies open on the floor by the wall where it was thrown. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Am nächsten Tage, einem Sonntag, ging ein Gewitter und Platzregen nieder« »Hans saß eine halbe Stunde lang auf dem Fenstersims, stierte auf den frisch geputzten Dielenboden« »warf das Buch mit aller Wucht an die nächste Wand«"
+ },
+ {
+  "id": "ur0208",
+  "at": 8,
+  "to": 8,
+  "alt": "오후 두 시 교실, 한스의 손을 잡아 축하하는 담임과 들어서는 교장",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Monday, two o'clock in the afternoon, the low schoolroom of {{town}}. {{klassenlehrer}} shakes the hand of {{hans}} (state: plain school clothes, stunned), who stands before the class; the door opens and {{rektor}} comes in. Schoolboys at their desks in solemn silence. Only these. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nachmittags, als er um zwei Uhr ins Schulzimmer kam« »Hans trat vor. Der Lehrer gab ihm die Hand« »Es entstand eine feierliche Stille. Die Tür ging auf und der Rektor trat herein.«"
+ },
+ {
+  "id": "ur0209",
+  "at": 9,
+  "to": 9,
+  "alt": "브뤼엘 다리 아래 강가 덤불에서 새 칼로 낚싯대를 고르는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Swabian Black Forest, about 1900. Sunny afternoon. Downstream on {{river}}, below the Brühel bridge, slender alder and hazel bushes on the bank; {{hans}} (state: plain clothes, flushed face, shining eyes, a new pocket knife in his hand) tests a straight springy rod before cutting it. Only Hans. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Flußabwärts, unterhalb der Brühelbrücke, standen schöne, schlanke Erlen- und Haselstauden, dort schnitt er sich nach langem Auswählen eine fehlerlose, zäh federnde Rute« »Mit gerötetem Gesicht und glänzenden Augen«"
+ }
+]
