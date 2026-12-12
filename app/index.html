@@ -471,6 +471,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .txt.enter{animation:up 1s .15s cubic-bezier(.2,.7,.2,1) both}
 /* 장 넘김: 읽던 장이 먼저 조용히 꺼지고(0.24초) 다음 장이 떠오른다 */
 .reader.leave .stage,.reader.leave .bd,.reader.leave .txt,.reader.leave .pcap{opacity:0;transition:opacity .24s ease}
+/* 리더 겹쳐 바꾸기(route): xf 동안만 투명도 전환(빼는 순간에도 전환이 걸리게 xf를 남겨 둔다) */
+.reader.xf{transition:opacity .28s ease}.reader.fadein,.reader.fadeout{opacity:0}.reader.fadeout{pointer-events:none}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .ff-sans .txt{font-family:var(--ui)}
 .chn{display:flex;align-items:baseline;gap:12px;margin:0;font:500 13px/1.4 var(--ui);color:var(--rmute)}
@@ -632,6 +634,8 @@ body.busy::before{content:'';position:fixed;top:0;left:0;z-index:80;height:2px;w
 @keyframes busy{from{transform:translateX(-100%)}to{transform:translateX(280%)}}
 @media (prefers-reduced-motion:reduce){body.busy::before{animation:none;width:100%;opacity:.5}}
 </style>
+<script>/* 리더로 바로 들어오는 주소: 첫 화면부터 어둡게, 흰 앱 틀(위 막대·아래 탭)을 한 프레임도 보이지 않는다(route가 리더를 띄우면 뗌) */if(/^#read-/.test(location.hash))document.documentElement.classList.add('dr')</script>
+<style>html.dr,html.dr body{background:#16161a}html.dr #top,html.dr .tabs,html.dr .view{visibility:hidden}</style>
 </head>
 <body>
 <header class="top" id="top"><div>
@@ -643,7 +647,7 @@ body.busy::before{content:'';position:fixed;top:0;left:0;z-index:80;height:2px;w
  </nav>
 </div></header>
 
-<main class="view" id="v-home"></main>
+<main class="view" id="v-home"><script>/* 책·리더로 바로 들어오는 주소면 빈 홈 틀을 한 번도 보이지 않는다 */if(/^#(read|book|end)-|^#(demian|shelf|notes)$/.test(location.hash))document.getElementById('v-home').hidden=true</script></main>
 <main class="view" id="v-shelf" hidden></main>
 <main class="view" id="v-book" hidden></main>
 <main class="view" id="v-notes" hidden></main>
@@ -981,7 +985,7 @@ function showPic(j,sh){
 function startPic(j,x,sc,bc,mv){
  const c=PAGES[cur],sh=shotFor(c,j,paraAt()),old=[...stage.querySelectorAll('.scene')],oldB=[...bd.querySelectorAll('.scene')],first=!old.length,now=performance.now();
  PK=j;SHK=j+'|'+sh.p+'|'+sh.z;lastStart=now;
- const tr=!mv?'':first?'first':(x.tr||'fade');
+ const tr=!mv?'':first?(reader.classList.contains('fadein')?'':'first'):(x.tr||'fade');
  /* 다 드러난 층(t0+FADE 지남) 가운데 맨 위의 것 아래는 가려져 있으니 치운다 */
  const vis=el=>!el.classList.contains('dim')&&now-(+el.dataset.t0||0)>=(+el.dataset.d||0);
  for(const L of[old,oldB]){let k=-1;for(let i=L.length-1;i>=0;i--)if(vis(L[i])){k=i;break}for(let i=0;i<k;i++)L[i].remove();if(k>0)L.splice(0,k)}
@@ -1051,10 +1055,16 @@ let LOWP=!!(navigator.connection&&navigator.connection.saveData);
 try{navigator.getBattery&&navigator.getBattery().then(bt=>{const f=()=>{LOWP=!!(navigator.connection&&navigator.connection.saveData)||(!bt.charging&&bt.level<.2);motion()};f();bt.addEventListener('levelchange',f);bt.addEventListener('chargingchange',f)}).catch(()=>{})}catch(_){}
 function motion(){const v=!reader.hidden&&!document.hidden&&moving()&&!LOWP&&!!stage.querySelector('.pic');Live.toggle(v);FX.toggle(v)}
 /* 장 넘김: 읽던 장이 0.25초 동안 꺼지는 사이 다음 장 첫 그림을 받아 디코드해 둔다(늦어도 1.4초면 넘어간다). 새 장은 빈 판 없이 그림이 바로 떠오른다 */
-let turnT=0;function turn(i){if(!moving()||reader.hidden||i===cur)return openAt(i);if(turnT)return;turnT=1;reader.classList.add('leave');
- const x=PAGES[i]&&(PAGES[i].pics||[])[0],t0=performance.now();
+/* 장 c의 첫 그림(선명·흐린 사본)을 디코드해 둔다(ms 안에 못 끝나면 그냥 간다) */
+function prePic(c,ms){const x=c&&(c.pics||[])[0];
  const pr=x?Promise.all([x.img,blurOf(x.img)].map(src=>{const im=new Image();im.decoding='async';im.src=src;return picReady(im)})):Promise.resolve();
- Promise.race([pr,new Promise(r=>setTimeout(r,1400))]).then(()=>setTimeout(()=>{turnT=0;if(!reader.hidden)openAt(i);reader.classList.remove('leave')},Math.max(0,250-(performance.now()-t0))))}
+ return Promise.race([pr,new Promise(r=>setTimeout(r,ms))])}
+/* 그림 있는 장이면 첫 그림이 무대에 오를 때까지(ms 안) 기다린다 */
+function stageIn(ms){const c=PAGES[cur],t0=performance.now();if(!(c&&c.pics&&c.pics.length))return Promise.resolve();
+ return new Promise(r=>{const f=()=>stage.querySelector('.scene')||performance.now()-t0>ms?r():requestAnimationFrame(f);f()})}
+let turnT=0;function turn(i){if(!moving()||reader.hidden||i===cur)return openAt(i);if(turnT)return;turnT=1;reader.classList.add('leave');
+ const t0=performance.now();
+ prePic(PAGES[i],1400).then(()=>setTimeout(()=>{turnT=0;if(!reader.hidden)openAt(i);reader.classList.remove('leave')},Math.max(0,250-(performance.now()-t0))))}
 function step(d){const i=cur+d;if(i<0)return;if(i>PAGES.length-1)return toast('마지막 장이에요');turn(i)}
 $('#prev').addEventListener('click',()=>step(-1));$('#next').addEventListener('click',()=>step(1));
 /* ---- 스와이프로 장 넘기기(12-06) ----
@@ -1586,7 +1596,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy
  try{await navigator.clipboard.writeText(`“${s.ko}”\n— ${s.who}, ${bk.author} 『${bk.title}』`);toast('문장을 복사했어요')}catch(_){toast('복사할 수 없었어요. 길게 눌러 직접 복사해 주세요')}});
 /* ---- 화면 전환(#home · #shelf · #book-ID · #read-ID-N · #notes). 1판 주소(#demian, #read-N)도 받는다 ---- */
 async function fontsReady(){try{await Promise.all([document.fonts.load("400 16px 'Munjang Buri'",'가'),document.fonts.load("600 16px 'Munjang Buri'",'가')]);await document.fonts.ready}catch(_){}}
-let RTK=0;
+let RTK=0,VT=0,ROUTED=false;
 async function route(){
  const tk=++RTK;
  let h=location.hash.slice(1)||'home';
@@ -1598,25 +1608,42 @@ async function route(){
   try{await need(bid)}catch(_){bid=null;if(tk===RTK)history.replaceState(null,'','#home');toast('책을 받지 못했어요. 연결을 확인하고 다시 눌러 주세요')}   /* 주소를 홈으로 돌려야 같은 링크를 다시 눌렀을 때 또 받는다 */
   clearTimeout(bt);document.body.classList.remove('busy');if(tk!==RTK)return}   /* 받는 사이 다른 곳을 눌렀으면 그쪽이 이긴다 */
  const v=mr&&bid?'read':mb&&bid?'book':me&&bid?'end':['home','shelf','notes'].includes(h)?h:'home';
+ /* 화면 바꾸기(12-12 사용자: “장면 넘어가거나 그럴 때 화면 깜빡임 절대 없게”): 빈 화면을 한 프레임도 보이지 않는다.
+    리더로 들어갈 때 = 지금 화면을 둔 채 첫 그림을 디코드하고(최대 0.9초) 리더를 그 위에 0.28초 겹쳐 띄운 뒤 아래 화면을 감춘다.
+    리더에서 나갈 때 = 갈 화면을 아래에 먼저 그려 두고 리더를 0.28초 걷어 낸다.
+    리더 안에서 다른 책으로 = 장 넘김처럼 글·그림을 0.25초 거둔 뒤 새 책을 연다. 움직임 끄기면 모두 바로 바꾼다 */
+ clearTimeout(VT);reader.classList.remove('fadeout','xf');
+ if(reader.classList.contains('fadein')){reader.classList.remove('fadein');reader.hidden=true}   /* 겹쳐 띄우던 중에 다른 곳을 눌렀으면 처음부터 */
+ const mv=moving()&&!document.hidden,enter=ROUTED&&v==='read'&&reader.hidden,fadeIn=mv&&enter,fadeOut=mv&&v!=='read'&&!reader.hidden,
+  swap=mv&&v==='read'&&!reader.hidden&&B&&B.id!==bid&&!turnT;
+ if(swap){reader.classList.add('leave');await new Promise(r=>setTimeout(r,250));if(tk!==RTK)return}
  if(bid)setBook(bid);
- for(const id of['home','shelf','book','notes','end'])$('#v-'+id).hidden=v!==id;
+ const views=()=>{for(const id of['home','shelf','book','notes','end'])$('#v-'+id).hidden=v!==id;
+  $('#top').hidden=v==='read';document.body.classList.toggle('lock',v==='read');document.body.classList.toggle('dk',v==='read'&&S.th==='scene')};
+ if(!enter)views();
  const wasHidden=reader.hidden;
- reader.hidden=v!=='read';$('#top').hidden=v==='read';document.body.classList.toggle('lock',v==='read');document.body.classList.toggle('dk',v==='read'&&S.th==='scene');
+ if(fadeOut){reader.classList.add('xf','fadeout');VT=setTimeout(()=>{reader.hidden=true;reader.classList.remove('xf','fadeout','leave');motion()},300)}
+ else if(!enter)reader.hidden=v!=='read';
  $$('.tabs a').forEach(a=>a.dataset.v===(v==='book'||v==='end'?'shelf':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $$('.sheet.open').forEach(s=>s.classList.remove('open'));hidePop();
  if(v==='home')renderHome();if(v==='shelf')renderShelf();if(v==='book')renderBook();if(v==='notes')renderNotes();if(v==='end')renderEnd(me[2]||'rv');
  if(v==='read'){
   const i=Math.min(+mr[2],PAGES.length-1);
-  if(wasHidden){layout();await fontsReady();if(reader.hidden)return}
+  if(enter){const bt=setTimeout(()=>document.body.classList.add('busy'),150);await prePic(PAGES[i],900);clearTimeout(bt);document.body.classList.remove('busy');if(tk!==RTK)return;reader.classList.add('fadein');if(fadeIn)reader.classList.add('xf');reader.hidden=false}   /* 움직임 끄기여도 첫 그림이 무대에 오른 뒤에 한 번에 보인다 */
+  if(wasHidden){layout();await fontsReady();if(reader.hidden||tk!==RTK)return}
   if(i!==cur||wasHidden||loadedCh<0){const same=i===store.get(kk('pos'),-1);openAt(i,same?store.get(kk('pf'),0):0)}
+  if(!turnT)reader.classList.remove('leave');
+  if(enter){await stageIn(500);if(tk!==RTK)return;void reader.offsetWidth;reader.classList.remove('fadein');if(fadeIn)VT=setTimeout(()=>{views();reader.classList.remove('xf')},300);else views()}
   if(wasHidden)scroller.focus({preventScroll:true});
  }else{if(!wasHidden){SWAP.forEach(clearTimeout);SWAP.clear();TOK++;wiReset()}   /* 리더를 떠나면 남은 그림 전환 예약을 버린다(다른 책으로 가면 PAGES가 바뀜) */
   /* 책을 덮으면(리더를 떠나 책 소개·책을 덮으며·홈 등으로 가면) 음악과 환경음도 함께 멈춘다(2026-12-11 사용자: “책 덮으면 노래도 꺼지게”). 음악은 리더(표지 = 0쪽 포함)에서만 켤 수 있다 */
   if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'))Player.stop();
   motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='오래된 문장'}
- Player.ui();
+ Player.ui();ROUTED=true;document.documentElement.classList.remove('dr');
 }
 window.addEventListener('hashchange',route);
+/* 시험 도구(scripts/qa/flicker.js)가 지금 장을 읽는 창구: 읽기만 */
+Object.defineProperty(window,'__app',{value:Object.freeze({get cur(){return cur},get PAGES(){return PAGES}})});
 /* 미리 받기: 책으로 가는 링크에 손가락·마우스가 닿으면 그 책을, 쉬는 틈에 읽던 책과 대표 책을 */
 const preOf=e=>{const a=e.target.closest&&e.target.closest('a[href^="#book-"],a[href^="#read-"],a[href^="#end-"]'),m=a&&a.getAttribute('href').match(/^#(?:book|read|end)-([a-z][a-z0-9]*)/);if(m&&BOOKS[m[1]]&&BOOKS[m[1]]._src)need(m[1]).catch(()=>{})};
 document.addEventListener('pointerdown',preOf,{passive:true});document.addEventListener('mouseover',preOf,{passive:true});
