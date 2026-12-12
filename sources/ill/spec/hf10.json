@@ -12,8 +12,8 @@
    0.5
   ],
   "s": [],
-  "scene": "Daybreak on the monstrous big river. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sit on the sandy bottom where the water is about knee deep, sitting low in the water, only heads and shoulders above it, watching the daylight come. Close behind them the raft is tied up in dead water under a tow-head, hidden with young cottonwoods and willows cut and laid over it. Away over the water a dull line of woods on the other side; the river far off has softened from black to grey, with a little mist curling up off the water; a few small dark spots, trading scows, far off. Nothing else. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
-  "check": "견본 A_pen_s2 대조 후 사용 가능 여부 판단(원작 19장 새벽). 견본은 두 사람이 서 있는 듯해 앉은 모습(물 위로 어깨만)으로 고쳐 씀."
+  "scene": "Daybreak on the monstrous big river. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sit on the sandy bottom where the water is about knee deep, sitting in the shallow water about their waists, watching the daylight come. Close behind them the raft is tied up in dead water under a tow-head, hidden with young cottonwoods and willows cut and laid over it. Away over the water a dull line of woods on the other side; the river far off has softened from black to grey, with a little mist curling up off the water; a few small dark spots, trading scows, far off. Nothing else. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": "견본 A_pen_s2 대조 후 사용 가능 여부 판단(원작 19장 새벽). 견본은 두 사람이 서 있는 듯해 무릎 깊이 물 바닥에 앉은 모습(물은 허리 높이)으로 고쳐 씀."
  },
  {
   "id": "hf1001",
@@ -44,8 +44,8 @@
    0.5
   ],
   "s": [],
-  "scene": "Daytime on the raft drifting on the wide river. The king, a man of about seventy with a bald head and very grey whiskers, in an old battered-up slouch hat, a greasy blue woollen shirt and ragged old blue jeans trousers stuffed into his boot-tops, with home-knit braces holds out his hand to the duke, a shabby man of about thirty, dressed about as poorly as the old man, who takes it; the two make friends. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat look on, glad. The little plank wigwam behind them. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
-  "check": ""
+  "scene": "Daytime on the raft, tied up and hidden among young cottonwoods at a tow-head. The king, a man of about seventy with a bald head and very grey whiskers, in an old battered-up slouch hat, a greasy blue woollen shirt and ragged old blue jeans trousers stuffed into his boot-tops, with a single home-knit brace holds out his hand to the duke, a shabby man of about thirty, dressed about as poorly as the old man, who takes it; the two make friends. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, and a boy's old speckled straw hat look on, glad. The little plank wigwam behind them. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": "원작 19장: 이때는 낮에 모래톱 미루나무 속에 숨어 있었음."
  },
  {
   "id": "hf1003",
@@ -60,8 +60,8 @@
    0.5
   ],
   "s": [],
-  "scene": "Inside a dirty, littered-up little country printing-office up over a carpenter shop, nobody else there. The duke, a shabby man of about thirty, dressed about as poorly as the old man stands at an old hand press, pulling off a sheet. Handbills with pictures hang all over the walls. No legible writing anywhere. Wide view, the figures not too large in the picture.",
-  "check": "전단·벽보에 글자·현상금 숫자를 넣지 않음. 짐의 얼굴을 전단에 그리지 않음."
+  "scene": "Inside a dirty, littered-up little country printing-office up over a carpenter shop, nobody else there. The duke, a shabby man of about thirty, dressed about as poorly as the old man stands at an old hand press, pulling off a sheet. A few blank, ink-smeared sheets hang on the walls, with no figures and no lettering on them; no handbill shows any person. No legible writing anywhere. Wide view, the figures not too large in the picture.",
+  "check": "원작의 벽 전단(말·도망 노예 그림)은 그리지 않고 그림·글자 없는 잉크 번진 종이로만. 짐의 얼굴을 전단에 그리지 않음."
  },
  {
   "id": "hf1004",

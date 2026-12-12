@@ -1,0 +1,1050 @@
+{
+ "_doc": "『토니오 크뢰거 · 트리스탄 · 베니스에서의 죽음』 원고 작업자가 남긴 근거: 인물(cast)·풀이(gloss)와 원전에서 바로 찾기 어려운 표시 없는 문장의 독일어 원문 근거. 원전 = Project Gutenberg #38692·#13810·#12108. 독립 검수(쓴 사람이 아닌 검수자)가 원전과 다시 대조했다.",
+ "토니오 크뢰거": {
+  "evidence": [
+   {
+    "what": "cast 크뢰거 영사: 곡물 회사·들꽃·성적에 화냄",
+    "de": "Konsul Krögers Sohn, dessen Getreidesäcke mit dem breiten schwarzen Firmendruck … der immer eine Feldblume im Knopfloch trug, sich sehr erzürnt und bekümmert zeigte."
+   },
+   {
+    "what": "cast 콘수엘로: 먼 남쪽에서 데려옴·피아노와 만돌린·성적에 무심",
+    "de": "weil der Vater sie sich einstmals von ganz unten auf der Landkarte heraufgeholt hatte, -- seiner Mutter waren die Zeugnisse grundeinerlei … die so wunderbar den Flügel und die Mandoline spielte"
+   },
+   {
+    "what": "cast 한스: 우등생·말 타기·헤엄",
+    "de": "Hans Hansen war ein vortrefflicher Schüler und außerdem ein frischer Gesell, der ritt, turnte, schwamm wie ein Held"
+   },
+   {
+    "what": "cast 이머탈: 은행장 아들·승마",
+    "de": "Denn Erwin Jimmerthal hatte ebenfalls Reitstunde. Er war der Sohn des Bankdirektors"
+   },
+   {
+    "what": "cast 크나크: 매주 함부르크에서 옴",
+    "de": "Aber zu diesem Behufe kam allwöchentlich Ballettmeister Knaak eigens von Hamburg herbei."
+   },
+   {
+    "what": "cast 마그달레나: 변호사의 딸·자주 넘어짐·시를 보여 달라 함",
+    "de": "Magdalena Vermehren, Rechtsanwalt Vermehrens Tochter … Sie fiel oft hin beim Tanzen … sie hatte ihn zweimal gebeten, sie ihr zu zeigen"
+   },
+   {
+    "what": "cast 리자베타: 또래·친구",
+    "de": "obgleich Lisaweta Iwanowna seine Freundin war, der er alles sagte … Sie mochte etwa so alt sein wie er"
+   },
+   {
+    "what": "cast 아달베르트: 봄 저주·카페",
+    "de": "Adalbert, den Novellisten, ›Gott verdamme den Frühling!‹ … Und er ging ins Café"
+   },
+   {
+    "what": "cast 호텔 주인: 옛날부터 얼굴 앎",
+    "de": "Herr Seehaase -- der Besitzer des Hotels … Tonio Kröger kannte ihn von Ansehen aus alter Zeit."
+   },
+   {
+    "what": "cast 함부르크 상인: 휴가 여행",
+    "de": "daß der Reisegefährte ein junger Kaufmann aus Hamburg war, der seinen Urlaub zu dieser Vergnügungsfahrt benutzte"
+   },
+   {
+    "what": "cast 창백한 소녀: 별로 춤을 청받지 못함",
+    "de": "Sie hatte nicht viel getanzt, die Kavaliere hatten sich nicht sonderlich um sie bemüht"
+   },
+   {
+    "what": "gloss 영사: 아버지들은 공직을 맡은 큰 상인",
+    "de": "Ihre Väter waren große Kaufleute, die öffentliche Ämter bekleideten und mächtig waren in der Stadt."
+   },
+   {
+    "what": "gloss 성벽 길",
+    "de": "Über den Mühlenwall und den Holstenwall … Dann verließen sie die Wallanlagen unfern des Bahnhofes"
+   },
+   {
+    "what": "gloss 카드리유: 네 쌍이 네모",
+    "de": "Je vier und vier Paare bildeten Karrees ... Man tanzte Quadrille."
+   },
+   {
+    "what": "gloss 크론보르: 유령이 햄릿에게 온 곳",
+    "de": "auf der Terrasse von Kronborg stehen, wo der ›Geist‹ zu Hamlet kam"
+   },
+   {
+    "what": "gloss 알스고르: 헬싱외르에서 마차로, 해협·스웨덴 해안",
+    "de": "gen Helsingör. Von dort setzte er seine Reise unverzüglich zu Wagen … mit seinem holzgedeckten Turm auf den Sund und die schwedische Küste hinausblickte."
+   },
+   {
+    "what": "1장 보리수 광장의 한스네 저택",
+    "de": "Und am Lindenplatze, vor Großhändler Hansens Villa, blieben sie stehen"
+   },
+   {
+    "what": "1장 외삼촌 안토니오, 어머니는 저 건너에서",
+    "de": "daß ein Bruder meiner Mutter, nach dem ich getauft worden bin, Antonio heißt; denn meine Mutter ist doch von drüben"
+   },
+   {
+    "what": "1장 『돈 카를로스』에는 일으키지 못했을 관심",
+    "de": "redete mit einer geläufigen Teilnahme, die für Don Carlos niemals in ihm zu erwecken gewesen wäre"
+   },
+   {
+    "what": "2장 장소: 영사 부인 댁, 좋은 집안 자녀만의 개인 강습",
+    "de": "in dem ausgeräumten Salon der Konsulin Husteede … denn es war ein Privatkursus, an dem nur Angehörige von ersten Familien teilnahmen"
+   },
+   {
+    "what": "2장 손을 배 위에 모으고 혀를 내민 자세 흉내",
+    "de": "indem man die Hände auf dem Bauch faltete und die Zunge in den Mundwinkel schob; tat man es dennoch, so hatte Herr Knaak eine Art, es ebenso zu machen"
+   },
+   {
+    "what": "2장 유명해져도 잉에에게는 인상을 못 줌",
+    "de": "Es würde keinen Eindruck machen, nein, das war es ja. Auf Magdalena Vermehren, die immer hinfiel, ja, auf die."
+   },
+   {
+    "what": "2장 날이 가자 잉에를 위해 죽을 마음이 줄어듦",
+    "de": "daß die Zeit verging und Tage kamen, da Tonio Kröger nicht mehr so unbedingt wie ehemals für die lustige Inge zu sterben bereit war"
+   },
+   {
+    "what": "3장 천 가지 삶의 가능성",
+    "de": "daß er die Möglichkeiten zu tausend Daseinsformen in sich trage, zusammen mit dem heimlichen Bewußtsein, daß es im Grunde lauter Unmöglichkeiten seien"
+   },
+   {
+    "what": "3장 어머니의 재혼",
+    "de": "vermählte sich nach Jahresfrist aufs neue, und zwar mit einem Musiker, einem Virtuosen mit italienischem Namen, dem sie in blaue Fernen folgte"
+   },
+   {
+    "what": "3장 이름이 뛰어남을 가리키는 말이 됨",
+    "de": "dieser aus Süd und Nord zusammengesetzte Klang … zu einer Formel, die Vortreffliches bezeichnete"
+   },
+   {
+    "what": "3장 리자베타의 외모",
+    "de": "Ihr braunes Haar, fest frisiert und an den Seiten schon leicht ergraut … slawisch geformten … mit der Stumpfnase … den kleinen, schwarzen, blanken Augen"
+   },
+   {
+    "what": "3장 리자베타가 직업 이야기로 나무람",
+    "de": "Aber schämen sollten Sie sich. Wenn ich nicht wüßte, mit welch stolzer Leidenschaft Sie Ihrem Berufe ergeben sind"
+   },
+   {
+    "what": "3장 러시아 문학을 두고는 그렇게 말할 만하다",
+    "de": "Sie haben ein Recht, so zu sprechen, Lisaweta Iwanowna, und zwar im Hinblick auf … die anbetungswürdige russische Literatur"
+   },
+   {
+    "what": "3장 인식의 구토·햄릿",
+    "de": "Es gibt etwas, was ich Erkenntnisekel nenne … der Fall Hamlets, des Dänen, dieses typischen Literaten."
+   },
+   {
+    "what": "3장 말은 감정을 얼음 위에 올려놓음",
+    "de": "so handelt es sich da vielleicht weniger um eine Erlösung als um ein Kaltstellen und Aufs-Eis-legen der Empfindung"
+   },
+   {
+    "what": "3장 중위의 시 낭독",
+    "de": "erhebt sich ein Offizier, ein Leutnant … etwas an die Musik und die Liebe … Lange Gesichter, Stillschweigen … in meinen Augen plötzlich sinkt, sinkt, sinkt"
+   },
+   {
+    "what": "4장 판결을 누그러뜨림",
+    "de": "Nicht wahr, das trifft Sie hart, und das muß es ja auch. Und darum will ich den Urteilsspruch um etwas mildern"
+   },
+   {
+    "what": "4장 덴마크 책, 아버지의 북쪽 기질",
+    "de": "Ich muß wohl diese nördliche Neigung von meinem Vater haben … diese tiefen, reinen und humoristischen Bücher"
+   },
+   {
+    "what": "4장 열세 해 만에 출발점",
+    "de": "ich berühre meine -- meinen Ausgangspunkt, Lisaweta, nach dreizehn Jahren"
+   },
+   {
+    "what": "4장 역의 연기, 흐느낌 닮은 웃음",
+    "de": "noch immer ballte sich unter dem schmutzigen Glasdach der Qualm … wie damals, als Tonio Kröger, nichts als Spott im Herzen, von hier gefahren war … ein nervöses Gelächter … das eine heimliche Verwandtschaft mit Schluchzen hatte"
+   },
+   {
+    "what": "4장 장터의 집 문패(잉에가 살던 곳과 같은 장터)",
+    "de": "auf den Marktplatz, wo hoch, spitzig und vielfach der gotische Brunnen stand. Dort blieb er vor einem Hause stehen … Er las das Namensschild an der Tür"
+   },
+   {
+    "what": "4장 옛집 방들: 할머니·아버지 임종, 어머니 무릎 꿇음, 서랍의 시",
+    "de": "Tonio hatte am Fußende seines Sterbebettes gesessen … Und auch seine Mutter hatte am Lager gekniet … in dessen Schublade er seine ersten innigen und hilflosen Verse verwahrt hatte"
+   },
+   {
+    "what": "4장 수배자: 부모 모름·적 분명치 않음·뮌헨 경찰",
+    "de": "von unbekannten Eltern und unbestimmter Zuständigkeit wegen verschiedener Betrügereien … von der Münchener Polizei verfolgt wird und sich wahrscheinlich auf der Flucht nach Dänemark befindet"
+   },
+   {
+    "what": "4장 크뢰거 영사의 아들이라 밝힐 마음 없음",
+    "de": "Sollte er der Sache ein Ende machen … der Sohn Konsul Krögers, aus der Familie der Kröger? Nein, er hatte keine Lust dazu."
+   },
+   {
+    "what": "4장 해변 등대, 바다에 바치는 노래 미완",
+    "de": "sah die Glut des Leuchtturms und die Lichter des Kurhauses … Ein Sang an das Meer, begeistert von Liebe, tönte in ihm … Es ward nicht fertig"
+   },
+   {
+    "what": "5장 식탁의 손님들",
+    "de": "die Wirtin … das immer seine roten Hände auf dem Tafeltuche ein wenig vorteilhaft zu gruppieren trachtete … ein Fischhändler aus der Hauptstadt … der Aquavitflasche … tranken heißes Wasser … Tonio Kröger hätte sich keine andere Art von Tischgesellschaft gewünscht."
+   },
+   {
+    "what": "5장 두 사람이 한스와 잉에인 까닭(같은 부류)",
+    "de": "Sie waren es nicht so sehr vermöge einzelner Merkmale und der Ähnlichkeit der Kleidung, als kraft der Gleichheit der Rasse und des Typus, dieser lichten, stahlblauäugigen und blondhaarigen Art"
+   },
+   {
+    "what": "5장 잉에보르크를 아내로, 한스 같은 아들",
+    "de": "dich zum Weibe nehmen, Ingeborg Holm, und einen Sohn haben wie du, Hans Hansen"
+   },
+   {
+    "what": "5장 그래도 그때처럼 행복함",
+    "de": "Ja, wie damals war es, und er war glücklich wie damals. Denn sein Herz lebte."
+   },
+   {
+    "what": "5장 편지: 아버지·어머니의 기질",
+    "de": "Mein Vater, wissen Sie, war ein nordisches Temperament … meine Mutter von unbestimmt exotischem Blut"
+   },
+   {
+    "what": "5장 편지: 아직 태어나지 않은 세계와 그림자들",
+    "de": "Ich schaue in eine ungeborene und schemenhafte Welt hinein, die geordnet und gebildet sein will, ich sehe in ein Gewimmel von Schatten menschlicher Gestalten, die mir winken, daß ich sie banne und erlöse"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "『돈 카를로스』",
+    "ch": 1,
+    "k": "말뜻",
+    "d": "독일 시인 실러의 희곡. 스페인 왕 필리프와 왕자 카를로스, 왕이 믿은 후작의 이야기다."
+   },
+   {
+    "w": "영사",
+    "ch": 1,
+    "k": "시대",
+    "d": "다른 나라의 일을 대신 맡아보는 직함. 토니오의 아버지 같은 도시의 큰 상인이 지녔다."
+   },
+   {
+    "w": "성벽 길",
+    "ch": 1,
+    "k": "말뜻",
+    "d": "옛 도시를 두르던 성벽 자리에 난 산책길. 두 소년은 이 길로 한스네 집까지 간다."
+   },
+   {
+    "w": "카드리유",
+    "ch": 2,
+    "k": "말뜻",
+    "d": "네 쌍이 네모를 이루어 정해진 대형을 차례로 바꾸며 추는 춤. 이 교습에서는 크나크 씨가 프랑스어로 차례를 외친다."
+   },
+   {
+    "w": "슈토름",
+    "ch": 2,
+    "k": "인물",
+    "d": "19세기 독일 북부의 시인이자 소설가 테오도어 슈토름. 『임멘 호수』로 널리 알려졌다."
+   },
+   {
+    "w": "햄릿",
+    "ch": 3,
+    "k": "인물",
+    "d": "셰익스피어 비극의 주인공인 덴마크 왕자. 토니오는 그를 너무 많이 아는 문인의 본보기로 든다."
+   },
+   {
+    "w": "체사레 보르자",
+    "ch": 3,
+    "k": "인물",
+    "d": "15세기 말 이탈리아의 권력자. 잔혹하고 비범한 인물의 상징으로 자주 쓰였다."
+   },
+   {
+    "w": "크론보르",
+    "ch": 4,
+    "k": "말뜻",
+    "d": "덴마크 헬싱외르에 있는 성. 셰익스피어가 『햄릿』의 무대로 삼은 곳이다."
+   },
+   {
+    "w": "민중 도서관",
+    "ch": 4,
+    "k": "시대",
+    "d": "누구나 책을 빌려 볼 수 있게 연 공공 도서관. 토니오의 옛집이 이렇게 바뀌어 있었다."
+   },
+   {
+    "w": "알스고르",
+    "ch": 5,
+    "k": "말뜻",
+    "d": "덴마크 헬싱외르 가까이의 바닷가 마을. 해협 너머로 스웨덴 해안이 보인다."
+   },
+   {
+    "w": "보헤미안",
+    "ch": 5,
+    "k": "말뜻",
+    "d": "관습에 얽매이지 않고 떠돌며 사는 예술가. 토니오는 자신을 좋은 가정을 그리워하는 보헤미안이라 부른다."
+   }
+  ],
+  "cast": [
+   {
+    "n": "토니오 크뢰거",
+    "a": [
+     "토니오"
+    ],
+    "o": "Tonio Kröger",
+    "r": "주인공",
+    "ch": 1,
+    "main": 1,
+    "d": "크뢰거 영사의 아들. 시를 쓰는 별난 열네 살로, 친구 한스 한젠을 사랑해 괴로워한다."
+   },
+   {
+    "n": "한스 한젠",
+    "a": [
+     "한스"
+    ],
+    "o": "Hans Hansen",
+    "r": "토니오의 친구",
+    "ch": 1,
+    "main": 1,
+    "d": "토니오가 사랑하는 학교 친구. 우등생에 말 타기와 헤엄을 잘해 모두에게 사랑받는다."
+   },
+   {
+    "n": "크뢰거 영사",
+    "o": "Konsul Kröger",
+    "r": "토니오의 아버지",
+    "ch": 1,
+    "main": 0,
+    "d": "곡물 회사를 이끄는 도시의 큰 상인. 단춧구멍에 들꽃을 꽂고, 아들의 나쁜 성적에 화를 낸다."
+   },
+   {
+    "n": "콘수엘로",
+    "o": "Consuelo",
+    "r": "토니오의 어머니",
+    "ch": 1,
+    "main": 0,
+    "d": "아버지가 먼 남쪽에서 데려온 검은 머리의 미인. 피아노와 만돌린을 잘 치고 아들 성적에는 무심하다."
+   },
+   {
+    "n": "에르빈 이머탈",
+    "a": [
+     "이머탈"
+    ],
+    "o": "Erwin Jimmerthal",
+    "r": "한스의 승마 친구",
+    "ch": 1,
+    "main": 0,
+    "d": "은행장의 아들로 한스와 함께 승마를 배운다. 토니오와 한스의 산책에 끼어든다."
+   },
+   {
+    "n": "잉에보르크 홀름",
+    "a": [
+     "잉에",
+     "잉에보르크"
+    ],
+    "o": "Ingeborg Holm",
+    "r": "토니오의 첫사랑",
+    "ch": 2,
+    "main": 1,
+    "d": "장터에 사는 홀름 박사의 금발 딸. 열여섯 살 토니오가 춤 교습에서 사랑하게 된다."
+   },
+   {
+    "n": "크나크 씨",
+    "o": "François Knaak",
+    "r": "춤 선생",
+    "ch": 2,
+    "main": 0,
+    "d": "매주 함부르크에서 오는 발레 교사. 자신만만한 몸가짐으로 춤과 예법을 가르친다."
+   },
+   {
+    "n": "마그달레나 페르메렌",
+    "a": [
+     "마그달레나"
+    ],
+    "o": "Magdalena Vermehren",
+    "r": "토니오를 좋아하는 소녀",
+    "ch": 2,
+    "main": 0,
+    "d": "변호사의 딸. 춤추다 자주 넘어지지만, 토니오의 시를 보고 싶어 한다."
+   },
+   {
+    "n": "리자베타 이바노브나",
+    "a": [
+     "리자베타"
+    ],
+    "o": "Lisaweta Iwanowna",
+    "r": "화가 친구",
+    "ch": 3,
+    "main": 1,
+    "d": "뮌헨에 사는 또래 화가. 토니오가 무엇이든 털어놓는 친구다."
+   },
+   {
+    "n": "아달베르트",
+    "o": "Adalbert",
+    "r": "소설가",
+    "ch": 3,
+    "main": 0,
+    "d": "토니오가 아는 소설가. 봄을 저주하고는 계절과 상관없는 카페로 가 버린다."
+   },
+   {
+    "n": "호텔 주인",
+    "w": "호텔 주인|이 그를 불러",
+    "o": "Herr Seehaase",
+    "r": "고향 호텔 주인",
+    "ch": 4,
+    "main": 0,
+    "d": "토니오가 어릴 때부터 얼굴을 알던 고향 호텔의 주인. 경찰의 신원 조사 자리에 있다가 교정지를 보고 그를 보내 준다."
+   },
+   {
+    "n": "함부르크의 젊은 상인",
+    "w": "함부르크에서 온 젊은 상인|이 별을",
+    "o": "ein junger Kaufmann aus Hamburg",
+    "r": "뱃길의 길동무",
+    "ch": 4,
+    "main": 0,
+    "d": "휴가를 내어 코펜하겐으로 가는 젊은 상인. 밤하늘의 별을 보며 사람은 벌레일 뿐이라고 탄식한다."
+   },
+   {
+    "n": "창백한 소녀",
+    "w": "창백하고 갸름한 얼굴의 소녀|가 검고",
+    "o": "das blasse Mädchen",
+    "r": "무도회의 소녀",
+    "ch": 5,
+    "main": 0,
+    "d": "알스고르의 무도회에서 춤을 별로 청받지 못하던 소녀. 토니오를 가만히 올려다본다."
+   }
+  ]
+ },
+ "트리스탄": {
+  "evidence": [
+   {
+    "what": "6장 클뢰터얀 씨=발트해 바닷가의 큰 상인",
+    "de": "Großkaufmann Klöterjahn -- in Firma A. C. Klöterjahn & Comp. … vom Strande der Ostsee aus … in seine Vaterstadt, dort oben am Ostseestrande"
+   },
+   {
+    "what": "6장 희고 반듯한 본관·곁채, 동굴과 정자, 전나무 빛 산",
+    "de": "Weiß und geradlinig liegt es mit seinem langgestreckten Hauptgebäude und seinem Seitenflügel inmitten des weiten Gartens, der mit Grotten, Laubengängen und kleinen Pavillons … tannengrün … die Berge himmelan."
+   },
+   {
+    "what": "6장 말총처럼 뻣뻣한 두 갈래 검은 수염, 두꺼운 안경",
+    "de": "Mit seinem zweispitzigen schwarzen Bart, der hart und kraus ist wie das Roßhaar … seinen dicken, funkelnden Brillengläsern"
+   },
+   {
+    "what": "6장 쉴 새 없이 계단을 오르내린다",
+    "de": "wie tätig sie, treppauf und treppab, von einem Ende der Anstalt zum anderen eilt!"
+   },
+   {
+    "what": "6장 당뇨병 장군, 여윈 신사들",
+    "de": "Ein diabetischer General verzehrt hier unter immerwährendem Murren seine Pension. Mehrere Herren mit entfleischten Gesichtern werfen auf jene unbeherrschte Art ihre Beine"
+   },
+   {
+    "what": "6장 중환자 죽음을 옆방도 모름, 안마·주사·목욕",
+    "de": "Dann und wann stirbt jemand von den >Schweren< … und niemand, selbst der Zimmernachbar nicht, erfährt etwas davon. … das Massieren, Elektrisieren und Injizieren, das Duschen, Baden"
+   },
+   {
+    "what": "6장 두 번째 의사는 가벼운 환자와 가망 없는 환자",
+    "de": "noch ein zweiter Arzt vorhanden, für die leichten Fälle und die Hoffnungslosen."
+   },
+   {
+    "what": "6장 지친 듯 안락의자에 기댐, 투명한 이마의 실핏줄",
+    "de": "weich und ermüdet in den weißlackierten, gradlinigen Armsessel zurückgelehnt … ein kleines, seltsames Äderchen sich blaßblau und kränklich in der Klarheit und Makellosigkeit dieser wie durchsichtigen Stirn verzweigte."
+   },
+   {
+    "what": "6장 말하거나 웃으면 핏줄이 또렷해짐, 그래도 말하고 웃음",
+    "de": "Es trat sichtbarer hervor, sobald die Frau zu sprechen begann, ja sobald sie auch nur lächelte … Dennoch sprach sie und lächelte."
+   },
+   {
+    "what": "6장 브레멘 태생, 두 해 전 결혼, 열 달 전 난산, 기침에 피 두 번",
+    "de": "Sie war aus Bremen gebürtig … vor zwiefacher Jahresfrist dem Großhändler Klöterjahn ihr Ja-Wort … vor nun etwa zehn Monaten unter ganz außergewöhnlich schweren und gefährlichen Umständen ein Kind … beim Husten ein wenig Blut aufgebracht … derselbe kleine unheimliche Vorfall sich nach kurzer Zeit wiederholte."
+   },
+   {
+    "what": "6장 남편: 붉은 얼굴, 영국식 구레나룻, 누구에게나 떠듦, 잘 먹고 마심, 복도의 하녀",
+    "de": "Herr Klöterjahn selbst erzählte es jedem … ein volles, rotes Gesicht … Er trug einen englischen Backenbart … liebte er es, viel und gut zu speisen und zu trinken … auf dem Korridor in ziemlich unerlaubter Weise mit einem Stubenmädchen scherzen sah"
+   },
+   {
+    "what": "6장 아내는 남편을 진심으로 따름, 일주일 뒤 귀향(아이와 사업)",
+    "de": "daß sie ihm von Herzen zugetan war … nach Verlauf einer Woche … sein blühendes Kind, sein ebenfalls blühendes Geschäft, riefen ihn in die Heimat zurück"
+   },
+   {
+    "what": "6장 슈파츠 부인: 귀가 어둡고 나이 든 말벗",
+    "de": "die Magistratsrätin Spatz, die überdies an den Ohren krankt … schloß sich ihr sofort als ältere Freundin an."
+   },
+   {
+    "what": "6장 슈피넬: 서른 초반, 관자놀이 희끗, 둥글고 흰 얼굴에 수염 없음",
+    "de": "einen Brünetten am Anfang der Dreißiger … dessen Haar an den Schläfen schon merklich zu ergrauen beginnt, dessen rundes, weißes, ein wenig gedunsenes Gesicht aber nicht die Spur irgendeines Bartwuchses zeigt."
+   },
+   {
+    "what": "6장 고개를 갸웃하고 외침, 누구와도 어울리지 않음",
+    "de": "Er war ungesellig und hielt mit keiner Seele Gemeinschaft. … »Wie schön!« sagte er dann, indem er den Kopf auf die Seite legte"
+   },
+   {
+    "what": "6장 복도에서 스친 뒤 낯빛이 변해 못 박힌 듯 섬",
+    "de": "verfärbte sich geradezu, als sie auf dem Korridor an ihm vorüberging, blieb stehen und stand noch immer wie angewurzelt, als sie schon längst entschwunden war."
+   },
+   {
+    "what": "6장 박사는 작가를 대단치 않게 여김",
+    "de": "Er hielt gar keine großen Stüke auf den Schriftsteller."
+   },
+   {
+    "what": "7장 큰 발끝으로 다가와 두 걸음 앞에 섬, 낮은 목소리",
+    "de": "Er trat auf den Spitzen seiner großen Füße zu dem Sessel … blieb in einer Entfernung von zwei Schritten stehen … mit sorgfältig gedämpfter Stimme"
+   },
+   {
+    "what": "7장 엠피르 양식 때문에 왔다",
+    "de": "»… Des Stiles wegen.« … >Einfried< ist ganz empire … Diese Helligkeit und Härte, diese kalte, herbe Einfachheit und reservierte Strenge"
+   },
+   {
+    "what": "7장 일찍 일어나 눈길 산책",
+    "de": "Früh aufstehen, grausam früh, ein kaltes Bad und ein Spaziergang hinaus in den Schnee"
+   },
+   {
+    "what": "7장 테라스에서: 상상으로 고치면 죄가 될 얼굴 하나, 평생 바라보고 싶다",
+    "de": "stieg die unteren Stufen hinan … »Ich weiß nur ein Gesicht, dessen veredelte Wirklichkeit durch meine Einbildung korrigieren zu wollen sündhaft wäre … mein ganzes Leben lang"
+   },
+   {
+    "what": "7장 허리 숙였다 다시 섰을 때 실핏줄에 눈이 머묾",
+    "de": "Er schwieg und verbeugte sich tief. Als er wieder aufrecht stand, ruhten seine Augen … auf dem kleinen, seltsamen Äderchen"
+   },
+   {
+    "what": "7장 다시 나빠져 자주 열",
+    "de": "ihr Befinden war schlechter geworden … fieberte nicht selten"
+   },
+   {
+    "what": "7장 처녀 적 이름, 에크호프, 브레멘 상인 집, 바이올린 아버지",
+    "de": "Ich meine natürlich Ihren eigenen Namen, Ihren Mädchennamen. … Mein Vater heißt Eckhof. … einem alten Kaufmannshause … Er spielt die Geige"
+   },
+   {
+    "what": "7장 노래했느냐 → 코바늘뜨기",
+    "de": "»Saßen Sie und sangen?« »Nein, wir häkelten meistens.«"
+   },
+   {
+    "what": "7장 덤불에서 남편이 아버지와 함께 나옴, 아버지는 내키지 않아 함",
+    "de": "eines Tages war es mein jetziger Mann, der zusammen mit meinem Vater aus dem Gebüsch hervortrat. … mein Vater war der Sache eigentlich gar nicht geneigt"
+   },
+   {
+    "what": "7장 행복은 안톤이 건강한 허파로 울던 시간에 왔다",
+    "de": "»Das kam in der Stunde, Herr Spinell, als man mir zuerst den kleinen Anton brachte … als er so kräftig mit seinen kleinen gesunden Lungen schrie"
+   },
+   {
+    "what": "7장 안부 물음에 슈피넬 쪽을 흘끗, 심드렁하게",
+    "de": "Sie ließ zu Herrn Spinell, der sich in der Nähe befand, einen hurtigen Blick hinübergleiten und antwortete ein wenig gelangweilt"
+   },
+   {
+    "what": "7장 2월 말 썰매 나들이, 세 사람만 남음",
+    "de": "Ende Februar, an einem Frosttage … eine Schlittenpartie … ins Gebirge hinein … Herrn Klöterjahns Gattin erklärte, daheim bleiben zu wollen … Herr Spinell ließ wissen, daß er heute nachmittag arbeiten wolle … die Rätin Spatz sich entschloß, ihrer jüngeren Freundin Gesellschaft zu leisten"
+   },
+   {
+    "what": "7장 의사들이 금함, 망설임 뒤 더 조르지 않음",
+    "de": "»Unser Hausarzt sowohl wie Doktor Leander haben es mir ausdrücklich verboten« … »Nun bitte ich nicht mehr«, sagte er endlich leise."
+   },
+   {
+    "what": "7장 쇼팽 녹턴 몇 곡, 검은 표지 악보, 하얗게 질림",
+    "de": "Sie spielte das Nocturne in Es-Dur … Sie spielte noch ein Nocturne … die Bände in schwarzen Pappdeckeln … Er war ganz bleich"
+   },
+   {
+    "what": "7장 슈파츠 부인 지루함에 방으로, 눈, 촛불 두 자루",
+    "de": "bei der Rätin Spatz die Langeweile jenen Grad erreicht … »Ich bin genötigt, auf mein Zimmer zu gehen« … dicht und lautlos den Schnee … Die beiden Kerzen gaben ein wankendes und begrenztes Licht."
+   },
+   {
+    "what": "7장 2막: 사랑의 묘약, 거짓된 낮, 밤의 그리움",
+    "de": "»Den zweiten Aufzug« … Trennen konnte sie des Tages tückisches Blendwerk … seit die Kraft des Zaubertrankes ihnen den Blick geweiht … die Sehnsucht hin zur heiligen Nacht"
+   },
+   {
+    "what": "7장 뜻을 짧게 풀어 줌, 왜 못 치느냐에 얼굴 붉힘",
+    "de": "Er erklärte es ihr, leise und kurz. … Er errötete, rang die Hände"
+   },
+   {
+    "what": "7장 횔렌라우흐 부인이 지나감, 이졸데의 사랑의 죽음, 실핏줄",
+    "de": "es war die Pastorin Höhlenrauch am Arme ihrer Pflegerin. Ohne aufzublicken, durchmaß sie … den Hintergrund des Gemaches … spielte Isoldens Liebestod. … trat … das blaßblaue Äderchen deutlicher und deutlicher hervor."
+   },
+   {
+    "what": "7장 썰매 방울, 열다섯이나 스무 걸음 떨어져 무릎",
+    "de": "»Das sind Schellen« … fünfzehn oder zwanzig Schritte von ihr entfernt, auf seine Kniee sank, lautlos auf beide Kniee."
+   },
+   {
+    "what": "8장 27일 해빙·좋음, 레안더가 뮐러에게 넘김, 뮐러 의견",
+    "de": "Am 27., einem Tauwettertage … ging es der Gattin Herrn Klöterjahns vortrefflich. … legte er am folgenden Tage wegen Überbürdung die Behandlung nieder und übertrug sie an Doktor Müller … wenn er den kleinen Anton mitbrächte"
+   },
+   {
+    "what": "8장 전보, 빨강·체크무늬·금빛 차림 여자가 안톤을 안고 옴",
+    "de": "Er hatte Doktor Müllers kleines Telegramm erhalten … eine üppige, ganz in Rot, Schottisch und Gold gehüllte Person … auf ihrem Arme Anton Klöterjahn den Jüngeren … seiner betreßten Dienerin"
+   },
+   {
+    "what": "8장 우유·다진 고기, 창가에서 지켜봄, 피함",
+    "de": "verschlang gewaltige Mengen von Milch und gehacktem Fleisch, schrie und überließ sich in jeder Beziehung seinen Instinkten. … Vom Fenster seines Zimmers aus … Von da an mied er das Zusammentreffen"
+   },
+   {
+    "what": "8장 노란 커튼, 솜털을 비비며 허공을 봄",
+    "de": "einen gelben Vorhang … Mit zwei Fingerspitzen hielt er eins der sonderbaren Flaumhärchen an seiner Wange erfaßt und drehte Viertelstunden lang daran, indem er ins Leere starrte"
+   },
+   {
+    "what": "8장 편지: 그림을 보고 숨죽여 물러났어야, 소유하고 더럽힘",
+    "de": "Sie durften nicht wagen, zu atmen … Sie mußten gehen, zurück ins Leben … Sie mußten besitzen, ausnützen, entweihen..."
+   },
+   {
+    "what": "8장 편지: 아이에게 피와 생명을 모두 줌",
+    "de": "sie gibt diesem Wesen … alles mit, was sie an Blut und Lebensmöglichkeit besitzt, und stirbt."
+   },
+   {
+    "what": "8장 오후 네 시, 정오까지 잠, 멍한 머리",
+    "de": "Es war vier Uhr am Nachmittage. … bis gegen Mittag geschlafen hatte. Infolge hiervon litt er an schlimmem Gewissen und blödem Kopfe"
+   },
+   {
+    "what": "8장 어릿광대·겁쟁이, 꼿꼿함은 그때뿐",
+    "de": "daß Sie erstens ein Hanswurst sind … ein großer Feigling … Es war der einzige Moment dieses Auftrittes, in dem er ein wenig Würde an den Tag legte."
+   },
+   {
+    "what": "8장 입맞춤을 안 한 것은 폐 가설 때문의 조심",
+    "de": "Wenn sie dem Kleinen keinen Kuß gegeben hat, so geschah es aus Vorsicht, weil neuerdings die Hypothese aufgetaucht ist, daß es nicht die Luftröhre, sondern die Lunge ist"
+   },
+   {
+    "what": "8장 다급한 노크, 손수건에 눈물",
+    "de": "Es pochte gleich neun -- oder zehnmal ganz rasch … Die Rätin Spatz stand draußen. Sie hielt ihr Schnupftuch vor den Mund, und große, längliche Tränen rollten"
+   },
+   {
+    "what": "8장 코냑, 정원, 커튼 친 창, 그리움의 동기를 흥얼거림",
+    "de": "nahm einen Cognac zu sich … einem verhängten Fenster … summte ein Stückchen Musik vor sich hin … das Sehnsuchtsmotiv"
+   },
+   {
+    "what": "8장 지는 해를 마주함, 하녀가 유모차를 밂",
+    "de": "Der Weg wandte sich; er führte der sinkenden Sonne entgegen. … eine üppige, ganz in Rot, Gold und Schottisch gekleidete Person, die … mit der Linken ein grazil geformtes Wägelchen leicht vor sich hin und her bewegte."
+   },
+   {
+    "what": "8장 깔깔대며 딸랑이를 햇빛에 흔듦, 놀려 쫓아내려는 듯",
+    "de": "eine blecherne Klapperbüchse. Diese beiden Gegenstände reckte er jauchzend in den Sonnenschein empor … als wollte er jemanden spottend verscheuchen."
+   },
+   {
+    "what": "cast 횔렌라우흐 목사 부인",
+    "de": "die Pastorin Höhlenrauch, die neunzehn Kinder zur Welt gebracht hat und absolut keines Gedankens mehr fähig ist"
+   },
+   {
+    "what": "gloss 요양원",
+    "de": "für Lungenkranke ist >Einfried< … aufs wärmste zu empfehlen."
+   },
+   {
+    "what": "gloss 숨통(집안 의사가 거듭 말함)",
+    "de": "Es war, wie gesagt, die Luftröhre, ein Wort, das in Doktor Hinzpeters Munde eine überraschend tröstliche … Wirkung"
+   },
+   {
+    "what": "gloss 엠피르 양식(원전 묘사)",
+    "de": "in wunderbar reinem Empirestil eingerichtet … diese kalte, herbe Einfachheit und reservierte Strenge"
+   },
+   {
+    "what": "gloss 트리스탄과 이졸데(원전 근거; 작곡가 바그너는 원전에 이름이 없으나 널리 알려진 사실)",
+    "de": "Starb je die Liebe? Tristans Liebe? Die Liebe deiner und meiner Isolde? … Zaubertrankes … Isoldens Liebestod"
+   },
+   {
+    "what": "gloss 구르망",
+    "de": "Sie sind ein Gourmand, mein Herr, ein plebejischer Gourmand … wie angesichts einer köstlichen Suppe oder seltenen Platte, als Sie beschlossen, Gabriele Eckhof zu eigen zu nehmen"
+   }
+  ],
+  "gloss": [
+   {
+    "w": "요양원",
+    "ch": 6,
+    "k": "시대",
+    "d": "맑은 공기 속에서 오래 머물며 치료받던 곳. 아인프리트는 폐병 환자에게 특히 권할 만하다고 소개된다."
+   },
+   {
+    "w": "숨통",
+    "ch": 6,
+    "k": "말뜻",
+    "d": "목에서 폐로 이어지는 숨길, 곧 기관. 집안 의사가 이 낱말을 말하면 모두가 폐병일까 하는 걱정을 덜었다."
+   },
+   {
+    "w": "엠피르 양식",
+    "ch": 7,
+    "k": "시대",
+    "d": "나폴레옹 시대 프랑스에서 퍼진 가구·실내 양식. 곧은 선과 차갑고 엄격한 단순함이 특징이다."
+   },
+   {
+    "w": "트리스탄과 이졸데",
+    "ch": 7,
+    "k": "흐름",
+    "d": "바그너의 악극. 사랑의 묘약을 마신 두 연인이 낮의 세상을 등지고 밤과 죽음 속의 하나됨을 그리워한다."
+   },
+   {
+    "w": "그리움의 동기",
+    "ch": 7,
+    "k": "말뜻",
+    "d": "『트리스탄과 이졸데』 첫머리에 나와 되풀이되는 짧은 가락. 동기는 곡 안에서 되풀이되는 음악의 작은 단위다."
+   },
+   {
+    "w": "구르망",
+    "ch": 8,
+    "k": "말뜻",
+    "d": "먹는 것을 밝히는 사람, 대식가나 미식가. 슈피넬은 아름다움마저 음식처럼 탐한다며 남편을 이렇게 부른다."
+   }
+  ],
+  "cast": [
+   {
+    "n": "가브리엘레 클뢰터얀",
+    "a": [
+     "가브리엘레"
+    ],
+    "o": "Gabriele Klöterjahn",
+    "r": "숨통을 앓는 부인",
+    "ch": 6,
+    "main": 1,
+    "d": "브레멘에서 태어난 상인의 젊은 아내. 아들을 낳은 뒤 기침에 피가 섞여 나와 요양하러 온다."
+   },
+   {
+    "n": "클뢰터얀 씨",
+    "o": "Herr Klöterjahn",
+    "r": "가브리엘레의 남편",
+    "ch": 6,
+    "main": 1,
+    "d": "발트해 바닷가의 큰 상인. 목소리가 크고 잘 먹고 잘 마시며, 아내의 병이 숨통일 뿐이라고 거듭 말한다."
+   },
+   {
+    "n": "데틀레프 슈피넬",
+    "a": [
+     "슈피넬"
+    ],
+    "o": "Detlev Spinell",
+    "r": "요양 중인 작가",
+    "ch": 6,
+    "main": 1,
+    "d": "아인프리트에 머무는 별난 작가. 아름다운 것 앞에서 넋을 잃고, 가브리엘레를 처음 보고 낯빛이 변한다."
+   },
+   {
+    "n": "레안더 박사",
+    "o": "Doktor Leander",
+    "r": "요양원 원장",
+    "ch": 6,
+    "main": 0,
+    "d": "아인프리트를 이끄는 의사. 무뚝뚝하고 닫힌 태도로 환자들을 휘어잡는다."
+   },
+   {
+    "n": "폰 오스털로 양",
+    "o": "Fräulein von Osterloh",
+    "r": "요양원 살림꾼",
+    "ch": 6,
+    "main": 0,
+    "d": "아인프리트의 살림을 도맡는 부지런한 여자. 언젠가 레안더 박사의 부인이 되기를 바란다."
+   },
+   {
+    "n": "횔렌라우흐 목사 부인",
+    "o": "Pastorin Höhlenrauch",
+    "r": "말 없는 환자",
+    "ch": 6,
+    "main": 0,
+    "d": "아이를 열아홉 낳고 생각하는 힘을 잃은 환자. 간병인의 팔에 매달려 온 집 안을 헤맨다."
+   },
+   {
+    "n": "뮐러",
+    "a": [
+     "뮐러 박사"
+    ],
+    "o": "Doktor Müller",
+    "r": "요양원의 다른 의사",
+    "ch": 6,
+    "main": 0,
+    "d": "가벼운 환자와 가망 없는 환자를 맡는 두 번째 의사. 이야기는 그를 말할 거리가 못 된다고 한다."
+   },
+   {
+    "n": "안톤 클뢰터얀",
+    "a": [
+     "안톤"
+    ],
+    "o": "Anton Klöterjahn der Jüngere",
+    "r": "가브리엘레의 아들",
+    "ch": 6,
+    "main": 0,
+    "d": "가브리엘레가 열 달쯤 전 어렵게 낳은 아들. 엄청난 기운으로 거리낌 없이 자란다."
+   },
+   {
+    "n": "슈파츠 부인",
+    "o": "Magistratsrätin Spatz",
+    "r": "가브리엘레의 말벗",
+    "ch": 6,
+    "main": 0,
+    "d": "위장병에 귀까지 어두운 요양원의 손님. 가브리엘레가 오자 곧 나이 든 말벗이 된다."
+   }
+  ]
+ },
+ "베니스에서의 죽음": {
+  "evidence": [
+   {
+    "what": "cast 아셴바흐: 쉰 넘음·폰",
+    "de": "Gustav Aschenbach oder von Aschenbach, wie seit seinem fünfzigsten Geburtstag amtlich sein Name lautete"
+   },
+   {
+    "what": "cast 아셴바흐: 지친 몸으로 일함",
+    "de": "diesem wachsenden Müdigkeit, von der niemand wissen ... durfte / Lieblingswort war »Durchhalten«"
+   },
+   {
+    "what": "cast 낯선 남자",
+    "de": "gehörte der Mann zum rothaarigen Typ ... so kriegerisch, so gerade ins Auge hinein"
+   },
+   {
+    "what": "cast 늙은 멋쟁이",
+    "de": "Das matte Karmesin der Wangen war Schminke, das braune Haar unter dem farbig umwundenen Strohhut Perücke"
+   },
+   {
+    "what": "cast 사공: 사라짐",
+    "de": "er findet sein Reisegut auf einem Karren am Quai, und Gondel und Gondolier sind verschwunden."
+   },
+   {
+    "what": "cast 타치오: 열네 살쯤, 막내",
+    "de": "drei junge Mädchen, fünfzehn-bis siebzehnjährig, wie es schien, und ein langhaariger Knabe von vielleicht vierzehn Jahren"
+   },
+   {
+    "what": "cast 어머니: 진주, 딸은 엄하게 아들은 부드럽게",
+    "de": "eine große Frau, grau-weiß gekleidet und sehr reich mit Perlen geschmückt / Weichheit und Zärtlichkeit bestimmten ersichtlich seine Existenz"
+   },
+   {
+    "what": "cast 이발사",
+    "de": "beim Coiffeur, den er jetzt häufig besuchte ... »Sie bleiben, mein Herr; Sie haben keine Furcht vor dem Übel.«"
+   },
+   {
+    "what": "cast 가수: 붉은 머리·석탄산",
+    "de": "so daß ein Wulst seines roten Haars unter der Krempe hervorquoll ... ein Schwaden starken Karbolgeruchs zur Terrasse empor"
+   },
+   {
+    "what": "cast 영국인 직원",
+    "de": "Es war ein wollig gekleideter Brite, noch jung ... Und dann sagte er in seiner redlichen und bequemen Sprache die Wahrheit."
+   },
+   {
+    "what": "cast 야슈",
+    "de": "Einer namentlich, Pole gleich ihm, ein stämmiger Bursche, der ähnlich wie »Jaschu« gerufen wurde ... drückte ... dessen Gesicht so anhaltend in den Sand"
+   },
+   {
+    "what": "gloss 귀족 칭호",
+    "de": "dem Dichter des »Friedrich« zu seinem fünfzigsten Geburtstag den persönlichen Adel verlieh"
+   },
+   {
+    "what": "gloss 프리드리히 대왕",
+    "de": "Der Autor der klaren und mächtigen Prosa-Epopöe vom Leben Friedrichs von Preußen"
+   },
+   {
+    "what": "gloss 풀라(군항)",
+    "de": "in den Kriegshafen zurück ... das unter Dampf zur Fahrt nach Venedig lag"
+   },
+   {
+    "what": "gloss 리도",
+    "de": "zur Station jener kleinen Dampfer bringen solle, welche zwischen der Stadt und dem Lido verkehren; denn er gedachte am Meere Wohnung zu nehmen"
+   },
+   {
+    "what": "gloss 시로코",
+    "de": "der abscheuliche Zustand, den die Seeluft zusammen mit dem Scirocco hervorbringen kann"
+   },
+   {
+    "what": "gloss 파이드로스",
+    "de": "belehrte Sokrates den Phaidros über Sehnsucht und Tugend"
+   },
+   {
+    "what": "gloss 콜레라",
+    "de": "die indische Cholera ... Binnen wenigen Stunden verdorrte der Kranke"
+   },
+   {
+    "what": "gloss 석탄산",
+    "de": "der heraufwehende Hospitalgeruch / Karbolgeruch"
+   },
+   {
+    "what": "gloss 낯선 신(피리·북·횃불)",
+    "de": "Flötenspiel ... »_Der fremde Gott!_« ... schwangen stiebende Fackelbrände ... schlugen wütend auf Pauken"
+   },
+   {
+    "what": "gloss 영혼의 인도자",
+    "de": "der bleiche und liebliche Psychagog dort draußen"
+   },
+   {
+    "what": "9장 보헤미아 악장의 딸이던 어머니",
+    "de": "durch die Mutter des Dichters, Tochter eines böhmischen Kapellmeisters"
+   },
+   {
+    "what": "9장 은촛대 두 개, 두세 시간",
+    "de": "ein Paar hoher Wachskerzen in silbernen Leuchtern zu Häupten des Manuskripts ... in zwei oder drei inbrünstig gewissenhaften Morgenstunden"
+   },
+   {
+    "what": "9장 산속 별장에서 보낼 여름이 두려움, 서너 주",
+    "de": "Er fürchtete sich vor dem Sommer auf dem Lande, allein in dem kleinen Hause ... eine Siesta von drei, vier Wochen"
+   },
+   {
+    "what": "9장 지도와 기차 시간표",
+    "de": "diesen Abend dem Studium von Karte und Kursbuch zu widmen"
+   },
+   {
+    "what": "10장 염소수염 매표원",
+    "de": "ein ziegenbärtiger Mann ... »Ah, Venedig! Eine herrliche Stadt!« ... als besorgte er, der Reisende möchte in seinem Entschluß ... noch wankend werden"
+   },
+   {
+    "what": "10장 체리나무 가구·꽃",
+    "de": "einen angenehmen, in Kirschholz möblierten Raum, den man mit starkduftenden Blumen geschmückt hatte"
+   },
+   {
+    "what": "10장 규율과 자존심에 마음이 움직임",
+    "de": "mit einem solchen Akzent von Zucht, Verpflichtung und Selbstachtung dargestellt, daß Aschenbach sich sonderbar ergriffen fühlte"
+   },
+   {
+    "what": "11장 승강기, 이·오래 살지 못함, 흐뭇함",
+    "de": "daß Tadzios Zähne nicht recht erfreulich waren ... Er wird wahrscheinlich nicht alt werden. Und er verzichtete darauf, sich Rechenschaft über ein Gefühl der Genugtuung ... zu geben"
+   },
+   {
+    "what": "11장 이튿날 아침 말 걸려다 지나침",
+    "de": "Es war am folgenden Morgen ... da fühlt er, daß sein Herz ... wie ein Hammer schlägt ... und geht gesenkten Hauptes vorüber."
+   },
+   {
+    "what": "12장 웃음 노래, 타치오만 웃지 않음",
+    "de": "daß der Schöne, in Erwiderung seines Blickes ebenfalls ernst blieb"
+   },
+   {
+    "what": "12장 모래시계",
+    "de": "Im Hause seiner Eltern, vor vielen Jahren, hatte es eine Sanduhr gegeben"
+   },
+   {
+    "what": "12장 오스트리아 사람 사망·의료 책임자 사임",
+    "de": "Ein Mann aus der österreichischen Provinz ... starb ... Der oberste Medizinalbeamte Venedigs ... war entrüstet von seinem Posten zurückgetreten"
+   },
+   {
+    "what": "13장 늙어 가는 몸이 역겨움",
+    "de": "Angesichts der süßen Jugend, die es ihm angetan, ekelte ihn sein alternder Leib"
+   },
+   {
+    "what": "13장 날아오르지 못하고 방탕해질 수밖에",
+    "de": "denn wir vermögen nicht, uns aufzuschwingen, wir vermögen nur auszuschweifen."
+   },
+   {
+    "what": "13장 문턱에서 처음 마주친 눈길처럼",
+    "de": "Der Schauende dort saß wie er einst gesessen, als zuerst, von jener Schwelle zurückgesandt, dieser dämmergraue Blick dem seinen begegnet war."
+   }
+  ],
+  "gloss": [
+   {
+    "w": "귀족 칭호",
+    "ch": 9,
+    "k": "시대",
+    "d": "독일에서 이름 앞의 ‘폰’은 귀족임을 나타낸다. 아셴바흐는 쉰 살 생일에 귀족이 되어 폰 아셴바흐가 되었다."
+   },
+   {
+    "w": "프리드리히 대왕",
+    "ch": 9,
+    "k": "인물",
+    "d": "18세기 프로이센의 왕 프리드리히 2세. 아셴바흐의 대표작이 그의 생애를 산문 서사시로 그렸다."
+   },
+   {
+    "w": "풀라",
+    "ch": 10,
+    "k": "말뜻",
+    "d": "아드리아해 이스트리아 반도 끝의 항구 도시. 이 무렵 오스트리아의 군항이었다."
+   },
+   {
+    "w": "리도",
+    "ch": 10,
+    "k": "말뜻",
+    "d": "베네치아 시내에서 작은 증기선으로 건너가는 섬. 바다 쪽에 해수욕장과 큰 호텔들이 있다."
+   },
+   {
+    "w": "시로코",
+    "ch": 11,
+    "k": "말뜻",
+    "d": "남쪽에서 지중해를 건너 불어오는 덥고 습한 바람. 아셴바흐는 이 바람 속 베네치아에서 몸이 상한다."
+   },
+   {
+    "w": "파이드로스",
+    "ch": 11,
+    "k": "인물",
+    "d": "플라톤의 대화편 『파이드로스』에서 소크라테스와 사랑과 아름다움을 이야기하는 아테네의 젊은이."
+   },
+   {
+    "w": "콜레라",
+    "ch": 12,
+    "k": "말뜻",
+    "d": "오염된 물과 음식으로 옮는 전염병. 심한 설사와 탈수로 몇 시간 만에 목숨을 잃기도 한다."
+   },
+   {
+    "w": "석탄산",
+    "ch": 12,
+    "k": "말뜻",
+    "d": "페놀. 병원과 전염병 방역에 쓰던 독한 냄새의 소독약이다."
+   },
+   {
+    "w": "낯선 신",
+    "ch": 12,
+    "k": "인물",
+    "d": "원작은 이름을 대지 않지만, 피리와 북과 횃불을 든 무리의 광란은 도취의 신 디오니소스의 축제를 떠올리게 한다."
+   },
+   {
+    "w": "영혼의 인도자",
+    "ch": 13,
+    "k": "말뜻",
+    "d": "그리스 신화에서 죽은 이의 영혼을 저승으로 이끄는 존재. 흔히 헤르메스가 그 일을 맡는다."
+   }
+  ],
+  "cast": [
+   {
+    "n": "구스타프 폰 아셴바흐",
+    "a": [
+     "아셴바흐",
+     "구스타프 아셴바흐"
+    ],
+    "o": "Gustav von Aschenbach",
+    "r": "이름난 작가",
+    "ch": 9,
+    "main": 1,
+    "d": "뮌헨에 사는 쉰 넘은 작가. ‘참고 견디라’를 좌우명 삼아 지친 몸으로 쉬지 않고 일해 왔다."
+   },
+   {
+    "n": "낯선 남자",
+    "a": [
+     "밀짚모자의 남자"
+    ],
+    "o": "der Fremde (der Mann im Basthut)",
+    "r": "묘지 앞의 나그네",
+    "ch": 9,
+    "main": 0,
+    "d": "북쪽 묘지 회당 앞에 서 있던 붉은 머리의 남자. 아셴바흐를 싸움 걸듯 똑바로 마주 보았다."
+   },
+   {
+    "n": "늙은 멋쟁이",
+    "a": [],
+    "o": "der greise Geck",
+    "r": "젊은 척하는 노인",
+    "ch": 10,
+    "main": 0,
+    "d": "베네치아행 배에서 젊은 점원들 틈에 섞인 노인. 화장과 가발로 젊은이 행세를 했다."
+   },
+   {
+    "n": "면허 없는 사공",
+    "a": [],
+    "o": "der Gondolier (ohne Konzession)",
+    "r": "곤돌라 사공",
+    "ch": 10,
+    "main": 0,
+    "w": "사공|은 배를 바다 쪽으로",
+    "d": "아셴바흐를 제멋대로 리도까지 태워 간 곤돌라 사공. 삯을 받기 전에 사라졌다."
+   },
+   {
+    "n": "타치오",
+    "a": [],
+    "o": "Tadzio",
+    "r": "폴란드 소년",
+    "ch": 11,
+    "main": 1,
+    "d": "누나 셋과 리도의 호텔에 묵는 폴란드 소년. 열네 살쯤 되었고, 아셴바흐가 그 이름을 짐작해 냈다."
+   },
+   {
+    "n": "소년의 어머니",
+    "a": [],
+    "o": "die Mutter",
+    "r": "폴란드 귀부인",
+    "ch": 10,
+    "main": 0,
+    "w": "어머니|가 들어오자",
+    "d": "진주를 두른 키 큰 부인. 딸들은 엄하게 입히고, 아들은 부드럽게 기른다."
+   },
+   {
+    "n": "호텔 이발사",
+    "a": [
+     "이발사"
+    ],
+    "o": "der Coiffeur",
+    "r": "호텔 이발사",
+    "ch": 12,
+    "main": 0,
+    "d": "아셴바흐가 자주 들르는 말 많은 이발사. 떠난 손님들 이야기를 하다 ‘그 몹쓸 것’을 입에 올렸다."
+   },
+   {
+    "n": "기타 치는 가수",
+    "a": [],
+    "o": "der Guitarrist",
+    "r": "거리의 악사",
+    "ch": 12,
+    "main": 0,
+    "d": "호텔 앞뜰에서 노래한 붉은 머리의 악사. 몸에서 소독약 냄새가 났고 병을 묻자 시치미를 뗐다."
+   },
+   {
+    "n": "영국인 직원",
+    "a": [],
+    "o": "der Clerk (ein Brite)",
+    "r": "여행사 직원",
+    "ch": 12,
+    "main": 0,
+    "d": "산마르코 광장 영국 여행사의 젊은 직원. 공식 설명 뒤의 콜레라 이야기를 털어놓았다."
+   },
+   {
+    "n": "야슈",
+    "a": [],
+    "o": "Jaschu",
+    "r": "타치오의 친구",
+    "ch": 13,
+    "main": 0,
+    "d": "늘 타치오 곁을 따르던 튼튼한 폴란드 소년. 마지막 날 씨름 끝에 타치오의 얼굴을 모래에 눌렀다."
+   }
+  ]
+ }
+}

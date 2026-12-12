@@ -59,7 +59,8 @@ def call(method, path, body=None, ctype='application/json', tries=8):
         if d.get('success'):
             return d.get('result')
         codes = {x.get('code') for x in d.get('errors') or []}
-        if codes & {971, 429, 0, 7500, 500, 502, 503} and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
+        # 8000009 = 방금 만든 배포를 아직 못 찾음(읽기 지연, 12-12 토마스 만 세션) → 읽기(GET)라면 기다렸다 다시
+        if (codes & {971, 429, 0, 7500, 500, 502, 503} or (method == 'GET' and 8000009 in codes)) and t < tries - 1:  # 속도 제한·일시 오류: 기다렸다 다시
             time.sleep(min(60, 5 * 2 ** t))
             continue
         raise SystemExit(f'Cloudflare API 오류 {method} {path}: {d.get("errors")}')
@@ -260,6 +261,16 @@ def r2_put(key, path, tries=6):
     raise SystemExit(f'R2 올리기 실패 {key}: {err}')
 
 
+def r2_get(key):
+    """R2 객체 하나를 받아 바이트로(없으면 None). 다른 세션이 배포한 판의 목록(paths/<rel>.json)을 점검할 때 쓴다."""
+    req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/{urllib.parse.quote(key)}', headers={'Authorization': 'Bearer proxy-injected'})
+    try:
+        with urllib.request.urlopen(req, context=ctx, timeout=120) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code == 404: return None
+        raise
+
 def shared_qa_key(qa_file):
     """점검 열쇠는 세션마다 새로 만들면 서로의 열쇠를 무효로 만든다 → R2의 _qa/key(서버가 내주지 않는 곳)에 하나만 두고 모두 같이 쓴다."""
     req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/_qa/key', headers={'Authorization': 'Bearer proxy-injected'})
@@ -322,10 +333,20 @@ def main_r2():
     cur_key = 'current.json' if BRANCH == 'main' else 'current-qa.json'
     qa_file = f'{R}/build/qa_key'
     qa_key = shared_qa_key(qa_file)
-    proj = call('GET', f'/pages/projects/{PROJECT}')
+    # 프로젝트 설정은 바꾼 직후 잠깐 빈 채로 읽힐 때가 있다(12-12 호손 세션: env_vars []). 빈 채로 읽고 SALT를 새로 만들면
+    # 후기 기기 토큰 해시가 모두 바뀐다(자기 후기 지우기·횟수 제한이 깨짐) → 여러 번 읽고, SALT를 둔 적이 있으면(R2 _meta/salt-set) 절대 새로 만들지 않는다.
+    salt_was_set = r2_get('_meta/salt-set') is not None
+    for t in range(6):
+        proj = call('GET', f'/pages/projects/{PROJECT}')
+        dc = proj.get('deployment_configs') or {}
+        if all(((dc.get(e) or {}).get('env_vars') or {}).get('SALT') for e in ('production', 'preview')) or (t >= 2 and not salt_was_set):
+            break
+        time.sleep(5)
     cfg = {}
     for env in ('production', 'preview'):
         cur = (proj.get('deployment_configs') or {}).get(env) or {}
+        if salt_was_set and not (cur.get('env_vars') or {}).get('SALT'):
+            raise SystemExit(f'프로젝트 설정({env})에 SALT가 안 보임: 바꾼 직후라 늦게 읽힌 것일 수 있다. 1분 뒤 다시 돌린다(SALT는 새로 만들지 않음).')
         ev = {'QA_KEY': {'type': 'secret_text', 'value': qa_key}}
         if not (cur.get('env_vars') or {}).get('SALT'):
             ev['SALT'] = {'type': 'secret_text', 'value': secrets.token_hex(24)}
@@ -334,12 +355,36 @@ def main_r2():
         cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
                     'd1_databases': {**{k: {'id': v['id']} for k, v in (cur.get('d1_databases') or {}).items()}, 'DB': {'id': REVIEWS_DB}},
                     'r2_buckets': {'BOOKS': {'name': BUCKET}}, 'env_vars': ev}
-    call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
-    after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
-    for env in ('production', 'preview'):
-        evs = after[env].get('env_vars') or {}
-        if 'SALT' not in evs or 'QA_KEY' not in evs or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET:
-            raise SystemExit(f'프로젝트 설정 확인 실패({env}): {sorted(evs)} {after[env].get("r2_buckets")}')
+    # 12-12: 책·그림만 바뀐 배포는 R2의 current.json만 바꾸면 된다(Pages 배포 횟수 무료 한 달 500번을 아낌).
+    # 설정이 이미 다 있으면 PATCH를 건너뛰고, 서버 코드(api.js + r2/worker.js)가 지난번과 같으면 서버 배포도 건너뛴다.
+    def has_all(c, env):
+        ev = c.get('env_vars') or {}
+        return ({'SALT', 'QA_KEY'} <= set(ev) and (env != 'preview' or (ev.get('CURRENT') or {}).get('value') == 'current-qa.json')
+                and (c.get('r2_buckets') or {}).get('BOOKS', {}).get('name') == BUCKET and (c.get('d1_databases') or {}).get('DB', {}).get('id') == REVIEWS_DB)
+    need_patch = '--force-config' in sys.argv or not all(has_all((proj.get('deployment_configs') or {}).get(e) or {}, e) for e in ('production', 'preview'))
+    if not need_patch:
+        print('프로젝트 설정: 바뀐 것 없음(PATCH 건너뜀)')
+        after = proj.get('deployment_configs')
+    else:
+        call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
+    for t in range(8 if need_patch else 0):   # 바꾼 직후에는 빈 채로 읽힐 수 있어 몇 번 다시 읽는다
+        after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
+        bad = [env for env in ('production', 'preview')
+               if not {'SALT', 'QA_KEY'} <= set(after[env].get('env_vars') or {})
+               or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET]
+        if not bad:
+            break
+        time.sleep(5)
+    else:
+        if not need_patch: bad = [None]
+    if need_patch and bad:
+        evs = after[bad[0]].get('env_vars') or {}
+        raise SystemExit(f'프로젝트 설정 확인 실패({bad[0]}): {sorted(evs)} {after[bad[0]].get("r2_buckets")}')
+    if not salt_was_set:   # 이제부터는 SALT를 절대 새로 만들지 않는다는 표시(서버는 _meta/를 내주지 않음)
+        mk = f'{R}/build/salt-set'
+        os.makedirs(os.path.dirname(mk), exist_ok=True)
+        open(mk, 'w').write('SALT는 Pages 비밀값으로 있다. 새로 만들지 말 것.\n')
+        r2_put('_meta/salt-set', mk)
     os.makedirs(os.path.dirname(qa_file), exist_ok=True)
     open(qa_file, 'w').write(qa_key)
     os.chmod(qa_file, 0o600)
@@ -348,7 +393,14 @@ def main_r2():
     json.dump({'rel': rel}, open(tmp, 'w'))
     r2_put(cur_key, tmp)
     worker = open(f'{R}/site/api.js', encoding='utf-8').read() + '\n' + open(f'{R}/site/r2/worker.js', encoding='utf-8').read()
-    deploy_worker(worker, f'R2 {rel}')
+    wsha = hashlib.sha256(worker.encode()).hexdigest()
+    wkey = f'_meta/worker-{"main" if BRANCH == "main" else "qa"}.sha'
+    last = (r2_get(wkey) or b'').decode().strip()
+    if not need_patch and last == wsha and '--force-worker' not in sys.argv:
+        print('서버 코드: 지난 배포와 같음(서버 배포 건너뜀, Pages 배포 횟수 아낌). 새 책·그림은 current.json으로 30초 안에 반영')
+    else:
+        deploy_worker(worker, f'R2 {rel}')
+        wf = f'{out}/worker.sha'; open(wf, 'w').write(wsha); r2_put(wkey, wf)
     print(f'현재 배포({cur_key}) = {rel}. 운영 점검: python3 scripts/qa/site_e2e.py' + (' --qa' if BRANCH != 'main' else ''))
 
 

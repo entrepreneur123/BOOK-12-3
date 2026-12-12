@@ -1,0 +1,154 @@
+[
+ {
+  "id": "tm0200",
+  "at": 0,
+  "to": 0,
+  "alt": "가스 샹들리에 불빛 아래, 친구와 이야기하며 웃다가 손을 뒤통수로 가져가는 금발의 잉에",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.65,
+   0.45
+  ],
+  "shots": {},
+  "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. On the right, in the warm gaslight, Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) talks with a girlfriend (a girl of sixteen in a plain light dress), laughing with her head thrown to one side and lifting her hand to the back of her head so that the white gauze sleeve slides back from her elbow. On the far left, small and in half-shadow by the wall, Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) watches her. Draw only the people and things named here; no other people.",
+  "check": "원전은 ‘어느 저녁’이라고만 함. 바로 뒤 문단이 이 일이 후스테데 영사 부인 댁 응접실에서 일어났다고 하므로 그 응접실로 둠.",
+  "w": 1280,
+  "h": 853,
+  "src": "»an einem Abend jedoch sah er sie in einer gewissen Beleuchtung, sah, wie sie im Gespräch mit einer Freundin auf eine gewisse übermütige Art lachend den Kopf zur Seite warf, auf eine gewisse Art ihre Hand … zum Hinterkopfe führte, wobei der weiße Gazeärmel von ihrem Ellenbogen zurückglitt«"
+ },
+ {
+  "id": "tm0201",
+  "at": 1,
+  "to": 1,
+  "alt": "그날 밤 불 꺼진 제 방 침대에서 잠들지 못하고 누워 있는 열여섯 살 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Late that night in Tonio's dark bedroom in the old Kröger house: a plain room, a narrow bed, faint night light through the window and the dark branches of the old walnut tree outside. Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s), in a plain white nightshirt, lies awake on his back in bed with open eyes, whispering to himself. Seen from the foot of the room, the figure small, the room mostly in deep blue-grey shadow. Draw only the people and things named here; no other people.",
+  "check": "창밖 호두나무는 그의 방 묘사(Kap. 1·2)에서 가져옴. 달·촛불은 원전에 없어 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»An diesem Abend nahm er ihr Bild mit fort … konnte nicht einschlafen, weil er das Klingen in ihrer Stimme hörte, versuchte leise, die Betonung nachzuahmen«"
+ },
+ {
+  "id": "tm0202",
+  "at": 2,
+  "to": 2,
+  "alt": "가구를 치운 응접실, 물결치듯 걸어가 안주인에게 절하는 발레 교사 크나크 씨와 지켜보는 학생들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes) glides with a springy, swaying, royal step towards the lady of the house (a stately lady in a dark silk dress of the 1880s) and bows, waiting for her hand. Along the wall the young pupils, boys in dark suits and girls in light dresses, stand watching; among them Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) and Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves). Wide view of the room, figures fairly small. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er schritt -- und niemand schritt wie er, elastisch, wogend, wiegend, königlich -- auf die Herrin des Hauses zu, verbeugte sich und wartete, daß man ihm die Hand reiche.« »in dem ausgeräumten Salon der Konsulin Husteede«"
+ },
+ {
+  "id": "tm0203",
+  "at": 3,
+  "to": 3,
+  "alt": "샹들리에와 벽난로 촛불 아래, 허공으로 솟아 다리를 꼬는 크나크 씨를 넋 잃고 보는 잉에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. In the centre Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes) springs suddenly into the air, whirling his legs about each other, coat-tails flying. The pupils stand in a silent half-circle on the talc-strewn floor; among them Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) follows him with a rapt, self-forgetful smile, and a little apart Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) watches with a sceptical frown. Behind the open portières in the next room the mothers and aunts on plush chairs raise their lorgnettes. Wide view. Draw only the people and things named here; no other people.",
+  "check": "촛불은 작게 보이지만 fx 없음(촛불에 장작 소리 금지 원칙, 효과는 넣지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»In dem ausgeräumten Salon brannten die Gasflammen des Kronleuchters und die Kerzen auf dem Kamin. Der Boden war mit Talkum bestreut, und in stummem Halbkreise standen die Eleven umher.« »so schnellte er sich plötzlich und ohne zwingenden Grund vom Boden empor, indem er seine Beine mit verwirrender Schnelligkeit in der Luft umeinander wirbelte« »daß Inge Holm … oft mit einem selbstvergessenen Lächeln Herrn Knaaks Bewegungen verfolgte«"
+ },
+ {
+  "id": "tm0204",
+  "at": 4,
+  "to": 4,
+  "alt": "카드리유의 네모 안, 마주 서는 잉에와 굳은 토니오, 멀리서 고개 숙여 그를 바라보는 마그달레나",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. The quadrille is beginning. In the foreground a square of four couples; in it Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) stands stiffly, and Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) has just come gliding across at the hand of a red-haired boy, throwing back her plait as she takes her place opposite him. At an upright piano by the wall a pianist with bony hands (a dry, elderly man in a dark coat) begins to play. To one side, apart from the square, Magdalena Vermehren (a girl of about sixteen with a gentle mouth and large, dark, shining eyes full of earnestness, in a plain light dress) watches Tonio from afar with her head lowered. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Man übte Quadrille, und zu Tonio Krögers tiefem Erschrecken befand er sich mit Inge Holm in ein und demselben Karree.« »Nun kam sie an der Hand des rotköpfigen Ferdinand Matthiessen gleitend und laufend herbei, warf den Zopf zurück« »Herr Heinzelmann, der Klavierspieler, griff mit seinen knochigen Händen in die Tasten« »und oftmals schaute sie ihn von weitem mit gesenktem Kopfe an«"
+ },
+ {
+  "id": "tm0205",
+  "at": 5,
+  "to": 5,
+  "alt": "숙녀들 틈에 끼어 손을 얹고 도는 토니오, 노란 비단 손수건을 휘두르며 질겁한 시늉을 하는 크나크 씨",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. Middle of the room: four girls join hands in a little wheel (the moulinet des dames), Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) among them, and Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s), head lowered and brows dark, has laid his hand on theirs and is turning with them. Beside them Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes) strikes a ballet pose of stylised horror and flaps a yellow silk handkerchief to shoo Tonio back. Around them the boys and girls laugh; behind the portières the mothers and aunts laugh too. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Und Tonio Kröger, mit gesenktem Kopfe und finsteren Brauen, legte seine Hand auf die Hände der vier Damen, auf die Inge Holms« »Herr Knaak fiel in eine Ballettpose, welche ein stilisiertes Entsetzen ausdrückte« »Und er zog sein gelbseidenes Taschentuch und scheuchte Tonio Kröger damit an seinen Platz zurück. Alles lachte«"
+ },
+ {
+  "id": "tm0206",
+  "at": 6,
+  "to": 6,
+  "alt": "어두운 복도, 블라인드가 내려진 창 앞에 뒷짐 지고 홀로 선 토니오",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.42,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The dim corridor outside the cleared drawing room, the same evening: a long, plain hallway lit only by a strip of warm gaslight from a door left ajar at the far end, through which a maid with a tray of wine-jelly glasses is just passing in. In the foreground Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) stands alone with his hands clasped behind his back, facing a window whose slatted blind is fully lowered, pretending to look out; seen from behind and a little to the side, the figure at middle distance. Draw only the people and things named here; no other people.",
+  "check": "블라인드 너머는 보이지 않아야 함(본문의 요점). 창밖 풍경 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das Folgmädchen klirrte mit einem Teebrett voll Weingeleegläsern zur Tür herein« »Aber Tonio Kröger stahl sich fort, ging heimlich auf den Korridor hinaus und stellte sich dort, die Hände auf dem Rücken, vor ein Fenster mit herabgelassener Jalousie«"
+ },
+ {
+  "id": "tm0207",
+  "at": 7,
+  "to": 7,
+  "alt": "식은 제단 앞에 한동안 서 있다가 어깨를 으쓱하고 박공 골목을 홀로 걸어가는 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some time later, ordinary daylight in a steep lane of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate. Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) walks away alone up the lane, seen from behind at some distance, shoulders just lifted in a shrug, his head tilted a little to one side. Tall narrow gables on both sides, the lane otherwise empty. Draw only the people and things named here; no other people.",
+  "check": "‘제단’은 비유라 그리지 않고, 마지막 문장(어깨를 으쓱하고 제 길을 감)을 그림. 시간·날씨는 원전에 없어 평범한 낮.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Aber Tonio Kröger stand noch eine Zeitlang vor dem erkalteten Altar, voll Staunen und Enttäuschung darüber, daß Treue auf Erden unmöglich war. Dann zuckte er die Achseln und ging seiner Wege.«"
+ }
+]

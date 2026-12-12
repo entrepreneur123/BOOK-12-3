@@ -1,0 +1,104 @@
+[
+ {
+  "id": "tm0900",
+  "at": 0,
+  "to": 0,
+  "alt": "봄날 저녁 무렵, 텅 빈 묘지 앞 전차 정류장. 맞은편 비잔틴풍 회당과 석공 마당, 혼자 기다리는 작가",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "An afternoon in early May turning to evening, unseasonably sultry, the low sun sinking, a thunderstorm threatening in the darkening sky to one side; the street dry. Very wide view of the empty tram stop by the Northern Cemetery in Munich: the paved street with tram rails gleaming lonely into the distance, across it the Byzantine-style mortuary hall of the Northern Cemetery in Munich: a pale building whose front is decorated with Greek crosses and hieratic paintings in light colours (no lettering), a portico above an open flight of steps guarded by two stone apocalyptic beasts, a bronze door; across the empty paved street with tram rails, the fenced yards of stonemasons with crosses and memorial stones for sale. The only person: Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), small, standing at the stop, seen from behind. No carriages, no other people. Wide, still townscape with the figure small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "회당 앞면의 금 글씨(원문의 성구)는 그리지 않음",
+  "w": 1280,
+  "h": 853,
+  "src": "V1 »Es war Anfang Mai und, nach naßkalten Wochen, ein falscher Hochsommer eingefallen … bei sinkender Sonne … über Föhring Gewitter drohte, am Nördlichen Friedhof die Tram … von Menschen leer … Schienengeleise sich einsam gleißend … lag schweigend im Abglanz des scheidenden Tages«"
+ },
+ {
+  "id": "tm0901",
+  "at": 1,
+  "to": 1,
+  "alt": "회당 현관, 돌짐승 둘이 지키는 계단 위에 선 붉은 머리의 낯선 남자. 챙 넓은 밀짚모자에 지팡이를 짚고 먼 곳을 노려본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Same evening, the sinking sun lighting the pale front of the building. Closer view of the portico of the Byzantine-style mortuary hall of the Northern Cemetery in Munich: a pale building whose front is decorated with Greek crosses and hieratic paintings in light colours (no lettering), a portico above an open flight of steps guarded by two stone apocalyptic beasts, a bronze door; across the empty paved street with tram rails, the fenced yards of stonemasons with crosses and memorial stones for sale: high on the portico, above the two stone beasts at the top of the steps, stands the stranger (a moderately tall, lean, beardless man with a strikingly snub nose, red hair and milky, freckled skin, in a broad straight-brimmed bast hat, a rucksack strapped on his shoulders, a yellowish belted loden suit and a loose sport shirt, a grey rain cape over his left forearm, his right hand on an iron-tipped walking stick, his lips drawn back from long white teeth; face drawn simply in a few lines, not glamorous), legs crossed, leaning on the stick, head raised, staring into the distance. In the lower foreground at the right, small and seen from behind, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), across the street, looking up at him. No other people. The stranger middle-sized and high in the picture, the architecture wide around him. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "V1 »im Portikus, oberhalb der beiden apokalyptischen Tiere, welche die Freitreppe bewachen, einen Mann … Basthut … Stock, welchen er schräg gegen den Boden stemmte und auf dessen Krücke er, bei gekreuzten Füßen, die Hüfte lehnte … gegen die untergehende Sonne grimassierte«"
+ },
+ {
+  "id": "tm0902",
+  "at": 2,
+  "to": 2,
+  "alt": "짙은 안개 하늘 아래 열대 늪, 두툼한 잎과 거대한 고사리, 고인 물 위 우윳빛 꽃, 대숲 사이 두 점의 번득임",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A vision: a tropical marshland under a heavy, misty sky, damp and rank. Islands, swamps and silt-laden river arms; hairy palm trunks rising; trees with leaves as thick as hands and giant ferns; on the still, green-shadowed water float milk-white flowers as big as dishes; shallow-water birds with misshapen bills stand motionless. Between the knotted stems of a bamboo thicket, deep in the shade, two small phosphorescent points of light glint like an animal's eyes; no animal body visible. No people. Wide, dense landscape. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "새·야자 줄기는 원문(1장)에 있고 원고에는 없음 — 빼도 됨. 호랑이 몸은 그리지 않음",
+  "w": 1280,
+  "h": 853,
+  "src": "V1 »Blättern, so dick wie Hände, mit riesigen Farnen … haarige Palmenschäfte … wie Schüsseln groß, milchweiße Blumen; Vögel von fremder Art, hochschultrig, mit unförmigen Schnäbeln … zwischen den knotigen Rohrstämmen eines Bambusdickichts … die phosphoreszierenden Lichter des Tigers funkeln«"
+ },
+ {
+  "id": "tm0903",
+  "at": 3,
+  "to": 3,
+  "alt": "막 출발하는 전차 뒤편 승강대에서 회당 쪽을 돌아보는 작가. 돌짐승 위 현관은 비어 있다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Same early-May evening, dusk falling, the stormy sky darker. A Munich tram of about 1911 is pulling away from the stop by the cemetery. On its open rear platform stands Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), looking back over the rails towards the Byzantine-style mortuary hall of the Northern Cemetery in Munich: a pale building whose front is decorated with Greek crosses and hieratic paintings in light colours (no lettering), a portico above an open flight of steps guarded by two stone apocalyptic beasts, a bronze door; across the empty paved street with tram rails, the fenced yards of stonemasons with crosses and memorial stones for sale: the portico above the two stone beasts is now empty. No other people. Wide street view, the tram and the figure small, the empty portico visible across the street. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문: 전차 승강대(Plattform)에서 남자를 찾음",
+  "w": 1280,
+  "h": 853,
+  "src": "V1 »einsteigend beschloß er, diesen Abend dem Studium von Karte und Kursbuch zu widmen. Auf der Plattform fiel ihm ein, nach dem Manne im Basthut … Umschau zu halten. Doch wurde ihm dessen Verbleib nicht deutlich«"
+ },
+ {
+  "id": "tm0904",
+  "at": 4,
+  "to": 5,
+  "alt": "이른 아침 어둠 속, 은촛대 두 개에 켠 높은 밀랍 초 아래 원고를 쓰는 금테 안경의 작가",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "5": [
+    0.36,
+    0.16,
+    0.66,
+    0.62
+   ]
+  },
+  "scene": "Very early morning before daylight, a quiet study in Munich of about 1911: a writing desk with a manuscript, and at its head a pair of tall wax candles burning in silver candlesticks, the only light; books on shelves, the window still dark blue. At the desk, writing, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), his collar open, as if fresh from cold water. No other people. Middle-distance interior view, the writer middle-sized, the candlelit desk central. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "5문단 대상 = 작가의 머리와 어깨(외모 묘사 문단)",
+  "w": 1280,
+  "h": 853,
+  "src": "V2 »begann er seinen Tag beizeiten mit Stürzen kalten Wassers über Brust und Rücken und brachte dann, ein Paar hoher Wachskerzen in silbernen Leuchtern zu Häupten des Manuskripts, … in zwei oder drei … Morgenstunden der Kunst zum Opfer dar«"
+ }
+]

@@ -1,0 +1,53 @@
+{
+ "_doc": "『토니오 크뢰거 · 트리스탄 · 베니스에서의 죽음』 책 소개·책을 덮으며(after.facts)에 쓴 바깥 사실의 근거. 독일어 위키백과 문서 원문(action=raw)을 2026-12-12에 받아 확인했고, 위키백과가 든 출처를 함께 적는다. 원문 판본은 Project Gutenberg 머리말.",
+ "facts": [
+  {
+   "t": "「토니오 크뢰거」의 집필·발표",
+   "ko": "1900년 12월부터 1902년 11월까지 썼고, 1903년 2월 잡지 『노이에 (도이체) 룬트샤우』에 먼저 실린 뒤 같은 해 소설집 『트리스탄. 여섯 편의 노벨레』에 묶였다.",
+   "de": "Sie entstand in der Zeit vom Dezember 1900 bis zum November 1902 und wurde im Februar 1903 als Vorabdruck in der Neuen Rundschau und im selben Jahr im Band Tristan. Sechs Novellen veröffentlicht.",
+   "src": "https://de.wikipedia.org/wiki/Tonio_Kr%C3%B6ger (근거: Georg Potempa, Thomas-Mann-Bibliographie, 1992, S. 136)"
+  },
+  {
+   "t": "작가가 가장 아낀 작품",
+   "ko": "토마스 만은 「토니오 크뢰거」를 자신의 ‘문학적 귀염둥이’, 어쩌면 마음에 가장 가까운 작품이라고 불렀다.",
+   "de": "Thomas Mann hat die … Novelle als sein „literarisches Lieblingskind“ bezeichnet, das vielleicht seinem „Herzen am nächsten“ stehe.",
+   "src": "https://de.wikipedia.org/wiki/Tonio_Kr%C3%B6ger"
+  },
+  {
+   "t": "이름 없는 고향",
+   "ko": "토니오의 고향 도시는 작품에서 이름이 나오지 않는다. 『부덴브로크가의 사람들』처럼 만의 고향 뤼베크를 본떴다고 읽힌다.",
+   "de": "Wie in den „Buddenbrooks“ wird der Name Lübeck nicht ausdrücklich genannt.",
+   "src": "https://de.wikipedia.org/wiki/Tonio_Kr%C3%B6ger"
+  },
+  {
+   "t": "「트리스탄」",
+   "ko": "1901년 봄에 쓰였고 1903년 『트리스탄. 여섯 편의 노벨레』(베를린, S. 피셔)로 나왔다. 요양원 이름 ‘아인프리트’는 바그너의 집 ‘반프리트’를 떠올리게 한다.",
+   "de": "… die im Frühjahr des Jahres 1901 (vermutlich Januar–April) entstand und 1903 im Novellenband „Tristan. Sechs Novellen“ veröffentlicht wurde. … Der Name des fiktionalen Sanatoriums, Einfried, klingt an an Wahnfried, Wagners Wohnhaus",
+   "src": "https://de.wikipedia.org/wiki/Tristan_(Thomas_Mann) (근거: Thomas Mann, Tristan, Berlin: S. Fischer 1903)"
+  },
+  {
+   "t": "「베니스에서의 죽음」",
+   "ko": "1911년에 썼고, 1912년 뮌헨의 히페리온 출판사에서 번호와 서명을 넣은 100부 한정본으로 먼저 나온 뒤 잡지 『노이에 룬트샤우』에 실렸다. 여러 장면이 1911년 만의 가족이 다녀온 베네치아 여행에서 왔다고 카탸 만이 회고록에 적었다.",
+   "de": "… die 1911 entstanden ist. Sie erschien zunächst als Vorzugsausgabe in einer Auflage von 100 nummerierten und von Thomas Mann signierten Exemplaren, danach in der Neuen Rundschau … Zahlreiche Begebenheiten der Novelle gehen auf eine Venedigreise der Familie Mann im Jahre 1911 zurück, von der Katia Mann in „Meine ungeschriebenen Memoiren“ berichtet.",
+   "src": "https://de.wikipedia.org/wiki/Der_Tod_in_Venedig (근거: Sandberg 1991, S. 78) · 초판 표기는 Project Gutenberg #12108 머리말 »München, Hyperionverlag Hans von Weber 1912«"
+  },
+  {
+   "t": "작가",
+   "ko": "토마스 만은 1875년 6월 6일 뤼베크에서 태어나 1955년 8월 12일 취리히에서 세상을 떠났다. 1929년 노벨 문학상을 받았다.",
+   "de": "Paul Thomas Mann (* 6. Juni 1875 in Lübeck; † 12. August 1955 in Zürich …) … Er wurde 1929 mit dem Nobelpreis für Literatur ausgezeichnet.",
+   "src": "https://de.wikipedia.org/wiki/Thomas_Mann"
+  },
+  {
+   "t": "작가의 집안",
+   "ko": "토마스 만은 뤼베크의 상인·원로원 의원 집안의 둘째 아들이었고, 어머니 율리아는 브라질에서 태어났다.",
+   "de": "Thomas Mann war der zweite Sohn des Kaufmanns und Lübecker Senators Thomas Johann Heinrich Mann. … Seine in Brasilien geborene Mutter Julia (geborene da Silva-Bruhns)",
+   "src": "https://de.wikipedia.org/wiki/Thomas_Mann"
+  },
+  {
+   "t": "「트리스탄」과 바그너",
+   "ko": "「트리스탄」은 ‘익살극(부를레스케)’으로 짜였고, 20세기 초의 바그너 숭배를 비튼 패러디로 읽힌다.",
+   "de": "Sie ist angelegt als „Burleske“ … Thomas Mann parodiert hier den Wagner-Kult am Anfang des 20. Jahrhunderts.",
+   "src": "https://de.wikipedia.org/wiki/Tristan_(Thomas_Mann)"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "nh0200",
+  "at": 0,
+  "to": 0,
+  "alt": "그루터기에 주저앉은 브라운에게 단풍나무 막대를 던지는 길손",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "0": [
+    0.2,
+    0.3,
+    0.8,
+    0.95
+   ]
+  },
+  "scene": "Night in a gloomy hollow of the forest road: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn sits on the stump of a tree, refusing to go on. the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features, now without his snake staff, tosses him a plain stripped maple stick used as a walking staff; a few withered, dried-up maple twigs lie on the path. Thick darkness closing round. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "뱀 지팡이는 앞 장에서 사라짐 → 길손은 빈손, 단풍나무 막대를 브라운에게 던짐. src: ‘in a gloomy hollow of the road, Goodman Brown sat himself down on the stump of a tree’, ‘threw his companion the maple stick’",
+  "s": []
+ },
+ {
+  "id": "nh0201",
+  "at": 1,
+  "to": 1,
+  "alt": "숲 가장자리 나뭇가지를 헤치고 아무도 없는 어두운 길을 내다보는 브라운",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.1,
+    0.25,
+    0.55,
+    0.9
+   ]
+  },
+  "scene": "Night at the edge of the forest beside a dark, empty road: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn crouches among the bushes and pushes the branches apart to peer out at the road. The road is empty and very dark; no riders and no horses can be seen. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "목사·집사는 목소리뿐, 보이지 않음 → 말·사람 그리지 않음. src: ‘neither the travellers nor their steeds were visible’. 단풍나무 막대는 5문단에서야 ‘grasp his staff’ → 이 그림엔 없음",
+  "s": []
+ },
+ {
+  "id": "nh0202",
+  "at": 2,
+  "to": 2,
+  "alt": "나무를 붙잡고 별이 밝아 오는 푸른 하늘을 올려다보는 브라운",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "shots": {
+   "2": [
+    0.3,
+    0.05,
+    0.8,
+    0.95
+   ]
+  },
+  "scene": "Early night in the wilderness: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn clings to a tree trunk for support and looks up between the dark treetops at a clear deep-blue sky where the first stars are brightening. Dark forest all around. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "말 탄 이들은 이미 지나감. src: ‘there was the blue arch, and the stars brightening in it’",
+  "s": []
+ },
+ {
+  "id": "nh0203",
+  "at": 3,
+  "to": 3,
+  "alt": "두 손을 든 브라운 머리 위로 별을 가리며 지나는 검은 구름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.35
+  ],
+  "shots": {
+   "3": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  },
+  "scene": "Night in the forest: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn stands with both hands lifted toward the sky as if to pray. Directly overhead a black mass of cloud hurries across the zenith and hides the stars, though no wind stirs; the blue night sky and a few stars remain visible around its edges. Dark trees frame the sky. Draw only what is named; no other people. No faces or figures in the cloud. Wide view, the figures fairly small in the space.",
+  "check": "구름 속 목소리는 들리기만 함 → 구름에 얼굴·사람 그리지 않음. src: ‘a cloud, though no wind was stirring, hurried across the zenith and hid the brightening stars’",
+  "s": []
+ },
+ {
+  "id": "nh0204",
+  "at": 4,
+  "to": 4,
+  "alt": "맑게 갠 밤하늘 아래, 나뭇가지에 걸린 분홍 리본을 움켜쥐는 브라운",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.35,
+    0.15,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Night in the forest, the black cloud gone, the sky clear and silent with stars: a single pink ribbon has fluttered down and caught on a low tree branch; young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn reaches up and seizes it, his face stricken. Draw only what is named; no other people. Medium view.",
+  "check": "리본은 페이스의 모자에서 떨어진 것 — 페이스는 그리지 않음. 막대는 다음 문단에서 쥠 → 그리지 않음. src: ‘something fluttered lightly down through the air and caught on the branch of a tree. The young man seized it, and beheld a pink ribbon’",
+  "s": []
+ },
+ {
+  "id": "nh0205",
+  "at": 5,
+  "to": 5,
+  "alt": "바람 휘몰아치는 검은 소나무 숲을 지팡이 휘두르며 달리는 브라운",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.25,
+    0.7,
+    0.95
+   ]
+  },
+  "scene": "Deep night in the heart of a dark wilderness, no path any more: a roaring wind bends the black pine trees and tosses their boughs. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn rushes between the pines, brandishing a plain stripped maple stick used as a walking staff with frenzied gestures, laughing aloud. Draw only what is named; no other people. No animals, no other figures among the trees. Wide view, the figures fairly small in the space.",
+  "check": "짐승·인디언·마녀는 소리뿐 → 그리지 않음. 리본은 손에 들었는지 원전에 없음 → 그리지 않음. src: ‘he flew among the black pines, brandishing his staff with frenzied gestures’",
+  "s": []
+ },
+ {
+  "id": "nh0206",
+  "at": 6,
+  "to": 6,
+  "alt": "나무들 사이로 아른거리는 붉은 빛을 향해 선 브라운",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "shots": {
+   "6": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  },
+  "scene": "Deep night in the forest: between the dark trunks ahead a red light glimmers, like the glow of felled trunks burning in a clearing, throwing a red cast up into the night sky; the flames themselves are not seen. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn stands among the trees in the foreground, a plain stripped maple stick used as a walking staff in hand, staring toward the glow. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "불길은 아직 보이지 않고 빛만 → fx 없음. src: ‘he saw a red light before him, as when the felled trunks and branches of a clearing have been set on fire’",
+  "s": []
+ }
+]

@@ -12,8 +12,8 @@
    0.5
   ],
   "s": [],
-  "scene": "Night, Huck's small upstairs bedroom, a candle just set down. In a chair sits Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, his eyes shining through his hair; the window behind him is up. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers stands just inside the door, looking at him. A closer view, since the words matter here, but still with the surroundings around the figures.",
-  "check": ""
+  "scene": "Night, Huck's small upstairs bedroom, a candle just set down. In a chair sits Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, though just now the hat is not on his head but lying on the floor by his chair; his eyes shine through his hair, and the window behind him is up. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers stands just inside the door, looking at him. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "팹 고정 묘사의 모자는 원작대로 바닥에 놓인 것으로 조정(His hat was laying on the floor)."
  },
  {
   "id": "hf0301",
@@ -28,8 +28,8 @@
    0.5
   ],
   "s": [],
-  "scene": "The same small bedroom by candlelight. Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, sitting forward, has just knocked the book out of Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers's hands with a whack of his own hand, and the book flies across the room. A closer view, since the words matter here, but still with the surroundings around the figures.",
-  "check": ""
+  "scene": "The same small bedroom by candlelight. Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, though his hat lies on the floor by his chair and not on his head, sits forward. He has just knocked the book with a whack of his own hand out of the hands of Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, and the book flies across the room. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "팹 모자는 바닥에 놓인 것으로 조정(원작 5장)."
  },
  {
   "id": "hf0302",

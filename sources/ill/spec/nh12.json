@@ -1,0 +1,146 @@
+[
+ {
+  "id": "nh1200",
+  "at": 0,
+  "to": 0,
+  "alt": "거울 앞 조반니, 손에서 고개 숙이는 이슬 젖은 꽃다발과 창에 매달린 죽은 거미",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Morning in the high, gloomy chamber of the old mansion: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands before a mirror holding a bouquet of dewy flowers that have begun to droop; he has turned pale as marble. Across the corner of the window hangs a small spider's web with a dead spider dangling in it. Draw only what is named; no other people. Medium view.",
+  "check": "거미는 작게. src: ‘those dewy flowers were already beginning to droop’, ‘The spider… hung dead across the window’",
+  "s": []
+ },
+ {
+  "id": "nh1201",
+  "at": 1,
+  "to": 1,
+  "alt": "분수 곁 관목 앞, 거리를 두고 마주 선 조반니와 베아트리체",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.25,
+    0.2,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "Daytime in the walled garden by the shattered marble fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands sullen and cold; Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms, her bright eyes clouding, faces him across a small gap of empty path. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘came thus to the marble fountain and to its pool of water on the ground, in the midst of which grew the shrub’",
+  "s": []
+ },
+ {
+  "id": "nh1202",
+  "at": 2,
+  "to": 2,
+  "alt": "꽃향기 찾아 날아든 벌레 떼에 숨을 내쉬자 떨어지는 벌레들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.25,
+    0.15,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "Daytime in the walled garden: a swarm of small summer insects flits in the air; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak breathes out toward them and a score of them fall dead to the ground; he smiles bitterly at Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms, who stands stricken nearby. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘There was a swarm of summer insects flitting through the air… at least a score of the insects fell dead upon the ground’",
+  "s": []
+ },
+ {
+  "id": "nh1203",
+  "at": 3,
+  "to": 3,
+  "alt": "비명을 지르며 아버지의 학문이라 외치는 베아트리체와 누그러지는 조반니",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "The same garden by the fountain: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms cries out, pleading; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak, his anger spent, looks at her with sorrow beginning in his face. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘“I see it! I see it!” shrieked Beatrice’",
+  "s": []
+ },
+ {
+  "id": "nh1204",
+  "at": 4,
+  "to": 4,
+  "alt": "은병의 해독제를 입에 대는 베아트리체, 문에서 나와 두 손을 펼친 라파치니",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.2,
+    0.15,
+    0.85,
+    0.9
+   ]
+  },
+  "scene": "Daytime in the walled garden by the shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms raises the small silver vial to her lips; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands beside her. From the sculptured portal Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown has come slowly toward them and spreads out both hands over the two of them as if in blessing, triumphant. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "src: ‘the figure of Rappaccini emerged from the portal and came slowly towards the marble fountain… spread out his hands over them’",
+  "s": []
+ },
+ {
+  "id": "nh1205",
+  "at": 5,
+  "to": 5,
+  "alt": "분수 곁 땅에 쓰러진 베아트리체, 그 곁의 두 남자와 창에서 내다보는 발리오니",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "5": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  },
+  "scene": "Daytime in the walled garden, seen from a distance: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms has sunk down on the ground beside the shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems, lying still; Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown and Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stand over her, stunned. High above, at an open window of the old mansion, Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap looks out. Quiet, still, nothing gruesome. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "죽음은 멀리서 조용히. src: ‘perished there, at the feet of her father and Giovanni. Just at that moment Professor Pietro Baglioni looked forth from the window’",
+  "s": []
+ }
+]

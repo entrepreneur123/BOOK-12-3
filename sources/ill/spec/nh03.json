@@ -1,0 +1,162 @@
+[
+ {
+  "id": "nh0300",
+  "at": 0,
+  "to": 0,
+  "alt": "숲 빈터, 꼭대기가 불타는 소나무 네 그루와 불붙은 바위 제단",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "Midnight in a clearing walled by dark forest: at one end rises a rough rock shaped something like an altar or pulpit, its top covered with foliage all on fire and blazing high into the night. Around it stand four tall pines burning only at their tops, their trunks untouched, like candles at an evening meeting. The red light rises and falls; at the edges of the clearing a large gathering of people in dark clothes half appears in the glow and fades into shadow. No one on the rock. Draw only what is named; no other people. No monsters, horns or tails. Wide view, the figures fairly small in the space.",
+  "check": "회중은 어둠 속에 반쯤만. 괴물·뿔·꼬리 금지. src: ‘four blazing pines, their tops aflame, their stems untouched, like candles at an evening meeting’",
+  "s": []
+ },
+ {
+  "id": "nh0301",
+  "at": 1,
+  "to": 1,
+  "alt": "불빛에 흔들리는 검은 옷의 엄숙한 회중, 그 곁 구킨 집사와 목사",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.3,
+    0.75,
+    0.9
+   ]
+  },
+  "scene": "Midnight in the clearing lit by the four blazing pines and the burning rock: a grave congregation in sober dark clothes stands in the flickering red light, plain late-seventeenth-century New England Puritan clothes: dark wool coats and breeches, plain white collars, dark gowns, white linen caps and coifs, wide-brimmed hats; dignified elders, matrons and young maidens mingle with rougher, dissolute-looking men and women. Among them, near the front, old Deacon Gookin, a stout elderly man with gray hair and a short gray beard, in a dark brown coat and a black hat waits beside the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn watches from the shadow of the trees at the edge. No one stands on the rock. Draw only what is named; no other people. No monsters, horns or tails. Wide view, the figures fairly small in the space.",
+  "check": "총독 부인 등 개별 인물은 알아보게 그리지 않음. 페이스는 아직 안 보임. src: ‘A grave and dark-clad company’, ‘Good old Deacon Gookin had arrived, and waited at the skirts of that venerable saint, his revered pastor’",
+  "s": []
+ },
+ {
+  "id": "nh0302",
+  "at": 2,
+  "to": 2,
+  "alt": "불길 아치 아래 목사를 닮은 검은 형상, 제단으로 이끌리는 브라운과 베일 쓴 여자",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "2": [
+    0.3,
+    0.1,
+    0.7,
+    0.75
+   ]
+  },
+  "scene": "Midnight in the clearing: the four burning pines flare higher and the fire on the rock shoots up into a red arch; beneath it on the rock stands a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct. Below the rock, the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat and old Deacon Gookin, a stout elderly man with gray hair and a short gray beard, in a dark brown coat and a black hat lead young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn by the arms toward the blazing rock; from the other side a slender veiled young woman in a gray gown is led forward between Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief and Martha Carrier, a gaunt middle-aged woman in a dark gown and a white coif. The dark congregation watches in the flickering light. Draw only what is named; no other people. No faces in the smoke, no monsters, horns or tails. Wide view, the figures fairly small in the space.",
+  "check": "베일 쓴 여자=페이스(얼굴 가림, 리본 안 보이게). 연기 속 아버지·어머니 모습은 그리지 않음. src: ‘the slender form of a veiled female, led between Goody Cloyse… and Martha Carrier’",
+  "s": []
+ },
+ {
+  "id": "nh0303",
+  "at": 3,
+  "to": 3,
+  "alt": "불타는 바위 앞에서 환영의 말을 하는 검은 형상과 뒤돌아보는 두 개종자",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.3,
+    0.15,
+    0.7,
+    0.8
+   ]
+  },
+  "scene": "Midnight in the clearing: a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct stands on the burning rock under the four blazing pines. At the foot of the rock two converts, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn and a slender veiled young woman in a gray gown, have turned to look back at the dark congregation behind them, whose faces in the fiery light wear a welcoming smile. Draw only what is named; no other people. No monsters, horns or tails. Wide view, the figures fairly small in the space.",
+  "check": "죽은 이·무덤 등 형상이 말로 늘어놓는 죄는 그리지 않음. src: ‘“Welcome, my children,” said the dark figure’, ‘They turned’",
+  "s": []
+ },
+ {
+  "id": "nh0304",
+  "at": 4,
+  "to": 4,
+  "alt": "불경한 제단 앞에서 서로를 바라보며 떠는 브라운과 페이스",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.25,
+    0.7,
+    0.9
+   ]
+  },
+  "scene": "Midnight before the blazing rock: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn and Faith, his slender young wife in a plain gray wool gown, a thin veil still over her head and shoulders, her pale face visible through it, her cap and ribbons not shown, stand trembling face to face before the rough rock altar, in the light of the four burning pines. In the rock is a natural hollow basin holding a dark red-lit liquid. Above them, on the rock, a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct leans toward the basin. The congregation is a dark blur behind. Draw only what is named; no other people. No blood spilled, no monsters, horns or tails. Wide view, the figures fairly small in the space.",
+  "check": "세례의 표를 아직 찍지 않음. 베일을 벗었는지·리본이 빠졌는지는 원전에 없음 → 얇은 베일 너머로 창백한 얼굴만(‘cast one look at his pale wife’), 모자·리본은 안 보이게. 피를 그리지 말고 웅덩이의 붉게 비친 물로. src: ‘the wretched man beheld his Faith, and the wife her husband, trembling before that unhallowed altar’, ‘A basin was hollowed, naturally, in the rock’",
+  "s": []
+ },
+ {
+  "id": "nh0305",
+  "at": 5,
+  "to": 5,
+  "alt": "이튿날 아침 세일럼 거리, 달려오는 분홍 리본의 페이스를 지나쳐 가는 브라운",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.25,
+    0.25,
+    0.75,
+    0.95
+   ]
+  },
+  "scene": "Next morning, bright early sunshine on the dirt street of Salem village by the corner of the small wooden meeting-house: Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn skips joyfully along the street toward her husband; young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn walks past her sternly and sadly, without a greeting, looking into her face. Further back along the street: the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat walking beside the graveyard fence, and at the lattice window of a small house Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief with a little girl holding a pint pot of milk. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "같은 문단의 장면들을 거리 하나에 작게 모음(구킨 집사는 창 안에서 기도 소리만 → 그리지 않음). src: ‘Faith, with the pink ribbons, gazing anxiously forth… skipped along the street’, ‘looked sternly and sadly into her face, and passed on without a greeting’",
+  "s": []
+ },
+ {
+  "id": "nh0306",
+  "at": 6,
+  "to": 6,
+  "alt": "세월 뒤, 늙은 페이스와 자손·이웃이 따르는 브라운의 장례 행렬과 빈 묘비",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "6": [
+    0.25,
+    0.3,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "Many years later, at a small New England burying ground: a plain wooden coffin is carried toward an open grave, followed by Faith grown old, a white-haired old woman in a plain gray gown and a white linen cap, grown children and grandchildren, and a goodly number of neighbours in sober Puritan clothes. A plain upright gravestone stands ready with no verse carved on it. Seen from a distance, quiet. Draw only what is named; no other people. No corpse visible. Wide view, the figures fairly small in the space.",
+  "check": "장례는 멀리서 조용히. 묘비에 글귀 없음. src: ‘borne to his grave a hoary corpse, followed by Faith, an aged woman, and children and grandchildren… they carved no hopeful verse upon his tombstone’",
+  "s": []
+ }
+]

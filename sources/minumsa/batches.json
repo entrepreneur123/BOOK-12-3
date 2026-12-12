@@ -18,9 +18,10 @@
      "id": "oldman",
      "t": "노인과 바다",
      "session": "session_01CHbyEuj2vdE3Y1Xn77jdaQ",
-     "status": "images",
+     "status": "done",
      "n": 278,
-     "note": "글·삽화 73·초상 7·음악 6 배포(103c9c6). 남음: 어긋난 삽화 5컷 다시 그리기(12-12 00:15 UTC), 플레이리스트 설명 고침"
+     "note": "글·삽화 73·초상 7·음악 6 배포(103c9c6). 남음: 어긋난 삽화 5컷 다시 그리기(12-12 00:15 UTC), 플레이리스트 설명 고침",
+     "done": "12-12 00:30 UTC 배포 20261212-003007-651e06 — 조율 확인: 인용 312 불일치 0, 3~8장 그림 39장 원문 대조(돛대 3컷 고침), site_e2e 1753개 다름 0, 아이패드 가로·폰 걷기 오류 0, 세션 정리"
     },
     {
      "id": "animal",
@@ -78,25 +79,77 @@
      "id": "heart",
      "t": "암흑의 핵심",
      "n": 7,
-     "status": "started",
-     "session": "session_01CHbyEsq3mDAw8KcYNWchHX"
+     "status": "text-done",
+     "session": "session_01CHbyEsq3mDAw8KcYNWchHX",
+     "done": "12-12 00:59 UTC 릴리스 20261212-005912-8cb7c0 — 조율 확인: 인용 156 불일치 0, 음악 미발매 라흐마니노프 → 슈베르트 「미완성」 1악장(스토코프스키, 1924 녹음, md5 일치) 교체, 세션 정리. 그림 91컷+초상 19는 그림 줄"
     },
     {
      "id": "mann",
      "t": "토니오 크뢰거, 트리스탄, 베니스에서의 죽음",
      "n": 8,
-     "status": "started",
-     "session": "session_01CHbyEuyByFNnX9MbggNNgb"
+     "status": "text-done",
+     "session": "session_01CHbyEuyByFNnX9MbggNNgb",
+     "done": "12-12 00:57 UTC 릴리스 20261212-005747-16a3cb — 조율 확인: 인용 222 불일치 0, 음악 1925년 이전 발매분만(트리스탄 전주곡 1927 → 바그너 「꿈」 1913 교체), 운영 아이패드 가로 확인, 세션 정리. 그림 73컷+초상 32는 그림 줄"
     },
     {
      "id": "hawthorne",
      "t": "너새니얼 호손 단편선",
      "n": 14,
+     "status": "text-done",
+     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw",
+     "done": "12-12 00:44 UTC 글 먼저 배포 20261212-004420-20b99b — 조율 확인: 인용 200 불일치 0, 표시 없는 문장 15곳 원전 대조 맞음, 음악 6곡 다른 책과 같은 곡 0, 운영 아이패드 가로 오류 0. 그림 77컷+초상 21은 그림 줄"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "started": "2026-12-12",
+   "note": "글 줄(끝나는 대로 한 권씩 이어 띄움)",
+   "books": [
+    {
+     "id": "goriot",
+     "t": "고리오 영감",
+     "n": 18,
      "status": "started",
-     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw"
+     "session": "session_01CHbyEu89wv8sbPcLLomxb5"
+    },
+    {
+     "id": "faust1",
+     "t": "파우스트 1",
+     "n": 21,
+     "status": "started",
+     "session": "session_01CHbyErL1VTScjfUgMguggB"
+    },
+    {
+     "id": "werther",
+     "t": "젊은 베르테르의 슬픔",
+     "n": 25,
+     "status": "started",
+     "session": "session_01CHbyErMuqgRpGtjCS8bb1w"
+    },
+    {
+     "id": "iphigenie",
+     "t": "이피게니에 · 스텔라",
+     "n": 26,
+     "status": "started",
+     "session": "session_01CHbyEsb9rJnATsPjhgGa6D"
+    },
+    {
+     "id": "callwild",
+     "t": "야성의 부름",
+     "n": 30,
+     "status": "started",
+     "session": "session_01CHbyEtvELJvR3moREms7wz"
+    },
+    {
+     "id": "american",
+     "t": "아메리칸",
+     "n": 31,
+     "status": "started",
+     "session": "session_01CHbyEtUM6YSS2YdzwPsc1Z"
     }
    ]
   }
  ],
- "lanes": "12-12부터: 글 줄(글·음악·그림 명세, 피그마 없이, 세 세션씩 쉬지 않고) / 그림 줄(피그마 하루 한도대로 책 순서대로: 1차 1984·노인과 바다 → 2차 햄릿·카프카·허클베리 핀 → 3차 …)"
+ "lanes": "12-12부터: 글 줄(글·음악·그림 명세, 피그마 없이, 세 세션씩 쉬지 않고) / 그림 줄(피그마 하루 한도대로 책 순서대로: 1차 1984·노인과 바다 → 2차 햄릿·카프카·허클베리 핀 → 3차 …) / 12-12 사용자: 글은 무제한(동시 6권), 그림은 그날 한도 다 쓰면 그린 만큼 바로 배포"
 }

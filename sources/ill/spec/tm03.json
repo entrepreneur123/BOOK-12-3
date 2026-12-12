@@ -1,0 +1,123 @@
+[
+ {
+  "id": "tm0300",
+  "at": 0,
+  "to": 0,
+  "alt": "잿빛 옛 크뢰거 저택이 선 가파른 골목, 휘파람을 불며 고개를 기울이고 걸어 나가는 젊은 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Years later, plain grey daylight. the Kröger house: a tall, grey, solemn old gabled merchant house standing hemmed in by its neighbours in a steep lane, its gable rising above theirs, seen from below in the steep lane of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate. Walking away down the lane in the foreground, seen from behind at middle distance, Tonio Kröger at about twenty (a slim young man with dark hair, a brunette, sharply cut, southern-looking face, slightly slanting brows, a soft mouth and chin, in a plain dark suit and hat of the 1890s), going a little carelessly and unevenly, whistling to himself, his head tilted to one side, looking into the distance. Draw only the people and things named here; no other people.",
+  "check": "‘매물’ 표지는 글자라 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er ging den Weg, den er gehen mußte, ein wenig nachlässig und ungleichmäßig, vor sich hinpfeifend, mit seitwärts geneigtem Kopfe ins Weite blickend« »Das große Krögersche Haus stand mitsamt seiner würdigen Geschichte zum Verkaufe«"
+ },
+ {
+  "id": "tm0301",
+  "at": 1,
+  "to": 1,
+  "alt": "남쪽 도시의 햇빛 드는 좁은 돌길을 홀로 걷는 젊은 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "A narrow, sun-drenched street of a southern town: pale stone house fronts with shuttered windows, a strip of hard blue sky, deep shadows across the paving. Walking alone along the shady side, small in the picture, Tonio Kröger at about twenty (a slim young man with dark hair, a brunette, sharply cut, southern-looking face, slightly slanting brows, a soft mouth and chin, in a plain dark suit and hat of the 1890s). Draw only the people and things named here; no other people.",
+  "check": "‘육체의 모험’ 대목은 그리지 않음. 도시 이름은 원전에 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er lebte in großen Städten und im Süden, von dessen Sonne er sich ein üppigeres Reifen seiner Kunst versprach; und vielleicht war es das Blut seiner Mutter, welches ihn dorthin zog.«"
+ },
+ {
+  "id": "tm0302",
+  "at": 2,
+  "to": 2,
+  "alt": "꾸밈없는 방의 책상 앞, 말없이 홀로 원고를 쓰는 회색 옷의 토니오",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A plain, sparsely furnished rented room, grey daylight from a single window. At a bare writing table covered with sheets of manuscript (lines of handwriting too small to read, no legible letters), Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) sits writing, closed off and silent, his face bent to the page. Medium-wide view, the figure in the middle ground, much empty wall around him. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er arbeitete stumm, abgeschlossen, unsichtbar« »und im übrigen grau und unauffällig umhergeht, wie ein abgeschminkter Schauspieler«"
+ },
+ {
+  "id": "tm0303",
+  "at": 3,
+  "to": 4,
+  "alt": "봄날 오후 뮌헨의 화실, 모자를 들고 문턱에서 고개 숙이는 토니오와 걸상에 앉아 턱을 괸 리자베타",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.12,
+    0.18,
+    0.42,
+    0.68
+   ]
+  },
+  "scene": "A bright spring afternoon in Lisaweta's studio in Munich, several flights up in a rear building: a wide, bare workroom with a broad north-light window, one small pane hinged open, a slightly worn wooden floor, a rough table under the window covered with little bottles, paint tubes and brushes, unframed studies on unpapered walls, an easel with a large canvas ruled with a square grid showing a vague charcoal sketch and the first patches of colour, coloured sketches leaning on chairs on both sides of the easel, and near the door a folding screen of cracked silk closing off a small, stylishly furnished sitting corner. Behind the broad north window: blue sky and sunshine; golden afternoon light floods the bare room. On the right, before the easel, Lisaweta Iwanowna, a painter (a woman a little past thirty in a dark-blue, paint-stained smock dress, brown hair firmly dressed and already lightly greyed at the sides, lying in soft waves over her temples, a brunette Slavic face with a snub nose, sharply marked cheekbones and small, black, bright eyes) sits on a low stool, her chin propped in her hand, studying her canvas, palette and brush in her left hand. On the left, at the threshold by the cracked silk screen, Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) stands holding his hat in his hand and bowing slightly. Wide view of the studio, both figures at middle distance. Draw only the people and things named here; no other people.",
+  "check": "4문단(크나크·직업·저주 이야기)은 같은 화실·같은 오후라 이 그림에 묶고 말하는 토니오 쪽으로 당김. 새는 소리만, 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»»Störe ich?« fragte Tonio Kröger auf der Schwelle des Ateliers. Er hielt seinen Hut in der Hand und verbeugte sich sogar ein wenig« »Draußen, hinter dem breiten Nordlicht-Fenster, herrschte Himmelsblau, Vogelgezwitscher und Sonnenschein« »saß sie auf einem niedrigen Schemel und stützte das Kinn in die Hand« »Dabei steckte sie ihren Pinsel zu der Palette in die linke Hand«"
+ },
+ {
+  "id": "tm0305",
+  "at": 5,
+  "to": 5,
+  "alt": "명주 칸막이 뒤 작은 응접 구석, 찻숟가락을 입가에 든 채 굳은 리자베타와 말하는 토니오",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same spring afternoon, in the small, stylishly furnished sitting corner behind the cracked silk folding screen near the studio door: a little tea table with cups and a box of Russian cigarettes. Lisaweta Iwanowna, a painter (a woman a little past thirty in a dark-blue, paint-stained smock dress, brown hair firmly dressed and already lightly greyed at the sides, lying in soft waves over her temples, a brunette Slavic face with a snub nose, sharply marked cheekbones and small, black, bright eyes), seated, holds a teaspoon of tea halfway to her mouth and freezes in that pose, staring at Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), who sits opposite, leaning forward, talking. Medium view, the two figures across the small table. Draw only the people and things named here; no other people.",
+  "check": "찻숟가락 장면은 원전에서 ‘말해 버린 것은 정리된 것’ 직후. 사모바르는 원전에 없어 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Kommen Sie nun zum Tee. Das Wasser wird gleich kochen, und hier sind Papyros.« »Sie hielt gerade ihr Löffelchen mit Tee in der Nähe des Mundes und erstarrte in dieser Haltung.« »einen kleinen, stilvoll möblierten Wohn- und Mußewinkel«"
+ },
+ {
+  "id": "tm0306",
+  "at": 6,
+  "to": 6,
+  "alt": "좋은 집 만찬 자리에서 쪽지를 꺼내 제 시를 읽는 잘생긴 중위, 긴 얼굴로 침묵하는 손님들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A memory Tonio tells of: an evening dinner party in a good bourgeois house of about 1900, lamplit, a long table with glasses and plates. A handsome, upright young lieutenant in uniform has risen and reads his own verses from a slip of paper he has drawn from his coat-tail. Around the table the guests (ladies and gentlemen in evening dress of about 1900) sit with long faces in embarrassed silence; among them, seated at the side, Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin). Wide view, the lieutenant standing in the centre, everyone fairly small. Draw only the people and things named here; no other people.",
+  "check": "토니오가 이야기 속에서 떠올리는 장면. 쪽지에는 글씨 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»erhebt sich ein Offizier, ein Leutnant, ein hübscher und strammer Mensch« »indem er von einem Zettel, den er bis dahin in seinem Rockschoß verborgen gehalten hat, seine Arbeit vorliest« »Lange Gesichter, Stillschweigen, ein wenig künstlicher Beifall und tiefstes Mißbehagen ringsum«"
+ }
+]

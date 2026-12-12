@@ -1,0 +1,104 @@
+[
+ {
+  "id": "tm0600",
+  "at": 0,
+  "to": 0,
+  "alt": "눈 덮인 넓은 정원 한가운데 선 희고 반듯한 요양원, 지붕 너머로 솟은 전나무 빛 산들. 정원 길에 선 검은 수염의 원장",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Early January, a clear, windless, frosty winter day (snow lies on the ground, none falling). Very wide view of the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky; the garden beds are covered with straw mats, the grottoes and little temples snowed in. On a snowy path in the middle distance stands, small, Doktor Leander (a cold, reserved physician with a hard, frizzy, two-pointed black beard like horsehair and thick, glinting spectacles, in a dark suit of about 1900; face drawn simply in a few lines, not glamorous), hands behind his back, looking towards the house. No other people. Wide landscape, the house and the mountains filling most of the picture, the doctor small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "정원 길의 원장은 원문 장면이 아니라 문단 소개를 위한 배치(지어낸 사건 없음). 1장 시점(1월 초) 눈 덮인 정원은 2절의 겨울 정원 묘사 근거",
+  "w": 1280,
+  "h": 853,
+  "src": "T1 »Weiß und geradlinig liegt es … ragen tannengrün … die Berge himmelan«; »Doktor Leander … zweispitzigen schwarzen Bart«; T2 »Anfang Januar … der winterliche Garten mit Matten über den Beeten, verschneiten Grotten«"
+ },
+ {
+  "id": "tm0601",
+  "at": 1,
+  "to": 1,
+  "alt": "엠피르 양식 계단을 바삐 오르는 살림꾼 양과, 아래 복도에서 간병인 팔에 매달려 헤매는 늙은 목사 부인",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Daytime, winter light through tall windows. Inside Einfried: a light Empire-style stair hall with a straight white staircase and a long corridor with white doors. Halfway up the stairs hurries Fräulein von Osterloh (a busy, quick housekeeper with two round crimson spots on her cheeks and rather protruding ears, plainly dressed in a dark high-necked dress of about 1900; face drawn simply in a few lines, not glamorous). Below, in the corridor, walks slowly Pastorin Höhlenrauch (a worn-out elderly woman, stiff and staring, eyes cast down, plainly dressed in dark clothes of about 1900, walking with groping, wandering steps on the arm of her nurse, a plainly dressed woman; face drawn simply in a few lines, not glamorous). No other people. Wide interior view, the figures small to middle size, the architecture dominant. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "T1 »Fräulein von Osterloh … treppauf, treppab«; »die Pastorin Höhlenrauch … am Arm ihrer Privatpflegerin starr und stumm … durch das ganze Haus«"
+ },
+ {
+  "id": "tm0602",
+  "at": 2,
+  "to": 2,
+  "alt": "고요한 밤, 등 하나만 켜진 긴 복도와 닫힌 흰 문들. 사람은 보이지 않는다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Late at night, still and dark. A long corridor of the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky seen from one end: a row of closed white doors of patients' rooms, a single small oil lamp on a wall bracket giving a weak pool of light, the far end lost in darkness, moonlight from a window on the bare floor. Nobody is visible: no people, no bed, no body, no stretcher. Quiet, empty, wide interior. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "죽음은 간접(빈 복도·닫힌 문). 등잔은 원문에 없지만 밤 복도를 보이게 하는 최소한의 빛",
+  "w": 1280,
+  "h": 853,
+  "src": "T1 »In stiller Nacht wird der wächserne Gast beiseite geschafft«"
+ },
+ {
+  "id": "tm0603",
+  "at": 3,
+  "to": 4,
+  "alt": "엠피르 양식 응접실, 흰 안락의자에 기대 앉은 창백한 부인과 그 곁에서 크게 떠드는 붉은 얼굴의 남편, 수염 난 원장. 창밖은 눈 덮인 정원",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.55,
+    0.18,
+    0.8,
+    0.68
+   ]
+  },
+  "scene": "Early January, a clear frosty afternoon. The ground-floor reception room of Einfried, furnished in pure Empire style. In a white-lacquered, straight-lined armchair at the left of centre leans back, tired and soft, Gabriele Klöterjahn (a slight, delicate young woman in her twenties, very pale, her light-brown hair smoothed back into a low knot at the nape with one loose curl falling at the right temple, a faint pale-blue vein branching above one eyebrow, a wide pale mouth; in a heavy dark cloth skirt and a fitted silver-grey bodice with a high stiff collar covered all over with raised velvet arabesques, no jewellery but a plain wedding ring; face drawn simply in a few lines, not glamorous), her pale hands resting in the folds of her skirt, a white handkerchief in one hand. Standing beside her at the right, talking loudly with wide lip movements, Herr Klöterjahn (a broad, strong, short-legged merchant of middle height with a full red face, watery-blue eyes with very pale blond lashes, wide nostrils, moist lips and blond English side-whiskers, dressed entirely in the English fashion with roomy, comfortable English trousers; face drawn simply in a few lines, not glamorous). At the far left, seated stiffly, Doktor Leander (a cold, reserved physician with a hard, frizzy, two-pointed black beard like horsehair and thick, glinting spectacles, in a dark suit of about 1900; face drawn simply in a few lines, not glamorous). Through a tall window behind them the winter garden: beds under straw mats, snowed-in grottoes, a lonely little temple, and far off at the wooden gate on the road a carriage with two brown horses steaming in the frost. No other people. Middle-distance view of the room, the three figures medium-small, the window and garden wide behind. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문에선 짐을 나르는 하인 둘도 있으나 문단에 없어 뺌. 실핏줄은 아주 옅게(얼굴은 선 몇 개)",
+  "w": 1280,
+  "h": 853,
+  "src": "T2 »im Empfangszimmer zu ebener Erde … in wunderbar reinem Empirestil … Draußen lag der winterliche Garten mit Matten über den Beeten, verschneiten Grotten und vereinsamten Tempelchen … die beiden Braunen, in der stillen Frostluft qualmend … in den weißlackierten, gradlinigen Armsessel zurückgelehnt … Taschentuch«; T3 »Er redete laut … mit weit ausladenden Lippenbewegungen«"
+ },
+ {
+  "id": "tm0605",
+  "at": 5,
+  "to": 5,
+  "alt": "복도 한가운데 못 박힌 듯 선 검은 프록코트의 작가, 복도 끝 모퉁이로 사라지는 부인의 뒷모습",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Daytime, winter light. A long Empire-style corridor of the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky. In the foreground at the left stands rooted to the spot, turned away from us towards the far end, Detlev Spinell (a tall, stately dark-haired man in his early thirties whose hair is already greying at the temples, with a round, white, slightly puffy, beardless boyish face, soft fawn-brown eyes, a short fleshy nose and unusually large feet; in a long black frock coat and a waistcoat dotted with colour; face drawn simply in a few lines, not glamorous), his head tilted, hands slightly spread. Far down the corridor, small and seen from behind, Gabriele Klöterjahn (a slight, delicate young woman in her twenties, very pale, her light-brown hair smoothed back into a low knot at the nape with one loose curl falling at the right temple, a faint pale-blue vein branching above one eyebrow, a wide pale mouth; in a heavy dark cloth skirt and a fitted silver-grey bodice with a high stiff collar covered all over with raised velvet arabesques, no jewellery but a plain wedding ring; face drawn simply in a few lines, not glamorous) is just turning the corner and disappearing. No other people. Long perspective of the corridor, both figures small to middle size. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "T3 »verfärbte sich geradezu, als sie auf dem Korridor an ihm vorüberging, blieb stehen und stand noch immer wie angewurzelt, als sie schon längst entschwunden war«; T4 »in langem schwarzen Rock und farbig punktierter Weste«"
+ }
+]
