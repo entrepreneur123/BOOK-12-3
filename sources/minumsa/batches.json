@@ -67,6 +67,35 @@
      "session": "session_01CHbyEupWLKbTNrRwGsKzvH"
     }
    ]
+  },
+  {
+   "no": 3,
+   "started": "2026-12-12",
+   "note": "글 줄만(그림은 그림 줄)",
+   "books": [
+    {
+     "id": "heart",
+     "t": "암흑의 핵심",
+     "n": 7,
+     "status": "started",
+     "session": "session_01CHbyEsq3mDAw8KcYNWchHX"
+    },
+    {
+     "id": "mann",
+     "t": "토니오 크뢰거, 트리스탄, 베니스에서의 죽음",
+     "n": 8,
+     "status": "started",
+     "session": "session_01CHbyEuyByFNnX9MbggNNgb"
+    },
+    {
+     "id": "hawthorne",
+     "t": "너새니얼 호손 단편선",
+     "n": 14,
+     "status": "started",
+     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw"
+    }
+   ]
   }
- ]
+ ],
+ "lanes": "12-12부터: 글 줄(글·음악·그림 명세, 피그마 없이, 세 세션씩 쉬지 않고) / 그림 줄(피그마 하루 한도대로 책 순서대로: 1차 1984·노인과 바다 → 2차 햄릿·카프카·허클베리 핀 → 3차 …)"
 }
