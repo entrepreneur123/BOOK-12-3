@@ -1,0 +1,97 @@
+[
+ {
+  "id": "tm1100",
+  "at": 0,
+  "to": 0,
+  "alt": "흐린 아침의 리도 바닷가, 오두막 앞 의자에 앉은 작가. 멀리 깃발 꽂힌 모래성 곁에서 노는 아이들 사이의 작은 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The next morning, overcast, the sky grey, the sea grey and flat, a light haze. the hotel beach on the Lido: a long row of wooden bathing huts with small plank platforms and brown awnings, wax-yellow sand, a plank walkway down from the hotel, the flat sea and long low sandbars. In the foreground, seen from behind, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) sits in a deck chair pulled out onto the sand in front of his hut, a small table beside him. Far away at the right, by a large sandcastle decorated with little flags, a group of children, and among them, small, standing, the Polish boy (a slender boy of about fourteen with honey-coloured curls, fully clothed in a light blue-and-white striped linen blouse suit with a red silk bow at the chest and a plain white collar; small and far off, seen from the side or from behind, his face no more than a pale oval). No other people. Wide beach view, Aschenbach small, the children tiny in the distance. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원고 문단은 ‘이튿날’ 뒤 ‘물을 차며 달려 나오는 소년’도 말하지만, 수영복 모습을 피하려 모래성 곁 줄무늬 옷으로 그림. 같은 날 다른 원문 장면(관광객 다수)은 뺌",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »Als er am Morgen die Fenster öffnete, war der Himmel bezogen … die graue und flache See … Eine vielfältige Sandburg zur Rechten, von Kindern hergestellt, war rings mit kleinen Flaggen … in dem Liegestuhl, den er weiter zum Meere hin in den wachsgelben Sand gezogen hatte«"
+ },
+ {
+  "id": "tm1101",
+  "at": 1,
+  "to": 1,
+  "alt": "시로코 무더위가 고인 베네치아 안쪽의 조용한 작은 광장, 우물가에 앉아 이마를 닦는 작가",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Afternoon, sultry and oppressive, the scirocco blowing: a hazy, white-grey sky, stale air, no sunshine on the stones. a forgotten little square in inner Venice: a stone cistern with steps in the middle, grass growing between the paving stones, rubbish lying about, weathered houses of irregular height around it, one palace-like house with empty pointed-arch windows and small balconies carved with lions, and a pharmacy on the ground floor of another (no sign, no lettering). At the edge of the cistern sits Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), wiping his forehead with a handkerchief. No other people. Wide view of the deserted square, the figure small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "광장 고정 묘사(풀·버려진 쓰레기·약국)는 5장에서 ‘같은 광장’이라 했으므로 여기서도 같은 모습",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »den abscheulichen Zustand, den die Seeluft zusammen mit dem Scirocco hervorbringen kann … Peinlicher Schweiß brach ihm aus … Auf stillem Platz … am Rande eines Brunnens rastend, trocknete er die Stirn und sah ein, daß er reisen müsse«"
+ },
+ {
+  "id": "tm1102",
+  "at": 2,
+  "to": 2,
+  "alt": "흐린 정오, 열린 창가 안락의자에 앉아 두 팔을 펼치듯 들어 올리는 작가. 창 아래 연초록 바다와 오두막, 판자길을 따라 돌아오는 작은 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Noon of the next day, the sky still grey but the air thinner and clearer, the sea turned a pale green, the beach with its huts and boats more colourful. Seen from inside and behind: a hotel room almost the same as his first one, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) sitting in an armchair at the open window, his arms hanging over the armrests and slowly turning and rising, palms forward, as if opening them wide. Through the window, far below: the hotel beach on the Lido: a long row of wooden bathing huts with small plank platforms and brown awnings, wax-yellow sand, a plank walkway down from the hotel, the flat sea and long low sandbars, and on the plank walkway, tiny, coming back from the sea towards the hotel, the Polish boy (a slender boy of about fourteen with honey-coloured curls, fully clothed in a light blue-and-white striped linen blouse suit with a red silk bow at the chest and a plain white collar; small and far off, seen from the side or from behind, his face no more than a pale oval). No other people. The window and the man middle-sized, the beach view wide beyond, the boy tiny. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원고 문단 앞부분(대운하 배·역의 트렁크)은 그리지 않고 끝의 몸짓 장면만",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »in einem Lehnstuhl am offenen Fenster nieder. Das Meer hatte eine blaßgrüne Färbung angenommen, die Luft schien dünner und reiner, der Strand mit seinen Hütten und Booten farbiger, obgleich der Himmel noch grau war … Um Mittag erblickte er Tadzio, der in gestreiftem Leinenanzug mit roter Masche, vom Meere her … die Bretterwege entlang … mit beiden, schlaff über die Lehne des Sessels hinabhängenden Armen eine langsam drehende und hebende Bewegung, die Handflächen vorwärts kehrend«"
+ },
+ {
+  "id": "tm1103",
+  "at": 3,
+  "to": 3,
+  "alt": "환상: 아테네 성벽 가까운 큰 플라타너스 그늘, 맑은 시냇가 비탈 풀밭에 누운 늙은 현자와 젊은이",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A daydream vision on a blazing summer morning: the old, broad-branched plane tree not far from the walls of ancient Athens, a holy, shady place adorned with small votive images and offerings to the nymphs; a clear brook falls over smooth pebbles at the foot of the tree. On the gently sloping grass two men of ancient Greece in simple draped himations lie resting in the shade: an elderly, ugly man (Socrates) and a handsome young man (Phaedrus), talking. The walls of the city far behind in the heat. No other people. Wide landscape, the two figures small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "소크라테스의 들창코·짧은 수염은 원문에 없는 일반적인 모습(‘ein Häßlicher’만 있음) — 그리는 세션이 ‘plain, homely old man’으로 줄여도 됨 원문에 없는 소품·세부는 뺐다(글 세션 점검).",
+  "w": 1280,
+  "h": 853,
+  "src": "V4 »Es war die alte Platane unfern den Mauern Athens … den Weihbilder und fromme Gaben schmückten zu Ehren der Nymphen und des Acheloos. Ganz klar fiel der Bach zu Füßen des breitgeästeten Baums über glatte Kiesel … lagerten Zwei … ein Ältlicher und ein Junger, ein Häßlicher und ein Schöner … Sokrates den Phaidros«"
+ },
+ {
+  "id": "tm1104",
+  "at": 4,
+  "to": 4,
+  "alt": "밤, 호텔 뒤편 어두운 정원의 벤치에 몸을 던지고 두 팔을 늘어뜨린 작가. 멀리 테라스의 아크등 불빛",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night, after dinner, warm and still. The dark park behind the Lido hotel: shrubs and flowering plants in shadow, gravel paths, the lit terrace and arc lamps of the hotel's front garden glimmering far off through the leaves. On a garden bench, alone, having thrown himself down, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) in an evening suit, leaning back with his arms hanging limp, his straw hat beside him on the bench. No other people. Wide, dark garden, the figure small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "문단 앞부분(천막 아래 글쓰기·미소)은 그리지 않음. 미소 장면의 소년을 그리지 않아 클로즈업 위험 없음",
+  "w": 1280,
+  "h": 853,
+  "src": "V4 »in Abendanzug und Strohhut vor dem Hotel … im Lichte der Bogenlampen … mit hastigen Schritten das Dunkel des rückwärtigen Parkes suchte … Er warf sich auf eine Bank, er atmete außer sich den nächtlichen Duft der Pflanzen. Und zurückgelehnt, mit hängenden Armen«"
+ }
+]

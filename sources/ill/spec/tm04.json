@@ -1,0 +1,116 @@
+[
+ {
+  "id": "tm0400",
+  "at": 0,
+  "to": 0,
+  "alt": "같은 오후 화실 구석, 판결 같은 말에 조금 움츠러든 토니오와 마주 앉은 리자베타",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Still the same spring afternoon, the light a little lower and warmer, in the small sitting corner behind the cracked silk screen of Lisaweta's studio in Munich, several flights up in a rear building: a wide, bare workroom with a broad north-light window, one small pane hinged open, a slightly worn wooden floor, a rough table under the window covered with little bottles, paint tubes and brushes, unframed studies on unpapered walls, an easel with a large canvas ruled with a square grid showing a vague charcoal sketch and the first patches of colour, coloured sketches leaning on chairs on both sides of the easel, and near the door a folding screen of cracked silk closing off a small, stylishly furnished sitting corner. Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) sits and sinks a little into himself; opposite him Lisaweta Iwanowna, a painter (a woman a little past thirty in a dark-blue, paint-stained smock dress, brown hair firmly dressed and already lightly greyed at the sides, lying in soft waves over her temples, a brunette Slavic face with a snub nose, sharply marked cheekbones and small, black, bright eyes) looks at him steadily, kindly, having just given her verdict. His hat and walking stick lie on a chair beside him. Medium view of the two seated across the little tea table. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Lösung ist die, daß Sie, wie Sie da sitzen, ganz einfach ein Bürger sind.« »»Bin ich?« fragte er und sank ein wenig in sich zusammen« »Dann stand er entschlossen auf und griff nach Hut und Stock.«"
+ },
+ {
+  "id": "tm0401",
+  "at": 1,
+  "to": 1,
+  "alt": "토니오가 가 보고 싶다는, 잿빛 해협을 내려다보는 크론보르 성의 빈 테라스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An imagined view of the place Tonio longs to see: the broad, empty stone terrace of Kronborg castle at Helsingør, on the old ramparts above the sea, the grey water of the Sound beyond and the low coast across it under a pale northern sky. No people.",
+  "check": "이 문단의 실제 대화 장소는 원전에 없음(가을 무렵이라고만). 그래서 그가 말하는 크론보르 테라스를 사람 없이 그림. 유령 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich will auch auf der Terrasse von Kronborg stehen, wo der ›Geist‹ zu Hamlet kam« »Gegen den Herbst sagte Tonio Kröger zu Lisaweta Iwanowna: »Ja, ich verreise nun««"
+ },
+ {
+  "id": "tm0402",
+  "at": 2,
+  "to": 2,
+  "alt": "늦여름 바람 부는 아침, 보리수 광장 저택의 정원 문을 흔든 뒤 녹 묻은 제 손을 바라보는 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A late-summer morning in the home town after thirteen years: a pale, already faded late-summer blue sky with thin, wind-torn shreds of cloud, sunshine, a strong wind roaring and creaking in the trees. Hansen's villa on the Lindenplatz: a pretty villa behind a small front garden with a low latticed iron garden gate on hinges, bare lime trees around the square, but the lime trees now in full leaf. Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), wearing a hat, stands alone before the latticed garden gate he has just swung creaking on its hinges, and looks for a while at his own hand, cold and stained with rust. Medium-wide view, the man at middle distance. Draw only the people and things named here; no other people.",
+  "check": "1장 tm0107과 같은 문·같은 저택(그땐 겨울·앙상한 가지, 지금은 늦여름·잎). 역 도착·검은 사자상은 이 그림에 넣지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Des Himmels schon ein wenig blasses Spätsommer-Blau war von dünnen, vom Wind zerzupften Wolkenfetzchen durchzogen; aber die Sonne schien über seiner Vaterstadt.« »und hielt seinen Hut fest vor dem Winde, der in den Bäumen rauschte und knarrte« »die Gatterpforte in ihren Angeln hin- und herzuschlenkern, so daß es kreischte. Dann betrachtete er eine Weile seine Hand, die kalt und rostig geworden war«"
+ },
+ {
+  "id": "tm0403",
+  "at": 3,
+  "to": 3,
+  "alt": "책장으로 덮인 옛 집의 방, 책을 든 채 창밖 황폐한 정원의 늙은 호두나무를 내다보는 토니오",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.58,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same late-summer morning, inside the old Kröger house, now a public library: one of three connecting rooms, the walls covered almost to the ceiling with long rows of uniformly bound books on dark shelves; behind a shop-like counter a shabby, meagre clerk stands bracing himself with both hands on the counter, blinking suspiciously. By the window stands Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) with an open book in his hands, looking sideways out of the window at the overgrown, neglected garden, where the old walnut tree still stands in its place, its branches stirring in the wind. Medium-wide view. Draw only the people and things named here; no other people.",
+  "check": "문의 ‘민중 도서관’ 팻말은 글자라 그리지 않음. 책등에도 글씨 없음. 바람은 창밖 나무로만(실내라 amb 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Wände waren fast in ihrer ganzen Höhe mit gleichförmig gebundenen Büchern bedeckt, die auf dunklen Gestellen in langen Reihen standen. In jedem Zimmer saß hinter einer Art von Ladentisch ein dürftiger Mensch« »Schließlich nahm er einen Band heraus, öffnete ihn und stellte sich damit ans Fenster.« »Der Garten lag wüst, aber der alte Walnußbaum stand an seinem Platze, schwerfällig knarrend und rauschend im Winde.«"
+ },
+ {
+  "id": "tm0404",
+  "at": 4,
+  "to": 4,
+  "alt": "호텔 현관 안쪽, 경찰과 키 작은 호텔 주인이 벽 책상에서 읽는 교정지를 어깨 너머로 보는 토니오",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Afternoon, the back of the old hotel's vestibule. At a small writing shelf fixed to the wall stands Petersen, a policeman (a helmet on his head, white-gloved hands, an honest, heavy soldierly face), bending over galley proofs spread on the shelf (columns of print too small to read, no legible letters); beside him Herr Seehaase, the hotel owner (small, fat and bow-legged, with clipped white side-whiskers, a wide-cut tailcoat jacket and a little green-embroidered velvet cap) leans in to read too. Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), in a travelling overcoat, looks over their shoulders; a little behind him waits the hotel's very fine gentleman in black, who keeps pushing his cuffs back into his sleeves with his little fingers. Medium view of the four men. Draw only the people and things named here; no other people.",
+  "check": "외투는 ‘떠날 채비를 하고 내려왔다’에서 가져옴(색·모양은 원전에 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Bei ihm, an einem kleinen, an der Wand befestigten Pultbrett, stand, den Helm auf dem Kopf, ein Polizist« »Der Polizist breitete sie auf der Pultplatte aus und begann darin zu lesen. Auch Herr Seehaase trat näher herzu und beteiligte sich an der Lektüre. Tonio Kröger blickte ihnen über die Schultern«"
+ },
+ {
+  "id": "tm0405",
+  "at": 5,
+  "to": 5,
+  "alt": "달이 떠오르는 밤바다의 기선 갑판, 외투로 몸을 감싸고 선 토니오와 별을 올려다보는 함부르크 청년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night on the open Baltic, the moon rising with a swimming silver sheen, a sky full of stars (a few dull points), the wind growing stronger, dark smooth waves slapping and flashing white with foam. On the deck of a small steamer, leaning on the rail, Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), wrapped in his overcoat against the wind, his head leaning into the salt wind; beside him a young merchant from Hamburg (red-blond and plainly dressed, with reddened eyelids, a small reddish moustache and a damp, chilly look as if he had just bathed) gazes up at the stars, holding his chin between thumb and forefinger. Far off on the low shore, the glow of a lighthouse and a few lights of a seaside hotel. Wide view, the two men fairly small at the rail. Draw only the people and things named here; no other people.",
+  "check": "폭풍 장면(밧줄을 붙잡음)은 이 문단 뒷부분이지만, 그림은 대화 장면으로 하나만. 달은 원반을 빛나게 그리지 않음(은빛 반사로).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Nacht fiel ein, und mit einem schwimmenden Silberglanz stieg schon der Mond empor, als Tonio Krögers Schiff die offene See gewann. Er stand am Bugspriet, in seinen Mantel gehüllt vor dem Winde« »sah die Glut des Leuchtturms und die Lichter des Kurhauses« »Nun lehnte er neben ihm an der Brüstung und blickte zum Himmel empor, indem er sein Kinn mit Daumen und Zeigefinger erfaßt hielt«"
+ }
+]
