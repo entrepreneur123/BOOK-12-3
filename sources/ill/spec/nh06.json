@@ -1,0 +1,138 @@
+[
+ {
+  "id": "nh0600",
+  "at": 0,
+  "to": 0,
+  "alt": "안식일 아침 밀퍼드 예배당 현관에서 종 줄을 당기는 교회지기",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "A sunny Sabbath morning in eighteenth-century New England village: a plain white wooden meeting-house, villagers in dark coats, waistcoats and tricorn hats, women in plain gowns, white caps and shawls: the sexton, a plain village man in a brown coat stands in the porch of Milford meeting-house pulling at the bell-rope. Old villagers come stooping along the street; children in Sunday clothes trip beside their parents; most of the throng is streaming into the porch. Within sight of the porch stands the minister's plain house with its door just opening. Draw only what is named; any other people only as an anonymous background crowd. Wide view, the figures fairly small in the space.",
+  "check": "목사는 아직 문 안(보이지 않거나 아주 작게). src: ‘The sexton stood in the porch of Milford meeting-house, pulling busily at the bell-rope’",
+  "s": []
+ },
+ {
+  "id": "nh0601",
+  "at": 1,
+  "to": 1,
+  "alt": "검은 베일을 쓰고 땅을 보며 천천히 걸어오는 후퍼 목사",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "1": [
+    0.35,
+    0.1,
+    0.65,
+    0.8
+   ]
+  },
+  "scene": "Sabbath morning sunshine before the white wooden meeting-house: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin paces slowly toward the meeting-house, stooping a little and looking at the ground, nodding kindly to a few parishioners on the steps, who stare back astonished. An old woman among them mutters; a villager follows him toward the door, crying out. Draw only what is named; no other people. Medium view.",
+  "check": "베일은 이마에 둘러 입과 턱만 남김. src: ‘Swathed about his forehead, and hanging down over his face… two folds of crape’, ‘stooping somewhat, and looking on the ground’",
+  "s": []
+ },
+ {
+  "id": "nh0602",
+  "at": 2,
+  "to": 2,
+  "alt": "예배당 안, 베일 쓴 채 설교하는 목사와 숨죽인 회중",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "shots": {
+   "2": [
+    0.35,
+    0.05,
+    0.65,
+    0.55
+   ]
+  },
+  "scene": "Inside the plain wooden meeting-house on the Sabbath morning, daylight from tall clear windows: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin stands in the high pulpit preaching, his face hidden by the veil; below him the pale-faced congregation in pews looks up uneasily, some shrinking. A white-haired old man sits in an armchair in the centre aisle. Draw only what is named; any other people only as an anonymous background crowd. Wide view, the figures fairly small in the space.",
+  "check": "src: ‘That mysterious emblem was never once withdrawn’, ‘a white-haired great grandsire, who occupied an arm-chair in the centre of the aisle’",
+  "s": []
+ },
+ {
+  "id": "nh0603",
+  "at": 3,
+  "to": 3,
+  "alt": "예배 뒤 목사관 문 앞에서 돌아보는 베일 쓴 목사, 그를 지켜보는 사람들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.35,
+    0.15,
+    0.7,
+    0.75
+   ]
+  },
+  "scene": "After the morning service, Sabbath sunshine: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin stands at the door of his plain parsonage, about to close it, turning back toward the villagers, a faint sad smile visible beneath the black veil. In the street the villagers stand at a distance, all with their eyes fixed on the minister. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "의사 부부의 대화는 그리지 않음. 사람들은 ‘all of whom had their eyes fixed upon the minister’. src: ‘at the moment of closing the door, was observed to look back upon the people… A sad smile gleamed faintly from beneath the black veil’",
+  "s": []
+ },
+ {
+  "id": "nh0604",
+  "at": 4,
+  "to": 4,
+  "alt": "장례식 방, 관 위로 몸을 숙인 목사의 곧게 늘어진 베일",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Afternoon in a quiet room of a village house prepared for a funeral: a plain closed-sided coffin rests on trestles; the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin bends over it to take a last farewell, the black veil hanging straight down from his forehead. Mourners in dark clothes stand back by the walls. Seen from a little distance, still and sorrowful. Draw only what is named; no other people. The face of the dead young woman is not shown. Wide view, the figures fairly small in the space.",
+  "check": "죽은 처녀의 얼굴은 보이지 않게(관 옆면만). src: ‘bent over the coffin… As he stooped, the veil hung straight down from his forehead’",
+  "s": []
+ },
+ {
+  "id": "nh0605",
+  "at": 5,
+  "to": 5,
+  "alt": "촛불 켠 혼례 자리, 포도주잔을 들다 거울 속 제 모습에 떠는 목사",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "shots": {
+   "5": [
+    0.45,
+    0.1,
+    0.9,
+    0.7
+   ]
+  },
+  "scene": "Night, a candlelit parlour at a wedding: the bride, pale as death, and the trembling bridegroom stand before the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin. He has raised a glass of wine to his lips, and at that instant catches sight of his own veiled figure in a tall looking-glass on the wall; he shudders. Guests in their best clothes stand around, the candles burning dim. Draw only what is named; any other people only as an anonymous background crowd. Medium view.",
+  "check": "실내 촛불 → fx·amb 없음. src: ‘catching a glimpse of his figure in the looking-glass… His frame shuddered, his lips grew white, he spilt the untasted wine’",
+  "s": []
+ }
+]

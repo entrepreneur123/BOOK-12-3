@@ -1,0 +1,138 @@
+[
+ {
+  "id": "nh0400",
+  "at": 0,
+  "to": 0,
+  "alt": "19세기 초 런던의 두 거리, 제 집과 바로 옆 거리의 셋방",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Evening in early-nineteenth-century London: brick terraced houses with steps and iron railings, cobbled streets, oil street lamps, men in long coats and tall hats, women in high-waisted gowns and bonnets: two neighbouring narrow streets of brick terraced houses seen from above the rooftops, one house with lamplit windows on one street and a small lodging-house window on the very next street, close together. Chimneys, slate roofs, oil street lamps glowing. No people in view. Wide view.",
+  "check": "사람 없이 두 집이 가까운 거리임을 보이는 그림. src: ‘took lodgings in the next street to his own house’",
+  "s": []
+ },
+ {
+  "id": "nh0401",
+  "at": 1,
+  "to": 1,
+  "alt": "거실에 잔잔히 마주 앉은 웨이크필드 부부",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "1": [
+    0.2,
+    0.2,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "A modest London parlour of the early nineteenth century, plain furniture. Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth sits calmly in an armchair, absorbed in his own thoughts; across from him Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap looks at him quietly, a little puzzled. A quiet, habitual, unexcited domestic mood. Draw only what is named; no other people. Medium view.",
+  "check": "생각·서술 문단 → 둘의 잔잔한 습관 같은 부부를. 난롯불·시계·저녁은 문단에 없음 → 그리지 않음(fx·amb 없음). src: ‘his matrimonial affections, never violent, were sobered into a calm, habitual sentiment’, ‘a little strangeness, sometimes, in the good man’",
+  "s": []
+ },
+ {
+  "id": "nh0402",
+  "at": 2,
+  "to": 2,
+  "alt": "10월 저녁 어스름, 우산과 가방을 들고 문틈으로 웃어 보이는 웨이크필드",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.35,
+    0.15,
+    0.75,
+    0.75
+   ]
+  },
+  "scene": "Dusk of an October evening at the front door of a London brick terraced house: Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap stands in the hall; the front door has been shut and opened again just a little, and through the narrow gap Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth, wearing a drab great-coat, a hat covered with oilcloth and top-boots, an umbrella in one hand and a small portmanteau in the other, puts his face back in and smiles at her. Gray-blue dusk outside on the steps. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘It is the dusk of an October evening. His equipment is a drab great-coat, a hat covered with an oilcloth, top-boots, an umbrella… a small portmanteau’, ‘she perceives it thrust partly open, and a vision of her husband's face, through the aperture, smiling on her’",
+  "s": []
+ },
+ {
+  "id": "nh0403",
+  "at": 3,
+  "to": 3,
+  "alt": "옆 거리 셋방의 작은 난롯가에 편히 앉은 웨이크필드",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "3": [
+    0.3,
+    0.25,
+    0.75,
+    0.9
+   ]
+  },
+  "scene": "Night in a small rented room in a London lodging-house: Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth, his drab great-coat and oilcloth-covered hat hung on a peg and his umbrella and small portmanteau set down, sits comfortably by a small fireplace with a low coal fire, pleased with himself. A narrow bed, one chair, a small window showing the dark next street. Draw only what is named; no other people. Medium view.",
+  "check": "작은 난롯불이 보임. src: ‘we find him comfortably established by the fireside of a small apartment, previously bespoken’",
+  "s": []
+ },
+ {
+  "id": "nh0404",
+  "at": 4,
+  "to": 4,
+  "alt": "이튿날 아침, 습관에 이끌려 제 집 계단에 발을 올렸다 퍼뜩 놀라는 웨이크필드",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.25,
+    0.7,
+    0.95
+   ]
+  },
+  "scene": "Early morning in a quiet London street of brick terraced houses: Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth, in his drab great-coat and oilcloth-covered hat, has just set his foot on the bottom step of his own front door and stops short, startled, about to draw back. Iron railings, a door knocker, closed windows. Draw only what is named; no other people. Medium view.",
+  "check": "그는 아직 떠날 때 옷차림(변장은 다음 장). 아내는 안 보임. src: ‘Habit… takes him by the hand, and guides him… to his own door, where… he is aroused by the scraping of his foot upon the step’",
+  "s": []
+ },
+ {
+  "id": "nh0405",
+  "at": 5,
+  "to": 5,
+  "alt": "거리 모퉁이에서 돌아본 낯선 제 집, 앞 창을 지나는 아내의 모습",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "5": [
+    0.45,
+    0.15,
+    0.9,
+    0.6
+   ]
+  },
+  "scene": "Morning in a London street: at the far corner in the foreground, Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth in his drab great-coat and oilcloth-covered hat glances back over his shoulder, ready to run. Down the street stands his own brick house, looking strangely unfamiliar; in its front window, small and far off, Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap passes by. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "아내는 창 안에 작게. src: ‘he catches a far and momentary glimpse of his wife, passing athwart the front window’",
+  "s": []
+ }
+]

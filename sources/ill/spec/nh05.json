@@ -1,0 +1,146 @@
+[
+ {
+  "id": "nh0500",
+  "at": 0,
+  "to": 0,
+  "alt": "붉은 가발로 변장한 웨이크필드, 약제사가 드나드는 제 집을 멀리서 지켜봄",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.05,
+    0.25,
+    0.4,
+    0.95
+   ]
+  },
+  "scene": "A day in the third week of his absence, in the London street of brick terraced houses: across the street and a little way off, Wakefield in disguise, a lean man in a reddish-haired wig and a shabby second-hand dark-green coat of a cut unlike his usual brown suit lurks and watches his own house. At its front door an apothecary in a dark coat, carrying a small case, is going in. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "약제사는 이 문단에 나옴. 아내는 안 보임. 쇠고리를 천으로 감은 것은 ‘Next day’ → 약제사와 한 그림에 넣지 않음. src: ‘buying a new wig, of reddish hair’, ‘in the guise of an apothecary. Next day the knocker is muffled’",
+  "s": []
+ },
+ {
+  "id": "nh0501",
+  "at": 1,
+  "to": 1,
+  "alt": "옆 거리 모퉁이에서 문턱도 넘지 않고 제 집을 맴도는 웨이크필드",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.05,
+    0.05,
+    0.95,
+    0.95
+   ]
+  },
+  "scene": "Dusk in two neighbouring London streets of brick terraced houses: at the corner where the next street begins, Wakefield in disguise, a lean man in a reddish-haired wig and a shabby second-hand dark-green coat of a cut unlike his usual brown suit stands alone and looks toward his own house only a few doors away, its windows softly lit. The short distance between them seems somehow vast and empty. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "서술 문단 → 가까운데도 다른 세계인 거리. src: ‘It is but in the next street!’, ‘to haunt around his house, without once crossing the threshold’",
+  "s": []
+ },
+ {
+  "id": "nh0502",
+  "at": 2,
+  "to": 2,
+  "alt": "십 년 뒤 런던 인파 속, 기도서를 든 아내와 얼굴을 마주한 웨이크필드",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.3,
+    0.2,
+    0.7,
+    0.8
+   ]
+  },
+  "scene": "Ten years later, daytime, a crowded London street near a church: in the press of passers-by, Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat and Mrs. Wakefield grown older, a portly woman in black widow's clothes and a white cap, with the placid look of settled widowhood, a prayer-book in her hand, have been pushed together, their hands touching, the press of the crowd forcing her bosom against his shoulder; they stand face to face, staring into each other's eyes. The crowd moves around them. Draw only what is named; any other people only as an anonymous background crowd. Medium view.",
+  "check": "군중은 흐릿하게, 두 사람만 또렷하게. 여인의 가슴이 남자의 어깨에 눌림(어깨끼리 아님). src: ‘a portly female… with a prayer-book in her hand’, ‘they stand, face to face, staring into each other's eyes’",
+  "s": []
+ },
+ {
+  "id": "nh0503",
+  "at": 3,
+  "to": 3,
+  "alt": "셋방 침대에 쓰러진 웨이크필드, 잠긴 문",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "shots": {
+   "3": [
+    0.25,
+    0.35,
+    0.75,
+    0.95
+   ]
+  },
+  "scene": "The same day, in a bare small rented room in London: Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat has thrown himself face down across a narrow bed; the door behind him is shut and bolted. Light from a small window. Draw only what is named; no other people. Medium view.",
+  "check": "교회 입구의 아내는 이 그림에서 빼고 방만. src: ‘bolts the door, and throws himself upon the bed’",
+  "s": []
+ },
+ {
+  "id": "nh0504",
+  "at": 4,
+  "to": 4,
+  "alt": "돌풍 부는 가을밤 비, 2층 창의 따뜻한 난롯불과 젖어 선 웨이크필드",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {
+   "4": [
+    0.35,
+    0.05,
+    0.85,
+    0.6
+   ]
+  },
+  "scene": "Twenty years later, a gusty autumn night with sudden showers driving across a London street: Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat stands wet and shivering on the pavement before the front steps of his old brick house. Through the second-floor parlour windows glows the red light and fitful flash of a comfortable fire, and on the parlour ceiling dances the large shadow of an elderly woman in a cap. Draw only what is named; no other people. No one at the windows. Wide view, the figures fairly small in the space.",
+  "check": "부인은 천장의 그림자로만. src: ‘a gusty night of autumn, with frequent showers’, ‘through the parlor windows of the second floor, the red glow… On the ceiling appears a grotesque shadow of good Mrs. Wakefield’",
+  "s": []
+ },
+ {
+  "id": "nh0505",
+  "at": 5,
+  "to": 5,
+  "alt": "소나기 그친 밤, 열린 문 안으로 들어서는 웨이크필드의 뒷모습",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.15,
+    0.7,
+    0.9
+   ]
+  },
+  "scene": "The same autumn night, the shower just passed, the steps and pavement still wet and gleaming: the front door of the old brick house stands open, warm light spilling out; Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat is stepping over the threshold, seen half from behind, his face turned just enough to show the corner of a crafty smile. What lies beyond the threshold is left in shadow and not shown. Draw only what is named; no other people. Medium view.",
+  "check": "문턱 너머(아내·문 연 사람)는 그리지 않음 — 누가 문을 열었는지 원전에 없음. src: ‘The door opens. As he passes in, we have a parting glimpse of his visage, and recognize the crafty smile’",
+  "s": []
+ }
+]

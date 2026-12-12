@@ -1,0 +1,187 @@
+{
+ "_note": "『너새니얼 호손 단편선』 인물·사물 고정 묘사. 삽화 프롬프트(sources/ill/spec/nh*.json의 scene)에 글자 그대로 되풀이한다. en=프롬프트에 붙이는 묘사, src=원전 근거(Project Gutenberg 원문 영어 인용), chosen=원전에 없어 같은 사람으로 보이게 정한 것.",
+ "goodman_brown": {
+  "en": "young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn",
+  "src": "‘young Goodman Brown’, ‘we but three months married’ — 외모·옷 묘사는 원전에 없음",
+  "chosen": "나이 스물다섯쯤, 짙은 갈색 머리, 갈색 모직 웃옷·반바지, 흰 깃, 검은 챙 넓은 모자는 같은 사람으로 보이게 정한 것"
+ },
+ "goodman_brown_old": {
+  "en": "Goodman Brown grown old, a stern, gloomy white-haired man in the same plain dark-brown Puritan clothes",
+  "src": "‘borne to his grave a hoary corpse’",
+  "chosen": "옷은 젊을 때와 같게 정함"
+ },
+ "faith": {
+  "en": "Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn",
+  "src": "‘letting the wind play with the pink ribbons of her cap’, ‘thrust her own pretty head into the street’, ‘Faith, with the pink ribbons’",
+  "chosen": "회색 모직 옷·흰 앞치마·흰 목수건은 정한 것. 분홍 리본 달린 모자는 원전"
+ },
+ "faith_old": {
+  "en": "Faith grown old, a white-haired old woman in a plain gray gown and a white linen cap",
+  "src": "‘Faith, an aged woman’",
+  "chosen": "흰 머리·옷은 정함(리본 없음). 원전은 ‘an aged woman’뿐"
+ },
+ "traveller": {
+  "en": "the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features",
+  "src": "‘a man, in grave and decent attire’, ‘about fifty years old, apparently in the same rank of life as Goodman Brown, and bearing a considerable resemblance to him, though perhaps more in expression than features’, ‘as simply clad as the younger’",
+  "chosen": "짙은 웃옷·반바지·모자는 정한 것"
+ },
+ "snake_staff": {
+  "en": "a long walking staff carved like a great black snake, curving as if it might twist and wriggle",
+  "src": "‘his staff, which bore the likeness of a great black snake, so curiously wrought that it might almost be seen to twist and wriggle itself like a living serpent’"
+ },
+ "maple_stick": {
+  "en": "a plain stripped maple stick used as a walking staff",
+  "src": "‘plucked a branch of maple to serve for a walking stick, and began to strip it of the twigs’, ‘threw his companion the maple stick’"
+ },
+ "goody_cloyse": {
+  "en": "Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief",
+  "src": "‘a very pious and exemplary dame, who had taught him his catechism’, ‘touched her withered neck’, ‘the one hobbling before us’",
+  "chosen": "검은 옷·흰 두건·흰 목수건은 정한 것. 빗자루 없음(도둑맞았다고 함)"
+ },
+ "minister": {
+  "en": "the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat",
+  "src": "‘that good old man, our minister’, ‘the gray blasphemer’",
+  "chosen": "검은 성직자 옷·흰 띠는 정한 것(머리는 ‘gray blasphemer’에 맞춰 회색)"
+ },
+ "deacon_gookin": {
+  "en": "old Deacon Gookin, a stout elderly man with gray hair and a short gray beard, in a dark brown coat and a black hat",
+  "src": "‘old Deacon Gookin’, ‘good old Deacon Gookin’",
+  "chosen": "체격·수염·옷은 정한 것"
+ },
+ "martha_carrier": {
+  "en": "Martha Carrier, a gaunt middle-aged woman in a dark gown and a white coif",
+  "src": "‘Martha Carrier, who had received the devil’s promise to be queen of hell’ — 외모 묘사 없음",
+  "chosen": "모두 정한 것"
+ },
+ "dark_figure": {
+  "en": "a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct",
+  "src": "‘the figure bore no slight similitude, both in garb and manner, to some grave divine of the New England churches’, ‘the dark figure’",
+  "chosen": "얼굴은 그림자로. 뿔·꼬리·괴물 모습 금지"
+ },
+ "puritan_dress": {
+  "en": "plain late-seventeenth-century New England Puritan clothes: dark wool coats and breeches, plain white collars, dark gowns, white linen caps and coifs, wide-brimmed hats",
+  "src": "Salem village, ‘King William’s court’, King Philip's war — 17세기 말",
+  "chosen": "시대 옷차림 공통"
+ },
+ "wakefield": {
+  "en": "Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth",
+  "src": "‘in the meridian of life’, ‘He is meagre; his low and narrow forehead is deeply wrinkled; his eyes, small and lustreless’, ‘his customary suit of brown’",
+  "chosen": "깔끔한 면도·흰 목도리는 정한 것. 깡마른 몸·좁은 이마·작고 흐린 눈은 늙어 가는 그를 묘사한 대목(‘now waxing elderly’)을 같은 사람으로 보이게 젊을 때에도 씀"
+ },
+ "wakefield_travel": {
+  "en": "wearing a drab great-coat, a hat covered with oilcloth and top-boots, an umbrella in one hand and a small portmanteau in the other",
+  "src": "‘His equipment is a drab great-coat, a hat covered with an oilcloth, top-boots, an umbrella in one hand and a small portmanteau in the other’",
+  "chosen": "떠나는 날 차림"
+ },
+ "wakefield_disguised": {
+  "en": "Wakefield in disguise, a lean man in a reddish-haired wig and a shabby second-hand dark-green coat of a cut unlike his usual brown suit",
+  "src": "‘buying a new wig, of reddish hair, and selecting sundry garments, in a fashion unlike his customary suit of brown, from a Jew's old-clothes bag’",
+  "chosen": "짙은 초록 헌 웃옷은 정한 것(원래 옷은 갈색)"
+ },
+ "wakefield_elderly": {
+  "en": "Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat",
+  "src": "‘a man, now waxing elderly… He is meagre; his low and narrow forehead is deeply wrinkled… moves with an indescribable obliquity of gait’",
+  "chosen": "옷은 변장 그대로. 비스듬한 걸음(obliquity of gait)은 몸짓이라 고정 묘사에서 빼고 걷는 장면에서만 씀"
+ },
+ "mrs_wakefield": {
+  "en": "Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap",
+  "src": "외모 묘사 없음(‘the decent Mrs. Wakefield’)",
+  "chosen": "옷·모자는 정한 것(나중의 cap은 원전)"
+ },
+ "mrs_wakefield_widow": {
+  "en": "Mrs. Wakefield grown older, a portly woman in black widow's clothes and a white cap, with the placid look of settled widowhood",
+  "src": "‘a portly female, considerably in the wane of life, with a prayer-book in her hand… the placid mien of settled widowhood’, ‘The cap, the nose and chin, and the broad waist’",
+  "chosen": "검은 옷은 정한 것"
+ },
+ "london_dress": {
+  "en": "early-nineteenth-century London: brick terraced houses with steps and iron railings, cobbled streets, oil street lamps, men in long coats and tall hats, women in high-waisted gowns and bonnets",
+  "src": "원전은 시대를 밝히지 않음(1835년 발표, 런던, 밤 역마차)",
+  "chosen": "19세기 초 런던으로 정함"
+ },
+ "hooper": {
+  "en": "the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin",
+  "src": "‘a gentlemanly person, of about thirty, though still a bachelor, was dressed with due clerical neatness, as if a careful wife had starched his band’, ‘Swathed about his forehead, and hanging down over his face… two folds of crape, which entirely concealed his features, except the mouth and chin’",
+  "chosen": "검은 옷은 정한 것"
+ },
+ "hooper_old": {
+  "en": "Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin",
+  "src": "‘the hoary head of good Father Hooper… with the black veil still swathed about his brow’"
+ },
+ "elizabeth": {
+  "en": "Elizabeth, Mr. Hooper's betrothed, a calm, steady young woman in a plain dark-blue gown with a white kerchief and a white linen cap",
+  "src": "‘his plighted wife’, ‘with the calm energy of her character’ — 외모 묘사 없음",
+  "chosen": "옷은 정한 것"
+ },
+ "elizabeth_old": {
+  "en": "Elizabeth grown old, a gray-haired woman in a plain dark-blue gown and white linen cap",
+  "src": "‘one whose calm affection had endured thus long… amid the chill of age… Who, but Elizabeth!’",
+  "chosen": "회색 머리·옷은 정함"
+ },
+ "sexton": {
+  "en": "the sexton, a plain village man in a brown coat",
+  "src": "‘The sexton stood in the porch of Milford meeting-house’",
+  "chosen": "옷은 정함"
+ },
+ "clark": {
+  "en": "the Reverend Mr. Clark of Westbury, a young minister in a black coat with a white band",
+  "src": "‘the Reverend Mr. Clark, of Westbury, a young and zealous divine’",
+  "chosen": "옷은 정함"
+ },
+ "colonial_dress": {
+  "en": "eighteenth-century New England village: a plain white wooden meeting-house, villagers in dark coats, waistcoats and tricorn hats, women in plain gowns, white caps and shawls",
+  "src": "Milford village, ‘New England churches’, 각주의 Mr. Joseph Moody of York(18세기 뉴잉글랜드 목사)",
+  "chosen": "18세기 뉴잉글랜드로 정함"
+ },
+ "aylmer": {
+  "en": "Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock",
+  "src": "‘cleared his fine countenance from the furnace smoke’, ‘Aylmer’s slender figure, and pale, intellectual face’",
+  "chosen": "머리·옷은 정한 것(18세기 후반)"
+ },
+ "georgiana": {
+  "en": "Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips",
+  "src": "‘in the centre of Georgiana’s left cheek there was a singular mark… a tint of deeper crimson… Its shape bore not a little similarity to the human hand, though of the smallest pygmy size’, ‘this little, little mark, which I cover with the tips of two small fingers’",
+  "chosen": "머리색·옷은 정한 것. 반점은 왼뺨 한가운데의 아주 작은 진홍 손 모양"
+ },
+ "aminadab": {
+  "en": "Aminadab, the assistant, a man of low stature but bulky frame, shaggy hair hanging about his face, his face grimed with furnace smoke, in a coarse shirt and a leather apron",
+  "src": "‘a man of low stature, but bulky frame, with shaggy hair hanging about his visage, which was grimed with the vapors of the furnace’",
+  "chosen": "거친 셔츠·가죽 앞치마는 정한 것"
+ },
+ "late18_dress": {
+  "en": "late-eighteenth-century dress and rooms: men in dark coats, waistcoats and white stocks, women in simple long gowns",
+  "src": "‘In the latter part of the last century’"
+ },
+ "giovanni": {
+  "en": "Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak",
+  "src": "‘rather a Grecian than an Italian head, with fair, regular features, and a glistening of gold among his ringlets’, ‘laid her grasp upon his cloak’",
+  "chosen": "어두운 웃옷·망토는 정한 것"
+ },
+ "beatrice": {
+  "en": "Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms",
+  "src": "‘arrayed with as much richness of taste as the most splendid of the flowers, beautiful as the day, and with a bloom so deep and vivid’, ‘the gleaming ringlets of her hair’, ‘the rustling of a silken garment’, 관목과 닮게 한 ‘the arrangement of her dress and the selection of its hues’",
+  "chosen": "머리색은 짙게, 옷은 짙은 보라 비단으로 정함"
+ },
+ "rappaccini": {
+  "en": "Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown",
+  "src": "‘a tall, emaciated, sallow, and sickly-looking man, dressed in a scholar’s garb of black. He was beyond the middle term of life, with gray hair, a thin, gray beard’"
+ },
+ "baglioni": {
+  "en": "Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap",
+  "src": "‘an elderly personage, apparently of genial nature, and habits that might almost be called jovial’, ‘his arm was seized by a portly personage’, ‘do violence to my gray hairs’",
+  "chosen": "수염·옷은 정한 것(체격 portly·회색 머리는 원전)"
+ },
+ "lisabetta": {
+  "en": "old Dame Lisabetta, a withered old woman with a puckered face dark as old carved wood, in a dark brown dress and a white head-cloth",
+  "src": "‘old Dame Lisabetta’, ‘the withered face… not unlike a grotesque carving in wood, darkened by centuries’",
+  "chosen": "옷은 정한 것"
+ },
+ "shrub": {
+  "en": "a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems",
+  "src": "‘one shrub in particular, set in a marble vase in the midst of the pool, that bore a profusion of purple blossoms, each of which had the lustre and richness of a gem’"
+ },
+ "padua_dress": {
+  "en": "old Padua, sixteenth-century Italian dress: doublets, cloaks, long gowns, stone palaces with high windows",
+  "src": "‘very long ago’, Padua, Borgias·Benvenuto Cellini 언급",
+  "chosen": "16세기 무렵 이탈리아로 정함"
+ }
+}

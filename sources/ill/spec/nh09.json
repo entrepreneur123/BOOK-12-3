@@ -1,0 +1,170 @@
+[
+ {
+  "id": "nh0900",
+  "at": 0,
+  "to": 0,
+  "alt": "휘장과 향등의 방, 그릇의 꽃이 손끝에 새까맣게 시드는 순간",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.3,
+    0.25,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "A secluded chamber hung from ceiling to floor with gorgeous heavy curtains, no windows visible, lit by perfumed lamps burning with flames of various hues that blend into a soft purple glow: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips reaches out to touch a lovely flower that has just grown from a vessel of earth, and at her touch its leaves turn coal-black. Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock kneels nearby watching. Draw only what is named; no other people. Medium view.",
+  "check": "향등은 실내 불빛 → fx·amb 없음. 금속판 초상·독약 병은 같은 문단이지만 이 그림에선 빼도 됨. src: ‘The walls were hung with gorgeous curtains’, ‘perfumed lamps, emitting flames of various hue’, ‘its leaves turning coal-black’",
+  "s": []
+ },
+ {
+  "id": "nh0901",
+  "at": 1,
+  "to": 1,
+  "alt": "서재에서 에일머의 커다란 실험 일지를 찾아낸 조지애나",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.25,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "A dim study lined with dark old books, in lamplight: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips alone, pale, opens a large folio volume, the handwritten record of her husband's experiments, on a reading table. No other people. Medium view.",
+  "check": "src: ‘a large folio from her husband’s own hand, in which he had recorded every experiment’",
+  "s": []
+ },
+ {
+  "id": "nh0902",
+  "at": 2,
+  "to": 2,
+  "alt": "펼친 일지에 얼굴을 묻고 우는 조지애나, 문간에서 보는 에일머",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.25,
+    0.2,
+    0.8,
+    0.85
+   ]
+  },
+  "scene": "The same dim study: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has laid her face upon the open folio and weeps; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock stands in the doorway, a smile on his lips but displeasure in his look. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘she laid her face upon the open volume and burst into tears. In this situation she was found by her husband’",
+  "s": []
+ },
+ {
+  "id": "nh0903",
+  "at": 3,
+  "to": 3,
+  "alt": "이글거리는 화로와 증류 장치의 실험실, 화로 위에 몸을 숙인 창백한 에일머",
+  "tr": "slide",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.35,
+    0.15,
+    0.8,
+    0.85
+   ]
+  },
+  "scene": "A severe laboratory with naked walls and a brick floor, a furnace glowing hot under thick soot, a distilling apparatus at work, retorts, tubes and crucibles, an electrical machine standing ready: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock, pale as death, hangs over the furnace; Aminadab, the assistant, a man of low stature but bulky frame, shaggy hair hanging about his face, his face grimed with furnace smoke, in a coarse shirt and a leather apron tends it beside him. In the doorway Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has just entered. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "실내 화로 → amb 없음. src: ‘The first thing that struck her eye was the furnace… There was a distilling apparatus in full operation… An electrical machine stood ready’",
+  "s": []
+ },
+ {
+  "id": "nh0904",
+  "at": 4,
+  "to": 4,
+  "alt": "향등의 방으로 물처럼 맑은 약을 수정 잔에 담아 오는 에일머",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.15,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "The curtained chamber lit by perfumed lamps in a soft purple glow: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock, pale and tense, comes in carrying a crystal goblet holding a liquid colourless as water; Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, who has been sitting lost in thought, looks up at him. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘He bore a crystal goblet containing a liquor colorless as water’",
+  "s": []
+ },
+ {
+  "id": "nh0905",
+  "at": 5,
+  "to": 5,
+  "alt": "창가 자리의 얼룩진 제라늄, 수정 잔을 받아 든 조지애나",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "The same curtained chamber: on a window seat stands a geranium whose leaves are blotched with yellow; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock pours a little of the clear liquid onto its soil. Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, calm, holds out her hand for the crystal goblet. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘On the window seat there stood a geranium diseased with yellow blotches’",
+  "s": []
+ },
+ {
+  "id": "nh0906",
+  "at": 6,
+  "to": 6,
+  "alt": "커튼을 걷어 햇빛을 들이는 에일머, 거울 앞 침상의 창백한 조지애나",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "6": [
+    0.25,
+    0.15,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "Daytime: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock draws aside a window curtain and natural daylight falls across the room onto Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, who lies very pale where she fell asleep, eyes half open toward a mirror placed for her; the crimson mark on her left cheek is now almost gone. Seen from a little distance, quiet and still. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "아미나다브는 웃음소리뿐 → 그리지 않음. 죽음은 조용히. src: ‘He drew aside the window curtain and suffered the light of natural day to fall into the room and rest upon her cheek’, ‘the mirror which her husband had arranged’",
+  "s": []
+ }
+]
