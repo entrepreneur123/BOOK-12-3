@@ -1,0 +1,129 @@
+[
+ {
+  "id": "p11200",
+  "at": 0,
+  "to": 1,
+  "alt": "볼로냐 산페트로니오 성당의 서늘한 어둠 속, 지친 파브리스가 무릎 꿇고 기도한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.35,
+    0.75,
+    0.95
+   ]
+  },
+  "s": [
+   [
+    0.53,
+    0.65
+   ]
+  ],
+  "scene": "Bologna, a hot afternoon outside; inside the vast Gothic interior of San Petronio in Bologna (soaring brick piers, cool grey light, a stone floor, side chapels with a Madonna), cool grey dimness, immense brick piers rising into shadow. Far down the nave, small, Fabrice del Dongo at twenty-three dressed as a well-to-do country townsman (a tall, slender young man with chestnut hair, in a borrowed coarse shirt, a plain brown coat and waistcoat, breeches and a round hat, a bandage at one shoulder and a bruise on his cheek) kneels alone on the stone floor before a side chapel, head bowed, hands joined, his coat dusty. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "1문단(죄 목록·예수회 교육)도 같은 그림: 상자는 무릎 꿇은 파브리스. 다른 신자 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»était entré dans l’immense église de Saint-Pétrone. Il y trouva une fraîcheur délicieuse« »Tel est le triomphe de l’éducation jésuitique« (ch12)"
+ },
+ {
+  "id": "p11202",
+  "at": 2,
+  "to": 2,
+  "alt": "마돈나 앞 쇠 삼각틀, 파브리스가 깃펜 대롱보다 가는 초를 손수 꽂아 밝히고 초 파는 노파가 지켜본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Inside the vast Gothic interior of San Petronio in Bologna (soaring brick piers, cool grey light, a stone floor, side chapels with a Madonna), before a celebrated painted Madonna in a side chapel. An upright iron triangle on an iron stand bristles with small spikes for thin votive candles; only seven tiny candles burn on it, no thicker than a quill. Fabrice del Dongo at twenty-three dressed as a well-to-do country townsman (a tall, slender young man with chestnut hair, in a borrowed coarse shirt, a plain brown coat and waistcoat, breeches and a round hat, a bandage at one shoulder and a bruise on his cheek) reaches up to set the first of his own candles, his face rapt; beside the triangle an old woman sits who keeps the candles. Only these people: Fabrice and the old woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "촛불은 아주 작게(불 효과 없음, 빛 번짐 금지). 마돈나 그림은 흐린 금빛 형체(실존 작품을 베끼지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»une vieille femme qui était assise devant une grande madone et à côté d’un triangle de fer placé verticalement sur un pied de même métal« »C’est pour grâce reçue« (ch12)"
+ },
+ {
+  "id": "p11203",
+  "at": 3,
+  "to": 3,
+  "alt": "산페트로니오 광장, 금화 한 닢에 몰려든 가난한 이들이 “각하”를 외치고 파브리스와 시종 페페가 빠져나간다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The great square before the unfinished façade of San Petronio in Bologna, late afternoon. Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) and Peppe, the Duchess's manservant (a neat middle-aged servant in a plain dark coat), push their way out of a jostling crowd of beggars, old women and children who hold out their hands and crowd round, crying out. Only these people: Fabrice, Peppe and the crowd of poor people; no other people. Draw only the people and things named here; no other people.",
+  "check": "소란은 익살스럽게(폭력 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»ce mendiant jeta des cris de reconnaissance qui attirèrent sur les pas de l’être charitable les nuées de pauvres de tout genre qui ornent d’ordinaire la place de Saint-Pétrone« »je me suis frotté à la canaille« (ch12)"
+ },
+ {
+  "id": "p11204",
+  "at": 4,
+  "to": 4,
+  "alt": "파르마 궁, 대공이 늙은 란드리아니 대주교에게 “질레티 같은 배우는 사는 것”이라고 말한다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Parma, the Prince's audience chamber in the ducal palace of Parma (gilded state rooms in an old-fashioned etiquette, velvet chairs, tall mirrors and candelabra), morning. Ranuce-Ernest IV, Prince of Parma (a tall, somewhat heavy sovereign with faded-blond hair, moustaches and enormous whiskers, a small nose, an intelligent, firm bearing, in a uniform with a broad yellow sash of his order), in uniform with his yellow sash, stands speaking with a cold, ironic smile; before him Archbishop Landriani of Parma (a timid, learned, honest old prelate with long white hair, in an archbishop's violet cassock and skullcap), small and timid, clasps his hands, distressed. Only these people: the Prince and the Archbishop; no other people. Draw only the people and things named here; no other people.",
+  "check": "라베르시·라시는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»on ne tue pas un comédien tel que Giletti, on l’achète« »Dans les cours despotiques, le premier intrigant adroit dispose de la vérité« (ch12)"
+ },
+ {
+  "id": "p11205",
+  "at": 5,
+  "to": 5,
+  "alt": "볼로냐의 셋방, 열아홉 쪽 편지를 읽는 파브리스 곁에서 루도비크가 묵묵히 짐을 정리한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Bologna, a clean rented room in a modest house, morning light. Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) sits at a table reading a long letter of many closely written pages (not readable), moved. Ludovic, once a coachman of the Duchess (a sturdy man of the people with a fortnight's beard, in a coarse torn shirt, short linen breeches once dyed black reaching barely to the knee, shoes and a battered hat), shaved now and in plain clean clothes, sets out bread and coffee, glancing at him with rough affection. Only these people: Fabrice and Ludovic; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글자 금지. 루도비크는 수염을 깎은 수수한 옷.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Cet homme me croit un assassin et ne m’en aime pas moins« »c’est uniquement la maladresse ou plutôt l’insolence de ne pas avoir daigné recourir à un bulo« (ch12)"
+ },
+ {
+  "id": "p11206",
+  "at": 6,
+  "to": 6,
+  "alt": "인적 없는 볼로냐의 회랑, 얼굴을 붉힌 마리에타가 파브리스를 이끌고 와 약속을 남기고 달아난다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Bologna, the same afternoon, a deserted stretch of the long arcaded porticoes, warm ochre walls, columns casting long shadows. Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl), blushing with happiness, has led Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) into the shade of the portico; she is already turning to run off, one hand still lifted towards him. Only these people: Marietta and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "질레티는 없다(죽음). 행인 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»elle devint rouge de bonheur, et lui fit signe de la suivre sans l’aborder« »je me trouverai ici, sous ce même portique« (ch12)"
+ }
+]
