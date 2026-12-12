@@ -1,0 +1,108 @@
+[
+ {
+  "id": "pg0600",
+  "at": 0,
+  "to": 1,
+  "alt": "밤, 어머니와 누이들에게 돈을 청하는 편지를 쓰다 눈물을 흘리는 라스티냐크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.1,
+    0.75,
+    0.7
+   ]
+  },
+  "scene": "Late at night, late November 1819, cold and damp, in Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls, one candle on the table. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn sits writing a letter, several sheets in front of him; he has stopped, pen in hand, and a few tears run down his face. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "식당에서 ‘Vous avez donc vu ma fille?’(2879–2881) 뒤 방으로 올라가 편지를 씀(2885–2887), ‘Ma chère mère, vois si tu n'as pas une troisième mamelle’(2887–2888), ‘Quelques larmes, derniers grains d'encens ... lui sortirent des yeux’(2935–2937). 촛불은 원전에 없어 정함. 편지 글자는 쓰지 않음. 0문단 첫머리(식당에서 손을 잡음)는 그리지 않음.",
+  "s": [
+   [
+    0.53,
+    0.4
+   ]
+  ]
+ },
+ {
+  "id": "pg0602",
+  "at": 2,
+  "to": 2,
+  "alt": "이튿날, 우체국 투입구 앞에서 망설이다 편지를 넣는 라스티냐크",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "The next day, a grey early-December day, 1819, a Paris street outside a post office: a letter slot in the stone wall. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn holds his letters at the slot, hesitating, then pushes them in with a set face. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘Le lendemain, Rastignac alla jeter ses lettres à la poste. Il hésita jusqu'au dernier moment, mais il les lança dans la boîte en disant: Je réussirai!’(2945–2948). 행인은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0603",
+  "at": 3,
+  "to": 4,
+  "alt": "혁명기 쥐시엔 거리, 가게 문설주에 어깨를 기댄 젊은 고리오, 곡물 창고 자루 위의 두 어린 딸",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "shots": {
+   "4": [
+    0.5,
+    0.2,
+    1.0,
+    0.9
+   ]
+  },
+  "scene": "The 1790s, a plain grain and vermicelli shop in the rue de la Jussienne near the Halle aux Blés in Paris, sacks of grain and flour stacked inside and in a big loft behind. Jean-Joachim Goriot as a younger man in the 1790s, a sturdy, broad, plain-mannered grain and vermicelli merchant with a round face and a long square nose, his own unpowdered hair, in a plain brown cloth coat, waistcoat and breeches with a tradesman's apron; his features plain and simply drawn stands idle in the shop doorway, his shoulder leaning against the door post, watching the street. Deep inside the loft two little girls, one dark-haired and one fair, are sliding down from the top of the sacks, laughing. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘un simple ouvrier vermicellier’(2990–2991), ‘rue de la Jussienne, près de la Halle-aux-Blés’(2993), ‘sa simple et obscure boutique sur le pas de laquelle il demeurait pendant ses heures d'oisiveté, l'épaule appuyée au montant de la porte’(3019–3021), 델핀의 회상 ‘nous dégringolions du haut des sacs dans le grand grenier’(8144). 아내(7년 뒤 사망, 3037–3038)와 빵집 앞 소동은 그리지 않음. 두 딸 머리 빛깔은 커서의 모습(검은 머리·금발)에 맞춤.",
+  "s": [
+   [
+    0.75,
+    0.55
+   ]
+  ]
+ },
+ {
+  "id": "pg0605",
+  "at": 5,
+  "to": 5,
+  "alt": "12월 첫 주, 어머니의 편지를 읽으며 우는 라스티냐크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "A grey morning at the end of the first week of December 1819, in Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls, cold daylight from the small window. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn sits on the edge of the bed holding an opened letter in both hands, another letter beside him; he is weeping. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Vers la fin de cette première semaine du mois de décembre’(3100), 어머니와 맏누이의 편지 두 통(3100–3102), ‘Quand Eugène eut achevé cette lettre, il était en pleurs’(3159), ‘Ta mère a tordu ses bijoux!’(3161). 장소는 원전에 명시 없음 → 그의 방으로 정함. 편지 글자는 쓰지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0606",
+  "at": 6,
+  "to": 6,
+  "alt": "아침 식탁에 돈 자루 두 개를 들고 들어선 역마차 배달부, 채찍 같은 보트랭의 눈길",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "scene": "A morning in early December 1819, the boarding-house dining room at breakfast, grey daylight. A messenger of the royal mail-coach company in a plain uniform coat and cap holds out two heavy money bags and a register to sign to Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn, who has risen from the table. From his place Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn looks at the young man with a deep look that cuts like a whip. The other boarders at the table stare at the bags, dim and indistinct. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘un facteur des Messageries royales ... deux sacs à prendre, et un registre à émarger’(3298–3302), ‘Rastignac fut alors sanglé comme d'un coup de fouet par le regard profond que lui lança Vautrin’(3302–3303), 1리아르 졸인 배(3297), 재단사를 부름(3262–3272). 배달부 제복은 정함.",
+  "s": []
+ }
+]

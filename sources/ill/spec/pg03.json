@@ -1,0 +1,143 @@
+[
+ {
+  "id": "pg0300",
+  "at": 0,
+  "to": 0,
+  "alt": "방학, 샤랑트의 작은 포도밭 집, 가난을 감추는 라스티냐크의 식구들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "scene": "A summer day in the country near Verteuil on the Charente, 1819: a small, plain old manor house with a modest vineyard and a little press-house, simple and worn. In front of the house stand Rastignac's family, plain provincial gentry in simple, much-worn country clothes: his father, a country baron, his mother, two sisters of about eighteen and seventeen with slightly reddened hands, two younger brothers of about fifteen and ten, and an old aunt in a dark gown; with them Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn, home on vacation, looks at them thoughtfully. A jug of the thin drink the family makes from the pressed grape skins stands on a garden table. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "방학에 고향(934–935), 식구 ‘Son père, sa mère, ses deux frères, ses deux sœurs, et une tante’(938–939), 연 수입 3천 프랑 포도밭(946–948), ‘la boisson faite pour sa famille avec les marcs du pressoir’(949–950). 영지가 베르퇴유 근처 샤랑트 강가(2075–2077). 나이 3530–3531. 계절(여름)은 방학이라 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0301",
+  "at": 1,
+  "to": 1,
+  "alt": "옛 궁정 시절의 문체로 보세앙 자작 부인에게 보낼 편지를 쓰는 고모",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "A summer afternoon, 1819, in an old-fashioned room of the country manor, faded furniture, light from a window. Madame de Marcillac, Rastignac's old aunt, a dignified old lady who was once presented at court, in an old-fashioned dark gown and a lace cap; her features plain and simply drawn sits at a small writing desk writing a letter with a quill, holding a sheet of paper; Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn stands beside her, watching eagerly. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "고모 마르시야크 부인, 옛 궁정에 소개됨(966–967), ‘la vieille dame estima que ... madame la vicomtesse de Beauséant serait la moins récalcitrante. Elle écrivit à cette jeune femme une lettre dans l'ancien style, et la remit à Eugène’(973–978). 편지 글자는 쓰지 않음. 방 모습은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0302",
+  "at": 2,
+  "to": 2,
+  "alt": "보세앙 저택 무도회, 복숭아꽃을 꽂은 레스토 백작 부인에게 말을 거는 라스티냐크",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "scene": "Night, late November 1819, cold and damp, a ball in the great ground-floor reception rooms of the Hôtel de Beauséant in the faubourg Saint-Germain, candle-lit, gilded panelling, many elegant guests dancing a contredanse, small and indistinct. In the foreground Eugène de Rastignac, a slim young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in his one good outfit: a black coat, a white waistcoat, a black cravat, yellow gloves and polished boots; his features plain and simply drawn bends toward Anastasie de Restaud, a tall, well-made young woman with a full, rounded figure, black hair, large black eyes and a beautiful hand, in a ball gown, peach blossoms in her hair and a bouquet of fresh flowers at her side, holding a fan; her features plain and simply drawn, asking where he may see her again; she answers lightly. Far behind, small among the guests, stands the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "무도회(981, 1003–1006 ‘l'une des reines de la mode à Paris’), 레스토 부인 외모 1015–1020, ‘la liste des cavaliers écrite sur l'éventail’(1026), 복숭아꽃·꽃다발(1408–1410), ‘Où vous rencontrer désormais, madame?’(1027). ‘dans les grands appartements de réception, situés au rez-de-chaussée de l'hôtel de Beauséant’(2226–2228). 촛불 조명은 원전에 없어 정함. 라스티냐크 옷은 원전에 없음(정함).",
+  "s": []
+ },
+ {
+  "id": "pg0303",
+  "at": 3,
+  "to": 3,
+  "alt": "새벽 두 시, 낡은 프록코트 차림으로 이탄 불을 피우고 법전 앞에 앉은 라스티냐크",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "Two o'clock in the morning, late November 1819, cold and damp, in Rastignac's small top-floor student room under the roof: a narrow bed, a small table with law books and papers, a chair, a little fireplace, plain worn walls. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn, in slippers, sits before an open law code, not reading, his eyes far away; a small peat fire glows in the tiny fireplace and one candle burns on the table. Through his half-open door, the dark corridor, and at its end a thin line of light shows under a neighbour's door. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘vers deux heures dans la nuit’(985–986), ‘se mit en pantoufles, prit une méchante redingote, alluma son feu de mottes’(998–999), 법전(1002, 1057–1058), ‘une ligne de lumière tracée au bas de la porte’(1065). 촛불은 원전에 없어 정함. 한숨 소리는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0304",
+  "at": 4,
+  "to": 4,
+  "alt": "열쇠 구멍 너머, 뒤집은 탁자 가로대에 은그릇을 묶고 밧줄로 비틀어 짓이기는 고리오",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "The same night, two o'clock, late November 1819, cold and damp, inside Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, no fire in the fireplace, lit only by one thin wax taper standing on the floor. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn, his sleeves pushed back, has turned the square walnut table upside down and tied a silver-gilt (vermeil) dish and a small silver-gilt porringer whose lid is carved with two turtle-doves billing to the bar between its legs; he winds a rope round the richly carved pieces and twists it hard with his strong, sinewy arms, silently kneading the silver-gilt like dough; the doves on the lid are being crushed. A blanket lies ready. The scene is seen from the doorway, dark at the edges. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘sur la barre d'une table renversée un plat et une espèce de soupière en vermeil, tournait une espèce de câble autour de ces objets richement sculptés’(1071–1073), ‘le bras nerveux du vieillard qui, à l'aide de cette corde, pétrissait sans bruit l'argent doré, comme une pâte’(1074–1076), 탁자는 ‘la table carrée, en bois de noyer, dont la barre avait servi’(4398–4400), 빛은 ‘le rat-de-cave’(1087) 하나뿐. 불 없음(4398 ‘pas trace de feu’). 걷어 올린 소매는 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0305",
+  "at": 5,
+  "to": 5,
+  "alt": "은덩이를 바라보며 눈물 흘리는 고리오, 가는 초를 불어 끄려 한다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The same night in Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, no fire, the single thin wax taper now on the table. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn sits on the edge of his poor bed looking sadly at a rough, round bar of crushed silver-gilt, the remains of the twisted dish and porringer lying on the blanket spread over the square table; tears run down his cheeks; he leans toward the little flame to blow it out. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘prit la masse d'argent, la mit sur la table après y avoir étendu sa couverture, et l'y roula pour l'arrondir en barre’(1081–1083), ‘regarda tristement son ouvrage ... des larmes sortirent de ses yeux, il souffla le rat-de-cave’(1085–1087). 뒤이은 계단의 두 사내·보트랭 방의 불빛은 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0306",
+  "at": 6,
+  "to": 6,
+  "alt": "짙은 안개 낀 아침, 크리스토프 손에서 낚아챈 편지를 읽는 보트랭",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "The next morning about half past nine, late November 1819, cold and damp, a thick white fog presses against the small-paned windows of the boarding-house dining room so that it looks like early dawn; the green stove has just been lit. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn holds up a letter he has snatched and reads the address, while Christophe, the house servant, a sturdy young Savoyard in shirtsleeves, a coarse waistcoat and big heavy shoes; his features plain and simply drawn reaches for it in dismay. Beside the stove Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn watches, half amused. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘un de ces épais brouillards’(1122), ‘Il était neuf heures et demie’(1125), 보트랭이 금은방·곱세크 이야기(1268–1285), ‘A madame la comtesse Anastasie de Restaud’ 편지를 빼앗아 읽음(1296–1305), 난로를 피움(1316). 봉투 글자는 쓰지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0307",
+  "at": 7,
+  "to": 8,
+  "alt": "열 시 아침 식탁, 백작 부인이 아름다웠느냐고 묻는 고리오의 얼굴이 환해지다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {
+   "8": [
+    0.6,
+    0.15,
+    1.0,
+    0.85
+   ]
+  },
+  "scene": "Ten o'clock in the morning, late November 1819, cold and damp, grey light, the boarding-house breakfast table with bread, coffee and stewed pears. Eugène de Rastignac, a slim young law student of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, in a worn old frock coat, a shabby waistcoat, a crumpled, badly knotted black cravat, matching worn trousers and resoled boots; his features plain and simply drawn sits next to old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn and talks with animation; the old man has raised his head and listens greedily, his face suddenly bright. Across the table Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn watches them both with a deep, knowing look. At the head of the table sits Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘dix heures sonnèrent’(1369), 라스티냐크가 고리오 옆에 앉음(1393–1400), 그레 거리에서 백작 부인을 봄(1412–1415), 보트랭의 ‘Hier en haut de la roue, chez une duchesse ... ce matin en bas de l'échelle, chez un escompteur: voilà les Parisiennes’(1463–1464), 고리오 얼굴이 어두워짐, 보케 부인이 비둘기 그릇을 말함(1555–1562). 8문단은 보트랭 쪽으로.",
+  "s": [
+   [
+    0.8,
+    0.5
+   ]
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "pg1100",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁 식탁, 두 사람의 잔에 보르도를 채우고 제 잔은 맛만 보는 보트랭",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "Evening dinner, late January 1820, the boarding-house dining room under the Argand oil lamps, several wine bottles on the oilcloth. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn, between them, has filled the glasses of Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn and old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn with red Bordeaux and sips only a few drops of his own, making a face. Both men are drinking; their eyelids begin to droop. The rest of the long table fades into shadow. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘Après avoir rempli le verre d'Eugène et celui du père Goriot, il s'en versa lentement quelques gouttes qu'il dégusta ... il sent le bouchon’(6148–6152), 두 사람이 조금만 마시고 눈이 감김(6222–6225), ‘Le four est chaud, la farine est pétrie, le pain est sur la pelle’(6211–6212). 원전에는 16명(6155)이나 문단에 없어 어둡게.",
+  "s": []
+ },
+ {
+  "id": "pg1101",
+  "at": 1,
+  "to": 1,
+  "alt": "램프 빛 아래 빅토린의 어깨에 머리를 기대고 잠든 라스티냐크, 곁의 쿠튀르 부인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Later that night, the silent boarding-house dining room, lit by a single oil lamp, the table cleared. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn sleeps on a chair like a child, his head resting on the shoulder of Victorine Taillefer, a very young, too-slender girl with a sickly pallor and a faintly reddish complexion, tawny-blonde hair, grey eyes flecked with black, slightly hollow cheeks and a gentle, resigned look, in a simple, inexpensive dark gown with a plain white collar; her features plain and simply drawn, who sits very still with a protective, tender look. Beside them sits Madame Couture, an elderly widow, in a plain black gown and a white cap; her features plain and simply drawn. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘la maison silencieuse’(6322), ‘dormait aussi gracieusement qu'un enfant’(6323–6324), ‘Bah! il tombe sur celle de mademoiselle Victorine’(6297–6298), ‘ces deux enfants que la lueur de la lampe semblait caresser’(6358–6359). 고리오는 실비가 위층 침대에 던짐(6287) — 그리지 않음. 이마 입맞춤은 방에서 몰래(6430–6440) — 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1102",
+  "at": 2,
+  "to": 2,
+  "alt": "이튿날 열한 시 반, 일어서며 말을 하다 송장처럼 뻣뻣이 쓰러지는 보트랭",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "scene": "The next morning about half past eleven, late January 1820, the boarding-house dining room in grey daylight, the breakfast things on the oilcloth, a small silver goblet by Vautrin's coffee cup. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn has just stood up, said a last sentence to Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn, and is falling back stiffly like a dead man, eyes closed. Rastignac stands frozen. Mademoiselle Michonneau, an old spinster, thin and angular as a skeleton, with a shrunken face and a cold, pale stare, wearing a dirty green taffeta eyeshade bound with brass wire over her tired eyes and a shawl with thin, drooping fringes over a dull, faded gown; her features plain and simply drawn watches with cold attention; Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn throws up her hands. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. No injury, no blood.",
+  "check": "‘Onze heures et demie’(6561), 미쇼노가 ‘le gobelet d'argent appartenant à Vautrin, et dans lequel la crème pour son café chauffait au bain-marie’에 약을 부음(6534–6535), 타유페르 하인·빅토린과 쿠튀르 부인은 이미 달려 나감(6567–6590), ‘Madame, je n'épouserai jamais mademoiselle Victorine’(6619), ‘le bonheur vient en dormant’ 하고 쓰러짐(6640–6650). 피·상처 없음.",
+  "s": []
+ },
+ {
+  "id": "pg1103",
+  "at": 3,
+  "to": 3,
+  "alt": "위층 보트랭의 방, 손바닥에 맞아 붉어진 어깨에 하얗게 떠오른 두 글자(뒷모습)",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "A few minutes later, Vautrin's room upstairs in the boarding house, grey daylight, a bed and a writing desk. Vautrin, a powerfully built man of about forty with broad shoulders, a deep chest and visible muscles, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, a black wig and dyed dark side-whiskers, a deep, steady, resolute gaze, in a plain dark frock coat and waistcoat; his features plain and simply drawn lies unconscious face down on the bed, his shirt pulled down off his broad back; seen from behind, on his right shoulder, in the middle of a patch of skin reddened by a slap, two pale letter-shaped marks appear, small and not legible. Mademoiselle Michonneau, an old spinster, thin and angular as a skeleton, with a shrunken face and a cold, pale stare, wearing a dirty green taffeta eyeshade bound with brass wire over her tired eyes and a shawl with thin, drooping fringes over a dull, faded gown; her features plain and simply drawn stands over him, her hand just lifted from the slap; Poiret, a shrivelled old retired clerk with a bulbous face and a scrawny turkey neck, in an old limp cap, holding a cane with a yellowed ivory knob, a faded frock coat with flapping skirts, almost empty knee breeches, blue stockings on shaky legs, a dirty white waistcoat and a crumpled coarse muslin shirt frill with a cord-like cravat; his features plain and simply drawn holds the shirt and averts his eyes. Draw only what is named; no other people. Medium view, the figures at about half height of the picture. Restrained and plain; the marks small and faint.",
+  "check": "보트랭을 계단으로 옮겨 침대에(6662–6664), 보케 부인은 에테르를 가지러 내려감(6670–6672), ‘ôtez-lui donc sa chemise et retournez-le vite!’(6674), ‘appliqua sur l'épaule du malade une forte claque, et les deux fatales lettres reparurent en blanc au milieu de la place rouge’(6681–6686), ‘secrétaire’(6696). 어느 쪽 어깨인지·글자가 무엇인지는 원전에 없음 → 오른 어깨로 정하고 글자는 읽히지 않게. 뤽상부르의 라스티냐크(6737 이후)는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg1104",
+  "at": 4,
+  "to": 4,
+  "alt": "해 질 녘 네 시 반, 국장의 손에 가발이 날아가고 짧은 벽돌빛 붉은 머리가 드러나다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "scene": "Half past four, late January 1820, dusk falling, the boarding-house dining room dim, the green stove glowing. Jacques Collin, called Trompe-la-Mort, the man known as Vautrin, a powerfully built man of about forty with broad shoulders and a deep chest, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, his black wig knocked off to reveal short, brick-red hair, his face flushed, in a plain dark frock coat and waistcoat; his features plain and simply drawn stands by the stove, his black wig flying off his head from a blow, his face terrible with force and cunning. In front of him Gondureau, a police chief disguised as a respectable retired man of private means, very neatly dressed in a plain dark coat and a round hat, watchful; his features plain and simply drawn has just struck the blow; three plain-clothes police agents close in, hands in their side pockets on their pistols, and gendarmes block the doors. Mademoiselle Michonneau, an old spinster, thin and angular as a skeleton, with a shrunken face and a cold, pale stare, wearing a dirty green taffeta eyeshade bound with brass wire over her tired eyes and a shawl with thin, drooping fringes over a dull, faded gown; her features plain and simply drawn has collapsed onto a chair, her legs giving way. Horace Bianchon, a medical student of about Rastignac's age, with an open, steady face, short brown hair, in a plain dark student's frock coat; his features plain and simply drawn and Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn stand among the startled boarders, who draw back. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘sur les quatre heures et demie, à la nuit tombante’(6809), ‘debout près du poêle’(6818), 비앙숑 ‘mademoiselle Michonneau parlait avant-hier d'un monsieur surnommé Trompe-la-Mort’(6837–6838), 미쇼노가 의자에 주저앉음(6847–6849), ‘Au nom de la loi et du roi’(6855), 권총 쥔 셋·헌병(6858–6863), ‘une tape si violemment appliquée qu'il fit sauter la perruque ... cheveux rouge-brique et courts’(6865–6869). 램프 점등 여부는 원전에 없음.",
+  "s": []
+ },
+ {
+  "id": "pg1105",
+  "at": 5,
+  "to": 5,
+  "alt": "수갑을 찬 채 돌아보며 ‘잘 있게, 외젠’, 실비에게 기대어 쓰러질 듯한 보케 부인",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "The same dusk in the dining room. Jacques Collin, called Trompe-la-Mort, the man known as Vautrin, a powerfully built man of about forty with broad shoulders and a deep chest, thick square hands with tufts of fiery red hair on the knuckles, a face lined with premature wrinkles, his black wig knocked off to reveal short, brick-red hair, his face flushed, in a plain dark frock coat and waistcoat; his features plain and simply drawn, calm again, his wrists in handcuffs, between gendarmes and plain-clothes agents, turns his head toward Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn with a gentle, sad look. Madame Vauquer, the landlady, a short, plump widow of about fifty with a puffy, pallid face, a nose like a parrot's beak, small plump hands, wrinkled eyes and an overfull, sagging bodice, a tulle cap with a badly set false front of hair hanging beneath it, a knitted wool petticoat showing below a skirt cut from an old dress, and shapeless, worn slippers; her features plain and simply drawn sinks half fainting against Sylvie, the fat cook, a heavy woman in a coarse working dress, an apron and a plain kerchief cap; her features plain and simply drawn, who holds her up. The boarders stand back along the wall, dim. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘il tendit ses mains aux gendarmes ... menottes ou les poucettes’(6889–6892), ‘Je reconnais être Jacques Collin, dit Trompe-la-Mort, condamné à vingt ans de fers’(6909–6911), 보케 부인이 기절할 듯함·‘Nous avons moins d'infamie sur l'épaule que vous n'en avez dans le cœur’(6922–6923), ‘Adieu, Eugène’(7002), 실비가 식초로 관자놀이를 문지름(7012–7013).",
+  "s": []
+ }
+]

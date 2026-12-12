@@ -1,0 +1,111 @@
+[
+ {
+  "id": "pg0800",
+  "at": 0,
+  "to": 0,
+  "alt": "맑은 겨울날 샹젤리제 길가, 지나가는 마차 속 딸의 미소를 기다리는 고리오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.6
+  ],
+  "scene": "A fine, bright winter day, December 1819, on the Champs-Élysées: a broad avenue lined with bare trees, other carriages small in the distance. Standing alone by the roadside, old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn waits with his hat in his hand, his face lit with joy, as an open carriage drawn by handsome horses, a coachman on the box, passes; in it Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn, wrapped in a fur-trimmed cloak, gives him a quick little smile in passing. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘je vais, quand il fait beau, dans les Champs-Élysées ... Je les attends au passage, le cœur me bat quand les voitures arrivent ... elles me jettent en passant un petit rire’(3953–3957), 말까지 사랑함(3958–3962), ‘un méchant cadavre dont l'âme est partout où sont mes filles’(3974–3975). 딸은 둘이지만 그림에는 한 대만, 델핀으로 정함. 겨울(잎 진 가로수)·모피 망토는 정함. 강아지는 그리지 않음.",
+  "s": []
+ },
+ {
+  "id": "pg0801",
+  "at": 1,
+  "to": 1,
+  "alt": "보세앙 저택의 저녁 식탁, 조각한 은그릇과 소리 없는 시중",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Five o'clock in the evening, December 1819, the dining room of the Hôtel de Beauséant, candle-lit: a sumptuous table with carved silver plate and fine porcelain. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn dines opposite the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn, looking at the silver with wonder. Two footmen in livery serve without a sound. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "‘vers cinq heures’(3994), ‘Eh bien! venez dîner avec moi’(4025), ‘cette argenterie sculptée ... un service fait sans bruit’(4060–4062), 1월에 하숙을 떠나겠다고 다짐(4066). 원전에는 보세앙 자작도 식탁에 있으나(4045–4050) 문단에 없어 그리지 않음. 촛불·하인 수는 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0802",
+  "at": 2,
+  "to": 2,
+  "alt": "이탈리앵 극장 정면 특별석, 세 칸 건너 오페라글라스를 든 뉘싱겐 부인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.7,
+   0.45
+  ],
+  "scene": "Night, December 1819, the Théâtre-Italien in Paris, warm lamplight, tiers of boxes curving round the hall. In a front box the Vicomtesse de Beauséant, a young great lady with the loveliest fresh colouring and proud eyes, dark hair simply dressed, in an elegant but sober silk gown; her features plain and simply drawn, beautifully dressed for the theatre, and Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn lean on the velvet ledge. Three boxes away, small but clear, Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn raises and lowers her lorgnette. The audience below dim and indistinct. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "‘aux Italiens’(4082), ‘une loge de face ... le but de toutes les lorgnettes’(4106–4107), 자작 부인 ‘dont la toilette était délicieuse’(4107–4108), ‘madame de Nucingen à trois loges de la nôtre’(4111), ‘Voyez comment elle prend et quitte son lorgnon!’(4133), 아쥐다의 등장(4175–4180)은 그리지 않음. 조명은 정함.",
+  "s": []
+ },
+ {
+  "id": "pg0803",
+  "at": 3,
+  "to": 3,
+  "alt": "델핀의 칸막이 좌석에 나란히 앉은 라스티냐크와 델핀, 문간에 선 뉘싱겐 남작",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "scene": "The same night at the Théâtre-Italien, inside Madame de Nucingen's box. Delphine de Nucingen, Goriot's younger daughter, a slender young woman light as a swallow, with blonde hair, very fair eyelashes, a long face, soft eyes, red lips, fair delicate skin and rather large hands, in a fashionable light silk gown; her features plain and simply drawn sits smiling, listening, now and then glancing toward another box across the hall; beside her Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn talks earnestly. At the back of the box the Baron de Nucingen, a thick-set, heavy Alsatian banker with a round face and a shrewd look, in a dark coat; his features plain and simply drawn has come to fetch his wife and stands in the little doorway. Draw only what is named; no other people. Medium view, the figures at about half height of the picture.",
+  "check": "아쥐다가 소개(4199–4205), 남편 자리를 권함(4205–4210), ‘ma sœur se fait tort ... ce pauvre père, qui vraiment a été pour nous un dieu’(4267–4268), 드 마르세 쪽을 봄(4300–4310), 남작 ‘épais Alsacien dont la figure ronde’(4314–4315). 드 마르세는 그리지 않음(시선만).",
+  "s": []
+ },
+ {
+  "id": "pg0804",
+  "at": 4,
+  "to": 4,
+  "alt": "한밤, 감옥 같은 고리오의 방, 라스티냐크의 촛불 하나와 이불을 턱까지 덮은 노인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "scene": "Late at night, December 1819, Goriot's bare attic room: a window without curtains, damp wallpaper peeling away to show plaster yellowed by smoke, a poor bed with a thin blanket and a quilted coverlet made from pieces of old dresses, a narrow strip of red-and-white checked cloth hanging from the bed-rail, a damp, dusty tiled floor, an old bulging rosewood chest of drawers with twisted brass handles, a water jug in its basin with shaving things, shoes in a corner, a bedside table without door or marble top, a square walnut table, a shabby writing desk with the old man's hat on it, a straw-bottomed armchair and two chairs, and a small fireplace, very cold, no trace of fire. The only light is the candle Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn has set on the bedside table. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn, in his shirt, lies in the poor bed with the blanket pulled up to his chin, looking eagerly at the young man. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "걸어서 귀가(4336–4371), 문을 두드림(4371), 고리오 ‘en chemise’(4380), 방 4385–4404(불 없음 4398–4399), ‘posa sa chandelle sur la table de nuit’(4409–4410), ‘restant couvert jusqu'au menton’(4410–4411), ‘L'aspect de cette chambre donnait froid et serrait le cœur, elle ressemblait au plus triste logement d'une prison’(4406–4408).",
+  "s": []
+ },
+ {
+  "id": "pg0805",
+  "at": 5,
+  "to": 6,
+  "alt": "촛불 앞에서 가슴을 치며 ‘아버지가 되었을 때 나는 하느님을 알았소’",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.45
+  ],
+  "shots": {
+   "6": [
+    0.2,
+    0.05,
+    0.7,
+    0.65
+   ]
+  },
+  "scene": "The same freezing room, the single candle on the bedside table. old Goriot in 1819, a thin, stooping old man who looks over seventy, his face deeply wrinkled, his forehead furrowed, his jaw showing, his lower lip sagging, dull iron-grey eyes with red-rimmed lids, his unpowdered hair a dirty greenish grey, in a coarse chestnut-brown cloth frock coat, a goat-hair waistcoat, grey woollen trousers and a cheap calico shirt; his features plain and simply drawn has raised himself in the bed, one hand pressed on his chest, his face transfigured and shining with love as he speaks. Eugène de Rastignac, a slim, handsome young man of about twenty-one with a southern French face, a white complexion, black curly hair and blue eyes, now well dressed in new clothes from a good tailor: a well-cut dark frock coat fitted at the waist, a fine light waistcoat, a crisp white cravat, gloves and polished boots; his features plain and simply drawn sits on the straw chair close to the bed, moved. Draw only what is named; no other people. Closer view on the named figures, still showing the room around them.",
+  "check": "‘Ma vie, à moi, est dans mes deux filles’(4447–4448), ‘quand j'ai été père, j'ai compris Dieu’(4462), ‘Le père Goriot était sublime. Jamais Eugène ne l'avait pu voir illuminé par les feux de sa passion paternelle’(4477–4478), ‘Il fait froid ici pour vous’(4502–4503). 6문단은 고리오 얼굴로.",
+  "s": [
+   [
+    0.45,
+    0.35
+   ]
+  ]
+ }
+]
