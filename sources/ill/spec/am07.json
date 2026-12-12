@@ -1,0 +1,218 @@
+[
+ {
+  "id": "am0700",
+  "at": 0,
+  "to": 0,
+  "alt": "촛불 여섯 자루가 멀찍이 흩어진 높은 응접실, 난롯가 안락의자의 검은 옷 노부인",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening in the old marquise's high, wide salon: heavy grey-painted mouldings, faded tapestries, a bright Turkey carpet, a red silk screen with small children's portraits, half a dozen candles burning far apart in the gloom. Near the fire, in a deep armchair, sits the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie bends to shake her hand while Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie presents him; at the far end of the room the young Marquise de Bellegarde, Urbain's wife, a small, lively French lady of about thirty, at once ugly and pretty, with protuberant eyes, lips strangely red and dark hair dressed high, in a ball dress, plays a waltz at the piano. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "0": [
+    0.05,
+    0.2,
+    0.45,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "am0701",
+  "at": 1,
+  "to": 1,
+  "alt": "흰 장갑을 끼며 고개만 깊이 숙이는 위르뱅 — “저 노부인의 복사판이로군”",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Same salon: Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie stands very straight before the chimney-piece, drawing on a pair of white gloves, having bowed deeply without offering his hand; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie faces him; the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress in her armchair by the fire watches. Candlelight glints on Urbain's polished nails. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "1": [
+    0.48,
+    0.05,
+    0.85,
+    0.92
+   ]
+  }
+ },
+ {
+  "id": "am0702",
+  "at": 2,
+  "to": 2,
+  "alt": "흰 드레스에 푸른 망토, 금발에 다이아몬드를 꽂고 들어서는 클레르",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Same salon: Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair set with a dozen small diamonds, a long fair face of harmonious irregularity, clear grey eyes, in a white ball dress with bare shoulders under a blue mantle fastened with silver clasps enters through the tall doorway into the candlelight; the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress, from her armchair, looks at her sharply; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie turns with delight; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie rises. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "2": [
+    0.55,
+    0.05,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "am0703",
+  "at": 3,
+  "to": 3,
+  "alt": "모두 떠난 뒤 둘만 남은 응접실, 바닥을 보다 고개를 드는 늙은 후작 부인 — “얼마나요?”",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same salon later, emptied: only the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress in her armchair by the low fire and Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie on a chair before her; she has looked at the floor and now raises her cold blue eyes to him; the piano at the far end stands closed; the scattered candles burn lower. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "3": [
+    0.08,
+    0.18,
+    0.5,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0704",
+  "at": 4,
+  "to": 4,
+  "alt": "루브르 작은 방, 그리다 만 캔버스에 붉은 물감으로 십자를 긋는 노에미",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon, a small room of the Louvre off the long gallery of the Italian masters: Noémie Nioche, a young Parisian copyist of about twenty, with short, boyishly cropped dark-brown hair, a candid brow, a dimpled chin and dimpled hands, rather prominent expressive French eyes and a spot of colour in either cheek, in a plain dark-grey woollen day dress of 1868 and a small shawl sits at her easel, brush dipped in red paint, having drawn one great horizontal and one vertical daub across her unfinished canvas — a rough red cross; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat and Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat stand beside her; across the room two fashionable ladies with long silk trains look at a picture, seen from behind. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.28,
+    0.2,
+    0.7,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0705",
+  "at": 5,
+  "to": 5,
+  "alt": "루브르의 흰 돌계단을 천천히 내려가며 노에미를 평하는 발랑탱",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "One of the great white stone staircases of the Louvre: Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat walks slowly down beside Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, talking with an expressive hand; far below, at the foot of the stairs, M. Nioche, a little, shuffling old Frenchman with a glossy wig of an unnatural chestnut colour over a little meek, white, vacant face, small steel spectacles over which he peers, a scant ill-made black coat desperately brushed, darned grey gloves, highly polished boots and a rusty but shapely top hat carries his daughter's paint-box and walks out with Noémie Nioche, a young Parisian copyist of about twenty, with short, boyishly cropped dark-brown hair, a candid brow, a dimpled chin and dimpled hands, rather prominent expressive French eyes and a spot of colour in either cheek, in a plain dark-grey woollen day dress of 1868 and a small shawl (small figures, backs turned). Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.12,
+    0.6,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0706",
+  "at": 6,
+  "to": 6,
+  "alt": "저녁 식사 뒤 흡연실, 팔짱을 끼고 위르뱅을 바라보는 뉴먼 — “나는 당신과 결혼하는 게 아니잖소”",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening after a family dinner, a small smoking-room hung with old stamped leather and rusty trophies of arms: Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie stands before the fireplace with a cigar and a thin smile; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head, dense silky dark-brown hair, a short ironical nose, a delicate moustache curled up at the ends and quick light-brown eyes, in black evening dress with a white tie, cigarette in hand, has just burst out with the news; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie sits on a divan with his arms folded, looking straight at Urbain. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "6": [
+    0.2,
+    0.1,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0707",
+  "at": 7,
+  "to": 7,
+  "alt": "위르뱅의 팔에 손을 얹고 선 노부인 — “당신을 결코 좋아하지는 않을 거예요”",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small candle-lit boudoir off the salon: the old Marquise de Bellegarde, a small, very upright old lady of about seventy, English-born, with a white, delicate, aged face, a high forehead, a small mouth with narrow little lips and a pair of cold blue eyes that have kept the freshness of youth, a little black velvet hood tied under her chin and an old black cashmere shawl over a black silk dress stands very upright with one hand laid on the arm of Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie, facing Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie, saying her last word with perfect politeness; behind, through the open door, the head of the dim stone staircase where Valentin waits. Continuity (source X–XII): winter 1868–69. p0–p3 one evening in the old marquise's salon, Rue de l'Université: a high, wide room with heavy mouldings painted a dim grey on the upper walls and ceiling, faded tapestries, a bright Turkey carpet, a red silk screen hung with small portraits of children, lit only by half a dozen candles placed far apart, and a wood fire; the old marquise sits in a deep armchair near the fire all evening; the young marquise sits at the piano at the far end in a ball dress (p0–p2); Urbain comes in at p1 in evening dress, drawing on white gloves; Claire comes in at p2 dressed for a ball (white dress, blue mantle, diamonds); in p3 everyone has gone to the ball and only the old marquise and Newman remain. p4–p5 another afternoon in the Louvre (a small room off the long Italian gallery, then one of the great white stone staircases); Nioche is present only at the stair in p5. p6 evening, after a family dinner: a small smoking-room hung with old stamped leather and rusty trophies of arms; p7 the salon again, then the head of the stairs.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.12,
+    0.08,
+    0.55,
+    0.9
+   ]
+  }
+ }
+]

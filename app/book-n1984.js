@@ -351,10 +351,10 @@ scene:[
  {t:'#1f1d1a',fx:'',bgm:'hol_neptune'}
 ],
 tracks:{
- hol_mars:{t:"「행성」 중 「화성, 전쟁을 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_mars.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- hol_venus:{t:"「행성」 중 「금성, 평화를 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_venus.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- hol_saturn:{t:"「행성」 중 「토성, 노년을 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_saturn.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- hol_neptune:{t:"「행성」 중 「해왕성, 신비로운 자」",by:'홀스트',perf:'홀스트 지휘 · 1926년 녹음',src:'music/hol_neptune.mp4',url:'https://archive.org/details/1926-the-planets-holst-conducting-uk-columbia-13-sides-electric',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+ hol_mars:{t:"「행성」 중 「화성, 전쟁을 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 런던 교향악단 · 1923년 녹음',src:'music/hol_mars.mp4',url:'https://archive.org/details/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ hol_venus:{t:"「행성」 중 「금성, 평화를 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 런던 교향악단 · 1923년 녹음',src:'music/hol_venus.mp4',url:'https://archive.org/details/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ hol_saturn:{t:"「행성」 중 「토성, 노년을 가져오는 자」",by:'홀스트',perf:'홀스트 지휘 런던 교향악단 · 1923년 녹음',src:'music/hol_saturn.mp4',url:'https://archive.org/details/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
+ hol_neptune:{t:"「행성」 중 「해왕성, 신비로운 자」",by:'홀스트',perf:'홀스트 지휘 런던 교향악단 · 1923년 녹음',src:'music/hol_neptune.mp4',url:'https://archive.org/details/1923-the-planets-holst-acoustic-vresion-with-marching-song-holst-conducting-uk-c',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
 },
 banner:'img/ne0101.webp',feature:1,
 art:'그림: 본문 장면에 맞춰 AI 이미지 생성기로 그린 뒤 1930년대 영국 컬러 리놀륨 판화처럼 다시 찍은 삽화',

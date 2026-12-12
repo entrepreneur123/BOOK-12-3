@@ -1,0 +1,191 @@
+[
+ {
+  "id": "am0900",
+  "at": 0,
+  "to": 0,
+  "alt": "담배 연기 자욱한 카페 드 라 파트리, 뜨거운 펀치를 젓는 노인과 우아해진 노에미",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon in a small Paris café full of tobacco smoke, small marble tables: in the corner M. Nioche, a little, shuffling old Frenchman with a glossy wig of an unnatural chestnut colour over a little meek, white, vacant face, small steel spectacles over which he peers, a scant ill-made black coat desperately brushed, darned grey gloves, highly polished boots and a rusty but shapely top hat stirs a deep glass of hot punch; opposite him sits Noémie Nioche, a young Parisian woman of about twenty with short dark-brown hair under a small elegant hat, a dimpled chin and rather prominent expressive French eyes, now dressed in an expensive but quiet dark costume with flounces, a fur-trimmed jacket buttoned to the chin and a fur muff with a glass of Madeira, looking prettier and more respectable than before; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat has just come in at the door held by a waiter in a white apron. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.3,
+    0.2,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0901",
+  "at": 1,
+  "to": 1,
+  "alt": "딸이 나간 뒤 빈 잔 바닥만 보는 니오슈 씨 — “나는 그 애가 미워요!”",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same corner table after Noémie has gone (her skirt just vanishing through the café door in the background): M. Nioche, a little, shuffling old Frenchman with a glossy wig of an unnatural chestnut colour over a little meek, white, vacant face, small steel spectacles over which he peers, a scant ill-made black coat desperately brushed, darned grey gloves, highly polished boots and a rusty but shapely top hat sits with his elbows on the marble table and his fingers pressed to his ears, staring into the bottom of his empty glass; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat sits opposite, grave. Smoke hangs in the air. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.1,
+    0.18,
+    0.5,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0902",
+  "at": 2,
+  "to": 2,
+  "alt": "거울 틀에 꽂힌 초대장, 손에 머리를 괴고 한숨짓는 발랑탱 — “나는 슬퍼요”",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late night in Newman's gilded drawing-room: a large white invitation card (blank) is stuck in the gilt frame of the mirror over the chimney; the fire blazes high — Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat has just thrown on two more logs; Valentin de Bellegarde, a French count in his middle thirties, below the middle height, robust and agile, with a round head high above the ears, a crop of dense, silky dark-brown hair, a broad low forehead, a short ironical nose, a delicate moustache curled up at the ends, quick light-brown eyes and a lively, frank smile, in an elegant dark frock coat sits in an armchair with his head on his hand, sighing. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "2": [
+    0.42,
+    0.2,
+    0.88,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0903",
+  "at": 3,
+  "to": 3,
+  "alt": "가장 행복한 열흘, 날마다 마주 앉은 클레르의 진지한 얼굴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Bright winter daylight in Claire's sitting-room: Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair, a wide forehead, a long fair face of harmonious irregularity, clear grey eyes, in a long plain dove-grey silk dress of 1868 sits by the window with grave eyes, answering Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, a flat jaw and sinewy neck, in a well-cut dark frock coat with an exposed white shirt-front and a sky-blue cravat, who sits near her, happy, leaning forward. Flowers on the table. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.45,
+    0.12,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "am0904",
+  "at": 4,
+  "to": 4,
+  "alt": "27일 밤 무도회, 진홍 드레스에 은빛 달을 흩뿌린 젊은 후작 부인 — “달빛 아래의 살인이죠”",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night of the ball in the Bellegarde house: a blaze of wax candles in crystal chandeliers in a suite of high grey-and-gold salons. In the right foreground the young Marquise de Bellegarde, Urbain's wife, a small, lively French lady of about thirty, at once ugly and pretty, with protuberant eyes, lips strangely red and dark hair dressed high, in an audacious dress of crimson crape strewn with silver crescent and full moons and a little silver dagger in her hair, laughs; beside her Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie walks on the arm of Urbain, Marquis de Bellegarde, a tall Frenchman of over fifty with a fine, perpendicular, majestic bearing, a long lean face, a high-bridged nose, small opaque eyes, fair glossy side-whiskers, a large dimple in the middle of his handsome clean-shaved chin and polished nails, in black evening dress with a white tie; in the middle distance the old Marquise de Bellegarde, a small, very upright old lady of about seventy with a white, delicate, aged face, a high forehead, narrow little lips and cold blue eyes, in a purple silk gown with fine old lace at the neck and wrists, like an old lady painted by Van Dyck receives guests and Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair set with small diamonds, a long fair face of harmonious irregularity, clear grey eyes, in a plain white ball dress with bare shoulders stands quietly; in the farthest room the Duchess (Madame d'Outreville), a monumentally stout, imperturbably serene French grande dame of about sixty with a triple chin and small piercing eyes, in a low-cut ball gown with an immense circumference of satin petticoat and a nodding, twinkling tiara of plumes and gems sits enthroned with a semicircle of gentlemen in black before her. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.35,
+    0.12,
+    0.9,
+    0.92
+   ]
+  }
+ },
+ {
+  "id": "am0905",
+  "at": 5,
+  "to": 5,
+  "alt": "소파에서 디프미어 경에게 열심히 말하던 늙은 후작 부인 — “누구도 잊지 못할 밤”",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the first salon, candlelit: the old Marquise de Bellegarde, a small, very upright old lady of about seventy with a white, delicate, aged face, a high forehead, narrow little lips and cold blue eyes, in a purple silk gown with fine old lace at the neck and wrists, like an old lady painted by Van Dyck sits on a sofa, having been talking earnestly to Lord Deepmere, a small, meagre English nobleman of about thirty-three with a bald head, a short nose, round, candid blue eyes and a few small pimples on his chin, in a dark frock coat in black evening dress with a white tie, who sits beside her with his hands in his pockets and his feet thrust out, looking at the toes of his shoes, his colour changing; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie approaches and she rises to take his arm. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.18,
+    0.62,
+    0.88
+   ]
+  }
+ },
+ {
+  "id": "am0906",
+  "at": 6,
+  "to": 6,
+  "alt": "겨울 별빛 드는 작은 온실, 장갑을 비틀어 쥔 디프미어 경과 흰옷의 클레르",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small conservatory on the ground floor at the end of the night: palms and potted plants, the garden end a clear glass wall with winter stars beyond; Claire de Cintré, a French widow of twenty-five, tall and moulded in long lines, rather thin, with thick fair hair set with small diamonds, a long fair face of harmonious irregularity, clear grey eyes, in a plain white ball dress with bare shoulders stands very still, pale; Lord Deepmere, a small, meagre English nobleman of about thirty-three with a bald head, a short nose, round, candid blue eyes and a few small pimples on his chin, in a dark frock coat, red in the face, twists his gloves like a rope as he goes out; Christopher Newman, a tall American of thirty-six, long, lean and muscular, with straight, rather dry brown hair, a brown complexion, a bold well-marked arched nose, clear cold grey eyes, a rather abundant brown moustache and an otherwise clean-shaved face, in black evening dress with a white waistcoat and white tie has just come in; at the door Mrs. Bread, a tall, straight, elderly English lady's-maid of about sixty-five, dressed in black with a black apron and a plain white cap of English make, a pale, decent, depressed-looking face with a certain venerable rosiness in the cheeks, and clear, dull English eyes waits holding a white shawl. Continuity (source XV–XVI): late winter 1869. p0–p1 an afternoon in the Café de la Patrie at the corner of the Rue St-Roch: tobacco smoke, small marble tables, a waiter in a white apron; Nioche in his glossy wig with a deep glass of hot punch, Noémie newly and expensively dressed (fur jacket, muff) with a glass of Madeira. p2 late at night in Newman's gilded drawing-room: a large invitation card (blank, no lettering) stuck in the frame of the mirror, a blazing fire. p3 daylight in Claire's sitting-room. p4–p6 the night of the 27th, the Bellegardes' ball in the Rue de l'Université: torches in the court, a crimson carpet in the vestibule, the yellowed nymph peeping from among potted plants at the head of the stair; the salons blaze with wax candles; about twenty grand guests; the old marquise in purple with fine laces, Claire in white, the young marquise in crimson crape strewn with silver moons and a silver dagger in her hair, Newman, Urbain, Valentin and Lord Deepmere in black evening dress; p6 in a small conservatory on the ground floor whose garden end is clear glass, winter starlight outside; Mrs. Bread brings a white shawl.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.38,
+    0.12,
+    0.75,
+    0.9
+   ]
+  }
+ }
+]
