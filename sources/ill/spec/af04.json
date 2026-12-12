@@ -1,0 +1,146 @@
+[
+ {
+  "id": "af0400",
+  "at": 0,
+  "to": 0,
+  "alt": "풀 베는 기계를 끄는 복서와 클로버, 그 뒤를 따라 걸으며 지시하는 돼지",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A hayfield in high summer. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose and Clover, a stout motherly chestnut cart-mare past her prime with great hairy feathered hoofs and no white stripe on her face pull a horse-drawn mowing machine round the field, with no bits or reins; a pig walks behind them giving directions. Ducks and hens toil to and fro in the sun carrying single wisps of hay in their beaks. Haycocks in the distance. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0401",
+  "at": 1,
+  "to": 1,
+  "alt": "남보다 일찍 일어나 가장 힘든 일을 하는 복서, 그 곁에서 우는 수탉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Early dawn on the farm, pale sky. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose alone pulls a heavily loaded farm cart up a slope with all his strength; a cockerel stands crowing on a gate post nearby. No other animals yet. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0402",
+  "at": 2,
+  "to": 2,
+  "alt": "존스 시절과 똑같이 느리고 고집스럽게 일하는 늙은 당나귀 벤저민",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A field on a summer afternoon. Benjamin, an old grey donkey with a long muzzle plods slowly and steadily pulling a small light cart along a field edge. Behind him, far off, Mollie, a pretty white mare with red ribbons plaited into her white mane wanders away from the work towards the yard. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0403",
+  "at": 3,
+  "to": 3,
+  "alt": "일요일 아침 깃대에 오른 초록 깃발, 흰 발굽과 뿔",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A Sunday morning in the farmhouse garden. A plain green flag painted with a simple white hoof and a white horn flies from a tall wooden flagstaff. Below it the farm animals gather and then file towards the big barn: horses, cows, sheep, pigs, hens. No lettering anywhere. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0404",
+  "at": 4,
+  "to": 4,
+  "alt": "흙 위에 발굽으로 글자를 긁어 놓고 다음 글자를 떠올리려 애쓰는 복서",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "An evening in the farmyard. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose stands with his ears back, staring down at four rough marks he has scratched in the dust with his great hoof, trying hard to remember what comes next. Nearby Muriel, a white goat reads a scrap of old newspaper to a few animals (the paper shows only grey scribble, no readable words). Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0405",
+  "at": 5,
+  "to": 5,
+  "alt": "들판에 엎드려 지치지도 않고 매애거리는 양들, 멀리 금언이 더 크게 쓰인 헛간 벽",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A summer field: a flock of sheep lie in the grass all bleating together with heads raised. In the distance the black end wall of the big barn with white painted marks on it (not readable). Wide pale sky. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0406",
+  "at": 6,
+  "to": 6,
+  "alt": "어미에게서 떼어 낸 강아지 아홉 마리를 다락으로 데려가는 나폴레옹",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside a dim harness-room with old leather harness hanging on pegs. Napoleon, a large, rather fierce-looking black Berkshire boar with white feet and a white blaze on his face stands at the foot of a wooden ladder leading up to a dark loft hatch; nine small sturdy puppies climb or are pushed up the ladder into the loft. Two mother dogs stand watching from the doorway. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0407",
+  "at": 7,
+  "to": 7,
+  "alt": "바람에 떨어진 사과가 흩어진 과수원, 깡충거리며 설명하는 스퀼러",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "An orchard in late summer with windfall apples scattered in the grass. Squealer, a small fat pink-and-white pig with very round cheeks and small twinkling eyes skips from side to side and whisks his tail as he talks to a group of uneasy animals — cows, sheep, hens, a horse. In the background other pigs gather apples into a heap. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0408",
+  "at": 8,
+  "to": 8,
+  "alt": "돼지들만 먹는 우유와 사과",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside the harness-room, which the pigs use as their headquarters: several pigs eat from a trough of mash mixed with milk and a heap of apples. In the open doorway a few other animals — a cart-horse, a sheep, a hen — look in and then turn away. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

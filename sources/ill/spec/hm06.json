@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hm0600",
+  "at": 0,
+  "to": 1,
+  "alt": "반갑게 맞으면서도 두 친구를 살피는 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle room with a window onto grey sky. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) greets two young courtiers in plain good clothes with outstretched hands, but his eyes search their faces.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0602",
+  "at": 2,
+  "to": 2,
+  "alt": "성에 도착한 떠돌이 배우들을 맞는 햄릿, 대사를 읊으며 눈물짓는 배우",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The castle hall. A small troupe of travelling players with bundles, costumes and a drum has arrived; one older player stands declaiming with arms raised and tears in his eyes; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) watches him intently; Polonius (an old counsellor with a grey beard and a long dark gown) at one side.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0603",
+  "at": 3,
+  "to": 3,
+  "alt": "배우 한 사람을 붙들고 은밀히 부탁하는 햄릿",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A corner of the hall. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) leans close to an older travelling player, speaking low, one hand on his shoulder. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0604",
+  "at": 4,
+  "to": 5,
+  "alt": "모두 떠난 방에서 홀로 자신을 꾸짖다가 계획을 떠올리는 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "An empty castle room at dusk, the players' drum and a costume left on a bench. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, standing with one fist clenched, his face turned towards the window as a thought comes to him. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

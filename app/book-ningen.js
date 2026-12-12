@@ -329,36 +329,35 @@ scene:[
  {t:'#16181c',fx:'',bgm:'d958b'},
  {t:'#1a1a1c',fx:'',bgm:'d958b'},
  {t:'#1c1a17',fx:'',bgm:'d784b'},
- {t:'#1d1712',fx:'',bgm:'lv18d'},
- {t:'#13202a',fx:'',bgm:'k421a'},
- {t:'#1a1820',fx:'',bgm:'lv18d'},
+ {t:'#1d1712',fx:'',bgm:'nn_noct27'},
+ {t:'#13202a',fx:'',bgm:'nn_noct48'},
+ {t:'#1a1820',fx:'',bgm:'nn_noct72'},
  {t:'#0f1b26',fx:'',bgm:'d959b'},
  {t:'#1b1916',fx:'',bgm:'d784b'},
  {t:'#1a1d1a',fx:'',bgm:'d958b'},
- {t:'#201913',fx:'',bgm:'k465b'},
- {t:'#16161f',fx:'',bgm:'k421a'},
+ {t:'#201913',fx:'',bgm:'nn_noct27'},
+ {t:'#16161f',fx:'',bgm:'nn_noct48'},
  {t:'#1a1d22',fx:'',bgm:'d959b'},
- {t:'#141a18',fx:'',bgm:'pat4'},
+ {t:'#141a18',fx:'',bgm:'nn_noct72'},
  {t:'#1b1a17',fx:'',bgm:'d958b'}
 ],
-/* 음악: Musopen이 2012년 후원 모금으로 녹음해 퍼블릭 도메인으로 내놓은 실제 연주(archive.org 'MusopenCollectionAsFlac', Public Domain Mark 1.0).
+/* 음악: Musopen이 퍼블릭 도메인으로 내놓은 실제 연주(archive.org, 슈베르트는 Public Domain Mark 1.0, 쇼팽 야상곡은 CC0 1.0).
    원작에는 곡 이름이 나오지 않는다(후기의 ‘레코드의 바이올린 소리’뿐). 그래서 ‘요조가 들은 곡’이 아니라 수기의 결에 맞춰 골랐다:
    혼자 쓰는 고백에는 피아노 한 대의 느린 악장(슈베르트 D.958·D.959는 1828년 그가 세상을 떠나기 몇 달 전에 쓴 소나타, D.784는 1823년 2월),
-   익살 뒤의 불안에는 단조의 현악(모차르트 K.421, 베토벤 「라 말린코니아」), 마지막 수기에는 차이콥스키 「비창」의 끝 악장.
+   익살 뒤의 불안과 마지막 수기에는 쇼팽의 야상곡(Op.27-1·48-1·72-1). 12-11 사용자 지시로 다른 책과 겹치던 현악·「비창」은 뺐다.
    출처·md5·음량 처리는 sources/music.json. 장면(scene[i].bgm)이 장마다 곡을 고른다. */
 tracks:{
- d958b:{t:"피아노 소나타 다단조 D.958 2악장 아다지오",by:'슈베르트',perf:'Paul Pitman',src:'music/d958b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- d959b:{t:"피아노 소나타 가장조 D.959 2악장 안단티노",by:'슈베르트',perf:'Paul Pitman',src:'music/d959b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- d784b:{t:"피아노 소나타 가단조 D.784 2악장 안단테",by:'슈베르트',perf:'Paul Pitman',src:'music/d784b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- pat4:{t:"교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소",by:'차이콥스키',perf:'Czech National Symphony Orchestra',src:'music/pat4.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- lv18d:{t:"현악 사중주 6번 4악장 「라 말린코니아(우울)」",by:'베토벤',perf:'Musopen String Quartet',src:'music/lv18d.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k421a:{t:"현악 사중주 15번 라단조 1악장 알레그로 모데라토",by:'모차르트',perf:'Musopen String Quartet',src:'music/k421a.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'},
- k465b:{t:"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레",by:'모차르트',perf:'Musopen String Quartet',src:'music/k465b.mp4',url:'https://archive.org/details/MusopenCollectionAsFlac',lic:'퍼블릭 도메인(Public Domain Mark 1.0)'}
+ d958b:{"t": "피아노 소나타 다단조 D.958 2악장 아다지오", "by": "슈베르트", "perf": "Paul Pitman", "src": "music/d958b.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ d959b:{"t": "피아노 소나타 가장조 D.959 2악장 안단티노", "by": "슈베르트", "perf": "Paul Pitman", "src": "music/d959b.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ d784b:{"t": "피아노 소나타 가단조 D.784 2악장 안단테", "by": "슈베르트", "perf": "Paul Pitman", "src": "music/d784b.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ nn_noct48:{"t": "야상곡 다단조 Op.48-1", "by": "쇼팽", "perf": "Musopen 녹음(피아노)", "src": "music/nn_noct48.mp4", "url": "https://archive.org/details/musopen-chopin-complete-works-flac", "lic": "퍼블릭 도메인(CC0 1.0)"},
+ nn_noct27:{"t": "야상곡 올림다단조 Op.27-1", "by": "쇼팽", "perf": "Luke Faulkner", "src": "music/nn_noct27.mp4", "url": "https://archive.org/details/musopen-chopin-complete-works-flac", "lic": "퍼블릭 도메인(CC0 1.0)"},
+ nn_noct72:{"t": "야상곡 마단조 Op.72-1(유작)", "by": "쇼팽", "perf": "Musopen 녹음(피아노)", "src": "music/nn_noct72.mp4", "url": "https://archive.org/details/musopen-chopin-complete-works-flac", "lic": "퍼블릭 도메인(CC0 1.0)"}
 },
 playlists:[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요. 슈베르트의 피아노 소나타 느린 악장, 모차르트·베토벤의 현악 사중주, 차이콥스키 「비창」의 끝 악장.',cover:'@1'},
- {id:'piano',t:'피아노 한 대의 고백',d:'슈베르트 피아노 소나타의 느린 악장 셋. D.958과 D.959는 그가 세상을 떠난 1828년, 마지막 몇 달 사이에 썼고 D.784는 1823년 2월에 썼어요.',cover:'@2',tracks:['d784b','d958b','d959b']},
- {id:'last',t:'마지막 수기',d:'단조의 현악 사중주와 차이콥스키 교향곡 6번 「비창」의 끝 악장 아다지오 라멘토소. 「비창」은 1893년 차이콥스키가 직접 초연을 지휘했고, 그는 아흐레 뒤 세상을 떠났어요.',cover:'@12',tracks:['k421a','lv18d','pat4']}
+ {"id": "scene", "t": "장면 따라 듣기", "d": "장이 바뀌면 곡도 바뀌어요. 슈베르트 피아노 소나타의 느린 악장과 쇼팽의 야상곡, 피아노 한 대로만 골랐어요.", "cover": "@1"},
+ {"id": "piano", "t": "피아노 한 대의 고백", "d": "슈베르트 피아노 소나타의 느린 악장 셋. D.958과 D.959는 그가 세상을 떠난 1828년, 마지막 몇 달 사이에 썼고 D.784는 1823년 2월에 썼어요.", "cover": "@2", "tracks": ["d784b", "d958b", "d959b"]},
+ {"id": "last", "t": "밤의 노래", "d": "쇼팽의 야상곡(녹턴) 세 곡. 마단조 Op.72-1은 쇼팽이 젊은 시절에 쓴 곡으로, 그가 세상을 떠난 뒤인 1855년에 출판됐어요.", "cover": "@12", "tracks": ["nn_noct27", "nn_noct48", "nn_noct72"]}
 ],
 plSub:'실제 연주 녹음(피아노·현악·관현악), 장면에 맞춰',
 banner:'img/nn1104.webp',feature:11,

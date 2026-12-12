@@ -1,0 +1,116 @@
+[
+ {
+  "id": "kf0100",
+  "at": 0,
+  "to": 0,
+  "alt": "비 오는 새벽, 흐트러진 이불이 덮인 좁은 침대. 그 아래 무엇이 있는지는 보이지 않는다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Early grey morning in Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors. The narrow bed in the foreground with the blanket heaped high over a large hidden shape and about to slide off; nothing beneath it is visible. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0101",
+  "at": 1,
+  "to": 1,
+  "alt": "탁자 위 풀어 헤친 옷감 견본, 그 위 벽의 금빛 액자 속 모피 귀부인 그림",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: close view of the table with unpacked bolts and swatches of cloth samples, and above it on the wall the small picture in a gilt frame of a lady sitting upright in a fur hat and fur boa holding a heavy fur muff towards the viewer. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0102",
+  "at": 2,
+  "to": 2,
+  "alt": "흐린 아침, 빗방울이 창틀 함석판을 두드리는 그레고르 방의 창문",
+  "tr": "fade",
+  "fx": "rain",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The single window of Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors on a dull rainy morning, raindrops striking the tin sill outside, the narrow street beyond grey. Seen from low down near the bed. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "rain"
+ },
+ {
+  "id": "kf0103",
+  "at": 3,
+  "to": 4,
+  "alt": "기차역 플랫폼과 여관방, 날마다 길 위에 있는 외판원의 삶을 떠올리는 장면",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A memory picture: a small provincial railway platform at dawn with a waiting train and a lone travelling salesman in a bowler hat and overcoat carrying a heavy sample case, seen from behind and far away. Bleak, early light. Only this one man.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0105",
+  "at": 5,
+  "to": 5,
+  "alt": "장롱 위에서 째깍거리는 자명종, 바늘은 여섯 시 반을 넘어가고 있다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of a plain old alarm clock with two bells standing on top of a wooden wardrobe chest in Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, its hands showing about half past six. Grey morning light. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0106",
+  "at": 6,
+  "to": 7,
+  "alt": "어둑한 복도 쪽에서 본 그레고르 방의 닫힌 문, 문 앞에서 조심스럽게 두드리는 어머니",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dim hallway of a middle-class flat of about 1912: a closed wooden bedroom door; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) stands close to it and knocks gently with one knuckle, her head bowed to listen. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the mother.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "hm0200",
+  "at": 0,
+  "to": 1,
+  "alt": "엘시노어 성 알현실, 왕좌에 앉은 새 왕과 왕비 앞에 늘어선 신하들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A great hall of state in a medieval Danish castle, tall windows, banners. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) sits on the throne beside Queen Gertrude (a queen in middle age, in a long gown with a crown), speaking to the assembled courtiers; Polonius (an old counsellor with a grey beard and a long dark gown) stands near the throne and Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) bows before the king.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0202",
+  "at": 2,
+  "to": 3,
+  "alt": "화려한 궁정 가운데 홀로 검은 상복을 입고 서 있는 햄릿과, 그를 타이르는 왕비",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same hall of state. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands apart, eyes lowered, while Queen Gertrude (a queen in middle age, in a long gown with a crown) leans towards him from beside the throne, pleading; King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) watches from the throne. Courtiers blurred in the background.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0204",
+  "at": 4,
+  "to": 4,
+  "alt": "왕좌에서 손을 내밀며 햄릿에게 이곳에 남으라고 이르는 왕",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The hall of state. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), standing before the throne, holds out a hand to Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), who stands stiffly with his head bowed; Queen Gertrude (a queen in middle age, in a long gown with a crown) beside the king.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0205",
+  "at": 5,
+  "to": 5,
+  "alt": "모두가 떠난 텅 빈 알현실에 홀로 남은 검은 옷의 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The empty hall of state after everyone has gone, the throne vacant, a long cold shaft of daylight across the floor. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, sunk on a bench with his head in his hand. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0206",
+  "at": 6,
+  "to": 7,
+  "alt": "알현실 한쪽에서 호레이쇼와 두 보초에게 아버지의 유령 이야기를 듣는 햄릿",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A corner of the castle hall by a window. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) grips the arm of Horatio (a plain young scholar in a simple dark gown, no ornaments), listening intently; two sentries in cloaks stand a little behind them. Plain stone walls.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

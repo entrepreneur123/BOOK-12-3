@@ -1,0 +1,98 @@
+[
+ {
+  "id": "af0500",
+  "at": 0,
+  "to": 0,
+  "alt": "비둘기들이 이웃 농장으로 날아가고, 폭스우드의 필킹턴 씨는 낚시를 한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A neglected old English farm overgrown with woodland, its pastures worn out and its hedges ragged. By a stream at its edge Mr. Pilkington, an easy-going English gentleman farmer in country tweeds sits fishing with a rod. High overhead a flight of pigeons flies on across the fields. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0501",
+  "at": 1,
+  "to": 1,
+  "alt": "막을 수 없는 노래: 산울타리의 검은지빠귀, 느릅나무의 비둘기",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The English countryside in late summer: blackbirds sing in a hedgerow, pigeons coo in tall elm trees, and beyond them a village smithy with a blacksmith pausing at his anvil, listening uneasily. In the field a bull lowers its head, and a few sheep push through a hedge. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0502",
+  "at": 2,
+  "to": 2,
+  "alt": "몽둥이를 든 사내들과 총을 든 존스가 수레길을 올라오고, 거위들이 장딴지를 쪼는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "October on the farm, the corn cut and stacked. Up the cart-track from the five-barred gate come about ten men carrying sticks, Mr. Jones, a heavy middle-aged English farmer in shirt-sleeves and waistcoat marching ahead with a shotgun. Pigeons wheel low over their heads; geese rush out from behind the hedge pecking at the men's legs. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0503",
+  "at": 3,
+  "to": 3,
+  "alt": "뒷다리로 일어서 쇠 박은 발굽을 휘두르는 복서, 달아나는 사내들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The farmyard in confusion during a fight: Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose rears up on his hind legs like a stallion, striking out with his great iron-shod hoofs; men drop their sticks and run; a young stable-lad lies face down in the mud. Snowball, a lively, quick, lean young white boar, with streaks of blood on his back, charges at a farmer who falls into a dung heap, his gun flying from his hands. Cows and sheep chase the other men. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0504",
+  "at": 4,
+  "to": 4,
+  "alt": "진흙 속에 엎어진 마구간 소년을 발굽으로 뒤집어 보려는 복서",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "The muddy farmyard after the fight, quiet now. Boxer, an enormous dark-brown cart-horse nearly eighteen hands high with a black mane, a long black tail, great hairy feathered hoofs and a white stripe down his nose stands with head lowered, gently pawing with one hoof at a stable-lad who lies face down in the mud, trying to turn him over. Beside them Snowball, a lively, quick, lean young white boar, with blood on his back, speaks sharply. No other people. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "af0505",
+  "at": 5,
+  "to": 5,
+  "alt": "죽은 양의 무덤에 산사나무를 심고 깃발을 올린 동물들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A small new grave at the edge of a field with a young hawthorn bush planted on it. The animals stand round it solemnly; the green flag with the white hoof and horn flies on its flagstaff nearby, and an old shotgun stands propped at the foot of the flagstaff like a little cannon. Wide view, the figures not too large in the picture.",
+  "check": ""
+ }
+]

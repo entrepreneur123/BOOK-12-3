@@ -297,26 +297,20 @@ after:{
   '단테가 만난 영혼들 가운데 가장 이해되는 사람, 가장 이해되지 않는 사람은 누구였나요?'
  ]
 },
-scene:[{t:'#1b1a20',bgm:'k465a'},{t:'#14171c',bgm:'k465a'},{t:'#18141a',bgm:'k421a'},{t:'#1a1420',bgm:'men3'},{t:'#21140f',bgm:'men2'},{t:'#141a14',bgm:'lv18d'},{t:'#22160d',bgm:'men4'},{t:'#121a22',bgm:'pat4'},{t:'#1b2530',bgm:'lark'},{t:'#24211b',bgm:'k421b'},{t:'#2a1d16',bgm:'k465b'},{t:'#2b2c35',bgm:'lv18b'},{t:'#33221a',bgm:'bor1b'},{t:'#35322a',bgm:'suk'}],
+scene:[{t:'#1b1a20',bgm:'dc_tragic'},{t:'#14171c',bgm:'dc_tragic'},{t:'#18141a',bgm:'dc_br4d'},{t:'#1a1420',bgm:'dc_br4b'},{t:'#21140f',bgm:'dc_br4d'},{t:'#141a14',bgm:'dc_tragic'},{t:'#22160d',bgm:'dc_br4d'},{t:'#121a22',bgm:'dc_br4b'},{t:'#1b2530',bgm:'dc_br1b'},{t:'#24211b',bgm:'dc_br4b'},{t:'#2a1d16',bgm:'dc_br1b'},{t:'#2b2c35',bgm:'dc_br3b'},{t:'#33221a',bgm:'dc_ital2'},{t:'#35322a',bgm:'dc_ital1'}],
 tracks:{
- k465a:{"t":"현악 사중주 19번 「불협화음」 1악장 아다지오–알레그로","by":"모차르트","perf":"Musopen String Quartet","src":"music/k465a.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- k421a:{"t":"현악 사중주 15번 라단조 1악장 알레그로 모데라토","by":"모차르트","perf":"Musopen String Quartet","src":"music/k421a.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- men3:{"t":"현악 사중주 6번 바단조 3악장 아다지오","by":"멘델스존","perf":"Musopen String Quartet","src":"music/men3.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- men2:{"t":"현악 사중주 6번 바단조 2악장 알레그로 아사이","by":"멘델스존","perf":"Musopen String Quartet","src":"music/men2.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- lv18d:{"t":"현악 사중주 6번 4악장 「라 말린코니아(우울)」","by":"베토벤","perf":"Musopen String Quartet","src":"music/lv18d.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- men4:{"t":"현악 사중주 6번 바단조 4악장 피날레: 알레그로 몰토","by":"멘델스존","perf":"Musopen String Quartet","src":"music/men4.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- pat4:{"t":"교향곡 6번 나단조 「비창」 4악장 아다지오 라멘토소","by":"차이콥스키","perf":"Czech National Symphony Orchestra","src":"music/pat4.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- lark:{"t":"현악 사중주 「종달새」 2악장 아다지오 칸타빌레","by":"하이든","perf":"Musopen String Quartet","src":"music/lark.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- k421b:{"t":"현악 사중주 15번 라단조 2악장 안단테","by":"모차르트","perf":"Musopen String Quartet","src":"music/k421b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- k465b:{"t":"현악 사중주 19번 「불협화음」 2악장 안단테 칸타빌레","by":"모차르트","perf":"Musopen String Quartet","src":"music/k465b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- lv18b:{"t":"현악 사중주 6번 내림나장조 2악장 아다지오 마 논 트로포","by":"베토벤","perf":"Musopen String Quartet","src":"music/lv18b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- bor1b:{"t":"현악 사중주 1번 2악장 안단테 콘 모토","by":"보로딘","perf":"Musopen String Quartet","src":"music/bor1b.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"},
- suk:{"t":"옛 체코 코랄 「성 바츨라프」에 의한 명상","by":"수크","perf":"Musopen String Quartet","src":"music/suk.mp4","url":"https://archive.org/details/MusopenCollectionAsFlac","lic":"퍼블릭 도메인(Public Domain Mark 1.0)"}
+ dc_tragic:{"t": "「비극적 서곡」 Op.81", "by": "브람스", "perf": "Czech National Symphony Orchestra", "src": "music/dc_tragic.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dc_br4d:{"t": "교향곡 4번 마단조 Op.98 4악장", "by": "브람스", "perf": "Czech National Symphony Orchestra", "src": "music/dc_br4d.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dc_br4b:{"t": "교향곡 4번 마단조 Op.98 2악장", "by": "브람스", "perf": "Czech National Symphony Orchestra", "src": "music/dc_br4b.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dc_br1b:{"t": "교향곡 1번 다단조 Op.68 2악장", "by": "브람스", "perf": "Czech National Symphony Orchestra", "src": "music/dc_br1b.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dc_br3b:{"t": "교향곡 3번 바장조 Op.90 2악장", "by": "브람스", "perf": "Czech National Symphony Orchestra", "src": "music/dc_br3b.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dc_ital2:{"t": "교향곡 4번 가장조 「이탈리아」 Op.90 2악장", "by": "멘델스존", "perf": "Czech National Symphony Orchestra", "src": "music/dc_ital2.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"},
+ dc_ital1:{"t": "교향곡 4번 가장조 「이탈리아」 Op.90 1악장", "by": "멘델스존", "perf": "Czech National Symphony Orchestra", "src": "music/dc_ital1.mp4", "url": "https://archive.org/details/MusopenCollectionAsFlac", "lic": "퍼블릭 도메인(Public Domain Mark 1.0)"}
 },
 playlists:[
- {id:'scene',t:'장면 따라 듣기',d:'장이 바뀌면 곡도 바뀌어요.',cover:'@1'},
- {id:'dark',t:'어둠 속의 현악',d:'지옥편의 어두운 장들에 맞춘 곡.',cover:'@3',tracks:['k465a','k421a','men3','men2','lv18d','men4','pat4']},
- {id:'light',t:'빛을 향해',d:'연옥과 천국의 느린 곡.',cover:'@11',tracks:['lark','k421b','k465b','lv18b','bor1b','suk']}
+ {"id": "scene", "t": "장면 따라 듣기", "d": "장이 바뀌면 곡도 바뀌어요. 지옥은 브람스의 어두운 곡, 연옥은 브람스 교향곡의 느린 악장, 천국은 브람스 교향곡 3번과 멘델스존 「이탈리아」 교향곡.", "cover": "@1"},
+ {"id": "dark", "t": "어둠 속의 관현악", "d": "지옥편의 어두운 장들에 맞춘 곡. 브람스 교향곡 4번의 끝 악장은 여덟 마디 주제를 서른 번 변주하며 쌓아 가는 파사칼리아예요.", "cover": "@3", "tracks": ["dc_tragic", "dc_br4d"]},
+ {"id": "light", "t": "빛을 향해", "d": "연옥과 천국의 곡. 멘델스존은 1830~31년 이탈리아를 여행하며 「이탈리아」 교향곡을 구상했어요.", "cover": "@11", "tracks": ["dc_br4b", "dc_br1b", "dc_br3b", "dc_ital2", "dc_ital1"]}
 ],
 authorShort:'단테',
 banner:'img/dc0102.webp',feature:1,

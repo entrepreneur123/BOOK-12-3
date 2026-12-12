@@ -1,0 +1,112 @@
+[
+ {
+  "id": "hm0100",
+  "at": 0,
+  "to": 0,
+  "alt": "한밤의 엘시노어 성 망루, 어둠 속에서 창을 든 두 보초가 서로를 부른다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; midnight, bitter cold. Two sentries with partisans (long spears), in cloaks and simple helmets, face each other warily on the walkway, one just arriving up the stair. Deep darkness, a few cold stars, the sea below. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "hm0101",
+  "at": 1,
+  "to": 1,
+  "alt": "보초 곁으로 올라온 두 사람, 망루에 걸터앉아 지난밤 이야기를 듣는 학자 호레이쇼",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; midnight. Horatio (a plain young scholar in a simple dark gown, no ornaments) sits on a low stone ledge, sceptical, beside two sentries with partisans (long spears), in cloaks and simple helmets; one of them points up at a bright star in the west. Darkness all round.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind"
+ },
+ {
+  "id": "hm0102",
+  "at": 2,
+  "to": 2,
+  "alt": "어둠 속을 지나가는 갑옷 차림의 유령과, 두려움에 몸을 굳힌 호레이쇼와 두 보초",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; midnight. The Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) stalks slowly along the battlement. Horatio (a plain young scholar in a simple dark gown, no ornaments) stands rigid, one hand raised, calling out to it; two sentries with partisans (long spears), in cloaks and simple helmets shrink back behind him.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0103",
+  "at": 3,
+  "to": 4,
+  "alt": "망루에 둘러앉아 유령의 갑옷과 나라의 다급한 전쟁 채비를 이야기하는 세 사람",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; Horatio (a plain young scholar in a simple dark gown, no ornaments) and two sentries with partisans (long spears), in cloaks and simple helmets sit close together in the shelter of the parapet, talking in low voices. Beyond the wall, far below in the dark harbour, the black shapes of half-built ships on stocks and a few cannon on the wall. No other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0105",
+  "at": 5,
+  "to": 5,
+  "alt": "다시 나타난 유령 앞에 팔을 벌려 막아서는 호레이쇼, 창을 휘두르는 보초",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the stone battlements of a castle by a cold northern sea; just before dawn. The Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) half fades away; Horatio (a plain young scholar in a simple dark gown, no ornaments) stands in its path with arms spread wide; a sentry swings his partisan through the empty air where it was. A cockerel on a far roof against the paling sky.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0106",
+  "at": 6,
+  "to": 6,
+  "alt": "동쪽 언덕 위로 붉은 갈색 새벽이 번지는 성벽, 걸음을 옮기는 세 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dawn over the castle battlements by the sea: a reddish-brown light spreads over the dew of a high hill to the east. Horatio (a plain young scholar in a simple dark gown, no ornaments) and two sentries with partisans (long spears), in cloaks and simple helmets leave the walkway, going down the stair. Grey sea, wide sky.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

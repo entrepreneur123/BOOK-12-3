@@ -1,0 +1,78 @@
+[
+ {
+  "id": "kf0300",
+  "at": 0,
+  "to": 0,
+  "alt": "닫힌 문을 향해 목소리를 높이는 지배인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) stands at a closed door, speaking loudly at it with one hand raised, his face stern. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the clerk.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0302",
+  "at": 2,
+  "to": 3,
+  "alt": "외투를 걸치며 현관으로 달려 나가는 두 처녀, 활짝 열린 채 남은 현관문",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The entrance hall: Grete (a slender girl of seventeen in a plain dark dress of about 1912) and a young maid in an apron run out through the front door in a rush of skirts, the door left wide open behind them onto the stairwell. Morning.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0304",
+  "at": 4,
+  "to": 6,
+  "alt": "안쪽에서 열쇠가 돌아가는 문 자물쇠, 열쇠 밑으로 갈색 물이 방울져 떨어진다",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of an old door lock with a large key in it, seen from inside a dim bedroom; the key is half turned and a few brown drops run down from it to the floorboards. Nothing else of whoever is turning it is visible. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "kf0307",
+  "at": 7,
+  "to": 7,
+  "alt": "문이 열린 순간, 입을 손으로 누르며 뒷걸음질하는 지배인과 치마 속에 주저앉는 어머니, 두 손으로 눈을 가리고 우는 아버지",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The living room seen from the doorway of a dark bedroom: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) presses his hand to his open mouth and backs away; Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts) sinks down amid her spreading skirts with her face bowed to her chest; Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) covers his eyes with both hands and weeps. Grey morning light. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet; the viewer only looks out of the dark doorway.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ }
+]

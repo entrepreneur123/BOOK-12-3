@@ -1,6 +1,6 @@
 // 오래된 문장 사이트의 서버(Cloudflare Pages, 계정 'book'). scripts/deploy_site.py가 site/api.js + 이 파일 + 파일 목록(MANIFEST)을
 // 이어 붙여 _worker.js 하나로 올린다. 이 작업 환경의 프록시 때문에 Pages 정적 파일 올리기(JWT)가 안 되어,
-// app/의 파일은 D1(FILES: 화면·그림·글꼴, MUSIC: 음악)에 내용 해시로 나눠 담고 여기서 꺼내 준다.
+// app/의 파일은 D1(FILES: 화면·그림·글꼴, MUSIC·MUSIC2 …: 음악, 한 곳 500MB 한도라 여럿)에 내용 해시로 나눠 담고 여기서 꺼내 준다.
 // 저작권은 나라마다 다르다(CLAUDE.md 3절): 처음엔 한국(KR)에서만 연다. 허용 나라는 환경 변수 ALLOW(쉼표, 기본 'KR', '*'는 전부).
 import { Buffer } from 'node:buffer';
 
@@ -43,7 +43,8 @@ function headersFor(path, size, hash) {
   return h;
 }
 
-const dbFor = (env, path) => (path.startsWith('music/') ? env.MUSIC : env.FILES);
+// 파일 목록의 넷째 값 = 담긴 D1 묶음 이름(FILES·MUSIC·MUSIC2 …, deploy_site.py가 정함). 없으면 예전처럼 경로로 고른다
+const dbFor = (env, path, m) => env[m && m[3]] || (path.startsWith('music/') ? env.MUSIC : env.FILES);
 const piece = async (db, hash, i) => {
   const d = await db.prepare('SELECT d FROM f WHERE k=? AND i=?').bind(hash, i).first('d');
   if (d == null) throw new Error('missing chunk');
@@ -57,7 +58,7 @@ async function serveFile(req, env, path) {
   const h = headersFor(path, size, hash);
   const inm = req.headers.get('If-None-Match');
   if (inm && inm.split(',').some((t) => t.trim().replace(/^W\//, '') === `"${hash}"`)) return new Response(null, { status: 304, headers: h });
-  const db = dbFor(env, path);
+  const db = dbFor(env, path, m);
   const range = /^bytes=(\d*)-(\d*)$/.exec((req.headers.get('Range') || '').trim());
   if (range && size > 0) {
     let a, b;
@@ -87,6 +88,7 @@ async function serveFile(req, env, path) {
 
 export default {
   async fetch(req, env) {
+    globalThis.BOOK_IDS ||= new Set(Object.keys(MANIFEST.files).map((p) => (/^book-([\w-]+)\.js$/.exec(p) || [])[1]).filter(Boolean));
     const url = new URL(req.url);
     const allow = new Set(String(env.ALLOW || 'KR').split(',').map((s) => s.trim().toUpperCase()).filter(Boolean));
     const country = (req.cf && req.cf.country) || '';

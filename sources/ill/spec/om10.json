@@ -12,7 +12,8 @@
    0.5
   ],
   "scene": "Sunset light, low and dull. Beside a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks, a brown shovel-nosed shark bites the side of the lashed fish; the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, raises a short club made from a sawn-off oar handle and brings it down on the shark's broad head. No gore. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om1001",
@@ -27,7 +28,13 @@
    0.5
   ],
   "scene": "Darkness at sea, no lights anywhere, only the wind in the sail. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits in the stern of a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks pressing the palms of his two hands together, a sack over his shoulders. Very dark, a few dim stars. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": [
+   [
+    0.76,
+    0.68
+   ]
+  ]
  },
  {
   "id": "om1003",
@@ -42,7 +49,8 @@
    0.5
   ],
   "scene": "Midnight, near darkness. Around a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks the black water is streaked with phosphorescent lines left by many shark fins; the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, swings the wooden tiller with both hands down at the water. Far away on the horizon, a faint glow of city lights in the sky. No gore. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om1004",
@@ -57,7 +65,13 @@
    0.5
   ],
   "scene": "Night, wind steady, a faint glow of city lights low on the horizon. a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks sails lightly with a broken tiller; alongside it only the long white skeleton of the great fish with its head and tail. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits steering, still. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": [
+   [
+    0.48,
+    0.34
+   ]
+  ]
  },
  {
   "id": "om1006",
@@ -72,7 +86,8 @@
    0.5
   ],
   "scene": "Night in a small quiet harbour, one street light. a small, worn wooden rowing skiff with a short wooden mast and a sail patched with pale flour sacks is pulled up on a little patch of shingle below rocks; beside it, the great tail of the fish stands up well behind the stern, the white naked backbone and the dark head with its bill. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, with the mast on his shoulder, has stopped on the slope to look back. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  },
  {
   "id": "om1007",
@@ -87,6 +102,7 @@
    0.5
   ],
   "scene": "Night, an empty village road at the top of a slope, one street light. the old fisherman, thin and gaunt, with deep wrinkles in the back of his neck, brown sun blotches on his cheeks running down the sides of his face, old deep-creased scars on his hands, in a faded shirt patched many times and old trousers, barefoot; his face painted plainly in a few dull brown planes, wearing a straw hat pushed down on his head, sits on the ground with the mast across his shoulder, looking at the road; on the far side of the road a cat passes by. Wide view, the figures fairly small in the space.",
-  "check": ""
+  "check": "",
+  "s": []
  }
 ]

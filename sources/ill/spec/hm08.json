@@ -1,0 +1,76 @@
+[
+ {
+  "id": "hm0800",
+  "at": 0,
+  "to": 1,
+  "alt": "연극을 앞두고 배우들에게 연기를 당부하는 햄릿",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle hall being made ready for a play, a simple raised stage with a curtain. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) gestures to a small group of players in costume, showing how to speak; Horatio (a plain young scholar in a simple dark gown, no ornaments) waits at one side.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0802",
+  "at": 2,
+  "to": 3,
+  "alt": "횃불 아래 연극을 보는 왕과 왕비, 오필리아의 발치에 누운 햄릿",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The great hall at night lit by torches. On the small stage players act a king and queen. In front, King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown) sit watching; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) lies on the floor at the feet of Ophelia (a young girl with long loose hair in a plain pale gown), watching the king.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire"
+ },
+ {
+  "id": "hm0804",
+  "at": 4,
+  "to": 4,
+  "alt": "극 속 살인 장면에 벌떡 일어선 왕, 놀라 흩어지는 궁정",
+  "tr": "push",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The torch-lit hall. On the stage a player in a dark cloak pours poison into the ear of a sleeping player king. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) has leapt to his feet, his face turned away, one hand raised against the light; courtiers rise in confusion; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) watches him from the floor.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire"
+ },
+ {
+  "id": "hm0805",
+  "at": 5,
+  "to": 5,
+  "alt": "피리를 내밀며 길든스턴을 몰아세우는 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The emptied hall, the stage abandoned, torches burning low. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds out a wooden recorder to a young courtier in plain good clothes, who shakes his head; another young courtier stands beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

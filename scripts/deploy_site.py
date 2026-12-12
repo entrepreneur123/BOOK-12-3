@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """사이트 배포: app/을 https://oraedoen-munjang.pages.dev 에 올린다(Cloudflare 계정 'book').
 
+2026-12-11부터 R2(객체 저장소) 판이 기본이다(큰 책 앱들의 방식, site/r2/worker.js 머리말):
+  scripts/build_packages.py로 build/r2에 내용 주소 꾸러미를 만들고 → R2 버킷 oraedoen-munjang에 없는 것만 올리고(md5로 확인)
+  → current.json(미리보기는 current-qa.json)을 새 배포로 바꾸고 → _worker.js(site/api.js + site/r2/worker.js)를 Pages에 올린다.
+  되돌리기: python3 scripts/deploy_site.py --rollback <rel>  (R2의 releases/에 남은 예전 배포로 current.json만 바꿈)
+  운영 점검: build/qa_key의 값을 X-QA-Key 머리에 실으면 나라 제한을 건너뛴다(scripts/qa/site_e2e.py).
+  예전 D1 판으로 돌아가야 하면 --d1 (아래 설명은 D1 판).
+
   python3 scripts/deploy_site.py            # 바뀐 파일만 올리고 새 서버(_worker.js)를 배포
   python3 scripts/deploy_site.py --dry      # 무엇을 올릴지만 보기
   python3 scripts/deploy_site.py --qa       # 점검용 미리보기 주소에만 배포(운영 주소는 그대로)
@@ -10,16 +17,21 @@
 Pages 정적 파일 올리기(업로드용 JWT)가 막힌다(오류 8000013). 그래서
 - app/의 파일은 내용 해시(sha256 앞 32자)를 열쇠로 D1에 base64 조각(원본 1,000,000바이트씩)으로 담고
   (FILES = oraedoen-munjang-files: 화면·책·그림·글꼴, MUSIC = oraedoen-munjang-music: 음악),
+  D1 무료 한도는 데이터베이스 하나에 500MB라, 무리(FILES·MUSIC)마다 데이터베이스를 여럿 둔다(-2, -3 …, 묶음 이름 MUSIC2 …).
+  이미 올라간 파일은 그 자리에 두고, 새 파일은 자리가 남은 곳(LIMIT 아래)에 넣고, 모자라면 다음 것을 만든다(2026-12-11).
+  파일 목록(MANIFEST)에 파일마다 담긴 묶음 이름을 적어 server.js가 그곳에서 꺼낸다,
 - site/server.js + site/api.js + 파일 목록을 이어 붙인 _worker.js 하나만 Pages에 올린다(이건 계정 토큰으로 된다).
 같은 내용의 파일은 다시 올리지 않으므로 여러 세션이 차례로 돌려도 된다. 푸시 전 점검(SESSIONS.md 3절)을 먼저 통과시킨다.
 """
-import base64, hashlib, json, os, re, secrets, ssl, subprocess, sys, time, urllib.error, urllib.request
+import base64, hashlib, json, os, re, secrets, ssl, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 ACC = 'd31556842f78f0422063faba9d97d3cd'  # 'book' 계정
 API = f'https://api.cloudflare.com/client/v4/accounts/{ACC}'
 PROJECT = 'oraedoen-munjang'
 REVIEWS_DB = 'a0c47e31-2fb6-4eb7-9b24-e1caf7afebd9'  # oraedoen-munjang-db(후기, schema.sql)
-DBS = {'FILES': 'oraedoen-munjang-files', 'MUSIC': 'oraedoen-munjang-music'}
+DBS = {'FILES': 'oraedoen-munjang-files', 'MUSIC': 'oraedoen-munjang-music'}  # 무리의 첫 데이터베이스. 둘째부터 이름 뒤에 -2, -3 …
+LIMIT = 470_000_000  # 데이터베이스 하나에 채울 한도(무료 500MB, 여유를 둔다)
+MAX_SHARDS = 4       # 무리마다 데이터베이스 수 상한(계정 무료 한도 10개 안에서: 후기 1 + FILES 4 + MUSIC 4 = 9)
 CHUNK = 1_000_000
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = f'{R}/app'
@@ -90,7 +102,7 @@ def in_sync():
                          + '(점검만 하려면 --qa)')
 
 
-def main():
+def main_d1():
     guard()
     if BRANCH == 'main' and not DRY:
         in_sync()
@@ -102,19 +114,46 @@ def main():
                 continue
             b = open(os.path.join(d, f), 'rb').read()
             files[p] = (hashlib.sha256(b).hexdigest()[:32], len(b), max(1, -(-len(b) // CHUNK)))
-    uids = {k: database(v) for k, v in DBS.items()}
     which = lambda p: 'MUSIC' if p.startswith('music/') else 'FILES'
-    todo = {}
-    for k, uid in uids.items():
-        have = set()
-        if uid:
-            for row in q(uid, 'SELECT k, COUNT(*) n FROM f GROUP BY k')[0]['results']:
-                have.add((row['k'], row['n']))
-        for p, (h, size, n) in files.items():
-            if which(p) == k and (h, n) not in have:
-                todo.setdefault(k, {})[h] = p
+    alld = {d['name']: d for d in (call('GET', '/d1/database?per_page=100') or [])}
+    shard_name = lambda g, j: DBS[g] if j == 0 else f'{DBS[g]}-{j + 1}'
+    bind_name = lambda g, j: g if j == 0 else f'{g}{j + 1}'
+    uids, used, have = {}, {}, {}  # 묶음 이름 → uuid, 지금 크기, {(해시, 조각 수)}
+    for g in DBS:
+        for j in range(MAX_SHARDS):
+            d = alld.get(shard_name(g, j))
+            if not d:
+                if j == 0:
+                    uids[bind_name(g, 0)] = database(DBS[g]); used[bind_name(g, 0)] = 0; have[bind_name(g, 0)] = set()
+                break
+            b = bind_name(g, j); uids[b] = d['uuid']
+            info = call('GET', f'/d1/database/{d["uuid"]}') or {}
+            used[b] = int(info.get('file_size') or d.get('file_size') or 0)
+            have[b] = {(r['k'], r['n']) for r in q(d['uuid'], 'SELECT k, COUNT(*) n FROM f GROUP BY k')[0]['results']}
+    est = lambda size, n: int(size * 4 / 3) + 200 * n  # base64 + 행 머리
+    where, todo, pending = {}, {}, {}
+    for p, (h, size, n) in sorted(files.items()):
+        g = which(p)
+        groups = [b for b in uids if b == g or (b.startswith(g) and b[len(g):].isdigit())]
+        hit = next((b for b in groups if (h, n) in have[b]), None)
+        if hit is None:
+            hit = next((b for b in groups if b in todo and h in todo[b]), None)
+        if hit is None:
+            need = est(size, n)
+            hit = next((b for b in groups if used[b] + pending.get(b, 0) + need < LIMIT), None)
+            if hit is None:
+                j = len(groups)
+                if j >= MAX_SHARDS:
+                    raise SystemExit(f'{g}: 데이터베이스 {MAX_SHARDS}개가 모두 찼습니다 → 음악 비트레이트·곡 수를 줄이거나 저장 방식을 바꿔야 함')
+                hit = bind_name(g, j)
+                uids[hit] = None if DRY else database(shard_name(g, j)); used[hit] = 0; have[hit] = set()
+                print(f'새 데이터베이스 {shard_name(g, j)}({hit})')
+            pending[hit] = pending.get(hit, 0) + need
+            todo.setdefault(hit, {})[h] = p
+        where[p] = hit
     total = sum(files[p][1] for k in todo for p in todo[k].values())
-    print(f'파일 {len(files)}개 · 새로 올릴 것 {sum(map(len, todo.values()))}개({total / 1e6:.1f}MB)')
+    print(f'파일 {len(files)}개 · 새로 올릴 것 {sum(map(len, todo.values()))}개({total / 1e6:.1f}MB) · ' +
+          ', '.join(f'{b} {used[b] / 1e6:.0f}MB+{pending.get(b, 0) / 1e6:.0f}MB' for b in uids))
     if DRY:
         for k in todo:
             print(k, sorted(todo[k].values())[:20])
@@ -138,7 +177,7 @@ def main():
                 print(f'  {k}: {n_done + 1}/{len(hs)}')
         flush()
     # 서버 한 파일로 묶기
-    manifest = {'chunk': CHUNK, 'files': {p: list(v) for p, v in sorted(files.items())}}
+    manifest = {'chunk': CHUNK, 'files': {p: list(v) + [where[p]] for p, v in sorted(files.items())}}
     worker = (open(f'{R}/site/server.js', encoding='utf-8').read() + '\n' + open(f'{R}/site/api.js', encoding='utf-8').read()
               + f'\nconst MANIFEST = {json.dumps(manifest, separators=(",", ":"))};\n')
     # 프로젝트 설정: D1 묶기, nodejs_compat(Buffer), 소금(SALT)은 처음 한 번만 만든다(바꾸면 '내 글' 표시가 끊김)
@@ -148,7 +187,7 @@ def main():
         cur = (proj.get('deployment_configs') or {}).get(env) or {}
         ev = {} if (cur.get('env_vars') or {}).get('SALT') else {'SALT': {'type': 'secret_text', 'value': secrets.token_hex(24)}}
         cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
-                    'd1_databases': {'DB': {'id': REVIEWS_DB}, 'FILES': {'id': uids['FILES']}, 'MUSIC': {'id': uids['MUSIC']}}}
+                    'd1_databases': {'DB': {'id': REVIEWS_DB}, **{b: {'id': u} for b, u in uids.items()}}}
         if ev:
             cfg[env]['env_vars'] = ev
     call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
@@ -174,12 +213,185 @@ def main():
     print(f'배포 완료: {"점검용 미리보기만" if BRANCH != "main" else f"https://{PROJECT}.pages.dev"} (이번 배포 {dep["url"]}, 커밋 {commit[:7]}{" + 수정 중" if dirty else ""})')
     if '--prune' in sys.argv:
         for k, uid in uids.items():
-            keep = {files[p][0] for p in files if which(p) == k}
+            keep = {files[p][0] for p in files if where[p] == k}
             old = [r['k'] for r in q(uid, 'SELECT DISTINCT k FROM f')[0]['results'] if r['k'] not in keep]
             for i in range(0, len(old), 90):
                 q(uid, f'DELETE FROM f WHERE k IN ({",".join("?" * len(old[i:i + 90]))})', old[i:i + 90])
             print(f'{k}: 옛 파일 {len(old)}개 지움')
 
 
+BUCKET = 'oraedoen-munjang'
+CT = {'json': 'application/json', 'webp': 'image/webp', 'mp4': 'audio/mp4', 'js': 'text/javascript', 'html': 'text/html',
+      'woff2': 'font/woff2', 'png': 'image/png', 'jpg': 'image/jpeg', 'txt': 'text/plain'}
+
+
+def r2_list(prefix=''):
+    out, cur = {}, None
+    while True:
+        qs = f'?per_page=1000&prefix={urllib.parse.quote(prefix)}' + (f'&cursor={urllib.parse.quote(cur)}' if cur else '')
+        req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects{qs}', headers={'Authorization': 'Bearer proxy-injected'})
+        with urllib.request.urlopen(req, context=ctx, timeout=120) as r:
+            d = json.loads(r.read())
+        if not d.get('success'):
+            raise SystemExit(f'R2 목록 오류: {d.get("errors")}')
+        for o in d['result']:
+            out[o['key']] = (int(o['size']), o.get('etag'))
+        info = d.get('result_info') or {}
+        cur = info.get('cursor')
+        if not cur or not info.get('is_truncated', True) or not d['result']:
+            return out
+
+
+def r2_put(key, path, tries=6):
+    b = open(path, 'rb').read()
+    md5 = hashlib.md5(b).hexdigest()
+    for t in range(tries):
+        req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/{urllib.parse.quote(key)}', data=b, method='PUT',
+                                     headers={'Content-Type': CT.get(key.rsplit('.', 1)[-1], 'application/octet-stream'), 'Authorization': 'Bearer proxy-injected'})
+        try:
+            with urllib.request.urlopen(req, context=ctx, timeout=300) as r:
+                d = json.loads(r.read())
+            if d.get('success') and d['result'].get('etag') == md5 and int(d['result'].get('size')) == len(b):
+                return len(b)
+            err = d.get('errors') or f'etag {d.get("result", {}).get("etag")} ≠ md5 {md5}'
+        except Exception as e:  # 일시 오류는 다시
+            err = e
+        time.sleep(min(60, 3 * 2 ** t))
+    raise SystemExit(f'R2 올리기 실패 {key}: {err}')
+
+
+def shared_qa_key(qa_file):
+    """점검 열쇠는 세션마다 새로 만들면 서로의 열쇠를 무효로 만든다 → R2의 _qa/key(서버가 내주지 않는 곳)에 하나만 두고 모두 같이 쓴다."""
+    req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/_qa/key', headers={'Authorization': 'Bearer proxy-injected'})
+    try:
+        with urllib.request.urlopen(req, context=ctx, timeout=60) as r:
+            k = r.read().decode().strip()
+        if re.fullmatch(r'[0-9a-f]{48}', k):
+            return k
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise SystemExit(f'점검 열쇠 읽기 실패: {e}')
+    k = open(qa_file).read().strip() if os.path.exists(qa_file) else secrets.token_hex(24)
+    os.makedirs(os.path.dirname(qa_file), exist_ok=True)
+    open(qa_file, 'w').write(k)
+    r2_put('_qa/key', qa_file)
+    return k
+
+
+def main_r2():
+    guard()
+    if BRANCH == 'main' and not DRY:
+        in_sync()
+    out = f'{R}/build/r2'
+    res = subprocess.run([sys.executable, f'{R}/scripts/build_packages.py', '--app', A, '--out', out], capture_output=True, text=True)
+    if res.returncode:
+        raise SystemExit('꾸러미 만들기 실패: ' + res.stderr[-800:])
+    info = json.loads(res.stdout.strip().splitlines()[-1])
+    rel = info['rel']
+    have = r2_list()
+    local = []
+    for d, _, fs in os.walk(out):
+        for f in fs:
+            k = os.path.relpath(os.path.join(d, f), out).replace(os.sep, '/')
+            if k == 'current.json':
+                continue
+            if k.startswith(('f/', 'books/', 'shell/')) and k in have and have[k][0] == os.path.getsize(os.path.join(d, f)):
+                continue                      # 내용 주소·버전 이름: 같은 이름 = 같은 내용
+            if k.startswith(('releases/', 'paths/')) and k != f'releases/{rel}.json' and k != f'paths/{rel}.json' and k in have:
+                continue
+            local.append((k, os.path.join(d, f)))
+    total = sum(os.path.getsize(p) for _, p in local)
+    print(f'배포 {rel}: 책 {len(info["books"])}권 · 파일 {info["objects"]}개({info["stored_MB"]}MB) · R2에 새로 올릴 것 {len(local)}개({total / 1e6:.1f}MB)')
+    if DRY:
+        print(sorted(k for k, _ in local)[:30])
+        return
+    from concurrent.futures import ThreadPoolExecutor
+    done = [0, 0]
+    def up(kp):
+        n = r2_put(*kp)
+        done[0] += 1; done[1] += n
+        if done[0] % 100 == 0:
+            print(f'  {done[0]}/{len(local)} ({done[1] / 1e6:.0f}MB)')
+    # 내용 파일 먼저, 목록(책·껍데기·배포·색인)은 그 뒤: 목록이 가리키는 파일이 늘 먼저 있게
+    order = sorted(local, key=lambda kp: (not kp[0].startswith('f/'), kp[0]))
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(up, [kp for kp in order if kp[0].startswith('f/')]))
+    for kp in order:
+        if not kp[0].startswith('f/'):
+            up(kp)
+    cur_key = 'current.json' if BRANCH == 'main' else 'current-qa.json'
+    qa_file = f'{R}/build/qa_key'
+    qa_key = shared_qa_key(qa_file)
+    proj = call('GET', f'/pages/projects/{PROJECT}')
+    cfg = {}
+    for env in ('production', 'preview'):
+        cur = (proj.get('deployment_configs') or {}).get(env) or {}
+        ev = {'QA_KEY': {'type': 'secret_text', 'value': qa_key}}
+        if not (cur.get('env_vars') or {}).get('SALT'):
+            ev['SALT'] = {'type': 'secret_text', 'value': secrets.token_hex(24)}
+        if env == 'preview':
+            ev['CURRENT'] = {'type': 'plain_text', 'value': 'current-qa.json'}
+        cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
+                    'd1_databases': {**{k: {'id': v['id']} for k, v in (cur.get('d1_databases') or {}).items()}, 'DB': {'id': REVIEWS_DB}},
+                    'r2_buckets': {'BOOKS': {'name': BUCKET}}, 'env_vars': ev}
+    call('PATCH', f'/pages/projects/{PROJECT}', {'deployment_configs': cfg})
+    after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
+    for env in ('production', 'preview'):
+        evs = after[env].get('env_vars') or {}
+        if 'SALT' not in evs or 'QA_KEY' not in evs or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET:
+            raise SystemExit(f'프로젝트 설정 확인 실패({env}): {sorted(evs)} {after[env].get("r2_buckets")}')
+    os.makedirs(os.path.dirname(qa_file), exist_ok=True)
+    open(qa_file, 'w').write(qa_key)
+    os.chmod(qa_file, 0o600)
+    # 가리키는 곳을 바꾸고(이 순간부터 새 배포) 서버를 올린다
+    tmp = f'{out}/{cur_key}'
+    json.dump({'rel': rel}, open(tmp, 'w'))
+    r2_put(cur_key, tmp)
+    worker = open(f'{R}/site/api.js', encoding='utf-8').read() + '\n' + open(f'{R}/site/r2/worker.js', encoding='utf-8').read()
+    deploy_worker(worker, f'R2 {rel}')
+    print(f'현재 배포({cur_key}) = {rel}. 운영 점검: python3 scripts/qa/site_e2e.py' + (' --qa' if BRANCH != 'main' else ''))
+
+
+def deploy_worker(worker, note):
+    commit = subprocess.run(['git', '-C', R, 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+    dirty = subprocess.run(['git', '-C', R, 'status', '--porcelain', 'app', 'site'], capture_output=True, text=True).stdout.strip()
+    bnd = 'b' + secrets.token_hex(12)
+    parts = [('manifest', None, b'{}'), ('branch', None, BRANCH.encode()), ('commit_hash', None, commit.encode()),
+             ('commit_message', None, (('수정 중인 파일 포함 · ' if dirty else '푸시한 그대로 · ') + note).encode()), ('commit_dirty', None, b'true' if dirty else b'false'),
+             ('_worker.js', '_worker.js', worker.encode())]
+    body = b''
+    for name, fn, val in parts:
+        body += f'--{bnd}\r\nContent-Disposition: form-data; name="{name}"'.encode()
+        body += (f'; filename="{fn}"\r\nContent-Type: application/javascript+module\r\n\r\n' if fn else '\r\n\r\n').encode() + val + b'\r\n'
+    body += f'--{bnd}--\r\n'.encode()
+    dep = call('POST', f'/pages/projects/{PROJECT}/deployments', body, f'multipart/form-data; boundary={bnd}')
+    for _ in range(60):
+        st = call('GET', f'/pages/projects/{PROJECT}/deployments/{dep["id"]}')['latest_stage']
+        if st['name'] == 'deploy' and st['status'] == 'success':
+            break
+        if st['status'] == 'failure':
+            raise SystemExit(f'배포 실패: {st}')
+        time.sleep(4)
+    print(f'서버 배포 완료: {"점검용 미리보기만" if BRANCH != "main" else f"https://{PROJECT}.pages.dev"} (이번 배포 {dep["url"]}, 커밋 {commit[:7]}{" + 수정 중" if dirty else ""})')
+
+
+def rollback(rel):
+    guard()
+    have = r2_list('releases/')
+    if f'releases/{rel}.json' not in have:
+        raise SystemExit(f'그런 배포가 없습니다. 있는 것: {sorted(k[9:-5] for k in have)[-10:]}')
+    cur_key = 'current.json' if BRANCH == 'main' else 'current-qa.json'
+    tmp = f'{R}/build/r2/{cur_key}'
+    os.makedirs(os.path.dirname(tmp), exist_ok=True)
+    json.dump({'rel': rel}, open(tmp, 'w'))
+    r2_put(cur_key, tmp)
+    print(f'{cur_key} → {rel} (서버는 30초 안에 따라감)')
+
+
 if __name__ == '__main__':
-    main()
+    if '--rollback' in sys.argv:
+        rollback(sys.argv[sys.argv.index('--rollback') + 1])
+    elif '--d1' in sys.argv:
+        main_d1()
+    else:
+        main_r2()

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "hm0700",
+  "at": 0,
+  "to": 0,
+  "alt": "휘장 뒤에 숨는 왕과 폴로니어스, 책을 들고 홀로 선 오필리아",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A castle room hung with a large tapestry. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Polonius (an old counsellor with a grey beard and a long dark gown) slip behind the edge of the tapestry; Ophelia (a young girl with long loose hair in a plain pale gown) stands alone in the middle of the room holding a small book.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0701",
+  "at": 1,
+  "to": 2,
+  "alt": "텅 빈 방에서 홀로 생각에 잠겨 걷는 햄릿",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room, seemingly empty, the tapestry hanging still. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) walks slowly, alone, deep in thought, one hand at his brow. No other people visible.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0703",
+  "at": 3,
+  "to": 4,
+  "alt": "선물을 돌려주려는 오필리아를 거칠게 밀어내는 햄릿",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room. Ophelia (a young girl with long loose hair in a plain pale gown) holds out a small bundle of letters and trinkets; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) recoils and flings out an arm, his face harsh. The tapestry behind them.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ },
+ {
+  "id": "hm0705",
+  "at": 5,
+  "to": 5,
+  "alt": "홀로 남아 무너지듯 주저앉은 오필리아, 휘장 뒤에서 나오는 왕",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same room. Ophelia (a young girl with long loose hair in a plain pale gown) has sunk to the floor in grief, the letters scattered; behind her King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Polonius (an old counsellor with a grey beard and a long dark gown) step out from behind the tapestry, talking to each other, not looking at her.",
+  "check": "",
+  "w": 1280,
+  "h": 853
+ }
+]

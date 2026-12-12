@@ -18,24 +18,85 @@
      "id": "oldman",
      "t": "노인과 바다",
      "session": "session_01CHbyEuj2vdE3Y1Xn77jdaQ",
-     "status": "working",
-     "n": 278
+     "status": "images",
+     "n": 278,
+     "note": "글·삽화 73·초상 7·음악 6 배포(103c9c6). 남음: 어긋난 삽화 5컷 다시 그리기(12-12 00:15 UTC), 플레이리스트 설명 고침"
     },
     {
      "id": "animal",
      "t": "동물농장",
      "session": "session_01CHbyEso6gjK2rQznjkAaR3",
-     "status": "working",
-     "n": 5
+     "status": "done",
+     "n": 5,
+     "note": "2026-12-11 완성·배포(eb7dd1f): 글 11장·인용 171 불일치 0·삽화 103·초상 15·음악 8(겹침 0). 조율 재확인: 폰·PC 전 장 오류 0"
     },
     {
      "id": "n1984",
      "t": "1984",
      "session": "session_01CHbyEqJQDzwbC4g2T73J1S",
-     "status": "working",
-     "n": 77
+     "status": "images",
+     "n": 77,
+     "note": "글·음악(홀스트 4) 배포. 남음: 삽화 49컷+초상(12-12 00:10 UTC부터)"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "started": "2026-12-11",
+   "note": "Figma 하루 한도를 1차(1984·노인과 바다)가 12-12에 먼저 씀 → 2차는 글·음악 먼저, 그림은 견본부터. 1·2권(변신 이야기, 라틴어)은 두 권짜리라 따로 묶음으로 미룸",
+   "books": [
+    {
+     "id": "hamlet",
+     "t": "햄릿",
+     "n": 3,
+     "status": "started",
+     "session": "session_01CHbyEshcnpZ1oeMDaxA3J5"
+    },
+    {
+     "id": "kafka",
+     "t": "변신, 시골의사",
+     "n": 4,
+     "status": "started",
+     "session": "session_01CHbyEuyx79CU8M3Rnum2Dq",
+     "img": "12-12 견본 4장 → 화풍 A 표현주의 흑백 목판 고정(조율 확인: 3부 바이올린 장면 원작 대조 맞음), 본 그림 62컷 12-13 00:12 UTC부터 하루 약 25장"
+    },
+    {
+     "id": "huck",
+     "t": "허클베리 핀의 모험",
+     "n": 6,
+     "status": "started",
+     "session": "session_01CHbyEupWLKbTNrRwGsKzvH"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "started": "2026-12-12",
+   "note": "글 줄만(그림은 그림 줄)",
+   "books": [
+    {
+     "id": "heart",
+     "t": "암흑의 핵심",
+     "n": 7,
+     "status": "started",
+     "session": "session_01CHbyEsq3mDAw8KcYNWchHX"
+    },
+    {
+     "id": "mann",
+     "t": "토니오 크뢰거, 트리스탄, 베니스에서의 죽음",
+     "n": 8,
+     "status": "started",
+     "session": "session_01CHbyEuyByFNnX9MbggNNgb"
+    },
+    {
+     "id": "hawthorne",
+     "t": "너새니얼 호손 단편선",
+     "n": 14,
+     "status": "started",
+     "session": "session_01CHbyEquwQ21aBDm2Fu1ECw"
     }
    ]
   }
- ]
+ ],
+ "lanes": "12-12부터: 글 줄(글·음악·그림 명세, 피그마 없이, 세 세션씩 쉬지 않고) / 그림 줄(피그마 하루 한도대로 책 순서대로: 1차 1984·노인과 바다 → 2차 햄릿·카프카·허클베리 핀 → 3차 …)"
 }
