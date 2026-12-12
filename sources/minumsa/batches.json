@@ -79,8 +79,9 @@
      "id": "heart",
      "t": "암흑의 핵심",
      "n": 7,
-     "status": "started",
-     "session": "session_01CHbyEsq3mDAw8KcYNWchHX"
+     "status": "text-done",
+     "session": "session_01CHbyEsq3mDAw8KcYNWchHX",
+     "done": "12-12 00:59 UTC 릴리스 20261212-005912-8cb7c0 — 조율 확인: 인용 156 불일치 0, 음악 미발매 라흐마니노프 → 슈베르트 「미완성」 1악장(스토코프스키, 1924 녹음, md5 일치) 교체, 세션 정리. 그림 91컷+초상 19는 그림 줄"
     },
     {
      "id": "mann",
