@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ml1000",
+  "at": 0,
+  "to": 0,
+  "alt": "흐린 12월 오후, 안개 속에 소리 없이 눈이 내리고 썰매가 긴 가로수 길로 들어섬",
+  "tr": "dark",
+  "fx": "snow",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a December afternoon that never quite grew light, fog among the trees, snow falling silently, everything nearly erased into a white sheet. A horse-drawn sleigh carries the family along a long avenue of trees: Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) in a dark winter cloak and the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) in a warm winter coat sit wrapped in rugs, Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) in a winter coat beside them, a coachman in front. Seen from behind, small in the whiteness. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "10장 p0–p2 같은 날(눈). 250의 ‘게오르크’는 본문 문단에 나오지 않음 → 마부 하나만 작게 앞자리에. 방울은 그리지 않아도 됨.",
+  "w": 1280,
+  "h": 853,
+  "src": "»An diesem Tag war es überhaupt nicht recht hell geworden. Die Bäume standen da, als wüßten sie nicht weiter im Nebel ... fing es an, still weiterzuschneien, und nun wars, als würde auch noch das Letzte ausradiert und als führe man in ein weißes Blatt« »man befand sich in der langen Allee« (249)"
+ },
+ {
+  "id": "ml1001",
+  "at": 1,
+  "to": 1,
+  "alt": "어두워진 저녁, 불탄 저택 자리의 옛 테라스 계단 위에 선 가족과 아래쪽 문에서 뿌연 등불을 흔드는 사람",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same December day after dark, snow on the ground. A broad outer stair leads up to an old terrace, and above it there is nothing: the great house burned down years ago, only darkness and snowy trees where it stood. Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat), laughing, Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) and the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) in winter coats stand on the steps. Behind and below them, at the left, a door has opened in a low side building and someone holds up and swings a misty lantern, calling. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "집은 없다(빈 어둠): 지붕·벽을 그리지 않는다. 유령 연출 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wir stiegen die Freitreppe hinauf, die auf die alte Terrasse führte, und wunderten uns nur, daß es ganz dunkel sei. Auf einmal ging eine Tür, links unten hinter uns, und jemand rief: \"Hierher!\" und hob und schwenkte ein dunstiges Licht. Mein Vater lachte« (250); »Das große, alte Schloß war abgebrannt vor ein paar Jahren« (247)"
+ },
+ {
+  "id": "ml1002",
+  "at": 2,
+  "to": 2,
+  "alt": "좁은 곁채의 현관, 사슬과 빗장이 달린 바깥문을 열다 붙잡힌 작은 소년과 웃으며 그를 붙드는 베라",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same winter evening, the narrow entrance passage of the Schulins' small side building, lamplight from the room behind. The heavy outer door with chains and bolts has just swung open onto the snowy dark; the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) is caught and held back by Vera Schulin, a daughter of the Schulin family (a warm, laughing young woman in a plain dark winter dress; face kept simple and undetailed), who bends down to him, amused. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "밖은 어둠과 눈(집은 없음). 베라만, 다른 여자들은 안쪽 방에 있어 보이지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da waren mehrere Vorrichtungen, Ketten und Riegel, die ich nicht richtig behandelte in der Eile. Plötzlich ging sie doch auf, aber mit lautem Geräusch, und eh ich draußen war, wurde ich festgehalten und zurückgezogen« (253); »\"Halt, hier wird nicht ausgekniffen\", sagte Wjera Schulin belustigt. Sie beugte sich zu mir« (254)"
+ },
+ {
+  "id": "ml1003",
+  "at": 3,
+  "to": 3,
+  "alt": "좁고 지나치게 더운 방, 램프 불빛에 크게 빛나는 가문의 은그릇, 냄새를 찾아 두리번거리는 어른들과 꼿꼿이 앉은 어머니에게 붙은 아이",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, the same evening in the Schulins' narrow, overheated rooms, warm lamplight. Behind the people the large things saved from the old house crowd too close; heavy family silver gleams and bulges. the Countess Schulin, mistress of the house and mother of grown daughters (a lady in a plain dark dress, standing and looking about, unsure where to search; face kept simple and undetailed) has risen and looks about; the good-natured Count Schulin stands waiting in a corner; Vera Schulin, a daughter of the Schulin family (a warm, laughing young woman in a plain dark winter dress; face kept simple and undetailed) stands with raised eyebrows, all nose; the eldest daughter, the Marchesa, holds a handkerchief to her face; Malte's father (a Danish gentleman of the late nineteenth century, upright and reserved, a handsome serious face kept simple and undetailed, a dark formal frock coat) turns slowly round. Maman, Malte's mother (a slender, delicate Danish lady of the late nineteenth century, hair simply put up, a plain long dark dress; face kept simple and undetailed) sits strangely upright, and the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed) presses close against her side. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "화재·불길은 그리지 않는다(냄새를 찾는 장면). 어머니와 아이가 서로 붙어 있는 것이 중심.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das schwere Familiensilber glänzte und wölbte sich« (261); »In den engen, überheizten Stuben« »der Graf ging umher und stand ein wenig in jeder Ecke und wartete« »Die Gräfin war aufgestanden« »Mein Vater drehte sich langsam um sich selbst« »Die Marchesin ... hielt ihr Taschentuch vor« (263); »Sie saß eigentümlich gerade da« »Kaum war ich bei ihr und fühlte, daß sie innen zitterte« (264)"
+ },
+ {
+  "id": "ml1004",
+  "at": 4,
+  "to": 4,
+  "alt": "생일 아침, 옆방 선물 탁자와 바닥의 태엽 생쥐 장난감을 슬쩍 발로 미는 아이",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Denmark, late nineteenth century, a birthday morning in childhood, soft morning light. Through an open door the gift table in the next room is visible, laid with presents, a cake not yet there. In the foreground the little boy Malte (a small Danish boy, well under twelve, late nineteenth century, a plain dark boy's suit; face small and undetailed), dressed for the day, quietly pushes an over-wound clockwork toy mouse onward along the floor with his foot. Draw only the people and things named here; no other people.",
+  "check": "어른들은 화면 밖(문 너머 그림자 정도). 수술 비유는 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»während nebenan der Geschenktisch geordnet wird« »die Torte sei noch nicht da« »eine überdrehte Maus oder dergleichen unauffällig mit dem Fuß weiterzustoßen« (267)"
+ },
+ {
+  "id": "ml1005",
+  "at": 5,
+  "to": 5,
+  "alt": "동트기 전 어둠, 코펜하겐 브레드가데의 서재, 책과 종이 더미가 쌓인 넓은 책상에서 받아쓰는 처녀 아벨로네와 나일 녹색 비단 실내복으로 서성이는 백작, 종이를 손으로 덮는 늙은 시종 스텐",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Copenhagen, the Bredgade, many years earlier, very early morning before daylight, candlelight. Count Brahe's study: a wide writing desk like a plain with stacks of books and papers like villages. the young girl Abelone (a very young Danish girl of a noble household in Copenhagen, a plain light dress, hair simply done; face kept simple and undetailed) sits at the desk writing to dictation by the light of candles. Count Brahe (an old gentleman in a Nile-green silk dressing gown that flutters as he paces; face kept simple and undetailed) has jumped up and paces, speaking into the candles so that they flicker. Sten, the Count's old valet from Jutland (an old manservant in plain dark livery; face kept simple and undetailed) quickly lays his hands over the loose sheets so they do not blow away. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "아벨로네 처녀 시절(9장의 아벨로네보다 어리게). 창 밖은 아직 캄캄함. 그림 속 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Brahes wohnten damals in der Stadt, in der Bredgade« (270); »in ihres Vaters Kabinett« »an den Schreibtisch, der ihr wie eine Ebene schien mit Büchern und Schriftstößen als Ortschaften« (273); »Manchmal sprang er auf und redete in die Kerzen hinein, daß sie flackerten« »wehte mit seinem nilgrünen, seidenen Schlafrock« »Sten, des Grafen alter, jütländischer Kammerdiener« (275)"
+ },
+ {
+  "id": "ml1006",
+  "at": 6,
+  "to": 6,
+  "alt": "같은 서재, 은촛대를 들어 딸의 얼굴을 비추며 ‘그 사람이 보이느냐?’ 묻는 백작",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same study in the Bredgade, early morning, candlelight. Count Brahe (an old gentleman in a Nile-green silk dressing gown that flutters as he paces; face kept simple and undetailed) has seized one of the silver candlesticks and holds it up, dazzling, toward the face of the young girl Abelone (a very young Danish girl of a noble household in Copenhagen, a plain light dress, hair simply done; face kept simple and undetailed), who sits at the desk, startled. The light falls on her; the rest of the room is dark. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "손바닥 찌르기는 그리지 않는다. 벨마르(생제르맹)는 이 방에 없음(말로만).",
+  "w": 1280,
+  "h": 853,
+  "src": "»\"Siehst du ihn?\" herrschte er sie an. Und plötzlich ergriff er den einen silbernen Armleuchter und leuchtete ihr blendend ins Gesicht« (290)"
+ }
+]

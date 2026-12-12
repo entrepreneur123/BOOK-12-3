@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ml0300",
+  "at": 0,
+  "to": 0,
+  "alt": "아름다운 가을 아침의 튈르리 정원, 안개 속 잿빛 석상들과 빨간 꽃, 목발을 앞에 들고 웃으며 걸어오는 키 큰 남자",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a beautiful autumn morning in the Tuileries gardens. Everything toward the east, toward the low sun, is dazzling and veiled by mist like a light-grey curtain (no sun disk drawn, no light rays). Grey statues stand grey in the grey; a few red flowers stand up in the long flower beds. Round the corner comes a very tall, thin man carrying a crutch lightly in front of him, not under his arm, setting it down now and then like a herald's staff, smiling; his step shy like a child's but light. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) stands small on a side path, watching. Draw only the people and things named here; no other people.",
+  "check": "가을 아침(3장 p0–p2 같은 날). 해 원반·빛줄기 금지(AI 티). 남자의 얼굴은 작게, 웃음은 몸짓으로.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Heute war ein schöner, herbstlicher Morgen. Ich ging durch die Tuilerien. Alles, was gegen Osten lag, vor der Sonne, blendete. Das Angeschienene war vom Nebel verhangen wie von einem lichtgrauen Vorhang. Grau im Grauen sonnten sich die Statuen« »ein sehr großer, schlanker Mann ... er hielt sie vor sich her, leicht« (31)"
+ },
+ {
+  "id": "ml0301",
+  "at": 1,
+  "to": 1,
+  "alt": "환한 날의 센강, 퐁뇌프 다리 위 연초록 마차와 강둑에서 상자를 연 헌책 장수들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, the same bright autumn day, light airy haze, everything simplified into a few clear light planes. The Seine, its bridges and long quays; on the Pont-Neuf a light-green carriage; a pearl-grey group of houses beyond. On the quay in the foreground the second-hand booksellers have opened their boxes on the river wall: the fresh or worn yellow of books, the violet-brown of bound volumes, the larger green of a portfolio. One bookseller sits by his boxes, small. Draw only the people and things named here; no other people.",
+  "check": "마네 초상처럼 ‘몇 개의 밝은 면’(원문 비유)으로 단순하게. 포스터 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»der Fluß, die Brücken, die langen Straßen und die Plätze« »ein lichtgrüner Wagen ... auf dem Pont-neuf« »einer perlgrauen Häusergruppe« »Die Bouquinisten am Quai tun ihre Kästen auf, und das frische oder vernutzte Gelb der Bücher, das violette Braun der Bände, das größere Grün einer Mappe« (32)"
+ },
+ {
+  "id": "ml0302",
+  "at": 2,
+  "to": 2,
+  "alt": "아래쪽 길, 손풍금과 아기 바구니를 실은 손수레를 미는 여자와 탬버린을 치며 창을 올려다보고 춤추는 초록 옷 여자아이",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, the same bright autumn day, seen from a little above. In the street below: a woman pushes a small handcart; on its front lies a barrel organ lengthwise, behind it a baby's basket set crosswise, in which a very small child in a bonnet stands on sturdy legs, delighted, refusing to sit. The woman turns the organ handle. A little girl in a green Sunday dress dances and beats a tambourine, looking up toward the windows. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "원문 »Unten« = 내려다보는 시점. 사람은 셋(여자·아기·여자아이)뿐.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ein kleiner Handwagen, von einer Frau geschoben; vorn darauf ein Leierkasten, der Länge nach. Dahinter quer ein Kinderkorb, in dem ein ganz Kleines auf festen Beinen steht, vergnügt in seiner Haube« »ein kleines Mädchen in einem grünen Sonntagskleid tanzt und schlägt Tamburin zu den Fenstern hinauf« (33)"
+ },
+ {
+  "id": "ml0303",
+  "at": 3,
+  "to": 3,
+  "alt": "파리 방의 책상, 써 둔 원고 몇 묶음(카르파초 연구·희곡·시) 앞에 앉은 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, autumn, a grey day indoors. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs), with the trunk and book crate in one corner. On the table lie a few bundles of manuscript: a thick study, a play, a few loose sheets of verse (no readable writing). Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) sits before them, one hand resting on the pages, seen from the side. Draw only the people and things named here; no other people.",
+  "check": "원고에 읽히는 글자·제목 금지. 방 가구 고정.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich habe eine Studie über Carpaccio geschrieben, die schlecht ist, ein Drama, das 'Ehe' heißt ... und Verse« »Ich bin achtundzwanzig, und es ist so gut wie nichts geschehen« (34)"
+ },
+ {
+  "id": "ml0304",
+  "at": 4,
+  "to": 4,
+  "alt": "이른 아침 풀밭 가장자리, 이슬 속에서 막 피어나는 작은 꽃들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An early morning in open country, cool soft light, dew. At the edge of a meadow small wild flowers are just opening their petals. No people, no animals, no buildings. Draw only the people and things named here; no other people.",
+  "check": "‘시 한 줄을 위해 알아야 할 것’ 가운데 문단이 이름 부른 구체물 하나(작은 꽃들이 아침에 피어나는 몸짓)만. 다른 열거 항목을 섞지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»die Gebärde wissen, mit welcher die kleinen Blumen sich auftun am Morgen« (34)"
+ },
+ {
+  "id": "ml0305",
+  "at": 5,
+  "to": 5,
+  "alt": "텅 빈 극장, 무대 위에 홀로 선 칸막이 병풍과 박스석 가장자리에서 날아오르는 나방",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An old theatre around 1900, empty and dim: rows of empty seats, tiers of boxes with worn red velvet edges, and on the bare stage a single folding screen standing alone. A few moths flutter up from the edges of the boxes into the hollow space. No people. Draw only the people and things named here; no other people.",
+  "check": "‘세 번째 사람은 칸막이’의 칸막이와 ‘인위적으로 빈 극장’. 배우·관객 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er ist der Wandschirm, hinter dem ein Drama sich abspielt« »die künstliche Leere der Theater ... nur die Motten aus den Logenrändern taumeln durch den haltlosen Hohlraum« (35)"
+ },
+ {
+  "id": "ml0306",
+  "at": 6,
+  "to": 6,
+  "alt": "잿빛 파리 오후, 다섯 층 위 작은 방에 혼자 앉은 말테와 창밖의 잿빛 지붕들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, a grey Paris afternoon. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs), seen so that the window shows grey roofs and chimneys below, five floors down. Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) sits alone in the old green armchair, doing nothing, seen from behind and to the side. Draw only the people and things named here; no other people.",
+  "check": "원문 »fünf Treppen hoch, an einem grauen Pariser Nachmittag«. 방 가구·트렁크·책 상자 고정.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich sitze hier in meiner kleinen Stube, ich, Brigge, der achtundzwanzig Jahre alt geworden ist und von dem niemand weiß« »fünf Treppen hoch, an einem grauen Pariser Nachmittag« (37)"
+ },
+ {
+  "id": "ml0307",
+  "at": 7,
+  "to": 7,
+  "alt": "두 학생이 같은 날 산 주머니칼 두 자루를 서로 내보이며 견주는 모습",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Around 1900, daylight. Two schoolboys in plain school clothes stand side by side, each holding out on his open palm a small pocket knife; the two knives, once identical, now look only distantly alike. The boys look down at the knives. All faces small, simple and undetailed. Draw only the people and things named here; no other people.",
+  "check": "문단이 이름 부른 구체물(칼 이야기)만. 배경은 수수한 담 앞 정도, 교실·선생 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»zwei Schulkinder: Es kauft sich der eine ein Messer, und sein Nachbar kauft sich ein ganz gleiches am selben Tag. Und sie zeigen einander nach einer Woche die beiden Messer« (50)"
+ },
+ {
+  "id": "ml0308",
+  "at": 8,
+  "to": 8,
+  "alt": "저녁 램프 아래, 다섯 층 위 방에서 종이를 앞에 두고 쓰기 시작하는 말테",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Paris around 1900, autumn evening, the window dark blue, the oil lamp lit. Malte's rented room in Paris (a small, shabby furnished room five flights up: a plain table with papers, an old armchair with a worn green cover, a small iron stove, an oil lamp, a narrow bed, one window over the street and roofs). Malte (a Danish man of twenty-eight living poor in Paris around 1900: slim, a plain dark everyday suit beginning to wear thin in places, shoes a little worn, yet a clean white collar and clean linen and clean hands, a short, slightly neglected beard, bareheaded or a plain dark hat; his face kept small, simple and undetailed) has sat down at the table and begins to write, bent over a sheet, seen from behind. Draw only the people and things named here; no other people.",
+  "check": "p6의 같은 방이 저녁으로(램프). 같은 옷.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Dieser junge, belanglose Ausländer, Brigge, wird sich fünf Treppen hoch hinsetzen müssen und schreiben, Tag und Nacht« (52)"
+ }
+]
