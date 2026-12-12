@@ -1171,6 +1171,72 @@
    "perf": "Frank La Forge, 피아노(1912년 녹음)",
    "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
    "md5_out": "d9767c43d8ac47be840dcc9a708d3d52"
+  },
+  "nh_sarab": {
+   "book": "hawthorne",
+   "file": "app/music/nh_sarab.mp4",
+   "source": "https://archive.org/download/loc-jukebox-751266-suite-in-c-major-sarabande/jukebox-751266_suite-in-c-major-sarabande.mp3",
+   "md5": "f3afacb2dd706e8aa51cbba5e36e944f",
+   "title": "「무반주 첼로 모음곡 3번」 중 사라반드",
+   "by": "바흐",
+   "perf": "파블로 카살스, 첼로(1915년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "07897bb3d731e2ddf24507c7d03c2a98"
+  },
+  "nh_macabre": {
+   "book": "hawthorne",
+   "file": "app/music/nh_macabre.mp4",
+   "source": "https://archive.org/download/loc-jukebox-651962-danse-macabre/jukebox-651962_danse-macabre.mp3",
+   "md5": "586393e912ce4ecf3c2585372a566529",
+   "title": "「죽음의 무도」",
+   "by": "생상스",
+   "perf": "Prince's Orchestra(1915년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "68b492681ba7a104a26ca08a2827ac13"
+  },
+  "nh_funeral": {
+   "book": "hawthorne",
+   "file": "app/music/nh_funeral.mp4",
+   "source": "https://archive.org/download/loc-jukebox-18249-funeral-march/jukebox-18249_funeral-march.mp3",
+   "md5": "52bbe7440b5dd73dc71c8d65e3e66439",
+   "title": "「장송 행진곡」(피아노 소나타 2번 3악장, 기악 편곡)",
+   "by": "쇼팽",
+   "perf": "Richard Keys Biggs · Frederick Gleason(1916년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "a6223c171a958fd6b50e3ea62a0696c9"
+  },
+  "nh_medit": {
+   "book": "hawthorne",
+   "file": "app/music/nh_medit.mp4",
+   "source": "https://archive.org/download/loc-jukebox-290619-meditation/jukebox-290619_meditation.mp3",
+   "md5": "78f5a47dab4983c4b796ffd1916e4da5",
+   "title": "「타이스」 중 명상곡",
+   "by": "마스네",
+   "perf": "미샤 엘만, 바이올린 · 요제프 보니메, 피아노(1919년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "8bfdefc120e31cc655695e00aa1b1c66"
+  },
+  "nh_andante": {
+   "book": "hawthorne",
+   "file": "app/music/nh_andante.mp4",
+   "source": "https://archive.org/download/loc-jukebox-655458-andante-cantabile/jukebox-655458_andante-cantabile.mp3",
+   "md5": "eef5886529082a27d399dd1c66b493d8",
+   "title": "「안단테 칸타빌레」(현악 사중주 1번 2악장)",
+   "by": "차이콥스키",
+   "perf": "Boston String Quartet(1916년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "56e7a532f394c9eee63d8684a60c088d"
+  },
+  "nh_minuet": {
+   "book": "hawthorne",
+   "file": "app/music/nh_minuet.mp4",
+   "source": "https://archive.org/download/loc-jukebox-133978-minuet/jukebox-133978_minuet.mp3",
+   "md5": "eb513eda37810fd9bf126fbbade244bc",
+   "title": "미뉴에트(현악 오중주 E장조에서)",
+   "by": "보케리니",
+   "perf": "Florentine Quartet(1915년 녹음)",
+   "license": "퍼블릭 도메인(Public Domain Mark 1.0, 미 의회도서관 내셔널 주크박스)",
+   "md5_out": "0f92123fd992ed534277f10698a7de86"
   }
  },
  "_commedia": "신곡(2026-12-06): 새 녹음 없이 이미 처리한 13곡을 다시 씀(k465a·k421a·men3·men2·lv18d·men4·pat4·lark·k421b·k465b·lv18b·bor1b·suk). 이탈리아 14세기 음악의 퍼블릭 도메인 실연 녹음을 저장소에서 찾지 못해, 지옥편은 단조·느린 악장, 연옥·천국편은 느리고 밝은 악장으로 장면 분위기에 맞춤. 곡 출처·md5는 위 각 항목.",
@@ -1179,5 +1245,6 @@
  "_1211": "12-11 사용자 “책마다 똑같은 클래식 돌려막기 말고 컨셉에 맞춰”: 싯다르타(sd_*)·인간 실격(nn_*)·신곡(dc_*)·개츠비(gb_*)에 새 곡을 넣고, 데미안의 현악 사중주·죄와 벌의 러시아 곡과 겹치던 곡을 뺐다. 지금 책끼리 같은 곡은 죄와 벌 1·2권(한 작품)뿐.",
  "_animal": "동물농장(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 영국 시골·민요·전원에 맞춰 그레인저 「셰퍼즈 헤이」, 영국 민요 모리스 춤 「로더넘 번치스」, 에드워드 저먼(1936년 사망)의 「헨리 8세」 춤곡 둘과 「넬 귄」 시골 춤·목가풍 춤, 엘가(1934년 사망) 「사랑의 인사」(카살스 1915, CC0)와 「위풍당당 행진곡」. 녹음은 1910~1916년 미국 음반(의회도서관 내셔널 주크박스 디지털화, archive.org 사본 Public Domain Mark 1.0). 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1(저먼 「헨리 8세」 두 곡은 실피크가 0 dBFS를 넘어 리미터 추가), 0.4초 페이드 인, AAC 128k 44.1 kHz faststart. 원본 md5는 archive.org 값과 대조해 일치. 본 윌리엄스·홀스트 「세인트 폴 모음곡」은 퍼블릭 도메인 녹음을 찾지 못함.",
  "_hamlet": "『햄릿』(12-11): 다른 책과 겹치지 않게 시벨리우스(1957년 사망, 한국 기준 저작권 만료) 관현악곡 5곡. 엘리자베스 시대 류트(다울랜드)·닐센·리스트 「햄릿」은 archive.org에서 퍼블릭 도메인 표시 녹음을 찾지 못함. 녹음은 1915(미국 빅터, 의회도서관 내셔널 주크박스)·1932(영국, 카야누스/런던 교향악단)·1940(미국, 오먼디/필라델피아) — archive.org 항목의 퍼블릭 도메인 표시를 따름. 책 전체 21.6MB(지침 30MB 이내).",
- "_huck": "허클베리 핀의 모험(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 19세기 미국·미시시피강에 맞춰 미국 작곡가 맥다월(1908년 사망) 「숲의 스케치」의 「들장미에게」·「수련에게」, 포스터(1864년 사망) 「꿈꾸는 내 사랑에게로 오라」 기악 편곡, 고트샬크(1869년 사망) 「마지막 희망」·「파스키나드」 피아노, 전래 피들 곡 「아칸소 나그네」. 녹음은 1912~1917년 미국 음반(의회도서관 내셔널 주크박스, archive.org 사본 Public Domain Mark 1.0; 설명문에 Music Modernization Act로 공개된 녹음이라 적힘). 노예제·민스트럴 쇼와 얽힌 포스터의 다른 노래(「올드 블랙 조」 등)는 쓰지 않음. 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1.5 + 리미터(「아칸소 나그네」는 원본이 0 dBFS 가까이 잘려 있어 4배 업샘플 리미터로 다시 처리), 0.4초 페이드 인·1.2초 페이드 아웃, AAC 128k 44.1 kHz faststart. 결과 -20.0~-20.4 LUFS, 실피크 -1.1~-2.3 dBTP, 6곡 17MB. 원본 md5는 archive.org 값과 일치."
+ "_huck": "허클베리 핀의 모험(2026-12-11, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 19세기 미국·미시시피강에 맞춰 미국 작곡가 맥다월(1908년 사망) 「숲의 스케치」의 「들장미에게」·「수련에게」, 포스터(1864년 사망) 「꿈꾸는 내 사랑에게로 오라」 기악 편곡, 고트샬크(1869년 사망) 「마지막 희망」·「파스키나드」 피아노, 전래 피들 곡 「아칸소 나그네」. 녹음은 1912~1917년 미국 음반(의회도서관 내셔널 주크박스, archive.org 사본 Public Domain Mark 1.0; 설명문에 Music Modernization Act로 공개된 녹음이라 적힘). 노예제·민스트럴 쇼와 얽힌 포스터의 다른 노래(「올드 블랙 조」 등)는 쓰지 않음. 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1.5 + 리미터(「아칸소 나그네」는 원본이 0 dBFS 가까이 잘려 있어 4배 업샘플 리미터로 다시 처리), 0.4초 페이드 인·1.2초 페이드 아웃, AAC 128k 44.1 kHz faststart. 결과 -20.0~-20.4 LUFS, 실피크 -1.1~-2.3 dBTP, 6곡 17MB. 원본 md5는 archive.org 값과 일치.",
+ "_hawthorne": "너새니얼 호손 단편선(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 지침이 먼저 꼽은 뉴잉글랜드 작곡가(에이미 비치·아서 푸트·조지 채드윅·찰스 아이브스)는 의회도서관 내셔널 주크박스·archive.org의 퍼블릭 도메인 표시 녹음이 노래(가사 있음)뿐이거나 없어서 쓰지 못함. 대신 작품의 분위기로 고른 19세기 기악곡 6곡: 청교도 마을의 엄격함 = 바흐 무반주 첼로 사라반드(카살스 1915), 한밤 숲의 모임 = 생상스 「죽음의 무도」, 장례·베일 = 쇼팽 「장송 행진곡」 기악 편곡(악기는 출처에 적혀 있지 않음), 런던의 쓸쓸한 남편 = 마스네 「명상곡」(엘만 1919), 과학자 부부 = 차이콥스키 「안단테 칸타빌레」(보스턴 현악 사중주 1916), 파도바의 정원 = 보케리니 미뉴에트. 녹음은 1915~1919년 미국 음반(Music Modernization Act로 공개, archive.org 사본 Public Domain Mark 1.0). 작곡가는 모두 1912년 이전 사망. 바흐 사라반드 원본은 archive 메타데이터가 220초라 적었으나 실제 음원은 256kbps 150초(파일 끝까지 정상). 처리: 앞뒤 무음 다듬기(-55 dB), 2패스 loudnorm -20 LUFS·TP -1.5 + 4배 업샘플 리미터(「죽음의 무도」·「안단테 칸타빌레」는 AAC 뒤 실피크가 0 dBFS를 넘어 TP -3·리미터 0.66으로 다시 처리), 0.4초 페이드 인·1.2초 페이드 아웃, AAC 128k 44.1 kHz faststart. 결과 -20.0~-20.4 LUFS, 실피크 -1.4~-2.7 dBTP, 6곡 약 20MB. 원본 md5는 archive.org 값과 일치."
 }
