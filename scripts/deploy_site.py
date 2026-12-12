@@ -289,8 +289,17 @@ def shared_qa_key(qa_file):
     return k
 
 
+def gate():
+    """책 관문: 사용자 기준(사실·친절한 초반·음악 권리·파일)을 하나라도 어기면 배포하지 않는다(예외는 sources/qa/gate.json)."""
+    r = subprocess.run([sys.executable, f'{R}/scripts/qa/book_gate.py'], capture_output=True, text=True)
+    print(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else '관문: 출력 없음')
+    if r.returncode:
+        raise SystemExit('책 관문을 통과하지 못해 배포하지 않음:\n' + r.stdout[-3000:] + r.stderr[-800:])
+
+
 def main_r2():
     guard()
+    gate()
     if BRANCH == 'main' and not DRY:
         in_sync()
     out = f'{R}/build/r2'
