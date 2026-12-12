@@ -131,19 +131,22 @@
      "id": "iphigenie",
      "t": "이피게니에 · 스텔라",
      "n": 26,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEsb9rJnATsPjhgGa6D"
     },
     {
      "id": "callwild",
      "t": "야성의 부름",
      "n": 30,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEtvELJvR3moREms7wz"
     },
     {
      "id": "american",
      "t": "아메리칸",
      "n": 31,
-     "status": "started"
+     "status": "started",
+     "session": "session_01CHbyEtUM6YSS2YdzwPsc1Z"
     }
    ]
   }
