@@ -1,0 +1,45 @@
+{
+ "_doc": "『파르마의 수도원 1』 after.facts·intro의 바깥 사실과 출처(2026-12-12 확인, 독립 검수자가 웹 검색으로 재확인).",
+ "facts": [
+  {
+   "t": "쉰두 날의 구술",
+   "claim": "1838년 11월 4일~12월 26일 구술, 1839년 파리에서 두 권으로 출간",
+   "src": [
+    "Larousse 백과 ‘La Chartreuse de Parme’",
+    "https://hotelslitteraires.fr/?p=12424 (L’édition originale de La Chartreuse de Parme)",
+    "https://cours-et-fiches.com/?p=11107"
+   ],
+   "note": "Universalis는 끝날을 12월 25일로 적음 — 그래서 본문은 ‘전한다’로 씀."
+  },
+  {
+   "t": "발자크의 긴 평론",
+   "claim": "발자크 「Études sur M. Beyle」, 『Revue parisienne』 1840년 9월 25일; 스탕달이 그 뒤(10월 15일부터) 재판을 위해 고쳐 쓰기 시작",
+   "src": [
+    "https://publis-shs.univ-rouen.fr/ceredi/862-1.pdf",
+    "https://archive.org/download/bibliographieste00corduoft/bibliographieste00corduoft.pdf"
+   ]
+  },
+  {
+   "t": "밀라노와 스칼라 극장",
+   "claim": "스탕달이 1800년 나폴레옹 군대를 따라 밀라노에 처음 들어감, 묘비 ‘Arrigo Beyle Milanese’; 「도둑까치」 1817년·「노르마」 1831년 스칼라 초연",
+   "src": [
+    "널리 알려진 사실(스탕달 전기·오페라 초연 기록)"
+   ]
+  },
+  {
+   "t": "행복한 소수에게",
+   "claim": "소설 끝 ‘TO THE HAPPY FEW’",
+   "src": [
+    "Project Gutenberg #796 본문 끝(pg796.txt 19017행)"
+   ]
+  },
+  {
+   "t": "intro",
+   "claim": "스탕달 = 앙리 베일, 1783 그르노블 출생·1842 파리 사망; 1815년 나폴레옹 쥐앙 만 상륙(원전 2장), 파브리스 ‘à peine âgé de seize ans’(원전 2장)",
+   "src": [
+    "원전 2장",
+    "널리 알려진 사실"
+   ]
+  }
+ ]
+}
