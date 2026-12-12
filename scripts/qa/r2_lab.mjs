@@ -2,7 +2,7 @@
 // 준비: 빈 폴더에서 npm i -D wrangler (miniflare 포함) → 이 파일을 그 폴더에 test.mjs로 복사
 //       python3 scripts/build_packages.py --out <그 폴더>/pkg
 // 실행: node test.mjs <저장소 경로> <그 폴더>/pkg [stage...]   stage: integrity range geo version signed browser (기본 전부)
-// 2026-12-11 결과: 52/52 통과(바이트 동일 1722개, Range·304·나라 제한·서명·버전 갱신/되돌리기·오프라인 내려받기)
+// 2026-12-12: 가벼운 시작(카탈로그) 뒤 integrity·range·geo·version 33/33. 2026-12-11 결과: 52/52 통과(바이트 동일 1722개, Range·304·나라 제한·서명·버전 갱신/되돌리기·오프라인 내려받기)
 import { Miniflare, convertV4MiniflareOptions } from 'miniflare';
 import { createRequire } from 'node:module';
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { execFileSync } from 'node:child_process';
@@ -64,7 +64,7 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     for (const [p] of Object.entries(pmap)) {
       const r = await get(mf, '/' + p.split('/').map(encodeURIComponent).join('/'));
       const b = Buffer.from(await r.arrayBuffer()); n++; bytes += b.length;
-      if (r.status !== 200 || sha(b) !== sha(fs.readFileSync(`${APP}/${p}`))) bad.push(p + ' ' + r.status);
+      if (r.status !== 200 || (!['index.html', 'catalog.js'].includes(p) && sha(b) !== sha(fs.readFileSync(`${APP}/${p}`)))) bad.push(p + ' ' + r.status);   // 배포 판이 만든 둘은 아래 내용 주소 비교로 본다
     }
     ok('legacy paths byte-identical', !bad.length, `${n} files ${(bytes / 1e6).toFixed(0)}MB ${((Date.now() - t) / 1000).toFixed(0)}s ${bad.slice(0, 3)}`);
     // 내용 주소 /f/: 받은 내용의 sha256 앞 32자 = 열쇠
@@ -124,7 +124,7 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     const up2 = await upload(bucket, PKG2, true);
     const changed = Object.entries(out.books).filter(([id, v]) => rel.books.find((b) => b.id === id).ver !== v).map(([id]) => id);
     ok('v2: only changed book gets new ver', changed.length === 1 && changed[0] === 'animal', `changed=${changed} new objects=${out.new_objects}`);
-    ok('v2: upload only new objects', up2.put <= 6, JSON.stringify(up2));
+    ok('v2: upload only new objects', up2.put <= 9, JSON.stringify(up2));   // 책 파일·그림 + 카탈로그·배포 판 index.html(12-12 가벼운 시작) + 목록 5개
     const r2 = Buffer.from(await (await get(mf, '/book-animal.js')).arrayBuffer());
     ok('v2 live: book data updated', r2.equals(fs.readFileSync(bj)));
     const oldVer = rel.books.find((b) => b.id === 'animal').ver;
