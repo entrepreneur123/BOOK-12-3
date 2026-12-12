@@ -1,0 +1,272 @@
+[
+ {
+  "id": "cw1200",
+  "at": 0,
+  "to": 0,
+  "alt": "넓은 골짜기의 얕은 사금 바닥, 세척 냄비 바닥에 노란 버터처럼 깔린 금과 가문비나무 가지 오두막 밖에 장작처럼 쌓인 무스 가죽 자루",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Spring in a broad, nameless valley far east beyond the Stewart: a shallow placer by a creek; John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a faded gray flannel shirt, suspenders, heavy trousers and a battered felt hat, Hans, a big, fair-bearded prospector in a blue flannel shirt and a felt hat, and Pete, a big, dark-haired, clean-shaven prospector in a red flannel shirt and a felt hat, work like giants with pans and sluice boxes; gold shows like yellow butter across the bottom of a washing-pan; moose-hide sacks of gold piled like firewood outside a lodge built of spruce boughs; Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, lies watching, the other dogs idle. Wide valley, mountains, fresh green. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): spring day; Thornton, Hans, Pete, Buck, Skeet, the huge black dog, half a dozen dogs; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw1201",
+  "at": 1,
+  "to": 1,
+  "alt": "숲속 이끼 낀 쓰러진 나무 뒤에 몇 시간이고 웅크린 채 귀를 세운 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Deep in the summer forest: Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, crouches as if in concealment behind the fungus-covered trunk of a fallen tree, wide-eyed and wide-eared, listening for the call; cool moss, black soil and long grasses, dim green shade, shafts of light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): summer day; Buck alone; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.3,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1202",
+  "at": 2,
+  "to": 2,
+  "alt": "여름밤 어스름의 숲속 빈터, 엉덩이를 대고 앉아 하늘로 코를 쳐든 길고 여윈 숲 늑대",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "An open place among the trees in the dim twilight of a summer midnight: the wild brother, a long, lean, gray timber wolf in poor condition, his head barely reaching Buck's shoulder, sits erect on his haunches with nose pointed to the sky, howling; at the edge of the clearing Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, stalks in half crouching, body gathered, tail straight and stiff. Sombre blue twilight, dark spruce. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): summer midnight twilight; Buck and the wolf; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1203",
+  "at": 3,
+  "to": 3,
+  "alt": "분수령 너머 끝없는 숲과 개울, 시냇가에서 멈춰 주저앉은 벅과 그를 부추기는 숲의 형제",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Beyond the divide, a level country of great forest stretches and many streams under a wide sky, the sun high and the day warm: by a running stream Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, sits down, remembering; the wild brother, a long, lean, gray timber wolf in poor condition, his head barely reaching Buck's shoulder, has come back to him, sniffing noses, urging him on toward the far forest. Bright summer morning, no sun disc. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): summer morning, warm; Buck and the wolf only; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.25,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1204",
+  "at": 4,
+  "to": 4,
+  "alt": "캠프를 나서 숲에 드는 순간 고양이 발걸음의 그림자로 변하는 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside the forest just beyond the camp: Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, steals along softly, cat-footed, a passing shadow among the shadows of the trees, head low, every muscle alive; behind him through the trunks the bright clearing of the camp, where three tiny figures of men stand watching him go. Summer light in shafts. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): summer day; Buck in focus; Thornton, Hans, Pete tiny in the distant clearing; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.25,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1205",
+  "at": 5,
+  "to": 5,
+  "alt": "가을 어스름의 분수령, 고개를 떨군 채 떠나가는 무리를 지켜보는 화살 꽂힌 늙은 수컷 무스와 그 코앞의 벅",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Fall twilight on the divide at the head of the creek: a great bull moose standing over six feet at the shoulder, with huge palmated antlers branching to fourteen points and seven feet across the tips, small burning eyes, and a feathered arrow-end protruding from his side just forward of the flank, stands with lowered head, watching his herd — cows, calves and young bulls — shamble away through the fading light down toward the lower valleys; before his nose Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, stands low, not letting him go. Bare ridge, dwarf birch and willow turned gold, cold dusk. No blood. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): fall dusk ('As twilight fell'); Buck, the bull moose, the herd leaving; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.15,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1206",
+  "at": 6,
+  "to": 6,
+  "alt": "숲 가장자리에서 털을 곤두세운 벅, 무너진 가문비나무 가지 오두막이 있던 빈터",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.55,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the edge of the forest, behind Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, whose hair stands straight up on his neck and shoulders: the clearing of the camp, the spruce-bough lodge torn down into wreckage, scattered gear and tools, a pile of moose-hide sacks overturned. A deep silence, no birds. No people visible, no bodies shown; at most two or three indistinct dark shapes vanishing between distant tree trunks. Cold fall afternoon light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): fall afternoon, after the moose hunt; Buck; the attackers not depicted; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.25,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1207",
+  "at": 7,
+  "to": 7,
+  "alt": "사금을 씻느라 흙탕이 된 깊은 웅덩이 가장자리, 홀로 선 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The desolated camp later the same day: Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, stands alone at the edge of a deep pool, muddy and discolored from the sluice boxes, looking into the water that hides what it holds; at the far edge of the pool a small red dog lies still with head and forefeet in the water (Skeet, faithful to the last), seen small and distant. Overturned sluice boxes. Gray fall light. No blood, no other bodies. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): fall, late afternoon into evening; Buck alone; Thornton not visible (in the pool); the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.2,
+    0.25,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw1208",
+  "at": 8,
+  "to": 8,
+  "alt": "보름달 비치는 빈터 한가운데 조각상처럼 선 벅, 은빛 물결처럼 쏟아져 들어오는 늑대 무리",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night: a full moon high over the trees bathes the clearing in ghostly day; a pack of gray timber wolves, lean and long-legged, pours into the clearing in a silvery flood; in its center Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, stands motionless as a statue, waiting. Long moon shadows, the pool glinting, the ruined camp dark at the edge. No blood. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): night, full moon; Buck, the wolf pack (the wild brother among them); the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.1,
+    0.1,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1209",
+  "at": 9,
+  "to": 9,
+  "alt": "달을 향해 코를 들고 길게 우는 늙은 늑대와 무리, 함께 앉아 우는 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the moonlit clearing: an old wolf, gaunt and battle-scarred, sits with nose pointed at the moon, breaking out the long wolf howl; the other wolves sit and howl; Buck, now looking like a gigantic timber wolf larger than any of the breed, a long wolf muzzle and a broad wolf head on a massive scale, a glorious long grizzled gray-brown coat, only the stray brown on his muzzle and above his eyes and the splash of white down the middle of his chest showing he is not a wolf, sits among them and howls too, the wild brother, a long, lean, gray timber wolf in poor condition, his head barely reaching Buck's shoulder, at his side. Silver moonlight, dark forest edge, the moon high. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VII): the same night, full moon; Buck, the old wolf, the wild brother, the pack; the next year and the year after: east up the Stewart to a nameless valley; spring placer camp (spruce-bough lodge, moose-hide gold sacks 'piled like so much firewood', sluice boxes, a deep muddy pool), summer ('the dim twilight of the summer midnights'), fall ('the fall nights were six hours long'); Buck wolf-like, at his prime, no harness; Thornton, Hans, Pete, Skeet, the huge black dog and half a dozen sled dogs at camp.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ }
+]

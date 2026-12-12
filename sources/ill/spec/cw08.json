@@ -1,0 +1,164 @@
+[
+ {
+  "id": "cw0800",
+  "at": 0,
+  "to": 0,
+  "alt": "서른 날 만에 스캐그웨이 큰길로 비틀비틀 들어서는 우편 썰매의 지친 개들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Skaguay's main street, early spring: frame buildings and false fronts, packed old snow; the Salt Water Mail arrives, the dogs tottering, barely keeping the traces taut, feet falling heavily — Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now worn down from 140 to 115 pounds, footsore and dead tired, his long grizzled coat dull and flat, at the lead, Pike, a sly, rangy black-and-tan husky, limping, Sol-leks, an old husky, long and lean and gaunt, tawny-gray, with a battle-scarred face and a single eye, his left eye blind and closed, limping; the Scottish mail-train driver, a lean, weathered northern dog-driver with a reddish-brown beard, in a fur cap, a blanket capote and moccasins, walks beside, encouraging them. Mild gray spring light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source V): day, early spring, mild; the Scottish driver, the old team; early spring at Skaguay ('It's springtime'): packed snow still on the streets and the sled runners freeze to it, mild air, long days; the old team: Buck, Sol-leks, Billee, Joe (one eye), Pike (limping), Dub (wrenched shoulder), Teek, Koona; new owners Hal, Charles, Mercedes.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0801",
+  "at": 1,
+  "to": 1,
+  "alt": "반쯤 처진 천막과 씻지 않은 그릇의 엉망인 캠프, 새 주인 할과 찰스, 그리고 메르세데스",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A slipshod camp at the edge of Skaguay: a tent half stretched, tin dishes unwashed, bundles everywhere. Hal, a beardless youth of nineteen or twenty in a new city-bought outfit, a broad belt fairly bristling with cartridges around his waist with a big Colt's revolver and a hunting-knife strapped on it, Charles, a middle-aged, light-complexioned man with weak, watery eyes and a mustache twisted fiercely up over a limply drooping lip, in a new mackinaw coat, and Mercedes, a pretty, soft young woman in an 1890s travelling costume, a long dark wool skirt, a fitted jacket and a small fur-trimmed hat, stand among the mess as the old team is driven in; Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now worn down from 140 to 115 pounds, footsore and dead tired, his long grizzled coat dull and flat, looks at them warily. Spring daylight. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source V): morning of the fourth day; Hal, Charles, Mercedes, the team; early spring at Skaguay ('It's springtime'): packed snow still on the streets and the sled runners freeze to it, mild air, long days; the old team: Buck, Sol-leks, Billee, Joe (one eye), Pike (limping), Dub (wrenched shoulder), Teek, Koona; new owners Hal, Charles, Mercedes.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.1,
+    0.15,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0802",
+  "at": 2,
+  "to": 2,
+  "alt": "산더미처럼 쌓인 썰매 위로 잡동사니를 얹는 사람들, 히죽거리는 이웃 천막의 사내들과 채찍을 휘두르는 할",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Loading: a sled piled with a mountainous, top-heavy load lashed loosely; Mercedes, a pretty, soft young woman in an 1890s travelling costume, a long dark wool skirt, a fitted jacket and a small fur-trimmed hat, fluttering in the men's way pointing at a clothes-sack; Charles, a middle-aged, light-complexioned man with weak, watery eyes and a mustache twisted fiercely up over a limply drooping lip, in a new mackinaw coat, drawing the lashings down; three men from a neighbouring tent stand grinning and winking; Hal, a beardless youth of nineteen or twenty in a new city-bought outfit, a broad belt fairly bristling with cartridges around his waist with a big Colt's revolver and a hunting-knife strapped on it, grips the gee-pole with one hand and swings his whip with the other over the dogs, who strain against their breast-bands. Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now worn down from 140 to 115 pounds, footsore and dead tired, his long grizzled coat dull and flat, at the lead. a long, narrow wooden freight sled on runners with a gee-pole projecting forward on its right side, the load lashed under canvas. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source V): day; Hal, Charles, Mercedes, three neighbours, the team of eight; early spring at Skaguay ('It's springtime'): packed snow still on the streets and the sled runners freeze to it, mild air, long days; the old team: Buck, Sol-leks, Billee, Joe (one eye), Pike (limping), Dub (wrenched shoulder), Teek, Koona; new owners Hal, Charles, Mercedes.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0803",
+  "at": 3,
+  "to": 3,
+  "alt": "비탈진 굽이에서 뒤집힌 썰매, 스캐그웨이 큰길에 흩어지는 짐과 그 위를 내달리는 개들",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Skaguay's main street, wide view: the over-loaded sled has gone over on the steep turn and bounds on its side behind the running dogs, half its load spilled along the street — bundles, a tent, pots; Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now worn down from 140 to 115 pounds, footsore and dead tired, his long grizzled coat dull and flat, races at the lead, the team following; Hal, a beardless youth of nineteen or twenty in a new city-bought outfit, a broad belt fairly bristling with cartridges around his waist with a big Colt's revolver and a hunting-knife strapped on it, has been pulled off his feet in the snow behind. Townspeople in doorways. Comic chaos, small figures. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source V): day; Hal, townspeople, the team; Mercedes and Charles behind, small; early spring at Skaguay ('It's springtime'): packed snow still on the streets and the sled runners freeze to it, mild air, long days; the old team: Buck, Sol-leks, Billee, Joe (one eye), Pike (limping), Dub (wrenched shoulder), Teek, Koona; new owners Hal, Charles, Mercedes.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.2,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0804",
+  "at": 4,
+  "to": 4,
+  "alt": "버려지는 짐 더미 사이에서 옷 보따리를 붙들고 우는 메르세데스, 새로 산 바깥 개 여섯",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening, the outfit overhauled on the ground by the pitched tent: canned goods, hotel blankets, dishes being thrown out; Mercedes, a pretty, soft young woman in an 1890s travelling costume, a long dark wool skirt, a fitted jacket and a small fur-trimmed hat, sits among her dumped clothes-bags, clasping her knees, crying; men laugh and help; Charles, a middle-aged, light-complexioned man with weak, watery eyes and a mustache twisted fiercely up over a limply drooping lip, in a new mackinaw coat, and Hal, a beardless youth of nineteen or twenty in a new city-bought outfit, a broad belt fairly bristling with cartridges around his waist with a big Colt's revolver and a hunting-knife strapped on it, figure with a pencil on a scrap of paper. Tied nearby, six new Outside dogs: three short-haired pointers, one Newfoundland and two mongrels, bewildered. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source V): evening; Hal, Charles, Mercedes, helpers, the old team and six new dogs; early spring at Skaguay ('It's springtime'): packed snow still on the streets and the sled runners freeze to it, mild air, long days; the old team: Buck, Sol-leks, Billee, Joe (one eye), Pike (limping), Dub (wrenched shoulder), Teek, Koona; new owners Hal, Charles, Mercedes.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.3,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0805",
+  "at": 5,
+  "to": 5,
+  "alt": "이튿날 늦은 아침, 생기 없는 열네 마리의 긴 행렬을 이끌고 거리를 오르는 벅",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late the next morning: Buck, the same huge St. Bernard and shepherd cross with the long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, now worn down from 140 to 115 pounds, footsore and dead tired, his long grizzled coat dull and flat, leads a long team of fourteen dogs up Skaguay's street toward the pass, no snap in any of them, heads low; the sled half-loaded; Hal, a beardless youth of nineteen or twenty in a new city-bought outfit, a broad belt fairly bristling with cartridges around his waist with a big Colt's revolver and a hunting-knife strapped on it, at the gee-pole, Charles, a middle-aged, light-complexioned man with weak, watery eyes and a mustache twisted fiercely up over a limply drooping lip, in a new mackinaw coat, behind, Mercedes, a pretty, soft young woman in an 1890s travelling costume, a long dark wool skirt, a fitted jacket and a small fur-trimmed hat, walking beside. Spring slush, gray light. the dogs harnessed in single file, one behind another on a long central towline, each in a leather breast-band harness of straps and buckles, the wheel dog nearest the sled and the leader at the front. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source V): late morning, spring; Hal, Charles, Mercedes, fourteen dogs; early spring at Skaguay ('It's springtime'): packed snow still on the streets and the sled runners freeze to it, mild air, long days; the old team: Buck, Sol-leks, Billee, Joe (one eye), Pike (limping), Dub (wrenched shoulder), Teek, Koona; new owners Hal, Charles, Mercedes.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.1,
+    0.25,
+    0.9,
+    0.9
+   ]
+  }
+ }
+]

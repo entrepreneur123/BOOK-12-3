@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0100",
+  "at": 0,
+  "to": 0,
+  "alt": "거룩한 숲의 그늘로 걸어 나오는 여사제 이피게니에, 숲 사이 신전 계단",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Wide view of the old sacred grove before the temple of Diana on Tauris: tall, dense, broad-leaved old trees with stirring crowns, deep shade, a plain stone temple with a few broad steps and a portico among the trees, a simple stone altar before the steps; through the trees, a glimpse of a rocky shore and the open grey-blue sea. In the middle ground, stepping out of the temple portico into the shade of the trees, Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery), small in the wide scene, walking slowly with a solemn, hesitant step. Draw only the people and things named here; no other people, no text.",
+  "check": "이피게니에 7장은 모두 같은 날 낮(figures time_rule).  그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Heraus in eure Schatten, rege Wipfel Des alten, heil'gen, dichtbelaubten Haines«"
+ },
+ {
+  "id": "ip0101",
+  "at": 1,
+  "to": 1,
+  "alt": "바닷가 바위에 홀로 서서 그리스 쪽 바다를 바라보는 이피게니에의 뒷모습",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. A rocky shore at the edge of the sacred grove, the open grey-blue sea stretching to an empty horizon, low waves breaking dully on the rocks. Seen from behind and small, Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery), standing alone on a rock, looking out over the sea towards the west. Draw only the people and things named here; no other people, no text.",
+  "check": "배·육지 그리지 않음(빈 수평선). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Und an dem Ufer steh' ich lange Tage Das Land der Griechen mit der Seele suchend«"
+ },
+ {
+  "id": "ip0102",
+  "at": 2,
+  "to": 2,
+  "alt": "나무 아래 홀로 생각에 잠긴 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Under the great trees of the grove, Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing alone, hands clasped before her, head bowed in thought; behind her the dark trunks and deep green shade. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Frauen Zustand ist beklagenswerth«"
+ },
+ {
+  "id": "ip0103",
+  "at": 3,
+  "to": 3,
+  "alt": "신전 계단 아래 제단 앞에서 두 팔을 들어 여신에게 비는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Before the steps of the plain stone temple of Diana in the grove, a simple stone altar with no fire and no blood; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing before the altar with both arms slightly raised in prayer, seen from the side. Draw only the people and things named here; no other people, no text.",
+  "check": "여신상은 신전 안(그리지 않음). 제단에 피·불 없음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»So gib auch mich den Meinen endlich wieder, Und rette mich«"
+ },
+ {
+  "id": "ip0104",
+  "at": 4,
+  "to": 4,
+  "alt": "숲길로 다가와 여사제에게 인사하는 왕의 심복 아르카스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. In the grove, near the temple steps: Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour) approaching along a path between the trees and bowing slightly; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing on the lowest step, turning towards him. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der König sendet mich hierher und beut Der Priesterin Dianens Gruß und Heil«"
+ },
+ {
+  "id": "ip0105",
+  "at": 5,
+  "to": 5,
+  "alt": "신전 계단에서 마주 서서 이야기하는 이피게니에와 아르카스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Two figures in conversation at the foot of the temple steps, framed by tree trunks: Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery), her face turned a little away, and Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour), earnest, one hand open as he speaks. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ein unnütz Leben ist ein früher Tod« / »Wer hat den alten grausamen Gebrauch … aufgehalten«"
+ },
+ {
+  "id": "ip0106",
+  "at": 6,
+  "to": 6,
+  "alt": "왕이 오는 쪽을 가리키며 물러나는 아르카스, 홀로 남은 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. In the grove: Arkas, the king's trusted officer (a grown man in a plain tunic and short cloak, a short spear or staff of office, no armour) stepping back and gesturing towards the path where the king will come; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing alone by the temple steps, thoughtful. The path between the trees is empty. Draw only the people and things named here; no other people, no text.",
+  "check": "왕은 아직 그리지 않음(다음 장). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich seh' den König kommen«"
+ }
+]

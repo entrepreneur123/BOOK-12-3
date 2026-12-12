@@ -1,0 +1,135 @@
+[
+ {
+  "id": "ip0200",
+  "at": 0,
+  "to": 0,
+  "alt": "숲에 들어선 토아스 왕과 그를 맞으며 축복하는 이피게니에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. In the sacred grove before the temple steps: Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) entering, alone, with a heavy, weary bearing; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) meeting him with one hand raised in blessing. Draw only the people and things named here; no other people, no text.",
+  "check": "토아스는 혼자 들어옴(군대는 그리지 않음). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mit königlichen Gütern segne dich Die Göttin!« / »Thoas.«"
+ },
+ {
+  "id": "ip0201",
+  "at": 1,
+  "to": 1,
+  "alt": "청혼하는 토아스 앞에서 몸을 낮추는 이피게니에",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Close view of two figures under the trees: Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head), speaking earnestly, one hand on his breast; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery), head lowered, stepping half a pace back. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»ich hoffe, dich … Als Braut in meine Wohnung einzuführen«"
+ },
+ {
+  "id": "ip0202",
+  "at": 2,
+  "to": 2,
+  "alt": "약속을 내걸며 손을 내미는 왕, 망설이는 여사제",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) holding out his open hand as a pledge; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) looking at him gravely, her hands clasped. The temple portico in the background. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sprich offen! und du weißt, ich halte Wort«"
+ },
+ {
+  "id": "ip0203",
+  "at": 3,
+  "to": 3,
+  "alt": "오래 감춘 출신을 밝히는 이피게니에와 놀라는 토아스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing upright and still, speaking with a calm face, one hand on her breast; Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) listening, astonished. Tall trees around them. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vernimm! ich bin aus Tantalus Geschlecht« »Du sprichst ein großes Wort gelassen aus«"
+ },
+ {
+  "id": "ip0204",
+  "at": 4,
+  "to": 4,
+  "alt": "무거운 얼굴로 가문의 이야기를 하는 이피게니에, 듣는 왕",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Under the dark trees: Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) speaking, her eyes lowered, her hands pressed together; Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) seated on a stone bench, listening. Deep shade around them. Draw only the people and things named here; no other people, no text.",
+  "check": "이야기 속 살인·제물 장면은 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zur Wuth ward ihnen jegliche Begier«"
+ },
+ {
+  "id": "ip0205",
+  "at": 5,
+  "to": 5,
+  "alt": "몸서리치며 얼굴을 돌리는 토아스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) turning his face away with a shudder, one hand raised; Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing before him, still speaking. Dim shade of the grove. Draw only the people and things named here; no other people, no text.",
+  "check": "아트레우스의 잔치 장면을 그리지 않음. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Du wendest schaudernd dein Gesicht, o König«"
+ },
+ {
+  "id": "ip0206",
+  "at": 6,
+  "to": 6,
+  "alt": "‘저예요, 이피게니에’ — 자신의 이름을 밝히는 여사제",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daylight of the same day, soft overcast light, no sun disc, no sunset, no stars. Iphigenie, priestess of Diana (a young woman, grave and composed, in a long plain white priestess's robe of wool falling in simple folds, a pale veil over her hair and laid back from her face, no jewellery) standing alone in a small clearing of the grove, both hands on her breast, head raised, revealing who she is; Thoas, king of the Taurians (a strong man past middle age, in a plain heavy woollen cloak over a tunic, a simple metal circlet on his head) at a little distance, watching her. Draw only the people and things named here; no other people, no text.",
+  "check": "아울리스의 제물 장면은 그리지 않음(말로만). 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich bin es selbst, bin Iphigenie … die mit dir spricht«"
+ }
+]

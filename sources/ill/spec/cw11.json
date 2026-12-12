@@ -1,0 +1,164 @@
+[
+ {
+  "id": "cw1100",
+  "at": 0,
+  "to": 0,
+  "alt": "도슨의 엘도라도 술집, 카운터에 소시지만 한 금가루 자루를 내리치는 매슈슨",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Winter, the Eldorado Saloon in Dawson: a long bar, lamps, miners in furs and mackinaws crowded around; Matthewson, a prosperous Bonanza King, a heavy man in a fur coat with a gold watch-chain, slams a sack of gold dust the size of a bologna sausage down on the bar; John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a heavy wool mackinaw coat, a fur cap and fur mittens, stands opposite, startled; other men boast and listen. Buck is not inside. Warm lamplight, frost on the windows. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VI): winter evening, lamplight; Matthewson, Thornton, a dozen men; winter in Dawson, Eldorado Saloon and the street in front of it: 'it was sixty below zero' (Fahrenheit), hard-packed snow, frost haze, brief low daylight; Buck 150 lb in perfect condition; Matthewson's sled with twenty fifty-pound flour sacks, runners frozen fast; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum Benches king, several hundred furred and mittened men.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw1101",
+  "at": 1,
+  "to": 1,
+  "alt": "얼굴이 달아오른 손턴, 매슈슨의 자루 옆에 두툼한 자루를 내려놓는 짐 오브라이언",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the bar of the Eldorado: John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a heavy wool mackinaw coat, a fur cap and fur mittens, a flush creeping up his face, turns to Jim O'Brien, an older mining man, a Mastodon King, gray-whiskered, in a buffalo-fur coat, who thumps a plethoric sack of gold dust down beside Matthewson's; Matthewson, a prosperous Bonanza King, a heavy man in a fur coat with a gold watch-chain, watches; a dozen men silent and waiting. Lamplight. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VI): the same evening; Thornton, O'Brien, Matthewson, onlookers; winter in Dawson, Eldorado Saloon and the street in front of it: 'it was sixty below zero' (Fahrenheit), hard-packed snow, frost haze, brief low daylight; Buck 150 lb in perfect condition; Matthewson's sled with twenty fifty-pound flour sacks, runners frozen fast; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum Benches king, several hundred furred and mittened men.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw1102",
+  "at": 2,
+  "to": 2,
+  "alt": "화씨 영하 60도의 거리, 밀가루 스무 자루를 실은 썰매에 혼자 매인 벅과 둘러선 수백 명",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dawson's main street, sixty below zero (Fahrenheit): frost haze, low brief daylight; several hundred men in furs and mittens banked around a sled loaded with twenty fifty-pound sacks of flour, its runners frozen fast; Buck, a magnificent 150-pound St. Bernard and shepherd cross with a long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, in perfect condition without an ounce of spare flesh, his long grizzled coat shining with the sheen of silk, the mane down his neck and across his shoulders half-bristled, great breast and heavy forelegs, muscles in tight rolls under the skin, stands hitched alone to it in his own harness; the regular team of ten dogs lies curled in the snow nearby, unhitched; John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a heavy wool mackinaw coat, a fur cap and fur mittens, Hans, a big, fair-bearded prospector in a blue flannel shirt and a felt hat, Pete, a big, dark-haired, clean-shaven prospector in a red flannel shirt and a felt hat, by the sled; the Skookum Benches king, a newly rich, excitable mining man in a too-new fur coat, pushing forward. Rime on fur and beards, visible breath. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VI): winter day, sixty below, frost haze; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum king, crowd, Buck; winter in Dawson, Eldorado Saloon and the street in front of it: 'it was sixty below zero' (Fahrenheit), hard-packed snow, frost haze, brief low daylight; Buck 150 lb in perfect condition; Matthewson's sled with twenty fifty-pound flour sacks, runners frozen fast; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum Benches king, several hundred furred and mittened men.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.1,
+    0.15,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw1103",
+  "at": 3,
+  "to": 3,
+  "alt": "무릎 꿇고 벅의 머리를 두 손으로 감싸 뺨을 맞대고 속삭이는 손턴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the hushed crowd: John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a heavy wool mackinaw coat, a fur cap and fur mittens, kneels in the snow beside Buck, a magnificent 150-pound St. Bernard and shepherd cross with a long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, in perfect condition without an ounce of spare flesh, his long grizzled coat shining with the sheen of silk, the mane down his neck and across his shoulders half-bristled, great breast and heavy forelegs, muscles in tight rolls under the skin, holding the dog's head in his two mittened hands, cheek against cheek, whispering into his ear; Buck whines with suppressed eagerness. The crowd a soft blur of furs behind. Thornton's face half hidden. Frost haze. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VI): the same day; Thornton and Buck, crowd behind; winter in Dawson, Eldorado Saloon and the street in front of it: 'it was sixty below zero' (Fahrenheit), hard-packed snow, frost haze, brief low daylight; Buck 150 lb in perfect condition; Matthewson's sled with twenty fifty-pound flour sacks, runners frozen fast; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum Benches king, several hundred furred and mittened men.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.2,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "cw1104",
+  "at": 4,
+  "to": 4,
+  "alt": "가슴을 땅에 닿을 듯 낮추고 발톱으로 단단한 눈에 고랑을 파며 반 톤의 썰매를 움직이는 벅",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The pull: Buck, a magnificent 150-pound St. Bernard and shepherd cross with a long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, in perfect condition without an ounce of spare flesh, his long grizzled coat shining with the sheen of silk, the mane down his neck and across his shoulders half-bristled, great breast and heavy forelegs, muscles in tight rolls under the skin, throws himself forward against the traces, his great chest low to the ground, head forward and down, feet flying, claws scarring the hard-packed snow in parallel grooves, muscles writhing under the silky fur; the heavy flour sled behind him lurches forward with a jerk. The crowd a blur of furs, holding its breath. Frost haze, cold light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VI): the same day; Buck pulling, Thornton running behind, the crowd; winter in Dawson, Eldorado Saloon and the street in front of it: 'it was sixty below zero' (Fahrenheit), hard-packed snow, frost haze, brief low daylight; Buck 150 lb in perfect condition; Matthewson's sled with twenty fifty-pound flour sacks, runners frozen fast; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum Benches king, several hundred furred and mittened men.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.15,
+    0.25,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw1105",
+  "at": 5,
+  "to": 5,
+  "alt": "백 야드를 표시한 장작더미를 지나 멈춘 벅, 하늘로 날아오르는 모자와 장갑, 무릎 꿇고 벅을 흔드는 손턴",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Past the pile of firewood that marks a hundred yards: the crowd erupts, hats and mittens flying in the air, men shaking hands; John Thornton, a big, plain-living gold prospector in his late thirties with a short dark-brown beard and a quiet, weathered face, in a heavy wool mackinaw coat, a fur cap and fur mittens, on his knees beside Buck, a magnificent 150-pound St. Bernard and shepherd cross with a long wolf-like muzzle, brown on his muzzle and above his eyes and a white splash down his chest, in perfect condition without an ounce of spare flesh, his long grizzled coat shining with the sheen of silk, the mane down his neck and across his shoulders half-bristled, great breast and heavy forelegs, muscles in tight rolls under the skin, head against head, shaking him back and forth; the Skookum Benches king, a newly rich, excitable mining man in a too-new fur coat, stutters an offer, ignored; Thornton's eyes wet. Frost haze, cold bright air. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source VI): the same day; Thornton, Buck, the Skookum king, Matthewson, the crowd; winter in Dawson, Eldorado Saloon and the street in front of it: 'it was sixty below zero' (Fahrenheit), hard-packed snow, frost haze, brief low daylight; Buck 150 lb in perfect condition; Matthewson's sled with twenty fifty-pound flour sacks, runners frozen fast; Thornton, Hans, Pete, O'Brien, Matthewson, the Skookum Benches king, several hundred furred and mittened men.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.2,
+    0.85,
+    0.95
+   ]
+  }
+ }
+]

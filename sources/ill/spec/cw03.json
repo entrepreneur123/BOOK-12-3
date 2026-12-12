@@ -1,0 +1,326 @@
+[
+ {
+  "id": "cw0300",
+  "at": 0,
+  "to": 0,
+  "alt": "다이이 해변의 첫날, 천막과 통나무 가게 사이로 사람과 개들이 뒤엉킨 원시의 캠프",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dyea beach, Alaska, late fall 1897, wide view: a raw camp of tents and heaps of goods along a gray shore below huge snowy mountains, a log store, men in fur caps hauling and shouting, wolfish dogs everywhere, mud and trampled snow. In the foreground Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, alert and bewildered, stands among it all. Overcast cold light. wolfish northern huskies the size of full-grown wolves, thick-coated, pointed muzzles, upright ears. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): day, overcast, snow on the ground; crowds of men and dogs, Buck; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0301",
+  "at": 1,
+  "to": 1,
+  "alt": "통나무 가게 근처, 말없이 둥글게 둘러선 허스키 떼 — 멀리서 본 원",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Near the log store on the beach, seen from a distance behind Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest (back view, in the foreground): thirty or forty wolfish northern huskies the size of full-grown wolves, thick-coated, pointed muzzles, upright ears, have run up and stand in a silent, intent ring in the trampled snow around two dogs at its center — a big black curly-coated dog and a smaller wolfish husky — the ring closing in. Small, distant, dark shapes, no detail of the attack, no blood. Gray light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): day; Buck watching; Curly and the husky as small distant shapes; no people; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.3,
+    0.85,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "cw0302",
+  "at": 2,
+  "to": 2,
+  "alt": "도끼를 든 프랑수아와 몽둥이 든 사람들이 개 떼를 흩고, 진홍빛 혀를 빼고 웃는 흰 스피츠",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.35,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The moment after: in the foreground Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, stands with his scarlet tongue run out in his way of laughing; behind him, small and further off, François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, with an axe and three men with clubs scatter the last dogs; François stands over a still dark shape half hidden by his body in the trampled snow. Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, at the edge of the frame stares at Spitz with deathless hatred. No blood, no wounds visible. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): day, two minutes later; François, three men with clubs, Spitz, Buck; Curly's body only as a hidden dark shape; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.05,
+    0.3,
+    0.5,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0303",
+  "at": 3,
+  "to": 3,
+  "alt": "처음 마구를 찬 벅이 프랑수아를 태운 썰매를 끌고 골짜기 가장자리 숲으로, 앞에는 스피츠 뒤에는 데이브",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A snowy valley floor near Dyea with a fringe of spruce forest: a small team in harness hauling a sled loaded with firewood back toward camp — Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, in the lead throwing his weight to jerk Buck into line, Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, in the middle in his first harness, Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, at the wheel nipping Buck's hindquarters; François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, rides the sled with his whip. a long, narrow wooden freight sled on runners with a gee-pole projecting forward on its right side, the load lashed under canvas; the dogs harnessed in single file, one behind another on a long central towline, each in a leather breast-band harness of straps and buckles, the wheel dog nearest the sled and the leader at the front. Cold afternoon light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): afternoon; François and three dogs; first harness on Buck; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.3,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0304",
+  "at": 4,
+  "to": 4,
+  "alt": "갈기를 곤두세우고 스피츠와 마주 선 조, 꼬리를 치다 달아나는 빌리",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon in the snowy camp: Joe, a gray-and-white husky, brother of Billee, sour, with a perpetual snarl and a malignant eye, whirls on his heels to face Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, mane bristling, ears laid back, lips writhing, jaws clipping, eyes gleaming; Spitz circles, foiled. Behind, Billee, a good-natured gray-and-white husky with a soft, appeasing look, runs off toward the edge of camp, tail down, crying appeasingly. Tents and gear in the background. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): afternoon; Spitz, Joe, Billee (Sol-leks arrives only in the evening, not shown); late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.3,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0305",
+  "at": 5,
+  "to": 5,
+  "alt": "촛불 밝힌 천막이 하얀 벌판에 빛나는 밤, 눈 밑에 공처럼 몸을 만 빌리를 들여다보는 벅",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.55,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the white plain at Dyea: in the background a tent, lit from inside by a candle, glows warmly; in the foreground Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, shivering, tail drooping, a wound on his shoulder, looks down into a hole where the snow has given way under his forelegs — there, curled up under the snow in a snug ball, lies Billee, a good-natured gray-and-white husky with a soft, appeasing look, a whiff of warm breath rising. Bluish dark, cold. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): night, chill wind, candle-lit tent; Buck and Billee; Buck's shoulder slashed by Sol-leks earlier; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.3,
+    0.4,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0306",
+  "at": 6,
+  "to": 6,
+  "alt": "밤새 내린 눈 속에서 으르렁대며 눈부신 아침으로 튀어 오르는 벅, 번쩍이는 눈 구름",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Blinding morning after a night snowfall: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, bursts straight up out of the snow where he slept, snarling, hair on end, the snow flying about him in a flashing cloud; behind him the white camp spreads out — tents, sleds, men — and François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, shouts to Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins. Hard white light, long blue shadows. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): morning, snow stopped, fresh snow on everything; Perrault, François, Buck; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.1,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "cw0307",
+  "at": 7,
+  "to": 7,
+  "alt": "아홉 마리가 한 줄로 매여 다이이 협곡으로 오르는 썰매, 데이브와 솔렉스 사이의 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The team of nine swinging up the trail toward Dyea Cañon between snowy rock walls: Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, leading, the others strung out single file, then Sol-leks, an old husky, long and lean and gaunt, tawny-gray, with a battle-scarred face and a single eye, his left eye blind and closed, Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, and Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, at the wheel, both old dogs alert and straining; the loaded sled behind, François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, at the gee-pole, Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, going ahead on snowshoes. a long, narrow wooden freight sled on runners with a gee-pole projecting forward on its right side, the load lashed under canvas; the dogs harnessed in single file, one behind another on a long central towline, each in a leather breast-band harness of straps and buckles, the wheel dog nearest the sled and the leader at the front. Cold gray morning light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): morning; Perrault, François, nine dogs in harness; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.1,
+    0.3,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0308",
+  "at": 8,
+  "to": 8,
+  "alt": "빙하와 깊은 눈 더미를 넘어 칠쿠트 분수령을 오르는 작은 개썰매",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Vast view of the great Chilcoot Divide: glaciers and snowdrifts hundreds of feet deep, bare peaks above the timber line, wind-streaked snow; very small in the middle distance a dog team of nine in single file and two men climb toward the pass. Late, low light. No other people. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): late afternoon of a long day; Perrault, François, nine dogs; Lake Bennett and its boat-builders not shown; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.3,
+    0.3,
+    0.7,
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "cw0309",
+  "at": 9,
+  "to": 9,
+  "alt": "어둠 속 캠프, 페로가 등을 돌린 사이 베이컨 덩어리를 물고 달아나는 벅",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.45,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A dark trail camp in the snow after nightfall: a small cooking fire, Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, crouched over it with his back turned; in the foreground Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, slips away into the shadows with a whole chunk of bacon in his jaws, unseen. At the edge of the firelight Pike, a sly, rangy black-and-tan husky, watches slyly and Dub, an awkward, heavy-footed, rough-coated brown husky, sits blundering nearby. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): night, campfire; Perrault, Buck, Pike, Dub (others asleep in the snow); late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "9": [
+    0.2,
+    0.35,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0310",
+  "at": 10,
+  "to": 10,
+  "alt": "잠시 멈춘 썰매 길에서 발가락 사이에 낀 얼음을 이로 물어뜯어 내는 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "First gray of dawn on the frozen trail during a brief halt: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, harder and leaner, iron-muscled, lies in harness biting the ice out from between his toes with his teeth; the line of the team and the sled stretch away blurred in blue half-light; snow fields and dark spruce. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): first gray of dawn ('the first gray of dawn found them hitting the trail'); team in harness, Buck in focus; men small, far; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.3,
+    0.35,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0311",
+  "at": 11,
+  "to": 11,
+  "alt": "고요하고 추운 밤, 별을 향해 코를 들고 늑대처럼 길게 울부짖는 벅",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A still, cold night in the snow: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, stands on a low drift beside the sleeping camp, nose pointed at a single bright star, howling long and wolflike. Deep blue night, a few stars, faint snow-light, dark spruce, the humps of dogs sleeping in the snow. No people. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source II): night, clear, windless, very cold; Buck, sleeping dogs; late fall, Dyea beach and the trail over the Chilcoot to Lake Bennett: snow on the ground, mountains close, fall ice thin ('the fall ice was very thin'), short days ('they broke camp in the dark ... pitched camp after dark'); Buck healthy and hardening, no collar; harness from 문단 3 on, dogs single file on a central towline, wheeler next to the sled ('Dave was wheeler ... in front of him was Buck, then came Sol-leks; the rest ... single file, to the leader ... Spitz'); Perrault and François in winter clothes; a tent only in this chapter.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "11": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  }
+ }
+]

@@ -1,0 +1,353 @@
+[
+ {
+  "id": "cw0200",
+  "at": 0,
+  "to": 0,
+  "alt": "샌프란시스코 부둣가 술집 뒤 작은 헛간, 손수건으로 손을 싼 납치범이 술집 주인에게 투덜대는 밤",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night in a little shed back of a saloon on the San Francisco water front, 1897: rough plank walls, barrels, a tallow candle guttering on a crate. the kidnapper, a rough stranger in a shabby dark coat and slouch hat, his hand wrapped in a handkerchief, his right trouser leg ripped from knee to ankle, grumbles to the saloon-keeper, a heavy man with a bulging face, in shirt-sleeves and a stained apron. In the shadowed corner Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, a heavy brass collar around his neck, lies roped and dazed. Sickly yellow candlelight, deep shadows. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): night, tallow-candle light only (candle, not a fire); the kidnapper, the saloon-keeper, Buck; rope and brass collar still on; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0201",
+  "at": 1,
+  "to": 1,
+  "alt": "헛간 바닥에 떨어진 놋쇠 목걸이, 우리 같은 나무 상자 속에서 상처 입은 자존심을 달래는 벅",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the dark waterfront shed: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, lies inside a cagelike wooden crate with slatted bars, chin on paws, throat sore, nursing his wrath. On the dirt floor beside the crate lie the heavy brass collar, filed through, and a coil of rope. Faint candlelight through the slats. No people visible. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): rest of the night, candle nearly out; Buck alone; collar off and rope off from now on; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.25,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0202",
+  "at": 2,
+  "to": 2,
+  "alt": "덜컹 열린 헛간 문, 수지 양초 불빛 속에 상자를 들여다보는 술집 주인의 퉁퉁한 얼굴과 벌떡 일어선 벅",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.45,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The shed door rattled open at night: the saloon-keeper, a heavy man with a bulging face, in shirt-sleeves and a stained apron, peers in holding up a tallow candle, his bulging face in sickly yellow light. Inside the slatted crate Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, has sprung to his feet, the joyful expectation in his body turning into a savage growl, hackles rising. Dark shed, the night outside. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): night, one tallow candle; saloon-keeper and Buck; Buck in the crate, no collar; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.15,
+    0.75,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "cw0203",
+  "at": 3,
+  "to": 3,
+  "alt": "급행 화물칸에서 팔을 퍼덕이고 닭 울음을 흉내 내며 상자 속 벅을 놀리는 직원들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside a jolting 1890s express car piled with boxes and parcels: two express messengers in caps and vests tease the crated dog, one flapping his arms and crowing like a rooster, the other barking and growling like a dog, both laughing. In the slatted crate Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, flings himself against the bars, quivering, frothing at the mouth, eyes blood-shot. Light from a small window, dust. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day, two days and nights on the rails; express messengers and Buck; no food, no water in the crate; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.1,
+    0.2,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0204",
+  "at": 4,
+  "to": 4,
+  "alt": "시애틀 역, 안도의 숨을 내쉬며 상자를 기차에서 내리는 화물칸 직원들, 핏발 선 눈의 벅",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A gray railway platform at Seattle, 1897: two express messengers gingerly bundle the slatted crate off the express car onto a baggage truck, leaning away from it with relief. Through the bars Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, glares out, a raging fiend, eyes blood-shot, hair bristling. Planks, steam, a gray sky. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day, overcast; messengers and Buck; Buck unfed for two days; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.25,
+    0.2,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0205",
+  "at": 5,
+  "to": 5,
+  "alt": "높은 담에 둘러싸인 작은 뒷마당, 장부에 서명하는 빨간 스웨터의 사내와 담장 위에 올라앉은 짐꾼 넷",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small, high-walled back yard in Seattle, packed earth. the man in the red sweater, a stout, thick-armed man in a red wool sweater that sags generously at the neck, dark trousers, bareheaded, stands by the crate with a hatchet in one hand and a short heavy club propped against his leg; four ragged men who carried the crate sit perched on top of the wall to watch; a wagon driver at the gate with his book. In the crate Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, hurls himself at the bars, the wood splintering where the hatchet has pried. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day, gray light; red-sweater man, four men on the wall, the wagon driver, Buck; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.1,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0206",
+  "at": 6,
+  "to": 6,
+  "alt": "몽둥이를 든 사내를 향해 허공으로 날아오르는 벅, 담장 위의 구경꾼들 — 멀리서 본 실루엣",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Seen from across the high-walled yard, almost in silhouette against the pale wall: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, hair bristling, launches himself through the air straight at the man in the red sweater, a stout, thick-armed man in a red wool sweater that sags generously at the neck, dark trousers, bareheaded, who stands braced, seen from behind, club drawn back in his right hand. The broken crate lies open. The four men watch from the top of the wall, small. The moment before the blow; no impact, no blood, no close-up. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day; the same people; Buck out of the crate, no collar; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.3,
+    0.15,
+    0.85,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "cw0207",
+  "at": 7,
+  "to": 7,
+  "alt": "쓰러진 벅의 머리를 겁 없이 쓰다듬는 빨간 스웨터의 사내, 물 한 그릇",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afterwards in the quiet yard: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, lies where he fell, exhausted, lifting his head; the man in the red sweater, a stout, thick-armed man in a red wool sweater that sags generously at the neck, dark trousers, bareheaded, crouches beside him, the club laid on the ground, fearlessly patting the dog's head, a tin basin of water and a chunk of raw meat set down by his boot. Buck's hair bristles at the touch but he endures it. No blood shown. Late gray light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): later the same day; the red-sweater man and Buck only (the onlookers gone); autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.25,
+    0.35,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0208",
+  "at": 8,
+  "to": 8,
+  "alt": "날마다 상자와 밧줄 끝에 끌려 오는 다른 개들, 한쪽에서 몽둥이 든 사내를 지켜보는 벅",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.55,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Days later in the high-walled yard: new dogs arrive, some in crates, some at the ends of ropes led in by men; one beaten dog fawns at the feet of the man in the red sweater, a stout, thick-armed man in a red wool sweater that sags generously at the neck, dark trousers, bareheaded, who holds his club at rest. Apart, by the wall, Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, sits and watches it all with grave, unbroken eyes. Dull daylight. No beating shown. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): several days; the red-sweater man, a couple of men bringing dogs, several dogs, Buck; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.15,
+    0.2,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0209",
+  "at": 9,
+  "to": 9,
+  "alt": "벅을 보자마자 외치는 작고 쭈글쭈글한 사내 페로와 값을 부르는 빨간 스웨터의 사내",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.4,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the yard: Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, throws up his hands in delight at the sight of Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, who stands squarely before him; the man in the red sweater, a stout, thick-armed man in a red wool sweater that sags generously at the neck, dark trousers, bareheaded, stands by with his thumbs in his belt, naming his price. Behind, other dogs tied along the wall. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day; Perrault, the red-sweater man, Buck, other dogs; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.1,
+    0.15,
+    0.7,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0210",
+  "at": 10,
+  "to": 10,
+  "alt": "나월호 갑판에서 멀어지는 시애틀을 바라보는 벅과 순한 뉴펀들랜드 컬리",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the deck of the steamer Narwhal leaving Seattle, 1897: Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, and Curly, a big, good-natured black Newfoundland dog with a heavy, curly coat, stand side by side at the rail looking back at the receding wooded shore and the town under a gray sky, smoke from the funnel trailing; Perrault, a little, weazened, swarthy French-Canadian government courier with a lined, wizened face, in a fur cap, a dark wool capote coat, mittens and moose-hide moccasins, holds both leashes behind them. Gray-green water, gulls. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day, overcast, sailing north; Perrault, Buck, Curly; leashes; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.2,
+    0.2,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "cw0211",
+  "at": 11,
+  "to": 11,
+  "alt": "어두운 배 안, 벅의 밥을 훔친 흰 스피츠에게 먼저 날아드는 프랑수아의 채찍, 구석에서 하품하는 데이브",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dim 'tween-decks of the Narwhal, lantern light, the ship rolling: Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, snatches from Buck's food pan with a smiling face; the lash of a long whip in the hand of François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, sings through the air and reaches the thief first; Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, springs forward. In the shadows Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, lies apart with his head on his paws, yawning, uninterested; Curly, a big, good-natured black Newfoundland dog with a heavy, curly coat, watches. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): day below decks, lantern light; François, Buck, Curly, Spitz, Dave; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "11": [
+    0.15,
+    0.25,
+    0.9,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0212",
+  "at": 12,
+  "to": 12,
+  "alt": "처음 보는 눈이 내리는 갑판, 눈을 핥아 보는 벅과 그를 보고 웃는 사람들",
+  "tr": "fade",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Morning on the deck of the Narwhal, anchored off a gray northern shore with snowy mountains: soft wet snow covers the deck and more is falling through the air. Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, on a leash held by François, a very big, broad-shouldered French-Canadian dog-driver with a dark, deeply weathered face and a black moustache, in a hooded blanket capote with a sash, a fur cap, mittens and moccasins, a long dog-whip in his hand, licks at the white stuff with a puzzled, startled look, one forepaw lifted; a few men on deck laugh uproariously. Curly, a big, good-natured black Newfoundland dog with a heavy, curly coat, Spitz, a big, snow-white, thick-coated sled dog from Spitzbergen with a pointed wolfish face, upright ears and a curled tail, and Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, on leashes nearby. Gray, cold light. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source I): morning, propeller stopped, snow falling, the first snow; François, onlookers, the four dogs on leashes; autumn 1897, the days after the kidnapping: San Francisco waterfront shed, express car, Seattle back yard, steamer Narwhal going north; Buck healthy (140 lb) but feverish and furious; brass collar filed off from 문단 1 on ('filing the heavy brass collar from off his neck'), rope off from 문단 1 on ('the rope was off his neck'); no harness yet; no snow until the last scene ('it was his first snow').",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "12": [
+    0.25,
+    0.3,
+    0.8,
+    0.95
+   ]
+  }
+ }
+]

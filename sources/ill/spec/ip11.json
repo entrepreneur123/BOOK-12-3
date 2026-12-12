@@ -1,0 +1,116 @@
+[
+ {
+  "id": "ip1100",
+  "at": 0,
+  "to": 0,
+  "alt": "해가 비치는 은둔처의 스텔라, 장미 봉오리를 꺾는 손",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Sunny spring afternoon in the garden. a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) standing among the rose bushes, picking rosebuds, her face bright. Draw only the people and things named here; no other people, no text.",
+  "check": "무덤 자리는 잔디만. 해 원반 금지. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Sonne des Himmels, du scheinst herein« »Diese Knöspchen will ich ihm brechen«"
+ },
+ {
+  "id": "ip1101",
+  "at": 1,
+  "to": 1,
+  "alt": "정자 곁에 앉아 처음 만난 날을 이야기하는 스텔라, 괴로운 페르난도",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Sunny spring day. a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) sitting on the bench in the arbour, talking happily; Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) standing beside her, his face turned away in pain. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war die süßeste Konfusion« »Unglückliches Gedächtnis!«"
+ },
+ {
+  "id": "ip1102",
+  "at": 2,
+  "to": 2,
+  "alt": "짐을 다 쌌다고 알리러 뛰어온 안헨",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Sunny day. a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave. Annchen (a small girl of about eight in a simple village dress) running up the path; Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) turning in surprise; Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) frozen. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Wo bleiben Sie, Herr Hauptmann? Alles ist aufgepackt«"
+ },
+ {
+  "id": "ip1103",
+  "at": 3,
+  "to": 3,
+  "alt": "‘그 여자는 내 아내야’ — 쓰러지는 스텔라",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave. Fernando (a tall man in his thirties in a plain dark officer's coat of the 1770s, black eyes, brown curly hair tied back, a sun-browned serious face) holding Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu) by the hand as she sinks fainting; his face distraught. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Und dieses Weib ist meine Frau!« »Er bemerkt erst, daß sie in Ohnmacht gefallen ist.«"
+ },
+ {
+  "id": "ip1104",
+  "at": 4,
+  "to": 4,
+  "alt": "체칠리에의 두 손을 잡은 스텔라",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave. Stella (a young woman about twenty-four, long fair hair pinned up with a comb, blue eyes, in a simple light-coloured gown of the 1770s with a fichu), pale, holding both hands of Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s); Lucie (a lively, self-assured young woman of about sixteen or seventeen, in a plain travelling dress of the 1770s) kneeling beside them. Draw only the people and things named here; no other people, no text.",
+  "check": "좀머 부인 = 체칠리에. 그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Cäcilie bei den Händen fassend.« »Ich bin – ich bin sein Weib!«"
+ },
+ {
+  "id": "ip1105",
+  "at": 5,
+  "to": 5,
+  "alt": "홀로 남아 기도하는 체칠리에",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "a small rustic hermitage in Stella's garden: a low thatched hut of rough wood, a grass-covered altar mound, rose bushes in bud, a narrow arbour with a bench for two, beside it a small grass-covered child's grave. Madame Sommer (a careworn woman of about forty, pale and unwell, in a plain dark travelling dress and bonnet of the 1770s) alone, hands folded, looking up in prayer; the garden path empty where Stella fled. Draw only the people and things named here; no other people, no text.",
+  "check": "그린 뒤 문단과 대조해 shots 상자를 잡는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Und kann der Knoten gelöst werden, heiliger Gott im Himmel! zerreiß ihn nicht.«"
+ }
+]

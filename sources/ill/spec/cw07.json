@@ -1,0 +1,164 @@
+[
+ {
+  "id": "cw0700",
+  "at": 0,
+  "to": 0,
+  "alt": "날마다 눈 내리는 도슨, 바깥으로 보낼 편지를 싣고 다시 강둑을 내려가는 우편 썰매 행렬",
+  "tr": "dark",
+  "fx": "snow",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Snow falling over Dawson: the mail train drops down the steep bank by the Barracks onto the Yukon trail, a long file of heavy mail sleds and dog teams with bells, drivers walking at the gee-poles; Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, leads one of the teams. Soft new snow, gray short day. a long, narrow wooden freight sled on runners with a gee-pole projecting forward on its right side, the load lashed under canvas. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source IV): day, snowing ('it snowed every day'), soft trail; the drivers, a dozen teams, Buck leading; late winter on the mail trail from Dawson toward the coast: 'it snowed every day', soft trail, short gray days, camp fires at night; the Scottish mail driver and other drivers, a long train of sleds with bells; Buck lead dog, tired but healthy; Dave sick ('Something was wrong inside'), Sol-leks beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0701",
+  "at": 1,
+  "to": 1,
+  "alt": "밤의 모닥불가, 데려온 데이브를 여기저기 눌러 보는 몰이꾼들",
+  "tr": "fade",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night at a mail camp: the drivers kneel round a campfire where Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, has been brought from his nest; the Scottish mail-train driver, a lean, weathered northern dog-driver with a reddish-brown beard, in a fur cap, a blanket capote and moccasins, presses and prods his body gently while the others watch with their pipes. Dave lies with his head low. Dogs sleeping in the snow beyond, dark spruce. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source IV): night, campfire; the drivers, Dave, the sleeping teams; late winter on the mail trail from Dawson toward the coast: 'it snowed every day', soft trail, short gray days, camp fires at night; the Scottish mail driver and other drivers, a long train of sleds with bells; Buck lead dog, tired but healthy; Dave sick ('Something was wrong inside'), Sol-leks beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "1": [
+    0.2,
+    0.3,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0702",
+  "at": 2,
+  "to": 2,
+  "alt": "캐시어 바, 솔렉스가 매인 제 자리를 보며 길 옆 무른 눈을 허우적거리며 따라오는 데이브",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.4,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Cassiar Bar on the Yukon: the long train of mail sleds churns along the beaten trail; Sol-leks, an old husky, long and lean and gaunt, tawny-gray, with a battle-scarred face and a single eye, his left eye blind and closed, now pulls at the wheel of Buck's sled; beside the trail in the deep soft snow Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, loose, flounders alongside, trying to rush at Sol-leks, crying with grief. the Scottish mail-train driver, a lean, weathered northern dog-driver with a reddish-brown beard, in a fur cap, a blanket capote and moccasins, at the gee-pole. Gray day. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source IV): day, overcast; drivers, teams, Dave out of harness, Sol-leks at the wheel; late winter on the mail trail from Dawson toward the coast: 'it snowed every day', soft trail, short gray days, camp fires at night; the Scottish mail driver and other drivers, a long train of sleds with bells; Buck lead dog, tired but healthy; Dave sick ('Something was wrong inside'), Sol-leks beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.1,
+    0.3,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0703",
+  "at": 3,
+  "to": 3,
+  "alt": "솔렉스의 끌줄 두 가닥을 끊고 썰매 바로 앞 제 자리에 선 데이브, 놀라 지켜보는 몰이꾼들",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A halt on the trail: Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, stands directly in front of the sled in his proper wheel place, the two bitten-through traces of Sol-leks lying in the snow, pleading with his eyes; Sol-leks, an old husky, long and lean and gaunt, tawny-gray, with a battle-scarred face and a single eye, his left eye blind and closed, stands aside loose; the Scottish mail-train driver, a lean, weathered northern dog-driver with a reddish-brown beard, in a fur cap, a blanket capote and moccasins, a lit pipe in his mouth, and two other drivers look on, perplexed. The team ahead turned to look back. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source IV): day; the drivers, Dave, Sol-leks, the team; late winter on the mail trail from Dawson toward the coast: 'it snowed every day', soft trail, short gray days, camp fires at night; the Scottish mail driver and other drivers, a long train of sleds with bells; Buck lead dog, tired but healthy; Dave sick ('Something was wrong inside'), Sol-leks beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.3,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0704",
+  "at": 4,
+  "to": 4,
+  "alt": "아침, 눈 속에 누워 헐떡이며 떠나는 동료들 쪽으로 몸을 내민 데이브와 강가 숲 띠",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.4,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Morning at the camp: Dave, a heavy, dark-gray husky with a gloomy, morose look, the wheel dog nearest the sled, lies in the snow, gasping, stretched forward toward the team; far off the sleds move away toward a belt of river timber. Gray light, trampled snow, an abandoned camp. Quiet, no people near him. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source IV): morning, gray; Dave alone in the foreground, the train small in the distance; late winter on the mail trail from Dawson toward the coast: 'it snowed every day', soft trail, short gray days, camp fires at night; the Scottish mail driver and other drivers, a long train of sleds with bells; Buck lead dog, tired but healthy; Dave sick ('Something was wrong inside'), Sol-leks beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.35,
+    0.6,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "cw0705",
+  "at": 5,
+  "to": 5,
+  "alt": "강가 숲 띠 너머에 멈춘 썰매 행렬, 홀로 왔던 길을 되짚어 가는 몰이꾼의 뒷모습",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.6,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Beyond the belt of river trees: the mail train halted in a long line on the snowy trail, the drivers silent, the dogs standing; the Scottish mail-train driver, a lean, weathered northern dog-driver with a reddish-brown beard, in a fur cap, a blanket capote and moccasins, walks slowly back alone along the trail toward the camp they left, seen from behind, growing small among the trees. Buck, a huge 140-pound dog, a St. Bernard and Scotch shepherd cross, with a broad head, a long wolf-like muzzle, a deep chest and a long, thick, grizzled gray-brown coat, a stray of brown on his muzzle and above his eyes and a splash of white hair running down the middle of his chest, at the head of his team, ears up, looking back. Nothing else shown. Anatomically real dogs and wolves drawn like a naturalist's study, no cartoon or cute features, no human expressions. Continuity (source IV): morning; the drivers, the teams, Buck; Dave not shown; late winter on the mail trail from Dawson toward the coast: 'it snowed every day', soft trail, short gray days, camp fires at night; the Scottish mail driver and other drivers, a long train of sleds with bells; Buck lead dog, tired but healthy; Dave sick ('Something was wrong inside'), Sol-leks beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.35,
+    0.25,
+    0.9,
+    0.85
+   ]
+  }
+ }
+]
