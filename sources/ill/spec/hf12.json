@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hf1200",
+  "at": 0,
+  "to": 0,
+  "alt": "사람들로 메워진 거리, 집 문간에 선 세 조카딸과 도착하는 왕과 공작",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime in a small river town. The street in front of a house is packed with townspeople, and the three girls stand in the door: Mary Jane, a beautiful young woman of nineteen with red hair, her face shining with gladness, and her two younger sisters of about fifteen and fourteen, all plainly dressed. Through the crowd come the king, a man of about seventy with a bald head and very grey whiskers, in new black store clothes, and the duke, a shabby man of about thirty in new store clothes. Wide view, the figures not too large in the picture.",
+  "check": "메리 제인 자매의 나이는 원작 24장, 빨간 머리는 25장. 펜 그림이라 머리색은 선으로만."
+ },
+ {
+  "id": "hf1201",
+  "at": 1,
+  "to": 1,
+  "alt": "부엌 식탁, 꼬치꼬치 묻던 조애나를 다정히 타이르는 메리 제인과 앉아 있는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Evening in the kitchen of the house. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers sits at the table with Joanna, a girl of about fourteen, plainly dressed. Mary Jane, a beautiful young woman of nineteen with red hair, has come in with her sister Susan, about fifteen, and speaks kindly but firmly to Joanna. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf1202",
+  "at": 2,
+  "to": 2,
+  "alt": "밤, 촛불 켠 거실의 관 앞에 등을 보이고 무릎 꿇어 소리 없이 우는 메리 제인, 문 뒤에 숨은 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Late at night. Through an open door, the parlour lit by a single candle; a coffin rests there, seen from the side so that nothing inside it can be seen. Mary Jane, a young woman of nineteen, plainly dressed, kneels by it with her back to us, a handkerchief raised, crying without a sound. In the near room Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers hides behind the door, watching. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 관 속 죽은 이와 돈 자루는 보이지 않게 관을 옆에서."
+ },
+ {
+  "id": "hf1203",
+  "at": 3,
+  "to": 3,
+  "alt": "열린 낡은 가방 곁에 앉아 우는 메리 제인에게 진실을 털어놓는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime in the girls' room. Mary Jane, a beautiful young woman of nineteen with red hair, plainly dressed, sits by her old hair trunk, which stands open, half packed, a folded gown in her lap; she has been crying. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers stands before her, telling her the truth, very earnest. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf1204",
+  "at": 4,
+  "to": 4,
+  "alt": "눈물 고인 메리 제인이 헉의 손을 꼭 잡고 작별하다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "In the girls' room. Mary Jane, a beautiful young woman of nineteen with red hair, plainly dressed, her eyes wet, shakes Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers's hand hard in farewell, a folded paper in her other hand. No legible writing anywhere. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ },
+ {
+  "id": "hf1205",
+  "at": 5,
+  "to": 5,
+  "alt": "천둥 번개 치는 밤, 빗속 길을 달려 지나가는 헉, 집 창에 번쩍 켜진 불빛",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A stormy night, solid dark, rain driving down and wind thrashing, lightning shown only as a few jagged lines with no glow. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers, small, flies along the road past a dark house, and one upstairs window of it has just lit up with a candle. Nobody else on the road. Wide view, the figures not too large in the picture.",
+  "check": "간접 장면: 무덤을 파고 관을 여는 장면은 그리지 않음."
+ }
+]

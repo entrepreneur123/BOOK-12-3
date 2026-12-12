@@ -1,0 +1,130 @@
+[
+ {
+  "id": "hf0500",
+  "at": 0,
+  "to": 0,
+  "alt": "나뭇잎 틈으로 내다보는 헉, 멀리 강 위에 깔린 연기와 사람을 가득 실은 나룻배",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime, the sun high, light falling in freckled spots through the leaves. On Jackson's Island Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers looks out through a hole in the leaves. Far up the river a bunch of white smoke lies on the water near the ferry, and the ferry-boat, full of people, floats down. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0501",
+  "at": 1,
+  "to": 1,
+  "alt": "섬 가장자리에서 긴 막대기로 떠내려오는 빵 덩이를 건지는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime at the edge of the island where the current sets in close. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers leans out from the bank with a long stick, reaching for a big double loaf of bread floating by on the water. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0502",
+  "at": 2,
+  "to": 2,
+  "alt": "통나무 뒤에 엎드린 헉 코앞으로 다가온 나룻배, 난간에 몰려 기슭을 노려보는 사람들",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime. The ferry-boat has come in close to the island bank. Its passengers crowd up and lean over the rails, watching the shore with all their might: among them Pap, Huck's father, a gaunt man of nearly fifty with long, tangled, greasy black hair hanging over his face, long mixed-up black whiskers, a dead-white face, ragged clothes, a busted boot with two toes sticking through, and an old black slouch hat with the top caved in, Tom Sawyer, a lively white boy of about Huck's age, plainly dressed, Tom's old Aunt Polly, an old lady plainly dressed, Judge Thatcher, a grave, plainly dressed gentleman, and other townspeople. On the bank in the foreground Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers lies flat behind a log in a little open place. A puff of white smoke from the boat's side. Wide view, the figures not too large in the picture.",
+  "check": "폴리 이모·대처 판사·마을 사람들의 외모는 원문에 없어 일반 묘사."
+ },
+ {
+  "id": "hf0503",
+  "at": 3,
+  "to": 3,
+  "alt": "깊은 숲에서 아직 연기 나는 모닥불 재를 밟고 굳어 선 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime in the deep woods at the lower end of the island. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers, carrying a gun, has stopped dead, startled, having just stepped on to the ashes of a camp fire that is still smoking, a thin wisp rising. Only trees around. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": "재는 연기만 남아 불꽃이 없음(fx 없음)."
+ },
+ {
+  "id": "hf0504",
+  "at": 4,
+  "to": 4,
+  "alt": "잿빛 새벽, 나무 사이 모닥불 곁에서 담요를 걷으며 기지개 켜는 짐, 나무 뒤의 헉",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Grey daylight just coming, in the woods on the island. A small camp fire burns on the ground. Beside it Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured has just stretched himself and thrown off the blanket he had over his head. Behind a clump of bushes a few yards off, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers watches him, about to come out. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf0505",
+  "at": 5,
+  "to": 5,
+  "alt": "나무 사이 풀밭의 작은 불, 메기를 튀기는 짐과 양철 컵을 든 헉",
+  "tr": "fade",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Morning in a grassy open place amongst the trees on the island. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured has built a small fire and fries a cleaned catfish in a frying-pan over it; a coffee-pot stands by the fire. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sits on the grass nearby holding a tin cup. Meal, bacon and sugar in a bundle beside him. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": "견본 A_pen_s1 대조 후 사용 가능 여부 판단(원작 8장 아침 식사와 같은 장면)."
+ },
+ {
+  "id": "hf0506",
+  "at": 6,
+  "to": 6,
+  "alt": "밤늦게, 꼭 닫히지 않은 문틈에서 귀 기울이는 짐, 방 안의 두 여인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Late one night, in the widow's house. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured stands quietly in the dark at a door that is not quite shut, listening. Through the gap, in a lit room, Miss Watson, a rather thin, stiff old maid in a plain dark dress, wearing spectacles talks with the Widow Douglas, a kindly, neatly dressed middle-aged lady in a plain dark dress. Wide view, the figures not too large in the picture.",
+  "check": "짐의 이야기 속 장면(회상). 대화 내용(팔겠다는 말)은 그림으로 나타내지 않음."
+ },
+ {
+  "id": "hf0507",
+  "at": 7,
+  "to": 7,
+  "alt": "한두 야드씩 날다 앉는 어린 새들을 가리키며 말하는 짐과 듣는 헉",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime on the island. Some young birds come along, flying a yard or two at a time and lighting on the ground. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured sits on a log, pointing to them and speaking calmly, his forearms resting on his knees. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sits beside him listening. Foreground grass suggested with a few strokes and left unfinished towards the edges. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": ""
+ }
+]

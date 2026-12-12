@@ -1,0 +1,98 @@
+[
+ {
+  "id": "hf1100",
+  "at": 0,
+  "to": 0,
+  "alt": "작은 현관 지붕 위에 쌍발총을 들고 선 셔번, 부서진 울타리 앞 군중",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Daytime. Colonel Sherburn, a proud-looking man about fifty-five, well dressed, stands perfectly calm on the roof of his little front porch with a double-barrel gun in his hand, not saying a word. Below him, in the front yard where the paling fence lies torn down, a big crowd looks up and drops its eyes. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf1101",
+  "at": 1,
+  "to": 1,
+  "alt": "서커스 천막 아래 달리는 말 위에 서서 옷을 벗어 던지는 사내와 관객들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Inside a circus tent, under the tent-roof. Round the ring a horse runs fast, and a man stands up on its back, shedding suit after suit of clothes which fly off into the air; the crowd on the benches stands up shouting and laughing. Among them, small, Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf1102",
+  "at": 2,
+  "to": 2,
+  "alt": "밤 뗏목, 오두막에서 코 고는 왕과 공작, 노 곁에서 이야기하는 짐과 헉",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Night on the raft drifting down the river. Inside the little plank wigwam the king and the duke lie asleep, snoring, only their shapes seen through the opening. Out by the steering-oar Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured and Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers sit talking low. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": "공연 장면(벗은 왕)은 그리지 않음. 왕·공작은 잠든 모습뿐이라 고정 묘사를 넣지 않음."
+ },
+ {
+  "id": "hf1103",
+  "at": 3,
+  "to": 3,
+  "alt": "새벽 뗏목, 무릎 사이에 머리를 묻고 홀로 슬퍼하는 짐을 누워서 바라보는 헉",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "Just at daybreak on the raft. Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured sits by himself with his head down between his knees, mourning quietly, seen a little from behind. Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, in a plain worn shirt and patched trousers lies awake on the planks a few feet away, watching him and keeping still. The water and sky left almost bare. Wide view, the figures not too large in the picture.",
+  "check": ""
+ },
+ {
+  "id": "hf1104",
+  "at": 4,
+  "to": 4,
+  "alt": "회상: 오두막 문간에서 네 살쯤 된 딸을 끌어안는 짐",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A memory. In the doorway of a plain cabin, Jim, a strong grown Black man of dignified, calm bearing with hairy forearms, in a coarse plain work shirt and worn trousers; a real, individual, unidealised face drawn with the same care as everyone else's, never exaggerated or caricatured kneels and holds his little daughter, about four years old, plainly dressed, close in his arms. The door stands just behind her. Nothing else. A closer view, since the words matter here, but still with the surroundings around the figures.",
+  "check": "짐의 이야기 속 회상. 아이를 때리는 장면은 그리지 않음."
+ },
+ {
+  "id": "hf1105",
+  "at": 5,
+  "to": 5,
+  "alt": "새 검은 옷의 왕이 탄 카누를 젓는 헉, 통나무에 앉아 땀을 닦는 시골 청년과 가방 두 개",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "scene": "A powerful warm day on the river bank. The king, a man of about seventy with a bald head and very grey whiskers, now in new black store clothes and a new white beaver hat, sits in a canoe that Huck, a thin, ordinary white boy of about thirteen with untidy light-brown hair, stiff and uncomfortable in a new, clean, buttoned-up jacket and trousers paddles, and calls to a young country fellow, plainly dressed, who sits on a log swabbing the sweat off his face, with a couple of big carpet-bags by him. Foreground grass suggested with a few strokes and left unfinished towards the edges. Wide view, the figures not too large in the picture.",
+  "check": "왕의 고정 묘사 중 옷 부분은 원작 24장의 새 옷(검은 기성복·흰 비버 모자)으로 바꿈. 헉도 새 기성복이라 huck_town 묘사."
+ }
+]
