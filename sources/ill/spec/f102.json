@@ -40,7 +40,7 @@
  {
   "id": "f10202",
   "at": 2,
-  "to": 2,
+  "to": 3,
   "alt": "색유리 창 너머 보름달을 올려다보는 파우스트, 둥근 천장까지 쌓인 책과 해골",
   "tr": "fade",
   "fx": "",
@@ -54,12 +54,18 @@
   "check": "보름달: »O sähst du, voller Mondenschein«. 빛은 색유리로 흐려진다: »Trüb durch gemalte Scheiben«. 산꼭대기·동굴·정령은 그의 바람일 뿐 → 그리지 않는다.",
   "w": 1280,
   "h": 853,
-  "src": "»O sähst du, voller Mondenschein, Zum letztenmal auf meine Pein,« »Weh! steck ich in dem Kerker noch? Verfluchtes dumpfes Mauerloch, Wo selbst das liebe Himmelslicht Trüb durch gemalte Scheiben bricht!«"
+  "src": "»O sähst du, voller Mondenschein, Zum letztenmal auf meine Pein,« »Weh! steck ich in dem Kerker noch? Verfluchtes dumpfes Mauerloch, Wo selbst das liebe Himmelslicht Trüb durch gemalte Scheiben bricht!«",
+  "s": [
+   [
+    0.62,
+    0.42
+   ]
+  ]
  },
  {
   "id": "f10203",
-  "at": 3,
-  "to": 3,
+  "at": 4,
+  "to": 4,
   "alt": "책상에 펼친 낡은 책, 대우주의 표지가 희미하게 빛나는 쪽을 들여다보는 파우스트",
   "tr": "push",
   "fx": "",
@@ -77,8 +83,8 @@
  },
  {
   "id": "f10204",
-  "at": 4,
-  "to": 4,
+  "at": 5,
+  "to": 5,
   "alt": "달이 구름에 가리고 등불이 꺼져 가는 서재, 붉은 불꽃 속에 나타난 땅의 정령과 얼굴을 돌린 파우스트",
   "tr": "dark",
   "fx": "",
@@ -96,8 +102,8 @@
  },
  {
   "id": "f10205",
-  "at": 5,
-  "to": 5,
+  "at": 6,
+  "to": 6,
   "alt": "붉은 불꽃의 형체 앞에서 버티고 선 파우스트",
   "tr": "push",
   "fx": "",
@@ -108,15 +114,15 @@
   ],
   "shots": {},
   "scene": "The same dark night room, moon hidden, lamp almost out. Faust's study: a high-vaulted, narrow Gothic room; heaps of worm-eaten, dusty books piled up to the vault with smoke-stained paper; glass vessels, boxes and old instruments crammed around; ancestral furniture; animal skeletons and a skull; daylight only dimly through painted glass panes; a tall desk (pult) with a chair. the Earth Spirit, a vast, indistinct, terrible presence shaped of reddish flame, no clear human body towers over the desk, filling the upper half of the room with red flame. Before it, small, Faust, an elderly German scholar and doctor (a long grey beard, a lined, tired, thoughtful face, in a long dark scholar's gown and a dark cap) now stands upright, facing the flame with clenched hands. Red light on his face, the rest of the room in deep shadow. Wide view. Draw only the people and things named here; no other people.",
-  "check": "4문단과 같은 어둠(달·등불 없음). 정령은 불꽃 모양 그대로(»Flammenbildung«). 파우스트의 옷·모자 그대로.",
+  "check": "5문단과 같은 어둠(달·등불 없음). 정령은 불꽃 모양 그대로(»Flammenbildung«). 파우스트의 옷·모자 그대로.",
   "w": 1280,
   "h": 853,
   "src": "»Soll ich dir, Flammenbildung, weichen? Ich bin’s, bin Faust, bin deinesgleichen!« »So schaff ich am laufenden Webstuhl der Zeit Und wirke der Gottheit lebendiges Kleid.«"
  },
  {
   "id": "f10206",
-  "at": 6,
-  "to": 6,
+  "at": 7,
+  "to": 7,
   "alt": "정령이 사라진 어두운 서재, 주저앉은 파우스트와 문틈의 등불 빛",
   "tr": "dark",
   "fx": "",
