@@ -1,0 +1,146 @@
+[
+ {
+  "id": "nh1100",
+  "at": 0,
+  "to": 0,
+  "alt": "파도바 거리, 조반니의 팔을 붙잡은 발리오니와 지나가며 쏘아보는 라파치니",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.25,
+    0.2,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "Daytime in an old stone street of Padua: Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap holds Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak by the arm; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak looks wild and impatient to get away. Passing them, stooping and moving feebly, Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown fixes his eyes intently on Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "src: ‘there came a man in black along the street, stooping and moving feebly’, ‘you are the subject of one of Rappaccini’s experiments!’",
+  "s": []
+ },
+ {
+  "id": "nh1101",
+  "at": 1,
+  "to": 1,
+  "alt": "하숙 문간에서 조반니의 망토를 붙잡고 비밀 문을 속삭이는 리자베타 할멈",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.2,
+    0.75,
+    0.9
+   ]
+  },
+  "scene": "Daytime at the shadowy stone doorway of the old mansion: old Dame Lisabetta, a withered old woman with a puckered face dark as old carved wood, in a dark brown dress and a white head-cloth, smiling slyly, clutches the cloak of Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak and whispers to him; he presses a gold coin into her hand. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘The old dame, therefore, laid her grasp upon his cloak’, ‘Giovanni… put a piece of gold into her hand’",
+  "s": []
+ },
+ {
+  "id": "nh1102",
+  "at": 2,
+  "to": 2,
+  "alt": "정원 한가운데 선 조반니에게 비단 옷자락 소리 내며 다가오는 베아트리체",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.25,
+    0.25,
+    0.8,
+    0.9
+   ]
+  },
+  "scene": "Broken sunshine glimmering among leaves in the walled garden: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands among strange, fierce-looking hybrid plants with unnatural leaves; Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms comes toward him along the path from the sculptured portal, glad, her silk gown rustling. The shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems glow in the background. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "src: ‘he heard the rustling of a silken garment, and, turning, beheld Beatrice emerging from beneath the sculptured portal’",
+  "s": []
+ },
+ {
+  "id": "nh1103",
+  "at": 3,
+  "to": 3,
+  "alt": "관목으로 뻗은 조반니의 손을 잡아끄는 베아트리체, 문간 그늘의 라파치니",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Daytime in the walled garden beside the shattered fountain: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak reaches toward a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems to pluck a blossom; Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms, crying out, seizes his hand and pulls it back. In the shadow of the sculptured portal behind them stands Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown, watching. Draw only what is named; no other people. Medium view.",
+  "check": "손등의 보랏빛 자국은 다음 날 → 이 그림에 없음. src: ‘Beatrice… caught his hand and drew it back’, ‘he beheld the emaciated figure and pale intelligence of Dr. Rappaccini, who had been watching the scene… within the shadow of the entrance’",
+  "s": []
+ },
+ {
+  "id": "nh1104",
+  "at": 4,
+  "to": 4,
+  "alt": "창 아래에서 조반니를 부르는 베아트리체",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.3,
+    0.7,
+    0.95
+   ]
+  },
+  "scene": "Daytime in the walled garden beneath the high window of the old mansion: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms stands below the window, looking up and calling; the window above is open and empty. The fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems nearby. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "입맞춤·손잡기 없음. src: ‘she stood beneath the window and sent up the rich sweetness of her tones’",
+  "s": []
+ },
+ {
+  "id": "nh1105",
+  "at": 5,
+  "to": 5,
+  "alt": "조반니의 방 탁자 위 작은 은병, 우화를 들려주는 발리오니 교수",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.35,
+    0.3,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Morning in the high, gloomy chamber of the old mansion: Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap, seated by a table, sets down a small, exquisitely wrought silver vial; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak sits opposite, troubled. Draw only what is named; no other people. Medium view.",
+  "check": "인도 왕·알렉산드로스·여인은 이야기 속 → 그리지 않음. src: ‘Baglioni laid a small, exquisitely wrought silver vial on the table’",
+  "s": []
+ }
+]
