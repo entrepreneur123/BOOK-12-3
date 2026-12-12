@@ -643,12 +643,12 @@ window.BOOK = {
   {
    "t": "#262019",
    "fx": "",
-   "bgm": "hd_rach2"
+   "bgm": "hd_unfinished"
   },
   {
    "t": "#24211d",
    "fx": "",
-   "bgm": "hd_rach2"
+   "bgm": "hd_unfinished"
   },
   {
    "t": "#1f251d",
@@ -663,7 +663,7 @@ window.BOOK = {
   {
    "t": "#20231d",
    "fx": "",
-   "bgm": "hd_rach2"
+   "bgm": "hd_unfinished"
   },
   {
    "t": "#252019",
@@ -673,7 +673,7 @@ window.BOOK = {
   {
    "t": "#1f1c18",
    "fx": "",
-   "bgm": "hd_rach2"
+   "bgm": "hd_unfinished"
   },
   {
    "t": "#1a1c1a",
@@ -703,19 +703,19 @@ window.BOOK = {
    "url": "https://archive.org/details/251006-nws-edit-for-2-minute-abstraction",
    "lic": "퍼블릭 도메인(Public Domain Mark 1.0, archive.org)"
   },
-  "hd_rach2": {
-   "t": "피아노 협주곡 2번 1악장(앞부분)",
-   "by": "라흐마니노프",
-   "perf": "라흐마니노프(피아노), 레오폴드 스토코프스키 지휘 필라델피아 관현악단(빅터, 1925년 이전 녹음·미발매)",
-   "src": "music/hd_rach2.mp4",
-   "url": "https://archive.org/details/251006-nws-edit-for-2-minute-abstraction",
-   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, archive.org)"
-  },
   "hd_prelude": {
    "t": "전주곡 마단조 작품 28-4(관현악 편곡)",
    "by": "쇼팽",
    "perf": "레오폴드 스토코프스키 지휘 필라델피아 관현악단(빅터 음반, 1925년 이전 녹음)",
    "src": "music/hd_prelude.mp4",
+   "url": "https://archive.org/details/251006-nws-edit-for-2-minute-abstraction",
+   "lic": "퍼블릭 도메인(Public Domain Mark 1.0, archive.org)"
+  },
+  "hd_unfinished": {
+   "t": "교향곡 8번 「미완성」 1악장(앞부분)",
+   "by": "슈베르트",
+   "perf": "레오폴드 스토코프스키 지휘 필라델피아 관현악단(빅터 6459, 1924년 녹음)",
+   "src": "music/hd_unfinished.mp4",
    "url": "https://archive.org/details/251006-nws-edit-for-2-minute-abstraction",
    "lic": "퍼블릭 도메인(Public Domain Mark 1.0, archive.org)"
   }
@@ -724,7 +724,7 @@ window.BOOK = {
   {
    "id": "scene",
    "t": "장면 따라 듣기",
-   "d": "장이 바뀌면 곡도 바뀌어요. 드뷔시·차이콥스키·라흐마니노프의 관현악과 쇼팽의 전주곡을 1920년대 전반 스토코프스키의 빅터 녹음으로.",
+   "d": "장이 바뀌면 곡도 바뀌어요. 드뷔시·차이콥스키·슈베르트의 관현악과 쇼팽의 전주곡을 1920년대 전반 스토코프스키의 빅터 녹음으로.",
    "cover": "@1"
   }
  ],
