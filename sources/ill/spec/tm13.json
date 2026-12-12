@@ -1,0 +1,104 @@
+[
+ {
+  "id": "tm1300",
+  "at": 0,
+  "to": 0,
+  "alt": "호텔 이발소, 이발 가운을 두르고 의자에 기대 거울 속 희끗한 머리를 보는 작가와 그 뒤에서 말을 거는 이발사",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Daytime. The small barber's shop of the Lido hotel, about 1911: a large mirror, a marble shelf with bottles, combs and curling tongs, a barber's chair. Leaning back in the chair, wrapped in a white barber's cape, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) looks with a pained expression at his reflection in the mirror (we see him from behind and the side, and his reflection small and simply drawn). Standing behind him, talking with smooth gestures, the hotel barber (a talkative man, plainly dressed in working clothes of about 1911; face drawn simply in a few lines, not glamorous). No other people. Middle-distance interior, both figures middle-sized. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "거울에 비친 얼굴은 작고 단순하게(AI 얼굴 위험). 아직 머리는 희끗한 상태",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Im Frisiermantel, unter den pflegenden Händen des Schwätzers im Stuhle zurückgelehnt, betrachtete er gequälten Blickes sein Spiegelbild. »Grau«, sagte er mit verzerrtem Munde«; »mit der Brennscheere«"
+ },
+ {
+  "id": "tm1301",
+  "at": 1,
+  "to": 1,
+  "alt": "병든 도시의 좁은 골목, 담에 몸을 붙인 채 따라가는 빨간 넥타이·띠 두른 밀짚모자의 작가. 멀리 앞서가는 회색 옷의 누이들과 가정교사, 어깨 너머로 돌아보는 작은 소년",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "An afternoon, humid and thick, a lukewarm gusty wind, the sky dull; no rain falling at this moment. A narrow, dirty lane in the inner labyrinth of Venice with a small canal and a short arched bridge ahead, between weathered bare walls. In the foreground, pressed against a wall, following, Gustav von Aschenbach after the barber's work (a slight ageing man a little below middle height, clean-shaven, his hair now dyed black and curled into soft waves, his cheeks rouged, gold spectacles with rimless lenses, a plain summer suit of about 1911 with a red tie and a broad-brimmed straw hat wound with a many-coloured band; face drawn simply in a few lines, not glamorous). Far ahead, walking away from us towards the bridge: the governess (a small, plump woman with a red face, plainly dressed) and his three sisters (girls of about fifteen to seventeen in identical plain, convent-like, slate-grey dresses of half length with white falling collars, their hair smoothed flat to their heads), and a few steps behind them, alone, turning his head over his shoulder, the Polish boy (a slender boy of about fourteen with honey-coloured curls over his forehead, ears and nape, fully clothed in an English sailor suit with full sleeves narrowing at the wrists, cords and bows, and black patent-leather shoes; small and far off, seen from the side or from behind, his face no more than a pale oval). No other people. Long perspective of the lane, Aschenbach middle-sized, the family tiny and far. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문에 이날 소년의 옷은 적혀 있지 않음 — 세일러 옷으로 둠(줄무늬 옷으로 바꿔도 됨). 어머니는 이 대목에 없음",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Lauwarmer Sturmwind war aufgekommen; es regnete selten und spärlich, aber die Luft war feucht, dick … Tadzio ging hinter den Seinen, er ließ der Pflegerin und den nonnenähnlichen Schwestern in der Enge gewöhnlich den Vortritt, und einzeln schlendernd wandte er zuweilen das Haupt … an Mauern gedrückt … eine kurz gewölbte Brücke«"
+ },
+ {
+  "id": "tm1302",
+  "at": 2,
+  "to": 3,
+  "alt": "잊힌 작은 광장, 풀 돋은 바닥과 텅 빈 뾰족 아치 창의 저택. 우물 돌계단에 주저앉아 머리를 기댄 작가, 손에 든 무른 딸기 봉지",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "3": [
+    0.36,
+    0.34,
+    0.64,
+    0.78
+   ]
+  },
+  "scene": "Same afternoon, hot and heavy, warm gusts of wind, the light dull. a forgotten little square in inner Venice: a stone cistern with steps in the middle, grass growing between the paving stones, rubbish lying about, weathered houses of irregular height around it, one palace-like house with empty pointed-arch windows and small balconies carved with lions, and a pharmacy on the ground floor of another (no sign, no lettering); the same square as weeks before. On the steps of the cistern sits slumped Gustav von Aschenbach after the barber's work (a slight ageing man a little below middle height, clean-shaven, his hair now dyed black and curled into soft waves, his cheeks rouged, gold spectacles with rimless lenses, a plain summer suit of about 1911 with a red tie and a broad-brimmed straw hat wound with a many-coloured band; face drawn simply in a few lines, not glamorous), his head leaning back against the stone rim, eyes closed, a few soft, overripe strawberries in his hand. No other people. Wide view of the deserted square, the figure small to middle size. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "종이봉지는 원문에 없음(‘사서 걸으며 먹었다’) — 빈손이어도 됨. 3문단 대상 = 중얼거리는 작가의 머리~가슴 원문에 없는 소품·세부는 뺐다(글 세션 점검).",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Vor einem kleinen Gemüseladen kaufte er einige Früchte, Erdbeeren, überreife und weiche Ware … Ein kleiner Platz … er erkannte ihn, es war hier gewesen, wo er vor Wochen den vereitelten Fluchtplan gefaßt hatte. Auf den Stufen der Zisterne … ließ er sich niedersinken und lehnte den Kopf an das steinerne Rund … seine Lider waren geschlossen«"
+ },
+ {
+  "id": "tm1304",
+  "at": 4,
+  "to": 4,
+  "alt": "쌀쌀한 바람의 텅 빈 바닷가, 삼각대 위 사진기의 검은 천이 펄럭인다. 담요를 덮고 의자에 앉은 작가 너머, 얕은 물 건너 모래톱의 작은 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A few days later, late morning, raw and inhospitable: a colder wind, small ruffling squalls running over the wide, flat shallow water between the beach and the first long sandbar, the sea fading into mist without a horizon; an autumnal, deserted feeling, the sand no longer kept clean. the hotel beach on the Lido: a long row of wooden bathing huts with small plank platforms and brown awnings, wax-yellow sand, a plank walkway down from the hotel, the flat sea and long low sandbars, almost empty. At the water's edge, a photographer's camera stands apparently ownerless on its three-legged tripod, the black cloth spread over it flapping in the wind. In the foreground, seen from behind, in his deck chair halfway between the huts and the sea, a blanket over his knees, Gustav von Aschenbach after the barber's work (a slight ageing man a little below middle height, clean-shaven, his hair now dyed black and curled into soft waves, his cheeks rouged, gold spectacles with rimless lenses, a plain summer suit of about 1911 with a red tie and a broad-brimmed straw hat wound with a many-coloured band; face drawn simply in a few lines, not glamorous), his head resting against the chair back. Far out on the sandbar, tiny and alone, his hair blowing, walking against the misty sea, the Polish boy (a slender boy of about fourteen with honey-coloured curls, fully clothed in a light blue-and-white striped linen blouse suit with a red silk bow at the chest and a plain white collar; small and far off, seen from the side or from behind, his face no more than a pale oval), barefoot. No other people. Very wide view, the man small, the boy tiny. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "씨름 장면은 그리지 않음. 남은 친구들도 문단 끝 시점엔 멀리 있으니 뺌. 작가의 머리 색: 염색한 검은 머리(원문에 이날 옷 묘사는 없음 — 밀짚모자는 빼도 됨)",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Es war unwirtlich dort. Über das weite, flache Gewässer, das den Strand von der ersten gestreckten Sandbank trennte, liefen kräuselnde Schauer … Ein photographischer Apparat, scheinbar herrenlos, stand auf seinem dreibeinigen Stativ am Rande der See, und ein schwarzes Tuch, darüber gebreitet, flatterte klatschend im kälteren Winde … eine Decke über den Knieen … Er war barfuß und trug seinen gestreiften Leinenanzug mit roter Schleife … mit flatterndem Haar dort draußen im Meere, im Winde, vorm Nebelhaft-Grenzenlosen«"
+ },
+ {
+  "id": "tm1305",
+  "at": 5,
+  "to": 5,
+  "alt": "같은 바닷가, 옆으로 기운 빈 의자와 모래에 흘러내린 담요. 사진기의 검은 천만 바람에 펄럭이고 안개 낀 바다가 끝없이 열려 있다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Same raw, windy late morning, the misty sea without a horizon, ruffling squalls on the shallow water, the long sandbar now empty. the hotel beach on the Lido: a long row of wooden bathing huts with small plank platforms and brown awnings, wax-yellow sand, a plank walkway down from the hotel, the flat sea and long low sandbars, deserted. In the foreground an empty deck chair stands askew, tilted to one side, the blanket slipped half onto the sand. At the water's edge the ownerless camera on its tripod, its black cloth flapping in the wind. No people at all: no figure in the chair, no body, nobody on the sandbar. Very wide, quiet view. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "죽음은 간접(빈 의자). 원고 문단 앞부분의 ‘손짓하는 영혼의 인도자’는 그리지 않음",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Minuten vergingen, bis man dem seitlich im Stuhle Hinabgesunkenen zur Hilfe eilte. Man brachte ihn auf sein Zimmer«; »ein schwarzes Tuch … flatterte klatschend im kälteren Winde«"
+ }
+]

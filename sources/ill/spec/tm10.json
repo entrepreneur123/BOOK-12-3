@@ -1,0 +1,97 @@
+[
+ {
+  "id": "tm1000",
+  "at": 0,
+  "to": 0,
+  "alt": "비 내리는 아드리아 섬, 거칠게 찢긴 바위 해안과 모래 없는 바다, 호텔 창가에서 그것을 내다보는 작가",
+  "tr": "dark",
+  "fx": "rain",
+  "amb": "rain",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Late May, a rainy day with heavy, humid air, grey sea and sky. An island in the Adriatic off the Istrian coast: picturesquely rugged cliffs where the sea is open, rocks and pebbles but no sandy beach, a plain hotel building above the shore. At an open hotel window, seen from behind and small, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) looks out at the rain. No other people. Wide coastal landscape in rain. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "창가에 선 모습은 원문에 없는 배치 — 해안을 걷는 작은 뒷모습으로 바꿔도 됨",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »auf einer … Insel der Adria, unfern der istrischen Küste … schön zerrissenen Klippenpartien dort, wo das Meer offen war. Allein Regen und schwere Luft … der Mangel jenes … Verhältnisses zum Meere, das nur ein sanfter, sandiger Strand gewährt«"
+ },
+ {
+  "id": "tm1001",
+  "at": 1,
+  "to": 1,
+  "alt": "그을음투성이 낡은 증기선 갑판, 난간에서 떠드는 젊은 점원들 가운데 연노랑 양복·빨간 넥타이·파나마모자의 늙은 멋쟁이. 옆에서 지켜보는 작가",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Morning in the naval harbour of Pola, overcast and humid. The deck of an old, sooty, gloomy Italian steamer. At the rail, a group of young clerks in town clothes of about 1911, laughing and chattering, and among them, loudest, the old fop (an old man got up as a young one: an over-fashionable light-yellow summer suit, a red tie and a boldly upturned panama hat with a coloured band, a brown wig, rouged cheeks, wrinkles round eyes and mouth, a scrawny sinewy neck, a dyed little moustache and chin tuft, signet rings on both index fingers; face drawn simply in a few lines, not glamorous). A little apart, by a ventilator, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), watching them uneasily. No other people. Wide deck view, the group middle-sized, the grey harbour behind. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "점원 수는 원문에 정해져 있지 않음(여섯은 임의). 통풍구는 원문에 없음 — 빼도 됨 원문에 없는 소품·세부는 뺐다(글 세션 점검).",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »ein uraltes italienisches Fahrzeug, veraltet, rußig und düster … Eine Gruppe junger Leute … Polenser Handelsgehülfen … Einer, in hellgelbem, übermodisch geschnittenem Sommeranzug, roter Krawatte und kühn aufgebogenem Panama … der Jüngling falsch war. Er war alt«"
+ },
+ {
+  "id": "tm1002",
+  "at": 2,
+  "to": 2,
+  "alt": "납빛 하늘과 바다 아래 산마르코 앞바다에 닿은 배, 내리려는 작가를 붙들고 혀 꼬부라진 인사를 하는 늙은 멋쟁이",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Arrival at Venice by sea: sky and sea dull and leaden, a misty drizzle has just stopped, the decks wet. In the distance across the grey water the domes, the bell tower and the pale palace front of St Mark's, muted and grey. On the steamer's deck near the top of the ladder-like gangway, the old fop (an old man got up as a young one: an over-fashionable light-yellow summer suit, a red tie and a boldly upturned panama hat with a coloured band, a brown wig, rouged cheeks, wrinkles round eyes and mouth, a scrawny sinewy neck, a dyed little moustache and chin tuft, signet rings on both index fingers; face drawn simply in a few lines, not glamorous), drunk, his hat askew, clutching the sleeve of Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) and bowing towards him with a leer. A dark gondola waits on the water below. No other people. Wide view, the two men middle-sized at one side, the leaden lagoon and the city wide behind. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "‘가짜 윗니가 떨어지는’ 순간은 그리지 않음(얼굴 클로즈업 피함)",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »Aber Himmel und Meer blieben trüb und bleiern, zeitweilig ging neblichter Regen nieder … Die Maschine stoppte, Gondeln drängten herzu, die Fallreepstreppe ward herabgelassen … den Zudringlichkeiten des schauderhaften Alten … »unsere Komplimente dem Liebchen …«"
+ },
+ {
+  "id": "tm1003",
+  "at": 3,
+  "to": 3,
+  "alt": "관처럼 검은 곤돌라, 짐 곁 검은 쿠션에 앉은 작가와 뒤쪽 높은 곳에 선 노란 띠의 사공. 배는 넓어지는 석호를 지나 바다 쪽으로",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Same day, under a pale, colourless sky over the leaden lagoon. A gondola, peculiarly black as only coffins are, with its black-cushioned armchair seat, glides out across the widening lagoon towards the sea, away from the city on the horizon. In the low seat, facing forward, his luggage opposite him in the bow, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous). Behind him on the raised stern, rowing and towering against the pale sky, the gondolier (a rather slight man with an unpleasant, almost brutal face, dressed in sailor's blue with a yellow sash, a shapeless, fraying straw hat tilted rakishly on his head, a curly blond moustache under a short snub nose; face drawn simply in a few lines, not glamorous). No other people, no other boats near. Wide view of flat grey water, the gondola middle-sized. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »so eigentümlich schwarz, wie sonst unter allen Dingen nur Särge sind … dieser sargschwarz lackierte, mattschwarz gepolsterte Armstuhl … daß um ihn her die Lagune sich weitete … der hinter ihm, auf erhöhtem Borde stehend, vor dem fahlen Himmel aufragte«"
+ },
+ {
+  "id": "tm1004",
+  "at": 4,
+  "to": 4,
+  "alt": "저녁의 호텔 홀, 가죽 안락의자에 신문을 무릎에 얹고 앉은 작가. 저편 유리문 앞을 나서는 진주 목걸이의 어머니와 회색 옷의 딸들, 맨 뒤에서 돌아보는 작은 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Evening, the electric lights of the hotel on, the sea dark beyond the windows. the hall of the Lido beach hotel: a large hall of about 1911 with deep leather armchairs, small wicker tables and a glass door into the dining room. In the foreground at the left, seen from behind and the side, sits Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) in a leather armchair, a newspaper on his knees, looking across the hall. On the far side of the hall, walking in single file towards the glass door of the dining room: the Polish mother (a tall, cool and measured woman in a simple grey-white dress, her hair lightly powdered, wearing pearl ear-drops and a triple, very long chain of cherry-sized, softly gleaming pearls; face drawn simply in a few lines, not glamorous), then his three sisters (girls of about fifteen to seventeen in identical plain, convent-like, slate-grey dresses of half length with white falling collars, their hair smoothed flat to their heads), then the governess (a small, plump woman with a red face, plainly dressed), and last, at the threshold, turning his head back, the Polish boy (a slender boy of about fourteen with honey-coloured curls over his forehead, ears and nape, fully clothed in an English sailor suit with full sleeves narrowing at the wrists, cords and bows, and black patent-leather shoes; small and far off, seen from the side or from behind, his face no more than a pale oval). No other people. Wide interior view, Aschenbach middle-sized in the foreground, the family small and far away across the hall. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "소년은 멀리 작게, 얼굴은 흰 타원(눈 묘사 없음). 다른 투숙객은 원문에 있으나 문단에 없어 뺌",
+  "w": 1280,
+  "h": 853,
+  "src": "V3 »Er nahm eine Zeitung vom Tische, ließ sich in einen Ledersessel nieder … Dann schritt sie zur Glastür. Die Geschwister folgten ihr: die Mädchen in der Reihenfolge ihres Alters, nach ihnen die Gouvernante, zuletzt der Knabe. Aus irgend einem Grunde wandte er sich um, bevor er die Schwelle überschritt«"
+ }
+]

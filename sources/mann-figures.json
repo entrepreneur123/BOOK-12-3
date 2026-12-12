@@ -1,0 +1,275 @@
+{
+ "_doc": "『토니오 크뢰거 · 트리스탄 · 베니스에서의 죽음』 인물·장소 고정 묘사(생성 프롬프트에 글자 그대로 되풀이). 원전에 있는 외모만, 없는 것은 시대의 수수한 옷차림. src = 원전 근거(T 토니오 크뢰거 절, R/T 트리스탄, V 베니스에서의 죽음 장). 「토니오 크뢰거」 키: 토니오는 나이별(tonio14·tonio16·tonio_young·tonio30). 「베니스에서의 죽음」의 타치오는 늘 멀리·작게·옷을 갖춘 모습, 얼굴 클로즈업 금지.",
+ "tonio14": {
+  "en": "Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder)",
+  "src": "»Tonio in einen grauen Gurtpaletot«, »unter Tonios runder Pelzmütze blickten aus einem brünetten und ganz südlich scharf geschnittenen Gesicht dunkle und zart umschattete Augen mit zu schweren Lidern«, »Mund und Kinn waren ihm ungewöhnlich weich gebildet«, »seine etwas schräg stehenden Brauen«, »Beide hatten die Schulmappen über die Schultern gehängt«"
+ },
+ "tonio14_home": {
+  "en": "Tonio Kröger at fourteen (a slim boy with dark hair, a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, bareheaded, in a plain dark boy's jacket of the 1880s)",
+  "src": "wie tonio14; Kleidung im Haus nicht beschrieben → schlicht"
+ },
+ "hans14": {
+  "en": "Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder)",
+  "src": "»Hans in eine kurze Seemanns-Überjacke, über welcher auf Schultern und Rücken der breite, blaue Kragen seines Marineanzuges lag«, »dänische Matrosenmütze mit schwarzen Bändern, unter der ein Schopf seines bastblonden Haares hervorquoll«, »breit in den Schultern und schmal in den Hüften, mit freiliegenden und scharf blickenden stahlblauen Augen«, »Hansens schlanke Beine in den schwarzen Strümpfen«"
+ },
+ "jimmerthal": {
+  "en": "Erwin Jimmerthal (a boy of fourteen with bow legs and narrow slit eyes, without a satchel, in a plain dark winter coat and cap)",
+  "src": "»Mit seinen krummen Beinen und Schlitzaugen kam er ihnen, schon ohne Schulmappe, durch die Allee entgegen«"
+ },
+ "father": {
+  "en": "Consul Kröger (a tall, carefully dressed gentleman with pensive blue eyes and a wild flower in his buttonhole)",
+  "src": "»ein langer, sorgfältig gekleideter Herr mit sinnenden blauen Augen, der immer eine Feldblume im Knopfloch trug«"
+ },
+ "tonio16": {
+  "en": "Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s)",
+  "src": "Gesicht wie Kap. 1; Kleidung in Kap. 2 nicht beschrieben → schlicht"
+ },
+ "inge16": {
+  "en": "Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves)",
+  "src": "»mit dem dicken, blonden Zopf, den länglich geschnittenen, lachenden, blauen Augen und dem zart angedeuteten Sattel von Sommersprossen über der Nase«, »eine gar nicht besonders schmale, gar nicht besonders feine Klein-Mädchenhand«, »der weiße Gazeärmel«, »dem zarten, weißen Stoff ihres Kleides«"
+ },
+ "knaak": {
+  "en": "Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes)",
+  "src": "»Wie wunderbar der seidig schwarze Gehrock sich an seine fetten Hüften schmiegte! In weichen Falten fiel sein Beinkleid auf seine Lackschuhe hinab, die mit breiten Atlasschleifen geschmückt waren, und seine braunen Augen«"
+ },
+ "magdalena": {
+  "en": "Magdalena Vermehren (a girl of about sixteen with a gentle mouth and large, dark, shining eyes full of earnestness, in a plain light dress)",
+  "src": "»Magdalena Vermehren, Rechtsanwalt Vermehrens Tochter, mit dem sanften Mund und den großen, dunklen, blanken Augen voll Ernst und Schwärmerei«"
+ },
+ "salon": {
+  "en": "the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes",
+  "src": "»In dem ausgeräumten Salon brannten die Gasflammen des Kronleuchters und die Kerzen auf dem Kamin. Der Boden war mit Talkum bestreut«, »jenseits der Portieren, in der anstoßenden Stube, saßen auf Plüschstühlen die Mütter und Tanten und betrachteten durch ihre Lorgnetten«"
+ },
+ "town": {
+  "en": "the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate",
+  "src": "»in den giebeligen Gassen«, »die schmalen Giebel und spitzen Türme«, »Die Schornsteine und Maste der Schiffe schaukelten leise in Wind und Dämmerung auf dem trüben Flusse«, »durch das alte, untersetzte Tor«"
+ },
+ "kroeger_house": {
+  "en": "the Kröger house: a tall, grey, solemn old gabled merchant house standing hemmed in by its neighbours in a steep lane, its gable rising above theirs",
+  "src": "»Es stand, eingeschlossen von den Nachbarhäusern, die sein Giebel überragte, grau und ernst wie seit dreihundert Jahren«, »die steile zugige Gasse hinauf zum Haus seiner Eltern«"
+ },
+ "hansen_villa": {
+  "en": "Hansen's villa on the Lindenplatz: a pretty villa behind a small front garden with a low latticed iron garden gate on hinges, bare lime trees around the square",
+  "src": "»am Lindenplatze, vor Großhändler Hansens Villa«, »sich unten auf die Gartenpforte zu stellen und sich in den Angeln hin und her zu schlenkern«, »die Gatterpforte in ihren Angeln«, »durch den Vorgarten«"
+ },
+ "tonio_young": {
+  "en": "Tonio Kröger at about twenty (a slim young man with dark hair, a brunette, sharply cut, southern-looking face, slightly slanting brows, a soft mouth and chin, in a plain dark suit and hat of the 1890s)",
+  "src": "Gesicht wie Kap. 1·4; Kleidung nicht beschrieben → schlicht; Gang: »ein wenig nachlässig und ungleichmäßig, vor sich hinpfeifend, mit seitwärts geneigtem Kopfe ins Weite blickend«"
+ },
+ "tonio30": {
+  "en": "Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin)",
+  "src": "»in einen Anzug von ruhigem Grau und reserviertem Schnitt«, »über der sein dunkles Haar so außerordentlich simpel und korrekt sich scheitelte«, »seinem braunen Schnurrbart«, »die Züge seines südlich geschnittenen Gesichts waren schon scharf … während doch sein Mund so sanft umrissen, sein Kinn so weich gebildet erschien«, »ein wenig jenseits der Dreißig«"
+ },
+ "lisaweta": {
+  "en": "Lisaweta Iwanowna, a painter (a woman a little past thirty in a dark-blue, paint-stained smock dress, brown hair firmly dressed and already lightly greyed at the sides, lying in soft waves over her temples, a brunette Slavic face with a snub nose, sharply marked cheekbones and small, black, bright eyes)",
+  "src": "»In ihrem dunkelblauen, fleckigen Schürzenkleide«, »Ihr braunes Haar, fest frisiert und an den Seiten schon leicht ergraut, bedeckte in leisen Scheitelwellen ihre Schläfen«, »brünetten, slawisch geformten … Gesicht mit der Stumpfnase, den scharf herausgearbeiteten Wangenknochen und den kleinen, schwarzen, blanken Augen«"
+ },
+ "atelier": {
+  "en": "Lisaweta's studio in Munich, several flights up in a rear building: a wide, bare workroom with a broad north-light window, one small pane hinged open, a slightly worn wooden floor, a rough table under the window covered with little bottles, paint tubes and brushes, unframed studies on unpapered walls, an easel with a large canvas ruled with a square grid showing a vague charcoal sketch and the first patches of colour, coloured sketches leaning on chairs on both sides of the easel, and near the door a folding screen of cracked silk closing off a small, stylishly furnished sitting corner",
+  "src": "»Es war in München, in einem Rückgebäude der Schellingstraße, mehrere Stiegen hoch«, »hinter dem breiten Nordlicht-Fenster«, »durch eine offene Klappe«, »den ein wenig schadhaften Fußboden, den rohen, mit Fläschchen, Tuben und Pinseln bedeckten Tisch unterm Fenster und die ungerahmten Studien an den untapezierten Wänden«, »den Wandschirm aus rissiger Seide, der in der Nähe der Tür einen kleinen, stilvoll möblierten Wohn- und Mußewinkel begrenzte«, »die große, mit einem quadratischen Liniennetz überzogene Leinwand … Kohleentwurf … die ersten Farbflecke«"
+ },
+ "seehaase": {
+  "en": "Herr Seehaase, the hotel owner (small, fat and bow-legged, with clipped white side-whiskers, a wide-cut tailcoat jacket and a little green-embroidered velvet cap)",
+  "src": "»Er war klein, fett und krummbeinig. Sein geschorener Backenbart war weiß geworden; aber noch immer trug er eine weit ausgeschnittene Frackjacke und dazu ein grün gesticktes Sammetmützchen«"
+ },
+ "petersen": {
+  "en": "Petersen, a policeman (a helmet on his head, white-gloved hands, an honest, heavy soldierly face)",
+  "src": "»den Helm auf dem Kopf, ein Polizist, welcher seine behandschuhte Rechte … ruhen ließ«, »mit seinem ehrlichen Soldatengesicht«"
+ },
+ "man_in_black": {
+  "en": "the hotel's very fine gentleman in black, who keeps pushing his cuffs back into his sleeves with his little fingers",
+  "src": "»ein sehr feiner, schwarzgekleideter Herr, welcher die Honneurs machte und beständig mit den kleinen Fingern seine Manschetten in die Ärmel zurückstieß«"
+ },
+ "merchant": {
+  "en": "a young merchant from Hamburg (red-blond and plainly dressed, with reddened eyelids, a small reddish moustache and a damp, chilly look as if he had just bathed)",
+  "src": "»einem rotblonden und schlicht gekleideten Mann mit geröteten Augenlidern und einem feuchtkalten Aussehen, als habe er soeben gebadet«, »seinen kleinen rötlichen Schnurrbart«, »ein junger Kaufmann aus Hamburg«"
+ },
+ "aalsgaard": {
+  "en": "the small white seaside hotel at Aalsgaard with green shutters and a wooden-roofed little tower, among a settlement of low little houses, looking out over the Sound to the low Swedish coast",
+  "src": "»dem kleinen weißen Badehotel mit grünen Fensterläden, das inmitten einer Siedelung niedriger Häuschen stand und mit seinem holzgedeckten Turm auf den Sund und die schwedische Küste hinausblickte«"
+ },
+ "dining_hall": {
+  "en": "the hotel's large beamed dining hall on the ground floor, whose tall windows open onto the glass veranda and the sea",
+  "src": "»in dem großen, balkengedeckten Eßsaal zu ebener Erde, dessen hohe Fenster auf die Glasveranda und die See hinausführten«"
+ },
+ "hostess": {
+  "en": "the hostess (an elderly spinster with white hair, colourless eyes and delicately pink cheeks, arranging her red hands on the tablecloth)",
+  "src": "»ein bejahrtes Mädchen mit weißem Haar, farblosen Augen, zartrosigen Wangen … das immer seine roten Hände auf dem Tafeltuche ein wenig vorteilhaft zu gruppieren trachtete«"
+ },
+ "fishmonger": {
+  "en": "a fishmonger from Copenhagen (a short-necked old man with an iron-grey sailor's beard and a dark bluish face, a bottle of aquavit before him)",
+  "src": "»Ein kurzhalsiger alter Herr mit eisgrauem Schifferbart und dunkelbläulichem Gesicht … ein Fischhändler aus der Hauptstadt«, »der Aquavitflasche«"
+ },
+ "hans_aals": {
+  "en": "a youth who is Hans Hansen all over again (exceptionally handsome and well-built, broad in the shoulders and narrow in the hips, straw-blond, steel-blue eyes, in a seaman's pea jacket with gold buttons and the wide blue sailor collar over shoulders and back, his sailor cap with short ribbons dangling from his hand)",
+  "src": "»Er hatte seine Seemanns-Überjacke mit den goldenen Knöpfen an, über welcher auf Schultern und Rücken der breite, blaue Kragen lag; die Matrosenmütze mit den kurzen Bändern hielt er in der hinabhängenden Hand«, »breit in den Schultern und schmal in den Hüften, in seinem Matrosenanzug«; Kap. 8: sie sind es »kraft der Gleichheit der Rasse und des Typus« (nicht dieselben Personen)"
+ },
+ "inge_aals": {
+  "en": "a blond girl who is Ingeborg Holm all over again (narrow blue eyes, her thick blond plait now wound round her head, in a light flowered summer dress reaching only to her ankles with a broad white tulle trim round the shoulders and a pointed neckline)",
+  "src": "»Das leichte, geblümte Kleid reichte ihr nur bis zu den Knöcheln, und um die Schultern trug sie einen breiten, weißen Tüllbesatz mit spitzem Ausschnitt«, »trug ihren wunderbaren Zopf nun um den Kopf gelegt«, »ihre schmal geschnittenen Augen«"
+ },
+ "pale_girl": {
+  "en": "a pale girl (a thin, narrow, fine pale face, dark swimming eyes, thin shoulders set too high showing through the light, airy stuff of her dress, thin half-gloves)",
+  "src": "»Ein Mädchen … mit blassem, schmalem und feinem Gesicht«, »hell und duftig gekleidet … unter dem durchsichtigen Stoff ihres Kleides schimmerten ihre bloßen Schultern spitz und dürftig«, »mit dünnen Halbhandschuhen«, »mit schwarzen, schwimmenden Augen«"
+ },
+ "ballroom": {
+  "en": "the hotel hall turned ballroom at night, lit by two large petroleum lamps with bright reflectors, a small band of musicians on a low platform along one long wall, plush chairs along the walls, the dancers dressed not for a ball but as for a summer Sunday outing: the young men in small-town suits, the girls in light, airy dresses with little bunches of wild flowers at their bodices",
+  "src": "»die beiden großen, mit blanken Reflektoren versehenen Petroleumlampen«, »Ein Podium war an der einen Längswand des Saales errichtet worden, und dort taten die Musikanten ihr Bestes«, »Man war nicht ballmäßig gekleidet, sondern nur wie an einem Sommersonntag … die Kavaliere in kleinstädtisch geschnittenen Anzügen … die jungen Mädchen in lichten und leichten Kleidern mit Feldblumensträußchen an den Miedern«, »auf den Plüschstühlen«"
+ },
+ "einfried": {
+  "en": "the sanatorium Einfried: a white, straight-lined Empire-style country house with a long main building and a side wing under grey slate roofs, standing in a wide garden with artificial grottoes, arbours and little pavilions of tree bark, a wooden gate onto the country road with no drive up to the house, and behind the roofs massive, softly rugged, fir-green mountains rising to the sky",
+  "src": "T1 »Weiß und geradlinig liegt es mit seinem langgestreckten Hauptgebäude und seinem Seitenflügel inmitten des weiten Gartens, der mit Grotten, Laubengängen und kleinen Pavillons aus Baumrinde … hinter seinen Schieferdächern ragen tannengrün, massig und weich zerklüftet die Berge himmelan«; T2 »Gatterpforte -- denn es führte keine Anfahrt zum Hause«"
+ },
+ "convroom": {
+  "en": "the conversation room of Einfried: a spacious, light Empire-style room with a high white double door standing open to the billiard room, a glass door onto the broad terrace and the garden, a modest piano with a lid and a swivel stool beside that glass door, a green baize card table, an iron stove, and an Empire fireplace holding only imitation coals of glowing red paper strips (no real fire), white-lacquered straight-lined armchairs",
+  "src": "T5 »Die hohe, weiße Flügeltür zu dem anstoßenden Billard-Raume … eine Glastür den Ausblick auf die breite Terrasse und den Garten. Seitwärts davon stand ein Piano. Ein grünausgeschlagener Spieltisch … Ein eiserner Ofen … Kamin, in dem nachgeahmte, mit glühroten Papierstreifen beklebte Kohlen lagen«; T2 »weißlackierten, gradlinigen Armsessel«"
+ },
+ "spinellroom": {
+  "en": "Spinell's room at Einfried: old-fashioned, plain and distinguished, a massive chest of drawers mounted with metal lion heads, a tall wall mirror made of many small square panes set in lead, a bare bluish-lacquered floor with no carpet on which the stiff legs of the furniture cast clear shadows, a sofa, and a large writing desk near the window with a yellow curtain drawn across the window",
+  "src": "T10 »Die massige Kommode war mit metallenen Löwenköpfen beschlagen, der hohe Wandspiegel … aus vielen kleinen quadratischen, in Blei gefaßten Scherben … kein Teppich bedeckte den bläulich lackierten Estrich … Schreibtisch … vor welches der Romancier einen gelben Vorhang gezogen hatte«; T11 Sofa"
+ },
+ "bremengarden": {
+  "en": "the overgrown garden behind an old grey gabled merchant house in Bremen: weathered garden walls with green moss in the joints, a dreamy wilderness of weeds and shrubs, and in the middle a fountain with a crumbling round stone rim, densely ringed by tall lilac-coloured irises bending over it, its white jet falling onto the rough stones",
+  "src": "T7 »In der Mitte war ein Springbrunnen, mit einem dichten Kranz von Schwertlilien umgeben«; T10 »Das grüne Moos sproß in den Fugen der verwitterten Mauern … Lilafarbene Lilien neigten sich über sein morsches Rund, und sein weißer Strahl plauderte … auf das zerklüftete Gestein«; »grauen Giebelhause, einem alten Kaufmannshause«"
+ },
+ "gabriele": {
+  "en": "Gabriele Klöterjahn (a slight, delicate young woman in her twenties, very pale, her light-brown hair smoothed back into a low knot at the nape with one loose curl falling at the right temple, a faint pale-blue vein branching above one eyebrow, a wide pale mouth; in a heavy dark cloth skirt and a fitted silver-grey bodice with a high stiff collar covered all over with raised velvet arabesques, no jewellery but a plain wedding ring; face drawn simply in a few lines, not glamorous)",
+  "src": "T2 »Tuchrockes, und sie trug eine silbergraue, anschließende Taille mit festem Stehkragen, die mit hochaufliegenden Sammetarabesken über und über besetzt war … Ihr lichtbraunes Haar, tief im Nacken zu einem Knoten … eine krause, lose Locke … ein kleines, seltsames Äderchen … blaßblau … schönen, breiten Munde, der blaß war … ohne Schmuck bis auf den schlichten Ehering«"
+ },
+ "gabriele_furs": {
+  "en": "Gabriele Klöterjahn (a slight, delicate, very pale young woman, her light-brown hair smoothed back into a low knot, sitting wrapped up entirely in blankets and furs; face drawn simply in a few lines, not glamorous)",
+  "src": "T6 »Sie saß im Schnee, ganz in Decken und Pelzwerk verpackt«"
+ },
+ "gabriele_girl": {
+  "en": "young Gabriele Eckhof (a slight girl of about seventeen with light-brown hair, simply dressed in a plain light summer dress of the 1890s; face drawn simply in a few lines, not glamorous)",
+  "src": "T7 Bremen, Vater Eckhof; Kleidung im Original nicht beschrieben"
+ },
+ "kloeterjahn": {
+  "en": "Herr Klöterjahn (a broad, strong, short-legged merchant of middle height with a full red face, watery-blue eyes with very pale blond lashes, wide nostrils, moist lips and blond English side-whiskers, dressed entirely in the English fashion with roomy, comfortable English trousers; face drawn simply in a few lines, not glamorous)",
+  "src": "T3 »mittelgroß, breit, stark und kurzbeinig … volles, rotes Gesicht mit wasserblauen Augen, die von ganz hellblonden Wimpern beschattet … englischen Backenbart, war ganz englisch gekleidet«; T5 »bequemen englischen Hose«; T11 »blonden englischen Backenbart«"
+ },
+ "kloeterjahn_young": {
+  "en": "young Klöterjahn (a broad, strong, short-legged young merchant with a full red face and blond English side-whiskers, dressed in the English fashion; face drawn simply in a few lines, not glamorous)",
+  "src": "T3 (wie oben); T7 als Bräutigam »aus den Büschen«"
+ },
+ "eckhof": {
+  "en": "her father Eckhof (an elderly Bremen merchant, plainly dressed in a dark suit of the 1890s; face drawn simply in a few lines, not glamorous)",
+  "src": "T7 »Mein Vater heißt Eckhof … Kaufmann … ein Künstler« (Aussehen nicht beschrieben)"
+ },
+ "spinell": {
+  "en": "Detlev Spinell (a tall, stately dark-haired man in his early thirties whose hair is already greying at the temples, with a round, white, slightly puffy, beardless boyish face, soft fawn-brown eyes, a short fleshy nose and unusually large feet; in a long black frock coat and a waistcoat dotted with colour; face drawn simply in a few lines, not glamorous)",
+  "src": "T4 »einen Brünetten am Anfang der Dreißiger und von stattlicher Statur, dessen Haar an den Schläfen schon merklich zu ergrauen beginnt, dessen rundes, weißes, ein wenig gedunsenes Gesicht … nicht die Spur irgendeines Bartwuchses … rehbraunen … Augen … die Nase gedrungen … Füße von seltenem Umfange … in langem schwarzen Rock und farbig punktierter Weste«"
+ },
+ "spinell_out": {
+  "en": "Detlev Spinell (a tall, stately dark-haired man in his early thirties, greying at the temples, with a round, white, beardless boyish face, warmly dressed in a long dark overcoat and fur boots that make his feet look enormous; face drawn simply in a few lines, not glamorous)",
+  "src": "T6 »ebenfalls warm gekleidet und in Pelzschuhen, die seinen Füßen einen phantastischen Umfang verliehen«"
+ },
+ "leander": {
+  "en": "Doktor Leander (a cold, reserved physician with a hard, frizzy, two-pointed black beard like horsehair and thick, glinting spectacles, in a dark suit of about 1900; face drawn simply in a few lines, not glamorous)",
+  "src": "T1 »Mit seinem zweispitzigen schwarzen Bart, der hart und kraus ist wie das Roßhaar … seinen dicken, funkelnden Brillengläsern«"
+ },
+ "osterloh": {
+  "en": "Fräulein von Osterloh (a busy, quick housekeeper with two round crimson spots on her cheeks and rather protruding ears, plainly dressed in a dark high-necked dress of about 1900; face drawn simply in a few lines, not glamorous)",
+  "src": "T1 »in zwei runden, karmoisinroten Flecken«; T7 »ziemlich abstehende Ohren«"
+ },
+ "spatz": {
+  "en": "Frau Spatz (an elderly lady who is hard of hearing, plainly dressed in dark clothes of about 1900; face drawn simply in a few lines, not glamorous)",
+  "src": "T3 »die Magistratsrätin Spatz schloß sich ihr sofort als ältere Freundin an«; T6 »die an den Ohren krankte«"
+ },
+ "hoehlenrauch": {
+  "en": "Pastorin Höhlenrauch (a worn-out elderly woman, stiff and staring, eyes cast down, plainly dressed in dark clothes of about 1900, walking with groping, wandering steps on the arm of her nurse, a plainly dressed woman; face drawn simply in a few lines, not glamorous)",
+  "src": "T1 »am Arm ihrer Privatpflegerin starr und stumm, ziellos und unheimlich«; T8 »Ohne aufzublicken … mit tappenden, wandernden Schritten«"
+ },
+ "mueller": {
+  "en": "Doktor Müller (a quiet, pale, unremarkable, melancholy doctor, plainly dressed in a dark suit of about 1900; face drawn simply in a few lines, not glamorous)",
+  "src": "T9 »ein stiller, blasser, unbedeutender und wehmütiger Mann«"
+ },
+ "nursemaid": {
+  "en": "the nursemaid (a buxom woman dressed all in red, tartan and gold braid, her red forearm bare; face drawn simply in a few lines, not glamorous)",
+  "src": "T9 »eine üppige, ganz in Rot, Schottisch und Gold gehüllte Person … auf dem nackten, roten Arm seiner betreßten Dienerin«"
+ },
+ "anton": {
+  "en": "little Anton (a fat, rosy-and-white, very healthy baby of about ten months, clean and freshly dressed)",
+  "src": "T9 »Rosig und weiß, sauber und frisch gekleidet, dick und duftig«"
+ },
+ "anton_garden": {
+  "en": "little Anton (a fat, rosy, very healthy baby in a white fleece jacket and a big white hat, sitting among cushions, holding up a bone teething ring and a tin rattle)",
+  "src": "T12 »bekleidet mit einer weißen Flausjacke und einem großen weißen Hut, pausbäckig … in den Kissen … einen knöchernen Beißring und … eine blecherne Klapperbüchse«"
+ },
+ "aschenbach": {
+  "en": "Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous)",
+  "src": "V2 »ein wenig unter Mittelgröße, brünett, rasiert. Sein Kopf erschien ein wenig zu groß … Haar, am Scheitel gelichtet, an den Schläfen sehr voll und stark ergraut … hohe, zerklüftete … Stirn. Der Bügel einer Goldbrille mit randlosen Gläsern … gedrungenen, edel gebogenen Nase … Wangenpartie mager und gefurcht … meist leidend seitwärts geneigte Haupt«"
+ },
+ "aschenbach_dyed": {
+  "en": "Gustav von Aschenbach after the barber's work (a slight ageing man a little below middle height, clean-shaven, his hair now dyed black and curled into soft waves, his cheeks rouged, gold spectacles with rimless lenses, a plain summer suit of about 1911 with a red tie and a broad-brimmed straw hat wound with a many-coloured band; face drawn simply in a few lines, not glamorous)",
+  "src": "V5 »es war schwarz wie in jungen Jahren … mit der Brennscheere in weiche Lagen … ein zartes Karmin … Seine Krawatte war rot, sein breitschattender Strohhut mit einem mehrfarbigen Bande umwunden«"
+ },
+ "stranger": {
+  "en": "the stranger (a moderately tall, lean, beardless man with a strikingly snub nose, red hair and milky, freckled skin, in a broad straight-brimmed bast hat, a rucksack strapped on his shoulders, a yellowish belted loden suit and a loose sport shirt, a grey rain cape over his left forearm, his right hand on an iron-tipped walking stick, his lips drawn back from long white teeth; face drawn simply in a few lines, not glamorous)",
+  "src": "V1 »Mäßig hochgewachsen, mager, bartlos und auffallend stumpfnäsig … rothaarigen Typ … milchige und sommersprossige Haut … Basthut … Rucksack … gelblichen Gurtanzug aus Lodenstoff … grauen Wetterkragen über dem linken Unterarm … Stock … Lippen … von den Zähnen zurückgezogen«"
+ },
+ "fop": {
+  "en": "the old fop (an old man got up as a young one: an over-fashionable light-yellow summer suit, a red tie and a boldly upturned panama hat with a coloured band, a brown wig, rouged cheeks, wrinkles round eyes and mouth, a scrawny sinewy neck, a dyed little moustache and chin tuft, signet rings on both index fingers; face drawn simply in a few lines, not glamorous)",
+  "src": "V3 »in hellgelbem, übermodisch geschnittenem Sommeranzug, roter Krawatte und kühn aufgebogenem Panama … Runzeln … Karmesin der Wangen war Schminke, das braune Haar … Perücke, sein Hals verfallen und sehnig … Schnurrbärtchen und die Fliege am Kinn gefärbt … Siegelringen an beiden Zeigefingern«"
+ },
+ "gondolier": {
+  "en": "the gondolier (a rather slight man with an unpleasant, almost brutal face, dressed in sailor's blue with a yellow sash, a shapeless, fraying straw hat tilted rakishly on his head, a curly blond moustache under a short snub nose; face drawn simply in a few lines, not glamorous)",
+  "src": "V3 »von ungefälliger, ja brutaler Physiognomie, seemännisch blau gekleidet, mit einer gelben Schärpe … formlosen Strohhut, dessen Geflecht sich aufzulösen begann … blonder, lockiger Schnurrbart unter der kurz aufgeworfenen Nase … eher schmächtig«"
+ },
+ "tadzio_sailor": {
+  "en": "the Polish boy (a slender boy of about fourteen with honey-coloured curls over his forehead, ears and nape, fully clothed in an English sailor suit with full sleeves narrowing at the wrists, cords and bows, and black patent-leather shoes; small and far off, seen from the side or from behind, his face no more than a pale oval)",
+  "src": "V3 »von honigfarbenem Haar umringelt … Ein englisches Matrosenkostüm, dessen bauschige Ärmel sich nach unten verengerten … mit seinen Schnüren, Maschen und Stickereien … schwarzen Lackschuh«"
+ },
+ "tadzio_stripes": {
+  "en": "the Polish boy (a slender boy of about fourteen with honey-coloured curls, fully clothed in a light blue-and-white striped linen blouse suit with a red silk bow at the chest and a plain white collar; small and far off, seen from the side or from behind, his face no more than a pale oval)",
+  "src": "V3 »einen leichten Blusenanzug aus blau und weiß gestreiftem Waschstoff mit rotseidener Masche auf der Brust … weißen Stehkragen«; V3/V5 »gestreiftem Leinenanzug mit roter Masche«"
+ },
+ "tadzio_white": {
+  "en": "the Polish boy (a slender boy of about fourteen with honey-coloured curls, fully clothed in a white belted suit; small, seen from the side or from behind, his face no more than a pale oval)",
+  "src": "V5 »in dem weißen Gürtelanzug, den er zuweilen zur Hauptmahlzeit anlegte«"
+ },
+ "sisters": {
+  "en": "his three sisters (girls of about fifteen to seventeen in identical plain, convent-like, slate-grey dresses of half length with white falling collars, their hair smoothed flat to their heads)",
+  "src": "V3 »Eine gleichmäßig klösterliche Tracht, schieferfarben, halblang … mit weißen Fallkrägen … Das glatt und fest an den Kopf geklebte Haar«"
+ },
+ "governess": {
+  "en": "the governess (a small, plump woman with a red face, plainly dressed)",
+  "src": "V3 »eine kleine und korpulente Halbdame mit rotem Gesicht«"
+ },
+ "barber": {
+  "en": "the hotel barber (a talkative man, plainly dressed in working clothes of about 1911; face drawn simply in a few lines, not glamorous)",
+  "src": "V5 »den Coiffeur des Hauses … des Schwätzers« (Aussehen nicht beschrieben)"
+ },
+ "guitarist": {
+  "en": "the guitarist (a slight, gaunt street singer with a pale, beardless, snub-nosed face, two deep furrows between reddish brows, a shabby felt hat pushed back so that a roll of red hair shows under the brim, a soft-collared sport shirt with town clothes, a scrawny neck with a large Adam's apple, a big guitar in his arms; face drawn simply in a few lines, not glamorous)",
+  "src": "V5 »Schmächtig gebaut … den schäbigen Filz im Nacken, so daß ein Wulst seines roten Haars unter der Krempe hervorquoll … Sporthemdes … Adamsapfel … bleiches, stumpfnäsiges Gesicht … zwischen seinen rötlichen Brauen«"
+ },
+ "clerk": {
+  "en": "the English clerk (a young Briton in woollen clothes, his hair parted in the middle, close-set blue eyes, a steady, decent manner; face drawn simply in a few lines, not glamorous)",
+  "src": "V5 »ein wollig gekleideter Brite, noch jung, mit in der Mitte geteiltem Haar, nahe bei einander liegenden Augen … seine blauen Augen«"
+ },
+ "mortuary": {
+  "en": "the Byzantine-style mortuary hall of the Northern Cemetery in Munich: a pale building whose front is decorated with Greek crosses and hieratic paintings in light colours (no lettering), a portico above an open flight of steps guarded by two stone apocalyptic beasts, a bronze door; across the empty paved street with tram rails, the fenced yards of stonemasons with crosses and memorial stones for sale",
+  "src": "V1 »das byzantinische Bauwerk der Aussegnungshalle … mit griechischen Kreuzen und hieratischen Schildereien in lichten Farben … im Portikus, oberhalb der beiden apokalyptischen Tiere, welche die Freitreppe bewachen … das bronzene Tor … Steinmetzereien, wo zu Kauf stehende Kreuze«"
+ },
+ "lido_beach": {
+  "en": "the hotel beach on the Lido: a long row of wooden bathing huts with small plank platforms and brown awnings, wax-yellow sand, a plank walkway down from the hotel, the flat sea and long low sandbars",
+  "src": "V3 »über den Brettersteg zum abgesperrten Strand … Strandhütte … auf die sandig bretterne Plattform … wachsgelben Sand«; V4 »das braune Schattentuch«"
+ },
+ "hotel_hall": {
+  "en": "the hall of the Lido beach hotel: a large hall of about 1911 with deep leather armchairs, small wicker tables and a glass door into the dining room",
+  "src": "V3 »in einen Ledersessel … um ein Rohrtischchen … durch die Glastür in den Speisesaal«"
+ },
+ "square": {
+  "en": "a forgotten little square in inner Venice: a stone cistern with steps in the middle, grass growing between the paving stones, rubbish lying about, weathered houses of irregular height around it, one palace-like house with empty pointed-arch windows and small balconies carved with lions, and a pharmacy on the ground floor of another (no sign, no lettering)",
+  "src": "V5 »Auf den Stufen der Zisterne, inmitten des Ortes … Gras wuchs zwischen dem Pflaster. Abfälle lagen umher … eines palastartig, mit Spitzbogenfenstern, hinter denen die Leere wohnte, und kleinen Löwenbalkonen … eine Apotheke«; V3 »Auf stillem Platz … am Rande eines Brunnens«"
+ },
+ "tadzio_mother": {
+  "en": "the Polish mother (a tall, cool and measured woman in a simple grey-white dress, her hair lightly powdered, wearing pearl ear-drops and a triple, very long chain of cherry-sized, softly gleaming pearls; face drawn simply in a few lines, not glamorous)",
+  "src": "V3 »eine große Frau, grau-weiß gekleidet und sehr reich mit Perlen geschmückt … leicht gepuderten Haares … Ohrgehängen, sowie einer dreifachen, sehr langen Kette kirschengroßer, mild schimmernder Perlen«"
+ },
+ "tonio_mother": {
+  "en": "Consuelo Kröger (a beautiful, dark, fiery woman with black hair, quite unlike the other ladies of the northern town, in a plain dark dress of the 1880s)",
+  "src": "»seiner schönen, schwarzhaarigen Mutter, die Consuelo mit Vornamen hieß und überhaupt so anders war als die übrigen Damen der Stadt«, »seine dunkle und feurige Mutter, die so wunderbar den Flügel und die Mandoline spielte«"
+ }
+}

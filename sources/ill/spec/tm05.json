@@ -1,0 +1,116 @@
+[
+ {
+  "id": "tm0500",
+  "at": 0,
+  "to": 0,
+  "alt": "9월의 고요한 바닷가, 고깃배에 등을 기대고 책을 펴 둔 채 수평선을 보는 토니오, 언덕 위 하얀 호텔",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "September in Denmark, a still, summery day on the beach at Aalsgaard: the sea lies smooth and lazy in stripes of blue, bottle-green and reddish, seaweed drying on the sand. Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), without his hat, sits in the sand with his back against a tarred fishing boat, an open book on his knees that he does not read, facing the open horizon. Up behind the beach, small, the small white seaside hotel at Aalsgaard with green shutters and a wooden-roofed little tower, among a settlement of low little houses, looking out over the Sound to the low Swedish coast. Wide view, the man small. Draw only the people and things named here; no other people.",
+  "check": "책 읽지 않는 장면은 원전에선 숲 이끼 위이지만, 원고 문단이 모래밭·고깃배와 함께 말하므로 바닷가로 합침.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die See ruhte träge und glatt, in blauen, flaschengrünen und rötlichen Streifen … der Tang dörrte zu Heu in der Sonne« »des Fischerbootes, an welches Tonio Kröger, im Sande sitzend, den Rücken lehnte, -- so gewandt, daß er den offenen Horizont und nicht die schwedische Küste vor Augen hatte« »Er hielt ein Buch auf den Knien, aber er las nicht eine Zeile darin.« »Schon rückte der September vor«"
+ },
+ {
+  "id": "tm0501",
+  "at": 1,
+  "to": 1,
+  "alt": "햇빛 든 식당, 고요한 푸른 바다를 등지고 손잡고 지나가는 금발 소녀와 수병 외투의 소년",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Half past eleven on a clear, sunny late-summer morning after days of rain, inside the hotel's large beamed dining hall on the ground floor, whose tall windows open onto the glass veranda and the sea; the sea beyond the veranda lies quietly blue. At the long breakfast table in the foreground sit Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), tired and content after his bath, eating smoked salmon on toast, with the hostess (an elderly spinster with white hair, colourless eyes and delicately pink cheeks, arranging her red hands on the tablecloth) and a fishmonger from Copenhagen (a short-necked old man with an iron-grey sailor's beard and a dark bluish face, a bottle of aquavit before him). Across the middle of the hall, with the calm blue sea behind them, walk slowly hand in hand a blond girl who is Ingeborg Holm all over again (narrow blue eyes, her thick blond plait now wound round her head, in a light flowered summer dress reaching only to her ankles with a broad white tulle trim round the shoulders and a pointed neckline), her hat hanging by its knotted ribbons over one arm and her eyes turned aside, and a youth who is Hans Hansen all over again (exceptionally handsome and well-built, broad in the shoulders and narrow in the hips, straw-blond, steel-blue eyes, in a seaman's pea jacket with gold buttons and the wide blue sailor collar over shoulders and back, his sailor cap with short ribbons dangling from his hand), swinging the cap and glancing challengingly at the breakfast table. Wide view, all figures at middle distance. Draw only the people and things named here; no other people.",
+  "check": "이 둘은 진짜 한스·잉에가 아니라 ‘같은 부류’(원전). 1·2장 얼굴을 닮게 할 필요는 없고 같은 옷·머리 모양만. 미국 청년들은 이 문단에 없어 뺌.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da geschah dies auf einmal: =Hans Hansen und Ingeborg Holm gingen durch den Saal.=« »Tonio Kröger lehnte … im Stuhl und aß geräucherten Lachs auf Röstbrot« »Der Hut hing ihr an seinen zusammengeknüpften Bändern über dem einen Arm« »So gingen die beiden, mit dem still blauenden Meere als Hintergrund« »Dies begab sich um halb zwölf Uhr vormittags«"
+ },
+ {
+  "id": "tm0502",
+  "at": 2,
+  "to": 2,
+  "alt": "불 꺼진 유리 베란다의 어둠 속에서, 석유등 환한 무도회장을 엿보는 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Night. The dark, unlit glass veranda of the hotel in the foreground; Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) stands hidden in the darkness by the open glass door, seen from behind and to the side, looking in. Beyond the door, the hotel hall turned ballroom at night, lit by two large petroleum lamps with bright reflectors, a small band of musicians on a low platform along one long wall, plush chairs along the walls, the dancers dressed not for a ball but as for a summer Sunday outing: the young men in small-town suits, the girls in light, airy dresses with little bunches of wild flowers at their bodices: couples turning in a waltz. Near the door a youth who is Hans Hansen all over again (exceptionally handsome and well-built, broad in the shoulders and narrow in the hips, straw-blond, steel-blue eyes, in a seaman's pea jacket with gold buttons and the wide blue sailor collar over shoulders and back, his sailor cap with short ribbons dangling from his hand) stands with legs apart, leaning forward a little, eating a large piece of sand cake with his cupped hand under his chin to catch the crumbs; against the far wall sits a blond girl who is Ingeborg Holm all over again (narrow blue eyes, her thick blond plait now wound round her head, in a light flowered summer dress reaching only to her ankles with a broad white tulle trim round the shoulders and a pointed neckline), laughing, her head thrown to one side and her hand lifted to the back of her head. Strong contrast between the dark veranda and the bright hall. Draw only the people and things named here; no other people.",
+  "check": "2장 tm0200과 같은 몸짓(손을 뒤통수로)을 되풀이하게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Veranda war leer und unerleuchtet, aber die Glastür zum Saale, wo die beiden großen, mit blanken Reflektoren versehenen Petroleumlampen hell erstrahlten, stand geöffnet.« »Hier stand Hans Hansen, ganz nahe bei ihm, dicht an der Tür; breitbeinig und ein wenig vorgebeugt, verzehrte er bedächtig ein großes Stück Sandtorte, wobei er die hohle Hand unters Kinn hielt« »Und dort an der Wand saß Ingeborg Holm« »wie Ingeborg auf eine gewisse übermütige Art lachend den Kopf zur Seite warf«"
+ },
+ {
+  "id": "tm0503",
+  "at": 3,
+  "to": 3,
+  "alt": "유리문 곁 어둠에 선 토니오 앞에서 카드리유를 추는 잉에, 홀로 서서 그를 올려다보는 창백한 소녀",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The same night, the same viewpoint from the dark veranda into the hotel hall turned ballroom at night, lit by two large petroleum lamps with bright reflectors, a small band of musicians on a low platform along one long wall, plush chairs along the walls, the dancers dressed not for a ball but as for a summer Sunday outing: the young men in small-town suits, the girls in light, airy dresses with little bunches of wild flowers at their bodices. The quadrille: squares of four couples; in the square nearest the glass door a blond girl who is Ingeborg Holm all over again (narrow blue eyes, her thick blond plait now wound round her head, in a light flowered summer dress reaching only to her ankles with a broad white tulle trim round the shoulders and a pointed neckline) moves back and forth right in front of Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin), who stands just inside the shadow of the door with his eyes half closed. A little way off, standing alone against the wall, a pale girl (a thin, narrow, fine pale face, dark swimming eyes, thin shoulders set too high showing through the light, airy stuff of her dress, thin half-gloves) looks up at him from under lowered head, her gloved fingertips touching before her flat chest. Medium-wide view. Draw only the people and things named here; no other people.",
+  "check": "원전에서 창백한 소녀의 시선은 카드리유 직전. 한 그림에 모음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ingeborg Holm tanzte dicht vor Tonio Kröger, in dem Karree, das sich unmittelbar an der Glastür befand.« »Auch jetzt stand sie allein.« »Ihre Hände, mit dünnen Halbhandschuhen bekleidet, hielt sie so vor der flachen Brust, daß die Fingerspitzen sich sacht berührten. Gesenkten Kopfes blickte sie Tonio Kröger von unten herauf mit schwarzen, schwimmenden Augen an.«"
+ },
+ {
+  "id": "tm0504",
+  "at": 4,
+  "to": 4,
+  "alt": "빠른 갤럽 속에 넘어진 창백한 소녀를 팔을 잡아 살며시 일으키는 토니오, 제 무릎만 문지르는 남자",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same night in the hotel hall turned ballroom at night, lit by two large petroleum lamps with bright reflectors, a small band of musicians on a low platform along one long wall, plush chairs along the walls, the dancers dressed not for a ball but as for a summer Sunday outing: the young men in small-town suits, the girls in light, airy dresses with little bunches of wild flowers at their bodices, a wild galop: couples rush past in a blur of motion. Right in front of the glass door, Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) has stepped forward and gently lifts by the arms a pale girl (a thin, narrow, fine pale face, dark swimming eyes, thin shoulders set too high showing through the light, airy stuff of her dress, thin half-gloves), who has fallen hard and looks up at him, dazed and flushed faintly red; beside them her partner, a young man in a small-town suit, half risen, rubs his knees with a grimace. Medium view of the three, the dancers behind them. Draw only the people and things named here; no other people.",
+  "check": "방으로 올라가 어둠 속에서 3박자를 듣는 끝 대목은 그리지 않음(한 문단 한 그림).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Das blasse Mädchen fiel hin. Sie fiel so hart und heftig … und mit ihr der Kavalier.« »begann er unter Grimassen seine Knie mit den Händen zu reiben« »Da trat Tonio Kröger vor, faßte sie sacht an den Armen und hob sie auf.« »und plötzlich färbte ihr zartes Gesicht sich mit einer matten Röte«"
+ },
+ {
+  "id": "tm0505",
+  "at": 5,
+  "to": 5,
+  "alt": "바다로 난 유리문과 발코니가 있는 밝은 방, 탁자에 앉아 편지를 쓰다 눈을 감은 토니오",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.48
+  ],
+  "shots": {},
+  "scene": "Some days later, in Tonio's room at the hotel: a light, friendly room with pale wallpaper and light furniture, a thin white gauze curtain dividing it, a glass door open onto a small balcony over the Sound, the sea below and the low Swedish coast beyond. Tonio Kröger a little past thirty (a man very carefully dressed in a suit of quiet grey and reserved cut, dark hair parted very simply and correctly, a brown moustache, a brunette southern-looking face whose features are already sharp and lined, slanting brows, yet a softly drawn mouth and a soft chin) sits at a small table by the glass door with a letter in progress before him (lines of handwriting too small to read, no legible letters), pen in hand, his eyes closed, listening to the sea. Medium-wide view, the man at middle distance, much of the sea visible. Draw only the people and things named here; no other people.",
+  "check": "편지를 쓴 곳·시각은 원전에 ‘북쪽에서’뿐. 알스고르의 그의 방으로 둠.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Tonio Kröger saß im Norden und schrieb an Lisaweta Iwanowna« »Während ich schreibe, rauscht das Meer zu mir herauf, und ich schließe die Augen.« »Sein Zimmer, mit Glastür und Balkon nach dem Sunde hinaus gelegen und durch einen dünnen, weißen Gazevorhang in Wohn- und Schlafraum geteilt, war zartfarbig tapeziert und mit leichten, hellen Möbeln versehen«"
+ }
+]

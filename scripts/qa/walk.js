@@ -1,8 +1,8 @@
 // 사용: (cd app && python3 -m http.server 8803) 를 띄우고 BASE=http://127.0.0.1:8803 node scripts/qa/<파일> ...  (세션마다 포트를 달리)
-// node t3walk.js <book> <desk|phone> [shotdir]: 모든 장·모든 문단을 훑으며 콘솔 오류·그림 404·그림 표시 여부를 점검
+// node t3walk.js <book> <desk|phone|ipad|ipad-land> [shotdir]: 모든 장·모든 문단을 훑으며 콘솔 오류·그림 404·그림 표시 여부를 점검
 const {chromium,devices}=require('playwright');
 const [book,dev,shot]=process.argv.slice(2);
-(async()=>{const b=await chromium.launch();const c=dev==='phone'?{...devices['iPhone 13']}:dev==='ipad'?{viewport:{width:820,height:1180}}:{viewport:{width:1440,height:900},deviceScaleFactor:1};
+(async()=>{const b=await chromium.launch();const c=dev==='phone'?{...devices['iPhone 13']}:dev==='ipad'?{viewport:{width:820,height:1180}}:dev==='ipad-land'?{viewport:{width:1180,height:820},hasTouch:true}:{viewport:{width:1440,height:900},deviceScaleFactor:1};
 if(process.env.QA_KEY)c.extraHTTPHeaders={'X-QA-Key':process.env.QA_KEY};const p=await (await b.newContext(c)).newPage();const errs=[];
 p.on('pageerror',e=>errs.push('PE '+e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text()+' '+(m.location().url||''))});
 p.on('response',r=>{if(r.status()>=400)errs.push(r.status()+' '+r.url())});

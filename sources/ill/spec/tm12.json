@@ -1,0 +1,97 @@
+[
+ {
+  "id": "tm1200",
+  "at": 0,
+  "to": 0,
+  "alt": "바람 없는 무더운 오후의 산마르코 광장, 그늘진 쪽 철제 원탁에 앉은 작가. 골목 어귀 벽에 붙은 흰 벽보",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "An afternoon in the fourth week, windless, under a heavy burning sun. The Piazza San Marco in Venice: the great square with its arcades, the basilica's domes and the bell tower at the far end in harsh light. On the shady side of the square, at a small round iron table, alone, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous) sits over his tea, lifting his head as if catching a smell. At the corner of a narrow lane opening off the square, a few pale printed notices are pasted on the wall (blank, unreadable at this distance, no letters). No other people close by; the square nearly empty. Wide view of the square, the figure small. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문에는 광장에 사람이 있었을 것이나 문단에 이름 없음 — 거의 빈 광장으로 둠(‘사람들이 다리·광장에 말없이 모여 섰다’는 골목 쪽 문장, 넣지 않음). 벽보에 글자 금지",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Nachmittags fuhr Aschenbach bei Windstille und schwerem Sonnenbrand nach Venedig … beim Tee, an seinem eisernen Rundtischchen auf der Schattenseite des Platzes sitzend, witterte er plötzlich … An den Straßenecken hafteten gedruckte Anschläge«"
+ },
+ {
+  "id": "tm1201",
+  "at": 1,
+  "to": 1,
+  "alt": "슬레이트빛으로 흐린 하늘 아래 좁은 운하, 검은 쿠션에 기대 앞의 곤돌라를 쫓는 작가. 담장 위에서 흰·자줏빛 꽃송이가 늘어진다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Another day, afternoon: the air still and smelling, the sun burning heavily through a haze that colours the sky slate-grey. A narrow canal in the labyrinth of Venice: crumbling walls, from small high gardens clusters of white and purple blossom hang over the old masonry, Moorish window frames reflected in the murky water, marble steps of a church running down into the water. In the foreground a black gondola, rowed by a plainly dressed gondolier at the stern; in it, leaning back in the soft black cushions, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), gazing ahead. Far ahead, just turning a corner, another black, beaked gondola, its passengers too small to make out. No other people. Wide canal view, the near gondola middle-sized, the far one tiny. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "원문의 거지·골동품 상인은 문단에 없어 뺌. 앞 곤돌라의 사람들은 알아볼 수 없게",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »So glitt und schwankte er denn, in weiche, schwarze Kissen gelehnt, der anderen schwarzen, geschnabelten Barke nach … schwer brannte die Sonne durch den Dunst, der den Himmel schieferig färbte … Aus kleinen, hochliegenden Gärten hingen Blütendolden, weiß und purpurn … Arabische Fensterumrahmungen … Die Marmorstufen einer Kirche stiegen in die Flut«"
+ },
+ {
+  "id": "tm1202",
+  "at": 2,
+  "to": 2,
+  "alt": "밤, 아크등 쇠기둥 아래 하얗게 비친 거리 악사들, 기타를 안고 테라스를 올려다보는 붉은 머리의 가수. 난간의 작가와 멀리 돌난간에 기댄 흰 옷의 소년",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Evening after dinner, night, warm and still. The front garden of the Lido hotel: on the gravel under the iron post of an arc lamp stand a small band of street musicians, two men and two women in shabby town clothes, with a mandolin, a harmonica and a fiddle, their faces lit white; a little in front of them, alone, the guitarist (a slight, gaunt street singer with a pale, beardless, snub-nosed face, two deep furrows between reddish brows, a shabby felt hat pushed back so that a roll of red hair shows under the brim, a soft-collared sport shirt with town clothes, a scrawny neck with a large Adam's apple, a big guitar in his arms; face drawn simply in a few lines, not glamorous), looking up at the terrace. Above them the broad hotel terrace: at the balustrade sits Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), a glass of ruby-red pomegranate juice and soda before him. Some distance along the stone balustrade, small and seen from the side, leaning with one forearm on it, the Polish boy (a slender boy of about fourteen with honey-coloured curls, fully clothed in a white belted suit; small, seen from the side or from behind, his face no more than a pale oval). Hotel guests sit at small tables on the terrace in shadow. Wide night view from the garden, all figures small; the arc lamp gives a cold white light (no glow halo). No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "‘여섯 걸음’이지만 소년이 화면 가운데·크게 오지 않도록 가장자리 작은 옆모습. 손님들은 원문에 있음(‘die Kurgesellschaft … bei Kaffee’). 러시아 가족은 문단에 없어 뺌",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Sie standen, zwei Männer und zwei Weiber, an dem eisernen Mast einer Bogenlampe und wandten ihre weißbeschienenen Gesichter zur großen Terrasse empor … Mandoline, Guitarre, Harmonika und eine quinkelierende Geige … Aschenbach saß an der Balustrade … Granatapfelsaft und Soda … sechs Schritte von ihm lehnte Tadzio am Steingeländer … in dem weißen Gürtelanzug«"
+ },
+ {
+  "id": "tm1203",
+  "at": 3,
+  "to": 3,
+  "alt": "영국 여행사 창구, 창밖으로 산마르코 광장. 얼굴을 붉히며 말하는 가르마 탄 젊은 영국인 직원과 지친 눈의 작가",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "The next afternoon, hot and hazy. Inside the English travel office on the Piazza San Marco, about 1911: a plain wooden counter, a few chairs. Behind the counter, leaning slightly forward and blushing, speaking in a low voice, the English clerk (a young Briton in woollen clothes, his hair parted in the middle, close-set blue eyes, a steady, decent manner; face drawn simply in a few lines, not glamorous). Across the counter, facing him, Gustav von Aschenbach (a slight man a little below middle height, past fifty, clean-shaven, his head slightly too large for his frame, his hair brushed back, thin on the crown and full and strongly grey at the temples, a high furrowed brow, gold spectacles with rimless lenses, a short, nobly curved nose, lean furrowed cheeks, his head usually tilted a little to one side; plainly dressed in a dark suit of about 1911; face drawn simply in a few lines, not glamorous), some coins on the counter beside his hand. Through the large window the bright arcades of the square. No other people. Middle-distance interior view, both men middle-sized. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "벽의 지도·시간표는 원문에 없음 — 빈 벽으로 둬도 됨 원문에 없는 소품·세부는 뺐다(글 세션 점검).",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Er trat nämlich vom Markusplatz in das dort gelegene englische Reisebureau, und nachdem er an der Kasse einiges Geld gewechselt … Es war ein wollig gekleideter Brite … Da errötete der Engländer. »Dies ist«, fuhr er halblaut«"
+ },
+ {
+  "id": "tm1204",
+  "at": 4,
+  "to": 4,
+  "alt": "꿈: 밤의 숲 덮인 산비탈, 나무 사이로 쏟아져 내리는 연기 낀 횃불의 긴 행렬. 형체는 알아볼 수 없다",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "A nightmare, at night: a mountainous landscape like the country around a summer house, a wooded height with tree trunks and mossy fallen rocks. Down the slope between the trunks pours a long, wild procession of smoky torch-flames and dim, indistinct dark shapes, too far and too dark to make out, whirling downwards; red smoky glow among the trees, the rest in darkness. No visible bodies, no faces, no weapons, no nudity, no animals in detail. Wide, dark landscape. No lettering, no signs, no written text anywhere; no visible sun disc, no glow or rim light.",
+  "check": "꿈 속 무리(맨몸·단검·짐승)는 그리지 않고 멀리 횃불 행렬만. 문단 앞부분(광장을 오가며 경고를 지어 보는 장면)은 그리지 않음",
+  "w": 1280,
+  "h": 853,
+  "src": "V5 »Qualmige Glut glomm auf: da erkannte er Bergland, ähnlich dem um sein Sommerhaus. Und in zerrissenem Licht, von bewaldeter Höhe, zwischen Stämmen und moosigen Felstrümmern wälzte es sich und stürzte wirbelnd herab … schwangen stiebende Fackelbrände«"
+ }
+]
