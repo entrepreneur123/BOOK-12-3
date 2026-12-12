@@ -1,0 +1,146 @@
+[
+ {
+  "id": "nh0700",
+  "at": 0,
+  "to": 0,
+  "alt": "목사관에 말없이 앉아 있는 교회 대표단과 베일 쓴 목사",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "A plain room in the minister's house: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin sits courteously in his chair, silent; facing him a small deputation of grave church members in dark eighteenth-century coats sits stiffly, speechless and uneasy, avoiding his eyes. Draw only what is named; no other people. Medium view.",
+  "check": "대표단의 수·날짜·방은 원전에 없음(‘The next day’는 마을 소문, 대표단은 ‘till at length’ 뒤) → 수·이튿날 쓰지 않음. src: ‘minister received then with friendly courtesy, but became silent, after they were seated’",
+  "s": []
+ },
+ {
+  "id": "nh0701",
+  "at": 1,
+  "to": 1,
+  "alt": "베일을 똑바로 바라보며 벗어 달라고 말하는 엘리자베스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.25,
+    0.2,
+    0.8,
+    0.85
+   ]
+  },
+  "scene": "A quiet room of Elizabeth's house: Elizabeth, Mr. Hooper's betrothed, a calm, steady young woman in a plain dark-blue gown with a white kerchief and a white linen cap sits facing the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin, who has come to visit; she looks steadily and calmly at his black veil while she speaks to him. A faint smile glimmers below the crape. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘After he had seated himself, she fixed her eyes steadfastly upon the veil’",
+  "s": []
+ },
+ {
+  "id": "nh0702",
+  "at": 2,
+  "to": 2,
+  "alt": "눈을 가리고 나가려는 엘리자베스와 그 팔을 붙잡는 목사",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "2": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "The same quiet room: Elizabeth, Mr. Hooper's betrothed, a calm, steady young woman in a plain dark-blue gown with a white kerchief and a white linen cap, tears on her cheeks, covers her eyes with one hand and turns toward the door; the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin has rushed forward and caught her by the arm, pleading. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘covered her eyes with her hand, and turned to leave the room. He rushed forward and caught her arm’",
+  "s": []
+ },
+ {
+  "id": "nh0703",
+  "at": 3,
+  "to": 3,
+  "alt": "세월이 흘러 백발이 된 후퍼 목사, 홀로 마을 길을 걷는 모습",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "3": [
+    0.35,
+    0.3,
+    0.65,
+    0.9
+   ]
+  },
+  "scene": "Many years later in the New England village: Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin walks alone along a village lane, a melancholy solitary figure, with no one beside him. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "서술 문단 → ‘사람들에게서 떨어져 홀로 선 사람’. 아이들·묘지는 이 문단에 없어 그리지 않음. 해 질 녘 산책은 원전에서 그만둔 일이라 쓰지 않음, 닫힌 문은 근거 없음. src: ‘a man apart from men’, ‘they called him Father Hooper’",
+  "s": []
+ },
+ {
+  "id": "nh0704",
+  "at": 4,
+  "to": 4,
+  "alt": "촛불 어둑한 임종의 방, 베일을 꽉 누르는 늙은 목사와 둘러선 사람들",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Night in a dim death-chamber lit by shaded candlelight: Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin lies with his hoary head on the pillow, both hands pressing the veil down over his face. Bending toward him is the Reverend Mr. Clark of Westbury, a young minister in a black coat with a white band; at the bedside stands Elizabeth grown old, a gray-haired woman in a plain dark-blue gown and white linen cap, the faithful nurse; a grave physician, the deacons and a few other church members in dark coats stand nearby. Seen from a little distance, quiet. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "실내 촛불 → fx·amb 없음. 집사 수는 원전에 없음(‘the deacons, and other eminently pious members’). 끔찍한 묘사 금지. src: ‘Several persons were visible by the shaded candlelight… the hoary head of good Father Hooper upon the death pillow’, ‘pressed them strongly on the black veil’",
+  "s": []
+ },
+ {
+  "id": "nh0705",
+  "at": 5,
+  "to": 5,
+  "alt": "침대에서 몸을 일으켜 둘러선 이들에게 베일 쓴 얼굴을 돌리는 노목사",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.15,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "The same candlelit death-chamber at night: Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin has raised himself to sit up in bed, turning his veiled face toward the circle of pale onlookers — the Reverend Mr. Clark of Westbury, a young minister in a black coat with a white band, Elizabeth grown old, a gray-haired woman in a plain dark-blue gown and white linen cap, the physician and the deacons — who shrink back from one another. Seen from a little distance, still and solemn. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "죽음은 멀리서 조용히. src: ‘He even raised himself in bed… turning his veiled face round the circle of pale spectators’",
+  "s": []
+ }
+]

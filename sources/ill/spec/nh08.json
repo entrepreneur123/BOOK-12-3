@@ -1,0 +1,170 @@
+[
+ {
+  "id": "nh0800",
+  "at": 0,
+  "to": 0,
+  "alt": "결혼 초 거실에서 아내의 뺨 자국을 처음 묻는 에일머",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "0": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Daytime in an elegant late-eighteenth-century drawing room: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock sits beside his young wife, Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, and gazes at her face with a troubled look as he speaks. She looks back at him, smiling at first. Draw only what is named; no other people. Medium view.",
+  "check": "반점은 아주 작게, 왼뺨 한가운데. src: ‘has it never occurred to you that the mark upon your cheek might be removed?’",
+  "s": []
+ },
+ {
+  "id": "nh0801",
+  "at": 1,
+  "to": 1,
+  "alt": "얼굴을 붉혔다가 울음을 터뜨리는 조지애나와 진지한 에일머",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "The same drawing room: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has burst into tears, deeply hurt, her face flushed; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock sits beside her, serious and uneasy. Draw only what is named; no other people. Medium view.",
+  "check": "붉힐 때 반점이 흐려짐 → 반점은 아주 옅게. src: ‘Georgiana… burst into tears’",
+  "s": []
+ },
+ {
+  "id": "nh0802",
+  "at": 2,
+  "to": 2,
+  "alt": "눈 위의 진홍 얼룩처럼 왼뺨에 찍힌 아주 작은 손 모양 반점",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "2": [
+    0.3,
+    0.15,
+    0.7,
+    0.8
+   ]
+  },
+  "scene": "Soft daylight, a quiet portrait-like view of Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, seated, her face turned slightly so the left cheek is toward us; she is pale, so the tiny crimson hand-shaped mark stands out clearly in the centre of her left cheek, like a crimson stain upon snow, but still very small. A plain wall behind her. No other people. Medium view.",
+  "check": "반점 크기: 손가락 끝 두 개로 가려질 만큼 작게, 반드시 왼뺨. 요정·다른 남자 그리지 않음. src: ‘a crimson stain upon the snow’, ‘of the smallest pygmy size’",
+  "s": []
+ },
+ {
+  "id": "nh0803",
+  "at": 3,
+  "to": 3,
+  "alt": "저녁 난롯가, 장작불에 일렁이는 아내의 뺨을 훔쳐보는 에일머",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "fire",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "3": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Evening by the hearth of a late-eighteenth-century parlour, a wood fire burning: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips sits near the fire, pale, shrinking slightly; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock sits opposite and steals a glance at her left cheek, where the tiny crimson mark flickers in the firelight. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘at the evening hearth his eyes wandered stealthily to her cheek, and beheld, flickering with the blaze of the wood fire, the spectral hand’",
+  "s": []
+ },
+ {
+  "id": "nh0804",
+  "at": 4,
+  "to": 4,
+  "alt": "늦은 밤 희미한 불빛 아래 꿈 이야기를 꺼내는 조지애나와 흠칫하는 에일머",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "4": [
+    0.3,
+    0.2,
+    0.75,
+    0.85
+   ]
+  },
+  "scene": "Late at night in a dim room, the lights burning very low so the mark can hardly be seen: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips speaks earnestly; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock starts back, startled. Deep shadows. Draw only what is named; no other people. No dream images, no knife, no surgery. Medium view.",
+  "check": "꿈속 수술은 그리지 않음. src: ‘Late one night when the lights were growing dim, so as hardly to betray the stain on the poor wife’s cheek’",
+  "s": []
+ },
+ {
+  "id": "nh0805",
+  "at": 5,
+  "to": 5,
+  "alt": "아내의 오른쪽 뺨에 입 맞추는 에일머",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {
+   "5": [
+    0.3,
+    0.15,
+    0.7,
+    0.8
+   ]
+  },
+  "scene": "The same dim chamber late at night: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock tenderly kisses Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips on her right cheek, the side without the mark; her left cheek with the tiny crimson hand is turned away from him toward us. Draw only what is named; no other people. Medium view.",
+  "check": "오른뺨에 입맞춤, 반점은 왼뺨. src: ‘Her husband tenderly kissed her cheek—her right cheek—not that which bore the impress of the crimson hand’",
+  "s": []
+ },
+ {
+  "id": "nh0806",
+  "at": 6,
+  "to": 6,
+  "alt": "실험실 문턱에서 정신을 잃은 조지애나, 시커먼 얼굴의 조수 아미나다브",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {
+   "6": [
+    0.3,
+    0.15,
+    0.85,
+    0.9
+   ]
+  },
+  "scene": "Next day at the threshold of the dim, smoky laboratory rooms: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has fainted and lies limp in the doorway; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock stands over her, stamping and calling; from an inner room comes Aminadab, the assistant, a man of low stature but bulky frame, shaggy hair hanging about his face, his face grimed with furnace smoke, in a coarse shirt and a leather apron, staring at her. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "문턱 장면에 화로는 나오지 않음 → 불·fx 없음. src: ‘there issued from an inner apartment a man of low stature, but bulky frame’",
+  "s": []
+ }
+]

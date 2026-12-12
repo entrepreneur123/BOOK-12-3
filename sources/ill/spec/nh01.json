@@ -1,0 +1,162 @@
+[
+ {
+  "id": "nh0100",
+  "at": 0,
+  "to": 0,
+  "alt": "해 질 녘 문간에서 분홍 리본 모자의 페이스와 작별하는 브라운",
+  "tr": "fade",
+  "fx": "",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "scene": "Sunset in Salem village, late seventeenth century: a plain wooden house with a low doorway on a dirt street, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn stands just outside the threshold, leaning back in to kiss his wife goodbye; Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn leans her head out of the doorway into the street, a light wind lifting the pink ribbons of her cap. Low golden evening light, long shadows. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "분홍 리본은 모자에 달려 있음. 지팡이 없음. src: ‘letting the wind play with the pink ribbons of her cap’, ‘at sunset’",
+  "s": []
+ },
+ {
+  "id": "nh0101",
+  "at": 1,
+  "to": 1,
+  "alt": "예배당 모퉁이에서 돌아보는 브라운, 멀리 문간에서 내다보는 페이스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.35,
+   0.5
+  ],
+  "shots": {
+   "1": [
+    0.05,
+    0.25,
+    0.45,
+    0.95
+   ]
+  },
+  "scene": "Dusk in Salem village: a dirt street running past the corner of a small plain wooden meeting-house. In the foreground at the meeting-house corner, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn has stopped and looks back over his shoulder, troubled. Far down the street, small in the doorway of a plain wooden house, Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn still leans out watching him, the pink ribbons on her cap, her face sad. Fading evening light. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "페이스는 멀리 작게. src: ‘being about to turn the corner by the meeting-house, he looked back and saw the head of Faith still peeping after him’",
+  "s": []
+ },
+ {
+  "id": "nh0102",
+  "at": 2,
+  "to": 2,
+  "alt": "어두운 숲길 굽이, 늙은 나무 밑동에 앉아 기다리는 점잖은 사내",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.6,
+   0.55
+  ],
+  "shots": {
+   "2": [
+    0.45,
+    0.3,
+    0.85,
+    0.9
+   ]
+  },
+  "scene": "Late dusk in a dark New England forest: a narrow path creeps between the darkest trees, which close in thickly overhead. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn comes round a bend of the path, glancing fearfully behind him. Ahead, at the foot of an old tree, the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features sits waiting and is rising to meet him; beside him rests a long walking staff carved like a great black snake, curving as if it might twist and wriggle. Deep gloom under the boughs, a little gray light on the path. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "길손은 이 문단에서 처음 보임. 인디언·악마 그리지 않음(브라운의 상상). src: ‘beheld the figure of a man, in grave and decent attire, seated at the foot of an old tree’",
+  "s": []
+ },
+ {
+  "id": "nh0103",
+  "at": 3,
+  "to": 3,
+  "alt": "짙은 어스름 속 나란히 걷는 두 사람, 뱀처럼 꿈틀대는 듯한 검은 지팡이",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "3": [
+    0.35,
+    0.25,
+    0.75,
+    0.95
+   ]
+  },
+  "scene": "Deep dusk in the forest: on the narrow path young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn and the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features walk side by side like father and son. The traveller holds a long walking staff carved like a great black snake, curving as if it might twist and wriggle, which seems almost to twist in the dim light. Dark trunks on both sides, the last gray light above the path. Draw only what is named; no other people. Medium view.",
+  "check": "src: ‘It was now deep dusk in the forest… the only thing about him that could be fixed upon as remarkable was his staff’",
+  "s": []
+ },
+ {
+  "id": "nh0104",
+  "at": 4,
+  "to": 4,
+  "alt": "숲길에서 걸음을 멈춘 브라운과 혼자 웃는 뱀 지팡이의 길손",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "4": [
+    0.25,
+    0.25,
+    0.75,
+    0.95
+   ]
+  },
+  "scene": "Deep dusk on the forest path: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn has stopped short, protesting with an uneasy face; the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features stands a step ahead, half-turned, smiling to himself, holding a long walking staff carved like a great black snake, curving as if it might twist and wriggle. Thick dark trees around, almost no light. Draw only what is named; no other people. Medium view.",
+  "check": "할아버지·아버지·퀘이커 여자·인디언 마을은 말로만 나옴 → 그리지 않음. src: ‘exchanging his slow pace for a full stop’, ‘replied he of the serpent, smiling apart’",
+  "s": []
+ },
+ {
+  "id": "nh0105",
+  "at": 5,
+  "to": 5,
+  "alt": "웃음을 터뜨리는 길손 곁에서 아내 이야기를 꺼내는 브라운",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "5": [
+    0.25,
+    0.2,
+    0.8,
+    0.95
+   ]
+  },
+  "scene": "Dusk deepening into night on the forest path: the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features shakes with laughter as he walks, and a long walking staff carved like a great black snake, curving as if it might twist and wriggle in his hand seems to wriggle with him; young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn walks beside him, vexed and anxious, speaking of his wife. Far ahead on the dim path a small bent figure of an old woman is just visible, hobbling away. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+  "check": "앞의 노파는 다음 문단의 구디 클로이스(작게, 뒷모습). 총독·목사·집사는 말로만. src: ‘twenty old women like the one hobbling before us’",
+  "s": []
+ },
+ {
+  "id": "nh0106",
+  "at": 6,
+  "to": 6,
+  "alt": "숲길의 노부인 구디 클로이스, 뱀 지팡이로 목을 건드리는 길손과 숲에 숨은 브라운",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {
+   "6": [
+    0.2,
+    0.3,
+    0.75,
+    0.95
+   ]
+  },
+  "scene": "Nightfall on the forest path: Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief hobbles along the path, startled, crying out; the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features stands beside her, reaching out a long walking staff carved like a great black snake, curving as if it might twist and wriggle to touch her withered neck with its tail-like tip. To one side, half hidden among the trees off the path, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn watches with wide eyes. Draw only what is named; no other people. No broomstick. Wide view, the figures fairly small in the space.",
+  "check": "구디 클로이스는 노부인, 빗자루 없음. 괴물·마녀 모습 금지. src: ‘put forth his staff and touched her withered neck’, ‘the young man turned aside, but took care to watch his companion’",
+  "s": []
+ }
+]
