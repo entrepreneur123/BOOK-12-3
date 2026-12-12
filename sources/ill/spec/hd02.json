@@ -129,7 +129,7 @@
  {
   "id": "hd0205",
   "at": 5,
-  "to": 6,
+  "to": 5,
   "alt": "회칠한 무덤 같은 도시의 그늘진 좁은 거리, 무겁게 반쯤 열린 커다란 문",
   "tr": "dark",
   "fx": "",
@@ -137,14 +137,9 @@
    0.5,
    0.45
   ],
-  "s": [
-   [
-    0.5,
-    0.45
-   ]
-  ],
+  "s": [],
   "live": [],
-  "scene": "A narrow, deserted street in deep shadow in a Continental European city of the 1890s: high houses, innumerable windows with venetian blinds, grass sprouting between the paving stones, imposing carriage archways right and left, immense double doors standing ponderously ajar. Dead silence. One small figure (Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap) slipping through a door. Continuity (source I): Marlow, recently back from six years in the East, in plain civilian clothes, not in uniform; the Company city is never named — no signs, no readable lettering.",
+  "scene": "A narrow, deserted street in deep shadow in a Continental European city of the 1890s: high houses, innumerable windows with venetian blinds, grass sprouting between the paving stones, imposing carriage archways right and left, immense double doors standing ponderously ajar. Dead silence.. One small figure (Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap) slipping through a door. Continuity (source I): Marlow, recently back from six years in the East, in plain civilian clothes, not in uniform; the Company city is never named — no signs, no readable lettering.",
   "check": "",
   "w": 1280,
   "h": 853,
@@ -154,12 +149,6 @@
     0.1,
     0.05,
     0.9,
-    0.95
-   ],
-   "6": [
-    0.4,
-    0.3,
-    0.7,
     0.95
    ]
   }
