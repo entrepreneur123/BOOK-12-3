@@ -1,0 +1,186 @@
+[
+ {
+  "id": "p10100",
+  "at": 0,
+  "to": 0,
+  "alt": "1796년 5월 15일, 낡은 옷의 젊은 프랑스 군대가 밀라노 거리로 들어오고 시민들이 몰려나와 바라본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Milan, 15 May 1796, a bright late-spring day. A narrow old Lombard street of tall stuccoed palazzi with shuttered windows and a church front. Along it marches a column of the young French Army of Italy, all of them in their early twenties, ragged and cheerful: worn, mismatched coats, some without hats, broken shoes, muskets on their shoulders, a tricolour flag. Far ahead, very small and seen from behind, an officer on horseback leads them (no face). Milanese townspeople of 1796 in tricorns, shawls and aprons crowd the doorways and balconies, staring, half fearful, half curious. Only these people: the marching French soldiers, the small mounted officer far ahead, and the Milanese onlookers; no other people. Draw only the people and things named here; no other people.",
+  "check": "나폴레옹(보나파르트)의 얼굴을 그리지 않는다(멀리 작은 뒷모습). 병사들은 옷·신발이 낡았다(1문단 »신발과 바지와 웃옷과 모자뿐«). 오스트리아군·전투 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Le 15 mai 1796, le général Bonaparte fit son entrée dans Milan à la tête de cette jeune armée qui venait de passer le pont de Lodi« (ch1)"
+ },
+ {
+  "id": "p10101",
+  "at": 1,
+  "to": 1,
+  "alt": "카페의 대리석 탁자에서 군대를 따라온 젊은 화가가 그린 풍자화를 둘러싸고 밀라노 사람들이 웃는다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Milan, a few days later, daytime. Inside a Milanese café of 1796 with small marble-topped tables, a counter and an open door to the street. A young French painter who follows the army, in a plain shabby coat, has just finished a caricature drawn on the marble of a café table; the drawing is seen at an angle and is not legible, only loose dark pencil strokes and a spill of drawn grain. Milanese customers lean in around the table, laughing behind their hands. On the wall by the door a printed notice is pasted (its text not readable). Only these people: the young painter and the laughing café customers; no other people. Draw only the people and things named here; no other people.",
+  "check": "풍자화의 내용(총검으로 찌르는 장면)을 알아볼 수 있게 그리지 않는다: 각도 때문에 읽히지 않는 선과 곡식 몇 알만. 벽보 글자 금지. 통치자 본인은 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»En mai 1796, trois jours après l’entrée des Français, un jeune peintre en miniature, un peu fou, nommé Gros, célèbre depuis, et qui était venu avec l’armée« »au grand café des Servi« »manquait seulement de souliers, de pantalons, d’habits et de chapeaux« (ch1)"
+ },
+ {
+  "id": "p10102",
+  "at": 2,
+  "to": 2,
+  "alt": "셋방에서 로베르 중위와 부하가 해진 웃옷을 깁고 신발 끈을 잉크로 검게 칠한다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Late afternoon of the same week, a bare servants'-floor room given to an officer in a Milan palazzo, light from one tall window. Lieutenant Robert (a young French officer of 1796, thin and nervous, in a threadbare dark coat with woollen epaulettes, its cloth sewn to the lining of the sleeves to hold together, brand-new yellow nankeen trousers, shoes whose soles are pieces of hat tied on with blackened string) sits on a stool with his threadbare coat across his knees, sewing the sleeve cloth to its lining with a needle; beside him his young French infantry orderly kneels on the floor painting the strings that tie on his shoe soles black from a little ink-pot. A single silver écu coin lies on the table. Comic, poor, earnest. Only these people: Lieutenant Robert and his orderly; no other people. Draw only the people and things named here; no other people.",
+  "check": "은화는 한 닢뿐. 새 남경 바지는 이미 입고 있다. 얼굴 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Son voltigeur et lui passèrent les deux heures qui les séparaient de ce fatal dîner à tâcher de recoudre un peu l’habit et à teindre en noir avec de l’encre les malheureuses ficelles des souliers« (ch1)"
+ },
+ {
+  "id": "p10103",
+  "at": 3,
+  "to": 4,
+  "alt": "대리석 식당의 저녁. 하인 열두 명이 늘어선 식탁에서 초라한 중위가 후작 부인과 열세 살 지나 앞에 앉아 있다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {
+   "4": [
+    0.18,
+    0.2,
+    0.78,
+    0.85
+   ]
+  },
+  "s": [
+   [
+    0.48,
+    0.53
+   ]
+  ],
+  "scene": "Evening, the dinner in the del Dongo palace in Milan (a grand palazzo with a marble dining room, a long table laid with silver), lit by candelabra. At the long table sits Lieutenant Robert (a young French officer of 1796, thin and nervous, in a threadbare dark coat with woollen epaulettes, its cloth sewn to the lining of the sleeves to hold together, brand-new yellow nankeen trousers, shoes whose soles are pieces of hat tied on with blackened string), stiff and ill at ease. Opposite him the young Marquise del Dongo (a gentle Milanese noblewoman with dark-blond hair framing an oval face and mild, angelic eyes, in a high-waisted gown of 1796), polite and gentle, and beside her Gina del Dongo at thirteen, who looked eighteen (a tall, lively Milanese noble girl just fetched from her convent school, in a simple light high-waisted gown of 1796), who keeps her eyes down on her untouched plate, pressing her lips together so as not to laugh. Along the marble walls stand twelve lackeys and valets in splendid liveries and good shoes with silver buckles, glancing sideways at the lieutenant's coat and shoes. Only these people: Lieutenant Robert, the Marquise, Gina and the twelve lackeys; no other people. Draw only the people and things named here; no other people.",
+  "check": "4문단(빵 세 온스 이야기)도 같은 그림: 후작 부인 눈에 눈물, 지나가 진지해짐 — 상자는 세 사람. 후작(남편)은 그리안타로 피해 있어 없다. 하인 열두 명. 촛대는 작게(불 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»dans une salle à manger toute de marbre, douze laquais et des valets de chambre« »Gina, qui pouvait avoir alors treize ans, mais qui en paraissait dix-huit« »Quoi, monsieur le lieutenant, me disait celle-ci, trois onces de pain!« (ch1)"
+ },
+ {
+  "id": "p10105",
+  "at": 5,
+  "to": 5,
+  "alt": "코모 호수 위로 솟은 15세기 요새 그리안타 성과 그 둘레의 늙은 밤나무 숲",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.55,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Lake Como, a clear day. the castle of Grianta, the del Dongo seat above Lake Como (a fifteenth-century fortress with sheer stone walls eighty feet high and six feet thick, old drawbridges and deep dry moats, ringed by old chestnut trees planted in Sforza times, a terrace and a dining-room balcony over a stone courtyard), seen from the water below: its high grey walls rise over the deep-blue lake and the steep wooded shore, the snow-covered Alps faint beyond the hills. A small boat with two boatmen rows below the walls. Only these people: two small boatmen; no other people. Draw only the people and things named here; no other people.",
+  "check": "후작·지나는 그리지 않는다(풍경 컷). 성 위 깃발·문장·글자 금지. 해자는 물 없는 마른 해자.",
+  "w": 1280,
+  "h": 853,
+  "src": "»La famille del Dongo le fit construire au quinzième siècle« »ces murs de quatre-vingts pieds de haut et de six pieds d’épaisseur« »bientôt elle fit la folie d’épouser le comte Pietranera« (ch1)"
+ },
+ {
+  "id": "p10106",
+  "at": 6,
+  "to": 6,
+  "alt": "밤, 침실의 촛불 아래서 후작 부인이 침대 밑 쇠궤짝 곁 보석함에서 다이아몬드 몇 알을 몰래 꺼낸다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.55
+  ],
+  "shots": {},
+  "scene": "1799, late at night in a bedchamber of the del Dongo palace in Milan (a grand palazzo with a marble dining room, a long table laid with silver), lit by one shaded candle. the young Marquise del Dongo (a gentle Milanese noblewoman with dark-blond hair framing an oval face and mild, angelic eyes, in a high-waisted gown of 1796) kneels by the big curtained bed, her face turned anxiously towards the door; under the bed stands an iron strongbox; in her hands an open jewel case from which she takes a few small diamonds. The husband is not in the room. Hushed, secret. Only these people: the Marquise; no other people. Draw only the people and things named here; no other people.",
+  "check": "후작은 그리지 않는다. 촛불 하나(불 효과 없음). 다이아몬드는 작게 몇 알.",
+  "w": 1280,
+  "h": 853,
+  "src": "»elle réussit à dérober quelques petits diamants dans son écrin, que son mari lui reprenait tous les soirs pour l’enfermer sous son lit dans une caisse de fer« (ch1)"
+ },
+ {
+  "id": "p10107",
+  "at": 7,
+  "to": 7,
+  "alt": "1800년, 다시 들어온 프랑스군을 맞아 밀라노 사람들이 창과 발코니에서 꽃과 모자를 흔든다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "shots": {},
+  "scene": "Milan, early summer of 1800, morning. A wide street seen from above: French troops in the distance, small and indistinct, entering under a city gate; every balcony and window of the palazzi is crowded with Milanese men and women of 1800 waving hats, handkerchiefs and flowers, people leaning out, a woman throwing flowers. Joyful, delirious. Only these people: the distant French troops and the cheering Milanese on balconies and in the street; no other people. Draw only the people and things named here; no other people.",
+  "check": "보나파르트를 그리지 않는다. 마렝고 전투 장면 없음. 아기 파브리스도 없음(그리안타에서 태어남).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Il entra dans Milan: ce moment est encore unique dans l’histoire; figurez-vous tout un peuple amoureux fou« (ch1)"
+ },
+ {
+  "id": "p10108",
+  "at": 8,
+  "to": 8,
+  "alt": "토요일 저녁, 예수회 학교 문 앞에 고모의 마차가 서고 작은 경기병 제복의 파브리스가 달려 나온다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Milan, about 1808, a Saturday evening in warm low light. Before the plain stone gateway of a Jesuit college stands a handsome open carriage. Gina, the young Countess Pietranera (a beautiful, quick, laughing young Milanese noblewoman in an elegant high-waisted Empire gown of about 1810, her hair dressed simply) leans out of it, laughing, holding out her arms; Fabrice del Dongo as a boy of about twelve (a slight, pale Lombard noble boy with chestnut hair, wearing the small hussar officer's uniform with a braided jacket that his aunt had made for him) runs out through the gate towards her, a satchel forgotten in his hand. A Jesuit father in a black cassock stands in the doorway, bowing politely. Only these people: Gina, Fabrice and the Jesuit father; no other people. Draw only the people and things named here; no other people.",
+  "check": "마부는 마부석에 작게 한 명 있어도 됨(그 외 행인 없음). 제복 색을 지어내지 않는다. 부왕 궁정은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»la comtesse était devenue l’une des femmes les plus brillantes de la cour du prince Eugène« »Fabrice, âgé de douze ans, portait cet uniforme« »plus ignorant que jamais, à la fin de l’année obtint cinq premiers prix« (ch1)"
+ },
+ {
+  "id": "p10109",
+  "at": 9,
+  "to": 9,
+  "alt": "그리안타 성 서재. 훈장을 모두 단 수놓은 예복 차림의 후작이 맏아들에게 빈으로 보낼 편지를 불러 준다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Grianta, inside the castle, a gloomy library with dark bookcases and shuttered windows on the lake, grey daylight. the Marquis del Dongo (a stiff, grave Milanese nobleman with powdered hair, in an old-fashioned embroidered chamberlain's coat hung with the plaques and ribbons of his orders) stands dictating with a solemn gesture. At the writing table Ascanio del Dongo, Fabrice's elder brother (a heavy, pasty-faced young man with powdered hair, dressed as stiffly as his father) copies a letter in cipher with a quill, a cipher sheet beside him; the papers are not legible. Through a half-open door in the background, small and distant, Fabrice del Dongo at sixteen or seventeen (a slender, pale young Lombard nobleman with chestnut hair and fine eyes, clean-shaven, in a plain dark travelling coat of 1815, waistcoat, high collar and riding boots) is seen leaving with a fowling-piece for the hunt. Only these people: the Marquis, Ascanio and the small distant Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지·암호표 글자를 읽을 수 있게 그리지 않는다. 파브리스는 이때 열서넛 — fabrice_youth 묘사를 쓰되 아주 작게 문밖에. 훈장 판(plaque) 여러 개.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il ne se permettait jamais de dicter une dépêche sans avoir revêtu le costume brodé, garni de tous ses ordres« (ch1)"
+ }
+]

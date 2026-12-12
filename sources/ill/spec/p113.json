@@ -1,0 +1,173 @@
+[
+ {
+  "id": "p11300",
+  "at": 0,
+  "to": 0,
+  "alt": "저녁, 파브리스가 마리에타를 마차에 태우고 볼로냐 근처 레노 폭포에 간다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A summer evening in the hills near Bologna. The falls of the Reno pour white over a stone weir in a green valley. A light open carriage has stopped on the bank road; Marietta Valserra (a young, naive, laughing actress of a travelling company, slight and simply dressed in a cheap print dress and a blue shawl) stands at the rail looking at the falling water, delighted; Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) stands beside her, half smiling. Only these people: Marietta, Fabrice and the coachman; no other people. Draw only the people and things named here; no other people.",
+  "check": "시계 새김은 다음 컷. 해 원반 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»presque tous les soirs il la conduisait à la Chute du Reno« (ch13)"
+ },
+ {
+  "id": "p11301",
+  "at": 1,
+  "to": 1,
+  "alt": "볼로냐의 방, 파브리스가 홀로 앉아 회중시계 문자판의 작은 새김을 들여다보며 생각에 잠긴다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in the rented room in Bologna, one candle on the table beside an unfinished letter. Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) sits alone, turning an open pocket watch in his fingers and looking at tiny scratched marks on its dial (illegible), thoughtful, a little ironic. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "시계 문자판·편지 글자 읽히지 않게. 마리에타는 없다. 촛불(불 효과 없음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Quand j’écris à la D. ne jamais dire quand j’étais prélat« »J’aime sans doute, comme j’ai bon appétit à six heures!« (ch13)"
+ },
+ {
+  "id": "p11302",
+  "at": 2,
+  "to": 2,
+  "alt": "볼로냐 거리, 칼잡이 여덟에서 열을 거느린 M*** 백작이 거드름을 피우며 지나가고 파브리스가 그를 바라본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Bologna, late afternoon, a street of arcaded palazzi. Down the middle of the paving struts Count M*** (a young, very rich and violent nobleman with terrible moustaches and huge whiskers), with an air of insolent superiority, surrounded by eight or ten of Count M***'s hired bravoes (rough men in the Count's livery coats) walking close around him. Under the arcade on one side Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) has stopped and looks at him, their eyes meeting for an instant. Only these people: Count M***, his bravoes and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "파우스타가 노래를 들은 곳은 원문에 없음 → 파우스타는 이 그림에 그리지 않는다(다음 컷부터). 칼잡이들은 칼을 빼지 않음. 행인 없음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Fabrice vit ce comte dans les rues de Bologne, et fut choqué de l’air de supériorité avec lequel il occupait le pavé« »il ne se montrait guère qu’environné de huit ou dix buli« »Serait-ce enfin là de l’amour?« (ch13)"
+ },
+ {
+  "id": "p11303",
+  "at": 3,
+  "to": 3,
+  "alt": "파르마 산조반니 성당, 붉은 영국식 가발을 쓴 파브리스가 미사에 온 파우스타를 기둥 뒤에서 지켜본다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Parma, late morning, the nave of the church of San Giovanni in Parma (a dim chapel with the tomb of an archbishop of the del Dongo family and a cardinal's marble statue kneeling on its tomb). La Fausta (a celebrated, capricious and very beautiful prima donna of the 1820s in full evening dress, much admired), in full dress, kneels on a chair with a train of fashionable admirers behind her. Half hidden behind a pillar, Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) wears a handsome English wig of the brightest red hair and bushy moustaches and whiskers, watching her. Only these people: La Fausta, her admirers and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "가발은 선명한 붉은빛. 사제복 아님(평복). 루도비크의 말(문단 끝)은 장소가 원문에 없어 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ludovic lui avait procuré une belle perruque anglaise avec des cheveux du plus beau rouge« »vous n’êtes point amoureux; je vous vois un sang-froid et un bon sens désespérants« (ch13)"
+ },
+ {
+  "id": "p11304",
+  "at": 4,
+  "to": 4,
+  "alt": "성 스테파노 축일, 신학생 옷의 M*** 백작이 추기경 무덤 석상 뒤에 숨어 파우스타를 엿보고, 무덤 앞에는 검은 옷의 젊은이가 무릎 꿇고 있다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The feast of San Stefano, about one in the afternoon, the third chapel on the right in the church of San Giovanni in Parma (a dim chapel with the tomb of an archbishop of the del Dongo family and a cardinal's marble statue kneeling on its tomb). A raised marble tomb with the statue of a cardinal kneeling on it, darkening the back of the chapel. Crouched behind it, peering under the statue's arm, Count M*** (a young, very rich and violent nobleman with terrible moustaches and huge whiskers) in the shabby black coat of a young theology student. In the nave La Fausta (a celebrated, capricious and very beautiful prima donna of the 1820s in full evening dress, much admired) kneels on her chair gazing tenderly towards the dark corner. Close to the tomb's inscription, kneeling, Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) in black, with a handsome English wig of the brightest red hair. Only these people: Count M***, La Fausta and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "비문 글자 금지. 추기경 석상은 무릎 꿇은 대리석 상(실존 무덤 복제 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»prit l’habit noir râpé d’un jeune élève en théologie« »par-dessous le bras d’un cardinal que l’on a représenté à genoux sur sa tombe« »il aperçut un jeune homme tout en noir« (ch13)"
+ },
+ {
+  "id": "p11305",
+  "at": 5,
+  "to": 5,
+  "alt": "자정, 성채 큰 탑 아래 가로수 길의 창 밑에서 노래하던 파브리스 둘레에 횃불 쉰 개가 한꺼번에 타오른다",
+  "tr": "dark",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Midnight at the southern edge of Parma, a deserted quarter: a house whose windows look onto avenues of tall trees, and beyond them, dark against the night sky, the immense tower of the citadel of Parma (a grim fortress whose immense tower, about a hundred and eighty feet high, can be seen from far off across the great plain, rising above the trees at the edge of the town). Under the shuttered window Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat), with a handsome English wig of the brightest red hair, has just been singing; now some twenty men close round him and fifty torches flare up all at once, flames and sparks streaming, smoke, long shadows. A man before him bows mockingly low. Only these people: Fabrice and the torch-bearers and men of Count M***; no other people. Draw only the people and things named here; no other people.",
+  "check": "칼부림·부상은 그리지 않는다(공손한 절과 횃불의 순간). 횃불이 실제로 보임(불티). 탑 안은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»les fenêtres de la Fausta donnaient sur les belles allées de grands arbres qui s’étendent sous la haute tour de la citadelle« »Votre Altesse me fera une bonne pension pour cette blessure« (ch13)"
+ },
+ {
+  "id": "p11306",
+  "at": 6,
+  "to": 6,
+  "alt": "새벽 한 시, 횃불 행렬이 금칠 가마에 파브리스를 태우고 시내를 돌고, 사람들이 창문에서 내다본다",
+  "tr": "push",
+  "fx": "embers",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "About one in the morning, a street of palazzi in Parma. A long procession of more than fifty men carrying lighted torches, flames and sparks streaming; in the middle, borne by porters and flanked by mock majordomos in grand livery, a gilded sedan chair painted in a bizarre way, one of the grotesque chairs masquers use at carnival, its front door shut, Fabrice inside unseen. People in nightcaps lean out of every window to watch. Only these people: the torch-bearers, porters, liveried men and the onlookers at the windows; no other people. Draw only the people and things named here; no other people.",
+  "check": "가마 안의 파브리스는 보이지 않음. 단검·싸움은 그리지 않는다(뛰어내리는 순간 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»une chaise à porteurs dorée et peinte d’une façon bizarre: c’était une de ces chaises grotesques dont les masques se servent pendant le carnaval« »Fabrice compta dans la rue plus de cinquante hommes portant des torches allumées. Il pouvait être une heure du matin, tout le monde s’était mis aux fenêtres« »J’étais amoureux de l’amour« (ch13)"
+ },
+ {
+  "id": "p11307",
+  "at": 7,
+  "to": 7,
+  "alt": "산골 여관 앞 이른 아침, 가면을 쓴 루도비크가 지켜보는 가운데 파브리스와 M*** 백작이 칼을 들고 마주 선다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early morning in a lonely mountain village on the road to Florence: a stony meadow behind an inn, chestnut woods and grey peaks, mist in the valley. Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat), coat off, and Count M*** (a young, very rich and violent nobleman with terrible moustaches and huge whiskers), coat off, face each other at a distance with swords lowered, about to begin. To one side stand two witnesses, and Ludovic, once a coachman of the Duchess (a sturdy man of the people with a fortnight's beard, in a coarse torn shirt, short linen breeches once dyed black reaching barely to the knee, shoes and a battered hat) wearing a black mask. Only these people: Fabrice, Count M***, two witnesses and Ludovic; no other people. Draw only the people and things named here; no other people.",
+  "check": "찌르는 순간·피 금지(시작 직전). 붉은 머리 학자 장면은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il apprit que, lui aussi, se cachait dans un village de la montagne sur la route de Florence« »demain matin, il veut se battre en duel avec vous« (ch13)"
+ },
+ {
+  "id": "p11308",
+  "at": 8,
+  "to": 8,
+  "alt": "볼로냐로 돌아온 파브리스가 저녁 창가에서 고모와 백작에게 보낼 편지를 쓰며 그리운 저녁을 떠올린다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Bologna, two months later, evening. A quiet room with a window open on red roofs and a church tower in the last light. Fabrice del Dongo at twenty-three in plain black civilian clothes (a tall, slender young man with chestnut hair, in a black coat, black waistcoat and trousers of the 1820s, a dark round hat) sits alone at a writing table, pen lifted, looking out of the window, lonely, a finished page before him (not readable). Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "편지 글자 금지. 혼자. 해 원반 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Je ferais toutes les lieues possibles pour passer une soirée avec toi et avec ce comte si bon pour ses amis« (ch13)"
+ }
+]

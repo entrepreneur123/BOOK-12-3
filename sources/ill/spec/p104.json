@@ -1,0 +1,173 @@
+[
+ {
+  "id": "p10400",
+  "at": 0,
+  "to": 0,
+  "alt": "밤, 멈춰 선 수레 위에서 파브리스가 깨어나고 흰머리 대대장이 달아나던 병사들을 세운다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night of 18 June 1815, long after sunset, on a road in retreat. Margot's little cart has stopped. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) sits up among the sacks, just awake. Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte) turns on the driver's seat to answer him. Beside the road an old white-haired French battalion commander of 1815 on foot before his men stands with raised arm halting a ragged column of French infantry in the dark. Dim moonless sky, no fire. Only these people: Fabrice, Margot, the old battalion commander and his soldiers; no other people. Draw only the people and things named here; no other people.",
+  "check": "프로이센 기병의 기습·쓰러진 연대장은 그리지 않는다. 밤(해는 진 지 오래).",
+  "w": 1280,
+  "h": 853,
+  "src": "»vieillard à cheveux blancs, fit faire halte au régiment« »Rien du tout. C’est que nous sommes flambés, mon petit« (ch4)"
+ },
+ {
+  "id": "p10401",
+  "at": 1,
+  "to": 1,
+  "alt": "숲 가장자리, 상병 오브리가 장전할 줄 모르는 파브리스의 총을 손수 장전해 준다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The edge of a wood at night after the battle, faint starlight. Corporal Aubry (a gruff, practical French infantry corporal of 1815 in a worn shako and greatcoat with a musket) stands beside Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) and, with a scornful sigh, loads a musket for him, ramrod in hand; Fabrice holds a cartridge pouch taken from the field. A few soldiers posted at intervals along the wood's edge, small and dark. Only these people: Aubry, Fabrice and the scattered sentries; no other people. Draw only the people and things named here; no other people.",
+  "check": "총을 가져온 쓰러진 병사는 그리지 않는다. 밤.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Non, je vais mettre mes escarpins pour aller à la danse!« »Je suis chasseur« (ch4)"
+ },
+ {
+  "id": "p10402",
+  "at": 2,
+  "to": 2,
+  "alt": "숲속, 쏘고 나서 칼 든 기병들에게 쫓긴 파브리스가 나무 사이로 달아나고, 숨은 아군의 일제 사격 연기가 오른다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Night in the wood. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), his musket thrown away, runs headlong between dark tree trunks towards the viewer; behind him, small among the trees, two Prussian horsemen pull up; from the bushes on either side puffs of white musket smoke burst as hidden French soldiers fire a volley. Only these people: Fabrice, the two Prussian horsemen and the hidden French soldiers (only their smoke and a glint of muskets); no other people. Draw only the people and things named here; no other people.",
+  "check": "쓰러진 파란 옷 기병·칼질·피 금지. 프로이센 기병은 뒤에 작게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Notre héros se croyait à la chasse« (ch4)"
+ },
+ {
+  "id": "p10403",
+  "at": 3,
+  "to": 3,
+  "alt": "밤 밀밭 한가운데 나무 아래, 오브리 상병이 빵을 다섯 조각으로 나누어 가장 작은 것을 제가 가진다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "About eleven at night, a lone tree in the middle of a wheat field, a quarter of a league from the main road; the far road a dark crowded line. Under the tree five men sit and lie close together: Corporal Aubry (a gruff, practical French infantry corporal of 1815 in a worn shako and greatcoat with a musket) breaks a loaf into five pieces and keeps the smallest for himself; Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) and three other French soldiers take theirs. Only these people: Aubry, Fabrice and three soldiers; no other people. Draw only the people and things named here; no other people.",
+  "check": "불 없음. 빵 조각 다섯, 가장 작은 것은 상병 손에. 부러진 다리의 장군 장면은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vous avez tous trahi l’Empereur aujourd’hui« »La petite troupe n’était plus composée que de trois soldats, le caporal et Fabrice« (ch4)"
+ },
+ {
+  "id": "p10404",
+  "at": 4,
+  "to": 4,
+  "alt": "새벽, 패주하는 무리로 메워진 큰길 곁, 새 말에 올라 곧은 큰 칼을 찬 파브리스와 걷는 병사들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Dawn of 19 June 1815, pale cold light. Along a highway a dense stream of retreating soldiers, carts and horses flows away into the distance like a torrent. In the foreground on a field track, Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) rides a newly bought horse with a long straight heavy-cavalry sabre at his side; Corporal Aubry (a gruff, practical French infantry corporal of 1815 in a worn shako and greatcoat with a musket) and three soldiers march beside him, the corporal turning to glare. Only these people: Fabrice, Aubry, three soldiers and the distant retreating crowd; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘양 떼’는 비유 — 양을 그리지 않는다. 칼은 곧은 큰 칼.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ce sont comme des moutons qui se sauvent« »Il avait insulté la nation« (ch4)"
+ },
+ {
+  "id": "p10405",
+  "at": 5,
+  "to": 5,
+  "alt": "독수리 깃발 둘레에 남은 병사들, 수레를 잃고 울며 걷는 마르고에게 파브리스가 말에서 내려 고삐를 내민다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Morning, a road by a field: the regiment again, fewer than two hundred men gathered round their eagle standard (a gilt eagle on a pole, the flag furled). Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte), on foot, her eyes red, weeping, without her cart or her horse Cocotte. Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side) has dismounted and silently holds out his horse's reins to her. Corporal Aubry (a gruff, practical French infantry corporal of 1815 in a worn shako and greatcoat with a musket) looks on. Only these people: Margot, Fabrice, Aubry and the remnant of the regiment; no other people. Draw only the people and things named here; no other people.",
+  "check": "수레와 코코트는 없다(잃음). 깃발 글자·숫자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»autour de l’aigle il n’y avait pas deux cents hommes« »elle marchait à pied, avait les yeux rouges« »Comment! ce ne sont pas les ennemis?« (ch4)"
+ },
+ {
+  "id": "p10406",
+  "at": 6,
+  "to": 6,
+  "alt": "“코사크다!” 외침에 무리가 들판으로 흩어지고, 파브리스가 칼 넓적한 면으로 말을 쳐 마르고를 태운 채 달려 보낸다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same morning on the highway: soldiers suddenly scattering in all directions into the fields, running, arms flung up. In the foreground Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), on foot, strikes the horse's flank with the flat of his straight sabre, sending it galloping off with Margot, a French army cantinière of 1815 (a sturdy, quick-tongued, kind-hearted camp-follower woman in a practical dark dress, apron and kerchief, driving a little two-wheeled cart drawn by her small horse Cocotte) clinging to the saddle, turning back to him. No enemy is visible anywhere. Only these people: Fabrice, Margot and the scattering soldiers; no other people. Draw only the people and things named here; no other people.",
+  "check": "코사크는 그리지 않는다(실제로 없었음). 칼은 넓적한 면으로 말 엉덩이를 침(사람 향한 칼 금지).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Les écailles tombèrent des yeux de Fabrice« »Les Cosaques!« (원고 4-6) (ch4)"
+ },
+ {
+  "id": "p10407",
+  "at": 7,
+  "to": 7,
+  "alt": "텅 빈 큰길 곁, 밀밭 한가운데 홀로 숨어 앉은 파브리스가 “나는 정말 전투에 있었던 걸까?” 곱씹는다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Mid-morning, an empty highway where thousands had crowded a moment before: abandoned along its verges a broken cart, a dropped knapsack, a lost shako. Off the road, sitting hidden in the middle of a tall green wheat field, Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), alone, chin on his knees, gazes into the distance. Wide sky, quiet. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "사람 없음(파브리스 혼자). 버려진 물건은 몇 개만.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ai-je réellement assisté à une bataille?« »le destin me conduira en prison« (ch4)"
+ },
+ {
+  "id": "p10408",
+  "at": 8,
+  "to": 8,
+  "alt": "늪 같은 강의 좁은 나무다리 어귀, ‘백마’ 여관 곁에서 팔을 다친 늙은 르 바롱 대령이 파브리스에게 다리를 지키라 명한다",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "19 June 1815, afternoon. A marshy river crossed by a narrow wooden bridge; before it, on the right of the road, a lone house with an inn sign showing a white horse (no lettering). At the bridgehead old Colonel Le Baron (an elderly French cavalry colonel of 1815 with white moustaches and a most honest face, on horseback, one arm in a sling made of a handkerchief stained dark, the other hand also bandaged) sits his horse, looking sad and stern, and hands a folded written order to Fabrice del Dongo at seventeen in the uniform of a French hussar who had died in prison, taken in to fit him (a slender, pale youth with chestnut hair, a worn braided hussar jacket and riding overalls in faded dark cloth, a heavy hussar's sabre at his side), who has dismounted with his straight sabre; three cavalrymen on foot nearby are arranging their pipes. Only these people: the colonel, Fabrice and the three cavalrymen; no other people. Draw only the people and things named here; no other people.",
+  "check": "경기병들과의 칼싸움·대령이 넘어지는 순간·파브리스가 베이는 순간은 그리지 않는다(명령을 받는 순간). 간판에 글자 금지(흰 말 그림만). 명령서 글자 읽히지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il arriva à une rivière marécageuse traversée par un pont en bois assez étroit. Avant le pont, sur la droite de la route, était une maison isolée portant l’enseigne du Cheval-Blanc« »il avait des moustaches blanches, et l’air le plus honnête du monde« (ch4)"
+ }
+]

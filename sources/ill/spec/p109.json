@@ -1,0 +1,116 @@
+[
+ {
+  "id": "p10900",
+  "at": 0,
+  "to": 0,
+  "alt": "성 조비타 축일 아침 열 시, 종탑 위에서 파브리스가 아버지 성의 안뜰과 호수의 두 갈래를 내려다본다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The feast of Saint Giovita, ten in the morning, brilliant weather. From high in the ancient bell tower of the little church of Grianta (a tall square stone campanile above a small village square, a long narrow window on its second storey, at the top a plank-built cage that serves the old priest as an observatory, with great bells below it), looking over the shoulder of Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) who leans at a narrow opening: below, the village roofs and, further off, the castle of Grianta, the del Dongo seat above Lake Como (a fifteenth-century fortress with sheer stone walls eighty feet high and six feet thick, old drawbridges and deep dry moats, ringed by old chestnut trees planted in Sforza times, a terrace and a dining-room balcony over a stone courtyard) with its inner courtyard and the dining-room balcony where little sparrows hop; beyond, the two branches of Lake Como seen from the shore near Grianta and Cadenabbia (a long deep-blue lake between steep wooded hills with chestnut and wild cherry trees, little villages and church towers half hidden in the trees, and beyond the hills the snow-covered peaks of the Alps) spread out under a clear sky. Only these people: Fabrice (seen from behind); no other people. Draw only the people and things named here; no other people.",
+  "check": "아버지(후작)는 그리지 않거나 성 창가에 아주 작은 점. 종 치는 농부 마흔 명은 그리지 않는다(아래층). 참새 몇 마리.",
+  "w": 1280,
+  "h": 853,
+  "src": "»il lui fallut du temps pour reconnaître le son de la grosse cloche que quarante paysans mettaient en mouvement« »cette journée passée en prison dans un clocher fut peut-être l’une des plus heureuses de sa vie« (ch9)"
+ },
+ {
+  "id": "p10901",
+  "at": 1,
+  "to": 1,
+  "alt": "종탑 안 그늘에 앉은 파브리스가 눈 아래 펼쳐진 호수를 바라보며 생각에 잠긴다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same bright day, inside the bell tower: a shadowed stone chamber beside the great bells hanging still. Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) sits on the floor by an opening, knees drawn up, looking out at the sunlit lake far below, his face softening. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "질레티·마리에타는 그리지 않는다(생각 속 인물).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Tous les intérêts si compliqués de cette petite cour méchante m’ont rendu méchant« »A quoi bon aller si loin chercher le bonheur, il est là sous mes yeux!« (ch9)"
+ },
+ {
+  "id": "p10902",
+  "at": 2,
+  "to": 2,
+  "alt": "행렬이 성당을 나서자 광장의 작은 박격포들이 줄지어 터지고, 파브리스는 창에 못 박은 천의 눈구멍으로 내다본다",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Afternoon of the feast. Seen from inside the bell tower through two eye-holes cut in an old cloth nailed across the window: in the square below, a procession with banners and a statue of the saint comes out of the church; on open ground near the lake, rows of little mortaretti (short gun barrels set upright in the earth) fire one after another in puffs of white smoke. Ten uniformed gendarmes stand in the village street. Only these people: the procession of villagers, the ten gendarmes and, in the dark foreground, the edge of Fabrice's shoulder; no other people. Draw only the people and things named here; no other people.",
+  "check": "모르타레티는 땅에 세운 짧은 총신 줄, 흰 연기 뭉치(불길 효과 없음). 깃발·성상에 글자 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Rien n’est gai comme le bruit de ces mortaretti entendu de loin sur le lac, et adouci par le balancement des eaux« (ch9)"
+ },
+ {
+  "id": "p10903",
+  "at": 3,
+  "to": 3,
+  "alt": "밤 여덟 시 반 관측실, 몹시 지친 블라네스 신부가 파브리스를 끌어안고, 시계 속에서 열 시 소리가 나려 한다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Half past eight at night inside the old priest's observatory at the top of the bell tower (a cramped plank-walled cage with a wooden armchair, a long telescope made of a cardboard tube, a small mural quadrant, a star chart stretched over a large terracotta orange-tree pot with a tiny lamp burning inside it and a little tin pipe carrying off the smoke, playing cards scribbled with figures), the tiny lamp glowing in the terracotta pot, a clock with its works exposed on a shelf. the Abbé Blanès, parish priest of Grianta (a very old, thin village priest of over eighty in a worn black cassock, sitting in his wooden armchair), utterly exhausted, looking fifty years older than the day before, rises from his wooden armchair and embraces Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat), holding him by the shoulders. Only these people: the Abbé Blanès and Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "작은 등불 하나. 시계 숫자 읽히지 않게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Blanès était extrêmement fatigué, il avait cinquante ans de plus que la veille« »Je prévois des orages étranges« »prends garde de tomber, ce serait d’un affreux présage« (ch9)"
+ },
+ {
+  "id": "p10904",
+  "at": 4,
+  "to": 4,
+  "alt": "밤 열 시, 아버지의 성 앞에서 헌병 넷에게 둘러싸일 뻔한 파브리스가 어둠 속 산길로 달아난다",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Ten at night, the road below the castle of Grianta, the del Dongo seat above Lake Como (a fifteenth-century fortress with sheer stone walls eighty feet high and six feet thick, old drawbridges and deep dry moats, ringed by old chestnut trees planted in Sforza times, a terrace and a dining-room balcony over a stone courtyard), moonless and dark. Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat) runs away up a steep stony mountain path among chestnut trees; below and behind him, small and slow, four gendarmes stand confused by the castle gate, one with a cocked pistol pointed at nothing. Only these people: Fabrice and the four gendarmes; no other people. Draw only the people and things named here; no other people.",
+  "check": "총을 쏘는 순간 금지. 헌병은 작게, 굼뜨게.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Voilà une belle peur!« »la chose dont j’ai le plus besoin c’est d’apprendre à me pardonner« (ch9)"
+ },
+ {
+  "id": "p10905",
+  "at": 5,
+  "to": 5,
+  "alt": "새벽, 스물세 해 자란 마로니에의 부러진 가지를 파브리스가 단검으로 잘라 내고 나무 둘레를 판다",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daybreak in the family forest beside the great stone fountain. a young horse-chestnut tree planted by his mother the winter he was born, beside the great fountain in the family forest, now a large tree twenty-three years old, one big branch broken and withered. Fabrice del Dongo at twenty-three disguised as a servant of the del Dongo household (a tall, slender young man with chestnut hair in a plain servant's coat, waistcoat, breeches and a round hat), his coat off, has carefully cut away the dead branch with a dagger and now digs round the trunk with his hands and a stick, earth on his sleeves. Grey-blue morning light through the trees. Only these people: Fabrice; no other people. Draw only the people and things named here; no other people.",
+  "check": "2장 7문단의 어린 묘목이 큰 나무로. 영국식 하인과 말은 다음 장(10장 첫 그림).",
+  "w": 1280,
+  "h": 853,
+  "src": "»tu sais ce jeune marronnier que ma mère, l’hiver de ma naissance, planta elle-même« (ch2) 원고 9-5 부러져 말라 버린 큰 가지를 단검으로 잘라 냄 »mais ce serait une horreur!« (ch9)"
+ }
+]
