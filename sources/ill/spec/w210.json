@@ -1,0 +1,116 @@
+[
+ {
+  "id": "w21000",
+  "at": 0,
+  "to": 0,
+  "alt": "해가 환히 드는 지난날의 홀, 숙부의 대리석 상 앞에 시든 꽃다발을 치우고 새 꽃을 놓는 나탈리에와 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime, the sun shining brightly into the hall. the Hall of the Past in Natalie's house: reached through a broad corridor and bronze doors, narrower at the top than at the bottom in the Egyptian manner, with two granite sphinxes lying before them; inside, arches set into the walls holding larger sarcophagi, smaller openings in the piers between adorned with cinerary caskets and vessels, the rest of the walls and the vault divided into fields of various sizes painted with serene figures among wreaths and ornaments, the architecture faced with beautiful yellow marble shading into reddish, light-blue stripes imitating lapis lazuli; four large marble candelabra in the corners and four smaller ones round a finely worked sarcophagus in the middle, large enough for a young person of middle height; high half-round openings on both sides under the cornice. Opposite the door lies the marble effigy of Natalie's late uncle on a magnificent sarcophagus opposite the door: a dignified old man reclining against a cushion, holding an open scroll before him and gazing at it in quiet attention (the scroll's writing tiny and illegible). Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast) removes a withered bouquet and lays fresh flowers of strange shapes, picked in the garden, before the effigy; Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) stands beside her looking at the marble face as if he recognised it. The hall feels serene and full of life, not gloomy. Wide view. Only these people: Natalie, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "두루마리의 ‘Gedenke zu leben!’ 글씨는 읽히지 않는 무늬로(그림 속 글자 금지). 해가 든다 »Die Sonne scheint eben so lebhaft nach dem Saale der Vergangenheit«. 아이들은 아직 없음. 무덤 분위기(해골·어둠) 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»eine Türe …, vor der zwei Sphinxe von Granit lagen … einen Saal …, in welchem Kunst und Leben jede Erinnerung an Tod und Grab aufhoben« »Der Türe gegenüber sah man auf einem prächtigen Sarkophagen das Marmorbild eines würdigen Mannes, an ein Polster gelehnt. Er hielt eine Rolle vor sich« »Natalie, indem sie einen verwelkten Strauß wegnahm, legte den frischen vor das Bild des Oheims« (B8 K5)"
+ },
+ {
+  "id": "w21001",
+  "at": 1,
+  "to": 1,
+  "alt": "홀 한가운데 작은 석관에 손을 얹은 나탈리에, 벽화들을 둘러보는 빌헬름",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The same sunny day, the same hall: the Hall of the Past in Natalie's house: reached through a broad corridor and bronze doors, narrower at the top than at the bottom in the Egyptian manner, with two granite sphinxes lying before them; inside, arches set into the walls holding larger sarcophagi, smaller openings in the piers between adorned with cinerary caskets and vessels, the rest of the walls and the vault divided into fields of various sizes painted with serene figures among wreaths and ornaments, the architecture faced with beautiful yellow marble shading into reddish, light-blue stripes imitating lapis lazuli; four large marble candelabra in the corners and four smaller ones round a finely worked sarcophagus in the middle, large enough for a young person of middle height; high half-round openings on both sides under the cornice. The painted fields on the walls and vault show, small and soft, a mother pressing her child to her heart, a bearded father playing with his son, a shy bride seated, a bridegroom listening at a threshold. Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast) stands at the central sarcophagus among the four smaller candelabra and lays her hand on it, troubled; Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) turns from the paintings to look at her. The uncle's effigy is in the background. Wide view. Only these people: Natalie, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "가운데 석관은 비어 있음(아직 아무도 눕지 않음). 벽화 인물은 작게, 벽의 장식 무늬처럼. 벌레·열매는 비유 — 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»dieses Bild der Mutter, die ihr Kind ans Herz drückt … dieses bärtigen Mannes, der seinen Ernst ablegt und sich mit seinem Sohne neckt … die Braut … der Bräutigam auf der Schwelle« »vier kleinere in der Mitte um einen sehr schön gearbeiteten Sarkophag« (B8 K5)"
+ },
+ {
+  "id": "w21002",
+  "at": 2,
+  "to": 2,
+  "alt": "열린 청동 문으로 숨을 몰아쉬며 뛰어든 미뇽을 안는 나탈리에, 복도에서 외치며 달려오는 펠릭스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same sunny day, at the open bronze doors of the hall (two granite sphinxes in the corridor outside). Mignon, the same slender, brown-complexioned girl in her early teens, thin and pale from illness, now in a long white woman's dress, her rich brown hair partly curling, partly bound up has just flung herself in, out of breath, and lies in the arms of Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast), who holds her and looks down at her anxiously; still some way behind in the long corridor Felix, Wilhelm's little son, still a small child, a little older than before (golden curls round an open-eyed, full face, a dazzling white forehead, delicate dark softly arched eyebrows, bright healthy cheeks, in a small child's smock of the 1780s) comes running and shouting. Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) stands close by. Medium-wide view. Only these people: Mignon, Natalie, Felix, Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "미뇽이 쓰러지는 순간·심장 움켜쥠은 그리지 않음 — 그 앞, 달려와 안긴 순간만. 테레제는 아직 들어오지 않음(복도 끝에도 그리지 않음). 미뇽 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mignon warf sich zuerst zur geöffneten Türe herein; sie war außer Atem und konnte kein Wort sagen; Felix, noch in einiger Entfernung, rief: ›Mutter Therese ist da!‹ … Mignon lag in Nataliens Armen, ihr Herz pochte gewaltsam« (B8 K5)"
+ },
+ {
+  "id": "w21003",
+  "at": 3,
+  "to": 3,
+  "alt": "나탈리에를 처음 만났던 그 소파에서 말없이 앉은 빌헬름을 끌어안는 테레제, 문가에 들어서는 나탈리에",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, after Mignon's death (nothing of her shown). Natalie's cabinet: a small, quiet room with a sofa, an armchair, a carpet on the floor, a high writing desk, and a reading lamp half-hidden behind a light-screen, by daylight, the lamp unlit. On the sofa Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s) holds Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s) in her arms; he sits mute, his face hidden against her neck, weeping. Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast) has just come in at the door and stands still, grave. Medium view, subdued light. Only these people: Therese, Wilhelm, Natalie; no other people. Draw only the people and things named here; no other people.",
+  "check": "미뇽의 몸·침대·의사의 처치는 그리지 않음. 베틀 북은 비유 — 그리지 않음. 입맞춤 없음, 포옹까지. 같은 소파 근거 »auf dem Kanapee, auf dem er Natalien zuerst angetroffen hatte«.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Diese nahm ihren Freund bei der Hand und führte ihn aus dem Zimmer. Er war stumm und ohne Sprache … So saß er neben ihr auf dem Kanapee, auf dem er Natalien zuerst angetroffen hatte« »Sie umarmte ihn« »Natalie trat herein« »Wilhelm hatte sein Gesicht an Theresens Halse verborgen« (B8 K5)"
+ },
+ {
+  "id": "w21004",
+  "at": 4,
+  "to": 4,
+  "alt": "젊은 외과의가 든 도구 가방의 오래된 띠를 알아보는 빌헬름, 곁의 늙은 의사와 나탈리에, 테레제",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, a room or passage in Natalie's house. the young surgeon (a young man of the 1780s in a plain coat, holding a leather instrument case bound with an old coloured band) stands with the case in his hands; Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s), red-eyed, reaches toward the band, recognising it; the old doctor (a small, active, elderly man of the 1780s in a plain dark coat) stands beside the young man; Natalie, the beautiful Amazon (a young noblewoman with gentle, noble, quiet, compassionate features and a fine slender figure, in a simple house gown of the 1780s, a small order cross on her breast) explains, and Therese, a well-built young woman, not tall, quick and lively in her movements, with bright, clear, open blue eyes (in a plain, neat country dress of the 1780s) looks on. Medium view. Only these people: the young surgeon, Wilhelm, the old doctor, Natalie, Therese; no other people. Draw only the people and things named here; no other people.",
+  "check": "도구는 가방 속에(칼날·피 금지). 숲의 회상(피 묻은 머리의 아이)은 그리지 않음. 로타리오·야르노·아베는 아직 들어오지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der junge Chirurgus hatte jene merkwürdige Instrumententasche wieder in Händen … ›er hat sie von seinem Vater, der Sie damals im Walde verband.‹ … ›ich erkannte das Band sogleich!‹« (B8 K5)"
+ },
+ {
+  "id": "w21005",
+  "at": 5,
+  "to": 5,
+  "alt": "모두 짝지어 산책 나간 뒤 성에 남은 빌헬름과 야르노, 창밖 정원에 두 쌍의 산책하는 사람들",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same day, later. A room in Natalie's house with tall windows onto the garden. Wilhelm Meister (the same young man, now a little taller, stronger and straighter in bearing, his own unpowdered hair worn loose, not tied back in a queue, in a plain, sober gentleman's coat, waistcoat and breeches of the 1780s), sullen and hurt, stands facing Jarno (a man of middle height with a brave, firm, decided bearing, large light-blue eyes shining under a high forehead, blond hair carelessly brushed up, taken for an officer though wearing no uniform, in a plain gentleman's coat), who speaks to him calmly and frankly. Through the window, small in the garden, two couples walk apart: Natalie with Lothario, Therese with the Abbé. Medium-wide view. Only these people: Wilhelm, Jarno, and in the far garden, tiny: Natalie, Lothario, Therese, the Abbé; no other people. Draw only the people and things named here; no other people.",
+  "check": "정원의 넷은 아주 작게(얼굴 없음). 탑·유령·쌍둥이 형제는 말로만 — 그리지 않음. 시간: 미뇽이 숨진 그날 »Wilhelm war mit Jarno auf dem Schlosse geblieben«.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Gesellschaft trennte sich bald zum Spazierengehen in einzelne Paare. Natalie war mit Lothario, Therese mit dem Abbe gegangen, und Wilhelm war mit Jarno auf dem Schlosse geblieben« »Der Mensch ist nicht eher glücklich, als bis sein unbedingtes Streben sich selbst seine Begrenzung bestimmt« (B8 K5)"
+ }
+]
