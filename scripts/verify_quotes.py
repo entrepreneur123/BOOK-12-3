@@ -98,7 +98,10 @@ def one_source(b, name, local=False):
     raw = open(name, "rb").read() if local else fetch(name)   # 이름표(UA)를 붙여 받는다: Faded Page 등은 이름표 없는 요청을 막는다(403)
     if "zeno.org/" in name: return zeno(raw)
     if b.get("lang") == "ja" and re.search(r"\.html?$", name): return aozora(raw)
-    src = raw.decode("utf-8", errors="strict") if not raw.startswith(b"\xff\xfe") else raw.decode("utf-16")
+    if raw.startswith(b"\xff\xfe"): src = raw.decode("utf-16")
+    else:
+        try: src = raw.decode("utf-8", errors="strict")
+        except UnicodeDecodeError: src = raw.decode("cp1252")   # Gutenberg Australia 일부 .txt는 Latin-1(예: 『카탈로니아 찬가』 0201111.txt)
     src = src.replace("\r\n", "\n")
     a, z = src.find("*** START"), src.find("*** END")
     return src[a if a >= 0 else 0: z if z > 0 else len(src)]
