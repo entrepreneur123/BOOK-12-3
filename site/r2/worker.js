@@ -172,8 +172,9 @@ export default {
         ? json({ error: 'region' }, 451)
         : new Response(BLOCKED, { status: 451, headers: { 'Content-Type': TYPES.html, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
     }
-    if (url.pathname.startsWith('/api/') && !globalThis.BOOK_IDS) {
-      try { const r = await release(env, await current(env)); if (r) globalThis.BOOK_IDS = new Set(r.books.map((b) => b.id)); } catch {}
+    if (url.pathname.startsWith('/api/')) {
+      // 후기 API가 받는 책 = 지금 배포(current)의 책들. 서버를 다시 올리지 않고 배포만 바꿔도(12-12부터) 새 책이 바로 들어오게 배포가 바뀔 때마다 다시 만든다(목록은 memo로 R2 읽기 없음)
+      try { const rel = await current(env); if (rel && globalThis.BOOK_IDS_REL !== rel) { const r = await release(env, rel); if (r) { globalThis.BOOK_IDS = new Set(r.books.map((b) => b.id)); globalThis.BOOK_IDS_REL = rel; } } } catch {}
     }
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       return url.pathname.startsWith('/api/') && typeof api === 'function' ? api(req, env, url) : text('method', 405, { Allow: 'GET, HEAD' });

@@ -1192,6 +1192,42 @@
     360
    ],
    "note": "처리본(1280px 폭) 기준 좌표"
+  },
+  {
+   "n": "이매뉴얼 골드스타인",
+   "img": "img/cast/ne04.webp",
+   "gen": "n1984-figures.json:goldstein_screen",
+   "post": "scripts/medium_n1984.py",
+   "crop": [
+    0.12,
+    0.08,
+    0.76
+   ],
+   "note": "crop은 처리본(1280x1280) 비율 [x,y,변], 원본 sources/ill/n1984-pending/portraits/ne04.webp"
+  },
+  {
+   "n": "캐서린",
+   "img": "img/cast/ne09.webp",
+   "gen": "n1984-figures.json:katharine",
+   "post": "scripts/medium_n1984.py",
+   "crop": [
+    0.08,
+    0,
+    0.84
+   ],
+   "note": "crop은 처리본(1280x1280) 비율 [x,y,변], 원본 sources/ill/n1984-pending/portraits/ne09.webp"
+  },
+  {
+   "n": "앰플포스",
+   "img": "img/cast/ne11.webp",
+   "gen": "n1984-figures.json:ampleforth",
+   "post": "scripts/medium_n1984.py",
+   "crop": [
+    0.08,
+    0,
+    0.84
+   ],
+   "note": "crop은 처리본(1280x1280) 비율 [x,y,변], 원본 sources/ill/n1984-pending/portraits/ne11.webp"
   }
  ]
 }
