@@ -1,0 +1,611 @@
+{
+ "_doc": "『파르마의 수도원 1』 풀이(gloss)·인물(cast)의 근거. ev = 원전(Project Gutenberg #796) 구절 또는 널리 확인된 역사 사실. 쓴 사람이 아닌 검수자가 원전과 대조(2026-12-12).",
+ "gloss": [
+  {
+   "w": "로디 다리",
+   "ch": 1,
+   "k": "시대",
+   "d": "1796년 5월 10일 보나파르트가 오스트리아군을 물리친 북이탈리아의 다리. 이 승리 닷새 뒤 프랑스군이 밀라노에 들어왔다.",
+   "ev": "로디 전투 1796년 5월 10일(널리 확인된 역사 사실); cette jeune armée qui venait de passer le pont de Lodi"
+  },
+  {
+   "w": "마렝고",
+   "ch": 1,
+   "k": "시대",
+   "d": "1800년 6월 14일 나폴레옹이 오스트리아군을 이긴 북이탈리아의 전투. 이 승리로 프랑스가 북이탈리아를 되찾았다.",
+   "ev": "마렝고 전투 1800년 6월 14일(널리 확인된 역사 사실); Peu de jours après, Napoléon gagna la bataille de Marengo."
+  },
+  {
+   "w": "외젠 공",
+   "ch": 1,
+   "k": "인물",
+   "d": "나폴레옹의 의붓아들 외젠 드 보아르네. 이탈리아 왕국의 부왕으로 밀라노 궁정을 이끌었고, 지나가 그 궁정에서 빛났다.",
+   "ev": "la cour du prince Eugène, vice-roi d’Italie; 외젠 드 보아르네 1805~1814 이탈리아 부왕(널리 확인된 역사 사실)"
+  },
+  {
+   "w": "팔십 피에",
+   "ch": 1,
+   "k": "말뜻",
+   "d": "피에는 옛 프랑스의 길이 단위로 약 32.5센티미터. 팔십 피에 성벽은 26미터쯤 높이라 기습을 막을 만했다.",
+   "ev": "avec ces murs de quatre-vingts pieds de haut et de six pieds d’épaisseur, ce château était à l’abri d’un coup de main; pied du roi = 0,3248 m"
+  },
+  {
+   "w": "성 조비타",
+   "ch": 1,
+   "k": "종교",
+   "d": "브레시아의 첫 수호성인으로 섬기는 옛 순교자. 시골 귀족들은 그의 이름을 단 예언에 기대 프랑스의 번영이 끝나기를 기다렸다.",
+   "ev": "C’est aujourd’hui saint Giovita, martyr et soldat... le petit village de Grianta a le même patron que la grande ville de Brescia"
+  },
+  {
+   "w": "에쿠스",
+   "ch": 2,
+   "k": "말뜻",
+   "d": "라틴어로 말을 뜻하는 낱말. 블라네스 신부는 낱말 외기보다 별을 보는 일이 낫다며 이 말을 예로 든다.",
+   "ev": "qu’en latin il s’appelle equus"
+  },
+  {
+   "w": "쥐앙 만",
+   "ch": 2,
+   "k": "시대",
+   "d": "엘바섬을 빠져나온 나폴레옹이 1815년 3월 1일 상륙한 프랑스 남부 해안. 이 소식이 파브리스를 떠나게 한다.",
+   "ev": "Napoléon venait de débarquer au golfe de Juan; 1815년 3월 1일 상륙(널리 확인된 역사 사실)"
+  },
+  {
+   "w": "워털루",
+   "ch": 2,
+   "k": "시대",
+   "d": "1815년 6월 18일 벨기에에서 나폴레옹이 영국·프로이센 연합군에 진 마지막 큰 싸움. 파브리스는 그 전날 싸움터 가까이 와 있다.",
+   "ev": "on était à la veille de la bataille de Waterloo; 워털루 전투 1815년 6월 18일(널리 확인된 역사 사실)"
+  },
+  {
+   "w": "종군 상인",
+   "ch": 3,
+   "k": "말뜻",
+   "d": "수레를 끌고 군대를 따라다니며 병사들에게 술과 먹을 것을 파는 여자. 마르고가 그렇다.",
+   "ev": "Fabrice trouva bientôt des vivandières"
+  },
+  {
+   "w": "붉은 군복",
+   "ch": 3,
+   "k": "시대",
+   "d": "영국군 보병은 붉은 상의를 입었다. 호위대가 붉은 옷의 시체를 보고 기뻐한 것은 적이 쓰러졌다는 뜻이다.",
+   "ev": "Les habits rouges! les habits rouges! criaient avec joie les hussards"
+  },
+  {
+   "w": "타소와 아리오스토",
+   "ch": 3,
+   "k": "인물",
+   "d": "기사들의 의리와 모험을 노래한 16세기 이탈리아의 두 시인. 파브리스는 호위대 동료들과 그런 우정을 나눈다고 믿는다.",
+   "ev": "cette noble amitié des héros du Tasse et de l’Arioste; 토르콰토 타소(1544~1595), 루도비코 아리오스토(1474~1533)(널리 확인된 사실)"
+  },
+  {
+   "w": "독수리 깃발",
+   "ch": 4,
+   "k": "말뜻",
+   "d": "나폴레옹 군대의 연대 깃대 끝에 단 독수리 상. 연대의 상징이라 그 둘레에 남은 병사 수로 연대의 형편을 알 수 있다.",
+   "ev": "autour de l’aigle il n’y avait pas deux cents hommes"
+  },
+  {
+   "w": "코사크",
+   "ch": 4,
+   "k": "말뜻",
+   "d": "러시아의 날랜 기병. 파브리스가 둘러보니 그림자도 없는데, 그 이름을 외치는 소리 한마디에 수천 명이 흩어진다.",
+   "ev": "Les Cosaques! les Cosaques! criait-on de tous les côtés."
+  },
+  {
+   "w": "통행증",
+   "ch": 4,
+   "k": "흐름",
+   "d": "병사가 부대로 가는 길에 지니는 증명서. 파브리스는 감옥에서 죽은 경기병 불로의 것을 지니고 있다.",
+   "ev": "Boulot avait été le nom du propriétaire de la feuille de route"
+  },
+  {
+   "w": "참사회원",
+   "ch": 5,
+   "k": "종교",
+   "d": "주교좌 성당에 딸린 성직자단의 일원. 보르다는 경찰 총수 부인의 카드놀이 친구라 빈더 남작과 가깝다.",
+   "ev": "ce chanoine faisait tous les soirs la partie de tarots de la baronne Binder"
+  },
+  {
+   "w": "르 콩스티튀시오넬",
+   "ch": 5,
+   "k": "시대",
+   "d": "1815년 파리에서 창간된 자유주의 성향의 신문. 수칙을 따르는 척하던 파브리스는 먼 길을 걸어가 이 신문을 몰래 읽었다.",
+   "ev": "pour lire Le Constitutionnel, qu’il trouvait sublime"
+  },
+  {
+   "w": "스칼라 극장",
+   "ch": 6,
+   "k": "시대",
+   "d": "밀라노의 오페라 극장. 칸막이 좌석은 서로 찾아가 이야기하는 사교의 자리였고, 지나는 이런 좌석에서 모스카를 처음 만났다.",
+   "ev": "A la Scala, il est d’usage de ne faire durer qu’une vingtaine de minutes ces petites visites que l’on fait dans les loges"
+  },
+  {
+   "w": "대훈장",
+   "ch": 6,
+   "k": "시대",
+   "d": "어깨에 두르는 큰 띠의 최고 등급 훈장. 공작은 아버지 초상화에 걸린 이 띠를 받으려고 혼인에 동의한다.",
+   "ev": "un certain grand cordon qui ornait le portrait de son père; l’absence de ce cordon le faisait dépérir"
+  },
+  {
+   "w": "몬시뇰",
+   "ch": 7,
+   "k": "종교",
+   "d": "가톨릭 고위 성직자에게 붙이는 존칭. 신학 공부를 마친 파브리스가 이 칭호로 파르마에 들어선다.",
+   "ev": "Il était monsignore, et il avait quatre chevaux à sa voiture"
+  },
+  {
+   "w": "보랏빛 양말",
+   "ch": 7,
+   "k": "종교",
+   "d": "고위 성직자의 표지. 모스카는 파브리스가 이것을 신고서야 파르마에 나타나야 장차 주교가 될 줄 모두 안다고 했다.",
+   "ev": "il ne doit paraître à Parme qu’avec les bas violets ... Tout le monde alors devinera que votre neveu doit être évêque"
+  },
+  {
+   "w": "자코뱅",
+   "ch": 7,
+   "k": "시대",
+   "d": "프랑스 혁명기의 급진 공화파. 대공은 이 말투를 흉내 내어, 나폴리에서 온 젊은 성직자가 혁명 사상에 물들었는지 떠본다.",
+   "ev": "je m’en vais faire de la politique jacobine; nous verrons un peu comment il répondra."
+  },
+  {
+   "w": "발세라",
+   "ch": 8,
+   "k": "인물",
+   "d": "델 동고 집안의 성. 배우의 예명이 자기 집안 성과 같아 파브리스는 ‘내 이름을 가져갔군, 묘한 일이야’ 하고 생각한다.",
+   "ev": "la généalogie latine des Valserra, marquis del Dongo (1장); elle a pris mon nom"
+  },
+  {
+   "w": "골도니",
+   "ch": 8,
+   "k": "인물",
+   "d": "18세기 베네치아의 희극 작가 카를로 골도니. 파브리스가 들어간 극장에서 그의 희극을 공연하고 있었다.",
+   "ev": "l’on donnait La Jeune Hôtesse, de Goldoni (카를로 골도니, 1707~1793, 베네치아 희극 작가)"
+  },
+  {
+   "w": "마조레 호수",
+   "ch": 8,
+   "k": "시대",
+   "d": "오른쪽 기슭은 피에몬테, 왼쪽 기슭은 오스트리아가 다스리는 밀라노 땅. 쫓기는 몸인 파브리스는 오스트리아 쪽에 몰래 내린다.",
+   "ev": "sur la rive droite du lac Majeur; la rive gauche appartient au Milanais, et par conséquent à l’Autriche"
+  },
+  {
+   "w": "모르타레티",
+   "ch": 9,
+   "k": "말뜻",
+   "d": "총신을 네 치 길이로 잘라 화약을 채워 세운 작은 포. 성체 행렬이 다가오면 줄지어 터뜨린다. 파브리스가 어릴 적 좋아하던 축제 소리다.",
+   "ev": "les mortaretti (ou petits mortiers) ne sont autre chose que des canons de fusil que l’on scie"
+  },
+  {
+   "w": "메르카단테",
+   "ch": 9,
+   "k": "인물",
+   "d": "이탈리아의 오페라 작곡가 사베리오 메르카단테. 그의 노래가 그즈음 롬바르디아에서 유행했고, 파브리스는 그 노래를 좋은 징조로 여긴다.",
+   "ev": "un air délicieux de Mercadante, alors à la mode en Lombardie (사베리오 메르카단테, 1795~1870)"
+  },
+  {
+   "w": "슈필베르크",
+   "ch": 9,
+   "k": "시대",
+   "d": "모라비아 언덕의 오스트리아 요새 감옥. 잡히면 두 다리에 무거운 쇠사슬을 차고 갇히는 곳이라 쫓기는 파브리스가 가장 두려워한다.",
+   "ev": "je ne fais qu’un saut des bords du lac de Côme au Spielberg, où l’on m’attachera à chaque jambe une chaîne pesant cent dix livres"
+  },
+  {
+   "w": "돈키호테",
+   "ch": 10,
+   "k": "인물",
+   "d": "세르반테스 소설의 주인공. 백작은 숭고한 돈키호테가 비천하지만 조심스러운 산초 판사에게 결국 진다며, 튀는 일은 하지 말라고 파브리스를 타이른다.",
+   "ev": "De tous temps les vils Sancho Pança l’emporteront à la longue sur les sublimes don Quichotte"
+  },
+  {
+   "w": "마르케지노",
+   "ch": 10,
+   "k": "말뜻",
+   "d": "‘작은 후작’이라는 이탈리아어로, 후작 집안의 아들을 부르는 말. 파브리스는 이 칭호에 형 아스카니오의 이름을 붙여 댄다.",
+   "ev": "je suis le Marchesino Ascanio del Dongo (marchesino = marchese의 지소형, 후작의 아들)"
+  },
+  {
+   "w": "총대리",
+   "ch": 11,
+   "k": "종교",
+   "d": "교구장 주교를 대신해 교구 일을 맡는 성직자. 대주교가 이 자리의 첫째로 파브리스를 원하면서 그의 출세 길이 열린다.",
+   "ev": "Monsignore Fabrice del Dongo fût nommé son premier vicaire général"
+  },
+  {
+   "w": "부교구장",
+   "ch": 11,
+   "k": "종교",
+   "d": "교구장을 돕다가 그 자리를 이어받을 권리를 지닌 주교. 대주교는 파브리스를 스물넷이 되면 이 자리에 앉히자고 청한다.",
+   "ev": "son coadjuteur avec future succession"
+  },
+  {
+   "w": "참회 시편",
+   "ch": 12,
+   "k": "종교",
+   "d": "구약 시편 가운데 죄를 뉘우치는 일곱 편을 묶어 부르는 이름. 파브리스는 이를 외워 두었다가 성당에서 거듭 왼다.",
+   "ev": "les sept psaumes de la pénitence, qu’il savait par cœur"
+  },
+  {
+   "w": "성직 매매",
+   "ch": 12,
+   "k": "종교",
+   "d": "돈 따위로 성직을 얻는 죄. 파브리스는 백작의 힘을 빌린 출세를 이 죄로 여기지 않고 지나친다.",
+   "ev": "simonie (se procurer par de l’argent les dignités ecclésiastiques)"
+  },
+  {
+   "w": "아베 마리아",
+   "ch": 12,
+   "k": "종교",
+   "d": "저녁 삼종 기도 종이 울리는 해 질 녘. 마리에타는 이 무렵 회랑에서 만나자고 한다.",
+   "ev": "à l’Ave Maria (la tombée de la nuit)"
+  },
+  {
+   "w": "세자",
+   "ch": 13,
+   "k": "인물",
+   "d": "파르마 대공의 외아들이자 후계자. 늙은 시종들에 둘러싸여 광물학만 즐기는 수줍은 청년인데, M*** 백작은 그를 연적으로 오해한다.",
+   "ev": "le fils unique du souverain ... le seul plaisir de son choix qu’on lui permît au monde, était la minéralogie"
+  },
+  {
+   "w": "성 스테파노 축일",
+   "ch": 13,
+   "k": "종교",
+   "d": "첫 순교자 스테파노를 기리는 12월 26일. 이날 산조반니 성당에서 M*** 백작은 연적을 엿보다 감쪽같이 속는다.",
+   "ev": "Le jour de San Stefano"
+  },
+  {
+   "w": "리외",
+   "ch": 13,
+   "k": "말뜻",
+   "d": "옛 프랑스의 거리 단위로 약 4킬로미터. 파브리스는 파우스타를 만나러는 80킬로미터쯤도 가지 않겠다며 식은 마음을 드러낸다.",
+   "ev": "je ne ferais pas vingt lieues"
+  }
+ ],
+ "cast": [
+  {
+   "n": "파브리스 델 동고",
+   "o": "Fabrice del Dongo",
+   "r": "이야기의 주인공",
+   "ch": 1,
+   "main": 1,
+   "d": "델 동고 후작의 둘째 아들. 공부보다 말 타기와 호수를 좋아하고, 예수회에서 배운 신앙을 진지하게 믿는 소년.",
+   "ev": "Fabrice Valserra, marchesino del Dongo",
+   "a": [
+    "파브리스"
+   ]
+  },
+  {
+   "n": "지나",
+   "o": "Gina del Dongo",
+   "r": "파브리스의 고모",
+   "ch": 1,
+   "main": 1,
+   "d": "후작의 누이. 오빠의 뜻을 거슬러 가난한 피에트라네라 백작과 결혼했고, 조카 파브리스를 몹시 아낀다.",
+   "ev": "Gina del Dongo, sœur de son mari, qui fut depuis cette charmante comtesse Pietranera"
+  },
+  {
+   "n": "델 동고 후작",
+   "o": "le marquis del Dongo",
+   "r": "파브리스의 아버지",
+   "ch": 1,
+   "main": 1,
+   "d": "프랑스와 새 사상을 미워하고, 빈에 암호 편지를 보내는 겁 많고 인색한 귀족.",
+   "ev": "La haine que ce marquis avait pour nous était égale à sa peur"
+  },
+  {
+   "n": "후작 부인",
+   "o": "la marquise del Dongo",
+   "r": "파브리스의 어머니",
+   "ch": 1,
+   "main": 0,
+   "d": "아름답고 소심하지만 아들을 깊이 사랑하고, 남편 몰래 가난한 시누이를 돕는다.",
+   "ev": "La marquise del Dongo, ajoutait-il, était alors dans tout l’éclat de sa beauté"
+  },
+  {
+   "n": "로베르 중위",
+   "o": "le lieutenant Robert",
+   "r": "프랑스군 장교",
+   "ch": 1,
+   "main": 0,
+   "d": "1796년 델 동고 저택에 묵은 가난한 프랑스 장교. 그 뒤 후작 부인의 오랜 벗이 되었다.",
+   "ev": "un lieutenant nommé Robert eut un billet de logement pour le palais de la marquise del Dongo"
+  },
+  {
+   "n": "아스카니오",
+   "o": "Ascanio del Dongo",
+   "r": "파브리스의 형",
+   "ch": 1,
+   "main": 0,
+   "d": "집안 재산을 물려받을 맏아들. 아버지를 빼닮아 함께 서재에서 암호 편지를 만든다.",
+   "ev": "Toute la fortune de la maison était substituée au fils aîné Ascanio del Dongo, le digne portrait de son père."
+  },
+  {
+   "n": "피에트라네라 백작",
+   "o": "le comte Pietranera",
+   "r": "지나의 남편",
+   "ch": 1,
+   "main": 0,
+   "d": "대대로 가난한 귀족이자 새 사상을 따르는 이탈리아 군단 장교. 1799년 물러나는 프랑스군과 함께 떠났다.",
+   "ev": "un fort bon gentilhomme, très bien fait de sa personne, mais ruiné de père en fils"
+  },
+  {
+   "n": "블라네스 신부",
+   "o": "l’abbé Blanès",
+   "r": "그리안타의 주임 신부",
+   "ch": 2,
+   "main": 1,
+   "d": "점성술에 빠져 밤마다 종탑에서 별을 보는 정직한 신부. 소년 파브리스를 아낀다.",
+   "ev": "il chargea le bon abbé Blanès, curé de Grianta",
+   "a": [
+    "블라네스"
+   ]
+  },
+  {
+   "n": "리메르카티",
+   "o": "Limercati",
+   "r": "밀라노의 부자 청년",
+   "ch": 2,
+   "main": 0,
+   "d": "지나와 오래 각별했던 청년. 남편의 복수를 바라는 지나의 뜻을 우습게 여겼다가 버림받았다.",
+   "ev": "Limercati trouva ce projet d’un ridicule achevé"
+  },
+  {
+   "n": "간수의 아내",
+   "o": "la geôlière",
+   "r": "B 마을 감옥의 여인",
+   "ch": 2,
+   "main": 0,
+   "d": "서른여섯 살 플랑드르 여인. 갇힌 파브리스의 편지를 태우고, 돈을 받고 풀어 주었다.",
+   "w": "간수의 아내",
+   "ev": "la femme du geôlier, belle Flamande de trente-six ans"
+  },
+  {
+   "n": "마르고",
+   "o": "Margot",
+   "r": "종군 상인",
+   "ch": 3,
+   "main": 1,
+   "d": "워털루 들판에서 파브리스를 거둔 종군 상인 여자. 입이 거칠지만 아무것도 모르는 그를 아끼고 돌본다.",
+   "w": "종군 상인 여자",
+   "ev": "holà! Margot! ton 6e léger est sur la droite."
+  },
+  {
+   "n": "미셸 네 원수",
+   "o": "le maréchal Ney",
+   "r": "프랑스군 원수",
+   "ch": 3,
+   "main": 0,
+   "d": "‘용자 중의 용자’로 이름난 나폴레옹의 원수. 파브리스는 그의 호위대를 따라다니며 넋을 잃고 바라본다.",
+   "ev": "ce fameux prince de la Moskova, le brave des braves.",
+   "a": [
+    "네 원수"
+   ]
+  },
+  {
+   "n": "오브리 상병",
+   "o": "le caporal Aubry",
+   "r": "보병 상병",
+   "ch": 4,
+   "main": 0,
+   "d": "패주의 밤 파브리스를 이끈 말수 적은 상병. 총 쏘는 법을 가르치고 빵을 나누며 가장 작은 조각을 집는다.",
+   "ev": "il divisa le pain en cinq morceaux et prit le plus petit.",
+   "w": "상병 오브리"
+  },
+  {
+   "n": "르 바롱 대령",
+   "o": "le colonel Le Baron",
+   "r": "제6 용기병 대령",
+   "ch": 4,
+   "main": 0,
+   "d": "팔을 다친 늙은 대령. 파브리스에게 다리를 지키게 했다가, 그가 다치자 제 셔츠로 팔을 싸매게 한다.",
+   "ev": "le colonel Le Baron, du 6e dragons"
+  },
+  {
+   "n": "아니켄",
+   "o": "Aniken",
+   "r": "여관집 막내딸",
+   "ch": 5,
+   "main": 0,
+   "d": "부상한 파브리스를 돌본 에트리유 여관의 막내딸. 그를 변장한 왕자로 믿고, 떠날 때 울며 배웅한다.",
+   "ev": "Aniken, la cadette et la plus naïve, l’embrassa sans autre façon."
+  },
+  {
+   "n": "파비오 콘티 장군",
+   "o": "le général Fabio Conti",
+   "r": "파르마 대공의 시종",
+   "ch": 5,
+   "main": 0,
+   "d": "여권 없이 다니다 헌병에게 붙잡힌 파르마 대공의 시종. 위엄을 부리고 제 얘기를 즐겨 한다.",
+   "ev": "je suis le général Fabio Conti, chambellan de S.A.S. monseigneur le prince de Parme"
+  },
+  {
+   "n": "클렐리아 콘티",
+   "o": "Clélia Conti",
+   "r": "콘티 장군의 딸",
+   "ch": 5,
+   "main": 1,
+   "d": "파비오 콘티 장군의 열두 살 딸. 길에서 파브리스와 마주쳐 얼굴을 붉히고, 그가 한 일을 궁금해한다.",
+   "ev": "sa fille n’avait que douze ans, étant née en 1803, le 27 octobre",
+   "a": [
+    "클렐리아"
+   ]
+  },
+  {
+   "n": "빈더 남작",
+   "o": "le baron Binder",
+   "r": "밀라노 경찰 총수",
+   "ch": 5,
+   "main": 0,
+   "d": "오스트리아 지배 아래 밀라노 경찰을 세운 사람. 정중하지만 파브리스의 행적을 증명하라고 몰아붙인다.",
+   "ev": "le baron Binder, chef de la police"
+  },
+  {
+   "n": "보르다 참사회원",
+   "o": "le chanoine Borda",
+   "r": "밀라노의 성직자",
+   "ch": 5,
+   "main": 0,
+   "d": "옛날 지나에게 퇴짜 맞고 그 남편에게 고자질했던 성직자. 이제 뉘우치고 파브리스를 돕는다.",
+   "ev": "il avait dénoncé son amitié pour Limercati au général Pietranera"
+  },
+  {
+   "n": "모스카 백작",
+   "o": "le comte Mosca della Rovere Sorezana",
+   "r": "파르마의 장관",
+   "ch": 6,
+   "main": 1,
+   "d": "지나를 사랑하게 된 파르마 대공의 장관. 분 바른 머리 아래 솔직하고 쾌활하며, 곧 수상이 된다.",
+   "ev": "le comte Mosca della Rovere Sorezana, était alors ministre de la guerre, de la police et des finances de ce fameux prince de Parme",
+   "a": [
+    "모스카"
+   ]
+  },
+  {
+   "n": "라누체에르네스트 4세",
+   "o": "Ranuce-Ernest IV",
+   "r": "파르마 대공",
+   "ch": 6,
+   "main": 1,
+   "d": "파르마의 절대 군주. 전쟁터에선 용감했으나 자유주의자 둘을 목매단 뒤 공포에 시달린다.",
+   "ev": "Ranuce-Ernest IV, souverain absolu de Parme"
+  },
+  {
+   "n": "라시",
+   "o": "Rassi",
+   "r": "파르마의 검찰총장",
+   "ch": 6,
+   "main": 0,
+   "d": "대공을 부추겨 자유주의자를 처형하게 한 검찰총장. 음모를 지어내 사람들을 성채로 보낸다.",
+   "ev": "conseillé à cela par un misérable nommé Rassi, sorte de ministre de la justice"
+  },
+  {
+   "n": "라베르시 후작 부인",
+   "o": "la marquise Raversi",
+   "r": "자유파의 우두머리",
+   "ch": 6,
+   "main": 0,
+   "d": "모스카를 무너뜨리려는 파르마 자유파의 수장. 공작 부인을 처음부터 적으로 삼는다.",
+   "ev": "le parti libéral avait à sa tête une intrigante capable de tout, et même de réussir, la marquise Raversi"
+  },
+  {
+   "n": "산세베리나탁시스 공작",
+   "o": "le duc Sanseverina-Taxis",
+   "r": "지나의 명목상 남편",
+   "ch": 6,
+   "main": 0,
+   "d": "예순여덟 살 부자. 대훈장을 얻으려 지나와 혼인하고 대사로 떠나 파르마에 오지 않는다.",
+   "ev": "le duc Sanseverina-Taxis, joli petit vieillard de soixante-huit ans"
+  },
+  {
+   "n": "클라라파올리나",
+   "o": "Clara-Paolina",
+   "r": "파르마 대공비",
+   "ch": 6,
+   "main": 0,
+   "d": "대공의 아내. 남편의 애인 때문에 자신을 가장 불행한 여자로 여기며, 식물학에 밝다.",
+   "w": "대공비 클라라파올리나",
+   "ev": "la triste princesse de Parme Clara-Paolina"
+  },
+  {
+   "n": "란드리아니",
+   "o": "le père Landriani",
+   "r": "파르마 대주교",
+   "ch": 7,
+   "main": 0,
+   "d": "학식 깊고 정직하지만 군주 앞에서 ‘아니요’를 못 하는 노대주교. 귀족 앞에서 몸을 낮춘다.",
+   "w": "대주교 란드리아니",
+   "ev": "le vénérable père Landriani, archevêque de Parme"
+  },
+  {
+   "n": "셰키나",
+   "o": "Chékina",
+   "r": "공작 부인의 하녀",
+   "ch": 7,
+   "main": 0,
+   "d": "공작 부인이 아끼는 하녀. 모스카에게 불려 가 파브리스와 공작 부인 사이를 털어놓는다.",
+   "ev": "une jeune fille nommée Chékina, l’une des femmes de chambre de la duchesse et sa favorite"
+  },
+  {
+   "n": "카를로네",
+   "o": "Carlone",
+   "r": "대공의 병사",
+   "ch": 7,
+   "main": 0,
+   "d": "술집에서 지내며 군대 분위기를 대공에게 몰래 알리는 근위대 병사. 대공이 부르는 익명 편지를 받아쓴다.",
+   "w": "병사 카를로네",
+   "ev": "Carlone manquait d’éducation"
+  },
+  {
+   "n": "마리에타",
+   "o": "Marietta Valserra",
+   "r": "희극 배우",
+   "ch": 8,
+   "main": 1,
+   "d": "파르마 극장에서 파브리스의 눈에 든 젊은 배우. 대사에 자기가 먼저 웃는 순진한 처녀로, 질레티를 몹시 두려워한다.",
+   "ev": "c’était une jeune fille naïve qui riait la première des jolies choses que Goldoni mettait dans sa bouche"
+  },
+  {
+   "n": "질레티",
+   "o": "Giletti",
+   "r": "마리에타의 연인",
+   "ch": 8,
+   "main": 1,
+   "d": "하인 역과 줄타기를 하는 떠돌이 배우, 옛 용기병. 마리에타 때문에 파브리스를 죽이겠다고 떠든다.",
+   "ev": "Il protestait partout qu’il tuerait le monsignore"
+  },
+  {
+   "n": "베스파시앵 델 동고",
+   "o": "Vespasien del Dongo",
+   "r": "델 동고 집안 조상",
+   "ch": 10,
+   "main": 0,
+   "d": "그리안타 성을 지은 파브리스의 조상. 자기를 죽이라는 편지를 고쳐 써 성을 차지했다고 파브리스가 이야기한다.",
+   "ev": "Vespasien del Dongo y écrit l’ordre de le reconnaître pour gouverneur général"
+  },
+  {
+   "n": "루도비크",
+   "o": "Ludovic",
+   "r": "공작 부인의 옛 마부",
+   "ch": 11,
+   "main": 1,
+   "d": "산세베리나 집안 마부였다가 물러나 소네트를 짓는 사내. 질레티를 죽이고 쫓기는 파브리스를 숨겨 포강을 내려가게 돕는다.",
+   "ev": "Votre Excellence ne reconnaît pas Ludovic, l’un des cochers de Mme la duchesse Sanseverina?"
+  },
+  {
+   "n": "페페",
+   "o": "Pépé",
+   "r": "공작 부인의 시종",
+   "ch": 12,
+   "main": 0,
+   "d": "공작 부인의 첫째 시종. 파브리스를 찾아 페라라 여관들을 뒤진 끝에 볼로냐에서 만나 새 여권을 건넨다.",
+   "ev": "Pépé, le premier valet de chambre de sa tante"
+  },
+  {
+   "n": "파우스타",
+   "o": "la Fausta F***",
+   "r": "이름난 가수",
+   "ch": 13,
+   "main": 0,
+   "d": "당대 으뜸가는 가수이자 변덕스러운 여자. 사랑을 알고 싶었던 파브리스가 그녀를 쫓아 파르마까지 간다.",
+   "ev": "la fameuse Fausta F***, sans contredit l’une des premières chanteuses de notre époque, et peut-être la femme la plus capricieuse"
+  },
+  {
+   "n": "M*** 백작",
+   "o": "le comte M***",
+   "r": "파우스타의 연인",
+   "ch": 13,
+   "main": 0,
+   "d": "칼잡이를 거느리고 다니는 질투 많은 젊은 부자. 붉은 머리 연적을 파르마의 세자로 착각한다.",
+   "ev": "Ce jeune homme était fort riche, se croyait tout permis ... environné de huit ou dix buli"
+  },
+  {
+   "n": "베티나",
+   "o": "la Bettina",
+   "r": "파우스타의 하녀",
+   "ch": 13,
+   "main": 0,
+   "d": "남장을 하고 파브리스를 찾아와 마님의 마음을 전하는 하녀. 파브리스를 세자로 여긴다.",
+   "ev": "c’était la Bettina, femme de chambre de la Fausta"
+  }
+ ]
+}

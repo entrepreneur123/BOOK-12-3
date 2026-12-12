@@ -9,6 +9,12 @@ except Exception:
     sys.exit(0)
 if not re.search(r'(^|[;&|(\s])git(\s+-C\s+\S+)?\s+push\b', cmd):
     sys.exit(0)
+# 훅은 명령 전체가 돌기 *전*의 저장소를 잰다 → 같은 명령 안에서 합치기·커밋·체크아웃 뒤에 푸시하면 재지 않은 것이 나간다(12-12 실제로 일어남)
+pre = cmd[:re.search(r'git(\s+-C\s+\S+)?\s+push\b', cmd).start()]
+if re.search(r'git(\s+-C\s+\S+)?\s+(merge|pull|commit|rebase|cherry-pick|checkout|reset|am|stash)\b', pre):
+    sys.stderr.write('푸시를 합치기·커밋 같은 명령과 한 줄로 묶지 말 것: 훅은 명령이 돌기 전 상태를 재므로, '
+                     'git push는 따로 실행해 합친 뒤의 상태로 관문을 다시 재게 한다.\n')
+    sys.exit(2)
 R = os.environ.get('CLAUDE_PROJECT_DIR') or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 r = subprocess.run([sys.executable, f'{R}/scripts/qa/book_gate.py', '--fast'], capture_output=True, text=True, cwd=R)
 if r.returncode:

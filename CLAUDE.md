@@ -57,7 +57,7 @@
 ## 4. 작업 방식
 - 사용자 요청: 만들고 → 검증하고 → 사이트로 배포(푸시)까지 이어서 한다. 다른 고전 작업도 같다.
 - 작업 중에는 영어 등 편한 언어로 해도 되지만, **사용자에게 하는 최종 보고는 반드시 한국어로** 한다.
-- **책 관문(12-12)**: `python3 scripts/qa/book_gate.py`(사실·친절한 초반 read_ease·음악 권리·파일)를 `deploy_site.py`가 배포 전에 돌려 어기면 배포하지 않고, `.claude/settings.json` 훅이 `git push` 전에 `--fast`로 막는다. 고치는 중인 책만 `sources/qa/gate.json` waive에 [기준, 이유, 세션]. 사용자가 새 기준을 말하면 관문에 검사를 더한다. 화면 코드(index.html)를 바꾸면 `book_gate.py --ui`(깜빡임 시험 `scripts/qa/flicker.js`: 앱 상태를 매 프레임 + 화면 송출 프레임을 분석, 일부러 넣은 깜빡임을 잡는 자가 시험 포함)를 통과시켜 `sources/qa/ui_ok.json`을 커밋해야 배포된다. 글꼴 서브셋에 빠진 글자가 있어도 막는다(합친 뒤 `subset_fonts.py`).
+- **책 관문(12-12)**: `python3 scripts/qa/book_gate.py`(사실·친절한 초반 read_ease·음악 권리·파일)를 `deploy_site.py`가 배포 전에 돌려 어기면 배포하지 않고, `.claude/settings.json` 훅이 `git push` 전에 `--fast`로 막는다. 고치는 중인 책만 `sources/qa/gate.json` waive에 [기준, 이유, 세션]. 사용자가 새 기준을 말하면 관문에 검사를 더한다. 화면 코드(index.html)를 바꾸면 `book_gate.py --ui`(깜빡임 시험 `scripts/qa/flicker.js`: 앱 상태를 매 프레임 + 화면 송출 프레임을 분석, 일부러 넣은 깜빡임을 잡는 자가 시험 포함)를 통과시켜 `sources/qa/ui_ok.json`을 커밋해야 배포된다. 글꼴 서브셋에 빠진 글자가 있어도 막는다(합친 뒤 `subset_fonts.py`). 책 구조(scene = 장 수+1, 그림 at·qAt·인물 ch 범위)도 잰다.
 - 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 네 기기(폰·패드 세로·패드 가로·PC) 화면과 콘솔 오류 확인.
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만. 그림 생성은 추가 결제 없는 방법만 쓴다(5절 ‘그림’ 참고).

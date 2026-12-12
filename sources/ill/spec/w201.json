@@ -1,0 +1,192 @@
+[
+ {
+  "id": "w20100",
+  "at": 0,
+  "to": 0,
+  "alt": "열병으로 누운 아우렐리에의 침대 곁에서 도착한 원고 묶음을 소리 내어 읽어 주는 빌헬름",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Time of day not stated. Aurelie's room in Serlo's house in a large commercial city, a cupboard holding linen against the wall. Aurelie, Serlo's sister, an actress (a young woman with an intelligent, spirited face marked by a trace of sorrow, in a plain dark house dress of the 1770s-80s), now lying ill with fever in bed, propped on pillows, listening with her eyes half closed. Beside the bed on a plain chair sits Wilhelm Meister (the same young man, his hair still cut short, in a plain, sober citizen's coat, waistcoat and breeches of the 1780s), reading aloud from a thick handwritten manuscript tied with a ribbon, a few loose sheets on his knee. A folded letter lies on the bedside table. Quiet, subdued indoor light. Medium-wide view of the room, both figures seen from the side. Only these people: Aurelie and Wilhelm; no other people. Draw only the people and things named here; no other people.",
+  "check": "아우렐리에는 병상(열병) — 죽어 가는 얼굴·병색 과장 금지. 의사는 이 자리에 없음(원고만 도착: ‘Kurz darauf kam das … Manuskript an’). 원고 글씨·제목은 읽히지 않게. 빌헬름 손 붕대 없음. 펠릭스·미뇽 없음(원고 읽기 장면에 원전이 말하지 않음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»Kurz darauf kam das vom Arzt versprochene Manuskript an. Sie ersuchte Wilhelmen, ihr daraus vorzulesen« »man brachte sie zu Bette … Das Fieber ward stark« (B5 K16); »Nur der Titel ist von meiner Hand: \"Bekenntnisse einer schönen Seele\"« (B5 K16)"
+ },
+ {
+  "id": "w20101",
+  "at": 1,
+  "to": 1,
+  "alt": "병상의 여덟 살 아이 곁에서 아버지가 표본장 서랍을 내려 마른 풀과 곤충을 보여 주고, 어머니와 아주머니가 지켜봄",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Time of day not stated; a long illness. A bedroom in a German noble household of the mid-18th century. the writer of the manuscript as a sickly little girl of eight from a German noble family of the mid-18th century (pale, thin, propped up in a curtained bed in a plain white nightgown). On the coverlet lie picture-books and a doll. Her father, her father (a German nobleman in court service of the mid-18th century, a lover of natural history and a hunter, in a sober dark coat and a wig), sits on the edge of the bed holding a shallow drawer from his natural-history cabinet, showing her the dried plants and pinned insects in it and explaining them. Her mother, her mother (a German noblewoman of the mid-18th century in a plain gown and a white cap), sits at the head of the bed with a Bible on her lap; the aunt, the aunt (an older German lady of the mid-18th century in a plain dark gown and cap), sits a little apart. Wide view of the room, the figures small to medium. Only these people: the girl, her father, her mother and the aunt; no other people. Draw only the people and things named here; no other people.",
+  "check": "피를 토하는 순간·피·기침 그리지 않음. 서랍 속은 마른 풀과 곤충만(사람 가죽·미라·해부 표본은 그리지 않음 — 원문에 있으나 그림에서 뺀다). 상상 속 금빛 날개 천사는 그리지 않음(아이의 공상). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mit dem Anfange des achten Jahres bekam ich einen Blutsturz« »Man brachte mir Puppenwerk und Bilderbücher« »Er besaß ein artiges Kabinett. Davon brachte er gelegentlich eine Schublade nach der andern herunter … Getrocknete Pflanzen und Insekten« »erzählte mir die Tante Liebesgeschichten und Feenmärchen« (B6)"
+ },
+ {
+  "id": "w20102",
+  "at": 2,
+  "to": 2,
+  "alt": "병에서 일어난 아이가 창가에서 커다란 옛 소설책을 무릎에 펴고 읽는 모습",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.45,
+   0.5
+  ],
+  "shots": {},
+  "scene": "About a year later; daylight from a window, season not stated. A quiet corner of the same noble household. the same girl, now about nine to twelve, recovered but quiet and delicate (a slender girl of a German noble family of the mid-18th century in a plain girl's gown, her own hair simply dressed) sits by the window with a large old bound book open on her knees (an old German devotional romance), reading intently. On a shelf nearby a few more old books. Only these people: the girl alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘어린 양’·마법에 걸린 왕자는 동화 속 소원일 뿐 → 그리지 않음. 닭을 가르는 요리 장면·내장 그리지 않음. 책 제목·글자는 읽히지 않게. 아이의 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nach Jahresfrist war ich ziemlich wiederhergestellt; aber es war mir aus der Kindheit nichts Wildes übriggeblieben« »Unter allen war mir der \"Christliche deutsche Herkules\" der liebste« (B6)"
+ },
+ {
+  "id": "w20103",
+  "at": 3,
+  "to": 3,
+  "alt": "무도회 다음 날 아침, 탁자 위 두 꽃다발과 접힌 쪽지 두 장 앞에서 기뻐하는 열두 살 소녀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "The morning after a children's dancing-master's ball; morning light. The girl's room. the same girl, now about nine to twelve, recovered but quiet and delicate (a slender girl of a German noble family of the mid-18th century in a plain girl's gown, her own hair simply dressed), now about twelve, stands at a small table on which lie two bouquets of flowers, each with a small folded note beside it, one note held open in her hand (no legible writing). Only these people: the girl alone; no other people. Draw only the people and things named here; no other people.",
+  "check": "시종장의 두 아들은 이 그림에 없음(꽃다발과 쪽지로만). 쪽지 글씨 읽히지 않게. 소년들의 죽음은 그리지 않음.",
+  "w": 1280,
+  "h": 853,
+  "src": "»als beide den andern Morgen, jeder in einem galanten Billett, das mit einem Blumenstrauß begleitet war, sich nach meinem Befinden erkundigten« »Nun war das zwölfte Jahr zurückgelegt« (B6)"
+ },
+ {
+  "id": "w20104",
+  "at": 4,
+  "to": 4,
+  "alt": "수업 중 늙은 프랑스어 선생의 경고에 몸을 곧게 세우고 ‘하느님께 빌겠어요’ 하고 답하는 젊은 아가씨",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Some years later; time of day not stated. A drawing room of the family's town house, a small table with French books and paper. the writer of the manuscript as a young noblewoman at a small German court of the mid-18th century (slender and delicate, in an elegant silk gown, her hair powdered and dressed high) sits upright facing the French language-master (a worthy, learned, elderly man who has seen the world, in a plain dark coat and a modest wig of the mid-18th century), who leans towards her with a raised, warning forefinger; she answers him lively, a hand at her breast. Only these people: the young woman and the French master; no other people. Draw only the people and things named here; no other people.",
+  "check": "나르치스는 이 그림에 없음(문단 끝 소개뿐). 궁정 무도회 군중 그리지 않음. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mein ehrlicher Mentor fuhr fort, mich … zu warnen … da ich denn sehr lebhaft zu ihm sagte: \"Weil die Gefahr so groß und das menschliche Herz so schwach ist, so will ich Gott bitten, daß er mich bewahre.\"« (B6)"
+ },
+ {
+  "id": "w20105",
+  "at": 5,
+  "to": 5,
+  "alt": "빗장 지른 위층 방, 다친 나르치스의 머리에 문가의 수건을 감아 주며 그를 안아 달래는 젊은 여인",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Evening after a dinner party (lighting not stated: a dim room). An upper room of another family's house; the door is bolted, a hand-towel hook by the door now empty. Narziss, a young diplomat at the court (a handsome figure with a faintly self-satisfied bearing, in an elegant court coat and a powdered wig of the mid-18th century) sits slumped and pale on a chair, a towel bound round his head and a lady's handkerchief bound round one hand. the writer of the manuscript as a young noblewoman at a small German court of the mid-18th century (slender and delicate, in an elegant silk gown, her hair powdered and dressed high) stands beside him holding him in her arms to keep him from fainting, her cheek bent towards him. No other people in the room. Only these people: Narziss and the young woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "칼·결투·뺨 때리는 순간 그리지 않음. 피는 수건에 번진 옅은 얼룩 정도(등을 타고 흐르는 피·큰 상처 그리지 않음). 위층 방엔 둘뿐(외과의·안주인은 뒤에 옴). 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Ich nahm Narzissen beim Arm und führte ihn zur Türe hinaus, eine Treppe hinauf in ein ander Zimmer … riegelte ich die Türe sogleich zu« »band ihm mein Schnupftuch um die Hand und ein Handtuch, das an der Türe hing, um den Kopf … ich nahm ihn sehr ungezwungen in den Arm« (B6)"
+ },
+ {
+  "id": "w20106",
+  "at": 6,
+  "to": 6,
+  "alt": "머리와 손에 붕대를 감은 채 우리 집 거실에 실려 와 인사하는 나르치스, 온 가족 앞에서 가슴이 두근거리는 그녀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Weeks later, daytime. The family's drawing room. Narziss, a young diplomat at the court (a handsome figure with a faintly self-satisfied bearing, in an elegant court coat and a powdered wig of the mid-18th century), his head bandaged and one hand wrapped, sits in an armchair where he has just been carried in, bowing his thanks. Facing him stand her father, her father (a German nobleman in court service of the mid-18th century, a lover of natural history and a hunter, in a sober dark coat and a wig), and her mother, her mother (a German noblewoman of the mid-18th century in a plain gown and a white cap); a little behind them stands the writer of the manuscript as a young noblewoman at a small German court of the mid-18th century (slender and delicate, in an elegant silk gown, her hair powdered and dressed high), her hands clasped. Only these people: Narziss, the father, the mother and the young woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "들것·가마 묘사는 원전에 없음 → 이미 안락의자에 앉은 모습. 붕대는 깨끗하게(피 없음). 자매·숙모는 원전에 ‘온 가족’이라 했으나 인원이 늘지 않게 넷만. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Vor allen Dingen ließ er sich mit verbundnem Haupt und eingewickelter Hand in unser Haus tragen. Wie klopfte mir das Herz bei diesem Besuche! Die ganze Familie war gegenwärtig« (B6)"
+ },
+ {
+  "id": "w20107",
+  "at": 7,
+  "to": 7,
+  "alt": "밝은 무도회장에서 나르치스와 미뉴에트를 추면서도 마음은 먼 곳에 있는 듯한 약혼녀",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "An evening party, about the second year of the engagement; candle-lit ballroom of the court town. In the middle distance the writer of the manuscript as a young noblewoman at a small German court of the mid-18th century (slender and delicate, in an elegant silk gown, her hair powdered and dressed high) dances a minuet with Narziss, a young diplomat at the court (a handsome figure with a faintly self-satisfied bearing, in an elegant court coat and a powdered wig of the mid-18th century), her eyes lowered and turned away from the merriment; around them a few other couples and seated guests, small and indistinct. Only these people: the young woman, Narziss and a few small, indistinct guests; no other people. Draw only the people and things named here; no other people.",
+  "check": "‘가면’·‘유리 종’·‘온도계’는 비유 → 가면·유리 종 그리지 않음. 춤은 점잖은 미뉴에트. 둘 다 작게, 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Tanzen und Spielen wurden am ersten in Untersuchung genommen … Unterließ ich diese Dinge, so war ich gewiß, Narzissen zu beleidigen« »daß es nur eine Glasglocke sei, die mich in den luftleeren Raum sperrte« (B6)"
+ },
+ {
+  "id": "w20108",
+  "at": 8,
+  "to": 8,
+  "alt": "아버지의 서재에서 눈물을 쏟으며 신념을 말하는 딸과, 말없이 듣는 늙은 아버지",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Time of day not stated. Her father's study, a desk with papers. her father (a German nobleman in court service of the mid-18th century, a lover of natural history and a hunter, in a sober dark coat and a wig) sits silent in his chair, one hand on the desk. Before him stands the writer of the manuscript as a young noblewoman at a small German court of the mid-18th century (slender and delicate, in an elegant silk gown, her hair powdered and dressed high), more plainly dressed now, in tears, one hand pressed to her breast as she speaks. Only these people: the father and the young woman; no other people. Draw only the people and things named here; no other people.",
+  "check": "나르치스는 이 그림에 없음(발길을 끊음). 편지 글씨 읽히지 않게. 얼굴 클로즈업 금지.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Gedrängt von seinem Verstande, brach ich in die affektvollsten Vorstellungen aus. Ich ließ meiner Zunge und meinen Tränen freien Lauf« »Ich zog die Maske ab« (B6)"
+ },
+ {
+  "id": "w20109",
+  "at": 9,
+  "to": 9,
+  "alt": "다섯 해를 앓아 온 어머니의 병상 곁에 조용히 앉아 있는 딸",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Years later; time of day not stated, soft light through a curtained window. A bedroom: in a curtained bed lies her mother, her mother (a German noblewoman of the mid-18th century in a plain gown and a white cap), long ill, seen small and from a distance, her face turned away into the pillows. Beside the bed in a chair sits the writer of the manuscript, now a canoness of a noble foundation, a frail woman no longer young (in a plain, dark, modest gown and a simple white cap), calm and composed, her hands folded. Only these people: the mother and the daughter; no other people. Draw only the people and things named here; no other people.",
+  "check": "어머니의 임종·시신 그리지 않음(누워 앓는 모습, 얼굴 보이지 않게). 딸은 평온함(‘지옥이 두려웠던 적이 없다’). 숙부·여동생은 없음. 재단 십자 훈장은 아직 없음(2장 [6]에서 받음).",
+  "w": 1280,
+  "h": 853,
+  "src": "»da meine Mutter mit einer drückenden Beschwerde überfallen wurde, die sie noch fünf Jahre trug« »auch bei meiner lieben Mutter schmerzensvollem Ende graute mir vor dem Tode nicht« »Nicht einen Augenblick ist mir eine Furcht vor der Hölle angekommen« (B6)"
+ }
+]
