@@ -1,0 +1,335 @@
+{
+ "_note": "『젊은 예술가의 초상』 풀이(gloss) 47항목 사실 검수 (2026-12-12, 독립 검수). 원전 = Project Gutenberg #4217 (줄 번호는 검수용 사본 pg.txt 기준). 모든 w 는 그 장 본문에 그대로 있음. ok:false 13건 = 사실 어긋남·본문에 없는 내용·다른 장 미리 말하기·80자 넘음·원어 표기. 자세한 목록은 검수 보고 D_facts.md.",
+ "items": [
+  {
+   "w": "파넬",
+   "ch": 1,
+   "ok": true,
+   "basis": "원전 1:...Dante ... green velvet back ... Parnell (pg.txt 브러시 대목) / 책 1장 본문 ‘파넬 솔’; https://en.wikipedia.org/wiki/Charles_Stewart_Parnell",
+   "fix": null
+  },
+  {
+   "w": "예수회",
+   "ch": 1,
+   "ok": false,
+   "basis": "pg.txt 1842-1845 (‘they were all clever men’ 는 원작 1장 후반=책 4장 무렵, 책 본문 어디에도 ‘영리’ 없음)",
+   "fix": "가톨릭 수도회 ‘예수회’. 신부들이 학생을 가르치고 이끈다. 스티븐이 들어간 기숙학교 클롱고즈 우드 칼리지도 예수회 학교다."
+  },
+  {
+   "w": "치안판사",
+   "ch": 1,
+   "ok": true,
+   "basis": "pg.txt 147, 298, 847-850",
+   "fix": null
+  },
+  {
+   "w": "수사",
+   "ch": 2,
+   "ok": true,
+   "basis": "pg.txt 양호실 대목(Brother Michael, why did people not say sir to him)",
+   "fix": null
+  },
+  {
+   "w": "해방자",
+   "ch": 2,
+   "ok": false,
+   "basis": "pg.txt 852-853 ‘presented an address to the Liberator’; https://en.wikipedia.org/wiki/Daniel_O%27Connell",
+   "fix": "가톨릭 해방 운동을 이끈 아일랜드 정치가 대니얼 오코넬의 별명. 큰할아버지가 그에게 헌사를 바친 인연으로 아버지는 낯설지 않으리라 했다."
+  },
+  {
+   "w": "파넬",
+   "ch": 3,
+   "ok": true,
+   "basis": "https://en.wikipedia.org/wiki/Charles_Stewart_Parnell (1889.12 이혼 소송 제기, 1890.11 판결, 1891.10.6 사망); https://archive.spectator.co.uk/article/6th-december-1890/18/the-irish-hierarchy-have-not-come-out-of-the-crisi (1890.12 주교단 반대 선언)",
+   "fix": null
+  },
+  {
+   "w": "키티 오셰이",
+   "ch": 3,
+   "ok": true,
+   "basis": "https://en.wikipedia.org/wiki/Katharine_O%27Shea (적과 신문이 ‘Kitty O\\'Shea’, 친구는 ‘Katie’); pg.txt 1315, 1326",
+   "fix": null
+  },
+  {
+   "w": "상아탑",
+   "ch": 3,
+   "ok": true,
+   "basis": "pg.txt 1286-1287, 1634, 1643",
+   "fix": null
+  },
+  {
+   "w": "학감",
+   "ch": 4,
+   "ok": true,
+   "basis": "pg.txt 원작 1장 prefect of studies 회초리 대목",
+   "fix": null
+  },
+  {
+   "w": "스머깅",
+   "ch": 4,
+   "ok": true,
+   "basis": "pg.txt 1613, 1621",
+   "fix": null
+  },
+  {
+   "w": "원로원과 로마 시민",
+   "ch": 4,
+   "ok": true,
+   "basis": "pg.txt 2063, 2076-2083 (역사책 Magnall’s Questions·Peter Parley 의 말투)",
+   "fix": "고대 로마의 공식 선언에 쓰던 ‘원로원과 로마 시민’이라는 말. 역사책에서 읽은 말투로 아이들이 스티븐의 억울함을 장난스레 선포한다."
+  },
+  {
+   "w": "몬테크리스토 백작",
+   "ch": 5,
+   "ok": true,
+   "basis": "pg.txt 2426 ‘that dark avenger’",
+   "fix": null
+  },
+  {
+   "w": "A.M.D.G.",
+   "ch": 5,
+   "ok": false,
+   "basis": "pg.txt 2704; https://jesuitinstitute.org/Pages/AMDGtoLDS.htm (84자, 라틴어 원어 표기)",
+   "fix": "예수회 표어 ‘하느님의 더 큰 영광을 위하여’의 라틴어 머리글자. 스티븐은 버릇대로 공책 첫머리에 이렇게 썼다."
+  },
+  {
+   "w": "L.D.S.",
+   "ch": 5,
+   "ok": false,
+   "basis": "pg.txt 2732; https://jesuitinstitute.org/Pages/AMDGtoLDS.htm (89자, 라틴어 원어 표기)",
+   "fix": "‘하느님께 언제나 찬미를’이라는 라틴어 머리글자. 예수회 학교에서 글 끝에 적던 것으로, 첫머리의 A.M.D.G.와 짝을 이룬다."
+  },
+  {
+   "w": "관구장",
+   "ch": 6,
+   "ok": true,
+   "basis": "pg.txt 2750, 2786",
+   "fix": null
+  },
+  {
+   "w": "크리스천 브러더스",
+   "ch": 6,
+   "ok": true,
+   "basis": "pg.txt 2753-2756; https://en.wikipedia.org/wiki/Congregation_of_Christian_Brothers (11장 풀이 ‘그리스도 형제회’와 이름이 다름 → 통일 필요, D_facts.md)",
+   "fix": null
+  },
+  {
+   "w": "성령강림절",
+   "ch": 6,
+   "ok": true,
+   "basis": "pg.txt 2820 (Whitsuntide play), 2850 (club swinging)",
+   "fix": null
+  },
+  {
+   "w": "콘피테오르",
+   "ch": 6,
+   "ok": true,
+   "basis": "pg.txt 3020",
+   "fix": null
+  },
+  {
+   "w": "헤런",
+   "ch": 6,
+   "ok": false,
+   "basis": "원전 Heron 대목 (영어 낱말 heron 원어 표기)",
+   "fix": "헤런이라는 이름은 영어로 ‘왜가리’라는 뜻이다. 스티븐은 친구가 새 이름에 새 얼굴까지 가졌다고 여긴다."
+  },
+  {
+   "w": "코크",
+   "ch": 7,
+   "ok": true,
+   "basis": "pg.txt 3399 (auction) 및 코크 대목",
+   "fix": null
+  },
+  {
+   "w": "장학 상금",
+   "ch": 7,
+   "ok": false,
+   "basis": "pg.txt 3742 ‘exhibition and essay prize’ (81자, 영어 원어 표기)",
+   "fix": "시험 성적이 뛰어난 학생에게 주던 상금. 스티븐은 작문 상금과 함께 이 돈을 받아 한 철 동안 집안에 쏟아붓는다."
+  },
+  {
+   "w": "셸리",
+   "ch": 7,
+   "ok": true,
+   "basis": "pg.txt 3728-3733; https://rpo.library.utoronto.ca/content/art-thou-pale-weariness ; https://poets.org/poem/moon-fragment",
+   "fix": null
+  },
+  {
+   "w": "성모 신심회",
+   "ch": 8,
+   "ok": true,
+   "basis": "pg.txt 4021-4022",
+   "fix": null
+  },
+  {
+   "w": "피정",
+   "ch": 8,
+   "ok": true,
+   "basis": "pg.txt 4121-4140",
+   "fix": null
+  },
+  {
+   "w": "프란치스코 하비에르",
+   "ch": 8,
+   "ok": false,
+   "basis": "pg.txt 4140-4142 ‘one of the first followers of saint Ignatius’, 4194 ‘patron saint also of your college’; https://en.wikipedia.org/wiki/Francis_Xavier",
+   "fix": "예수회 창립자 이냐시오의 초기 동료 가운데 한 사람으로, 동방에 선교한 성인. 벨비디어의 수호성인이라 그의 축일 앞에 피정을 한다."
+  },
+  {
+   "w": "네 가지 마지막 일",
+   "ch": 8,
+   "ok": true,
+   "basis": "pg.txt 4218",
+   "fix": null
+  },
+  {
+   "w": "논 세르비암",
+   "ch": 9,
+   "ok": true,
+   "basis": "pg.txt 4488",
+   "fix": null
+  },
+  {
+   "w": "카푸친회",
+   "ch": 9,
+   "ok": true,
+   "basis": "pg.txt 5355; https://en.wikipedia.org/wiki/Order_of_Friars_Minor_Capuchin",
+   "fix": null
+  },
+  {
+   "w": "고해",
+   "ch": 9,
+   "ok": true,
+   "basis": "가톨릭 교리 일반 (책 8장에 먼저 나오나 장마다 첫 등장 원칙이라 문제 없음)",
+   "fix": null
+  },
+  {
+   "w": "성합",
+   "ch": 9,
+   "ok": true,
+   "basis": "pg.txt 5538, 5553",
+   "fix": null
+  },
+  {
+   "w": "연옥",
+   "ch": 10,
+   "ok": true,
+   "basis": "원작 4장 첫머리 연옥 영혼 기도 대목",
+   "fix": null
+  },
+  {
+   "w": "성소",
+   "ch": 10,
+   "ok": true,
+   "basis": "원작 4장 원장 신부 대목",
+   "fix": null
+  },
+  {
+   "w": "감실",
+   "ch": 10,
+   "ok": true,
+   "basis": "pg.txt 6086 ‘swing the thurible before the tabernacle as priest’",
+   "fix": null
+  },
+  {
+   "w": "그리스도 형제회",
+   "ch": 11,
+   "ok": false,
+   "basis": "pg.txt 6222 ‘A squad of Christian Brothers’ — 6장 ‘크리스천 브러더스’와 같은 단체인데 이름이 다름",
+   "fix": "가난한 아이들을 가르치던 아일랜드의 수사회(6장의 ‘크리스천 브러더스’). 스티븐은 그들의 소박한 신앙을 보며 자기 신앙과 견준다."
+  },
+  {
+   "w": "부스 스테파노우메노스",
+   "ch": 11,
+   "ok": false,
+   "basis": "pg.txt 6308, 6334-6337 ‘his strange name seemed to him a prophecy’; https://faculty.gvsu.edu/websterm/Portrait.htm (그리스어 원어 stephanos 표기)",
+   "fix": "그리스어로 ‘화관을 쓴 황소’. 화관을 뜻하는 그리스어에서 온 이름 스티븐을 비튼 친구들의 놀림으로, 스티븐에게는 예언처럼 들린다."
+  },
+  {
+   "w": "위대한 장인",
+   "ch": 11,
+   "ok": true,
+   "basis": "pg.txt 6387 ‘the great artificer whose name he bore’; https://en.wikipedia.org/wiki/Daedalus",
+   "fix": null
+  },
+  {
+   "w": "헐링",
+   "ch": 12,
+   "ok": true,
+   "basis": "pg.txt 6814, 7698; https://en.wikipedia.org/wiki/Hurling",
+   "fix": null
+  },
+  {
+   "w": "턴디시",
+   "ch": 12,
+   "ok": false,
+   "basis": "pg.txt 7082-7094; 9839 (일기는 14장 → 12장 풀이에서 미리 말함)",
+   "fix": "깔때기를 가리키는 낱말. 영국인 신부는 처음 듣는다며 아일랜드에서만 쓰는 말로 여긴다."
+  },
+  {
+   "w": "국민 시인",
+   "ch": 12,
+   "ok": true,
+   "basis": "pg.txt 6749; https://buildingsofireland.ie/buildings-search/building/50020371/thomas-moore-statue-college-street-dublin-2-dublin (칼리지 거리, 트리니티 칼리지 바로 북쪽)",
+   "fix": null
+  },
+  {
+   "w": "청원서",
+   "ch": 13,
+   "ok": true,
+   "basis": "pg.txt 7442, 7685; https://avalon.law.yale.edu/19th_century/hag99-01.asp ; https://history.state.gov/historicaldocuments/frus1898/d481 (1898.8.24 칙서)",
+   "fix": null
+  },
+  {
+   "w": "톤",
+   "ch": 13,
+   "ok": true,
+   "basis": "pg.txt 7753; https://en.wikipedia.org/wiki/Theobald_Wolfe_Tone",
+   "fix": null
+  },
+  {
+   "w": "빌라넬",
+   "ch": 13,
+   "ok": true,
+   "basis": "pg.txt 8354, 8393; https://en.wikipedia.org/wiki/Villanelle",
+   "fix": null
+  },
+  {
+   "w": "세라핌",
+   "ch": 13,
+   "ok": false,
+   "basis": "pg.txt 8349 ‘Lure of the fallen seraphim’; https://en.wikipedia.org/wiki/Seraph (성경 이사야 6장에 나오나 ‘가장 높은 품계’는 중세 신학의 위계)",
+   "fix": "이사야서에 나오는 불타는 천사. 뒷날 신학은 천사 가운데 가장 높은 품계로 쳤다. 스티븐의 시에서 그녀는 타락한 세라핌을 꾀는 존재다."
+  },
+  {
+   "w": "부활절 의무",
+   "ch": 14,
+   "ok": true,
+   "basis": "pg.txt 9247; https://en.wikipedia.org/wiki/Precepts_of_the_Church ; https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_3/ii_the_precepts_of_the_church.html",
+   "fix": null
+  },
+  {
+   "w": "나는 섬기지 않겠다",
+   "ch": 14,
+   "ok": false,
+   "basis": "pg.txt 4488 (설교), 크랜리 대목 ‘That remark was made before’. ‘3장’은 원작 장 번호라 이 책(9장)과 어긋남, 라틴어 원어 표기",
+   "fix": "9장 피정 설교에서 신부가 하느님께 맞선 루시퍼의 말로 들려준 바로 그 말. 크랜리가 전에도 누가 한 말이라고 받는 까닭이다."
+  },
+  {
+   "w": "토머스 내시",
+   "ch": 14,
+   "ok": true,
+   "basis": "pg.txt 9020-9022 ‘He had not even remembered rightly Nash’s line’; https://en.wikipedia.org/wiki/Summer%27s_Last_Will_and_Testament",
+   "fix": null
+  },
+  {
+   "w": "늙은 장인",
+   "ch": 14,
+   "ok": true,
+   "basis": "pg.txt 9896; https://en.wikipedia.org/wiki/Daedalus",
+   "fix": null
+  }
+ ],
+ "_note2": "2026-12-12: 이 표는 고치기 전 원고(첫 조립본)를 사실 검수한 기록이다. ok:false 항목의 fix는 집필자·조율이 반영했고(턴디시는 14장 일기를 미리 말하지 않게, 그리스도 형제회 풀이는 크리스천 브러더스로 합쳐 지움, 트리에스테는 당시 오스트리아-헝가리), 최종 문장은 app/book-portrait.js에 있다."
+}
