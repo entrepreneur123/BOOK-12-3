@@ -1,0 +1,173 @@
+[
+ {
+  "id": "ur1000",
+  "at": 0,
+  "to": 0,
+  "alt": "늦가을 아침, 횃불처럼 물든 활엽수와 김 오르는 강가를 홀로 걷는 핏기 없는 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Deep autumn, cool morning. Black fir forests with scattered deciduous trees glowing yellow and red like torches; thick mist in the ravines; the river steaming in the morning chill. Small in the landscape, {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] [state: paler, an ex-seminarian] walks alone along a field path. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Aus den schwarzen Tannenwäldern leuchteten die vereinzelten Laubbäume gelb und rot wie Fackeln, die Schluchten hatten schon starke Nebel und der Fluß dampfte morgens in der Kühle« »der blasse Exseminarist«"
+ },
+ {
+  "id": "ur1001",
+  "at": 1,
+  "to": 1,
+  "alt": "방앗간 앞마당의 초록 압착기들과 사과 더미, 리제가 내민 잔을 받는 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn, clear autumn sun. The forecourt of the lower mill: large and small cider presses mostly painted green, carts, baskets and sacks of apples, tubs, vats, barrels, mounds of brown pomace, wooden levers, wheelbarrows, a light-green river beyond. Thick golden-red streams of sweet new cider run from spouts into tubs. {{liese}} hands a small cup to {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded], who arrives shy. Further on, {{flaig}} stands at his small rented press. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Auf dem Vorplatz der Mühle standen große und kleine Mostkeltern« »Die meisten waren grün lackiert« »Aus den Röhren floß in dickem Strahl der süße junge Most, rotgelb« »gleich an der ersten Presse wurde ihm ein Becher entgegengestreckt und zwar von Nascholds Liese« »In der untern Mühle hatte auch der Schuhmacher Flaig eine kleine Presse gemietet«"
+ },
+ {
+  "id": "ur1002",
+  "at": 2,
+  "to": 2,
+  "alt": "파란 치마의 에마가 웃으며 다가오고, 플라이크가 조카를 소개하자 움츠러드는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn afternoon sun at the mill forecourt by Flaig's green cider press. {{emma}} arrives laughing; {{flaig}} gestures toward her, introducing his niece. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] stands by the press, suddenly shy and withdrawn, looking away. Only these three. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»da kam ein Mädchen in einem blauen Rock daher, lachte den Flaig und seinen Lehrbuben an« »das ist meine Nichte aus Heilbronn« »die Fühler einzog und sich verkroch«"
+ },
+ {
+  "id": "ur1003",
+  "at": 3,
+  "to": 3,
+  "alt": "압착기 지렛대를 사이에 두고 장난으로 맞서 버티며 깔깔 웃는 에마와 고개 든 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn sun, the green cider press. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] holds the long wooden lever of the press and looks up, surprised; on the other side {{emma}} leans against the lever for fun, laughing brightly. A tub and a half-full drinking glass at the press. Only the two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»da gab ihm Flaig den Hebel in die Hand« »Sie hatte sich zum Spaß dagegen gestemmt« »gab ihm das halbvolle Glas herüber«"
+ },
+ {
+  "id": "ur1004",
+  "at": 4,
+  "to": 4,
+  "alt": "통에 떨어진 잔을 주우려 몸을 굽힌 에마, 압착기 나사를 붙든 창백한 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn sun at the press. {{emma}} bends over the edge of the wooden tub to pick up a dropped glass, flushed red from bending, loose curls at her brown nape; {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] has turned pale and holds on to the big screw of the press. Only the two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»ließ sie das Trinkglas in den Zuber fallen und bückte sich danach« »sie vom Bücken ganz rot geworden war« »so daß er sich an der Preßschraube festhalten mußte« »im Schatten loser, krauser Löckchen«"
+ },
+ {
+  "id": "ur1005",
+  "at": 5,
+  "to": 5,
+  "alt": "높고 푸른 가을 하늘 아래 강과 하얀 보(洑)를 지나 집으로 돌아가는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn late afternoon, the sky higher, more beautiful and more longingly blue than ever. The river a pure green-blue mirror, a dazzling white rushing weir, sparrows fat from the pomace darting across the sky. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] walks home along the river, small in the view. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die von den Trebern feist gewordenen Sperlinge schossen lärmend durch den Himmel, der noch nie so hoch und schön und so sehnsüchtig blau gewesen war. Niemals hatte der Fluß einen so reinen, grünblauen, lachenden Spiegel gehabt, noch ein so blendend weißes, brausendes Wehr«"
+ },
+ {
+  "id": "ur1006",
+  "at": 6,
+  "to": 6,
+  "alt": "어두운 밤, 낮은 뜰 울타리 너머로 내민 에마의 손을 뺨에 대는 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn night, dark and cool. Behind the shoemaker's little house: a lit living-room window and a small dark side window; a dark garden; a low wooden lattice fence. {{emma}} stands on the garden side, holding her hand out over the fence; {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] on the outside presses her hand to his cheek. Only the two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er schlich sich hinter das Haus und konnte nun vom Gartenzaun aus in die erleuchtete Wohnstube hineinsehen« »nur der niedrige Zaun dazwischen« »Sie streckte ihm ihre Hand über den Zaun weg hin« »legte er sie an seine Wange«"
+ },
+ {
+  "id": "ur1007",
+  "at": 7,
+  "to": 7,
+  "alt": "맑은 금빛 아침, 보랏빛 과꽃 핀 뜰에서 큰 전나무 줄기에 기대 흐느끼는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A clear golden autumn morning in the small Giebenrath garden: violet asters, the last flowers, standing bright in the sun; withered twigs and bare tendrils in warm light; two fir trees. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] leans against the rough trunk of the big red fir, sobbing, seen from the side or behind. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Es war ein heiter goldiger Tag« »Er sah violette Astern, die allerletzten Blumen des Gartens« »daß er sich an den rauhen Stamm der großen Rottanne lehnte und in ein hoffnungsloses Schluchzen ausbrach«"
+ },
+ {
+  "id": "ur1008",
+  "at": 8,
+  "to": 8,
+  "alt": "별빛 밤, 다리 난간에 지쳐 앉아 교각에 부딪는 강물 소리를 듣는 한스",
+  "tr": "dark",
+  "fx": "stars",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn night: pale houses left and right, above them ridges, fir-tree tips, night-blackness and large still stars. On the stone bridge {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] sits on the parapet, exhausted, listening to the water rubbing at the piers and roaring at the weir; gardens, pale houses, lanterns and stars mirrored in the water. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er sah blasse Häuser links und rechts, in der Höhe darüber Bergrücken, Tannenspitzen, Nachtschwärze und große, ruhende Sterne« »sah im Wasser Gärten, blasse Häuser, Nachtschwärze, Laternen und Sterne gespiegelt« »Er setzte sich auf die Brüstung«"
+ }
+]

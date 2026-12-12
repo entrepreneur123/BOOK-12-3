@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ur0700",
+  "at": 0,
+  "to": 0,
+  "alt": "겨울 강의실, 나란히 앉은 한스와 하일너를 수상쩍게 보는 선생들",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Winter daylight in a classroom. {{hans}} {{hans_seminar}} and {{heilner}} sit side by side at a bench, apart from the others; two teachers in black frock coats look at them askance with suspicion. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die Lehrer aber sahen mit Schrecken den bisherigen tadellosen Schüler Giebenrath in ein problematisches Wesen verwandelt und dem schlimmen Einfluß des verdächtigen Heilner unterlegen.«"
+ },
+ {
+  "id": "ur0701",
+  "at": 1,
+  "to": 1,
+  "alt": "옛 수도원장 거처의 내닫이창 방, 수줍게 들어서는 한스와 맞는 원장",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Winter afternoon light through the bay of an oriel window. {{ephorus_study}} {{ephorus}} rises to greet {{hans}} {{hans_seminar}}, who enters shyly, and presses his hand warmly in the role of a fatherly friend. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er ließ ihn auf sein Amtszimmer rufen, die schöne malerische Erkerstube der alten Abtswohnung« »nachdem er dem schüchtern eingetretenen Jungen kräftig die Hand gedrückt hatte« »Die Rolle des väterlichen Freundes«"
+ },
+ {
+  "id": "ur0702",
+  "at": 2,
+  "to": 2,
+  "alt": "원장이 내민 오른손에 손을 얹는 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "The same oriel room. {{ephorus}}, seated, looks at {{hans}} {{hans_seminar}} with grave mildness and holds out his right hand; Hans lays his hand in it. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Hans legte seine Hand in die ausgestreckte Rechte des Gewaltigen, der ihn mit ernster Milde anblickte.«"
+ },
+ {
+  "id": "ur0703",
+  "at": 3,
+  "to": 3,
+  "alt": "이른 아침 등불 아래 히브리어 문법과 씨름하는 마른 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Early morning before the others rise, still dark outside, a single lamp at Hans's desk in the study room. {{hans}} {{hans_gaunt}} wrestles with a Hebrew grammar and a Greek New Testament lying open beside it. Draw only the people and things named here; no other people.",
+  "check": "예수의 환상은 그리지 않는다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»zwang er sich morgens eine Stunde früher aufzustehen und rang namentlich mit der hebräischen Grammatik wie mit einem Feinde« »beim Lesen der Evangelien im griechischen Texte« »die Augen lagen tiefer, das Gesicht war von ungesunder Farbe«"
+ },
+ {
+  "id": "ur0704",
+  "at": 4,
+  "to": 4,
+  "alt": "리비우스 시간, 눈을 반쯤 감고 앉아 일어나지 않는 한스와 소리치는 교수",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Daytime in the lecture room: benches, a lectern and a blackboard, a large wooden compass and a set square hanging on the wall. {{hans}} {{hans_gaunt}} sits upright in his bench, head slightly bowed, eyes half closed; his bench neighbour nudges him; a professor in a dark frock coat calls out to him angrily from the lectern; the {{seminarists}} squint at Hans curiously. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er saß aufrecht in der Bank, hatte den Kopf ein wenig gesenkt und die Augen halb geschlossen« »daß sein Banknachbar ihn heftig anstieß« »Bänke, Katheder und Tafel standen da wie immer, an der Wand hing der große hölzerne Zirkel und der Reißwinkel« »viele von ihnen schielten neugierig und frech zu ihm herüber«"
+ },
+ {
+  "id": "ur0705",
+  "at": 5,
+  "to": 5,
+  "alt": "이른 봄, 새싹이 번지는 둥근 언덕을 홀로 걷는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.55
+  ],
+  "shots": {},
+  "scene": "Beginning of spring, an early afternoon. Over round, beautifully vaulted hills the sprouting green runs like a thin, light wave; the trees are losing their brown winter network in young leaves, a flowing sea of living green. {{hans}} {{hans_gaunt}} walks alone and slowly through the fields, small in the wide landscape. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»So ging Hans stets allein« »Es war Frühlingsbeginn. Über die runden, schöngewölbten Hügel lief wie eine dünne, lichte Welle das keimende Grün, die Bäume legten ihre Wintergestalt, das braune Netzwerk mit den scharfen Umrissen, ab«"
+ },
+ {
+  "id": "ur0706",
+  "at": 6,
+  "to": 6,
+  "alt": "봄밤, 덤불에 누워 나뭇가지 사이로 별과 흘러가는 구름을 보는 하일너",
+  "tr": "dark",
+  "fx": "stars",
+  "amb": "wind",
+  "f": [
+   0.5,
+   0.4
+  ],
+  "shots": {},
+  "scene": "Night in early spring, cold; a small wood miles from the monastery. {{heilner}} lies on the ground among the trees, a piece of bread in his hand, looking up through the still spring-light thin branches at the black night sky, stars and fast-sailing clouds. Draw only the people and things named here; no other people.",
+  "check": "amb wind: 빠르게 흐르는 구름.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Um dieselben Stunden lag Heilner ein paar Meilen entfernt in einem Gehölz. Er fror« »hatte in Knittlingen Brot gekauft und nahm nun zuweilen einen Bissen davon, während er durch das noch frühlinghaft lichte Gezweige Nachtschwärze, Sterne und schnellsegelnde Wolken beschaute.«"
+ },
+ {
+  "id": "ur0707",
+  "at": 7,
+  "to": 7,
+  "alt": "저녁, 수도원 문 앞에서 아버지와 떠나는 하일너와 악수하는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Spring evening in the old monastery courtyard. {{heilner}}, his head held high, is leaving with {{heilner_father}}; he shakes hands with {{hans}} {{hans_gaunt}} in farewell. Draw only the people and things named here; no other people.",
+  "check": "작별한 자리는 원문에 없음 — 수도원 마당으로 둔다.",
+  "w": 1280,
+  "h": 853,
+  "src": "»Er wurde in Schanden entlassen und reiste abends mit seinem Vater auf Nichtwiederkommen ab. Von seinem Freund Giebenrath hatte er nur durch einen Händedruck Abschied nehmen können.« »Er trug aber den Kopf hoch«"
+ }
+]

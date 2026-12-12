@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ur1100",
+  "at": 0,
+  "to": 0,
+  "alt": "아버지의 압착기 곁, 검은 빵 조각을 쥔 플라이크네 아이 둘과 사과즙 통을 들여다보는 한스",
+  "tr": "dark",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn day, cider pressing. {{father}} works the cider press with dignity and noise; {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] helps, staring into the cider tub. Two of the shoemaker's small children stand by with enormous pieces of black bread in their fists and one small tasting glass between them. Only these four. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Herr Giebenrath hantierte mit Würde und Geräusch an der Mostpresse und Hans half mit. Von den Schusterskindern waren zwei der Einladung gefolgt ... führten gemeinsam ein kleines Probiergläschen und trugen ungeheure Stücke Schwarzbrot in der Faust« »starrte in den Mostkübel«"
+ },
+ {
+  "id": "ur1101",
+  "at": 1,
+  "to": 1,
+  "alt": "불 꺼진 방, 밤 늦도록 홀로 앉아 있는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn night, ten or eleven o'clock. Hans's small room in the Giebenrath house, no lamp lit; only faint night light from the window. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] sits alone on the edge of his bed in the dark. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Nach dem Nachtessen saß Hans in seiner Stube allein. Es wurde zehn Uhr und elf Uhr, er machte kein Licht.«"
+ },
+ {
+  "id": "ur1102",
+  "at": 2,
+  "to": 2,
+  "alt": "새로 산 푸른 아마포 작업복과 푸른 모자를 입어 보고 어색해하는 한스",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Autumn, daylight indoors in the plain Giebenrath parlour. {{hans}} [state hans_apprentice: thin pale youth in a brand-new blue linen work suit and a blue half-woollen cap, hands blackened] [first time wearing it, everything stiff and new, hands still clean] tries on the new suit and cap, looking down at himself, feeling changed and rather ridiculous. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Vater kaufte ihm einen blauen Leinenanzug und eine blaue, halbwollene Mütze, er probierte das Zeug an und kam sich in der Schlosseruniform verändert und ziemlich lächerlich vor«"
+ },
+ {
+  "id": "ur1103",
+  "at": 3,
+  "to": 3,
+  "alt": "벨벳빛 먼 산, 금빛 밤나무, 담 위의 자줏빛 담쟁이 사이로 홀로 쏘다니는 한스",
+  "tr": "slide",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "A most beautiful autumn, soft sun: the distant mountains a deep velvet blue, chestnut trees glowing golden yellow, purple wild vine hanging over walls and fences of the little town. {{hans}} [state hans_home: thin and weakened, pale narrow boyish face, plain everyday clothes of a small-town Swabian boy around 1900, bareheaded] walks restlessly alone along a lane, small in the view. Only he. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Die ferneren Berge nahmen ein tiefes Sammetblau an, die Kastanienbäume leuchteten goldgelb und über Mauern und Zäune hing purpurn das wilde Weinlaub herab« »Hans war ruhelos vor sich selber auf der Flucht«"
+ },
+ {
+  "id": "ur1104",
+  "at": 4,
+  "to": 4,
+  "alt": "아침의 작업장, 모루에서 쇠를 다듬는 마이스터와 앞메를 휘두르는 직인, 문가에 선 새 작업복의 한스",
+  "tr": "push",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Friday, early autumn morning, light through the wide-open door. Schuler's mechanic's workshop: at the forge {{schuler}} shapes a red-hot piece of iron on the anvil with tongs and a hand hammer while a journeyman swings the heavy sledgehammer; overhead fast belts drive lathes, a grinding stone, bellows and a drill (water power). At the long workbench blackened with oil and filings stands {{august}} [state august_apprentice] at his vice, nodding toward the door, where {{hans}} [state hans_apprentice: thin pale youth in a brand-new blue linen work suit and a blue half-woollen cap, hands blackened] [suit still brand-new] waits shyly. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Der Meister war gerade am Schmieden. Er hatte ein Stück rotwarmes Eisen auf dem Ambos, ein Geselle führte den schweren Vorhammer« »durch die weit offenstehende Türe« »An der Decke surrten rasche Riemen« »August nickte seinem eintretenden Kameraden zu und bedeutete ihm, er solle an der Türe warten«"
+ },
+ {
+  "id": "ur1105",
+  "at": 5,
+  "to": 5,
+  "alt": "맨 뒤 바이스에 거친 톱니바퀴를 물리고 한스에게 헌 줄을 건네는 마이스터, 못에 걸린 한스의 모자",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Morning in the workshop, at the rearmost vice of the long workbench. {{schuler}} has clamped a rough cast-iron gear wheel in the vice and hands an old file to {{hans}} [state hans_apprentice: thin pale youth in a brand-new blue linen work suit and a blue half-woollen cap, hands blackened]; Hans's blue cap hangs on a nail on the wall. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Da hängst du deine Kappe auf« »führte er ihn vor den hintersten Schraubstock« »zog ein gußeisernes Zahnrädchen hervor« »Er spannte das Rad in den Schraubstock, nahm eine alte Feile her«"
+ },
+ {
+  "id": "ur1106",
+  "at": 6,
+  "to": 6,
+  "alt": "바이스 앞에서 톱니바퀴를 줄질하는 한스의 검어진 손, 돌아가는 벨트와 바퀴",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Late morning in the workshop. {{hans}} [state hans_apprentice: thin pale youth in a brand-new blue linen work suit and a blue half-woollen cap, hands blackened] [hands already black, the suit still absurdly new and blue] files the cast-iron gear wheel in his vice with an old file; nearby the oldest journeyman takes a hair-thin shining shaving off a steel pin on the whirring lathe, in black patched work clothes. Belts and wheels turning overhead. Only these two. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Mit Genugtuung nahm Hans wahr, daß seine Hände schon ganz schwarz waren« »neben den schwarzen und geflickten Monturen der anderen lächerlich neu und blau« »der Geselle einen haardünnen, glänzenden Span davon abnahm«"
+ },
+ {
+  "id": "ur1107",
+  "at": 7,
+  "to": 7,
+  "alt": "점심때 거리, 서둘러 걷는 작업복의 한스와 뒤따라오며 놀리는 옛 동창 상점 견습생 둘",
+  "tr": "fade",
+  "fx": "",
+  "amb": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "shots": {},
+  "scene": "Noon, autumn sun, a street of the little town. {{hans}} [state hans_apprentice: thin pale youth in a brand-new blue linen work suit and a blue half-woollen cap, hands blackened] [hands black and reddened] walks quickly ahead; behind him two former schoolmates, shop apprentices in neat clerks' clothes, follow and laugh at him. Only these three. Draw only the people and things named here; no other people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "src": "»Zwei Kaufmannsstifte, frühere Schulkameraden von ihm, gingen auf der Straße hinter ihm her und lachten ihn aus. »Landesexamenschlosser!« rief einer. Er ging schneller.«"
+ }
+]
