@@ -1,0 +1,519 @@
+{
+ "_note": "『아들과 연인』 인물·장소·소품 고정 묘사(2026-12-12, 명세 세션). 1권(PART ONE, I~VI장)과 2권이 함께 쓴다. 삽화 프롬프트(sources/ill/spec/의 scene)에 en을 글자 그대로 되풀이한다. en=프롬프트에 붙이는 묘사, src=원전 근거(영어 원문 인용, 행 번호는 Project Gutenberg #217 원문 pg217.txt 줄 번호; PART ONE = 71~7276행), chosen=원전에 없어 같은 사람으로 보이게 정한 것. 얼굴은 모두 평범하고 단순하게(미화 금지). 연대는 원작이 숫자로 못 박지 않아(‘some sixty years ago’ 89행처럼 서술 시점 기준만 있음) ‘1870~1890년대 노팅엄셔 탄광촌’ 노동계급 옷차림으로 둔다. 2권(PART TWO)에서 새로 나오는 인물·장소는 2권 세션이 덧붙인다. periods = 장마다 나이·때(원전이 말하는 상대 연도만), places = 반복 장소, props = 반복 소품과 그 상태 규칙(rule).",
+ "gertrude_young": {
+  "en": "Gertrude Coppard as a young woman of about twenty-three, rather small and delicate but of resolute bearing, holding her head erect, with a large, broad brow, dropping bunches of brown silk curls that show copper and gold where the sun catches them, very straight, clear blue eyes and fine hands; in a subdued dark blue silk dress with a silver chain of silver scallops and a heavy brooch of twisted gold as her only ornaments; her features plain and simply drawn",
+  "src": "‘In her person she was rather small and delicate, with a large brow, and dropping bunches of brown silk curls. Her blue eyes were very straight, honest, and searching. She had the beautiful hands of the Coppards. Her dress was always subdued. She wore dark blue silk, with a peculiar silver chain of silver scallops. This, and a heavy brooch of twisted gold, was her only ornament.’(469–474), ‘the Coppards’ clear, defiant blue eyes and their broad brow’(385–386), ‘as bright as copper and gold, as red as burnt copper … Your mother calls it mouse-colour’(405–407), ‘She held her head erect’(424), 23세(449)",
+  "chosen": "1장 회상(크리스마스 파티, 449~563). 19세 존 필드 장면(393~432, 포도 덩굴 아래)도 같은 묘사로 ‘about nineteen’만 바꿔 씀. 그 장면의 옷은 원전에 없어 ‘a plain light summer dress’로 정함."
+ },
+ "mrs_morel": {
+  "en": "Mrs. Morel at thirty-one, a rather small woman of delicate build but resolute bearing, with a broad brow, clear blue eyes, a small fine nose and brown hair taken straight back from her forehead, in a plain dark stuff dress with a long apron; out of doors a little black bonnet and a black cloak; her features plain and simply drawn",
+  "src": "‘She was thirty-one years old … A rather small woman, of delicate mould but resolute bearing’(147–149), ‘in her little black bonnet and her cloak’(233), ‘Putting her apron over her head’(1241), ‘She was small, with her hair taken straight back from her forehead. She had a quiet air of authority’(2697–2698), ‘her small, fine nose’(2834)",
+  "chosen": "1~3장(보텀스 시절). 집안 옷(짙은 무지 모직 원피스·긴 앞치마)은 정함. 1장은 셋째 아이를 밴 몸(149–150, ‘heavily pregnant’를 더함). 2장 서랍에 맞은 뒤 왼쪽 이마에 붉은 좁은 갱 목도리를 감은 모습(1955, 2026–2028)은 그 문단에만."
+ },
+ "mrs_morel_later": {
+  "en": "Mrs. Morel in her forties, a small woman with a still face, her mouth closed tight, her nose the smallest bit on one side, quick, warm blue eyes that look young, long fine brown hair touched with grey drawn straight back, small work-hardened hands and surprisingly strong arms; at home a plain dark dress and a coarse apron; going out, a nubbly little black bonnet trimmed with black lace and a bit of jet, tied under the chin, a black costume, old black kid gloves and a string bag; her features plain and simply drawn",
+  "src": "‘Her still face, with the mouth closed tight from suffering and disillusion and self-denial, and her nose the smallest bit on one side, and her blue eyes so young, quick, and warm’(3336–3339), ‘She was a little woman, in a bonnet and a black costume … now was reduced to black lace and a bit of jet … tied the strings of the black bonnet valiantly under her chin’(3735–3750), ‘She had very handsome, strong arms, rather surprising on a smallish woman’(4294–4295), ‘her long brown hair, that was fine as silk, and was touched now with grey’(4316–4317), ‘her small, work-hardened hands’(4352), ‘her hands in their old black kid gloves’(4650), ‘her bulging string bag’(4335), ‘upon her coarse apron … put on a black apron’(7173–7174)",
+  "chosen": "4~6장(스카질 가 시절). 나이(40대)는 정함(원전은 숫자 없음; 1장 31세 + 아이들 나이로 추정). 저녁에는 검은 앞치마로 갈아입음(7174). 6장 끝 슬픔 장면은 mrs_morel_grief."
+ },
+ "mrs_morel_outing": {
+  "en": "Mrs. Morel dressed for an outing: her Sunday black bonnet with a black veil, or a new white cotton blouse with a little sprig of heliotrope and black, a dark skirt, dainty kid boots, carrying a slim umbrella with gold on its pale handle; her features plain and simply drawn",
+  "src": "‘She had on her Sunday bonnet and a black veil’(4728), ‘she pushed up her veil’(4784), ‘The blouse was white, with a little sprig of heliotrope and black’(6242), ‘They were kid boots at eight shillings a pair’(6201), ‘the umbrella William had given her’(6257), ‘an umbrella with gold on the pale handle’(4182), ‘her best black silk blouse’(5949)",
+  "chosen": "얼굴·머리는 mrs_morel_later와 같다. 5장 조던 면접(베일 쓴 보닛)과 6장 윌리 농장 나들이(흰 블라우스·양산 대신 우산)에. 6장 크리스마스 손님맞이는 ‘her best black silk blouse’. 치마 빛깔은 정함."
+ },
+ "mrs_morel_grief": {
+  "en": "Mrs. Morel after her eldest son's death, small, white-faced and mute, sitting with her hands folded in her lap upon a coarse apron, her mouth shut tight, looking blankly in front of her; her features plain and simply drawn",
+  "src": "‘In the house she was the same—small, white, and mute’(7057), ‘her hands folded on her lap’(7063–7064), ‘with hands folded in her lap upon her coarse apron … his mother sat looking blankly in front of her, her mouth shut tight’(7173–7176), 런던 길 ‘A small figure in her black bonnet’(6904)",
+  "chosen": "6장 끝(윌리엄 죽음 뒤)에만. 머리·얼굴은 mrs_morel_later."
+ },
+ "walter_young": {
+  "en": "Walter Morel at twenty-seven, a young miner, well set-up, erect and very smart, with wavy black hair that shines, a vigorous black beard that has never been shaved, ruddy cheeks and a red, moist mouth often open in a hearty laugh, dancing lightly; in his best dark frock-coat with a white shirt; his features plain and simply drawn",
+  "src": "‘Morel was then twenty-seven years old. He was well set-up, erect, and very smart. He had wavy black hair that shone again, and a vigorous black beard that had never been shaved. His cheeks were ruddy, and his red, moist mouth was noticeable because he laughed so often and so heartily.’(450–454), ‘his face the flower of his body, ruddy, with tumbled black hair’(484–485), ‘the frock-coat he was married in’(600–601), ‘wore the blue ribbon of a tee-totaller’(568)",
+  "chosen": "1장 회상(크리스마스 파티·신혼)에만. 프록코트는 결혼식 옷(600)이라 파티에도 입힌 것으로 정함. 신혼 무렵에는 옷깃에 금주 서약의 작은 파란 리본(568)을 단다."
+ },
+ "walter": {
+  "en": "Walter Morel as a miner in his mid-thirties, still a good-looking man, not stout, with black, wavy hair, a large black moustache, narrow black eyebrows and a ruddy, rather inflamed face; at home in his shirt-sleeves rolled up, his waistcoat hanging open and a scarf round his neck; on Sundays a turn-down collar, a black bow and a black tail-coat; his features plain and simply drawn",
+  "src": "‘He was still a good-looking man, with black, wavy hair, and a large black moustache. His face was perhaps too much inflamed’(934–935), ‘his sleeves rolled up, his waistcoat hanging open’(933), ‘he preferred to go out with a scarf round his neck … He put on a turn-down collar, a black bow, and wore his Sunday tail-coat’(956–962), ‘His cheeks were very red and very shiny above his black moustache’(334–335), ‘His narrow black eyebrows’(1285), ‘He never grew in the least stout’(1307–1308)",
+  "chosen": "1~3장. 젊을 때의 턱수염은 이 무렵 말하지 않고 콧수염만 말하므로(335, 935, 1592, 1724) 턱은 깎은 것으로 정함. 나이(30대 중반)는 아내 31세(147)와 결혼 때 27세(450)에서 정함."
+ },
+ "walter_pit": {
+  "en": "Walter Morel come up from the pit: his face black with coal dust and smeared with sweat, his mouth very red in the black face under a great black moustache, a dirty woollen scarf round his throat, a thick flannel pit-singlet cut low at the neck with short sleeves, patched moleskin pit-trousers, great heavy boots, a coat with a big pocket for his snap-bag and tin bottle; his features plain and simply drawn",
+  "src": "‘His face was black, and smeared with sweat. His singlet had dried again, soaking the dirt in. He had a dirty woollen scarf round his throat.’(1611–1613), ‘his great moustache thrust forward, his mouth very red in his black face’(1736–1737), ‘his pit-singlet, a vest of thick flannel cut low round the neck, and with short sleeves like a chemise’(1350–1352), ‘He tied a scarf round his neck, put on his great, heavy boots, his coat, with the big pocket, that carried his snap-bag and his bottle of tea’(1375–1377), ‘great patches on his moleskin pit trousers’(3217), ‘a red, narrow scarf’(2027)",
+  "chosen": "갱 안·갱 밖 출퇴근 장면 모두. 갱에서 오는 길에는 코트를 입는다. 나이에 따라 얼굴은 walter 또는 walter_older를 쓰고 이 옷만 바꾼다. 모자는 원전에 없어 ‘a soft cloth cap’으로 정함."
+ },
+ "walter_older": {
+  "en": "Walter Morel as an ageing miner in his fifties, hard-muscled but shrunken and mean-looking, a small head with black hair slightly soiled with grey, a large black moustache, a dirty, inflamed face with a fleshy nose and thin, paltry brows, walking slightly lame; at home in shirt-sleeves and waistcoat, smoking thick twist tobacco in a short clay pipe; on Sundays a worn dark Sunday suit; his features plain and simply drawn",
+  "src": "‘The collier’s small, mean head, with its black hair slightly soiled with grey, lay on the bare arms, and the face, dirty and inflamed, with a fleshy nose and thin, paltry brows’(3138–3141), ‘Morel was hard-muscled’(2954), ‘His body … shrank … to get mean and rather despicable … the mean-looking elderly man’(5764–5768), ‘He was slightly lame from an accident’(7014), ‘smoking his thick twist tobacco’(5947), ‘the sharp “pop” of his lips as he let out the smoke’(2348–2349), ‘standing in his Sunday suit’(6079)",
+  "chosen": "4~6장. 나이(50대)는 정함. 짧은 사기 파이프(clay pipe)는 원전에 파이프라는 말이 없어 정함(담배를 피운다는 것만 있음). 다리를 저는 것은 5장 사고(4356–4357) 뒤부터."
+ },
+ "george_coppard": {
+  "en": "George Coppard, Gertrude's father, an engineer and dockyard foreman, a large, handsome, haughty man with fair skin and blue eyes, proud in his bearing, in a dark frock-coat and waistcoat; his features plain and simply drawn",
+  "src": "‘Her father, George Coppard, was an engineer—a large, handsome, haughty man, proud of his fair skin and blue eyes, but more proud still of his integrity.’(376–378), ‘foreman of the engineers in the dockyard at Sheerness’(383), ‘proud in his bearing, handsome, and rather bitter’(487–488)",
+  "chosen": "1장 회상에만(나오더라도 배경). 옷·나이(50대)는 정함."
+ },
+ "john_field": {
+  "en": "John Field at about twenty, a well-to-do tradesman's son with bright eyes, rather timid, in a respectable dark suit; his features plain and simply drawn",
+  "src": "‘He was the son of a well-to-do tradesman, had been to college in London’(394–396), ‘She had met his brilliant eyes’(409), ‘He was rather timid before her’(424)",
+  "chosen": "1장 회상(포도 덩굴 아래)만. 머리 빛깔·생김새는 원전에 없어 그리지 않음, 옷(짙은 양복)만 정함."
+ },
+ "william_baby": {
+  "en": "William Morel as a pretty one-year-old with dark gold ringlets and dark-blue eyes, in a little white hat curled with an ostrich feather and a white coat; his features plain and simply drawn",
+  "src": "‘a beautiful child, with dark gold ringlets, and dark-blue eyes which changed gradually to a clear grey’(733–735), ‘with his little white hat curled with an ostrich feather, and his white coat … the twining wisps of hair clustering round his head’(767–769)",
+  "chosen": "1장. 머리를 깎인 뒤(774–777)는 ‘his hair cropped close like a sheep's, leaving an odd round head’로 바꿈. 눈빛깔은 아기 때 ‘회색으로 바뀌었다’(735)고 하나 뒤에서는 줄곧 파란 눈(170, 2614, 2967)이라 파랑으로 통일."
+ },
+ "william_boy": {
+  "en": "William Morel at seven, a very active boy, fair-haired and freckled, with something Danish or Norwegian about him and blue eyes, in a cloth cap, a short jacket, knickerbockers, dark stockings and boots; his features plain and simply drawn",
+  "src": "‘William, a boy of seven’(155–156), ‘He was a very active lad, fair-haired, freckled, with a touch of the Dane or Norwegian about him.’(162–163), ‘his blue eyes staring at her in indignation’(170), ‘rushing in with his cap on’(165)",
+  "chosen": "1~2장. 옷(재킷·반바지·스타킹)은 정함."
+ },
+ "william_youth": {
+  "en": "William Morel at about eleven to seventeen, a tall boy for his years, fair-haired, with rather rough features, real Viking blue eyes and a strong jaw, walking with long strides, his cloth cap pushed to the back of his head; in a plain jacket and a stiff white collar; his features plain and simply drawn",
+  "src": "‘William, who was a tall lad for his years, but very sensitive’(2554), 11세(2453), ‘He was a very clever boy, frank, with rather rough features and real viking blue eyes’(2613–2614), ‘who walked with long strides, sometimes frowning, often with his cap pushed jollily to the back of his head … took his strong jaw in his hand’(2693–2696), ‘to iron his collars, of which he was so proud’(2800)",
+  "chosen": "3장. 금발은 1장(163)에서 이어 씀. 4장 첫머리 아버지와 맞서는 장면(2940–2970)도 이 모습(눈 ‘blue eyes’ 2967)."
+ },
+ "william": {
+  "en": "William Morel as a young man of twenty to twenty-three, a big, raw-boned, straight and fearless-looking clerk, six feet four, with fair hair, a rugged face, blue eyes and a strong, nervous hand with glistening hairs and freckles; in a dark London suit with a high white collar, and on Sundays a frock-coat and silk hat; his features plain and simply drawn",
+  "src": "‘He was a fine fellow, big, straight, and fearless-looking’(4169), ‘William Morel, big and raw-boned’(5847), ‘He was a big, raw-boned man’(6747), ‘his rugged face’(6735), ‘his strong, nervous hand, with its glistening hairs and freckles’(6608), ‘he in his frock-coat and silk hat’(6077), ‘six feet four inches long’(7160), ‘his Gladstone bag’(4139)",
+  "chosen": "3장 끝~6장. 평상복(짙은 양복)은 정함. 23세 무렵부터는 ‘thinner now and even a bit gaunt, with a haggard look in his eyes’를 더함(6580–6581, 6865–6866). 죽기 전 턱 밑 붉은 염증(6891)은 그 문단에만."
+ },
+ "annie_child": {
+  "en": "Annie Morel as a little girl of about five to ten, a thin, quick tomboy with plain brown hair, in a pinafore over a dark frock, dark stockings and boots; her features plain and simply drawn",
+  "src": "‘Annie, who was only five’(157), ‘whining, wizzening little stick!’(198), ‘She was a tomboy and a “flybie-skybie”’(2897), ‘She raced wildly at lerky’(2900)",
+  "chosen": "원전은 애니의 생김새를 말하지 않는다. 머리 빛깔(갈색)·옷(앞치마 pinafore)은 정함. ‘wizzening little stick’(198)은 어머니의 꾸지람이라 ‘thin’ 정도로만 씀. 1~4장."
+ },
+ "annie": {
+  "en": "Annie Morel as a young woman of about seventeen to twenty, a junior teacher at the Board-school, with plain brown hair pinned up, in a plain dark blouse and skirt; her features plain and simply drawn",
+  "src": "‘Annie was now studying to be a teacher’(2762), ‘Annie was still a junior teacher in the Board-school’(5800), ‘Annie took a brass candlestick’(5883)",
+  "chosen": "생김새는 원전에 없어 모두 정함. 5~6장."
+ },
+ "paul_baby": {
+  "en": "Paul Morel as a delicate newborn baby with a lot of fine, fair, glistening hair, deep blue eyes with a heavy, steady look and a peculiar slight knitting of the brows, wrapped in a white shawl; his features plain and simply drawn",
+  "src": "‘It had blue eyes, and a lot of fair hair, and was bonny’(1572–1573), ‘the peculiar knitting of the baby’s brows, and the peculiar heaviness of its eyes’(1820–1821), ‘It had blue eyes like her own, but its look was heavy, steady’(1837–1838), ‘Its deep blue eyes’(1841), ‘its white shawl’(1957), ‘the baby’s fragile, glistening hair’(2010–2011)",
+  "chosen": "2장."
+ },
+ "paul_child": {
+  "en": "Paul Morel as a small child of about three to ten, slight and rather small, pale and quiet, with fair hair turning reddish, grey eyes that seem to listen, a slight knitting of the brows and a full, dropping underlip, in a plain little jacket, short trousers, dark stockings and boots; his features plain and simply drawn",
+  "src": "‘He was then a plump, pale child, quiet, with heavy blue eyes, and still the peculiar slight knitting of the brows’(17개월, 2366–2368), ‘Paul, always rather delicate and quiet, got slimmer’(2393–2394), ‘Paul would be built like his mother, slightly and rather small. His fair hair went reddish, and then dark brown; his eyes were grey. He was a pale, quiet child, with eyes that seemed to listen, and with a full, dropping underlip.’(2885–2888)",
+  "chosen": "3~4장. 옷은 정함. 17개월 무렵(3장 2365)은 ‘a plump, pale toddler with heavy blue eyes’로. 눈빛깔이 원전에서 흔들린다(아기 파랑 1837, 어린이 회색 2886, 14세 ‘light blue’ 4477) → 어린이 때만 회색, 14세부터 연한 파랑."
+ },
+ "paul": {
+  "en": "Paul Morel at fourteen to sixteen, a rather small, finely-made, pale boy with a small, compact body, thick dark chestnut-brown hair, light blue eyes and a rough-featured, almost rugged, very mobile face with irregular features and a wide, full mouth; a little taller than his mother; in a Norfolk jacket and knickerbockers with a boy's broad white collar, and a cloth cap; his features plain and simply drawn",
+  "src": "‘Paul was now fourteen … He was a rather small and rather finely-made boy, with dark brown hair and light blue eyes. His face had already lost its youthful chubbiness, and was becoming somewhat like William’s—rough-featured, almost rugged—and it was extraordinarily mobile.’(4476–4480), ‘he wore a boy’s broad white collar and a Norfolk suit’(4728–4729), ‘He had a small, compact body’(5131), ‘He was not very tall, and pale, with thick chestnut hair, irregular features, and a wide, full mouth.’(5582–5583), ‘Paul was considerably taller than she, though he was not big’(6258–6259), ‘a peg to hang your cap on’(5189), 16세(7194)",
+  "chosen": "5~6장. 머리는 ‘dark brown’(4477)과 ‘chestnut’(5582)을 합쳐 짙은 밤빛으로. 노퍽 재킷의 아래(반바지)는 정함. 6장 끝 폐렴 뒤에는 ‘white and fragile’(7250)."
+ },
+ "arthur_child": {
+  "en": "Arthur Morel as a small child, very pretty, fair and bonny with a mop of gold curls, in a little smock or pinafore; his features plain and simply drawn",
+  "src": "‘The last child was also a boy, fair and bonny’(2368), ‘He was very pretty, with a mop of gold curls, and he loved his father from the first.’(2373–2374), ‘Arthur, a spoilt and very good-looking boy’(2765)",
+  "chosen": "3~4장. 옷은 정함. 아버지와 놀다 얼굴에 검댕이 묻는 장면(2384–2386)은 그 문단에만."
+ },
+ "arthur": {
+  "en": "Arthur Morel at about fourteen to sixteen, well made and graceful, with dark brown hair, fresh colouring and dark blue eyes with long lashes, in a schoolboy's dark jacket and white collar; his features plain and simply drawn",
+  "src": "‘In appearance he remained the flower of the family, being well made, graceful, and full of life. His dark brown hair and fresh colouring, and his exquisite dark blue eyes shaded with long lashes’(5747–5749), ‘when he won a scholarship for the Grammar School in Nottingham’(5795–5796)",
+  "chosen": "6장. 나이·옷은 정함. 원전의 ‘exquisite’는 미화하지 않고 ‘long lashes’만 남김."
+ },
+ "morel_mother": {
+  "en": "Walter Morel's mother, an elderly collier's widow with a sharp tongue, in a dark stuff dress, a shawl and a white cap; her features plain and simply drawn",
+  "src": "‘“Yes, I did,” tartly retorted the elder woman.’(629), ‘“They’re my houses, those two,” said the mother-in-law.’(660)",
+  "chosen": "생김새는 원전에 없어 모두 정함. 1장 신혼 장면에만."
+ },
+ "heaton": {
+  "en": "Mr. Heaton, the young Congregational minister, a shy, very poor young widower, a Cambridge graduate, in a shabby black clerical coat and a white collar; his features plain and simply drawn",
+  "src": "‘Mrs. Morel had a visit every day from the Congregational clergyman. Mr. Heaton was young, and very poor. His wife had died at the birth of his first baby … He was a Bachelor of Arts of Cambridge, very shy, and no preacher.’(1640–1643), ‘The minister flushed with confusion’(1683)",
+  "chosen": "생김새는 원전에 없어 그리지 않는다(나이·역할·옷만; 옷은 정함). 2장, 3~5장의 대부(프랑스어·독일어 선생, 2763–2764, 4493)."
+ },
+ "lily": {
+  "en": "Louisa Lily Denys Western ('Gyp'), William's fiancée, a tall, elegant young woman with a clear, transparent olive complexion, hair as black as jet, bright, mocking grey eyes, beautiful shoulders and arms, smiling a small smile that shows her teeth; dressed in fashionable London clothes; her features plain and simply drawn",
+  "src": "‘a handsome brunette, quite young, and a lady’(4601), ‘Tall and elegant, with the clearest of clear, transparent olive complexions, hair as black as jet, and such grey eyes—bright, mocking, like lights on water at night’(4609–4611), ‘Certainly the shoulders are beautiful’(5061), ‘a tall, handsome girl’(5834), ‘showed her teeth in a small smile’(5839), ‘her hair was black as a horse’s mane’(6583), ‘She was not strong’(6799)",
+  "chosen": "5~6장. 옷은 장면별 원전대로: 크리스마스 도착 ‘a costume of fine black-and-white check, and furs’(5834–5835) / 저녁 ‘a purplish-coloured dress’(5902) / 아침 ‘a blouse and skirt’(6070) / 성령강림절 일요일 ‘a dress of foulard, silky and sweeping, blue as a jay-bird’s feather, and a large cream hat covered with many roses, mostly crimson’(6623–6625) / 사진 ‘a black satin evening bodice, cut square, with little puff sleeves, and black lace’(5099–5101). 첫 사진(맨어깨 5054–5056)은 그리지 않는다. 얼굴은 미화하지 않고 묘사 그대로만."
+ },
+ "miriam": {
+  "en": "Miriam Leivers at about fourteen, a shy farm girl with a rosy dark face and warm colouring, a bunch of short, very fine, free black curls and big dark brown eyes, in a plain dark frock and a dirty apron; her features plain and simply drawn",
+  "src": "‘a girl in a dirty apron. She was about fourteen years old, had a rosy dark face, a bunch of short black curls, very fine and free, and dark eyes; shy, questioning, a little resentful of the strangers’(6364–6366), ‘She looked at him with startled, big brown eyes.’(6392), ‘She had a beautiful warm colouring.’(6400), ‘shaking her black curls’(6466), ‘dilated dark eyes’(6528)",
+  "chosen": "6장 윌리 농장 첫 방문에만(PART ONE에서 처음 나옴). 원피스는 정함. 2권(PART TWO)의 자란 미리엄은 2권 세션이 원전으로 따로 정한다."
+ },
+ "mrs_leivers": {
+  "en": "Mrs. Leivers, a small, frail, rosy farm wife with great dark brown eyes and a gentle, rather sad look, in a plain dark dress and an apron; her features plain and simply drawn",
+  "src": "‘a small, frail woman, rosy, with great dark brown eyes’(6367–6368), ‘Her voice was intimate and rather sad.’(6371)",
+  "chosen": "6장. 옷·머리 빛깔(짙은 갈색)은 정함."
+ },
+ "mr_leivers": {
+  "en": "Mr. Leivers, a good-looking farmer in the prime of life, with a golden-brown moustache and blue eyes screwed up against the weather, in a farmer's waistcoat, shirt-sleeves and gaiters; his features plain and simply drawn",
+  "src": "‘Mr. Leivers was a good-looking man in the prime of life, with a golden-brown moustache, and blue eyes screwed up against the weather.’(6437–6438)",
+  "chosen": "6장. 옷은 정함."
+ },
+ "leivers_boys": {
+  "en": "the Leivers boys: Edgar, about eighteen, and Geoffrey and Maurice, big farm lads of twelve and thirteen, in rough country clothes and boots, their features plain and simply drawn",
+  "src": "‘Mr. Leivers and Edgar, the eldest son, were in the kitchen. Edgar was about eighteen. Then Geoffrey and Maurice, big lads of twelve and thirteen’(6434–6436)",
+  "chosen": "생김새는 원전에 없어 옷만 정함. 6장."
+ },
+ "mrs_kirk": {
+  "en": "Mrs. Kirk, the Morels' next-door neighbour in the Bottoms, a sturdy collier's wife with floury hands and a strong, shrill voice, bareheaded, in a print dress and a white apron, sleeves pushed up; her features plain and simply drawn",
+  "src": "‘With her hands all floury, she rushed to the fence.’(1455), ‘Mrs. Kirk climbed on to her copper, got over the wall’(1461), ‘lifted up her strong, shrill voice’(1468)",
+  "chosen": "몸집(‘sturdy’)·옷은 정함(원전은 목소리와 손만). 2장."
+ },
+ "mrs_anthony": {
+  "en": "Mrs. Anthony, a very small, thin, black-haired, strange little woman in a tight-fitting brown velvet dress, with creamy undyed stockings hanging over her arm; her features plain and simply drawn",
+  "src": "‘It was Mrs. Anthony, a black-haired, strange little body, who always wore a brown velvet dress, tight fitting.’(1413–1414), ‘a very small woman’(1412), ‘a heap of creamy, undyed stockings hanging over her arm’(1426–1427), ‘the thin little Mrs. Anthony in brown velvet’(2421–2422)",
+  "chosen": "2~3장."
+ },
+ "mrs_bower": {
+  "en": "Mrs. Bower, the woman who comes for the confinement, fat and waddling, bossy, in a dark dress and a big white apron; her features plain and simply drawn",
+  "src": "‘Mrs. Bower, fat and waddling, bossed the house.’(1478)",
+  "chosen": "옷은 정함. 2장."
+ },
+ "mrs_dakin": {
+  "en": "Mrs. Dakin, the Morels' neighbour on Scargill Street, a tall, thin, shrew-faced woman shaking a hearthrug at the field fence, in a dark dress and apron; her features plain and simply drawn",
+  "src": "‘Mrs. Dakin, who lived next door to Mrs. Morel, going to the field fence to shake her hearthrug … a tall, thin, shrew-faced woman, standing on the hill brow’(3946–3949)",
+  "chosen": "옷은 정함. 4장."
+ },
+ "bottoms_women": {
+  "en": "collier's wives of the Bottoms, bareheaded, in white aprons, standing gossiping in twos and threes at the corners of the alley with their arms folded under their aprons, their features plain and simply drawn",
+  "src": "‘The stay-at-home mothers stood gossiping at the corners of the alley, as the twilight sank, folding their arms under their white aprons.’(275–277), ‘The women, in twos and threes, bareheaded and in white aprons, gossiped in the alley between the blocks.’(1048–1049)",
+  "chosen": "얼굴은 개별로 그리지 않는다. 1~2장 배경."
+ },
+ "jerry_purdy": {
+  "en": "Jerry Purdy, Morel's bosom friend, a tall, thin collier with a rather foxy face that seems to lack eyelashes and a thin neck, carrying himself with a stiff, brittle dignity as if his head were on a wooden spring; in his holiday jacket and cap; his features plain and simply drawn",
+  "src": "‘He was a tall, thin man, with a rather foxy face, the kind of face that seems to lack eyelashes. He walked with a stiff, brittle dignity, as if his head were on a wooden spring.’(966–969), ‘craning his thin neck over the scullery curtain’(994–995)",
+  "chosen": "옷은 정함. 1장."
+ },
+ "barker": {
+  "en": "Israel Barker, Morel's fellow butty, a small, manly collier, in pit-dirt and pit-clothes like Morel's; his features plain and simply drawn",
+  "src": "‘cried Barker, his fellow butty’(1496), ‘said Israel’(1512), ‘He did look bad, poor little fellow! … There’s something so manly about him.’(4421, 4430–4431)",
+  "chosen": "‘little’ 말고는 생김새가 없어 옷만 정함(walter_pit과 같은 갱 옷). 2장 갱 안, 5장 병원 이야기."
+ },
+ "braithwaite": {
+  "en": "Mr. Braithwaite, the colliery cashier, a large, irascible man like a stern patriarch, with a rather thin white beard and spectacles, muffled in an enormous silk neckerchief; his features plain and simply drawn",
+  "src": "‘Mr. Braithwaite was large, somewhat of the stern patriarch in appearance, having a rather thin white beard. He was usually muffled in an enormous silk neckerchief’(3509–3512), ‘glowered at him over his spectacles’(3531)",
+  "chosen": "4장 임금 사무소. 웃옷은 ‘a dark frock-coat’로 정함."
+ },
+ "winterbottom": {
+  "en": "Mr. Winterbottom, the cashier's clerk, rather small and fat, very bald and red-faced, with keen eyes; his features plain and simply drawn",
+  "src": "‘Mr. Winterbottom was rather small and fat, and very bald.’(3515), ‘The fat, red, bald little man peered round with keen eyes.’(3576), ‘glossy Mr. Winterbottom’(3537–3538)",
+  "chosen": "옷은 정함(어두운 재킷). 4장."
+ },
+ "jordan": {
+  "en": "Mr. Thomas Jordan, the surgical-appliance manufacturer, a red-faced, white-whiskered little old man like a pomeranian dog, short-legged and rather stout, with fat red hands, in an alpaca jacket; his features plain and simply drawn",
+  "src": "‘A red-faced, white-whiskered old man looked up. He reminded Paul of a pomeranian dog … He had short legs, was rather stout, and wore an alpaca jacket.’(4741–4744), ‘in the fat, red hand of the man’(4774–4775), ‘a red and fat finger’(5367)",
+  "chosen": "5장."
+ },
+ "pappleworth": {
+  "en": "Mr. Pappleworth, the Spiral overseer at Jordan's, about thirty-six, a thin, sallow man with a red nose, smartly but stiffly dressed, a smart striped shirt-cuff turned up over a thin, hairy arm, his trousers in folds behind, chewing a gum; his features plain and simply drawn",
+  "src": "‘He was a thin, sallow man with a red nose, quick, staccato, and smartly but stiffly dressed. He was about thirty-six years old.’(5219–5221), ‘turning up a smart striped shirt-cuff over a thin and hairy arm … his trousers were in folds behind’(5246–5248), ‘chewing a chlorodyne gum’(5218)",
+  "chosen": "5장."
+ },
+ "melling": {
+  "en": "old Mr. Melling, the deaf, decaying head clerk at Jordan's, in a round smoking-cap of black velvet embroidered with red and green, looking over the rim of his spectacles; his features plain and simply drawn",
+  "src": "‘an old, decaying clerk, in a round smoking-cap of black velvet embroidered with red and green, opening letters’(5150–5151), ‘Evidently the old “chief” was deaf.’(5153), ‘looked down over the rim of his spectacles’(5196–5197)",
+  "chosen": "5장."
+ },
+ "jordan_clerk": {
+  "en": "a young clerk at Jordan's, thin and tall with a small face and an alert look, his shirt-sleeves rolled back; his features plain and simply drawn",
+  "src": "‘He was thin and tall, with a small face. His way of looking was alert.’(4731–4732), ‘clerks, with their shirt-sleeves rolled back’(4724)",
+  "chosen": "5장."
+ },
+ "polly": {
+  "en": "Polly, the overseer of the Spiral girls at Jordan's, an erect, brisk little woman of forty like a small bird or a proud little bantam, with dark eyes and her black hair done on top of her head, in a red serge blouse; her features plain and simply drawn",
+  "src": "‘a small woman with a red serge blouse, and her black hair done on top of her head, was waiting like a proud little bantam’(5324–5325), ‘her dark eyes flashing’(5336), ‘She was an erect little body of forty.’(5349), ‘She was like a small bird.’(5583)",
+  "chosen": "5장. 치마는 정함(짙은 빛)."
+ },
+ "fanny": {
+  "en": "Fanny, the hunchback finisher at Jordan's, a long-legged hunchbacked woman with a short body on a high stool, a long, rather heavy, pale face and great bands of bright, earth-brown hair, in a dress of green-black cashmere with narrow cuffs over thin, flat wrists; her features plain and simply drawn",
+  "src": "‘A hunchback woman on a high stool turned her long, rather heavy face’(5429), ‘She had such a short body on her high stool that her head, with its great bands of bright brown hair, seemed over large, as did her pale, heavy face. She wore a dress of green-black cashmere, and her wrists, coming out of the narrow cuffs, were thin and flat’(5436–5440), ‘That coldish colour like earth, and yet shiny’(5657), ‘the rush of hair, of uniform dark brown, slid over the humped back’(5673–5674), ‘the long-legged hunchback’(5686–5687)",
+  "chosen": "5장. 장애를 우스꽝스럽게 그리지 않는다(고요하고 담담하게)."
+ },
+ "connie": {
+  "en": "Connie, a work-girl at Jordan's, with a flowing mane of red hair, an apple-blossom complexion and a red mouth shut and serious, in a shabby, rusty black frock, winding scarlet thread off a hank on to a reel at a wheel; her features plain and simply drawn",
+  "src": "‘Connie, with her mane of red hair, her face of apple-blossom, her murmuring voice, such a lady in her shabby black frock’(5590–5592), ‘Connie sitting on the stool before the wheel, her flowing mane of red hair on her rusty black frock, her red mouth shut and serious, running the scarlet thread off the hank on to the reel’(5599–5601)",
+  "chosen": "5장."
+ },
+ "jordan_girls": {
+  "en": "the Spiral work-girls at Jordan's, young women nicely dressed in white aprons, bending over their machines and benches by the window, their features plain and simply drawn",
+  "src": "‘A little group of girls, nicely dressed in white aprons, stood talking together.’(5353–5354), ‘half a dozen girls sitting bending over the benches in the light from the window, sewing’(5420–5421), ‘With Louie, handsome and brazen’(5603), ‘Emma was rather plain, rather old’(5606)",
+  "chosen": "5장. 루이(handsome)·에마(plain, rather old)는 따로 그릴 때만 그 말을 더한다."
+ },
+ "colliers": {
+  "en": "colliers tramping home from the pit in gangs, wet, grey and dirty, their faces black with coal dust and their red mouths talking, in pit-singlets, jackets, scarves and heavy boots, their features plain and simply drawn",
+  "src": "‘All along the road to Bestwood the miners tramped, wet and grey and dirty, but their red mouths talking with animation.’(1547–1548), ‘a grey, dismal host’(1544), ‘small, black figures trailing slowly in gangs across the white field’(3419–3420), ‘the lamps that swung in the hands of the colliers’(3298–3299), ‘six coatless men … all in their shirt-sleeves’(7115, 7150)",
+  "chosen": "얼굴은 개별로 그리지 않는다."
+ },
+ "periods": {
+  "_note": "원전은 해(年)를 숫자로 말하지 않는다. 1장 웨이크스(첫 여름)를 0년으로 둔 상대 연도. 옷차림은 _note대로 1870~1890년대로 둔다(정함).",
+  "ch1": {
+   "when": "0년 여름(7월 보텀스 이사, 3주 뒤 웨이크스, 8월 달밤). 모렐 부인 31세·결혼 8년, 윌리엄 7세, 애니 5세. 회상: 19세 존 필드, 20세 시어니스를 떠남, 23세 크리스마스 파티(모렐 27세), 이듬해 크리스마스 결혼, 그다음 크리스마스 무렵 윌리엄 출생, 윌리엄 한 살에 머리 깎기.",
+   "src": "‘She was thirty-one years old, and had been married eight years … She came down in the July, and in the September expected her third baby.’(147–150), ‘William, a boy of seven … Annie, who was only five’(155–157), ‘The moon was high and magnificent in the August night.’(1171), 19세(393–394), 20세(437), 23세·27세(449–450), ‘The next Christmas they were married’(565), ‘This Christmas she would bear him a child.’(686–688), ‘William was only one year old’(765)"
+  },
+  "ch2": {
+   "when": "0년 늦여름~가을. 폴 출생(비 오는 날), 그 뒤 크리켓장 저녁·서랍 사건. 윌리엄 7세·애니 5세 그대로.",
+   "src": "‘grey rain was falling’(1540–1541), ‘“A boy.”’(1569), 크리켓장 해 질 녘(1780–1807)"
+  },
+  "ch3": {
+   "when": "1년~약 13년. 모렐 뇌염 앓음 → 아서 출생(폴 17개월), 폴 3~4세, 윌리엄 11세(옷깃 사건)·12세(경주 상)·13세(협동조합 사무소)·16세(속기 서기)·19세(노팅엄)·20세(런던으로).",
+   "src": "‘Paul was seventeen months old when the new baby was born.’(2365–2366), ‘the boy of three or four’(2397), ‘he was then eleven years old’(2453), ‘when the lad was thirteen’(2612), ‘by the time he was sixteen’(2639), ‘When he was twelve he won a first prize’(2645), ‘When he was nineteen’(2757), ‘he was just twenty’(2809)"
+  },
+  "ch4": {
+   "when": "폴의 어린 시절(약 3~13세)을 되짚는 장. 윌리엄이 자라는 동안 스카질 가 언덕 집으로 이사. 끝은 윌리엄이 런던으로 간 첫 가을·크리스마스(약 13년), 이듬해 여름 휴가.",
+   "src": "‘When William was growing up, the family moved from the Bottoms to a house on the brow of the hill’(3006–3007), ‘They were very poor that autumn. William had just gone away to London’(4015), ‘He was coming at Christmas for five days.’(4026), ‘at the midsummer his chief offered him a trip’(4204)"
+  },
+  "ch5": {
+   "when": "윌리엄 런던행 약 1년 뒤(약 14년). 폴 14세, 학교를 마침 → 8월 조던 면접, 월요일부터 출근. 모렐 다리 골절(병원).",
+   "src": "‘About a year after William went to London, and just after Paul had left school’(4227–4228), ‘Paul was now fourteen’(4476), ‘It was August and blazing hot.’(4642–4643), ‘a lad of thirteen’(4536: 폴이 남의 눈을 짐작하는 말, 나이는 14로 둔다)"
+  },
+  "ch6": {
+   "when": "약 14~16년. 크리스마스(릴리 첫 방문, 폴 급료 10실링), 5월 윌리 농장, 성령강림절(윌리엄 23세), 10월 첫 주 거위 장 뒤 윌리엄 죽음, 폴 16세, 12월 23일 폴 폐렴, 7주 뒤 3월.",
+   "src": "‘Mrs. Morel said she should come at the Christmas.’(5828–5829), ‘Paul’s wages had been raised at Christmas to ten shillings’(6161), ‘On a Monday morning in May’(6166–6167), ‘at the Whitsuntide … William, a big fellow of twenty-three’(6572, 6580), ‘Goose Fair, the first week in October’(6856), ‘The lad—he was sixteen years old’(7194), ‘on December 23’(7199), ‘Paul was in bed for seven weeks … in the March sunshine’(7250–7252)"
+  }
+ },
+ "places": {
+  "gin_pits": {
+   "en": "the old countryside around Bestwood before the big mines: little gin-pits among cornfields and meadows, coal drawn up by donkeys plodding wearily in a circle round a gin, queer mounds and little black places among the fields, a brook running under alder trees, a row of old thatched, bulging cottages by the brookside",
+   "src": "‘Hell Row was a block of thatched, bulging cottages that stood by the brookside on Greenhill Lane … the little gin-pits two fields away. The brook ran under the alder trees … whose coal was drawn to the surface by donkeys that plodded wearily in a circle round a gin … making queer mounds and little black places among the corn-fields and the meadows’(75–84)",
+   "chosen": "1장 첫 문단(옛 모습)에만."
+  },
+  "bestwood_valley": {
+   "en": "the Bestwood valley in the Nottinghamshire–Derbyshire coalfield: a brook valley of cornfields and meadows climbing slowly towards distant wooded hills, a railway linking colliery after colliery like black studs on the countryside, white plumes of steam rising from the pits, the Derbyshire hills on the far horizon",
+   "src": "‘six mines like black studs on the countryside, linked by a loop of fine chain, the railway’(108–109), ‘the slow climb of the valley towards Selby’(120), ‘Two collieries, among the fields, waved their small white plumes of steam. Far off on the hills were the woods of Annesley’(4543–4545), ‘till the Derbyshire hills ridged across the crimson far away, like the black crest of a newt’(3942–3943)",
+   "chosen": ""
+  },
+  "bottoms_front": {
+   "en": "the front of the Bottoms, a double row of substantial, decent brick miners' houses with slate roofs, little front gardens with privet hedges, neat front windows, little porches and dormer attic windows; the Morels' end house in a top block has a small square front garden with a privet hedge and a small gate facing a stile that leads uphill under a tall hedge",
+   "src": "‘The Bottoms consisted of six blocks of miners’ dwellings, two rows of three … twelve houses in a block’(116–118), ‘little front gardens with auriculas and saxifrage … sweet-williams and pinks … neat front windows, little porches, little privet hedges, and dormer windows for the attics’(123–126), ‘she had an end house in one of the top blocks’(139–140), ‘The front garden was a small square with a privet hedge … Opposite her small gate was the stile that led uphill, under the tall hedge’(295–298), ‘the slate roofs glistered in the arid heat’(1051)",
+   "chosen": "붉은 벽돌은 정함(원전은 ‘substantial and very decent’만). 1~3장. 1장 달밤 정원: tall white lilies, clumps of white phlox, a white rose-bush(1198–1221)."
+  },
+  "bottoms_back": {
+   "en": "the back of the Bottoms: kitchens facing inward between the blocks onto scrubby back gardens, then a long line of ash-pits, and between the rows the alley of ash-pits where children play, women gossip and men smoke; low wooden fences, coal-places, wash-house coppers against a wall; the Morels' end house has a narrow side garden with currant bushes under a long wall, bounded from the road by a thick thorn hedge, and great rhubarb leaves by the back door",
+   "src": "‘The dwelling-room, the kitchen, was at the back of the house, facing inward between the blocks, looking at a scrubby back garden, and then at the ash-pits. And between the rows, between the long lines of ash-pits, went the alley’(128–131), ‘across the wooden fence’(1406), ‘Mrs. Kirk climbed on to her copper, got over the wall on to Mrs. Morel’s copper’(1461–1462), ‘the side garden, where she was walking up and down the path beside the currant bushes under the long wall … bounded from the road … by a thick thorn hedge’(1185–1188), ‘the glistening great rhubarb leaves near the door’(1174–1175), ‘She went down to the coal-house’(1252)",
+   "chosen": "1~3장."
+  },
+  "bottoms_kitchen": {
+   "en": "the Morels' kitchen in the Bottoms, the room where the family lives: a black range with a hob and a big black saucepan, a coal fire in the grate, a fender and a rag hearthrug; Morel's wooden armchair against the chimney-piece, a sofa, a rocking-chair, a deal table with a drawer, a dresser with rattling tins, white pot knobs and drawers, a low mirror, a brick floor, a paraffin lamp, a blind at the window, a big glazed text over the mantelpiece; a scullery with a sink beyond",
+   "src": "‘On the hob a large black saucepan steamed slowly’(1083–1084), ‘a great fire glowed in the grate … seated in his armchair, against the chimney-piece’(771–773), ‘sitting playing on the sofa’(932), ‘the mirror in the kitchen … too low for him’(959), ‘he lurched against the dresser, setting the tins rattling, and clutched at the white pot knobs’(1900–1902), ‘jerked at the table drawer … upon the brick floor’(1922–1926), ‘the back of her rocking-chair’(1964), ‘went across to the scullery’(1987), ‘the big glazed text over the mantelpiece’(1760), ‘The lamp was burning smokily’(1246), ‘under the blind’(1243), ‘the fender … the hearth’(1342)",
+   "chosen": "1~3장. 성경 구절 액자의 글자(‘God Bless Our Home’ 1762)는 그리지 않는다(글자 금지). 레인지(검은 무쇠)는 정함. 석유램프(paraffin)는 정함(원전은 ‘lamp’)."
+  },
+  "scargill_street": {
+   "en": "the Scargill Street house on the brow of the hill above the Bottoms, a plain end-of-row brick house with a bay window, a small front garden reached by a steep step and three more steps to the door, a huge old ash-tree in front, a dark entry beside it, a field fence and a single lamp-post at the end of the field path, and below, the wide valley opening out like a cockle-shell towards the pits and the Derbyshire hills",
+   "src": "‘a house on the brow of the hill, commanding a view of the valley, which spread out like a convex cockle-shell … In front of the house was a huge old ash-tree.’(3006–3009), ‘The entry was very dark, and at the end the whole great night opened out … the one lamp-post, which stood at the end of the field path’(3889–3894), ‘the women would stand against the field fence’(3940–3941), ‘Paul went to the bay window’(7093), ‘the steep garden step … There were three more steps to the door’(7121, 7128–7129), ‘At the end where the Morels lived’(3879–3880)",
+   "chosen": "벽돌은 정함. 4~6장. 바람 부는 밤의 물푸레나무(‘shrieking’ 3010–3011, 3028)·여름 아침 ‘pigeons’ 열매(5118–5119)는 장면별로."
+  },
+  "scargill_kitchen": {
+   "en": "the kitchen of the Scargill Street house: a black range with an oven, a boiler with a tap and a hob with a simmering black saucepan, a big coal fire, a rag hearthrug, Morel's wooden armchair, a little rocking-chair, a sofa with warm chintz cushions, wooden chairs and a little deal table scrubbed white, a brass candlestick with a tallow candle on the table, a dresser",
+   "src": "‘On the hob the big black saucepan was simmering, the stew-jar was in the oven’(3057–3058), ‘put a brass candlestick on the table, light a tallow candle to save the gas’(3062–3064), ‘on the warm chintz cushions the children loved’(3323), ‘she crouched at the boiler while the water ran slowly into her lading-can’(4290–4291), ‘in her little rocking-chair that her husband had made for her’(4401–4402), ‘its glittering kissing-bunch, its evergreens behind the pictures, its wooden chairs and little deal table’(5854–5856), ‘upon the white-scrubbed board’(3228)",
+   "chosen": "4~6장. 벽의 그림들은 무엇인지 원전에 없어 ‘a few small framed pictures’로만."
+  },
+  "scargill_parlour": {
+   "en": "the cold front parlour of the Scargill Street house, used only for best: a bay window with lace curtains, a big mahogany oval table, a chiffonier, a front door opening straight from the night into the room; lit by candles, no gas",
+   "src": "‘with a candle, into the parlour. There was no gas there. The father unscrewed the top of the big mahogany oval table’(7085–7086), ‘In the window, against the lace curtains’(7109), ‘the front door, which opened straight from the night into the room’(7101–7102), ‘standing on the chiffonier in the parlour’(5065), ‘beastly cold, sunless hole’(4993)",
+   "chosen": "6장(릴리와 윌리엄, 관)."
+  },
+  "pit_top": {
+   "en": "the pit-top of a Carston, Waite colliery: tall iron headstocks with great wheels turning high up, white steam melting from the engine-house, a screen shuffling coal into trucks, the pit-bank with rails, turn-tables and lines of trucks full of wet, bright coal, the cage rising and dropping at the shaft, a lamp cabin and a little top office, colliers streaming away down the line across the fields",
+   "src": "‘seeing the wheels on the headstocks standing’(883), ‘He stood on the edge of the pit-bank … The trucks stood full of wet, bright coal. Water ran down the sides of the waggons’(1539–1542), ‘the wheels of the headstocks twinkled high up; the screen, shuffling its coal into the trucks, made a busy noise’(6969–6971), ‘He watched the chair come up, with its wagon of coal. The great iron cage sank back on its rest’(6999–7000), ‘the small truck on to the turn-table … along the bank down the curving lines’(7005–7007), ‘in the lamp cabin’(1537), ‘the little top office’(6978)",
+   "chosen": "화차 옆의 흰 글씨 ‘C.W. and Co.’(1542)는 그리지 않는다(글자 금지). 2장(비), 6장(맑은 가을)."
+  },
+  "pit_hill": {
+   "en": "Minton pit seen across the fields: a great pit-hill of waste with a ridge along which a horse, a small truck and a man crawl in silhouette against the sky to tip the waste down the sheer slope, the headstocks and white plumes of steam beside it, lines of trucks standing waiting",
+   "src": "‘Minton pit waved its plumes of white steam, coughed, and rattled hoarsely … Along the ridge of the great pit-hill crawled a little group in silhouette against the sky, a horse, a small truck, and a man … the waste fell down the sheer slope of the enormous bank.’(6261–6269), ‘all the trucks standing waiting, like a string of beasts to be fed’(6283–6284)",
+   "chosen": "6장."
+  },
+  "pit_stall": {
+   "en": "a stall deep underground: a low coal-face and rock lit by a single candle, a miner on his heels or kneeling hewing with a pick, sweat running, props holding the roof; along the dark main road the swinging lights of miners' lamps",
+   "src": "‘by the light of the green candle—he was in a safe working … As he sat on his heels, or kneeled, giving hard blows with his pick’(1490–1494), ‘Rising, wet with sweat … blew out his candle, took his lamp’(1523–1525), ‘Down the main road the lights of the other men went swinging.’(1525–1526), ‘What about these props?’(854), ‘the bottom of the pit, where the great drops of water fell plash’(1529)",
+   "chosen": "2장. 초 빛깔은 원전대로 초록빛 초(green candle)."
+  },
+  "pay_office": {
+   "en": "the colliery pay office at the end of Greenhill Lane: a new red-brick building almost like a mansion in its own grounds, with red gravel paths, a grass bank with tiny pansies and forget-me-nots, green shrubs; inside a long bare hall paved with blue brick with a seat all round, and a small, stifling pay-room divided by a counter, a huge fire burning in the open grate",
+   "src": "‘a new, red-brick building, almost like a mansion, standing in its own grounds at the end of Greenhill Lane. The waiting-room was the hall, a long, bare room paved with blue brick, and having a seat all round … the red gravel paths … tiny pansies and tiny forget-me-nots’(3494–3501), ‘The pay-room was quite small. A counter went across … a huge fire burned in the open grate’(3507–3513)",
+   "chosen": "4장."
+  },
+  "meadow_brook": {
+   "en": "the meadows below the Bottoms: a quick brook running over stones under alders, an old sheep-bridge with a rail, a tall old hedge, and beyond, the big level green cricket-field with a pavilion and a seat under the alders, haystacks and the distant Derbyshire hills under a red sunset",
+   "src": "‘The water ran quickly over stones and broken pots. Mother and child leaned on the rail of the old sheep-bridge’(1054–1056), ‘She sat on a seat under the alders in the cricket-ground … spread the big green cricket-field … the bluish shadow of the pavilion’(1782–1785), ‘the hills of Derbyshire were blazed over with red sunset’(1798–1799)",
+   "chosen": "1~2장."
+  },
+  "wakes": {
+   "en": "the village wakes (fair) on the hilltop ground: two sets of roundabout horses, one by steam and one pulled by a pony, grinding organs, a coconut shy, an Aunt Sally, a peep-show, a painted show-booth, crowds in holiday clothes",
+   "src": "‘There were two sets of horses, one going by steam, one pulled round by a pony; three organs were grinding … the cocoanut man’s rattle, shouts of the Aunt Sally man, screeches from the peep-show lady’(203–207), ‘outside the Lion Wallace booth, at the pictures of this famous lion’(207–208)",
+   "chosen": "1장. 사자 그림 간판의 사람 피해 장면(208–209)은 그리지 않는다."
+  },
+  "pub": {
+   "en": "a colliers' public house in Bestwood (the Palmerston, the Moon and Stars): windows steamed over, a passage wet with feet, a warm, smoky bar full of colliers with pint mugs, benches along the walls",
+   "src": "‘The Palmerston windows were steamed over. The passage was paddled with wet feet. But the air was warm, if foul, and full of the sound of voices and the smell of beer and smoke.’(2115–2117), ‘Paul sat down on the edge of the bench in the bar. Some colliers were “reckoning”’(3632–3633)",
+   "chosen": "1·2·4장."
+  },
+  "bestwood_market": {
+   "en": "Bestwood's tiny market-place on the top of the hill where four roads meet, crowded on Friday night with stalls (lace, fruit, fish, linoleum, crockery with pots laid on the ground), women shopping with string bags, men filling the streets, lamplight",
+   "src": "‘In the tiny market-place on the top of the hill, where four roads, from Nottingham and Derby, Ilkeston and Mansfield, meet, many stalls were erected … The market-place was full of women, the streets packed with men.’(3713–3717), ‘where the pots lay coldly on the floor’(3732–3733)",
+   "chosen": "4장. 등불은 정함(금요일 밤)."
+  },
+  "sethley_bridge": {
+   "en": "Sethley Bridge, a small country station on the Midland main line on a very dark, cold winter night, red and green signal lights down the line, three children huddled on the platform, a great train drawing in",
+   "src": "‘the three children were on the platform at Sethley Bridge, on the Midland main line, two miles from home … Down the line the red and green lights shone. It was very dark and very cold.’(4079–4082), ‘they saw the lights of an engine peering round … A great train, bound for Manchester, drew up.’(4106–4109)",
+   "chosen": "4장."
+  },
+  "nottingham": {
+   "en": "Nottingham in the late Victorian years: barges on the canal between high factory walls, a gloomy old narrow street leading up to the Castle with low dark shops, dark green doors with brass knockers and yellow-ochred doorsteps, the big market-place with glistening granite cobbles, horse trams and fruit stalls, and the Castle on its bluff of brown, green-bushed rock",
+   "src": "‘look at the barges on the canal below … the sunshine on the water that lay between high factory walls’(4672–4675), ‘a narrow street that led to the Castle. It was gloomy and old-fashioned, having low dark shops and dark green house doors with brass knockers, and yellow-ochred doorsteps’(4692–4695), ‘the granite cobbles of the paving glistened … Just where the horse trams trundled across the market was a row of fruit stalls’(4877–4880), ‘the Castle on its bluff of brown, green-bushed rock’(4997–4998)",
+   "chosen": "5장. 간판·상점 이름(Keep’s, Boot’s)은 글자 없이."
+  },
+  "jordans_yard": {
+   "en": "the entrance to Thomas Jordan's: a big dark archway off an old street, opening into a wide yard like a well with buildings all round, littered with straw, boxes and cardboard, two flights of steps and a dirty glass door at the top of a staircase",
+   "src": "‘a big, dark archway, in which were names of various firms’(4701–4702), ‘They emerged into a wide yard, like a well, with buildings all round. It was littered with straw and boxes, and cardboard … two flights of steps. Straight in front, on a dirty glass door at the top of a staircase’(4712–4717)",
+   "chosen": "5장. 문의 글씨(4717–4718)는 그리지 않는다."
+  },
+  "jordans_warehouse": {
+   "en": "the warehouse floor of Jordan's surgical-appliance factory: a big, dim, homely room with creamy paper parcels everywhere, dark brown wooden counters fenced round a great hole in the middle where the lift goes down, a glass roof high above sending dim light down through three storeys, great parcel-racks, a glass office at one end, clerks in shirt-sleeves on high stools",
+   "src": "‘a big warehouse, with creamy paper parcels everywhere, and clerks, with their shirt-sleeves rolled back … the glossy cream parcels seemed luminous, the counters were of dark brown wood’(4723–4726), ‘It had a great hole in the middle of the floor, fenced as with a wall of counters, and down this wide shaft the lifts went … right away overhead was the glass roof’(5168–5172), ‘the great parcel-rack’(5204), ‘He sat on a high stool’(5205), ‘a glass office’(4733)",
+   "chosen": "5~6장. 폴의 자리는 ‘a very dark corner’(5178)."
+  },
+  "jordans_workrooms": {
+   "en": "the workrooms at Jordan's: a small, cosy room built on to the building with two round spiral machines on a bench under the window and a longer room beyond with six more; the finishing-off room seen from the top of a little wooden flight of steps, windows round two sides, half a dozen girls sewing at benches in the window light; and the gloomy basement stockroom with a long table on trestles under gaslight",
+   "src": "‘into a smaller, cosy apartment, not very high, which had been built on to the main building’(5322–5323), ‘two round spiral machines on the bench under the window … another longer room, with six more machines’(5351–5353), ‘at the top of a little wooden flight of steps, and below him saw a room with windows round two sides … half a dozen girls sitting bending over the benches in the light from the window, sewing’(5418–5421), ‘into the basement where the gas was burning … a long, dreary room with a long table on trestles’(5320–5322)",
+   "chosen": "5장."
+  },
+  "willey_farm": {
+   "en": "Willey Farm: a cluster of low red farm buildings along the edge of a wood, three sides of a quadrangle open to the sunshine, an apple orchard in blossom with a grindstone, a deep pond under a hedge and overhanging oaks with cows in the shade, a small railed garden with red gillivers and rose bushes along the fence, floury loaves cooling by the open door, a heap of coal by the fence, a hen-coop",
+   "src": "‘a cluster of low red farm buildings. The two hastened forward. Flush with the wood was the apple orchard, where blossom was falling on the grindstone. The pond was deep under a hedge and overhanging oak trees. Some cows stood in the shade. The farm and buildings, three sides of a quadrangle, embraced the sunshine towards the wood.’(6354–6359), ‘the small railed garden, where was a scent of red gillivers. By the open door were some floury loaves, put out to cool.’(6361–6363), ‘the heap of coal which stood by the fence’(6386–6387), ‘pointing to the bushes along the fence’(6389–6390), ‘One hen, with her yellow chickens, was in a coop.’(6443)",
+   "chosen": "6장(5월). 안쪽 응접실: ‘a long, low room, with a great bunch of guelder-roses in the fireplace’(6383–6384)."
+  },
+  "willey_wood": {
+   "en": "the way to Willey Farm in May: a wild meadow with peewits wheeling, a still blue lake (Nethermere), a heron overhead, then a broad green riding through the wood with a new thicket of fir and pine on one side and an old oak glade dipping down on the other, bluebells standing in pools of azure under new green hazels on a pale fawn floor of oak-leaves, a fence to climb at the end",
+   "src": "‘Peewits, with their white breasts glistening, wheeled and screamed about them. The lake was still and blue. High overhead a heron floated.’(6305–6307), ‘a broad green alley of the wood, with a new thicket of fir and pine on one hand, an old oak glade dipping down on the other. And among the oaks the bluebells stood in pools of azure, under the new green hazels, upon a pale fawn floor of oak-leaves.’(6326–6330), ‘at the end of the riding was a fence to climb’(6337)",
+   "chosen": "6장."
+  },
+  "william_lodging": {
+   "en": "William's lodging bedroom in a dreary London suburb: a narrow bed with the clothes tossed about, no fire in the grate, a glass of milk on the bedside stand, blinds up, grey light",
+   "src": "‘William lay on the bed, with bloodshot eyes, his face rather discoloured. The clothes were tossed about, there was no fire in the room, a glass of milk stood on the stand at his bedside.’(6919–6922), ‘The blinds were not down.’(6912–6913), ‘the dreary London village’(6957)",
+   "chosen": "6장. 병자의 얼굴(erysipelas)은 사실적으로 그리지 않고 멀리·어둡게."
+  },
+  "cemetery": {
+   "en": "the little cemetery on the hillside above Bestwood, looking over the fields at the big church and the houses, white chrysanthemums in the autumn sun",
+   "src": "‘the little cemetery on the hillside that looks over the fields at the big church and the houses. It was sunny, and the white chrysanthemums frilled themselves in the warmth.’(7164–7166)",
+   "chosen": "6장."
+  },
+  "night_valley": {
+   "en": "the valley at night seen from the hilltop: clusters of colliery and village lights scattered like swarms of glittering living things, the red glare of furnaces on the clouds, a lighted train rushing across the black valley",
+   "src": "‘a patch of lights at Bulwell like myriad petals shaken to the ground from the shed stars; and beyond was the red glare of the furnaces, playing like hot breath on the clouds’(5704–5707), ‘villages … that shone like swarms of glittering living things … a great train rushing south to London’(5712–5717), ‘tiny clusters of lights burned where the pits were’(3074)",
+   "chosen": "4~5장."
+  }
+ },
+ "props": {
+  "pit_kit": {
+   "en": "a miner's things laid ready on the hearth: pit-trousers and flannel pit-singlet warming, heavy pit-boots, a clean scarf, a white calico snap-bag with two thick slices of bread and butter, a tin bottle of cold tea, and an apple",
+   "src": "‘rinsed his pit-bottle, put his pit-clothes on the hearth to warm, set his pit-boots beside them, put him out a clean scarf and snap-bag and two apples’(1282–1284), ‘cut two thick slices of bread and butter, and put them in the white calico snap-bag. He filled his tin bottle with tea.’(1347–1349)",
+   "rule": "1~2장 아침 장면. 갱에서는 초와 램프·곡괭이(pit_stall). 우산(1536–1539)은 2장 비 오는 날만."
+  },
+  "moss_rose_eggcups": {
+   "en": "two little egg-cups painted with pink moss-roses",
+   "src": "‘He pulled from his pocket two egg-cups, with pink moss-roses on them.’(216)",
+   "rule": "1장 웨이크스."
+  },
+  "field_bible": {
+   "en": "a small, worn black Bible kept apart",
+   "src": "‘she still had the Bible that John Field had given her’(392–393), ‘And still Mrs. Morel preserved John Field’s Bible.’(443)",
+   "rule": "1장. 표지 글자 없음. 모양(작은 검은 성경)은 정함."
+  },
+  "cut_curls": {
+   "en": "a newspaper spread on the hearthrug strewn with a myriad of crescent-shaped golden curls, like the petals of a marigold, in red firelight",
+   "src": "‘on a newspaper spread out upon the hearthrug, a myriad of crescent-shaped curls, like the petals of a marigold scattered in the reddening firelight’(775–777)",
+   "rule": "1장. 신문 글자는 읽히지 않게."
+  },
+  "herb_beer": {
+   "en": "a panchion, a great bowl of thick red earthenware, with white sugar in the bottom, and a large black saucepan of steaming herb liquor",
+   "src": "‘Mrs. Morel took a panchion, a great bowl of thick red earth, streamed a heap of white sugar into the bottom … was pouring in the liquor’(1084–1087)",
+   "rule": "1장 싸움 장면."
+  },
+  "table_drawer": {
+   "en": "a shallow kitchen-table drawer flung out, spoons, forks and knives scattered over a brick floor",
+   "src": "‘it flew out bodily, and spoons, forks, knives, a hundred metallic things, splashed with a clatter and a clang upon the brick floor’(1924–1926), ‘the shallow drawer crashed into the fireplace’(1951–1952)",
+   "rule": "2장. 피는 그리지 않거나 아주 작게(이마의 붉은 목도리로 대신 1955, 2026–2028)."
+  },
+  "blue_bundle": {
+   "en": "a fat bundle tied in an enormous blue-checked handkerchief, its knotted ends flopping like dejected ears, in the dark corner of a coal-place",
+   "src": "‘a big bundle in a blue-checked, enormous handkerchief’(2170–2171), ‘there in the dark lay the big blue bundle … so fat and yet so ignominious, slunk into its corner in the dark, with its ends flopping like dejected ears from the knots’(2211–2213)",
+   "rule": "2장."
+  },
+  "dried_herbs": {
+   "en": "great bunches of dried herbs hanging from the attic rafters, and a jug of herb tea on the hob",
+   "src": "‘He had hanging in the attic great bunches of dried herbs: wormwood, rue, horehound, elder-flowers … Usually there was a jug of one or other decoction standing on the hob’(2261–2265)",
+   "rule": "3장."
+  },
+  "anvil_inkstand": {
+   "en": "a glass inkstand shaped like an anvil, standing on the dresser",
+   "src": "‘an inkstand of glass, shaped like an anvil. It stood proudly on the dresser’(2646–2647)",
+   "rule": "3장부터 부엌 찬장 위."
+  },
+  "highland_suit": {
+   "en": "a hired Highland fancy-dress costume with a kilt and a Highland bonnet with ribbons, unpacked from a parcel",
+   "src": "‘He was to be a Highlander. There was a dress he could hire … Then he caught sight of the Highland bonnet with its ribbons.’(2728–2754)",
+   "rule": "3장. 타탄 무늬 빛깔은 정함(짙은 초록·남색)."
+  },
+  "love_letters": {
+   "en": "a file of scented love-letters on mauve-tinted notepaper with purple and green thistles in the corners, some burning to twisted black pages in the grate, little pretty corner tickets of swallows, forget-me-nots and ivy sprays",
+   "src": "‘They had hung on a file at the top of the kitchen cupboard’(2810–2811), ‘It was mauve-tinted, and had purple and green thistles.’(2825–2826), ‘a heap of twisted black pages … thirty or forty pretty tickets from the corners of the notepaper—swallows and forget-me-nots and ivy sprays’(2873–2875)",
+   "rule": "3장 끝. 편지 글씨는 읽히지 않게."
+  },
+  "arabella": {
+   "en": "a big waxen doll on the sofa under an antimacassar; later burnt on a little altar of bricks, wax dripping from its broken forehead",
+   "src": "‘She had a big doll … laid the doll on the sofa, and covered it with an antimacassar’(2906–2908), ‘He made an altar of bricks … the drops of wax melt off the broken forehead of Arabella’(2922–2926)",
+   "rule": "4장."
+  },
+  "fuses": {
+   "en": "golden wheat-straws cut into six-inch lengths, a little pile of black gunpowder grains on a white-scrubbed table, a pat of soap in a saucer, a sharp knife and a powder-tin",
+   "src": "‘a sheaf of long sound wheat-straws … till each one gleamed like a stalk of gold … cut the straws into lengths of about six inches … a heap of gunpowder, a little pile of black grains upon the white-scrubbed board … a bit of soap—which he got on his thumb-nail from a pat in a saucer’(3222–3233), ‘the powder-tin’(3239)",
+   "rule": "4장. 따뜻한 등잔/촛불 아래."
+  },
+  "brass_candlestick": {
+   "en": "a brass candlestick with a tallow candle",
+   "src": "‘put a brass candlestick on the table, light a tallow candle to save the gas’(3063–3064), ‘Annie took a brass candlestick’(5883), ‘her brass candlestick glittering’(7110–7111)",
+   "rule": "4~6장 겨울 저녁·밤."
+  },
+  "cornflower_dish": {
+   "en": "a little crockery dish painted with blue cornflowers, unwrapped from a rag of newspaper, beside roots of pansies and crimson daisies",
+   "src": "‘drawn by the cornflowers on a little dish’(3722–3723), ‘She took the dish out of its rag of newspaper’(3813), ‘some roots of pansies and of crimson daisies’(3855–3856)",
+   "rule": "4장."
+  },
+  "pay_money": {
+   "en": "a five-pound bag of silver and a little column of gold sovereigns on a counter invoice, and a little calico bag",
+   "src": "‘with a little calico bag in his pocket’(3491), ‘a five-pound bag of silver … a little ten-pound column of gold … The gold slid in a bright stream over the paper’(3586–3588)",
+   "rule": "4장."
+  },
+  "kissing_bunch": {
+   "en": "a Christmas kissing-bunch of berried holly hung with bright, glittering things, turning slowly over the kitchen, evergreens tucked behind the pictures, paper hoops",
+   "src": "‘The kissing-bunch of berried holly hung with bright and glittering things, spun slowly over Mrs. Morel’s head’(4048–4049), ‘Annie made the pretty paper hoops’(4028), ‘its evergreens behind the pictures’(5855)",
+   "rule": "4장 끝, 6장 크리스마스."
+  },
+  "gold_umbrella": {
+   "en": "a slim umbrella with gold on its pale handle",
+   "src": "‘For his mother there was an umbrella with gold on the pale handle. She kept it to her dying day’(4182–4183), ‘she carrying the umbrella William had given her, because of the sun’(6257–6258)",
+   "rule": "4장 끝(선물)부터 계속 모렐 부인 것."
+  },
+  "lily_photo": {
+   "en": "a cabinet photograph of a young woman in a black satin evening bodice cut square with little puff sleeves and black lace, standing on a chiffonier",
+   "src": "‘the young lady was seen in a black satin evening bodice, cut square, with little puff sleeves, and black lace hanging down her beautiful arms’(5099–5101), ‘standing on the chiffonier in the parlour’(5065)",
+   "rule": "5장. 첫 사진(맨어깨, 5054–5056)은 그리지 않는다."
+  },
+  "season_ticket": {
+   "en": "a railway season-ticket with bars of yellow across it, and a small shut-up dinner basket",
+   "src": "‘He loved it with its bars of yellow across. His mother packed his dinner in a small, shut-up basket’(5113–5114)",
+   "rule": "5장부터. 글자는 읽히지 않게."
+  },
+  "order_papers": {
+   "en": "long strips of yellow order paper about three inches wide covered with little drawings of legs, thighs and ankles with strokes and numbers; a speaking-tube with a plug; flesh-pink and whitey-blue elastic appliances",
+   "src": "‘strips of long yellow paper, about three inches wide … the weird little drawings of legs, and thighs, and ankles, with the strokes across and the numbers’(5309–5315), ‘took a plug out of a pipe … a speaking-tube’(5289–5295), ‘the whitey-blue knee-band … a flesh-pink “leg”’(5414–5415)",
+   "rule": "5장. 숫자·글자는 읽히지 않게."
+  },
+  "coffin": {
+   "en": "a long, bright brown, polished coffin resting on six chairs set face to face in a cleared candlelit parlour",
+   "src": "‘he arranged six chairs opposite each other, so that the coffin could stand on their beds’(7087–7088), ‘Like a monument lay the bright brown, ponderous coffin.’(7160–7161), ‘the great polished box’(7159)",
+   "rule": "6장."
+  },
+  "tulips": {
+   "en": "a pot of scarlet and gold tulips in a sunny window",
+   "src": "‘His father had bought him a pot of scarlet and gold tulips. They used to flame in the window in the March sunshine’(7250–7252)",
+   "rule": "6장 끝(3월)."
+  },
+  "iron": {
+   "en": "a flat-iron held near a woman's cheek to test its heat, an iron-stand, an ironing-board, a hearthrug with sack lining, firelight",
+   "src": "‘his mother standing on the hearthrug with the hot iron near her cheek, listening, as it were, to the heat’(3334–3336), ‘the clatter of the iron on the iron-stand … the ironing-board’(3332–3334), ‘rubbed the iron on the sack lining of the hearthrug’(3347–3348), ‘her little convex iron’(2802)",
+   "rule": "3~4장."
+  }
+ }
+}
