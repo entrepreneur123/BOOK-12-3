@@ -15,6 +15,7 @@
   ⑤ 깜빡임 0(12-12 사용자: “장면 넘어갈 때 화면 깜빡임 같은 자잘한 오류 절대 없게”): 화면 코드(app/index.html, 책 줄 빼고)가
      바뀌면 `--ui`로 scripts/qa/flicker.js(폰·패드 가로, 움직임 줄이기 폰)를 통과시켜 sources/qa/ui_ok.json에 그 해시를 남겨야 한다
      (해시는 책 줄과 subset_fonts가 만드는 /*FONTS*/ 규칙을 뺀 화면 코드)
+  ⑦ 책 구조: scene 수 = 장 수+1(표지 몫), 그림 at·인용 카드 qAt·인물 첫 등장 장이 범위 안
   ⑥ 글꼴(12-12): 앱에 쓰인 글자 가운데 원본 글꼴에 있는 글자는 모두 서브셋(munjang-buri·Pretendard 조각)에 들어 있어야 한다
      (여러 세션이 합칠 때 subset_fonts를 빠뜨리면 그 글자만 시스템 글꼴로 튀어 보임)
 예외는 sources/qa/gate.json의 waive에 ‘책: [기준, 이유, 맡은 세션]’으로만 둔다(이유 없이는 안 됨, 고치면 지운다).
@@ -29,7 +30,8 @@ import read_ease  # noqa: E402
 LOAD = r"""
 const vm=require('vm'),fs=require('fs');const out={};
 for(const f of process.argv.slice(1)){const w={BOOKS:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),{window:w});
- for(const [id,b] of Object.entries(w.BOOKS)) out[id]={file:f,title:b.title,vol:b.vol||null,tracks:b.tracks||{},ch:b.ch.map(c=>c.p||[])};}
+ for(const [id,b] of Object.entries(w.BOOKS)) out[id]={file:f,title:b.title,vol:b.vol||null,tracks:b.tracks||{},ch:b.ch.map(c=>c.p||[]),
+  st:{scene:b.scene?b.scene.length:null,q:b.ch.map(c=>c.qAt??null),pics:b.ch.map(c=>(c.pics||[]).map(x=>x.at)),cast:(b.cast||[]).map(x=>[x.n,x.ch])}};}
 process.stdout.write(JSON.stringify(out));
 """
 # 미국: 1923~46년 발매 녹음은 발매 후 100년(그해 말까지) 보호 → 올해-101년 발매까지 만료(2026년 1925, 2027년 1926)
@@ -158,6 +160,21 @@ def main():
             others = sorted(x for x in used[norm(t.get('by')) + '|' + norm(t.get('t'))] if fam[x] != fam[bid])
             if others:
                 fail(bid, 'music', f'{k} 「{t.get("t")}」 다른 책과 같은 곡: {others}')
+    # ⑦ 책 구조(12-12: 세 세션이 같은 실수 — scene에 표지 몫을 빼먹어 마지막 장에서 오류)
+    for bid in ids:
+        st, n = allb[bid]['st'], len(allb[bid]['ch'])
+        if st['scene'] is not None and st['scene'] != n + 1:
+            fail(bid, 'structure', f'scene {st["scene"]}개 — 표지 몫 하나를 더해 장 수+1({n + 1})이어야 함')
+        for i, (q, ats) in enumerate(zip(st['q'], st['pics'])):
+            m = len(allb[bid]['ch'][i])
+            if q is not None and not 0 <= q <= m:
+                fail(bid, 'structure', f'{i + 1}장 qAt {q} — 문단 0~{m} 밖')
+            bad = [a for a in ats if not 0 <= a < m]
+            if bad:
+                fail(bid, 'structure', f'{i + 1}장 그림 at {bad} — 문단 0~{m - 1} 밖')
+        badc = [c[0] for c in st['cast'] if c[1] is not None and not 1 <= c[1] <= n]
+        if badc:
+            fail(bid, 'structure', f'인물 첫 등장 장(ch)이 1~{n} 밖: {", ".join(badc[:5])}')
     # 고친 뒤 남은 예외는 지운다(예외가 쌓여 관문이 무뎌지지 않게)
     for bid in ids:
         for w in waive.get(bid, []):
