@@ -2751,6 +2751,74 @@
    "md5_out": "871fb6515be5f2f882e38f1f4e6fdef6",
    "processed": "앞뒤 무음 -55 dB 다듬기 → 0.4초 페이드 인·3초 페이드 아웃(전곡, 4분 이내라 자르지 않음) → loudnorm 2회(선형) 통합 -20 LUFS·실피크 -1.5 dBTP → AAC-LC 128k 44.1kHz mp4 faststart"
   },
+  "pq_italiana": {
+   "book": "parma2",
+   "file": "app/music/pq_italiana.mp4",
+   "source": "https://archive.org/download/loc-jukebox-422115-italian-in-algiers-overture/jukebox-422115_italian-in-algiers-overture.mp3",
+   "md5": "caab6f04d589193bf0dac94e31f78cbf",
+   "title": "「알제리의 이탈리아 여인」 서곡(취주악 편곡)",
+   "by": "조아키노 로시니",
+   "perf": "아서 프라이어 악단, 1911년 1월 4일 녹음(빅터, 매트릭스 C-8864/00)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0, 설명(미 의회도서관 내셔널 주크박스): ‘Public domain. Sound recording first published 1911; under the Music Modernization Act’ → 1923년 이전 발매 녹음이라 미국에서도 보호 끝(2026-12-12 확인). 원본 md5가 archive.org API 값과 일치. loc.gov 항목·DAHR는 이 환경에서 막혀(403·확인 화면) archive.org 사본 설명을 따름.",
+   "lufs": -20.1,
+   "tp": -2.7,
+   "out_length_s": 232.5,
+   "out_bytes": 3768336,
+   "md5_out": "128db15713583086e292444a58c7147c",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pq_belisario": {
+   "book": "parma2",
+   "file": "app/music/pq_belisario.mp4",
+   "source": "https://archive.org/download/loc-jukebox-126450-belisario-overture/jukebox-126450_belisario-overture.mp3",
+   "md5": "2d62e1838b4cb6cf88b19047a131dd45",
+   "title": "「벨리사리오」 서곡(취주악 편곡)",
+   "by": "가에타노 도니체티",
+   "perf": "아서 프라이어 악단, 1908년 5월 20일 녹음(빅터, 매트릭스 C-6218/2)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0, 설명(미 의회도서관 내셔널 주크박스): ‘Public domain. Sound recording first published 1908; under the Music Modernization Act’ → 1923년 이전 발매 녹음이라 미국에서도 보호 끝(2026-12-12 확인). 원본 md5가 archive.org API 값과 일치. loc.gov 항목·DAHR는 이 환경에서 막혀(403·확인 화면) archive.org 사본 설명을 따름.",
+   "lufs": -20.1,
+   "tp": -4.6,
+   "out_length_s": 219.0,
+   "out_bytes": 3549083,
+   "md5_out": "8aa25139c7f6d6389eb68a680375c34a",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pq_tancredi": {
+   "book": "parma2",
+   "file": "app/music/pq_tancredi.mp4",
+   "source": "https://archive.org/download/loc-jukebox-121021-tancredi-overture/jukebox-121021_tancredi-overture.mp3",
+   "md5": "7ae718a6930d873467f5c044d2f9b85a",
+   "title": "「탄크레디」 서곡(취주악 편곡)",
+   "by": "조아키노 로시니",
+   "perf": "수자 악단, 1904년 12월 23일 녹음(빅터, 매트릭스 C-2080/2)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0, 설명(미 의회도서관 내셔널 주크박스): ‘Public domain. Sound recording first published 1904; under the Music Modernization Act’ → 1923년 이전 발매 녹음이라 미국에서도 보호 끝(2026-12-12 확인). 원본 md5가 archive.org API 값과 일치. loc.gov 항목·DAHR는 이 환경에서 막혀(403·확인 화면) archive.org 사본 설명을 따름.",
+   "lufs": -20.3,
+   "tp": -3.7,
+   "out_length_s": 205.9,
+   "out_bytes": 3336606,
+   "md5_out": "c783bf54528053b15c3e12bfafefdd98",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
+  "pq_figlia": {
+   "book": "parma2",
+   "file": "app/music/pq_figlia.mp4",
+   "source": "https://archive.org/download/loc-jukebox-250115-daughter-of-the-regiment-overture-figlia-del-reggimento-ober/jukebox-250115_daughter-of-the-regiment-overture-figlia-del-reg.mp3",
+   "md5": "d9778c726267fc705ff8e9aaa5c1a953",
+   "title": "「연대의 딸」 서곡(취주악 편곡)",
+   "by": "가에타노 도니체티",
+   "perf": "아서 프라이어 악단, 1907년 5월 14일 녹음(빅터, 매트릭스 C-4401/6)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "license_checked": "archive.org metadata.licenseurl = Public Domain Mark 1.0, 설명(미 의회도서관 내셔널 주크박스): ‘Public domain. Sound recording first published 1907; under the Music Modernization Act’ → 1923년 이전 발매 녹음이라 미국에서도 보호 끝(2026-12-12 확인). 『The Victor Book of the Opera』(1913, archive.org victorbookofoper00victuoft)의 ‘DOUBLE-FACED DAUGHTER OF THE REGIMENT RECORDS — Overture By Pryor's Band’ 항목으로도 발매 확인. 원본 md5가 archive.org API 값과 일치. loc.gov 항목·DAHR는 이 환경에서 막혀(403·확인 화면) archive.org 사본 설명을 따름.",
+   "lufs": -20.0,
+   "tp": -4.5,
+   "out_length_s": 234.0,
+   "out_bytes": 3786002,
+   "md5_out": "5ea0dc5417088dab3f2973bc327b2df5",
+   "processed": "앞뒤 무음 -55 dB 다듬기 → 통합 음량 측정 후 선형 이득으로 -20 LUFS → 4배 업샘플 리미터(0.74, 실피크 -1 dBTP 이하) → 0.4초 페이드 인·끝 페이드 아웃 1.2초 → AAC-LC 128k 44.1kHz mp4 faststart"
+  },
   "un_spring": {
    "book": "unterm",
    "file": "app/music/un_spring.mp4",
@@ -3092,6 +3160,10 @@
   "size": "6곡 합계 24,049,383 바이트(30MB 이하), 통합 -20.0~-20.1 LUFS, 실피크 -2.1~-4.6 dBTP. 어쿠스틱 녹음이라 고음이 좁고 78회전 표면 잡음이 있음."
  },
  "_portrait": "『젊은 예술가의 초상』(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 1880~1900년대 더블린·아일랜드 가톨릭에 맞춰 아일랜드 옛 곡조의 기악(크라우치 「캐슬린 마부르닌」 삼중주, 무어 곡조 「여름의 마지막 장미」 바이올린, 그레인저 편곡 「데리 지방의 아일랜드 곡조」, 톰 에니스의 아일랜드 백파이프 릴)과 피정·고해 장면의 경건한 기악(슈베르트 「아베 마리아」 첼로). 모두 1915~17년 빅터 녹음(의회도서관 내셔널 주크박스 사본, archive.org PD Mark 1.0), 발매는 원반 딱지의 음반 번호와 archive.org의 빅터 음반 목록(1915년 11월·1916년 5월·1921·1924·1925년판)으로 확인(loc.gov·DAHR는 이 환경에서 403). 편곡자 사망: 그레인저 1961, 포퍼 1913. 빼낸 후보: 밸프 「보헤미아의 소녀」 서곡(테이크·발매 확정 못 함), 월리스 「마리타나」(음반 번호 미확인), 팔로 편곡(1963년 사망)·살비 하프 편곡(1962년 이후 사망), 존 필드 야상곡·스탠퍼드/허버트 「아일랜드 랩소디」(1925년 이전 기악 녹음 못 찾음). 12-12 합칠 때: 마스네 「삼종기도」(빅터 35437)는 『마담 보바리』가 같은 녹음을 먼저 올려 뺌(8장은 「아베 마리아」). 합계 약 15.4MB.",
+ "_parma2": {
+  "note": "『파르마의 수도원 2』(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0): 1권(로시니 「세미라미데」·「도둑까치」, 벨리니 「노르마」)에 이어 스탕달 시대 이탈리아 오페라의 서곡 네 곡. 로시니 「탄크레디」(1813 베네치아)·「알제리의 이탈리아 여인」(1813 베네치아), 도니체티 「벨리사리오」(1836 베네치아)·「연대의 딸」(1840 파리). 모두 1904~1911년 빅터 취주악 녹음, 내셔널 주크박스 archive.org 사본 PD Mark 1.0. 「람메르무어의 루치아」 전주곡(1권 후보)은 마담 보바리가 같은 오페라의 6중창을 써서 피함.",
+  "size": "4곡 합계 14,440,027 바이트(약 13.8MiB), 통합 -20.0~-20.3 LUFS, 실피크 -2.7~-4.6 dBTP. 어쿠스틱 녹음이라 고음이 좁고 표면 잡음이 있음."
+ },
  "_othello": {
   "note": "『오셀로』(2026-12-12, PLAYBOOK 11절 ⑭ — 다른 책과 겹치는 곡 0: 베르디·폰키엘리·네빈·바그너 「방황하는 네덜란드인」은 다른 책 tracks에 없음): 베네치아→키프로스의 비극에 맞춘 기악 5곡. 모두 미 의회도서관 내셔널 주크박스 디지털화 음반의 archive.org 사본(licenseurl Public Domain Mark 1.0), 1908~1914년 녹음, 발매는 원반 딱지의 빅터 음반 번호와 archive.org의 『Victor records』 목록(1912년 1월·1914년 5월·1915년 11월·1921·1925년판)으로 확인(loc.gov는 이 환경에서 차단). 원본 md5 모두 일치. 합계 약 17.2MB.",
   "why": {
