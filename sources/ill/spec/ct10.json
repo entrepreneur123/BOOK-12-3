@@ -1,0 +1,245 @@
+[
+ {
+  "id": "ct1000",
+  "at": 0,
+  "to": 0,
+  "alt": "람블라스 옆길, 빨강·검정 손수건을 두르고 팔각 탑을 향해 총을 쏘는 젊은이들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Ramblas on a sunny afternoon, 3 May 1937, between three and four: half-way down the wide walk, the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat has turned round; a little way off, at the mouth of a side-street running north, a few youths with rifles, red-and-black handkerchiefs round their throats, edge up the street exchanging shots with someone in a tall octagonal tower that commands it (tiny puffs of smoke). The people on the walk have scattered; no one is hit. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct1001",
+  "at": 1,
+  "to": 1,
+  "alt": "내 팔을 잡아끄는 미국인 의사",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The same street a minute later: an American doctor in a crumpled civilian jacket, who had been at the front, runs up and grips the arm of the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, pulling him along the pavement past steel shutters being rattled down over shop windows. Bright sun, hurry. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1002",
+  "at": 2,
+  "to": 2,
+  "alt": "캄캄한 밤, 럭키 스트라이크 두 갑을 들고 나타난 맥네어",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night inside a barricaded P.O.U.M. Office: a single shaded lamp; John McNair, the I.L.P. Representative in Barcelona, a middle-aged Scot in a dark civilian suit has just come in from the pitch-dark streets and holds out two packets of cigarettes (plain packets, no brand) to the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat, who takes them, smiling with gratitude. Windows blocked, men asleep on the floor in the shadows. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.2,
+    0.8,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct1003",
+  "at": 3,
+  "to": 3,
+  "alt": "지팡이를 등 뒤로 쥐고 권총을 내려놓은 뒤 맨손으로 카페 모카 쪽으로 걸어가는 코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.47,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The pavement outside the P.O.U.M. Building on the Ramblas, a bright morning: Georges Kopp, a stout Belgian militia commander in his late thirties with a plump, fresh-coloured face and a thick neck with fat folds at the back, in a neat officer's tunic, breeches and boots, a walking stick cocked behind his back, has laid his pistol on the paving stones and walks slowly, unarmed, toward the Café Moka next door, whose steel shutters are down and behind which uniformed guards peer out with rifles; two Spanish officers in militia uniform walk with him, their hands empty. The narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat watches from the doorway behind. Tense, quiet, sunlit. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.25,
+    0.15,
+    0.7,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1004",
+  "at": 4,
+  "to": 4,
+  "alt": "포리오라마 꼭대기의 쌍둥이 둥근 지붕 관측소, 지붕들 너머 처음 보는 바다",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.48
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the roof of the Poliorama cinema high above the Ramblas, sunlit May: a small observatory with twin domes rises above a lead roof with a low stone palisade; from here, vista after vista of tall slender buildings, glass domes and fantastic curly roofs with green and copper tiles, and to the east the glittering pale blue sea. The narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits on the lead roof behind the palisade with a rifle across his knees, small in the wide view. The streets below are empty. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.05,
+    0.05,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1005",
+  "at": 5,
+  "to": 5,
+  "alt": "관측소 창에서 총을 겨눈 나와, 매트리스 바리케이드 너머 경례하는 경비대원",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.68,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the observatory window: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat at a small window with a rifle; across the street on the opposite roof, behind a barricade of mattresses with a plain Catalan flag of four red stripes on yellow, with no emblem hung over it, one of uniformed armed police guards in plain grey-blue uniforms and caps with long rifles, without any badges, insignia or lettering kneels and raises his clenched fist in the anti-fascist salute; the narrator raises his own hand in reply. Sunny, the street far below. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.4,
+    0.15,
+    0.95,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "ct1006",
+  "at": 6,
+  "to": 6,
+  "alt": "소파에서 깨어나니 훤한 아침, 곁에 선 아내",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A small upstairs room in the P.O.U.M. Building in broad morning daylight: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat has just woken on an old sofa, the pistol on his belt digging into his back, half sitting up; the narrator's wife, an Englishwoman in her early thirties with dark hair in a short, plain 1930s cut, a simple dark cardigan over a pale blouse and a mid-calf skirt, drawn simply with no portrait likeness stands beside him, looking down calmly. Sunlight through a sand-bagged window. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1007",
+  "at": 7,
+  "to": 7,
+  "alt": "다시 오른 지붕 위, 문고판 책을 펼친 채 허기와 지루함 속에 앉은 나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.57
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Back on the lead roof of the Poliorama in the afternoon heat: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, wearing the militia 'multiform': brown corduroy knee-breeches, puttees and boots, a brown leather zipper jacket, a soft woollen cap and a red handkerchief knotted round his throat sits against the stone palisade, a small paperback book (plain cover) open in one hand, his rifle beside him, hungry and bored, staring out; beyond the roofs a distant building flies only a plain Catalan flag of four red stripes on yellow, with no emblem. Glaring sun, empty sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.25,
+    0.25,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct1008",
+  "at": 8,
+  "to": 8,
+  "alt": "벽에 글자 없는 포스터를 붙이는 손, 그 뒤로 지나가는 경비대 순찰과 배급 줄",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.28,
+   0.55
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A Barcelona street after the fighting, grey morning: in the foreground a hand with a paste brush smooths a large poster onto a wall; the poster is completely blank (no picture, no words). Behind, a patrol of ten tall uniformed armed police guards in plain grey-blue uniforms and caps with long rifles, without any badges, insignia or lettering walks past, rifles slung, and beyond them a long food queue waits outside a shop. Tense, quiet. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source X): 3-7 May 1937, Barcelona street fighting, warm sunny May ('The sunlit streets were quite empty'), shutters down, barricades; the narrator in his worn militia clothes and woollen cap with a small automatic pistol on his belt (in the observatory a rifle); Kopp in uniform with his stick ('cocked his stick behind his back'); the Poliorama cinema opposite the P.O.U.M. building on the Ramblas has 'a small observatory with twin domes' over a lead roof with a stone palisade, and a view to 'the glittering pale blue sea'; the guards in the Café Moka next door barricade with furniture and mattresses and hang a Catalan flag; flags without letters; violence only as distant gunfire, no wounded shown.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.05,
+    0.2,
+    0.5,
+    0.9
+   ]
+  }
+ }
+]

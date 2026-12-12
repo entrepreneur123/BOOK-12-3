@@ -1,0 +1,299 @@
+[
+ {
+  "id": "ct0300",
+  "at": 0,
+  "to": 0,
+  "alt": "참호 굴 속의 작은 불, 땔감·먹을 것·담배·양초",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside a low dug-out at night: a tiny fire of twigs burns on the earth floor, and round it, knees drawn up, sit three militiamen and the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap, warming their hands. On a ledge cut in the earth wall: a candle stub, a heel of bread, a tin, a few cigarettes. Smoke, firelight on faces, darkness behind. The enemy nowhere. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "0": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ },
+ {
+  "id": "ct0301",
+  "at": 1,
+  "to": 1,
+  "alt": "새벽의 보초, 빈 골짜기 너머로 아무 일도 없는 전선",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Grey dawn on the parapet of a hilltop militia position: a low parapet partly of sand-bags and partly of lumps of grey limestone, loopholes, and dug-outs burrowing into the ground like rat-holes, with litter of tins round about: a single sentry in a blanket stands at a loophole, rifle on the sand-bags. Below and beyond, empty grey valleys and bare hilltops, nothing moving. Cold and very quiet. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.05,
+    0.1,
+    0.95,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0302",
+  "at": 2,
+  "to": 2,
+  "alt": "코끼리 가죽처럼 잿빛에 주름진 맞은편 산들, 멀리 떠 있는 눈 봉우리",
+  "tr": "slide",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A wide view from Monte Pocero: bare grey hills opposite, wrinkled and folded like the skin of an elephant; far, far away, huge snow-covered peaks seem to float in the air. On a neighbouring spur to the left, a small militia position with a plain red flag. In the foreground, the edge of our parapet with tins lying about. An empty winter sky, no birds. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.05,
+    0.05,
+    0.95,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0303",
+  "at": 3,
+  "to": 3,
+  "alt": "안개 낀 밤, 파시스트 철조망 앞 작은 덤불 뒤에 웅크린 나",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.42,
+   0.62
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night and thick fog in the valley below an enemy hilltop: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap crouches behind a bush that suddenly seems very small, rifle in hand; just ahead, the dim posts and strands of barbed wire; beyond, the glow of the enemy position hidden in fog. At his feet on the ground, an old leather cap with a hole in it and a crumpled plain red flag. Blue-grey darkness. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.3,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0304",
+  "at": 4,
+  "to": 4,
+  "alt": "참호 벽에 기대 곯아떨어진 소년 보초와 그를 깨우러 가는 상병",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.57,
+   0.6
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A night trench behind the parapet: a boy sentry of about sixteen, wrapped in a blanket, has slumped asleep against the earth wall of the trench, his rifle leaning beside him. The narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap comes along the trench toward him. Faint starlight, cold. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.25,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "ct0305",
+  "at": 5,
+  "to": 5,
+  "alt": "같은 옷을 입고 같은 냄비에서 먹는 지휘관과 병사들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Midday at the position: round a big blackened cooking pot, militiamen and their officer, all in the same worn militia clothes so that the officer cannot be told apart, hold out tin plates and eat the same food, one man handing another a cigarette. Cold sunlight, breath steaming. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.15,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0306",
+  "at": 6,
+  "to": 6,
+  "alt": "열두 명의 어린 보초 앞에서 동지로서 호소하는 나",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Behind the parapet in grey daylight: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap stands talking earnestly to a small group of young sentries (militia boys of sixteen or seventeen from the Barcelona back streets in ragged, mismatched militia clothes: corduroy breeches, zipper jackets of different colours and materials, assorted caps, red or red-and-black handkerchiefs round their throats), one hand open; the boys listen, some sullen, some nodding. Sand-bags and limestone around. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.2,
+    0.15,
+    0.85,
+    0.85
+   ]
+  }
+ },
+ {
+  "id": "ct0307",
+  "at": 7,
+  "to": 7,
+  "alt": "온갖 옷을 껴입고도 젤리처럼 떠는 밤의 보초",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.5
+  ],
+  "s": [],
+  "live": [],
+  "scene": "An icy night on the parapet: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap stands on sentry, all his layers bulky on him, his muffler pulled up, hunched and shivering, rifle on the sand-bags; the wind tears at his coat. Frost glitters on the sand-bags; a cold moonless sky full of stars. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.3,
+    0.1,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0308",
+  "at": 8,
+  "to": 8,
+  "alt": "기관총을 피해 산꼭대기의 마른 갈대를 꺾는 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.57
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Daylight on the bare hilltop to the left of the position: the narrator, a tall, lean Englishman in his mid-thirties with a plain, unremarkable face and short brown hair, clean-shaven, drawn simply with no portrait likeness, bundled in all his winter clothes: a stout trench-coat over a pigskin jacket and two pull-overs, corduroy breeches, puttees and boots, a muffler, lined leather gloves and a woollen cap and two other militiamen crouch low among tall dry reeds, snapping them off and tying them into bundles for kindling; the enemy hill is visible in the distance. Every twig on the ground has long been gathered; the earth is bare and stony. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.2,
+    0.25,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "ct0309",
+  "at": 9,
+  "to": 9,
+  "alt": "진지를 둘러보며 “희극 오페라”라 말하는 코프",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.55,
+   0.42
+  ],
+  "s": [],
+  "live": [],
+  "scene": "At the parapet on a cold afternoon: Georges Kopp, a stout Belgian militia commander in his late thirties with a plump, fresh-coloured face and a thick neck with fat folds at the back, in a neat officer's tunic, breeches and boots in a greatcoat, on one of his visits, talks to a cluster of militiamen holding rusty old rifles; he spreads his hands with a dry, ironic expression. Sand-bags, limestone, grey sky. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "9": [
+    0.3,
+    0.1,
+    0.8,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "ct0310",
+  "at": 10,
+  "to": 10,
+  "alt": "어둠 속 암호 소동, 달덩이 얼굴의 농촌 소년 하이메를 불러 세우는 보초",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.53,
+   0.53
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A very dark night at the position: a sentry stands at the end of a trench with his rifle raised, challenging; a few yards from him a moon-faced country boy in militia clothes and a blanket stops, one hand up, calling out confidently. Only the faint shapes against a night sky; no one is hurt. No lettering, numbers, emblems or symbols anywhere (flags, walls, posters, papers and signs are plain). Faces drawn simply, never photographic, not resembling any real person or photograph. Continuity (source III): January 1937, Monte Pocero in the sierra before Zaragoza, mid-winter at two to three thousand feet: icy nights, frost, mist on some nights, 'shrieking winds that tore your cap off'; the narrator, now a corporal, 'shivering like a jelly' in all his winter clothes (trench-coat, muffler, woollen cap) with the 1896 Mauser; the position is 'littered with tin cans and crusted with dung'; enemy hilltops 700 m off; no artillery, mostly boys as sentries; Kopp visits now and then.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "10": [
+    0.2,
+    0.2,
+    0.85,
+    0.85
+   ]
+  }
+ }
+]

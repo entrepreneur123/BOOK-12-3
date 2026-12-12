@@ -24,14 +24,14 @@
   "w": "I.L.P.",
   "ch": 1,
   "k": "시대",
-  "d": "영국 독립 노동당. P.O.U.M.과 뜻을 같이했고, 내가 전선에서 함께 지낸 영국인들도 대부분 이 당원이었다.",
+  "d": "영국 독립 노동당. P.O.U.M.과 뜻을 같이했고, 오웰이 전선에서 함께 지낸 영국인들도 대부분 이 당원이었다.",
   "basis": "(ch5) the P.O.U.M.-I.L.P. viewpoint. The Englishmen I was among were mostly I.L.P. members / (ch4) a contingent ... sent out from England by the I.L.P."
  },
  {
   "w": "아나키스트",
   "ch": 1,
   "k": "시대",
-  "d": "국가 권력을 거부한 무정부주의자. 붉고 검은 깃발을 썼고, 내가 왔을 때 카탈루냐는 아직 사실상 이들의 손에 있었다.",
+  "d": "국가 권력을 거부한 무정부주의자. 붉고 검은 깃발을 썼고, 오웰이 왔을 때 카탈루냐는 아직 사실상 이들의 손에 있었다.",
   "basis": "The Anarchists were still in virtual control of Catalonia / the red and black flag of the Anarchists"
  },
  {
@@ -59,7 +59,7 @@
   "w": "포론",
   "ch": 1,
   "k": "말뜻",
-  "d": "뾰족한 주둥이가 달린 유리 술병. 기울이면 가는 줄기로 술이 나와 입을 대지 않고 마시며 돌려 쓴다. 나는 질색했다.",
+  "d": "뾰족한 주둥이가 달린 유리 술병. 기울이면 가는 줄기로 술이 나와 입을 대지 않고 마시며 돌려 쓴다. 오웰은 질색했다.",
   "basis": "A porrón is a sort of glass bottle with a pointed spout from which a thin jet of wine spurts out whenever you tip it up; you can thus drink from a distance, without touching it with your lips, and it can be passed from hand to hand"
  },
  {
@@ -73,14 +73,21 @@
   "w": "카라비네로스",
   "ch": 1,
   "k": "시대",
-  "d": "경찰 일을 주로 맡은 무장 부대. 오웰은 뒷날 이들이 전선의 민병보다 훨씬 잘 무장하고 잘 입었다고 적는다.",
-  "basis": "(ch10) the Civil Guards and the Carabineros (i.e. a formation intended primarily for police work) / The Civil Guards and Carabineros, who were not intended for the front at all, were better armed and far better clad than ourselves"
+  "d": "정부 쪽 무장 부대. 오웰은 경찰 일을 주로 맡은 부대로 소개하며, 전선의 민병보다 훨씬 잘 무장하고 잘 입었다고 적는다.",
+  "basis": "원작 10장 'the Civil Guards and the Carabineros (i.e. a formation intended primarily for police work)' / 'better armed and far better clad than ourselves'"
+ },
+ {
+  "w": "세뇨르",
+  "ch": 1,
+  "k": "말뜻",
+  "d": "스페인어로 남자를 높여 부르는 말. 혁명기 바르셀로나에서는 이 말 대신 서로 ‘동지’라고 불렀다.",
+  "basis": "Nobody said 'Señor' or 'Don' or even 'Usted'; everyone called everyone else 'Comrade' and 'Thou', and said 'Salud!' instead of 'Buenos días' (원작 1장); Strangers seldom addressed you as tú and camarada nowadays; it was usually señor and usted (9장)"
  },
  {
   "w": "사라고사",
   "ch": 2,
   "k": "시대",
-  "d": "아라곤의 큰 도시로 파시스트 손에 있었다. 우리 전선은 이 도시를 마주하고 있었고, 정부군은 1936년 8월부터 이 도시를 바라보기만 했다.",
+  "d": "아라곤의 큰 도시로 파시스트 손에 있었다. 오웰의 전선은 이 도시를 마주했고, 정부군은 1936년 8월부터 이 도시를 바라보기만 했다.",
   "basis": "Alcubierre, which was just behind the line fronting Zaragoza / (ch4) The Government troops had gazed at it from that distance since August 1936"
  },
  {
@@ -109,8 +116,8 @@
   "w": "무어인",
   "ch": 4,
   "k": "시대",
-  "d": "북아프리카 모로코 사람. 오웰은 뒤에서 무어인들이 정부보다 프랑코를 더 좋아했다고 적는다. 추운 아라곤 산에서 죽은 이도 있었다.",
-  "basis": "(ch4) out in no man's land there was a dead Moor / (ch11) What clinches everything is the case of Morocco ... the Moors actually preferred him to the Popular Front Government"
+  "d": "북아프리카 모로코 사람. 한때 오웰의 진지 맞은편에도 무어인들이 있었고, 무인지대에는 죽은 무어인 하나가 누워 있었다.",
+  "basis": "원작 4장 'At one time the Moors had been there ... there was a dead Moor'"
  },
  {
   "w": "말라가",
@@ -152,7 +159,7 @@
   "w": "‘POUM!’",
   "ch": 7,
   "k": "흐름",
-  "d": "어둠 속에서 우리 편임을 알리던 외침. 습격에서 돌아오던 밤, 흉벽에서 이 대답이 들려서야 우리 진지인 줄 알았다.",
+  "d": "어둠 속에서 같은 편임을 알리던 외침. 습격에서 돌아오던 밤, 흉벽에서 이 대답이 들려서야 자기 진지인 줄 알았다.",
   "basis": "in spite of his indignant shouts of 'POUM!'... Benjamin... tried a challenge. A shout of 'POUM!' answered him."
  },
  {
@@ -163,18 +170,11 @@
   "basis": "The Popular Army was officered at the rate of one officer to ten men (9장); the new Popular Army, a 'non-political' army on semi-bourgeois lines, with a differential pay rate, a privileged officer-caste (5장); ceaseless... jibing against the militias... the Popular Army was always described as 'heroic' (9장)"
  },
  {
-  "w": "세뇨르",
-  "ch": 1,
-  "k": "말뜻",
-  "d": "스페인어로 남자를 높여 부르는 말. 혁명기 바르셀로나에서는 이 말 대신 서로 ‘동지’라고 불렀다.",
-  "basis": "Nobody said 'Señor' or 'Don' or even 'Usted'; everyone called everyone else 'Comrade' and 'Thou', and said 'Salud!' instead of 'Buenos días' (원작 1장); Strangers seldom addressed you as tú and camarada nowadays; it was usually señor and usted (9장)"
- },
- {
   "w": "경비대",
   "ch": 10,
   "k": "말뜻",
-  "d": "정부 쪽 무장 경찰. 오웰은 이들을 ‘민방위대’라 썼다가, 뒤에 ‘돌격대(Assault Guards)’였다고 바로잡았다.",
-  "basis": "Errata note found after Orwell's death: 'All through these chapters are constant references to 'Civil Guards.' Should be 'Assault Guards' all the way through.' (src/c10.txt footnote; not part of the 1938 text)"
+  "d": "정부 쪽 무장 경찰. 오웰은 이들을 ‘Civil Guards’라 썼다가, 뒤에 ‘Assault Guards(돌격대)’였다고 바로잡았다.",
+  "basis": "원작 10장 정오 메모(오웰 사후 발견): 'Civil Guards' should be 'Assault Guards' all the way through"
  },
  {
   "w": "전화국",
@@ -189,6 +189,13 @@
   "k": "말뜻",
   "d": "P.O.U.M. 집행부 건물 맞은편의 영화관. 꼭대기 쌍둥이 둥근 지붕 관측소에서 오웰은 사흘 밤낮 건물을 지켰다.",
   "basis": "Immediately opposite there was a cinematograph, called the Poliorama, with a museum above it, and at the top ... a small observatory with twin domes; The next three days and nights I spent continuously on the roof of the Poliorama"
+ },
+ {
+  "w": "C.N.T.",
+  "ch": 10,
+  "k": "시대",
+  "d": "스페인 전국 노동 연합. 아나키스트들이 이끈 노동조합으로, 바르셀로나 전화국도 주로 이 조합 노동자들이 운영했다.",
+  "basis": "원작 10장 'the Telephone Exchange, which was operated mainly by C.N.T. workers'; 원작 5장 C.N.T.는 아나키스트 노조(C.N.T.-F.A.I.)"
  },
  {
   "w": "테니엔테",
@@ -229,7 +236,7 @@
   "w": "바뉼스",
   "ch": 14,
   "k": "말뜻",
-  "d": "국경을 넘은 뒤 첫 프랑스 역이 있는 조용한 어촌. 오웰 부부가 사흘쯤 머물렀는데, 마을 분위기는 프랑코 지지 쪽이었다.",
-  "basis": "My wife and I got off the train at Banyuls, the first station up the line; The little town seemed solidly pro-Franco; In this quiet fishing-town; I think we stayed three days in Banyuls"
+  "d": "국경역 다음, 선로를 따라 올라간 첫 역이 있는 프랑스의 조용한 어촌. 오웰 부부가 사흘쯤 머물렀다.",
+  "basis": "원작 14장 'train at Banyuls, the first station up the line ... I think we stayed three days in Banyuls'"
  }
 ]
