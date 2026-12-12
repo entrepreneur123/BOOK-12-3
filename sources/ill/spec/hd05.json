@@ -1,0 +1,183 @@
+[
+ {
+  "id": "hd0500",
+  "at": 0,
+  "to": 0,
+  "alt": "주재소 마당에 흩어진 리벳과 터진 상자들, 구멍 난 증기선",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of the station-yard on the hillside: loose rivets scattered in the dirt, a burst wooden case of rivets, while down at the creek the holed steamer waits on the slope with its plates loose. Harsh light. No people.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0501",
+  "at": 1,
+  "to": 1,
+  "alt": "찌그러진 양철 냄비 같은 증기선에 기어오르는 말로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night, moonlight: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap clambers aboard the battered, twisted, ruined little tin-pot steamboat on the bank of the creek; the iron deck rings under his feet. The vast dark forest beyond.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.25,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0502",
+  "at": 2,
+  "to": 2,
+  "alt": "달빛 아래 쇠 갑판에서 리벳 소식에 춤추는 말로와 허리까지 턱수염을 늘어뜨린 보일러공",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Moonlight on the iron deck of the little steamer: the foreman boiler-maker, a lank, bony, sallow-faced man with big intense eyes, bald as the palm of a hand, with a beard hanging down to his waist snaps his fingers above his head, lifting one foot, and Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap tries a jig; the great motionless wall of forest across the creek; the lighted doorway of the manager's hut far behind with a dark figure in it.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.25,
+    0.2,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0503",
+  "at": 3,
+  "to": 3,
+  "alt": "당나귀를 탄 백인이 앞장서고 짐꾼들이 천막과 상자를 지고 들어오는 엘도라도 탐험대",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Daytime at the Central Station: a white man in new clothes and tan shoes riding a donkey at the head of a straggling file of carriers loaded with tents, camp-stools, tin boxes, white cases and brown bales; at its head, behind him, the manager's uncle, leader of the Eldorado Exploring Expedition, a fat man with a paunch on short legs who looks like a butcher from a poor neighbourhood, with sleepy, cunning eyes. The station's pilgrims watch, impressed. Dust, muddle.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.15,
+    0.2,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0504",
+  "at": 4,
+  "to": 4,
+  "alt": "저물녘 증기선 갑판에 엎드린 말로, 그 아래 강가에서 쑥덕이는 지배인과 삼촌",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late afternoon: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap lies flat on the deck of the steamer, head on his arm, listening; on the shore right below the forepart of the steamboat stand the general manager, a white man of middle size and ordinary build, commonplace features, cold pale-blue eyes and a faint, stealthy half-smile on his lips, in a plain light tropical jacket and the manager's uncle, leader of the Eldorado Exploring Expedition, a fat man with a paunch on short legs who looks like a butcher from a poor neighbourhood, with sleepy, cunning eyes, heads together, talking; the manager switches his leg with a slender twig.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.2,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0505",
+  "at": 5,
+  "to": 5,
+  "alt": "상아 선단을 떠나 노꾼 넷이 젓는 통나무배로 혼자 오지로 되돌아가는 커츠",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Imagined, distant view on a vast empty river: a small dugout canoe with four paddlers and one lone white man seated, turning back upstream towards the depths of the wilderness, while a fleet of canoes laden with ivory continues downstream. Dusk, huge forest walls.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.35,
+    0.4,
+    0.65,
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "hd0506",
+  "at": 6,
+  "to": 6,
+  "alt": "짧은 팔을 뻗어 숲과 강을 가리키는 삼촌, 언덕으로 길이가 다른 두 그림자를 끌고 가는 두 사람",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Low sun on the bank: the manager's uncle, leader of the Eldorado Exploring Expedition, a fat man with a paunch on short legs who looks like a butcher from a poor neighbourhood, with sleepy, cunning eyes extends his short arm in a sweeping gesture that takes in the forest, the creek, the mud, the river; then the two men, leaning forward side by side, drag their two long shadows of unequal length uphill over the tall grass.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.15,
+    0.2,
+    0.75,
+    0.95
+   ]
+  }
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "id": "hd0600",
+  "at": 0,
+  "to": 0,
+  "alt": "태초의 세상처럼 거대한 나무가 왕인 강, 은빛 모래톱에 나란히 볕을 쬐는 하마와 악어",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A vast empty river at the beginning of the world: an impenetrable forest of enormous trees, a great silence, warm thick air; on silvery sandbanks hippos and crocodiles sun themselves side by side. Far off, the tiny steamer.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0601",
+  "at": 1,
+  "to": 1,
+  "alt": "물속 등걸과 모래톱 사이로 조심스럽게 배를 모는 말로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the pilot-house of a small, battered, rusty river stern-wheel steamboat like a decked scow, a light roof on stanchions over the deck, the funnel through the roof, a small plank pilot-house in front of the funnel with a wide door and side shutters, the boiler forward and the stern-wheel astern: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap at the wheel, peering ahead for hidden banks and sunken snags in the brown water, a snag breaking the surface close by.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.3,
+    0.15,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0602",
+  "at": 2,
+  "to": 2,
+  "alt": "높이 솟은 수백만 그루 나무 발치를 기어가는 그을음투성이 작은 증기선",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Trees, millions of trees, massive and immense, running up high on both banks of a winding river; at their foot, hugging the bank against the stream, crawls a small, battered, rusty river stern-wheel steamboat like a decked scow, a light roof on stanchions over the deck, the funnel through the roof, a small plank pilot-house in front of the funnel with a wide door and side shutters, the boiler forward and the stern-wheel astern, tiny like a beetle on the floor of a lofty portico, smoke from its funnel; the steamer's crew of local African wood-cutters, strong men with calm, real, individual faces, in simple cloths pushing it off a shoal in the shallows.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.55,
+    0.6,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0603",
+  "at": 3,
+  "to": 3,
+  "alt": "굽이를 돌자 보이는 갈대 벽과 뾰족한 풀 지붕, 강가에서 손뼉 치고 발 구르는 사람들",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Rounding a bend of the river: a glimpse of rush walls and peaked grass roofs of a village under heavy foliage; many villagers on the bank clapping hands, stamping, swaying — seen from the passing steamer at a distance, drawn with dignity and without caricature. At night, drums.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0604",
+  "at": 4,
+  "to": 5,
+  "alt": "갈대 오두막 앞에 깔끔하게 쌓인 장작더미, 연필 글씨가 적힌 판자, 다시 꿰맨 낡은 책",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A reed hut on the riverbank with an inclined pole carrying the tatters of a flag, a torn curtain of red twill in the doorway, and a neatly stacked woodpile with a flat board on it bearing faded pencil writing. In the foreground Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap holds a coverless old book whose back is freshly stitched with clean white cotton thread, pencilled notes in the margins.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.1,
+    0.2,
+    0.95,
+    0.95
+   ],
+   "5": [
+    0.45,
+    0.3,
+    0.9,
+    0.95
+   ]
+  }
+ }
+]

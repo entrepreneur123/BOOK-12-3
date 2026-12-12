@@ -1,0 +1,183 @@
+[
+ {
+  "id": "hd0800",
+  "at": 0,
+  "to": 0,
+  "alt": "한쪽은 모래톱, 한쪽은 덤불 우거진 가파른 강둑 사이 좁은 물길로 들어서는 증기선",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Afternoon in a narrow channel: to the left a long shoal just awash, to the right a high steep bank heavily overgrown, tree limbs projecting over the water, a broad strip of shadow on the water; a small, battered, rusty river stern-wheel steamboat like a decked scow, a light roof on stanchions over the deck, the funnel through the roof, a small plank pilot-house in front of the funnel with a wide door and side shutters, the boiler forward and the stern-wheel astern steams slowly close in under the bank. On the roof before the pilot-house door sits Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap; inside at the wheel the helmsman, an athletic young African man from a coast tribe, wearing brass earrings and a blue cloth wrapper from waist to ankles.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.3,
+    0.3,
+    0.8,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0801",
+  "at": 1,
+  "to": 1,
+  "alt": "조타실 덧창 너머로 쏟아지는 가는 화살들, 나뭇잎 사이에서 지켜보는 얼굴",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the pilot-house of the steamer: thin arrows fly past in the air and strike the planks; the poleman lies flat on the deck below; in the dense leaves of the bank at eye level one face looks out, fierce and steady (no caricature); Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap leans out to swing the heavy shutter closed. Smoke drifting from rifles below.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0802",
+  "at": 2,
+  "to": 2,
+  "alt": "키 아래 고요히 번득이는 검붉은 웅덩이, 창대를 꼭 쥔 채 쓰러진 키잡이",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Inside the small pilot-house after the attack, indirect: the helmsman, an athletic young African man from a coast tribe, wearing brass earrings and a blue cloth wrapper from waist to ankles lies on his back on the floor by the wheel, both hands gripping the long shaft of a spear, gazing upward; the broad shutter thrown open, a camp-stool knocked over, a dark stain under the wheel without gore detail; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap at the wheel pulling the steam-whistle line.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.25,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0803",
+  "at": 3,
+  "to": 3,
+  "alt": "강물로 구두 한 짝을 내던지는 말로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the steamer roof near the pilot-house: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap, in his socks, flings one shoe overboard into the brown river; a little fat pilgrim with sandy hair and red whiskers, in side-spring boots and pink pyjamas tucked into his socks stares at the doorway behind him. Late afternoon.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.3,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0804",
+  "at": 4,
+  "to": 4,
+  "alt": "넬리호의 어둠 속, 성냥불에 잠깐 드러난 말로의 지친 얼굴",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the anchored yawl on the Thames: a match flares and lights Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap's lean, worn, hollow face with downward folds and dropped eyelids as he draws at his pipe; around him total darkness, the listeners invisible.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.35,
+    0.2,
+    0.7,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0805",
+  "at": 5,
+  "to": 5,
+  "alt": "빽빽이 쓴 보고서 원고 마지막 장 아래, 떨리는 손으로 갈겨쓴 한 줄",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view of a manuscript report of seventeen pages of close, fine handwriting lying on a rough table; on the foot of the last page, a later scrawl in an unsteady hand (illegible, no readable letters). Dim light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0806",
+  "at": 6,
+  "to": 6,
+  "alt": "강둑 멀리 보이는 빈터와 건물 윤곽에 손뼉을 치는 지배인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "From the steamer at half-speed in mid-stream: the general manager, a white man of middle size and ordinary build, commonplace features, cold pale-blue eyes and a faint, stealthy half-smile on his lips, in a plain light tropical jacket claps his hands, pointing at a clearing on the riverside far ahead where the outlines of a building appear on a hill. Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap at the wheel. The forest dark on both sides.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.1,
+    0.15,
+    0.6,
+    0.9
+   ]
+  }
+ }
+]

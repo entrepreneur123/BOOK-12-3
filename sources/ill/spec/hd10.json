@@ -1,0 +1,191 @@
+[
+ {
+  "id": "hd1000",
+  "at": 0,
+  "to": 0,
+  "alt": "허리까지 오는 풀 속 들것 위에 일어나 앉아 팔을 뻗는 커츠와 숲에서 쏟아져 나온 사람들",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Late afternoon, seen from the steamer: a group of bearers waist-deep in grass carrying an improvised stretcher stop halfway down the slope; on it Kurtz, a gaunt, emaciated white man who looks very tall, his head completely bald and pale like a ball of old ivory, a bony skull, cheeks hollow, burning dark eyes, thin bony arms sits up, lank, one bony arm raised commandingly, mouth open wide; streams of armed people with spears, bows and shields have poured out of the dark forest into the clearing and stand motionless. Restrained, distant, no caricature.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.35,
+    0.3,
+    0.6,
+    0.75
+   ]
+  }
+ },
+ {
+  "id": "hd1001",
+  "at": 1,
+  "to": 1,
+  "alt": "뒤늦은 편지들이 흩어진 좁은 선실 침상에 누운 커츠",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A tiny cabin on the steamer with just room for a bed and a camp-stool: Kurtz, a gaunt, emaciated white man who looks very tall, his head completely bald and pale like a ball of old ivory, a bony skull, cheeks hollow, burning dark eyes, thin bony arms lies on the bed, a litter of torn envelopes and open letters around him, his hand roaming among them, eyes burning, calm; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap at the door.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.15,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd1002",
+  "at": 2,
+  "to": 2,
+  "alt": "빛이 드는 강가에 멈춰 서서 맨팔을 하늘로 치켜든 여인",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the lighted shore abreast of the steamer: a tall, proud African woman walking with measured steps, draped in striped and fringed cloths, her hair done up in the shape of a helmet, brass leggings to the knee, brass-wire gauntlets to the elbow, a crimson spot on her cheek, many necklaces of glass beads; dignified, tragic, not exoticised, standing still facing the boat, throws her bare arms up rigid above her head; her long shadow falls to the water's edge, the forest dark behind; two figures with tall spears and spotted-skin head-dresses stand far off.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.35,
+    0.1,
+    0.65,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd1003",
+  "at": 3,
+  "to": 3,
+  "alt": "커튼 친 선실 밖에서 말로의 팔을 끼고 한쪽으로 데려가는 지배인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the deck outside the curtained cabin: the general manager, a white man of middle size and ordinary build, commonplace features, cold pale-blue eyes and a faint, stealthy half-smile on his lips, in a plain light tropical jacket takes Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap under the arm and leads him aside, sighing; Marlow looks at the shore. Late light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.15,
+    0.8,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd1004",
+  "at": 4,
+  "to": 4,
+  "alt": "헌 구두 한 켤레를 옆구리에 끼고 말로와 악수한 뒤 밤으로 떠나는 러시아 청년",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night at the door of the pilot-house: the young Russian 'harlequin', twenty-five, with a beardless boyish face, very fair skin, a peeling little nose and small round blue eyes, in brown holland clothes covered all over with neat bright patches of blue, red and yellow, coloured binding round his jacket and scarlet edging at the bottom of his trousers, barefoot with soles tied by strings, tucks an old pair of shoes under his left arm; he shakes Marlow's hand before vanishing into the dark.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.3,
+    0.1,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd1005",
+  "at": 5,
+  "to": 5,
+  "alt": "한밤 숲속의 불빛과 큰북, 이슬 젖은 풀밭에 난 자국을 따라가는 말로",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Midnight: a big fire burns on the hill; deep in the forest red gleams waver among black tree trunks where many people keep vigil; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap follows a broad trail through dew-wet grass under a starry dark-blue sky; far ahead, a tall pale figure rises like a vapour; between the trees a dark figure with antelope horns on its head strides across the glow (silhouette).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "5": [
+    0.0,
+    0.3,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ {
+  "id": "hd1006",
+  "at": 6,
+  "to": 6,
+  "alt": "앙상한 팔로 목을 감은 커츠를 부축해 언덕을 내려오는 말로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap supports Kurtz, a gaunt, emaciated white man who looks very tall, his head completely bald and pale like a ball of old ivory, a bony skull, cheeks hollow, burning dark eyes, thin bony arms, whose bony arm is clasped round Marlow's neck, half-carrying him down the hill towards the steamer; fires glowing in the forest behind.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "6": [
+    0.25,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ }
+]

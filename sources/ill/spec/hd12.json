@@ -1,0 +1,183 @@
+[
+ {
+  "id": "hd1200",
+  "at": 0,
+  "to": 0,
+  "alt": "회칠한 무덤 같은 도시의 거리, 금테 안경을 쓴 관리가 서류를 요구하는 방",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A room in the sepulchral European city: a clean-shaven official in gold-rimmed spectacles leans forward, suavely pressing, while Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap, thin and feverish, holds a bundle of papers back; through the window, people hurrying in the street.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.15,
+    0.15,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd1201",
+  "at": 1,
+  "to": 1,
+  "alt": "얇은 편지 묶음과 아름다운 표정의 여인 사진",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Close view on a table: a slim packet of letters tied with string and a framed photograph portrait of a young woman with a beautiful, trusting expression (soft, period photograph).",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd1202",
+  "at": 2,
+  "to": 2,
+  "alt": "묘지 오솔길처럼 고요한 거리의 높은 문, 그리고 땅거미 진 높은 응접실과 석관 같은 피아노",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Dusk in a lofty drawing-room: three long windows from floor to ceiling like luminous draped columns, bent gilt legs and backs of furniture, a tall cold white marble fireplace, a grand piano standing massively in a corner like a sombre polished sarcophagus; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap rises as a high door opens.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.4,
+    0.3,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd1203",
+  "at": 3,
+  "to": 3,
+  "alt": "땅거미 속을 떠오르듯 다가와 말로의 두 손을 잡는 검은 상복의 약혼녀",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "In the darkening drawing-room: Kurtz's Intended, a woman no longer girlish, all in black mourning, with fair hair, a pale face, a smooth white forehead and dark, trusting eyes comes forward floating in the dusk and takes both of Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap's hands in hers; her forehead catches the last light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.3,
+    0.1,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd1204",
+  "at": 4,
+  "to": 4,
+  "alt": "창의 희미한 빛을 가로질러 멀어지는 누군가를 좇듯 두 팔을 뻗은 약혼녀",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Almost dark drawing-room: Kurtz's Intended, a woman no longer girlish, all in black mourning, with fair hair, a pale face, a smooth white forehead and dark, trusting eyes stretches out her arms with clasped pale hands across the fading narrow sheen of the window, as if after a retreating figure; Marlow a dark shape.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.35,
+    0.1,
+    0.75,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd1205",
+  "at": 5,
+  "to": 5,
+  "alt": "어둠이 내려앉은 응접실, 얼굴을 손에 묻고 우는 여인과 굳은 말로",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The drawing-room in deep dusk: Kurtz's Intended, a woman no longer girlish, all in black mourning, with fair hair, a pale face, a smooth white forehead and dark, trusting eyes has hidden her face in her hands, weeping; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap stands rigid before her; only her fair hair holds a glimmer of the remaining light. No other light.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.3,
+    0.15,
+    0.75,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd1206",
+  "at": 6,
+  "to": 6,
+  "alt": "검은 구름 둑에 막힌 먼바다, 흐린 하늘 아래 어둠 속으로 흘러가는 템스강",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night on the Thames estuary from the anchored yawl: the offing is barred by a black bank of clouds; the tranquil waterway flows sombre under an overcast sky, seeming to lead into the heart of an immense darkness; Marlow, a lean English seaman with sunken cheeks and a sallow face, sitting cross-legged on the deck right aft, leaning against the mizzen-mast, arms dropped, palms turned outwards like an idol, in a plain dark jacket sits apart, indistinct. No lights.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "wind",
+  "shots": {
+   "6": [
+    0.0,
+    0.2,
+    1.0,
+    0.8
+   ]
+  }
+ }
+]

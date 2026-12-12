@@ -1,0 +1,140 @@
+[
+ {
+  "id": "hd0900",
+  "at": 0,
+  "to": 0,
+  "alt": "언덕 위 높은 풀에 반쯤 묻힌 낡은 건물, 꼭대기에 공을 얹은 기둥들, 물가에서 손짓하는 사람",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Through binoculars from the river: a hill with a few trees and no undergrowth; a long decaying building on the summit half buried in high grass, large holes in its peaked roof gaping black; near the house a row of half a dozen slim posts with round knobs on top (seen far away, no detail); on the riverbank a white man in a hat like a cart-wheel beckons persistently with his whole arm.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.15,
+    0.1,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0901",
+  "at": 1,
+  "to": 1,
+  "alt": "파랑·빨강·노랑 헝겊으로 기운 옷을 입은 어릿광대 같은 러시아 청년",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the riverbank in bright sunshine: the young Russian 'harlequin', twenty-five, with a beardless boyish face, very fair skin, a peeling little nose and small round blue eyes, in brown holland clothes covered all over with neat bright patches of blue, red and yellow, coloured binding round his jacket and scarlet edging at the bottom of his trousers, under his wide hat, calling up to the steamer, smiles and frowns chasing over his open face.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.35,
+    0.1,
+    0.7,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0902",
+  "at": 2,
+  "to": 3,
+  "alt": "증기선 갑판에서 낡은 책을 받아 들고 두 팔을 활짝 벌리는 러시아 청년",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "On the deck of the steamer: the young Russian 'harlequin', twenty-five, with a beardless boyish face, very fair skin, a peeling little nose and small round blue eyes, in brown holland clothes covered all over with neat bright patches of blue, red and yellow, coloured binding round his jacket and scarlet edging at the bottom of his trousers holds the coverless old seamanship book stitched with white thread, ecstatic, then opens his arms wide, staring with little round blue eyes; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap listens; the headman of the crew lounging nearby.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.2,
+    0.1,
+    0.85,
+    0.95
+   ],
+   "3": [
+    0.2,
+    0.1,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0904",
+  "at": 4,
+  "to": 4,
+  "alt": "망원경 원 안에 들어온, 집 쪽을 향한 말뚝 머리들의 먼 실루엣",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "View through a binocular lens circle, from far away: the ruined house on the hill and a row of posts in front of it; on top of the posts small dark round shapes turned toward the house — distant silhouettes only, no faces, no detail, no gore. Long evening shadows.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0905",
+  "at": 5,
+  "to": 5,
+  "alt": "숲 그림자가 언덕을 덮은 저녁, 갑판에 주저앉아 무너지는 러시아 청년",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Evening: the long shadows of the forest have slipped down the hill over the ruined hovel and the row of stakes, while the river below still glitters in sunlight; on the steamer's deck the young Russian 'harlequin', twenty-five, with a beardless boyish face, very fair skin, a peeling little nose and small round blue eyes, in brown holland clothes covered all over with neat bright patches of blue, red and yellow, coloured binding round his jacket and scarlet edging at the bottom of his trousers has broken down, head in hands; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap beside him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "5": [
+    0.2,
+    0.3,
+    0.8,
+    0.95
+   ]
+  }
+ }
+]

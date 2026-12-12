@@ -1,0 +1,221 @@
+[
+ {
+  "id": "hd0400",
+  "at": 0,
+  "to": 0,
+  "alt": "예순 명의 짐꾼과 함께 긴 풀숲과 버려진 마을을 지나는 길",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A long file of sixty carriers with loads on their heads tramps along a narrow beaten path through long grass and burnt grass over empty hills under blazing heat; ruins of abandoned villages with grass walls; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap walks among them. Vast empty land, no huts standing.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "0": [
+    0.1,
+    0.35,
+    0.9,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0401",
+  "at": 1,
+  "to": 1,
+  "alt": "덤불과 숲에 둘러싸인 중앙 주재소, 긴 지팡이를 든 백인들이 나른하게 구경 나오는 모습",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The Central Station on a back-water of a great river, 1890s: buildings enclosed by a crazy fence of rushes, a neglected gap for a gate, smelly mud on one side, forest all round. white company agents in shabby tropical clothes idling about with absurd long wooden staves in their hands stroll languidly out to look at Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap, who hobbles in; a stout, excitable white agent with black moustaches gesticulates at him.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.25,
+    0.3,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0402",
+  "at": 2,
+  "to": 2,
+  "alt": "강바닥에서 건져 올린 망가진 증기선 곁에서 일하는 말로",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the muddy bank of the back-water: the wreck of a small, battered, rusty river stern-wheel steamboat like a decked scow, a light roof on stanchions over the deck, the funnel through the roof, a small plank pilot-house in front of the funnel with a wide door and side shutters, the boiler forward and the stern-wheel astern hauled up on the slope like the carcass of a big river animal; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap at work on it with a few labourers. Steamy heat.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.15,
+    0.3,
+    0.85,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0403",
+  "at": 3,
+  "to": 4,
+  "alt": "진흙 오두막 베란다에서 미소 아닌 미소를 띠고 봉랍 막대를 만지작거리는 지배인",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "A clay hut with a sort of verandah at the Central Station: the general manager, a white man of middle size and ordinary build, commonplace features, cold pale-blue eyes and a faint, stealthy half-smile on his lips, in a plain light tropical jacket sits on a chair, playing with a stick of sealing-wax, not asking Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap, who stands tired and hungry, to sit down.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "3": [
+    0.2,
+    0.1,
+    0.6,
+    0.9
+   ],
+   "4": [
+    0.2,
+    0.1,
+    0.95,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0405",
+  "at": 5,
+  "to": 5,
+  "alt": "썩은 울타리 안 햇볕 속을 지팡이 들고 어슬렁거리는 순례자들과 고요한 밀림의 벽",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "The yard of the Central Station in sunshine: white company agents in shabby tropical clothes idling about with absurd long wooden staves in their hands wander aimlessly like a lot of faithless pilgrims bewitched inside a rotten fence; beyond the fence the silent, enormous wall of the forest waits. Small piles of trade goods. Dreamlike, unreal stillness.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0406",
+  "at": 6,
+  "to": 6,
+  "alt": "밤하늘로 치솟아 무너지는 풀 창고의 불길, 구멍 난 양동이를 든 콧수염 사내",
+  "tr": "dark",
+  "fx": "embers",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Night at the Central Station: a grass shed full of calico and beads has burst into flame and collapsed into a heap of fiercely glowing embers; figures with arms lifted high in the light; a stout, excitable white agent with black moustaches runs with a tin pail that has a hole in its bottom. Sparks rising into the dark.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "fire",
+  "shots": {
+   "6": [
+    0.2,
+    0.2,
+    0.8,
+    0.9
+   ]
+  }
+ },
+ {
+  "id": "hd0407",
+  "at": 7,
+  "to": 7,
+  "alt": "촛불 아래 판자에 그려진, 눈을 가리고 횃불을 든 여인의 작은 유화",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "A clay-walled room hung with native mats and a trophy of spears and shields, lit by one whole candle stuck in an empty champagne half-bottle held by the young brickmaker agent, gentlemanly and a little reserved, with a small forked beard, a hooked nose and small glittering eyes, in a neat light jacket; Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap looks at a small sketch in oils on a panel: a woman, draped and blindfolded, carrying a lighted torch, against a sombre, almost black background, the torchlight on her face sinister.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "7": [
+    0.35,
+    0.15,
+    0.75,
+    0.8
+   ]
+  }
+ },
+ {
+  "id": "hd0408",
+  "at": 8,
+  "to": 8,
+  "alt": "달빛 아래 비탈에 끌어올려진 증기선 잔해에 기대선 말로와 지껄이는 벽돌공",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Moonlight over the great river seen through a gap in a wall of vegetation higher than a temple wall: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap stands with his shoulders against the wreck of the steamer hauled up on the slope, while the young brickmaker agent, gentlemanly and a little reserved, with a small forked beard, a hooked nose and small glittering eyes, in a neat light jacket talks at his elbow. Shiny patches on the black creek, everything silver, mute and huge.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "8": [
+    0.1,
+    0.35,
+    0.6,
+    0.95
+   ]
+  }
+ }
+]

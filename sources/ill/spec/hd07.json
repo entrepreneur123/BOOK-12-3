@@ -1,0 +1,118 @@
+[
+ {
+  "id": "hd0700",
+  "at": 0,
+  "to": 0,
+  "alt": "강 한가운데 닻을 내린 증기선, 해가 뜨자 사방을 막아선 하얀 안개",
+  "tr": "dark",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "Morning on a narrow reach of the river: a warm, clammy white fog stands all round a small, battered, rusty river stern-wheel steamboat like a decked scow, a light roof on stanchions over the deck, the funnel through the roof, a small plank pilot-house in front of the funnel with a wide door and side shutters, the boiler forward and the stern-wheel astern anchored in mid-stream like something solid; for a moment it lifts like a shutter to show towering trees and a blazing little ball of sun, then comes down again.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": ""
+ },
+ {
+  "id": "hd0701",
+  "at": 1,
+  "to": 1,
+  "alt": "안개 속 비명에 놀라 윈체스터 소총을 들고 굳어 선 순례자들, 분홍 잠옷의 작은 사내",
+  "tr": "push",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [],
+  "live": [],
+  "scene": "On the deck in thick white fog, only two feet of misty water visible round the steamer, its outline blurred: a little fat pilgrim with sandy hair and red whiskers, in side-spring boots and pink pyjamas tucked into his socks stammers; two other pilgrims stand open-mouthed with Winchester rifles at the ready, staring into nothing.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "1": [
+    0.2,
+    0.2,
+    0.85,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0702",
+  "at": 2,
+  "to": 3,
+  "alt": "난간에 팔꿈치를 괴고 점잖게 안개 속을 내다보는 선원들의 우두머리",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "In the white fog on the steamer: the young headman of the crew, broad-chested, severely draped in dark-blue fringed cloths, his hair done up in oiled ringlets, leaning on the rail in a dignified, pensive pose, leaning his elbow on the rail, looks out into the fog; behind him the steamer's crew of local African wood-cutters, strong men with calm, real, individual faces, in simple cloths sit and stand quietly, alert and calm. Restrained, dignified.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "2": [
+    0.3,
+    0.1,
+    0.8,
+    0.95
+   ],
+   "3": [
+    0.0,
+    0.2,
+    1.0,
+    0.95
+   ]
+  }
+ },
+ {
+  "id": "hd0704",
+  "at": 4,
+  "to": 5,
+  "alt": "안개를 등지고 선장으로서 닻을 놓지 않겠다고 말하는 말로와 지배인",
+  "tr": "fade",
+  "fx": "",
+  "f": [
+   0.5,
+   0.45
+  ],
+  "s": [
+   [
+    0.5,
+    0.45
+   ]
+  ],
+  "live": [],
+  "scene": "In the fog at the rail of the steamer: Marlow, an English seaman in his thirties with sunken cheeks, a sallow yellowish complexion, a very straight back and an ascetic, lean face, clean-shaven, in a plain dark reefer jacket and a dark peaked seaman's cap turns his shoulder to the general manager, a white man of middle size and ordinary build, commonplace features, cold pale-blue eyes and a faint, stealthy half-smile on his lips, in a plain light tropical jacket, who speaks to him with marked civility; nothing beyond the rail but white.",
+  "check": "",
+  "w": 1280,
+  "h": 853,
+  "amb": "",
+  "shots": {
+   "4": [
+    0.2,
+    0.15,
+    0.85,
+    0.95
+   ]
+  }
+ }
+]
