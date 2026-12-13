@@ -32,8 +32,9 @@ def finish(img, rng, k=7):
     sm = cv2.medianBlur(sm, 5)
     lab = cv2.cvtColor(sm.astype(np.float32) / 255, cv2.COLOR_BGR2LAB)
     step = 100.0 / k                                                    # 밝기를 k단으로(판 몇 장의 겹침처럼), 색상은 그대로
-    q = np.floor(lab[..., 0] / step)
-    lab[..., 0] = np.clip((q + .5) * step, 0, 100)
+    q = np.clip((np.floor(lab[..., 0] / step) + .5) * step, 0, 100)
+    dark = np.clip((32 - lab[..., 0]) / 22, 0, 1) * .85               # 어두운 곳은 단을 덜 끊는다(밤 그림의 얼룩 방지)
+    lab[..., 0] = q * (1 - dark) + cv2.GaussianBlur(lab[..., 0], (0, 0), 3) * dark
     lab[..., 1:] *= .95                                                 # 인쇄 잉크의 채도(조금 바랜 색)
     flat = cv2.cvtColor(lab, cv2.COLOR_LAB2BGR)
     # ③ 판 어긋남
