@@ -29,9 +29,9 @@
   ],
   "shots": {
    "1": [
-    0.2,
-    0.2,
-    0.8,
+    0.16,
+    0.1,
+    0.82,
     0.9
    ]
   },
@@ -53,8 +53,8 @@
   ],
   "shots": {
    "2": [
-    0.35,
-    0.15,
+    0.33,
+    0.03,
     0.75,
     0.75
    ]
@@ -69,7 +69,7 @@
   "to": 3,
   "alt": "옆 거리 셋방의 작은 난롯가에 편히 앉은 웨이크필드",
   "tr": "dark",
-  "fx": "embers",
+  "fx": "embers:7,63",
   "amb": "fire",
   "f": [
    0.5,
@@ -77,8 +77,8 @@
   ],
   "shots": {
    "3": [
-    0.3,
-    0.25,
+    0.27,
+    0.12,
     0.75,
     0.9
    ]
@@ -102,7 +102,7 @@
   "shots": {
    "4": [
     0.3,
-    0.25,
+    0.06,
     0.7,
     0.95
    ]
@@ -120,7 +120,7 @@
   "fx": "",
   "amb": "",
   "f": [
-   0.5,
+   0.65,
    0.45
   ],
   "shots": {
@@ -132,7 +132,7 @@
    ]
   },
   "scene": "Morning in a London street: at the far corner in the foreground, Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth in his drab great-coat and oilcloth-covered hat glances back over his shoulder, ready to run. Down the street stands his own brick house, looking strangely unfamiliar; in its front window, small and far off, Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap passes by. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
-  "check": "아내는 창 안에 작게. src: ‘he catches a far and momentary glimpse of his wife, passing athwart the front window’",
+  "check": "아내는 창 안에 작게. src: ‘he catches a far and momentary glimpse of his wife, passing athwart the front window’ / 12-13 그림: 웨이크필드 부인이 창 안이 아니라 집 앞 길가에 아주 작게 서 있음(원문은 창가를 지나감) — 다시 그릴 후보",
   "s": []
  }
 ]

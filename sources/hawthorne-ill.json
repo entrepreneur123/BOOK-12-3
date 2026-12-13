@@ -1,0 +1,3200 @@
+{
+ "_note": "본문 장면에 맞춰 그린 삽화의 명세.",
+ "partial": {},
+ "pics": [
+  {
+   "id": "nh0100",
+   "ch": 1,
+   "at": 0,
+   "to": 0,
+   "alt": "해 질 녘 문간에서 분홍 리본 모자의 페이스와 작별하는 브라운",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.57,
+     0.24
+    ],
+    [
+     0.26,
+     0.34
+    ],
+    [
+     0.76,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Sunset in Salem village, late seventeenth century: a plain wooden house with a low doorway on a dirt street, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn stands just outside the threshold, leaning back in to kiss his wife goodbye; Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn leans her head out of the doorway into the street, a light wind lifting the pink ribbons of her cap. Low golden evening light, long shadows. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "분홍 리본은 모자에 달려 있음. 지팡이 없음. src: ‘letting the wind play with the pink ribbons of her cap’, ‘at sunset’",
+   "amb": "wind"
+  },
+  {
+   "id": "nh0101",
+   "ch": 1,
+   "at": 1,
+   "to": 1,
+   "alt": "예배당 모퉁이에서 돌아보는 브라운, 멀리 문간에서 내다보는 페이스",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.6,
+    0.5
+   ],
+   "s": [
+    [
+     0.71,
+     0.48
+    ],
+    [
+     0.24,
+     0.12
+    ],
+    [
+     0.4,
+     0.37
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk in Salem village: a dirt street running past the corner of a small plain wooden meeting-house. In the foreground at the meeting-house corner, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn has stopped and looks back over his shoulder, troubled. Far down the street, small in the doorway of a plain wooden house, Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn still leans out watching him, the pink ribbons on her cap, her face sad. Fading evening light. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "페이스는 멀리 작게. src: ‘being about to turn the corner by the meeting-house, he looked back and saw the head of Faith still peeping after him’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.05,
+     0.25,
+     0.77,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0102",
+   "ch": 1,
+   "at": 2,
+   "to": 2,
+   "alt": "어두운 숲길 굽이, 늙은 나무 밑동에 앉아 기다리는 점잖은 사내",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.6,
+    0.55
+   ],
+   "s": [
+    [
+     0.54,
+     0.15
+    ],
+    [
+     0.4,
+     0.87
+    ],
+    [
+     0.4,
+     0.46
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Late dusk in a dark New England forest: a narrow path creeps between the darkest trees, which close in thickly overhead. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn comes round a bend of the path, glancing fearfully behind him. Ahead, at the foot of an old tree, the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features sits waiting and is rising to meet him; beside him rests a long walking staff carved like a great black snake, curving as if it might twist and wriggle. Deep gloom under the boughs, a little gray light on the path. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "길손은 이 문단에서 처음 보임. 인디언·악마 그리지 않음(브라운의 상상). src: ‘beheld the figure of a man, in grave and decent attire, seated at the foot of an old tree’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.34,
+     0.26,
+     0.85,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0103",
+   "ch": 1,
+   "at": 3,
+   "to": 3,
+   "alt": "짙은 어스름 속 나란히 걷는 두 사람, 뱀처럼 꿈틀대는 듯한 검은 지팡이",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.53,
+     0.15
+    ],
+    [
+     0.44,
+     0.38
+    ],
+    [
+     0.18,
+     0.82
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Deep dusk in the forest: on the narrow path young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn and the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features walk side by side like father and son. The traveller holds a long walking staff carved like a great black snake, curving as if it might twist and wriggle, which seems almost to twist in the dim light. Dark trunks on both sides, the last gray light above the path. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘It was now deep dusk in the forest… the only thing about him that could be fixed upon as remarkable was his staff’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.35,
+     0.14,
+     0.75,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0104",
+   "ch": 1,
+   "at": 4,
+   "to": 4,
+   "alt": "숲길에서 걸음을 멈춘 브라운과 혼자 웃는 뱀 지팡이의 길손",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.32,
+     0.32
+    ],
+    [
+     0.66,
+     0.24
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Deep dusk on the forest path: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn has stopped short, protesting with an uneasy face; the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features stands a step ahead, half-turned, smiling to himself, holding a long walking staff carved like a great black snake, curving as if it might twist and wriggle. Thick dark trees around, almost no light. Draw only what is named; no other people. Medium view.",
+   "check": "할아버지·아버지·퀘이커 여자·인디언 마을은 말로만 나옴 → 그리지 않음. src: ‘exchanging his slow pace for a full stop’, ‘replied he of the serpent, smiling apart’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.25,
+     0.11,
+     0.75,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0105",
+   "ch": 1,
+   "at": 5,
+   "to": 5,
+   "alt": "웃음을 터뜨리는 길손 곁에서 아내 이야기를 꺼내는 브라운",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.55,
+     0.43
+    ],
+    [
+     0.54,
+     0.77
+    ],
+    [
+     0.31,
+     0.63
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk deepening into night on the forest path: the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features shakes with laughter as he walks, and a long walking staff carved like a great black snake, curving as if it might twist and wriggle in his hand seems to wriggle with him; young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn walks beside him, vexed and anxious, speaking of his wife. Far ahead on the dim path a small bent figure of an old woman is just visible, hobbling away. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "앞의 노파는 다음 문단의 구디 클로이스(작게, 뒷모습). 총독·목사·집사는 말로만. src: ‘twenty old women like the one hobbling before us’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.25,
+     0.2,
+     0.8,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0106",
+   "ch": 1,
+   "at": 6,
+   "to": 6,
+   "alt": "숲길의 노부인 구디 클로이스, 뱀 지팡이로 목을 건드리는 길손과 숲에 숨은 브라운",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.45,
+    0.55
+   ],
+   "s": [
+    [
+     0.53,
+     0.46
+    ],
+    [
+     0.69,
+     0.79
+    ],
+    [
+     0.46,
+     0.87
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Nightfall on the forest path: Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief hobbles along the path, startled, crying out; the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features stands beside her, reaching out a long walking staff carved like a great black snake, curving as if it might twist and wriggle to touch her withered neck with its tail-like tip. To one side, half hidden among the trees off the path, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn watches with wide eyes. Draw only what is named; no other people. No broomstick. Wide view, the figures fairly small in the space.",
+   "check": "구디 클로이스는 노부인, 빗자루 없음. 괴물·마녀 모습 금지. src: ‘put forth his staff and touched her withered neck’, ‘the young man turned aside, but took care to watch his companion’ / 12-13 그림: 첫 장은 길손이 막대를 둘 들어 다시 그림. 다시 그린 장의 뱀 지팡이가 짧아 손에 든 뱀처럼 보임 — 다시 그릴 후보",
+   "amb": "",
+   "shots": {
+    "6": [
+     0.2,
+     0.21,
+     0.78,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0200",
+   "ch": 2,
+   "at": 0,
+   "to": 0,
+   "alt": "그루터기에 주저앉은 브라운에게 단풍나무 막대를 던지는 길손",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.46,
+     0.8
+    ],
+    [
+     0.42,
+     0.54
+    ],
+    [
+     0.12,
+     0.54
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night in a gloomy hollow of the forest road: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn sits on the stump of a tree, refusing to go on. the traveller, a man of about fifty in grave and decent plain dark clothes, a plain dark coat and breeches and a dark hat, looking somewhat like an older Goodman Brown in expression rather than features, now without his snake staff, tosses him a plain stripped maple stick used as a walking staff; a few withered, dried-up maple twigs lie on the path. Thick darkness closing round. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "뱀 지팡이는 앞 장에서 사라짐 → 길손은 빈손, 단풍나무 막대를 브라운에게 던짐. src: ‘in a gloomy hollow of the road, Goodman Brown sat himself down on the stump of a tree’, ‘threw his companion the maple stick’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.2,
+     0.3,
+     0.8,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0201",
+   "ch": 2,
+   "at": 1,
+   "to": 1,
+   "alt": "숲 가장자리 나뭇가지를 헤치고 아무도 없는 어두운 길을 내다보는 브라운",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.4,
+    0.5
+   ],
+   "s": [
+    [
+     0.24,
+     0.46
+    ],
+    [
+     0.12,
+     0.88
+    ],
+    [
+     0.19,
+     0.23
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night at the edge of the forest beside a dark, empty road: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn crouches among the bushes and pushes the branches apart to peer out at the road. The road is empty and very dark; no riders and no horses can be seen. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "목사·집사는 목소리뿐, 보이지 않음 → 말·사람 그리지 않음. src: ‘neither the travellers nor their steeds were visible’. 단풍나무 막대는 5문단에서야 ‘grasp his staff’ → 이 그림엔 없음",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.1,
+     0.25,
+     0.55,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0202",
+   "ch": 2,
+   "at": 2,
+   "to": 2,
+   "alt": "나무를 붙잡고 별이 밝아 오는 푸른 하늘을 올려다보는 브라운",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.4
+   ],
+   "s": [
+    [
+     0.31,
+     0.45
+    ],
+    [
+     0.65,
+     0.32
+    ],
+    [
+     0.23,
+     0.21
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early night in the wilderness: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn clings to a tree trunk for support and looks up between the dark treetops at a clear deep-blue sky where the first stars are brightening. Dark forest all around. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "말 탄 이들은 이미 지나감. src: ‘there was the blue arch, and the stars brightening in it’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.3,
+     0.05,
+     0.8,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0203",
+   "ch": 2,
+   "at": 3,
+   "to": 3,
+   "alt": "두 손을 든 브라운 머리 위로 별을 가리며 지나는 검은 구름",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.35
+   ],
+   "s": [
+    [
+     0.37,
+     0.49
+    ],
+    [
+     0.37,
+     0.82
+    ],
+    [
+     0.18,
+     0.15
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night in the forest: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn stands with both hands lifted toward the sky as if to pray. Directly overhead a black mass of cloud hurries across the zenith and hides the stars, though no wind stirs; the blue night sky and a few stars remain visible around its edges. Dark trees frame the sky. Draw only what is named; no other people. No faces or figures in the cloud. Wide view, the figures fairly small in the space.",
+   "check": "구름 속 목소리는 들리기만 함 → 구름에 얼굴·사람 그리지 않음. src: ‘a cloud, though no wind was stirring, hurried across the zenith and hid the brightening stars’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.05,
+     0.05,
+     0.95,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0204",
+   "ch": 2,
+   "at": 4,
+   "to": 4,
+   "alt": "맑게 갠 밤하늘 아래, 나뭇가지에 걸린 분홍 리본을 움켜쥐는 브라운",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.55,
+    0.45
+   ],
+   "s": [
+    [
+     0.45,
+     0.32
+    ],
+    [
+     0.62,
+     0.15
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night in the forest, the black cloud gone, the sky clear and silent with stars: a single pink ribbon has fluttered down and caught on a low tree branch; young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn reaches up and seizes it, his face stricken. Draw only what is named; no other people. Medium view.",
+   "check": "리본은 페이스의 모자에서 떨어진 것 — 페이스는 그리지 않음. 막대는 다음 문단에서 쥠 → 그리지 않음. src: ‘something fluttered lightly down through the air and caught on the branch of a tree. The young man seized it, and beheld a pink ribbon’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.35,
+     0.15,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0205",
+   "ch": 2,
+   "at": 5,
+   "to": 5,
+   "alt": "바람 휘몰아치는 검은 소나무 숲을 지팡이 휘두르며 달리는 브라운",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.69,
+     0.2
+    ],
+    [
+     0.54,
+     0.54
+    ],
+    [
+     0.12,
+     0.59
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Deep night in the heart of a dark wilderness, no path any more: a roaring wind bends the black pine trees and tosses their boughs. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn rushes between the pines, brandishing a plain stripped maple stick used as a walking staff with frenzied gestures, laughing aloud. Draw only what is named; no other people. No animals, no other figures among the trees. Wide view, the figures fairly small in the space.",
+   "check": "짐승·인디언·마녀는 소리뿐 → 그리지 않음. 리본은 손에 들었는지 원전에 없음 → 그리지 않음. src: ‘he flew among the black pines, brandishing his staff with frenzied gestures’",
+   "amb": "wind",
+   "shots": {
+    "5": [
+     0.3,
+     0.25,
+     0.7,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0206",
+   "ch": 2,
+   "at": 6,
+   "to": 6,
+   "alt": "나무들 사이로 아른거리는 붉은 빛을 향해 선 브라운",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.55,
+    0.5
+   ],
+   "s": [
+    [
+     0.24,
+     0.77
+    ],
+    [
+     0.37,
+     0.51
+    ],
+    [
+     0.64,
+     0.32
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Deep night in the forest: between the dark trunks ahead a red light glimmers, like the glow of felled trunks burning in a clearing, throwing a red cast up into the night sky; the flames themselves are not seen. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn stands among the trees in the foreground, a plain stripped maple stick used as a walking staff in hand, staring toward the glow. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "불길은 아직 보이지 않고 빛만 → fx 없음. src: ‘he saw a red light before him, as when the felled trunks and branches of a clearing have been set on fire’",
+   "amb": "",
+   "shots": {
+    "6": [
+     0.05,
+     0.05,
+     0.95,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0300",
+   "ch": 3,
+   "at": 0,
+   "to": 0,
+   "alt": "숲 빈터, 꼭대기가 불타는 소나무 네 그루와 불붙은 바위 제단",
+   "tr": "fade",
+   "fx": "embers:56,40",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.56,
+     0.41
+    ],
+    [
+     0.47,
+     0.73
+    ],
+    [
+     0.73,
+     0.13
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Midnight in a clearing walled by dark forest: at one end rises a rough rock shaped something like an altar or pulpit, its top covered with foliage all on fire and blazing high into the night. Around it stand four tall pines burning only at their tops, their trunks untouched, like candles at an evening meeting. The red light rises and falls; at the edges of the clearing a large gathering of people in dark clothes half appears in the glow and fades into shadow. No one on the rock. Draw only what is named; no other people. No monsters, horns or tails. Wide view, the figures fairly small in the space.",
+   "check": "회중은 어둠 속에 반쯤만. 괴물·뿔·꼬리 금지. src: ‘four blazing pines, their tops aflame, their stems untouched, like candles at an evening meeting’",
+   "amb": "fire"
+  },
+  {
+   "id": "nh0301",
+   "ch": 3,
+   "at": 1,
+   "to": 1,
+   "alt": "불빛에 흔들리는 검은 옷의 엄숙한 회중, 그 곁 구킨 집사와 목사",
+   "tr": "push",
+   "fx": "embers:70,34",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.69,
+     0.35
+    ],
+    [
+     0.65,
+     0.66
+    ],
+    [
+     0.24,
+     0.16
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Midnight in the clearing lit by the four blazing pines and the burning rock: a grave congregation in sober dark clothes stands in the flickering red light, plain late-seventeenth-century New England Puritan clothes: dark wool coats and breeches, plain white collars, dark gowns, white linen caps and coifs, wide-brimmed hats; dignified elders, matrons and young maidens mingle with rougher, dissolute-looking men and women. Among them, near the front, old Deacon Gookin, a stout elderly man with gray hair and a short gray beard, in a dark brown coat and a black hat waits beside the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat. young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn watches from the shadow of the trees at the edge. No one stands on the rock. Draw only what is named; no other people. No monsters, horns or tails. Wide view, the figures fairly small in the space.",
+   "check": "총독 부인 등 개별 인물은 알아보게 그리지 않음. 페이스는 아직 안 보임. src: ‘A grave and dark-clad company’, ‘Good old Deacon Gookin had arrived, and waited at the skirts of that venerable saint, his revered pastor’",
+   "amb": "fire",
+   "shots": {
+    "1": [
+     0.07,
+     0.23,
+     0.75,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0302",
+   "ch": 3,
+   "at": 2,
+   "to": 2,
+   "alt": "불길 아치 아래 목사를 닮은 검은 형상, 제단으로 이끌리는 브라운과 베일 쓴 여자",
+   "tr": "push",
+   "fx": "embers:42,34",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.42,
+     0.35
+    ],
+    [
+     0.74,
+     0.55
+    ],
+    [
+     0.12,
+     0.18
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Midnight in the clearing: the four burning pines flare higher and the fire on the rock shoots up into a red arch; beneath it on the rock stands a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct. Below the rock, the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat and old Deacon Gookin, a stout elderly man with gray hair and a short gray beard, in a dark brown coat and a black hat lead young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn by the arms toward the blazing rock; from the other side a slender veiled young woman in a gray gown is led forward between Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief and Martha Carrier, a gaunt middle-aged woman in a dark gown and a white coif. The dark congregation watches in the flickering light. Draw only what is named; no other people. No faces in the smoke, no monsters, horns or tails. Wide view, the figures fairly small in the space.",
+   "check": "베일 쓴 여자=페이스(얼굴 가림, 리본 안 보이게). 연기 속 아버지·어머니 모습은 그리지 않음. src: ‘the slender form of a veiled female, led between Goody Cloyse… and Martha Carrier’",
+   "amb": "fire",
+   "shots": {
+    "2": [
+     0.3,
+     0.1,
+     0.7,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "nh0303",
+   "ch": 3,
+   "at": 3,
+   "to": 3,
+   "alt": "불타는 바위 앞에서 환영의 말을 하는 검은 형상과 뒤돌아보는 두 개종자",
+   "tr": "fade",
+   "fx": "embers:70,34",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.61,
+     0.18
+    ],
+    [
+     0.47,
+     0.46
+    ],
+    [
+     0.73,
+     0.4
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Midnight in the clearing: a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct stands on the burning rock under the four blazing pines. At the foot of the rock two converts, young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn and a slender veiled young woman in a gray gown, have turned to look back at the dark congregation behind them, whose faces in the fiery light wear a welcoming smile. Draw only what is named; no other people. No monsters, horns or tails. Wide view, the figures fairly small in the space.",
+   "check": "죽은 이·무덤 등 형상이 말로 늘어놓는 죄는 그리지 않음. src: ‘“Welcome, my children,” said the dark figure’, ‘They turned’",
+   "amb": "fire",
+   "shots": {
+    "3": [
+     0.3,
+     0.15,
+     0.7,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "nh0304",
+   "ch": 3,
+   "at": 4,
+   "to": 4,
+   "alt": "불경한 제단 앞에서 서로를 바라보며 떠는 브라운과 페이스",
+   "tr": "push",
+   "fx": "embers:11,14",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.37,
+     0.3
+    ],
+    [
+     0.88,
+     0.23
+    ],
+    [
+     0.12,
+     0.18
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Midnight before the blazing rock: young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn and Faith, his slender young wife in a plain gray wool gown, a thin veil still over her head and shoulders, her pale face visible through it, her cap and ribbons not shown, stand trembling face to face before the rough rock altar, in the light of the four burning pines. In the rock is a natural hollow basin holding a dark red-lit liquid. Above them, on the rock, a tall dark figure in a black clerical gown with white bands, grave in bearing like a solemn New England minister, its face in shadow and indistinct leans toward the basin. The congregation is a dark blur behind. Draw only what is named; no other people. No blood spilled, no monsters, horns or tails. Wide view, the figures fairly small in the space.",
+   "check": "세례의 표를 아직 찍지 않음. 베일을 벗었는지·리본이 빠졌는지는 원전에 없음 → 얇은 베일 너머로 창백한 얼굴만(‘cast one look at his pale wife’), 모자·리본은 안 보이게. 피를 그리지 말고 웅덩이의 붉게 비친 물로. src: ‘the wretched man beheld his Faith, and the wife her husband, trembling before that unhallowed altar’, ‘A basin was hollowed, naturally, in the rock’",
+   "amb": "fire",
+   "shots": {
+    "4": [
+     0.3,
+     0.04,
+     0.77,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0305",
+   "ch": 3,
+   "at": 5,
+   "to": 5,
+   "alt": "이튿날 아침 세일럼 거리, 달려오는 분홍 리본의 페이스를 지나쳐 가는 브라운",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.58,
+     0.35
+    ],
+    [
+     0.38,
+     0.49
+    ],
+    [
+     0.36,
+     0.74
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Next morning, bright early sunshine on the dirt street of Salem village by the corner of the small wooden meeting-house: Faith, Goodman Brown's young wife, slight and pretty, in a plain gray wool gown with a white linen apron and white kerchief, a white linen cap trimmed with pink ribbons; her features plain and simply drawn skips joyfully along the street toward her husband; young Goodman Brown, a young Puritan husband of about twenty-five, clean-shaven, short dark-brown hair, in a plain dark-brown wool coat and breeches, a plain white linen collar, gray stockings, buckled shoes and a black wide-brimmed felt hat; his features plain and simply drawn walks past her sternly and sadly, without a greeting, looking into her face. Further back along the street: the old minister of Salem village, a good grave old man with gray hair, in a black clerical gown and white Geneva bands, a black hat walking beside the graveyard fence, and at the lattice window of a small house Goody Cloyse, a pious old dame with a withered, wrinkled neck, hobbling, in a plain black gown, a white linen coif and white kerchief with a little girl holding a pint pot of milk. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "같은 문단의 장면들을 거리 하나에 작게 모음(구킨 집사는 창 안에서 기도 소리만 → 그리지 않음). src: ‘Faith, with the pink ribbons, gazing anxiously forth… skipped along the street’, ‘looked sternly and sadly into her face, and passed on without a greeting’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.25,
+     0.21,
+     0.75,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0306",
+   "ch": 3,
+   "at": 6,
+   "to": 6,
+   "alt": "세월 뒤, 늙은 페이스와 자손·이웃이 따르는 브라운의 장례 행렬과 빈 묘비",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.13,
+     0.21
+    ],
+    [
+     0.36,
+     0.12
+    ],
+    [
+     0.63,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Many years later, at a small New England burying ground: a plain wooden coffin is carried toward an open grave, followed by Faith grown old, a white-haired old woman in a plain gray gown and a white linen cap, grown children and grandchildren, and a goodly number of neighbours in sober Puritan clothes. A plain upright gravestone stands ready with no verse carved on it. Seen from a distance, quiet. Draw only what is named; no other people. No corpse visible. Wide view, the figures fairly small in the space.",
+   "check": "장례는 멀리서 조용히. 묘비에 글귀 없음. src: ‘borne to his grave a hoary corpse, followed by Faith, an aged woman, and children and grandchildren… they carved no hopeful verse upon his tombstone’",
+   "amb": "",
+   "shots": {
+    "6": [
+     0.25,
+     0.3,
+     0.8,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0400",
+   "ch": 4,
+   "at": 0,
+   "to": 0,
+   "alt": "19세기 초 런던의 두 거리, 제 집과 바로 옆 거리의 셋방",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.34,
+     0.73
+    ],
+    [
+     0.32,
+     0.12
+    ],
+    [
+     0.78,
+     0.68
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Evening in early-nineteenth-century London: brick terraced houses with steps and iron railings, cobbled streets, oil street lamps, men in long coats and tall hats, women in high-waisted gowns and bonnets: two neighbouring narrow streets of brick terraced houses seen from above the rooftops, one house with lamplit windows on one street and a small lodging-house window on the very next street, close together. Chimneys, slate roofs, oil street lamps glowing. No people in view. Wide view.",
+   "check": "사람 없이 두 집이 가까운 거리임을 보이는 그림. src: ‘took lodgings in the next street to his own house’",
+   "amb": ""
+  },
+  {
+   "id": "nh0401",
+   "ch": 4,
+   "at": 1,
+   "to": 1,
+   "alt": "거실에 잔잔히 마주 앉은 웨이크필드 부부",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.78,
+     0.24
+    ],
+    [
+     0.23,
+     0.32
+    ],
+    [
+     0.76,
+     0.52
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A modest London parlour of the early nineteenth century, plain furniture. Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth sits calmly in an armchair, absorbed in his own thoughts; across from him Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap looks at him quietly, a little puzzled. A quiet, habitual, unexcited domestic mood. Draw only what is named; no other people. Medium view.",
+   "check": "생각·서술 문단 → 둘의 잔잔한 습관 같은 부부를. 난롯불·시계·저녁은 문단에 없음 → 그리지 않음(fx·amb 없음). src: ‘his matrimonial affections, never violent, were sobered into a calm, habitual sentiment’, ‘a little strangeness, sometimes, in the good man’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.16,
+     0.1,
+     0.82,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0402",
+   "ch": 4,
+   "at": 2,
+   "to": 2,
+   "alt": "10월 저녁 어스름, 우산과 가방을 들고 문틈으로 웃어 보이는 웨이크필드",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.38,
+     0.16
+    ],
+    [
+     0.69,
+     0.88
+    ],
+    [
+     0.67,
+     0.23
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk of an October evening at the front door of a London brick terraced house: Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap stands in the hall; the front door has been shut and opened again just a little, and through the narrow gap Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth, wearing a drab great-coat, a hat covered with oilcloth and top-boots, an umbrella in one hand and a small portmanteau in the other, puts his face back in and smiles at her. Gray-blue dusk outside on the steps. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘It is the dusk of an October evening. His equipment is a drab great-coat, a hat covered with an oilcloth, top-boots, an umbrella… a small portmanteau’, ‘she perceives it thrust partly open, and a vision of her husband's face, through the aperture, smiling on her’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.33,
+     0.03,
+     0.75,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "nh0403",
+   "ch": 4,
+   "at": 3,
+   "to": 3,
+   "alt": "옆 거리 셋방의 작은 난롯가에 편히 앉은 웨이크필드",
+   "tr": "dark",
+   "fx": "embers:7,63",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.34,
+     0.32
+    ],
+    [
+     0.81,
+     0.57
+    ],
+    [
+     0.12,
+     0.63
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night in a small rented room in a London lodging-house: Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth, his drab great-coat and oilcloth-covered hat hung on a peg and his umbrella and small portmanteau set down, sits comfortably by a small fireplace with a low coal fire, pleased with himself. A narrow bed, one chair, a small window showing the dark next street. Draw only what is named; no other people. Medium view.",
+   "check": "작은 난롯불이 보임. src: ‘we find him comfortably established by the fireside of a small apartment, previously bespoken’",
+   "amb": "fire",
+   "shots": {
+    "3": [
+     0.27,
+     0.12,
+     0.75,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0404",
+   "ch": 4,
+   "at": 4,
+   "to": 4,
+   "alt": "이튿날 아침, 습관에 이끌려 제 집 계단에 발을 올렸다 퍼뜩 놀라는 웨이크필드",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.57,
+     0.23
+    ],
+    [
+     0.86,
+     0.32
+    ],
+    [
+     0.38,
+     0.38
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early morning in a quiet London street of brick terraced houses: Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth, in his drab great-coat and oilcloth-covered hat, has just set his foot on the bottom step of his own front door and stops short, startled, about to draw back. Iron railings, a door knocker, closed windows. Draw only what is named; no other people. Medium view.",
+   "check": "그는 아직 떠날 때 옷차림(변장은 다음 장). 아내는 안 보임. src: ‘Habit… takes him by the hand, and guides him… to his own door, where… he is aroused by the scraping of his foot upon the step’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.3,
+     0.06,
+     0.7,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0405",
+   "ch": 4,
+   "at": 5,
+   "to": 5,
+   "alt": "거리 모퉁이에서 돌아본 낯선 제 집, 앞 창을 지나는 아내의 모습",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.65,
+    0.45
+   ],
+   "s": [
+    [
+     0.7,
+     0.21
+    ],
+    [
+     0.53,
+     0.12
+    ],
+    [
+     0.23,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Morning in a London street: at the far corner in the foreground, Wakefield, a lean London gentleman in the middle of life, clean-shaven, with a low narrow forehead and small, lustreless eyes, in his customary brown coat, waistcoat and knee-breeches with a white neckcloth in his drab great-coat and oilcloth-covered hat glances back over his shoulder, ready to run. Down the street stands his own brick house, looking strangely unfamiliar; in its front window, small and far off, Mrs. Wakefield, a gentle woman of middle years in a dark high-waisted gown and a white muslin cap passes by. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "아내는 창 안에 작게. src: ‘he catches a far and momentary glimpse of his wife, passing athwart the front window’ / 12-13 그림: 웨이크필드 부인이 창 안이 아니라 집 앞 길가에 아주 작게 서 있음(원문은 창가를 지나감) — 다시 그릴 후보",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.45,
+     0.15,
+     0.9,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "nh0500",
+   "ch": 5,
+   "at": 0,
+   "to": 0,
+   "alt": "붉은 가발로 변장한 웨이크필드, 약제사가 드나드는 제 집을 멀리서 지켜봄",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.19,
+     0.15
+    ],
+    [
+     0.72,
+     0.3
+    ],
+    [
+     0.26,
+     0.62
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A day in the third week of his absence, in the London street of brick terraced houses: across the street and a little way off, Wakefield in disguise, a lean man in a reddish-haired wig and a shabby second-hand dark-green coat of a cut unlike his usual brown suit lurks and watches his own house. At its front door an apothecary in a dark coat, carrying a small case, is going in. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "약제사는 이 문단에 나옴. 아내는 안 보임. 쇠고리를 천으로 감은 것은 ‘Next day’ → 약제사와 한 그림에 넣지 않음. src: ‘buying a new wig, of reddish hair’, ‘in the guise of an apothecary. Next day the knocker is muffled’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.05,
+     0.25,
+     0.4,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0501",
+   "ch": 5,
+   "at": 1,
+   "to": 1,
+   "alt": "옆 거리 모퉁이에서 문턱도 넘지 않고 제 집을 맴도는 웨이크필드",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.16,
+     0.21
+    ],
+    [
+     0.31,
+     0.85
+    ],
+    [
+     0.29,
+     0.43
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk in two neighbouring London streets of brick terraced houses: at the corner where the next street begins, Wakefield in disguise, a lean man in a reddish-haired wig and a shabby second-hand dark-green coat of a cut unlike his usual brown suit stands alone and looks toward his own house only a few doors away, its windows softly lit. The short distance between them seems somehow vast and empty. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "서술 문단 → 가까운데도 다른 세계인 거리. src: ‘It is but in the next street!’, ‘to haunt around his house, without once crossing the threshold’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.05,
+     0.05,
+     0.95,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0502",
+   "ch": 5,
+   "at": 2,
+   "to": 2,
+   "alt": "십 년 뒤 런던 인파 속, 기도서를 든 아내와 얼굴을 마주한 웨이크필드",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.58,
+     0.24
+    ],
+    [
+     0.12,
+     0.3
+    ],
+    [
+     0.34,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Ten years later, daytime, a crowded London street near a church: in the press of passers-by, Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat and Mrs. Wakefield grown older, a portly woman in black widow's clothes and a white cap, with the placid look of settled widowhood, a prayer-book in her hand, have been pushed together, their hands touching, the press of the crowd forcing her bosom against his shoulder; they stand face to face, staring into each other's eyes. The crowd moves around them. Draw only what is named; any other people only as an anonymous background crowd. Medium view.",
+   "check": "군중은 흐릿하게, 두 사람만 또렷하게. 여인의 가슴이 남자의 어깨에 눌림(어깨끼리 아님). src: ‘a portly female… with a prayer-book in her hand’, ‘they stand, face to face, staring into each other's eyes’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0,
+     0.12,
+     0.7,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "nh0503",
+   "ch": 5,
+   "at": 3,
+   "to": 3,
+   "alt": "셋방 침대에 쓰러진 웨이크필드, 잠긴 문",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.35,
+    0.6
+   ],
+   "s": [
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.13,
+     0.52
+    ],
+    [
+     0.41,
+     0.66
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same day, in a bare small rented room in London: Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat has thrown himself face down across a narrow bed; the door behind him is shut and bolted. Light from a small window. Draw only what is named; no other people. Medium view.",
+   "check": "교회 입구의 아내는 이 그림에서 빼고 방만. src: ‘bolts the door, and throws himself upon the bed’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.13,
+     0.35,
+     0.75,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh0504",
+   "ch": 5,
+   "at": 4,
+   "to": 4,
+   "alt": "돌풍 부는 가을밤 비, 2층 창의 따뜻한 난롯불과 젖어 선 웨이크필드",
+   "tr": "dark",
+   "fx": "rain",
+   "f": [
+    0.55,
+    0.45
+   ],
+   "s": [
+    [
+     0.67,
+     0.21
+    ],
+    [
+     0.23,
+     0.84
+    ],
+    [
+     0.21,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Twenty years later, a gusty autumn night with sudden showers driving across a London street: Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat stands wet and shivering on the pavement before the front steps of his old brick house. Through the second-floor parlour windows glows the red light and fitful flash of a comfortable fire, and on the parlour ceiling dances the large shadow of an elderly woman in a cap. Draw only what is named; no other people. No one at the windows. Wide view, the figures fairly small in the space.",
+   "check": "부인은 천장의 그림자로만. src: ‘a gusty night of autumn, with frequent showers’, ‘through the parlor windows of the second floor, the red glow… On the ceiling appears a grotesque shadow of good Mrs. Wakefield’",
+   "amb": "rain",
+   "shots": {
+    "4": [
+     0.35,
+     0.05,
+     0.85,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "nh0505",
+   "ch": 5,
+   "at": 5,
+   "to": 5,
+   "alt": "소나기 그친 밤, 열린 문 안으로 들어서는 웨이크필드의 뒷모습",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.51,
+     0.49
+    ],
+    [
+     0.51,
+     0.18
+    ],
+    [
+     0.12,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same autumn night, the shower just passed, the steps and pavement still wet and gleaming: the front door of the old brick house stands open, warm light spilling out; Wakefield grown elderly, meagre and stooping, his low narrow forehead deeply wrinkled, small lustreless eyes, in a reddish wig and a worn dark-green coat is stepping over the threshold, seen half from behind, his face turned just enough to show the corner of a crafty smile. What lies beyond the threshold is left in shadow and not shown. Draw only what is named; no other people. Medium view.",
+   "check": "문턱 너머(아내·문 연 사람)는 그리지 않음 — 누가 문을 열었는지 원전에 없음. src: ‘The door opens. As he passes in, we have a parting glimpse of his visage, and recognize the crafty smile’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.3,
+     0.0,
+     0.7,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0600",
+   "ch": 6,
+   "at": 0,
+   "to": 0,
+   "alt": "안식일 아침 밀퍼드 예배당 현관에서 종 줄을 당기는 교회지기",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.29,
+     0.24
+    ],
+    [
+     0.24,
+     0.65
+    ],
+    [
+     0.51,
+     0.37
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A sunny Sabbath morning in eighteenth-century New England village: a plain white wooden meeting-house, villagers in dark coats, waistcoats and tricorn hats, women in plain gowns, white caps and shawls: the sexton, a plain village man in a brown coat stands in the porch of Milford meeting-house pulling at the bell-rope. Old villagers come stooping along the street; children in Sunday clothes trip beside their parents; most of the throng is streaming into the porch. Within sight of the porch stands the minister's plain house with its door just opening. Draw only what is named; any other people only as an anonymous background crowd. Wide view, the figures fairly small in the space.",
+   "check": "목사는 아직 문 안(보이지 않거나 아주 작게). src: ‘The sexton stood in the porch of Milford meeting-house, pulling busily at the bell-rope’",
+   "amb": ""
+  },
+  {
+   "id": "nh0601",
+   "ch": 6,
+   "at": 1,
+   "to": 1,
+   "alt": "검은 베일을 쓰고 땅을 보며 천천히 걸어오는 후퍼 목사",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.49,
+     0.32
+    ],
+    [
+     0.14,
+     0.27
+    ],
+    [
+     0.69,
+     0.18
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Sabbath morning sunshine before the white wooden meeting-house: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin paces slowly toward the meeting-house, stooping a little and looking at the ground, nodding kindly to a few parishioners on the steps, who stare back astonished. An old woman among them mutters; a villager follows him toward the door, crying out. Draw only what is named; no other people. Medium view.",
+   "check": "베일은 이마에 둘러 입과 턱만 남김. src: ‘Swathed about his forehead, and hanging down over his face… two folds of crape’, ‘stooping somewhat, and looking on the ground’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.12,
+     0.05,
+     0.8,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "nh0602",
+   "ch": 6,
+   "at": 2,
+   "to": 2,
+   "alt": "예배당 안, 베일 쓴 채 설교하는 목사와 숨죽인 회중",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.4
+   ],
+   "s": [
+    [
+     0.55,
+     0.15
+    ],
+    [
+     0.12,
+     0.54
+    ],
+    [
+     0.41,
+     0.52
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside the plain wooden meeting-house on the Sabbath morning, daylight from tall clear windows: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin stands in the high pulpit preaching, his face hidden by the veil; below him the pale-faced congregation in pews looks up uneasily, some shrinking. A white-haired old man sits in an armchair in the centre aisle. Draw only what is named; any other people only as an anonymous background crowd. Wide view, the figures fairly small in the space.",
+   "check": "src: ‘That mysterious emblem was never once withdrawn’, ‘a white-haired great grandsire, who occupied an arm-chair in the centre of the aisle’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.35,
+     0,
+     0.99,
+     0.94
+    ]
+   }
+  },
+  {
+   "id": "nh0603",
+   "ch": 6,
+   "at": 3,
+   "to": 3,
+   "alt": "예배 뒤 목사관 문 앞에서 돌아보는 베일 쓴 목사, 그를 지켜보는 사람들",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.38,
+    0.5
+   ],
+   "s": [
+    [
+     0.19,
+     0.24
+    ],
+    [
+     0.24,
+     0.12
+    ],
+    [
+     0.66,
+     0.27
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "After the morning service, Sabbath sunshine: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin stands at the door of his plain parsonage, about to close it, turning back toward the villagers, a faint sad smile visible beneath the black veil. In the street the villagers stand at a distance, all with their eyes fixed on the minister. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "의사 부부의 대화는 그리지 않음. 사람들은 ‘all of whom had their eyes fixed upon the minister’. src: ‘at the moment of closing the door, was observed to look back upon the people… A sad smile gleamed faintly from beneath the black veil’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.13,
+     0.15,
+     0.96,
+     0.77
+    ]
+   }
+  },
+  {
+   "id": "nh0604",
+   "ch": 6,
+   "at": 4,
+   "to": 4,
+   "alt": "장례식 방, 관 위로 몸을 숙인 목사의 곧게 늘어진 베일",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.21
+    ],
+    [
+     0.43,
+     0.29
+    ],
+    [
+     0.37,
+     0.73
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Afternoon in a quiet room of a village house prepared for a funeral: a plain closed-sided coffin rests on trestles; the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin bends over it to take a last farewell, the black veil hanging straight down from his forehead. Mourners in dark clothes stand back by the walls. Seen from a little distance, still and sorrowful. Draw only what is named; no other people. The face of the dead young woman is not shown. Wide view, the figures fairly small in the space.",
+   "check": "죽은 처녀의 얼굴은 보이지 않게(관 옆면만). src: ‘bent over the coffin… As he stooped, the veil hung straight down from his forehead’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0,
+     0.18,
+     0.93,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0605",
+   "ch": 6,
+   "at": 5,
+   "to": 5,
+   "alt": "촛불 켠 혼례 자리, 포도주잔을 들다 거울 속 제 모습에 떠는 목사",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.6,
+    0.45
+   ],
+   "s": [
+    [
+     0.24,
+     0.32
+    ],
+    [
+     0.63,
+     0.37
+    ],
+    [
+     0.27,
+     0.68
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night, a candlelit parlour at a wedding: the bride, pale as death, and the trembling bridegroom stand before the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin. He has raised a glass of wine to his lips, and at that instant catches sight of his own veiled figure in a tall looking-glass on the wall; he shudders. Guests in their best clothes stand around, the candles burning dim. Draw only what is named; any other people only as an anonymous background crowd. Medium view.",
+   "check": "실내 촛불 → fx·amb 없음. src: ‘catching a glimpse of his figure in the looking-glass… His frame shuddered, his lips grew white, he spilt the untasted wine’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.09,
+     0.09,
+     0.9,
+     0.7
+    ]
+   }
+  },
+  {
+   "id": "nh0700",
+   "ch": 7,
+   "at": 0,
+   "to": 0,
+   "alt": "목사관에 말없이 앉아 있는 교회 대표단과 베일 쓴 목사",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.33,
+    0.5
+   ],
+   "s": [
+    [
+     0.13,
+     0.29
+    ],
+    [
+     0.74,
+     0.27
+    ],
+    [
+     0.17,
+     0.54
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A plain room in the minister's house: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin sits courteously in his chair, silent; facing him a small deputation of grave church members in dark eighteenth-century coats sits stiffly, speechless and uneasy, avoiding his eyes. Draw only what is named; no other people. Medium view.",
+   "check": "대표단의 수·날짜·방은 원전에 없음(‘The next day’는 마을 소문, 대표단은 ‘till at length’ 뒤) → 수·이튿날 쓰지 않음. src: ‘minister received then with friendly courtesy, but became silent, after they were seated’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.07,
+     0.1,
+     0.92,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0701",
+   "ch": 7,
+   "at": 1,
+   "to": 1,
+   "alt": "베일을 똑바로 바라보며 벗어 달라고 말하는 엘리자베스",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.29,
+     0.21
+    ],
+    [
+     0.69,
+     0.29
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A quiet room of Elizabeth's house: Elizabeth, Mr. Hooper's betrothed, a calm, steady young woman in a plain dark-blue gown with a white kerchief and a white linen cap sits facing the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin, who has come to visit; she looks steadily and calmly at his black veil while she speaks to him. A faint smile glimmers below the crape. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘After he had seated himself, she fixed her eyes steadfastly upon the veil’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.25,
+     0.05,
+     0.8,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0702",
+   "ch": 7,
+   "at": 2,
+   "to": 2,
+   "alt": "눈을 가리고 나가려는 엘리자베스와 그 팔을 붙잡는 목사",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.36,
+    0.5
+   ],
+   "s": [
+    [
+     0.21,
+     0.2
+    ],
+    [
+     0.4,
+     0.43
+    ],
+    [
+     0.12,
+     0.46
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same quiet room: Elizabeth, Mr. Hooper's betrothed, a calm, steady young woman in a plain dark-blue gown with a white kerchief and a white linen cap, tears on her cheeks, covers her eyes with one hand and turns toward the door; the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin has rushed forward and caught her by the arm, pleading. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘covered her eyes with her hand, and turned to leave the room. He rushed forward and caught her arm’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.12,
+     0.06,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0703",
+   "ch": 7,
+   "at": 3,
+   "to": 3,
+   "alt": "세월이 흘러 백발이 된 후퍼 목사, 홀로 마을 길을 걷는 모습",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.52,
+     0.38
+    ],
+    [
+     0.88,
+     0.12
+    ],
+    [
+     0.33,
+     0.23
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Many years later in the New England village: Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin walks alone along a village lane, a melancholy solitary figure, with no one beside him. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "서술 문단 → ‘사람들에게서 떨어져 홀로 선 사람’. 아이들·묘지는 이 문단에 없어 그리지 않음. 해 질 녘 산책은 원전에서 그만둔 일이라 쓰지 않음, 닫힌 문은 근거 없음. src: ‘a man apart from men’, ‘they called him Father Hooper’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.35,
+     0.3,
+     0.65,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0704",
+   "ch": 7,
+   "at": 4,
+   "to": 4,
+   "alt": "촛불 어둑한 임종의 방, 베일을 꽉 누르는 늙은 목사와 둘러선 사람들",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.4,
+    0.5
+   ],
+   "s": [
+    [
+     0.31,
+     0.48
+    ],
+    [
+     0.19,
+     0.27
+    ],
+    [
+     0.77,
+     0.3
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night in a dim death-chamber lit by shaded candlelight: Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin lies with his hoary head on the pillow, both hands pressing the veil down over his face. Bending toward him is the Reverend Mr. Clark of Westbury, a young minister in a black coat with a white band; at the bedside stands Elizabeth grown old, a gray-haired woman in a plain dark-blue gown and white linen cap, the faithful nurse; a grave physician, the deacons and a few other church members in dark coats stand nearby. Seen from a little distance, quiet. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "실내 촛불 → fx·amb 없음. 집사 수는 원전에 없음(‘the deacons, and other eminently pious members’). 끔찍한 묘사 금지. src: ‘Several persons were visible by the shaded candlelight… the hoary head of good Father Hooper upon the death pillow’, ‘pressed them strongly on the black veil’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.16,
+     0.14,
+     0.94,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0705",
+   "ch": 7,
+   "at": 5,
+   "to": 5,
+   "alt": "침대에서 몸을 일으켜 둘러선 이들에게 베일 쓴 얼굴을 돌리는 노목사",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.4,
+    0.5
+   ],
+   "s": [
+    [
+     0.2,
+     0.55
+    ],
+    [
+     0.12,
+     0.37
+    ],
+    [
+     0.59,
+     0.34
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same candlelit death-chamber at night: Father Hooper, an aged minister with white hair, in a black clerical coat with a white band; the same black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin has raised himself to sit up in bed, turning his veiled face toward the circle of pale onlookers — the Reverend Mr. Clark of Westbury, a young minister in a black coat with a white band, Elizabeth grown old, a gray-haired woman in a plain dark-blue gown and white linen cap, the physician and the deacons — who shrink back from one another. Seen from a little distance, still and solemn. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "죽음은 멀리서 조용히. src: ‘He even raised himself in bed… turning his veiled face round the circle of pale spectators’ / 12-13 그림: 첫 장은 베일이 눈가리개처럼 나와 다시 그림(드리운 베일)",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.11,
+     0.12,
+     0.94,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0800",
+   "ch": 8,
+   "at": 0,
+   "to": 0,
+   "alt": "결혼 초 거실에서 아내의 뺨 자국을 처음 묻는 에일머",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.57,
+     0.23
+    ],
+    [
+     0.41,
+     0.59
+    ],
+    [
+     0.33,
+     0.34
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in an elegant late-eighteenth-century drawing room: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock sits beside his young wife, Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, and gazes at her face with a troubled look as he speaks. She looks back at him, smiling at first. Draw only what is named; no other people. Medium view.",
+   "check": "반점은 아주 작게, 왼뺨 한가운데. src: ‘has it never occurred to you that the mark upon your cheek might be removed?’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.3,
+     0.08,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0801",
+   "ch": 8,
+   "at": 1,
+   "to": 1,
+   "alt": "얼굴을 붉혔다가 울음을 터뜨리는 조지애나와 진지한 에일머",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.29,
+     0.51
+    ],
+    [
+     0.45,
+     0.88
+    ],
+    [
+     0.66,
+     0.21
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same drawing room: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has burst into tears, deeply hurt, her face flushed; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock sits beside her, serious and uneasy. Draw only what is named; no other people. Medium view.",
+   "check": "붉힐 때 반점이 흐려짐 → 반점은 아주 옅게. src: ‘Georgiana… burst into tears’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.2,
+     0.03,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0802",
+   "ch": 8,
+   "at": 2,
+   "to": 2,
+   "alt": "눈 위의 진홍 얼룩처럼 왼뺨에 찍힌 아주 작은 손 모양 반점",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.45,
+     0.16
+    ],
+    [
+     0.58,
+     0.8
+    ],
+    [
+     0.19,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Soft daylight, a quiet portrait-like view of Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, seated, her face turned slightly so the left cheek is toward us; she is pale, so the tiny crimson hand-shaped mark stands out clearly in the centre of her left cheek, like a crimson stain upon snow, but still very small. A plain wall behind her. No other people. Medium view.",
+   "check": "반점 크기: 손가락 끝 두 개로 가려질 만큼 작게, 반드시 왼뺨. 요정·다른 남자 그리지 않음. src: ‘a crimson stain upon the snow’, ‘of the smallest pygmy size’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.3,
+     0,
+     0.7,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "nh0803",
+   "ch": 8,
+   "at": 3,
+   "to": 3,
+   "alt": "저녁 난롯가, 장작불에 일렁이는 아내의 뺨을 훔쳐보는 에일머",
+   "tr": "dark",
+   "fx": "embers:37,49",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.73,
+     0.26
+    ],
+    [
+     0.26,
+     0.26
+    ],
+    [
+     0.8,
+     0.8
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Evening by the hearth of a late-eighteenth-century parlour, a wood fire burning: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips sits near the fire, pale, shrinking slightly; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock sits opposite and steals a glance at her left cheek, where the tiny crimson mark flickers in the firelight. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘at the evening hearth his eyes wandered stealthily to her cheek, and beheld, flickering with the blaze of the wood fire, the spectral hand’",
+   "amb": "fire",
+   "shots": {
+    "3": [
+     0.21,
+     0.07,
+     0.79,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0804",
+   "ch": 8,
+   "at": 4,
+   "to": 4,
+   "alt": "늦은 밤 희미한 불빛 아래 꿈 이야기를 꺼내는 조지애나와 흠칫하는 에일머",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.38,
+     0.29
+    ],
+    [
+     0.29,
+     0.57
+    ],
+    [
+     0.78,
+     0.4
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Late at night in a dim room, the lights burning very low so the mark can hardly be seen: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips speaks earnestly; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock starts back, startled. Deep shadows. Draw only what is named; no other people. No dream images, no knife, no surgery. Medium view.",
+   "check": "꿈속 수술은 그리지 않음. src: ‘Late one night when the lights were growing dim, so as hardly to betray the stain on the poor wife’s cheek’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.3,
+     0.11,
+     0.83,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0805",
+   "ch": 8,
+   "at": 5,
+   "to": 5,
+   "alt": "아내의 오른쪽 뺨에 입 맞추는 에일머",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.54,
+     0.46
+    ],
+    [
+     0.58,
+     0.23
+    ],
+    [
+     0.37,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same dim chamber late at night: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock tenderly kisses Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips on her right cheek, the side without the mark; her left cheek with the tiny crimson hand is turned away from him toward us. Draw only what is named; no other people. Medium view.",
+   "check": "오른뺨에 입맞춤, 반점은 왼뺨. src: ‘Her husband tenderly kissed her cheek—her right cheek—not that which bore the impress of the crimson hand’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.3,
+     0.01,
+     0.7,
+     0.8
+    ]
+   }
+  },
+  {
+   "id": "nh0806",
+   "ch": 8,
+   "at": 6,
+   "to": 6,
+   "alt": "실험실 문턱에서 정신을 잃은 조지애나, 시커먼 얼굴의 조수 아미나다브",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.52,
+     0.66
+    ],
+    [
+     0.77,
+     0.77
+    ],
+    [
+     0.44,
+     0.26
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Next day at the threshold of the dim, smoky laboratory rooms: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has fainted and lies limp in the doorway; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock stands over her, stamping and calling; from an inner room comes Aminadab, the assistant, a man of low stature but bulky frame, shaggy hair hanging about his face, his face grimed with furnace smoke, in a coarse shirt and a leather apron, staring at her. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "문턱 장면에 화로는 나오지 않음 → 불·fx 없음. src: ‘there issued from an inner apartment a man of low stature, but bulky frame’",
+   "amb": "",
+   "shots": {
+    "6": [
+     0.3,
+     0.11,
+     0.85,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh0900",
+   "ch": 9,
+   "at": 0,
+   "to": 0,
+   "alt": "휘장과 향등의 방, 그릇의 꽃이 손끝에 새까맣게 시드는 순간",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.63,
+     0.27
+    ],
+    [
+     0.29,
+     0.35
+    ],
+    [
+     0.69,
+     0.6
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A secluded chamber hung from ceiling to floor with gorgeous heavy curtains, no windows visible, lit by perfumed lamps burning with flames of various hues that blend into a soft purple glow: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips reaches out to touch a lovely flower that has just grown from a vessel of earth, and at her touch its leaves turn coal-black. Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock kneels nearby watching. Draw only what is named; no other people. Medium view.",
+   "check": "향등은 실내 불빛 → fx·amb 없음. 금속판 초상·독약 병은 같은 문단이지만 이 그림에선 빼도 됨. src: ‘The walls were hung with gorgeous curtains’, ‘perfumed lamps, emitting flames of various hue’, ‘its leaves turning coal-black’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.25,
+     0.12,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0901",
+   "ch": 9,
+   "at": 1,
+   "to": 1,
+   "alt": "서재에서 에일머의 커다란 실험 일지를 찾아낸 조지애나",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.51,
+     0.3
+    ],
+    [
+     0.47,
+     0.55
+    ],
+    [
+     0.24,
+     0.63
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dim study lined with dark old books, in lamplight: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips alone, pale, opens a large folio volume, the handwritten record of her husband's experiments, on a reading table. No other people. Medium view.",
+   "check": "src: ‘a large folio from her husband’s own hand, in which he had recorded every experiment’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.3,
+     0.15,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0902",
+   "ch": 9,
+   "at": 2,
+   "to": 2,
+   "alt": "펼친 일지에 얼굴을 묻고 우는 조지애나, 문간에서 보는 에일머",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.43,
+     0.63
+    ],
+    [
+     0.7,
+     0.77
+    ],
+    [
+     0.86,
+     0.16
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same dim study: Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has laid her face upon the open folio and weeps; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock stands in the doorway, a smile on his lips but displeasure in his look. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘she laid her face upon the open volume and burst into tears. In this situation she was found by her husband’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.25,
+     0,
+     0.95,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0903",
+   "ch": 9,
+   "at": 3,
+   "to": 3,
+   "alt": "이글거리는 화로와 증류 장치의 실험실, 화로 위에 몸을 숙인 창백한 에일머",
+   "tr": "slide",
+   "fx": "embers:13,51",
+   "f": [
+    0.6,
+    0.5
+   ],
+   "s": [
+    [
+     0.88,
+     0.38
+    ],
+    [
+     0.34,
+     0.29
+    ],
+    [
+     0.13,
+     0.52
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A severe laboratory with naked walls and a brick floor, a furnace glowing hot under thick soot, a distilling apparatus at work, retorts, tubes and crucibles, an electrical machine standing ready: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock, pale as death, hangs over the furnace; Aminadab, the assistant, a man of low stature but bulky frame, shaggy hair hanging about his face, his face grimed with furnace smoke, in a coarse shirt and a leather apron tends it beside him. In the doorway Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips has just entered. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "실내 화로 → amb 없음. src: ‘The first thing that struck her eye was the furnace… There was a distilling apparatus in full operation… An electrical machine stood ready’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.17,
+     0.15,
+     0.98,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0904",
+   "ch": 9,
+   "at": 4,
+   "to": 4,
+   "alt": "향등의 방으로 물처럼 맑은 약을 수정 잔에 담아 오는 에일머",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.65,
+     0.41
+    ],
+    [
+     0.27,
+     0.2
+    ],
+    [
+     0.8,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The curtained chamber lit by perfumed lamps in a soft purple glow: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock, pale and tense, comes in carrying a crystal goblet holding a liquid colourless as water; Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, who has been sitting lost in thought, looks up at him. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘He bore a crystal goblet containing a liquor colorless as water’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.24,
+     0,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0905",
+   "ch": 9,
+   "at": 5,
+   "to": 5,
+   "alt": "창가 자리의 얼룩진 제라늄, 수정 잔을 받아 든 조지애나",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.66,
+     0.21
+    ],
+    [
+     0.7,
+     0.79
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same curtained chamber: on a window seat stands a geranium whose leaves are blotched with yellow; Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock pours a little of the clear liquid onto its soil. Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, calm, holds out her hand for the crystal goblet. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘On the window seat there stood a geranium diseased with yellow blotches’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.21,
+     0.0,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh0906",
+   "ch": 9,
+   "at": 6,
+   "to": 6,
+   "alt": "커튼을 걷어 햇빛을 들이는 에일머, 거울 앞 침상의 창백한 조지애나",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.53,
+    0.5
+   ],
+   "s": [
+    [
+     0.77,
+     0.49
+    ],
+    [
+     0.23,
+     0.21
+    ],
+    [
+     0.6,
+     0.68
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime: Aylmer, a slender, pale man of science with a fine, intellectual face and dark hair tied back, in a dark coat and waistcoat with a plain white stock draws aside a window curtain and natural daylight falls across the room onto Georgiana, a beautiful young wife with a delicate fair complexion and dark hair dressed up simply, in a pale ivory gown; in the centre of her left cheek a tiny crimson mark shaped like a very small human hand, small enough to be covered by two fingertips, who lies very pale where she fell asleep, eyes half open toward a mirror placed for her; the crimson mark on her left cheek is now almost gone. Seen from a little distance, quiet and still. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "아미나다브는 웃음소리뿐 → 그리지 않음. 죽음은 조용히. src: ‘He drew aside the window curtain and suffered the light of natural day to fall into the room and rest upon her cheek’, ‘the mirror which her husband had arranged’",
+   "amb": "",
+   "shots": {
+    "6": [
+     0.2,
+     0.08,
+     0.86,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1000",
+   "ch": 10,
+   "at": 0,
+   "to": 0,
+   "alt": "파도바 옛 저택의 높고 음침한 방, 창을 가리키는 리자베타 할멈",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.63,
+     0.37
+    ],
+    [
+     0.72,
+     0.84
+    ],
+    [
+     0.44,
+     0.87
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in old Padua, sixteenth-century Italian dress: doublets, cloaks, long gowns, stone palaces with high windows: a high, gloomy, ill-furnished chamber in an old mansion; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands sighing in the middle of the room, while old Dame Lisabetta, a withered old woman with a puckered face dark as old carved wood, in a dark brown dress and a white head-cloth, tidying the room, points him toward the tall open window where bright sunshine falls in. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘a high and gloomy chamber of an old edifice’, ‘put your head out of the window’ / 12-13 그림: 창밖 먼 곳에 피렌체 대성당 같은 둥근 지붕(파도바 거리로는 어긋남, 아주 작음)",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.3,
+     0.11,
+     0.8,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1001",
+   "ch": 10,
+   "at": 1,
+   "to": 1,
+   "alt": "창 아래 정원, 부서진 대리석 분수와 보석 같은 보랏빛 꽃의 관목",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.43,
+     0.12
+    ],
+    [
+     0.64,
+     0.45
+    ],
+    [
+     0.87,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Afternoon sunshine on a walled garden seen from a high window: in the centre the shattered ruin of a sculptured marble fountain still gushing sparkling water into its pool; in the pool, a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems; around it plants with gigantic leaves, carved urns and common pots, vines creeping like serpents; one vine completely shrouds a statue of Vertumnus. From behind a screen of leaves emerges Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "src: ‘the ruin of a marble fountain in the centre… one shrub in particular, set in a marble vase in the midst of the pool’, ‘a statue of Vertumnus’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.05,
+     0.05,
+     0.95,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh1002",
+   "ch": 10,
+   "at": 2,
+   "to": 2,
+   "alt": "두꺼운 장갑과 가면을 쓰고 보랏빛 관목 앞에 선 라파치니 박사",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.88,
+     0.12
+    ],
+    [
+     0.69,
+     0.65
+    ],
+    [
+     0.34,
+     0.8
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Late afternoon in the walled garden: Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown, wearing thick gloves and a cloth mask over his mouth and nose, stands warily before a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems, bending as if among deadly snakes, not touching anything. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘defended his hands with a pair of thick gloves… he placed a kind of mask over his mouth and nostrils’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.27,
+     0.08,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh1003",
+   "ch": 10,
+   "at": 3,
+   "to": 3,
+   "alt": "조각된 문 아래로 나와 관목을 안으려는 듯 팔을 벌린 베아트리체",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.48,
+     0.66
+    ],
+    [
+     0.22,
+     0.82
+    ],
+    [
+     0.72,
+     0.82
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Evening glow over the walled garden: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms has come out from under a sculptured stone portal and, approaching a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems, throws open her arms as if to embrace it, inhaling its perfume. A little apart stands Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown, without his mask. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "꿈 장면은 그리지 않음. src: ‘there emerged from under a sculptured portal the figure of a young girl’, ‘Approaching the shrub, she threw open her arms’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.3,
+     0.15,
+     0.77,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1004",
+   "ch": 10,
+   "at": 4,
+   "to": 4,
+   "alt": "포도주 곁 식탁에서 라파치니 이야기에 표정이 식는 발리오니 교수",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.39,
+     0.68
+    ],
+    [
+     0.28,
+     0.32
+    ],
+    [
+     0.64,
+     0.68
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in a comfortable old Paduan dining room: Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap sits at table with Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak, a flask of Tuscan wine between them; the genial professor's face has grown cool and serious as he speaks. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘He kept the young man to dinner… warmed by a flask or two of Tuscan wine’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.22,
+     0.08,
+     0.8,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh1005",
+   "ch": 10,
+   "at": 5,
+   "to": 5,
+   "alt": "꽃을 가슴에 꽂고 창을 올려다보는 베아트리체, 떨어지는 꽃다발과 죽은 도마뱀",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.42,
+     0.71
+    ],
+    [
+     0.14,
+     0.6
+    ],
+    [
+     0.49,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Bright sunshine over the walled garden by the shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms stands on the path, a single glowing purple blossom fastened at her bosom, looking up toward a high window of the old mansion, where Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak leans out and has just tossed down a small bouquet of ordinary fresh flowers, which falls through the air toward her. At her feet lies a tiny dead orange lizard. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "도마뱀은 아주 작게, 주황색. 벌레는 생략 가능. src: ‘A small orange-colored reptile, of the lizard or chameleon species’, ‘Giovanni threw down the bouquet’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.3,
+     0,
+     0.82,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh1100",
+   "ch": 11,
+   "at": 0,
+   "to": 0,
+   "alt": "파도바 거리, 조반니의 팔을 붙잡은 발리오니와 지나가며 쏘아보는 라파치니",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.53,
+     0.16
+    ],
+    [
+     0.33,
+     0.41
+    ],
+    [
+     0.42,
+     0.8
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in an old stone street of Padua: Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap holds Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak by the arm; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak looks wild and impatient to get away. Passing them, stooping and moving feebly, Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown fixes his eyes intently on Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "src: ‘there came a man in black along the street, stooping and moving feebly’, ‘you are the subject of one of Rappaccini’s experiments!’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.25,
+     0.2,
+     0.8,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1101",
+   "ch": 11,
+   "at": 1,
+   "to": 1,
+   "alt": "하숙 문간에서 조반니의 망토를 붙잡고 비밀 문을 속삭이는 리자베타 할멈",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.66,
+     0.43
+    ],
+    [
+     0.45,
+     0.27
+    ],
+    [
+     0.16,
+     0.15
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime at the shadowy stone doorway of the old mansion: old Dame Lisabetta, a withered old woman with a puckered face dark as old carved wood, in a dark brown dress and a white head-cloth, smiling slyly, clutches the cloak of Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak and whispers to him; he presses a gold coin into her hand. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘The old dame, therefore, laid her grasp upon his cloak’, ‘Giovanni… put a piece of gold into her hand’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.3,
+     0.09,
+     0.75,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1102",
+   "ch": 11,
+   "at": 2,
+   "to": 2,
+   "alt": "정원 한가운데 선 조반니에게 비단 옷자락 소리 내며 다가오는 베아트리체",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.57,
+     0.12
+    ],
+    [
+     0.72,
+     0.8
+    ],
+    [
+     0.76,
+     0.32
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Broken sunshine glimmering among leaves in the walled garden: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands among strange, fierce-looking hybrid plants with unnatural leaves; Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms comes toward him along the path from the sculptured portal, glad, her silk gown rustling. The shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems glow in the background. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "src: ‘he heard the rustling of a silken garment, and, turning, beheld Beatrice emerging from beneath the sculptured portal’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.25,
+     0.13,
+     0.8,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1103",
+   "ch": 11,
+   "at": 3,
+   "to": 3,
+   "alt": "관목으로 뻗은 조반니의 손을 잡아끄는 베아트리체, 문간 그늘의 라파치니",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.45,
+     0.76
+    ],
+    [
+     0.6,
+     0.48
+    ],
+    [
+     0.24,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in the walled garden beside the shattered fountain: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak reaches toward a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems to pluck a blossom; Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms, crying out, seizes his hand and pulls it back. In the shadow of the sculptured portal behind them stands Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown, watching. Draw only what is named; no other people. Medium view.",
+   "check": "손등의 보랏빛 자국은 다음 날 → 이 그림에 없음. src: ‘Beatrice… caught his hand and drew it back’, ‘he beheld the emaciated figure and pale intelligence of Dr. Rappaccini, who had been watching the scene… within the shadow of the entrance’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.3,
+     0.04,
+     0.95,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh1104",
+   "ch": 11,
+   "at": 4,
+   "to": 4,
+   "alt": "창 아래에서 조반니를 부르는 베아트리체",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.27,
+     0.2
+    ],
+    [
+     0.14,
+     0.49
+    ],
+    [
+     0.42,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in the walled garden beneath the high window of the old mansion: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms stands below the window, looking up and calling; the window above is open and empty. The fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems nearby. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "입맞춤·손잡기 없음. src: ‘she stood beneath the window and sent up the rich sweetness of her tones’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.3,
+     0.3,
+     0.7,
+     0.95
+    ]
+   }
+  },
+  {
+   "id": "nh1105",
+   "ch": 11,
+   "at": 5,
+   "to": 5,
+   "alt": "조반니의 방 탁자 위 작은 은병, 우화를 들려주는 발리오니 교수",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.7,
+     0.35
+    ],
+    [
+     0.12,
+     0.27
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Morning in the high, gloomy chamber of the old mansion: Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap, seated by a table, sets down a small, exquisitely wrought silver vial; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak sits opposite, troubled. Draw only what is named; no other people. Medium view.",
+   "check": "인도 왕·알렉산드로스·여인은 이야기 속 → 그리지 않음. src: ‘Baglioni laid a small, exquisitely wrought silver vial on the table’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.24,
+     0.16,
+     0.76,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh1200",
+   "ch": 12,
+   "at": 0,
+   "to": 0,
+   "alt": "거울 앞 조반니, 손에서 고개 숙이는 이슬 젖은 꽃다발과 창에 매달린 죽은 거미",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.41
+    ],
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.49,
+     0.3
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Morning in the high, gloomy chamber of the old mansion: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands before a mirror holding a bouquet of dewy flowers that have begun to droop; he has turned pale as marble. Across the corner of the window hangs a small spider's web with a dead spider dangling in it. Draw only what is named; no other people. Medium view.",
+   "check": "거미는 작게. src: ‘those dewy flowers were already beginning to droop’, ‘The spider… hung dead across the window’",
+   "amb": "",
+   "shots": {
+    "0": [
+     0.3,
+     0.1,
+     1,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh1201",
+   "ch": 12,
+   "at": 1,
+   "to": 1,
+   "alt": "분수 곁 관목 앞, 거리를 두고 마주 선 조반니와 베아트리체",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.53,
+    0.5
+   ],
+   "s": [
+    [
+     0.62,
+     0.12
+    ],
+    [
+     0.88,
+     0.12
+    ],
+    [
+     0.84,
+     0.54
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in the walled garden by the shattered marble fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems: Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands sullen and cold; Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms, her bright eyes clouding, faces him across a small gap of empty path. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘came thus to the marble fountain and to its pool of water on the ground, in the midst of which grew the shrub’",
+   "amb": "",
+   "shots": {
+    "1": [
+     0.2,
+     0.0,
+     0.87,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1202",
+   "ch": 12,
+   "at": 2,
+   "to": 2,
+   "alt": "꽃향기 찾아 날아든 벌레 떼에 숨을 내쉬자 떨어지는 벌레들",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.79,
+     0.34
+    ],
+    [
+     0.66,
+     0.12
+    ],
+    [
+     0.27,
+     0.2
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in the walled garden: a swarm of small summer insects flits in the air; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak breathes out toward them and a score of them fall dead to the ground; he smiles bitterly at Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms, who stands stricken nearby. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘There was a swarm of summer insects flitting through the air… at least a score of the insects fell dead upon the ground’",
+   "amb": "",
+   "shots": {
+    "2": [
+     0.23,
+     0.0,
+     0.83,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1203",
+   "ch": 12,
+   "at": 3,
+   "to": 3,
+   "alt": "비명을 지르며 아버지의 학문이라 외치는 베아트리체와 누그러지는 조반니",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.52,
+     0.45
+    ],
+    [
+     0.88,
+     0.43
+    ],
+    [
+     0.84,
+     0.68
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same garden by the fountain: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms cries out, pleading; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak, his anger spent, looks at her with sorrow beginning in his face. Draw only what is named; no other people. Medium view.",
+   "check": "src: ‘“I see it! I see it!” shrieked Beatrice’",
+   "amb": "",
+   "shots": {
+    "3": [
+     0.3,
+     0.04,
+     0.75,
+     0.85
+    ]
+   }
+  },
+  {
+   "id": "nh1204",
+   "ch": 12,
+   "at": 4,
+   "to": 4,
+   "alt": "은병의 해독제를 입에 대는 베아트리체, 문에서 나와 두 손을 펼친 라파치니",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.37,
+     0.8
+    ],
+    [
+     0.54,
+     0.12
+    ],
+    [
+     0.52,
+     0.4
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in the walled garden by the shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms raises the small silver vial to her lips; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands beside her. From the sculptured portal Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown has come slowly toward them and spreads out both hands over the two of them as if in blessing, triumphant. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "src: ‘the figure of Rappaccini emerged from the portal and came slowly towards the marble fountain… spread out his hands over them’",
+   "amb": "",
+   "shots": {
+    "4": [
+     0.2,
+     0.1,
+     0.86,
+     0.9
+    ]
+   }
+  },
+  {
+   "id": "nh1205",
+   "ch": 12,
+   "at": 5,
+   "to": 5,
+   "alt": "분수 곁 땅에 쓰러진 베아트리체, 그 곁의 두 남자와 창에서 내다보는 발리오니",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.36,
+     0.12
+    ],
+    [
+     0.13,
+     0.13
+    ],
+    [
+     0.47,
+     0.24
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Daytime in the walled garden, seen from a distance: Beatrice Rappaccini, a young woman beautiful as the day, with a deep, vivid bloom in her cheeks and gleaming dark ringlets, in a rich gown of deep purple silk girdled at the waist, its hues matching the purple blossoms has sunk down on the ground beside the shattered fountain and a shrub set in a marble vase in the pool of a shattered marble fountain, covered with a profusion of glowing purple blossoms like gems, lying still; Doctor Rappaccini, a tall, emaciated, sallow, sickly-looking man past middle age, with gray hair and a thin gray beard and a face marked with cold intellect, in a scholar's long black gown and Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stand over her, stunned. High above, at an open window of the old mansion, Professor Pietro Baglioni, an elderly, genial physician, stout, with gray hair and a short gray beard, in a dark red professor's gown and a black cap looks out. Quiet, still, nothing gruesome. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
+   "check": "죽음은 멀리서 조용히. src: ‘perished there, at the feet of her father and Giovanni. Just at that moment Professor Pietro Baglioni looked forth from the window’",
+   "amb": "",
+   "shots": {
+    "5": [
+     0.05,
+     0.05,
+     0.95,
+     0.95
+    ]
+   }
+  }
+ ]
+}

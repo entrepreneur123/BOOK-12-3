@@ -14,13 +14,13 @@
   "shots": {
    "0": [
     0.3,
-    0.2,
+    0.11,
     0.8,
     0.9
    ]
   },
   "scene": "Daytime in old Padua, sixteenth-century Italian dress: doublets, cloaks, long gowns, stone palaces with high windows: a high, gloomy, ill-furnished chamber in an old mansion; Giovanni Guasconti, a handsome young student with a Grecian head, fair regular features and curly hair glinting with gold, in a dark doublet and a dark student's cloak stands sighing in the middle of the room, while old Dame Lisabetta, a withered old woman with a puckered face dark as old carved wood, in a dark brown dress and a white head-cloth, tidying the room, points him toward the tall open window where bright sunshine falls in. Draw only what is named; no other people. Medium view.",
-  "check": "src: ‘a high and gloomy chamber of an old edifice’, ‘put your head out of the window’",
+  "check": "src: ‘a high and gloomy chamber of an old edifice’, ‘put your head out of the window’ / 12-13 그림: 창밖 먼 곳에 피렌체 대성당 같은 둥근 지붕(파도바 거리로는 어긋남, 아주 작음)",
   "s": []
  },
  {
@@ -61,8 +61,8 @@
   ],
   "shots": {
    "2": [
-    0.3,
-    0.2,
+    0.27,
+    0.08,
     0.75,
     0.85
    ]
@@ -87,7 +87,7 @@
    "3": [
     0.3,
     0.15,
-    0.75,
+    0.77,
     0.9
    ]
   },
@@ -109,8 +109,8 @@
   ],
   "shots": {
    "4": [
-    0.3,
-    0.15,
+    0.22,
+    0.08,
     0.8,
     0.85
    ]
@@ -134,8 +134,8 @@
   "shots": {
    "5": [
     0.3,
-    0.3,
-    0.75,
+    0,
+    0.82,
     0.95
    ]
   },

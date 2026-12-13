@@ -29,9 +29,9 @@
   ],
   "shots": {
    "1": [
-    0.35,
-    0.1,
-    0.65,
+    0.12,
+    0.05,
+    0.8,
     0.8
    ]
   },
@@ -54,9 +54,9 @@
   "shots": {
    "2": [
     0.35,
-    0.05,
-    0.65,
-    0.55
+    0,
+    0.99,
+    0.94
    ]
   },
   "scene": "Inside the plain wooden meeting-house on the Sabbath morning, daylight from tall clear windows: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin stands in the high pulpit preaching, his face hidden by the veil; below him the pale-faced congregation in pews looks up uneasily, some shrinking. A white-haired old man sits in an armchair in the centre aisle. Draw only what is named; any other people only as an anonymous background crowd. Wide view, the figures fairly small in the space.",
@@ -72,15 +72,15 @@
   "fx": "",
   "amb": "",
   "f": [
-   0.5,
+   0.38,
    0.5
   ],
   "shots": {
    "3": [
-    0.35,
+    0.13,
     0.15,
-    0.7,
-    0.75
+    0.96,
+    0.77
    ]
   },
   "scene": "After the morning service, Sabbath sunshine: the Reverend Mr. Hooper, a gentlemanly bachelor of about thirty, neatly dressed in a black clerical coat, black breeches and stockings, a starched white band at his throat and a black hat; a black veil of two folds of crape swathed about his forehead hangs down over his face, hiding everything but his mouth and chin stands at the door of his plain parsonage, about to close it, turning back toward the villagers, a faint sad smile visible beneath the black veil. In the street the villagers stand at a distance, all with their eyes fixed on the minister. Draw only what is named; no other people. Wide view, the figures fairly small in the space.",
@@ -101,9 +101,9 @@
   ],
   "shots": {
    "4": [
-    0.3,
-    0.2,
-    0.75,
+    0,
+    0.18,
+    0.93,
     0.85
    ]
   },
@@ -125,8 +125,8 @@
   ],
   "shots": {
    "5": [
-    0.45,
-    0.1,
+    0.09,
+    0.09,
     0.9,
     0.7
    ]
