@@ -15,11 +15,41 @@ def js_obj(s):
     return json.loads(r.stdout)
 
 
+def load_rows(spec, people):
+    J = json.load(open(spec, encoding='utf-8'))
+    people = people or spec.replace('-ill.json', '-people.json')
+    if os.path.exists(people): apply_ill.PEOPLE.update(json.load(open(people, encoding='utf-8'))['pics'])
+    by = {}
+    for x in sorted(J['pics'], key=lambda x: (x['ch'], x['at'])):
+        if x.get('off'): sys.exit('off(쉬는 그림)는 이 판에서 아직 다루지 않음: ' + x['id'])
+        by.setdefault(x['ch'], []).append(x)
+    return by
+
+
+def js_literal(t, book, spec, people):
+    """키에 따옴표가 없는 JS 형식 책(장마다 `{t:"…",`로 시작하는 줄): 장 머리 줄의 `{` 바로 뒤에 `pics:[…],img:"…",`를 끼운다
+    (그 장에 이미 pics가 있으면 멈춤 — 손으로 확인). 나머지 글자는 건드리지 않는다."""
+    by = load_rows(spec, people)
+    L = t.split('\n'); i0 = next(i for i, l in enumerate(L) if l.startswith('ch:['))
+    heads = [i for i, l in enumerate(L) if i > i0 and re.match(r'^\{t:"', l)]
+    n = 0
+    for k, P in by.items():
+        i = heads[k - 1]; end = heads[k] if k < len(heads) else len(L)
+        if any(re.search(r'\bpics:\[', l) for l in L[i:end]): sys.exit(f'{k}장에 이미 pics가 있음 — 손으로 확인')
+        assert P[0]['at'] == 0, (k, '첫 그림은 문단 0부터')
+        objs = js_obj('[' + ','.join(apply_ill.pic(x).strip() for x in P) + ']')
+        ins = 'pics:' + json.dumps(objs, ensure_ascii=False, separators=(',', ':')) + ',img:' + json.dumps(objs[0]['img']) + ','
+        L[i] = '{' + ins + L[i][1:]; n += len(P)
+    open(book, 'w', encoding='utf-8').write('\n'.join(L))
+    print(f'{book}: {n}장을 {len(by)}개 장에 넣음(JS 형식)')
+
+
 def main(book, spec, people=None):
     t = open(book, encoding='utf-8').read()
     m = re.search(r'^window\.BOOK = (\{.*?\n\});\n', t, re.S | re.M)
     if not m: sys.exit('window.BOOK = {...}; 를 찾지 못함')
-    B = json.loads(m.group(1))
+    try: B = json.loads(m.group(1))
+    except json.JSONDecodeError: return js_literal(t, book, spec, people)
     if json.dumps(B, ensure_ascii=False, indent=1) != m.group(1): sys.exit('JSON 형식이 들여쓰기 1칸 그대로가 아님 — 손으로 확인할 것')
     J = json.load(open(spec, encoding='utf-8'))
     people = people or spec.replace('-ill.json', '-people.json')

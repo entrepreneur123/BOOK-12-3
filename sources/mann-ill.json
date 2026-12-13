@@ -1,0 +1,589 @@
+{
+ "_note": "본문 장면에 맞춰 그린 삽화의 명세.",
+ "partial": {},
+ "pics": [
+  {
+   "id": "tm0100",
+   "ch": 1,
+   "at": 0,
+   "to": 0,
+   "alt": "겨울 정오, 박공지붕 골목의 학교 문에서 쏟아져 나오는 아이들과 차도에서 기다리던 토니오",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.58,
+     0.8
+    ],
+    [
+     0.26,
+     0.59
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. Wide view of a street in the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate: a paved schoolyard behind a latticed school gate, the old school building behind, gabled houses along the street. A crowd of schoolboys pours out of the gate and divides left and right: big boys with their bundles of books pressed against the left shoulder, rowing against the wind with the right arm; small boys trotting so that the icy slush splashes. In the middle ground, waiting on the roadway, Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder), smiling, stepping towards the gate; at the gate, among a few other boys, Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder). The two friends fairly small in the wide street. Draw only the people and things named here; no other people.",
+   "check": "fx snow = 원전의 ‘무른 우박(weicher Hagel)’. 입자는 작고 드물게, 젖은 진눈깨비처럼. 하늘의 해는 원반으로 그리지 않음(구름 뒤 젖빛). 효과 없음: 원문은 얼음도 눈도 아닌 무른 우박(»nicht Eis, nicht Schnee«)이라 눈 입자를 쓰지 않는다.",
+   "src": "»Die Wintersonne stand nur als armer Schein, milchig und matt hinter Wolkenschichten über der engen Stadt. Naß und zugig war's in den giebeligen Gassen, und manchmal fiel eine Art von weichem Hagel, nicht Eis, nicht Schnee.« »Über den gepflasterten Hof und heraus aus der Gatterpforte strömten die Scharen der Befreiten« »der lange auf dem Fahrdamm gewartet hatte«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0101",
+   "ch": 1,
+   "at": 1,
+   "to": 2,
+   "alt": "곡물 자루를 실은 마차가 지나는 젖은 거리, 팔짱을 끼고 걷는 열네 살의 두 소년",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.62,
+    0.45
+   ],
+   "s": [
+    [
+     0.64,
+     0.3
+    ],
+    [
+     0.74,
+     0.12
+    ],
+    [
+     0.4,
+     0.3
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. A wet, windy street of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate at noon. On the left a heavy horse-drawn wagon loaded with grain sacks, each sack printed with a broad dark band (no legible letters). On the right half, walking towards the viewer side by side, Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder) and Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder); Hans has just slipped his arm under Tonio's and looks down at the pavement as he speaks; Tonio, silent, holds his head tilted to one side, looking into the distance. Both boys at middle distance, full figures, occupying the right half of the picture. Draw only the people and things named here; no other people.",
+   "check": "12-13 그림: 한스가 땅이 아니라 토니오 쪽을 보며 웃음(원문은 땅을 내려다보며 말함) — 다시 그릴 후보",
+   "src": "»Getreidesäcke mit dem breiten schwarzen Firmendruck man Tag für Tag durch die Straßen kutschieren sah« »Plötzlich schob Hans seinen Arm unter den Tonios« »sagte Hans und blickte vor sich nieder auf das Trottoir«",
+   "amb": "wind",
+   "shots": {
+    "2": [
+     0.5,
+     0.18,
+     0.92,
+     0.72
+    ]
+   }
+  },
+  {
+   "id": "tm0103",
+   "ch": 1,
+   "at": 3,
+   "to": 3,
+   "alt": "늙은 호두나무 아래 분수가 솟는 정원, 그 위 창가 방에서 바이올린을 켜는 소년 토니오",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.45,
+    0.45
+   ],
+   "s": [
+    [
+     0.54,
+     0.43
+    ],
+    [
+     0.16,
+     0.23
+    ],
+    [
+     0.12,
+     0.43
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A memory picture of the Kröger house garden: the old walnut tree spreading its branches over a small garden fountain whose jet dances upward beneath them. Above, through the open window of an upstairs room, Tonio Kröger at fourteen (a slim boy with dark hair, a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, bareheaded, in a plain dark boy's jacket of the 1880s) walks about playing the violin as softly as he can, small in the window. Far off beyond the gables, a thin strip of the grey Baltic Sea. Quiet daylight. Draw only the people and things named here; no other people.",
+   "check": "회상 장면이라 계절은 정하지 않음(본문에 없음). 호두나무는 잎이 있어도 없어도 됨.",
+   "src": "»wenn er mit seiner Geige (denn er spielte die Geige) in seinem Zimmer umherging und die Töne, so weich, wie er sie nur hervorzubringen vermochte, in das Plätschern des Springstrahles hinein erklingen ließ, der drunten im Garten unter den Zweigen des alten Walnußbaumes tänzelnd emporstieg« »und in der Ferne das Meer, die Ostsee«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0104",
+   "ch": 1,
+   "at": 4,
+   "to": 4,
+   "alt": "성적표를 들고 근심하는 아버지, 그랜드피아노 앞의 검은 머리 어머니, 그 사이에 선 토니오",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.42
+   ],
+   "s": [
+    [
+     0.8,
+     0.27
+    ],
+    [
+     0.22,
+     0.18
+    ],
+    [
+     0.47,
+     0.24
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A drawing room in the old Kröger house, quiet indoor daylight. On the left Consul Kröger (a tall, carefully dressed gentleman with pensive blue eyes and a wild flower in his buttonhole) stands holding a school report card (blank paper, no writing visible), frowning, angry and worried. On the right Consuelo Kröger (a beautiful, dark, fiery woman with black hair, quite unlike the other ladies of the northern town, in a plain dark dress of the 1880s) sits at a grand piano, turned lightly towards the room, unconcerned, a mandolin lying on a chair beside her. Between them, a little apart, Tonio Kröger at fourteen (a slim boy with dark hair, a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, bareheaded, in a plain dark boy's jacket of the 1880s) stands with lowered head. Medium-wide view, the three figures at middle distance. Draw only the people and things named here; no other people.",
+   "check": "성적표 장면 자체는 원전에 ‘늘 그랬다’는 서술로만 있음. 한 장면으로 모아 그림(지어낸 사건 아님, 반복 상황).",
+   "src": "»sein Vater, ein langer, sorgfältig gekleideter Herr mit sinnenden blauen Augen, der immer eine Feldblume im Knopfloch trug, sich sehr erzürnt und bekümmert zeigte« »seiner schönen, schwarzhaarigen Mutter … waren die Zeugnisse grundeinerlei« »die so wunderbar den Flügel und die Mandoline spielte«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0105",
+   "ch": 1,
+   "at": 5,
+   "to": 5,
+   "alt": "성벽 길의 앙상한 가로수 아래, 과일 사탕 봉지를 나눠 먹으며 걷는 두 소년",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.49,
+     0.23
+    ],
+    [
+     0.12,
+     0.68
+    ],
+    [
+     0.41,
+     0.46
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. The promenade along the old town ramparts (the Wälle): a raised path between rows of bare, wet trees, the roofs and pointed towers of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate beyond. Walking side by side away from the town, seen from a three-quarter front view at middle distance, Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder), talking eagerly, and Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder), listening politely; between them a small paper bag of fruit sweets from which they both eat. Draw only the people and things named here; no other people.",
+   "check": "말 책·사진은 한스의 말 속에만 있어 그리지 않음.",
+   "src": "»Sie gingen und aßen gemeinsam aus einer Tüte Fruchtbonbons, die sie beim Krämer Iwersen in der Mühlenstraße für zehn Pfennige erstanden hatten. »Du mußt es lesen, Hans, es ist nämlich Don Carlos von Schiller«« »Ja, wir gehen nun also über die Wälle!«",
+   "amb": "wind",
+   "shots": {}
+  },
+  {
+   "id": "tm0106",
+   "ch": 1,
+   "at": 6,
+   "to": 6,
+   "alt": "가로수 길에서 이머탈과 팔짱 끼고 말 이야기를 하는 한스, 한 걸음 떨어져 턱을 다잡는 토니오",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.48
+   ],
+   "s": [
+    [
+     0.81,
+     0.62
+    ],
+    [
+     0.42,
+     0.55
+    ],
+    [
+     0.43,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. The bare tree-lined avenue outside the town gate, a bench at the side of the path. Three boys walking: Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder) has his arm linked through the arm of Erwin Jimmerthal (a boy of fourteen with bow legs and narrow slit eyes, without a satchel, in a plain dark winter coat and cap), the two talking eagerly about riding; a step apart and slightly behind them walks Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder), silent, his chin trembling, his head bowed. The three at middle distance, Tonio on the left, the pair on the right. Draw only the people and things named here; no other people.",
+   "check": "",
+   "src": "»Mit seinen krummen Beinen und Schlitzaugen kam er ihnen, schon ohne Schulmappe, durch die Allee entgegen.« »Hans hatte Jimmerthal untergefaßt und redete mit einer geläufigen Teilnahme« »auch hatte er Mühe, sein Kinn in der Gewalt zu behalten, das beständig ins Zittern geriet« »eine Bank, die am Wege stand«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0107",
+   "ch": 1,
+   "at": 7,
+   "to": 7,
+   "alt": "보리수 광장 저택의 정원 문 앞, 젖고 녹 묻은 손을 맞잡고 작별하는 두 소년",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.26,
+     0.21
+    ],
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.88,
+     0.35
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A winter noon: the winter sun only a poor, milky, dull glow behind layers of cloud, wet and windy, a soft half-frozen hail now and then, slushy ice on the cobbles. The strong damp wind creaks in the bare branches. Hansen's villa on the Lindenplatz: a pretty villa behind a small front garden with a low latticed iron garden gate on hinges, bare lime trees around the square. In front of the latticed garden gate, which is wet and rusty, Hans Hansen at fourteen (an exceptionally handsome, well-built boy, broad in the shoulders and narrow in the hips, with clear, sharp steel-blue eyes and a tuft of straw-blond hair spilling out under a Danish sailor's cap with black ribbons, in a short seaman's pea jacket with the wide blue collar of his sailor suit lying over his shoulders and back, slim legs in black stockings, a school satchel hung over his shoulder) and Tonio Kröger at fourteen (a slim boy with a brunette, sharply cut, southern-looking face, dark, softly shadowed dreamy eyes under rather heavy lids, slightly slanting brows, an unusually soft mouth and chin, in a grey belted overcoat and a round fur cap, a school satchel hung over his shoulder) shake hands in farewell, their clasped hands wet and rust-stained; Hans looks into Tonio's eyes with a sudden look of remorse. Medium view: the two boys and the gate in the middle, the villa behind its front garden. Draw only the people and things named here; no other people.",
+   "check": "",
+   "src": "»Sie hielten ihre Mützen fest und beugten die Köpfe vor dem starken, feuchten Wind, der in dem kahlen Geäst der Bäume knarrte und stöhnte.« »am Lindenplatze, vor Großhändler Hansens Villa« »Ihre Hände, die sich drückten, waren ganz naß und rostig von der Gartenpforte. Als aber Hans in Tonios Augen sah, entstand etwas wie reuiges Besinnen in seinem hübschen Gesicht.«",
+   "amb": "wind",
+   "shots": {}
+  },
+  {
+   "id": "tm0200",
+   "ch": 2,
+   "at": 0,
+   "to": 0,
+   "alt": "가스 샹들리에 불빛 아래, 친구와 이야기하며 웃다가 손을 뒤통수로 가져가는 금발의 잉에",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.65,
+    0.45
+   ],
+   "s": [
+    [
+     0.6,
+     0.12
+    ],
+    [
+     0.88,
+     0.63
+    ],
+    [
+     0.22,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. On the right, in the warm gaslight, Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) talks with a girlfriend (a girl of sixteen in a plain light dress), laughing with her head thrown to one side and lifting her hand to the back of her head so that the white gauze sleeve slides back from her elbow. On the far left, small and in half-shadow by the wall, Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) watches her. Draw only the people and things named here; no other people.",
+   "check": "원전은 ‘어느 저녁’이라고만 함. 바로 뒤 문단이 이 일이 후스테데 영사 부인 댁 응접실에서 일어났다고 하므로 그 응접실로 둠.",
+   "src": "»an einem Abend jedoch sah er sie in einer gewissen Beleuchtung, sah, wie sie im Gespräch mit einer Freundin auf eine gewisse übermütige Art lachend den Kopf zur Seite warf, auf eine gewisse Art ihre Hand … zum Hinterkopfe führte, wobei der weiße Gazeärmel von ihrem Ellenbogen zurückglitt«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0201",
+   "ch": 2,
+   "at": 1,
+   "to": 1,
+   "alt": "그날 밤 불 꺼진 제 방 침대에서 잠들지 못하고 누워 있는 열여섯 살 토니오",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.55
+   ],
+   "s": [
+    [
+     0.69,
+     0.51
+    ],
+    [
+     0.43,
+     0.32
+    ],
+    [
+     0.42,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Late that night in Tonio's dark bedroom in the old Kröger house: a plain room, a narrow bed, faint night light through the window and the dark branches of the old walnut tree outside. Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s), in a plain white nightshirt, lies awake on his back in bed with open eyes, whispering to himself. Seen from the foot of the room, the figure small, the room mostly in deep blue-grey shadow. Draw only the people and things named here; no other people.",
+   "check": "창밖 호두나무는 그의 방 묘사(Kap. 1·2)에서 가져옴. 달·촛불은 원전에 없어 그리지 않음.",
+   "src": "»An diesem Abend nahm er ihr Bild mit fort … konnte nicht einschlafen, weil er das Klingen in ihrer Stimme hörte, versuchte leise, die Betonung nachzuahmen«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0202",
+   "ch": 2,
+   "at": 2,
+   "to": 2,
+   "alt": "가구를 치운 응접실, 물결치듯 걸어가 안주인에게 절하는 발레 교사 크나크 씨와 지켜보는 학생들",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.45,
+    0.5
+   ],
+   "s": [
+    [
+     0.6,
+     0.37
+    ],
+    [
+     0.12,
+     0.32
+    ],
+    [
+     0.52,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes) glides with a springy, swaying, royal step towards the lady of the house (a stately lady in a dark silk dress of the 1880s) and bows, waiting for her hand. Along the wall the young pupils, boys in dark suits and girls in light dresses, stand watching; among them Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) and Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves). Wide view of the room, figures fairly small. Draw only the people and things named here; no other people.",
+   "check": "",
+   "src": "»Er schritt -- und niemand schritt wie er, elastisch, wogend, wiegend, königlich -- auf die Herrin des Hauses zu, verbeugte sich und wartete, daß man ihm die Hand reiche.« »in dem ausgeräumten Salon der Konsulin Husteede«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0203",
+   "ch": 2,
+   "at": 3,
+   "to": 3,
+   "alt": "샹들리에와 벽난로 촛불 아래, 허공으로 솟아 다리를 꼬는 크나크 씨를 넋 잃고 보는 잉에",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.47,
+     0.23
+    ],
+    [
+     0.83,
+     0.34
+    ],
+    [
+     0.15,
+     0.37
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. In the centre Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes) springs suddenly into the air, whirling his legs about each other, coat-tails flying. The pupils stand in a silent half-circle on the talc-strewn floor; among them Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) follows him with a rapt, self-forgetful smile, and a little apart Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) watches with a sceptical frown. Behind the open portières in the next room the mothers and aunts on plush chairs raise their lorgnettes. Wide view. Draw only the people and things named here; no other people.",
+   "check": "촛불은 작게 보이지만 fx 없음(촛불에 장작 소리 금지 원칙, 효과는 넣지 않음).",
+   "src": "»In dem ausgeräumten Salon brannten die Gasflammen des Kronleuchters und die Kerzen auf dem Kamin. Der Boden war mit Talkum bestreut, und in stummem Halbkreise standen die Eleven umher.« »so schnellte er sich plötzlich und ohne zwingenden Grund vom Boden empor, indem er seine Beine mit verwirrender Schnelligkeit in der Luft umeinander wirbelte« »daß Inge Holm … oft mit einem selbstvergessenen Lächeln Herrn Knaaks Bewegungen verfolgte«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0204",
+   "ch": 2,
+   "at": 4,
+   "to": 4,
+   "alt": "카드리유의 네모 안, 마주 서는 잉에와 굳은 토니오, 멀리서 고개 숙여 그를 바라보는 마그달레나",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.78,
+     0.32
+    ],
+    [
+     0.51,
+     0.12
+    ],
+    [
+     0.3,
+     0.23
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. The quadrille is beginning. In the foreground a square of four couples; in it Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) stands stiffly, and Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) has just come gliding across at the hand of a red-haired boy, throwing back her plait as she takes her place opposite him. At an upright piano by the wall a pianist with bony hands (a dry, elderly man in a dark coat) begins to play. To one side, apart from the square, Magdalena Vermehren (a girl of about sixteen with a gentle mouth and large, dark, shining eyes full of earnestness, in a plain light dress) watches Tonio from afar with her head lowered. Draw only the people and things named here; no other people.",
+   "check": "",
+   "src": "»Man übte Quadrille, und zu Tonio Krögers tiefem Erschrecken befand er sich mit Inge Holm in ein und demselben Karree.« »Nun kam sie an der Hand des rotköpfigen Ferdinand Matthiessen gleitend und laufend herbei, warf den Zopf zurück« »Herr Heinzelmann, der Klavierspieler, griff mit seinen knochigen Händen in die Tasten« »und oftmals schaute sie ihn von weitem mit gesenktem Kopfe an«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0205",
+   "ch": 2,
+   "at": 5,
+   "to": 5,
+   "alt": "숙녀들 틈에 끼어 손을 얹고 도는 토니오, 노란 비단 손수건을 휘두르며 질겁한 시늉을 하는 크나크 씨",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.49,
+     0.45
+    ],
+    [
+     0.69,
+     0.24
+    ],
+    [
+     0.44,
+     0.21
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An evening dancing lesson in the cleared drawing room of a wealthy merchant's house of the 1880s, furniture pushed out, a bare parquet floor strewn with talcum, a chandelier of gas flames, candles burning on the mantelpiece, and at one side heavy portières opening onto an adjoining room where mothers and aunts sit on plush chairs with lorgnettes. Middle of the room: four girls join hands in a little wheel (the moulinet des dames), Ingeborg Holm at about sixteen (a cheerful girl with a thick blond plait, long, narrow, laughing blue eyes, a faint saddle of freckles over her nose and a not particularly slender, not particularly fine girl's hand, in a light dress of delicate white stuff with white gauze sleeves) among them, and Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s), head lowered and brows dark, has laid his hand on theirs and is turning with them. Beside them Monsieur François Knaak, the ballet master from Hamburg (a plump, supremely self-assured man in a silky black frock coat clinging to his fat hips, trousers falling in soft folds onto patent-leather shoes trimmed with broad satin bows, brown eyes) strikes a ballet pose of stylised horror and flaps a yellow silk handkerchief to shoo Tonio back. Around them the boys and girls laugh; behind the portières the mothers and aunts laugh too. Draw only the people and things named here; no other people.",
+   "check": "",
+   "src": "»Und Tonio Kröger, mit gesenktem Kopfe und finsteren Brauen, legte seine Hand auf die Hände der vier Damen, auf die Inge Holms« »Herr Knaak fiel in eine Ballettpose, welche ein stilisiertes Entsetzen ausdrückte« »Und er zog sein gelbseidenes Taschentuch und scheuchte Tonio Kröger damit an seinen Platz zurück. Alles lachte«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0206",
+   "ch": 2,
+   "at": 6,
+   "to": 6,
+   "alt": "어두운 복도, 블라인드가 내려진 창 앞에 뒷짐 지고 홀로 선 토니오",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.42,
+    0.5
+   ],
+   "s": [
+    [
+     0.83,
+     0.32
+    ],
+    [
+     0.32,
+     0.2
+    ],
+    [
+     0.62,
+     0.21
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The dim corridor outside the cleared drawing room, the same evening: a long, plain hallway lit only by a strip of warm gaslight from a door left ajar at the far end, through which a maid with a tray of wine-jelly glasses is just passing in. In the foreground Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) stands alone with his hands clasped behind his back, facing a window whose slatted blind is fully lowered, pretending to look out; seen from behind and a little to the side, the figure at middle distance. Draw only the people and things named here; no other people.",
+   "check": "블라인드 너머는 보이지 않아야 함(본문의 요점). 창밖 풍경 금지.",
+   "src": "»Das Folgmädchen klirrte mit einem Teebrett voll Weingeleegläsern zur Tür herein« »Aber Tonio Kröger stahl sich fort, ging heimlich auf den Korridor hinaus und stellte sich dort, die Hände auf dem Rücken, vor ein Fenster mit herabgelassener Jalousie«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0207",
+   "ch": 2,
+   "at": 7,
+   "to": 7,
+   "alt": "식은 제단 앞에 한동안 서 있다가 어깨를 으쓱하고 박공 골목을 홀로 걸어가는 토니오",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.12,
+     0.3
+    ],
+    [
+     0.12,
+     0.12
+    ],
+    [
+     0.47,
+     0.52
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Some time later, ordinary daylight in a steep lane of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate. Tonio Kröger at sixteen (a slim youth with dark hair, a brunette, sharply cut, southern-looking face, dark dreamy eyes under rather heavy lids, slightly slanting brows, a soft mouth and chin, in a plain dark suit with a white collar of the 1880s) walks away alone up the lane, seen from behind at some distance, shoulders just lifted in a shrug, his head tilted a little to one side. Tall narrow gables on both sides, the lane otherwise empty. Draw only the people and things named here; no other people.",
+   "check": "‘제단’은 비유라 그리지 않고, 마지막 문장(어깨를 으쓱하고 제 길을 감)을 그림. 시간·날씨는 원전에 없어 평범한 낮.",
+   "src": "»Aber Tonio Kröger stand noch eine Zeitlang vor dem erkalteten Altar, voll Staunen und Enttäuschung darüber, daß Treue auf Erden unmöglich war. Dann zuckte er die Achseln und ging seiner Wege.«",
+   "amb": "",
+   "shots": {}
+  },
+  {
+   "id": "tm0300",
+   "ch": 3,
+   "at": 0,
+   "to": 6,
+   "alt": "잿빛 옛 크뢰거 저택이 선 가파른 골목, 휘파람을 불며 고개를 기울이고 걸어 나가는 젊은 토니오",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "s": [
+    [
+     0.88,
+     0.2
+    ],
+    [
+     0.12,
+     0.65
+    ],
+    [
+     0.19,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Years later, plain grey daylight. the Kröger house: a tall, grey, solemn old gabled merchant house standing hemmed in by its neighbours in a steep lane, its gable rising above theirs, seen from below in the steep lane of the narrow old northern merchant town: steep, damp lanes of tall narrow gabled houses, pointed church towers above the roofs, a harbour on a murky river with masts and chimneys of ships, an old squat town gate. Walking away down the lane in the foreground, seen from behind at middle distance, Tonio Kröger at about twenty (a slim young man with dark hair, a brunette, sharply cut, southern-looking face, slightly slanting brows, a soft mouth and chin, in a plain dark suit and hat of the 1890s), going a little carelessly and unevenly, whistling to himself, his head tilted to one side, looking into the distance. Draw only the people and things named here; no other people.",
+   "check": "‘매물’ 표지는 글자라 그리지 않음.",
+   "src": "»Er ging den Weg, den er gehen mußte, ein wenig nachlässig und ungleichmäßig, vor sich hinpfeifend, mit seitwärts geneigtem Kopfe ins Weite blickend« »Das große Krögersche Haus stand mitsamt seiner würdigen Geschichte zum Verkaufe«",
+   "amb": "",
+   "shots": {}
+  }
+ ]
+}
