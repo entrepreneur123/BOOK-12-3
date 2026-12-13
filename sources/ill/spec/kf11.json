@@ -24,7 +24,7 @@
   "to": 1,
   "alt": "등불을 든 하녀와 의사, 부서질 듯 낡은 돼지우리 문틈으로 흐린 등불과 온기가 새어 나온다",
   "tr": "push",
-  "fx": "",
+  "fx": "snow",
   "f": [
    0.5,
    0.45
@@ -35,7 +35,7 @@
   "check": "",
   "w": 1280,
   "h": 853,
-  "amb": ""
+  "amb": "wind"
  },
  {
   "id": "kf1102",
@@ -43,18 +43,23 @@
   "to": 3,
   "alt": "좁은 문구멍을 비집고 나와 김을 뿜으며 우뚝 선 말 두 마리",
   "tr": "slide",
-  "fx": "",
+  "fx": "snow",
   "f": [
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.69,
+    0.88
+   ]
+  ],
   "live": [],
   "scene": "A snowy farmyard at night lit by a lantern: two huge, strong-flanked horses with well-shaped heads, steaming in the cold have squeezed out of a low pigsty door and now stand tall, their bodies steaming; the groom (a strange man with an open, blue-eyed face, in rough stable clothes) stands between them; Rosa (a young servant girl in a plain dress and apron) hurries away toward the house holding her cheek; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) watches. Snow falling.",
   "check": "",
   "w": 1280,
   "h": 853,
-  "amb": ""
+  "amb": "wind"
  },
  {
   "id": "kf1104",

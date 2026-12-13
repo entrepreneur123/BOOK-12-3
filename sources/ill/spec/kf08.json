@@ -3,16 +3,21 @@
   "id": "kf0800",
   "at": 0,
   "to": 1,
-  "alt": "저녁마다 열린 문 너머로 보이는 불 켜진 식탁, 어두운 방에서 바라본 거실",
+  "alt": "어두운 방에서 열린 문 너머로 바라본 불 켜진 거실, 저녁 식탁의 식구들",
   "tr": "dark",
   "fx": "",
   "f": [
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.56,
+    0.27
+   ]
+  ],
   "live": [],
-  "scene": "View from inside a dark bedroom through an open door into a lamp-lit living room: the family table glowing with light in the distance. The bedroom foreground is in deep shadow. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+  "scene": "View from inside a dark bedroom through an open door into a lamp-lit living room: the family table glowing with light in the distance, with small figures of an old man dozing in an armchair and two women sewing and writing at the table. The bedroom foreground is in deep shadow. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
   "check": "",
   "w": 1280,
   "h": 853,

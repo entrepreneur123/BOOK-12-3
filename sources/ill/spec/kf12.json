@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.26,
+    0.71
+   ]
+  ],
   "live": [],
   "scene": "A cramped peasant sickroom by candlelight with a smoking stove: the boy (a thin youth without a shirt, sitting up from under a feather quilt) in a bed under a feather quilt; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) stands at the bedside with his bag open; at each of the two small windows a horse's head has pushed in from outside, looking at the patient; the parents stand bent forward. ",
   "check": "",
@@ -81,17 +86,22 @@
   "to": 6,
   "alt": "눈의 황무지를 늙은이처럼 느릿느릿 지나가는 말과 마차, 마차 뒤에 매달린 털외투",
   "tr": "dark",
-  "fx": "snow",
+  "fx": "",
   "f": [
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.88,
+    0.38
+   ]
+  ],
   "live": [],
   "scene": "A vast snowy waste at night under a dark sky: two huge, strong-flanked horses with well-shaped heads, steaming in the cold plod slowly like old men, loosely harnessed, the carriage straying behind with a fur coat hanging from a hook at its back trailing in the snow; the old bearded doctor, unclothed, seen from behind and far away, small in the snow, his fur coat trailing from the back of the cart. Far behind, tiny figures of children by a lit house.",
   "check": "",
   "w": 1280,
   "h": 853,
-  "amb": "wind"
+  "amb": ""
  }
 ]

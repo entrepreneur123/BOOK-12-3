@@ -1,0 +1,1407 @@
+{
+ "_note": "본문 장면에 맞춰 그린 삽화의 명세.",
+ "partial": {},
+ "pics": [
+  {
+   "id": "kf0100",
+   "ch": 1,
+   "at": 0,
+   "to": 0,
+   "alt": "비 오는 새벽, 흐트러진 이불이 덮인 좁은 침대. 그 아래 무엇이 있는지는 보이지 않는다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early grey morning in Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors. The narrow bed in the foreground with the blanket heaped high over a large hidden shape and about to slide off; nothing beneath it is visible. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0101",
+   "ch": 1,
+   "at": 1,
+   "to": 1,
+   "alt": "탁자 위 풀어 헤친 옷감 견본, 그 위 벽의 금빛 액자 속 모피 귀부인 그림",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: close view of the table with unpacked bolts and swatches of cloth samples, and above it on the wall the small picture in a gilt frame of a lady sitting upright in a fur hat and fur boa holding a heavy fur muff towards the viewer. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No other people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0102",
+   "ch": 1,
+   "at": 2,
+   "to": 2,
+   "alt": "흐린 아침, 빗방울이 창틀 함석판을 두드리는 그레고르 방의 창문",
+   "tr": "fade",
+   "fx": "rain",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The single window of Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors on a dull rainy morning, raindrops striking the tin sill outside, the narrow street beyond grey. Seen from low down near the bed. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": "rain"
+  },
+  {
+   "id": "kf0103",
+   "ch": 1,
+   "at": 3,
+   "to": 4,
+   "alt": "기차역 플랫폼과 여관방, 날마다 길 위에 있는 외판원의 삶을 떠올리는 장면",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.12,
+     0.77
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A memory picture: a small provincial railway platform at dawn with a waiting train and a lone travelling salesman in a bowler hat and overcoat carrying a heavy sample case, seen from behind and far away. Bleak, early light. Only this one man.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0105",
+   "ch": 1,
+   "at": 5,
+   "to": 5,
+   "alt": "장롱 위에서 째깍거리는 자명종, 바늘은 여섯 시 반을 넘어가고 있다",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close view of a plain old alarm clock with two bells standing on top of a wooden wardrobe chest in Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, its hands showing about half past six. Grey morning light. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0106",
+   "ch": 1,
+   "at": 6,
+   "to": 7,
+   "alt": "어둑한 복도 쪽에서 본 그레고르 방의 닫힌 문, 문 앞에서 조심스럽게 두드리는 어머니",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dim hallway of a middle-class flat of about 1912: a closed wooden bedroom door; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) stands close to it and knocks gently with one knuckle, her head bowed to listen. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the mother.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0200",
+   "ch": 2,
+   "at": 0,
+   "to": 1,
+   "alt": "침대 가장자리에서 반쯤 흘러내린 이불, 어둑한 방 안",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.71,
+     0.8
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, morning: the bed seen from the floor, the blanket thrown back and half slid down over the edge, a dark heavy shape hidden in shadow on the mattress with nothing of it clearly visible. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0202",
+   "ch": 2,
+   "at": 2,
+   "to": 2,
+   "alt": "좁은 길 건너편마저 가린 아침 안개, 창밖으로 희미한 건물",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "View out of the window of Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: thick morning fog filling a narrow city street so that the building opposite is only a faint grey shape. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0203",
+   "ch": 2,
+   "at": 3,
+   "to": 3,
+   "alt": "침대에서 반쯤 밀려 나온 무거운 이불 더미와 그 아래 양탄자",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: low view of the rug beside the bed and the heavy blanket bulging over the edge of the mattress, about to tip over; the shape beneath stays hidden. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0204",
+   "ch": 2,
+   "at": 4,
+   "to": 4,
+   "alt": "현관문을 여는 하녀와, 문간에 들어서는 외투 차림의 지배인",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The entrance hall of a middle-class flat of about 1912: a young maid in an apron opens the front door with firm steps, and the chief clerk (a gentleman in a dark overcoat and patent-leather boots) steps in from the stairwell, raising his hat. Morning.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0205",
+   "ch": 2,
+   "at": 5,
+   "to": 6,
+   "alt": "거실에서 그레고르 방의 닫힌 문을 바라보는 지배인과 부모",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.14,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room of the Samsa family's flat: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) stands near a closed side door with his hat in hand, while Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) and Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) stand beside him anxiously looking at the door. Breakfast dishes on the table behind them. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0207",
+   "ch": 2,
+   "at": 7,
+   "to": 7,
+   "alt": "다른 쪽 옆방, 닫힌 문 앞에서 잠옷 차림으로 흐느끼는 누이",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small bedroom next to Gregor's room: Grete (a slender girl of seventeen in a plain dark dress of about 1912), still in her nightgown with a shawl, stands at the closed connecting door and weeps into her hands. Early morning light. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only Grete.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0300",
+   "ch": 3,
+   "at": 0,
+   "to": 1,
+   "alt": "닫힌 문을 향해 목소리를 높이는 지배인",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.7,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) stands at a closed door, speaking loudly at it with one hand raised, his face stern. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the clerk.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0302",
+   "ch": 3,
+   "at": 2,
+   "to": 3,
+   "alt": "외투를 걸치며 현관으로 달려 나가는 두 처녀, 활짝 열린 채 남은 현관문",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.56,
+     0.7
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The entrance hall: Grete (a slender girl of seventeen in a plain dark dress of about 1912) and a young maid in an apron run out through the front door in a rush of skirts, the door left wide open behind them onto the stairwell. Morning.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0304",
+   "ch": 3,
+   "at": 4,
+   "to": 6,
+   "alt": "안쪽에서 열쇠가 돌아가는 문 자물쇠, 열쇠 밑으로 갈색 물이 방울져 떨어진다",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.45,
+     0.88
+    ],
+    [
+     0.59,
+     0.35
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Close view of an old door lock with a large key in it, seen from inside a dim bedroom; the key is half turned and a few brown drops run down from it to the floorboards. Nothing else of whoever is turning it is visible. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0307",
+   "ch": 3,
+   "at": 7,
+   "to": 7,
+   "alt": "문이 열린 순간, 입을 손으로 누르며 뒷걸음질하는 지배인과 치마 속에 주저앉는 어머니, 두 손으로 눈을 가리고 우는 아버지",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room seen from the doorway of a dark bedroom: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) presses his hand to his open mouth and backs away; Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts) sinks down amid her spreading skirts with her face bowed to her chest; Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) covers his eyes with both hands and weeps. Grey morning light. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet; the viewer only looks out of the dark doorway.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0400",
+   "ch": 4,
+   "at": 0,
+   "to": 0,
+   "alt": "비 내리는 창밖으로 보이는 길 건너 잿빛 병원 건물과, 아침 식탁, 벽의 소위 사진",
+   "tr": "fade",
+   "fx": "rain",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The Samsa living room: a breakfast table crowded with dishes, on the far wall a framed photograph of a young lieutenant with his hand on his sword, and through the window a long grey-black hospital building across the street with regular windows, big single raindrops falling. No people. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": "rain"
+  },
+  {
+   "id": "kf0401",
+   "ch": 4,
+   "at": 1,
+   "to": 2,
+   "alt": "경련하는 어깨 너머로 돌아보며 계단 난간을 붙드는 지배인",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.36,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The landing outside the flat: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) clings to the stair banister with both hands, looking back over his twitching shoulder with lips drawn back, about to flee down the stairs. His hat and overcoat are not on him. Only the clerk.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0403",
+   "ch": 4,
+   "at": 3,
+   "to": 3,
+   "alt": "엎어진 커피 주전자에서 양탄자로 쏟아지는 커피, 식탁 곁에서 놀라 물러서는 어머니",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room: Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts) has sat down on the edge of the laid breakfast table in fright, a large coffee pot knocked over beside her pouring coffee onto the carpet. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the mother.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0404",
+   "ch": 4,
+   "at": 4,
+   "to": 4,
+   "alt": "지팡이와 신문을 휘두르며 발을 구르는 아버지, 열린 창으로 바람이 들이쳐 커튼과 신문지가 날린다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room in a gust of wind: Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) stamps his feet and brandishes a walking stick in his right hand and a big newspaper in his left, driving something toward a half-open bedroom door (only darkness is visible in the doorway). Behind him Mrs Samsa (a frail elderly woman with her hair still loose and standing up from the night, in long dark skirts) leans far out of an open window with her face in her hands; curtains fly, newspapers sweep across the floor. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "kf0500",
+   "ch": 5,
+   "at": 0,
+   "to": 0,
+   "alt": "해 질 녘, 전차 불빛이 천장에 창백하게 어린 어두운 방과 문가의 우유 그릇",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dusk in Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: pale light from the electric tram outside lies here and there on the ceiling and the tops of the furniture, while the floor is dark; by the door stands a bowl of milk with pieces of white bread floating in it. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0501",
+   "ch": 5,
+   "at": 1,
+   "to": 1,
+   "alt": "밤, 문틈으로 가스등 불빛이 새어 나오는 조용한 거실 쪽 문",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night, seen from inside a dark bedroom: the door to the living room stands ajar a crack and warm gaslight shows through it; the bedroom is dark, a sofa against the wall with deep shadow beneath it. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0502",
+   "ch": 5,
+   "at": 2,
+   "to": 3,
+   "alt": "헌 신문지 위에 갖가지 음식을 펼쳐 놓고 발끝으로 물러나는 누이",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.24,
+     0.74
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early morning in Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: Grete (a slender girl of seventeen in a plain dark dress of about 1912), almost dressed, tiptoes backwards toward the door; on the floor she has spread an old newspaper with a selection of food: half-rotten vegetables, bones with congealed white sauce, a few raisins and almonds, a piece of cheese, slices of bread, and a bowl of water. The space under the sofa is in deep shadow. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0504",
+   "ch": 5,
+   "at": 4,
+   "to": 4,
+   "alt": "저녁 식탁에서 작은 금고를 열고 서류를 꺼내 설명하는 아버지와 듣는 어머니와 누이",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room by lamplight: Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) sits at the table with a small iron cash box open in front of him, taking out papers and a notebook; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress of about 1912) listen across the table. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0505",
+   "ch": 5,
+   "at": 5,
+   "to": 5,
+   "alt": "지난 시절, 식탁 위에 돈을 내려놓는 젊은 외판원과 놀라 기뻐하는 식구들",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A memory picture of better days: in a lamp-lit dining room a young travelling salesman in a suit lays banknotes and coins on the table, while Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) and Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and a young girl look on surprised and pleased. The young man is seen from behind.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0506",
+   "ch": 5,
+   "at": 6,
+   "to": 6,
+   "alt": "바이올린을 켜는 누이의 옛 모습, 음악원을 꿈꾸던 시절",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A quiet memory picture: Grete (a slender girl of seventeen in a plain dark dress of about 1912) plays the violin by a window in a modest parlour, her face turned to the side, absorbed. Soft daylight. Only Grete.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0600",
+   "ch": 6,
+   "at": 0,
+   "to": 0,
+   "alt": "창가로 밀어 둔 의자와 열린 안쪽 창문, 창밖은 잿빛 하늘과 땅이 섞인 황무지처럼 흐릿하다",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: an armchair pushed against the window sill, the inner window left open; outside, everything is a blur in which grey sky and grey earth merge like a wasteland, the street barely to be guessed. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0601",
+   "ch": 6,
+   "at": 1,
+   "to": 1,
+   "alt": "소파 위로 늘어뜨린 홑이불, 그 아래는 완전히 가려져 있다",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: the sofa entirely covered by a white bed sheet draped down to the floor in folds, so that whatever is underneath is completely hidden. A bowl on the floor. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0602",
+   "ch": 6,
+   "at": 2,
+   "to": 2,
+   "alt": "“그 애한테 가게 해 줘요” — 닫힌 문 앞에서 아버지와 누이에게 붙들린 어머니",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The hallway outside a closed bedroom door: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) struggles toward the door with outstretched arm, held back by Mr Samsa (a heavy, tired old man with untidy white hair, in a worn dressing gown) and Grete (a slender girl of seventeen in a plain dark dress of about 1912). Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0603",
+   "ch": 6,
+   "at": 3,
+   "to": 4,
+   "alt": "빈 벽 앞에서 무거운 장롱을 힘겹게 미는 어머니와 누이",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.67,
+     0.41
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, the furniture half cleared: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress of about 1912) push a heavy old wardrobe chest across the floor, bent and straining; the walls behind them are bare; the sofa is covered with a white sheet. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0605",
+   "ch": 6,
+   "at": 5,
+   "to": 5,
+   "alt": "반쯤 비워진 방, 홀로 남은 낡은 책상",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, nearly emptied: an old worn writing desk stands alone in the middle of the bare floor, scratched from years of homework; marks on the floor where furniture stood; on the bare wall the small gilt-framed picture of the lady in furs. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0606",
+   "ch": 6,
+   "at": 6,
+   "to": 6,
+   "alt": "꽃무늬 벽지 위 금빛 액자 쪽을 보고 비명을 지르며 소파로 쓰러지는 어머니, 주먹을 치켜든 누이",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) falls with outstretched arms across the sheet-covered sofa in a faint; Grete (a slender girl of seventeen in a plain dark dress of about 1912) turns toward the flowered wallpaper with a raised fist and a fierce look. The wall and the picture they look at are out of frame. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0700",
+   "ch": 7,
+   "at": 0,
+   "to": 0,
+   "alt": "깨진 약병이 흩어진 바닥, 병을 한 아름 안고 달려가는 누이의 뒷모습",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room: on the floor a broken medicine bottle and a spreading puddle; Grete (a slender girl of seventeen in a plain dark dress of about 1912) runs away toward a side room with her arms full of small bottles, seen from behind, slamming the door with her foot. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0701",
+   "ch": 7,
+   "at": 1,
+   "to": 2,
+   "alt": "현관에 들어선 아버지, 금단추 달린 빳빳한 푸른 은행 사환 제복",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.76,
+     0.76
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The entrance hall: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), cap in hand, has just come in; Grete (a slender girl of seventeen in a plain dark dress of about 1912) presses her face against his chest. He looks past her into the flat with a set jaw. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0703",
+   "ch": 7,
+   "at": 3,
+   "to": 4,
+   "alt": "찬장 과일 그릇에서 꺼낸 작고 빨간 사과를 던지는 아버지, 바닥을 구르는 사과들",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.21,
+     0.77
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), his pockets bulging, throws small red apples one after another toward the lower edge of the picture; several little red apples roll and knock together on the floor. Behind him a sideboard with an empty fruit bowl, and a doorway where Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) in her white petticoat rushes in with loose skirts slipping down, Grete (a slender girl of seventeen in a plain dark dress of about 1912) screaming behind her. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet; the target is outside the picture.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0800",
+   "ch": 8,
+   "at": 0,
+   "to": 1,
+   "alt": "어두운 방에서 열린 문 너머로 바라본 불 켜진 거실, 저녁 식탁의 식구들",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.56,
+     0.27
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "View from inside a dark bedroom through an open door into a lamp-lit living room: the family table glowing with light in the distance, with small figures of an old man dozing in an armchair and two women sewing and writing at the table. The bedroom foreground is in deep shadow. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0802",
+   "ch": 8,
+   "at": 2,
+   "to": 2,
+   "alt": "제복 차림으로 의자에서 조는 아버지, 등불 쪽으로 몸을 굽혀 바느질하는 어머니, 공부하는 누이",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room by lamplight: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), his uniform stained, dozes fully dressed in an armchair; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) bends close to the lamp sewing fine white linen; Grete (a slender girl of seventeen in a plain dark dress of about 1912) writes in a notebook learning shorthand. Quiet evening.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0803",
+   "ch": 8,
+   "at": 3,
+   "to": 3,
+   "alt": "아침에 찾아와 가장 힘든 집안일을 하는 크고 뼈대 굵은 파출부",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The kitchen of the flat in the morning: the charwoman (a huge, bony old widow with white hair fluttering round her head) carries a heavy bucket of water. Only the charwoman.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0804",
+   "ch": 8,
+   "at": 4,
+   "to": 4,
+   "alt": "뺨을 맞대고 앉은 어머니와 누이, 그레고르의 방을 가리키는 손",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room late in the evening: Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress of about 1912) sit close together cheek to cheek at the table, their work laid aside; the mother points toward a half-open dark door. Lamplight. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0805",
+   "ch": 8,
+   "at": 5,
+   "to": 5,
+   "alt": "문간에서 빼꼼 들여다보며 부르는 파출부",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A doorway into a dark, dusty bedroom: the charwoman (a huge, bony old widow with white hair fluttering round her head) leans in, holding the door ajar, calling out with a broad grin. Streaks of dirt run along the walls. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0806",
+   "ch": 8,
+   "at": 6,
+   "to": 6,
+   "alt": "잡동사니와 재 상자, 쓰레기 상자가 쌓인 어두운 방",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside Gregor's room: a small, plain bedroom of about 1912 with a narrow bed, a wardrobe chest, a writing desk, a sofa, a table with unpacked bolts of cloth samples, a small picture in a gilt frame of a lady in a fur hat and fur boa holding up a heavy fur muff, an alarm clock on the chest, one window, and three doors, now turned into a storeroom: unwanted furniture, boxes, an ash bin and a rubbish bin piled up everywhere, dust balls on the floor, the window dim. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0900",
+   "ch": 9,
+   "at": 0,
+   "to": 0,
+   "alt": "식탁 윗자리에 앉아 저녁을 먹는 수염 난 세 하숙인, 고기 접시를 내오는 어머니와 누이",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room in the evening: three serious gentlemen with full beards, in dark suits sit at the head of the dining table with napkins tucked in; the middle one cuts a piece of meat on the serving dish to test it. Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) brings the platter of meat and Grete (a slender girl of seventeen in a plain dark dress of about 1912) a dish of steaming potatoes. Lamplight.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0901",
+   "ch": 9,
+   "at": 1,
+   "to": 2,
+   "alt": "거실에서 악보대 앞에 서서 바이올린을 켜는 누이, 창가로 물러나 시가를 피우는 하숙인들",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.48,
+     0.49
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room: Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) plays the violin at a music stand, her head tilted to one side, following the notes sadly and attentively; Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) leans against the door with his hand between two buttons of his coat; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) sits apart in a corner; by the window three serious gentlemen with full beards, in dark suits stand with their heads lowered, blowing cigar smoke up toward the ceiling. Lamplight. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0903",
+   "ch": 9,
+   "at": 3,
+   "to": 3,
+   "alt": "집게손가락으로 바닥 쪽을 가리키는 가운데 신사, 멎은 바이올린",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room: the middle one of three serious gentlemen with full beards, in dark suits points with his forefinger at something low on the floor outside the picture; Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) has stopped playing, violin and bow hanging; Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) hurries to block the lodgers' view with spread arms. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0904",
+   "ch": 9,
+   "at": 4,
+   "to": 4,
+   "alt": "식탁을 손으로 치며 말하는 누이, 의자에 앉은 아버지와 숨이 가쁜 어머니",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room after the lodgers have gone: Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) strikes the table with her hand as she speaks, tears on her face; Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) sits slumped in his armchair turning his cap among the dirty plates; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) coughs into her hand, the violin fallen from her lap to the floor. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0905",
+   "ch": 9,
+   "at": 5,
+   "to": 5,
+   "alt": "다급히 닫혀 잠기는 방문, 문 앞에서 열쇠를 돌리는 누이",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room side of a bedroom door: Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) has just slammed the door shut and turns the key in the lock, leaning on it, looking back toward her parents. The other side of the door is not shown. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf0906",
+   "ch": 9,
+   "at": 6,
+   "to": 6,
+   "alt": "새벽, 창밖이 밝아 오기 시작하는 어두운 방",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Before dawn in the cluttered dark room: the first grey light begins to show in the window; the floor is in deep shadow among boxes and dust. A distant church tower is faintly seen through the window. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. No people.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1000",
+   "ch": 10,
+   "at": 0,
+   "to": 1,
+   "alt": "이른 아침, 긴 빗자루를 든 채 문간에서 침실 쪽으로 외치는 파출부",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.79,
+     0.48
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Early morning in the hallway: the charwoman (a huge, bony old widow with white hair fluttering round her head) with a long broom in her hand calls loudly through an open bedroom door into the darkness; beyond it, in a dark bedroom, an old couple sit up in their bed in nightclothes, startled. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1002",
+   "ch": 10,
+   "at": 2,
+   "to": 2,
+   "alt": "활짝 연 창으로 삼월 말의 아침 빛이 드는 방, 창가의 파출부",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The cluttered room in early morning: the charwoman (a huge, bony old widow with white hair fluttering round her head) has thrown the window wide open and fresh late-March air and pale sunlight come in; the floor in the foreground is out of the picture. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1003",
+   "ch": 10,
+   "at": 3,
+   "to": 3,
+   "alt": "계단을 내려가는 세 하숙인을 난간에서 내려다보는 잠자 가족, 고기 쟁반을 인 푸줏간 직공",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A tall stairwell seen from the top landing: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting) with Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) on one arm and Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) on the other leans on the banister watching three serious gentlemen with full beards, in dark suits in hats walk slowly down the long stairs; a butcher's boy with a tray on his head climbs up proudly past them.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1004",
+   "ch": 10,
+   "at": 4,
+   "to": 4,
+   "alt": "식탁에 앉아 결근 편지를 쓰는 세 식구, 문간에 선 깃털 모자의 파출부",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The living room in morning light: Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar) sit at the table writing letters; at the door stands the charwoman (a huge, bony old widow with white hair, wearing a hat with a small upright ostrich feather), smiling as if she had great news. ",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1005",
+   "ch": 10,
+   "at": 5,
+   "to": 6,
+   "alt": "따뜻한 햇살이 가득한 빈 전차 칸, 기지개를 켜는 딸과 그를 바라보는 부모",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.2,
+     0.76
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Inside an old electric tramcar of about 1912 riding out of the city into the open country in warm spring sunshine: the car is empty except for Mr Samsa (a heavy old man standing very upright in a tight blue bank-messenger's uniform with gold buttons and a high stiff collar, with a heavy double chin, bushy eyebrows, dark eyes and white hair combed flat with a precise shining parting), Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) and Grete (a slender girl of seventeen in a plain dark dress, her neck bare without ribbon or collar); the daughter has stood up first and stretches her young body, while her parents look at her. Sunlit fields through the windows.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1100",
+   "ch": 11,
+   "at": 0,
+   "to": 0,
+   "alt": "눈보라 치는 밤, 털외투를 입고 왕진 가방을 든 채 마당에 서 있는 늙은 의사와 말 없는 가벼운 마차",
+   "tr": "dark",
+   "fx": "snow",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A snowstorm at night in a farmyard: the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) stands still beside a light, high-wheeled two-wheeled carriage that has no horse, snow piling on him. Dark. Only the doctor.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "kf1101",
+   "ch": 11,
+   "at": 1,
+   "to": 1,
+   "alt": "등불을 든 하녀와 의사, 부서질 듯 낡은 돼지우리 문틈으로 흐린 등불과 온기가 새어 나온다",
+   "tr": "push",
+   "fx": "snow",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A snowy farmyard at night: Rosa (a young servant girl in a plain dress and apron) with a lantern and the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) beside a low, broken-down old pigsty whose rickety door swings open; inside a dim stable lantern hangs on a rope, and the groom (a strange man with an open, blue-eyed face, in rough stable clothes) crawls out on all fours. Snow falling.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "kf1102",
+   "ch": 11,
+   "at": 2,
+   "to": 3,
+   "alt": "좁은 문구멍을 비집고 나와 김을 뿜으며 우뚝 선 말 두 마리",
+   "tr": "slide",
+   "fx": "snow",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.69,
+     0.88
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A snowy farmyard at night lit by a lantern: two huge, strong-flanked horses with well-shaped heads, steaming in the cold have squeezed out of a low pigsty door and now stand tall, their bodies steaming; the groom (a strange man with an open, blue-eyed face, in rough stable clothes) stands between them; Rosa (a young servant girl in a plain dress and apron) hurries away toward the house holding her cheek; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) watches. Snow falling.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "kf1104",
+   "ch": 11,
+   "at": 4,
+   "to": 4,
+   "alt": "눈 속으로 물살에 휩쓸리듯 끌려가는 마차, 뒤에 남은 불 꺼진 집",
+   "tr": "dark",
+   "fx": "snow",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A snowy night: a light carriage drawn by two huge, strong-flanked horses with well-shaped heads, steaming in the cold is torn away into the swirling snow like wood in a current, the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) in it; behind, a small house with all its windows dark and its door broken open. No other people visible.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "kf1105",
+   "ch": 11,
+   "at": 5,
+   "to": 5,
+   "alt": "달빛 아래 조용히 선 말들과 환자의 집, 마차에서 내려지는 의사",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Moonlight on snow in front of a poor farmhouse: two huge, strong-flanked horses with well-shaped heads, steaming in the cold stand calm; the boy's parents and his sister, peasants of about 1912 in plain clothes, help the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) down from the carriage. The snow has stopped.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1200",
+   "ch": 12,
+   "at": 0,
+   "to": 1,
+   "alt": "연기 나는 화덕이 있는 좁은 병실, 창마다 머리를 들이민 말 두 마리",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.26,
+     0.71
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A cramped peasant sickroom by candlelight with a smoking stove: the boy (a thin youth without a shirt, sitting up from under a feather quilt) in a bed under a feather quilt; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) stands at the bedside with his bag open; at each of the two small windows a horse's head has pushed in from outside, looking at the patient; the parents stand bent forward. ",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1202",
+   "ch": 12,
+   "at": 2,
+   "to": 2,
+   "alt": "피에 젖은 수건을 흔드는 누이, 가방을 닫으려다 멈칫하는 의사",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The sickroom by candlelight: the patient's sister, a peasant girl, waves a towel stained dark; the mother bites her lips in tears; the doctor (an old country doctor with a beard, wrapped in a heavy fur coat, holding a leather instrument bag) pauses with his hand on his bag and looks back at the bed, where the boy (a thin youth without a shirt, sitting up from under a feather quilt) lies smiling faintly under the quilt. No wound is shown.",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1203",
+   "ch": 12,
+   "at": 3,
+   "to": 3,
+   "alt": "집 앞에서 교사를 앞세우고 노래하는 학교 합창단, 달빛",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Outside the farmhouse in moonlight and snow: a school choir of village children with their teacher at the front stands singing a very simple tune; the open door of the house glows with candlelight. ",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1204",
+   "ch": 12,
+   "at": 4,
+   "to": 4,
+   "alt": "구름이 달을 가린 밤, 창문 구멍에 그림자처럼 흔들리는 말들의 머리",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The dark sickroom at night: clouds cover the moon; the shadowy heads of two horses sway in the window openings; a bed by the wall where an old bearded man and a thin youth lie side by side under one quilt, their faces turned away. ",
+   "check": "",
+   "amb": ""
+  },
+  {
+   "id": "kf1205",
+   "ch": 12,
+   "at": 5,
+   "to": 6,
+   "alt": "눈의 황무지를 늙은이처럼 느릿느릿 지나가는 말과 마차, 마차 뒤에 매달린 털외투",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.88,
+     0.38
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A vast snowy waste at night under a dark sky: two huge, strong-flanked horses with well-shaped heads, steaming in the cold plod slowly like old men, loosely harnessed, the carriage straying behind with a fur coat hanging from a hook at its back trailing in the snow; the old bearded doctor, unclothed, seen from behind and far away, small in the snow, his fur coat trailing from the back of the cart. Far behind, tiny figures of children by a lit house.",
+   "check": "",
+   "amb": ""
+  }
+ ]
+}

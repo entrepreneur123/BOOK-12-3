@@ -2,7 +2,7 @@
  {
   "id": "kf0300",
   "at": 0,
-  "to": 0,
+  "to": 1,
   "alt": "닫힌 문을 향해 목소리를 높이는 지배인",
   "tr": "push",
   "fx": "",
@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.7,
+    0.88
+   ]
+  ],
   "live": [],
   "scene": "The living room: the chief clerk (a gentleman in a dark overcoat and patent-leather boots) stands at a closed door, speaking loudly at it with one hand raised, his face stern. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the clerk.",
   "check": "",
@@ -29,7 +34,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.56,
+    0.7
+   ]
+  ],
   "live": [],
   "scene": "The entrance hall: Grete (a slender girl of seventeen in a plain dark dress of about 1912) and a young maid in an apron run out through the front door in a rush of skirts, the door left wide open behind them onto the stairwell. Morning.",
   "check": "",
@@ -48,7 +58,16 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.45,
+    0.88
+   ],
+   [
+    0.59,
+    0.35
+   ]
+  ],
   "live": [],
   "scene": "Close view of an old door lock with a large key in it, seen from inside a dim bedroom; the key is half turned and a few brown drops run down from it to the floorboards. Nothing else of whoever is turning it is visible. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet.",
   "check": "",

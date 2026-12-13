@@ -67,7 +67,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.12,
+    0.77
+   ]
+  ],
   "live": [],
   "scene": "A memory picture: a small provincial railway platform at dawn with a waiting train and a lone travelling salesman in a bowler hat and overcoat carrying a heavy sample case, seen from behind and far away. Bleak, early light. Only this one man.",
   "check": "",
@@ -105,7 +110,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.86,
+    0.12
+   ]
+  ],
   "live": [],
   "scene": "A dim hallway of a middle-class flat of about 1912: a closed wooden bedroom door; Mrs Samsa (a frail elderly woman who is short of breath, in a long dark skirt and a plain high-necked blouse of about 1912) stands close to it and knocks gently with one knuckle, her head bowed to listen. Gregor himself is never shown: no insect, no beetle, no bug, no creature, no legs or antennae anywhere in the picture; at most a dark, shapeless shadow in the gloom or a lump hidden under a sheet. Only the mother.",
   "check": "",
