@@ -1519,6 +1519,168 @@
    "note": "kf1101·kf1102의 얼굴이 작아 알아볼 수 없어 초상 없음"
   }
  ],
+ "huck": [
+  {
+   "n": "허클베리 핀",
+   "img": "img/cast/hf00.webp",
+   "from": "hf0201",
+   "crop": [
+    360,
+    379,
+    140
+   ]
+  },
+  {
+   "n": "톰 소여",
+   "img": "img/cast/hf01.webp",
+   "from": "hf0107",
+   "crop": [
+    118,
+    351,
+    127
+   ]
+  },
+  {
+   "n": "더글러스 과부댁",
+   "img": "img/cast/hf02.webp",
+   "from": "hf0102",
+   "crop": [
+    343,
+    251,
+    176
+   ]
+  },
+  {
+   "n": "왓슨 아줌마",
+   "img": "img/cast/hf03.webp",
+   "from": "hf0103",
+   "crop": [
+    418,
+    19,
+    223
+   ]
+  },
+  {
+   "n": "짐",
+   "img": "img/cast/hf04.webp",
+   "from": "hf0705",
+   "crop": [
+    633,
+    150,
+    215
+   ]
+  },
+  {
+   "n": "대처 판사",
+   "img": "img/cast/hf05.webp",
+   "from": "hf0207",
+   "crop": [
+    230,
+    131,
+    275
+   ]
+  },
+  {
+   "n": "팹",
+   "img": "img/cast/hf07.webp",
+   "from": "hf0306",
+   "crop": [
+    208,
+    123,
+    202
+   ]
+  },
+  {
+   "n": "새 판사",
+   "img": "img/cast/hf08.webp",
+   "from": "hf0302",
+   "crop": [
+    558,
+    172,
+    145
+   ]
+  },
+  {
+   "n": "폴리 이모",
+   "img": "img/cast/hf09.webp",
+   "from": "hf1405",
+   "crop": [
+    1042,
+    114,
+    179
+   ]
+  },
+  {
+   "n": "주디스 로프터스",
+   "img": "img/cast/hf10.webp",
+   "from": "hf0605",
+   "crop": [
+    262,
+    51,
+    275
+   ]
+  },
+  {
+   "n": "그랜저퍼드 대령",
+   "img": "img/cast/hf11.webp",
+   "from": "hf0900",
+   "crop": [
+    589,
+    114,
+    132
+   ]
+  },
+  {
+   "n": "벅",
+   "img": "img/cast/hf14.webp",
+   "from": "hf0900",
+   "crop": [
+    154,
+    223,
+    114
+   ]
+  },
+  {
+   "n": "왕",
+   "img": "img/cast/hf18.webp",
+   "from": "hf1200",
+   "crop": [
+    705,
+    320,
+    119
+   ]
+  },
+  {
+   "n": "공작",
+   "img": "img/cast/hf19.webp",
+   "from": "hf1002",
+   "crop": [
+    571,
+    228,
+    130
+   ]
+  },
+  {
+   "n": "메리 제인",
+   "img": "img/cast/hf24.webp",
+   "from": "hf1204",
+   "crop": [
+    315,
+    17,
+    351
+   ]
+  },
+  {
+   "n": "의사",
+   "img": "img/cast/hf29.webp",
+   "from": "hf1404",
+   "crop": [
+    708,
+    121,
+    145
+   ]
+  }
+ ],
  "hawthorne": [
   {
    "n": "굿맨 브라운",
