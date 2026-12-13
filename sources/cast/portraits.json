@@ -1229,5 +1229,183 @@
    ],
    "note": "crop은 처리본(1280x1280) 비율 [x,y,변], 원본 sources/ill/n1984-pending/portraits/ne11.webp"
   }
+ ],
+ "hamlet": [
+  {
+   "n": "햄릿",
+   "img": "img/cast/hm00.webp",
+   "from": "hm0904",
+   "crop": [
+    250,
+    70,
+    220
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "선왕의 유령",
+   "img": "img/cast/hm01.webp",
+   "from": "hm0400",
+   "crop": [
+    180,
+    20,
+    230
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "호레이쇼",
+   "img": "img/cast/hm02.webp",
+   "from": "hm1104",
+   "crop": [
+    820,
+    90,
+    200
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "마셀러스",
+   "img": "img/cast/hm03.webp",
+   "from": "hm0103",
+   "crop": [
+    190,
+    200,
+    200
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "버나도",
+   "img": "img/cast/hm04.webp",
+   "from": "hm0103",
+   "crop": [
+    590,
+    210,
+    200
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "포틴브라스",
+   "img": "img/cast/hm05.webp",
+   "from": "hm1307",
+   "crop": [
+    80,
+    140,
+    180
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "클로디어스",
+   "img": "img/cast/hm06.webp",
+   "from": "hm1003",
+   "crop": [
+    370,
+    30,
+    220
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "거트루드",
+   "img": "img/cast/hm07.webp",
+   "from": "hm1000",
+   "crop": [
+    380,
+    50,
+    220
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "폴로니어스",
+   "img": "img/cast/hm08.webp",
+   "from": "hm0503",
+   "crop": [
+    190,
+    30,
+    220
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "레어티스",
+   "img": "img/cast/hm09.webp",
+   "from": "hm1105",
+   "crop": [
+    630,
+    80,
+    230
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "오필리아",
+   "img": "img/cast/hm10.webp",
+   "from": "hm0700",
+   "crop": [
+    350,
+    30,
+    190
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "로즌크랜츠",
+   "img": "img/cast/hm11.webp",
+   "from": "hm0805",
+   "crop": [
+    790,
+    90,
+    180
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "길든스턴",
+   "img": "img/cast/hm12.webp",
+   "from": "hm0805",
+   "crop": [
+    960,
+    140,
+    180
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "무덤 파는 인부",
+   "img": "img/cast/hm13.webp",
+   "from": "hm1200",
+   "crop": [
+    570,
+    200,
+    210
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "요릭",
+   "img": "img/cast/hm14.webp",
+   "from": "hm1203",
+   "crop": [
+    230,
+    90,
+    150
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  },
+  {
+   "n": "오즈릭",
+   "img": "img/cast/hm15.webp",
+   "from": "hm1302",
+   "crop": [
+    400,
+    80,
+    200
+   ],
+   "note": "처리본(1280px 폭) 기준 좌표, 192px"
+  }
  ]
 }

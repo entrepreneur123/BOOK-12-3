@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.36,
+    0.48
+   ]
+  ],
   "live": [],
   "scene": "The dark cabin of a ship at night, a swinging lantern. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), with a sea-gown wrapped around him, breaks the wax seal of a packet of letters. No writing visible. No other people.",
   "check": "",
@@ -28,7 +33,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.29,
+    0.34
+   ]
+  ],
   "live": [],
   "scene": "A great hall of the castle. Osric (a young courtier in showy clothes, holding his feathered hat in his hand) bows elaborately; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and Horatio (a plain young scholar in a simple dark gown, no ornaments) listen with amused patience.",
   "check": "",

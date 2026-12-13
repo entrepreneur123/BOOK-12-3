@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.66,
+    0.24
+   ]
+  ],
   "live": [],
   "scene": "A remote corner of the castle ramparts at night, rough stone and darkness. the Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) faces Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and speaks; Hamlet listens transfixed. No other people.",
   "check": "",
@@ -28,7 +33,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.65,
+    0.26
+   ]
+  ],
   "live": [],
   "scene": "A walled castle orchard on a quiet afternoon, seen as a dim memory. A king lies asleep on a grassy bank under a tree; a dark, indistinct figure seen from behind bends over him, tipping a small vial towards his ear. No faces shown. Muted, dreamlike tones.",
   "check": "",
@@ -64,7 +74,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.3,
+    0.2
+   ]
+  ],
   "live": [],
   "scene": "The rampart at dawn. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds out his sword with the cross-shaped hilt upward; Horatio (a plain young scholar in a simple dark gown, no ornaments) and a sentry in a cloak lay their hands on the hilt, swearing, looking down at the ground in alarm.",
   "check": "",

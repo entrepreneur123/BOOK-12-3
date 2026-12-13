@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.16,
+    0.55
+   ]
+  ],
   "live": [],
   "scene": "A small chamber with a sewing frame. Ophelia (a young girl with long loose hair in a plain pale gown) has risen from her sewing in fright; Hamlet (a young prince of about thirty in black, his doublet unbuttoned, no hat, his stockings fallen down to his ankles, pale as his shirt) holds her by the wrist at arm's length and stares at her face. No other people.",
   "check": "",
@@ -46,7 +51,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.28,
+    0.29
+   ]
+  ],
   "live": [],
   "scene": "The same room. Polonius (an old counsellor with a grey beard and a long dark gown) holds up an unfolded letter and reads from it with self-important gestures to King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown), who listen. The letter shows no legible writing.",
   "check": "",

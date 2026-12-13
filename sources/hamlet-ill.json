@@ -1,0 +1,1438 @@
+{
+ "_note": "본문 장면에 맞춰 그린 삽화의 명세.",
+ "partial": {},
+ "pics": [
+  {
+   "id": "hm0100",
+   "ch": 1,
+   "at": 0,
+   "to": 0,
+   "alt": "한밤의 엘시노어 성 망루, 어둠 속에서 창을 든 두 보초가 서로를 부른다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; midnight, bitter cold. Two sentries with partisans (long spears), in cloaks and simple helmets, face each other warily on the walkway, one just arriving up the stair. Deep darkness, a few cold stars, the sea below. No other people.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "hm0101",
+   "ch": 1,
+   "at": 1,
+   "to": 1,
+   "alt": "보초 곁으로 올라온 두 사람, 망루에 걸터앉아 지난밤 이야기를 듣는 학자 호레이쇼",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; midnight. Horatio (a plain young scholar in a simple dark gown, no ornaments) sits on a low stone ledge, sceptical, beside two sentries with partisans (long spears), in cloaks and simple helmets; one of them points up at a bright star in the west. Darkness all round.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "hm0102",
+   "ch": 1,
+   "at": 2,
+   "to": 2,
+   "alt": "어둠 속을 지나가는 갑옷 차림의 유령과, 두려움에 몸을 굳힌 호레이쇼와 두 보초",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; midnight. The Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) stalks slowly along the battlement. Horatio (a plain young scholar in a simple dark gown, no ornaments) stands rigid, one hand raised, calling out to it; two sentries with partisans (long spears), in cloaks and simple helmets shrink back behind him.",
+   "check": ""
+  },
+  {
+   "id": "hm0103",
+   "ch": 1,
+   "at": 3,
+   "to": 4,
+   "alt": "망루에 둘러앉아 유령의 갑옷과 나라의 다급한 전쟁 채비를 이야기하는 세 사람",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.12,
+     0.57
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; Horatio (a plain young scholar in a simple dark gown, no ornaments) and two sentries with partisans (long spears), in cloaks and simple helmets sit close together in the shelter of the parapet, talking in low voices. Beyond the wall, far below in the dark harbour, the black shapes of half-built ships on stocks and a few cannon on the wall. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0105",
+   "ch": 1,
+   "at": 5,
+   "to": 5,
+   "alt": "다시 나타난 유령 앞에 팔을 벌려 막아서는 호레이쇼, 창을 휘두르는 보초",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; just before dawn. The Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) half fades away; Horatio (a plain young scholar in a simple dark gown, no ornaments) stands in its path with arms spread wide; a sentry swings his partisan through the empty air where it was. A cockerel on a far roof against the paling sky.",
+   "check": ""
+  },
+  {
+   "id": "hm0106",
+   "ch": 1,
+   "at": 6,
+   "to": 6,
+   "alt": "동쪽 언덕 위로 붉은 갈색 새벽이 번지는 성벽, 걸음을 옮기는 세 사람",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Dawn over the castle battlements by the sea: a reddish-brown light spreads over the dew of a high hill to the east. Horatio (a plain young scholar in a simple dark gown, no ornaments) and two sentries with partisans (long spears), in cloaks and simple helmets leave the walkway, going down the stair. Grey sea, wide sky.",
+   "check": ""
+  },
+  {
+   "id": "hm0200",
+   "ch": 2,
+   "at": 0,
+   "to": 1,
+   "alt": "엘시노어 성 알현실, 왕좌에 앉은 새 왕과 왕비 앞에 늘어선 신하들",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.17,
+     0.45
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A great hall of state in a medieval Danish castle, tall windows, banners. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) sits on the throne beside Queen Gertrude (a queen in middle age, in a long gown with a crown), speaking to the assembled courtiers; Polonius (an old counsellor with a grey beard and a long dark gown) stands near the throne and Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) bows before the king.",
+   "check": ""
+  },
+  {
+   "id": "hm0202",
+   "ch": 2,
+   "at": 2,
+   "to": 3,
+   "alt": "화려한 궁정 가운데 홀로 검은 상복을 입고 서 있는 햄릿과, 그를 타이르는 왕비",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.44,
+     0.29
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same hall of state. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands apart, eyes lowered, while Queen Gertrude (a queen in middle age, in a long gown with a crown) leans towards him from beside the throne, pleading; King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) watches from the throne. Courtiers blurred in the background.",
+   "check": ""
+  },
+  {
+   "id": "hm0204",
+   "ch": 2,
+   "at": 4,
+   "to": 4,
+   "alt": "왕좌에서 손을 내밀며 햄릿에게 이곳에 남으라고 이르는 왕",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The hall of state. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), standing before the throne, holds out a hand to Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), who stands stiffly with his head bowed; Queen Gertrude (a queen in middle age, in a long gown with a crown) beside the king.",
+   "check": ""
+  },
+  {
+   "id": "hm0205",
+   "ch": 2,
+   "at": 5,
+   "to": 5,
+   "alt": "모두가 떠난 텅 빈 알현실에 홀로 남은 검은 옷의 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The empty hall of state after everyone has gone, the throne vacant, a long cold shaft of daylight across the floor. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, sunk on a bench with his head in his hand. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0206",
+   "ch": 2,
+   "at": 6,
+   "to": 7,
+   "alt": "알현실 한쪽에서 호레이쇼와 두 보초에게 아버지의 유령 이야기를 듣는 햄릿",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.47,
+     0.27
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A corner of the castle hall by a window. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) grips the arm of Horatio (a plain young scholar in a simple dark gown, no ornaments), listening intently; two sentries in cloaks stand a little behind them. Plain stone walls.",
+   "check": ""
+  },
+  {
+   "id": "hm0300",
+   "ch": 3,
+   "at": 0,
+   "to": 1,
+   "alt": "폴로니어스의 집, 여행 차림의 레어티스가 누이동생 오필리아에게 작별하며 당부한다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.51,
+     0.41
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A modest room in the house of a court official, travelling chests by the door. Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) holds the hands of his sister Ophelia (a young girl with long loose hair in a plain pale gown), speaking earnestly; she listens with lowered eyes.",
+   "check": ""
+  },
+  {
+   "id": "hm0302",
+   "ch": 3,
+   "at": 2,
+   "to": 2,
+   "alt": "떠나는 아들의 머리에 손을 얹고 교훈을 이르는 늙은 폴로니어스",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room. Polonius (an old counsellor with a grey beard and a long dark gown) lays his hand on the head of his son Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), who bows his head; Ophelia (a young girl with long loose hair in a plain pale gown) stands back by the wall.",
+   "check": ""
+  },
+  {
+   "id": "hm0303",
+   "ch": 3,
+   "at": 3,
+   "to": 3,
+   "alt": "오빠가 떠난 뒤 아버지 앞에서 고개를 숙이고 명령을 듣는 오필리아",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room, the chests gone. Polonius (an old counsellor with a grey beard and a long dark gown) stands raising a finger sternly; Ophelia (a young girl with long loose hair in a plain pale gown) stands before him with her head bowed, hands clasped. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0304",
+   "ch": 3,
+   "at": 4,
+   "to": 4,
+   "alt": "추운 밤 망루에서 성안의 술잔치 쪽을 내려다보는 햄릿과 호레이쇼",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; icy wind. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), his cloak blown by the wind, and Horatio (a plain young scholar in a simple dark gown, no ornaments) stand at the parapet looking down at the lit windows of the castle hall below, where a feast is going on. A puff of cannon smoke drifts from a tower. A sentry in a cloak stands behind them.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "hm0305",
+   "ch": 3,
+   "at": 5,
+   "to": 5,
+   "alt": "망루에 나타난 유령 앞에서 외치는 햄릿, 유령이 손짓한다",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; the Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) stands at the far end of the battlement and beckons with one gauntleted hand. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) faces it, staggering forward with arms raised; Horatio (a plain young scholar in a simple dark gown, no ornaments) behind him.",
+   "check": ""
+  },
+  {
+   "id": "hm0306",
+   "ch": 3,
+   "at": 6,
+   "to": 6,
+   "alt": "붙잡는 친구들을 뿌리치고 유령을 따라 어둠 속으로 가는 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "Night on the stone battlements of a castle by a cold northern sea; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) tears himself free from Horatio (a plain young scholar in a simple dark gown, no ornaments) and a sentry in a cloak who try to hold him back, and follows the pale armoured Ghost into the darkness along the wall above the sea cliffs.",
+   "check": ""
+  },
+  {
+   "id": "hm0400",
+   "ch": 4,
+   "at": 0,
+   "to": 1,
+   "alt": "성의 외딴 구석, 햄릿에게 처음으로 입을 여는 갑옷 차림의 유령",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.66,
+     0.24
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A remote corner of the castle ramparts at night, rough stone and darkness. the Ghost of the dead king (a tall pale figure in full old armour from head to foot, the visor of the helmet raised, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) faces Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and speaks; Hamlet listens transfixed. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0402",
+   "ch": 4,
+   "at": 2,
+   "to": 3,
+   "alt": "정원에서 낮잠 든 왕, 그 귀에 독을 붓는 그림자 같은 형상 — 유령이 들려주는 그날의 장면",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.65,
+     0.26
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A walled castle orchard on a quiet afternoon, seen as a dim memory. A king lies asleep on a grassy bank under a tree; a dark, indistinct figure seen from behind bends over him, tipping a small vial towards his ear. No faces shown. Muted, dreamlike tones.",
+   "check": ""
+  },
+  {
+   "id": "hm0404",
+   "ch": 4,
+   "at": 4,
+   "to": 4,
+   "alt": "유령이 떠난 뒤 홀로 무릎 꿇고 수첩에 무언가 적는 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The remote rampart just before dawn, a faint glow-worm in the grass. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, down on one knee, writing in a small notebook pressed against the stone. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0405",
+   "ch": 4,
+   "at": 5,
+   "to": 6,
+   "alt": "칼 손잡이 위에 손을 얹고 맹세하는 호레이쇼와 마셀러스, 칼을 내민 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.3,
+     0.2
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The rampart at dawn. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds out his sword with the cross-shaped hilt upward; Horatio (a plain young scholar in a simple dark gown, no ornaments) and a sentry in a cloak lay their hands on the hilt, swearing, looking down at the ground in alarm.",
+   "check": ""
+  },
+  {
+   "id": "hm0500",
+   "ch": 5,
+   "at": 0,
+   "to": 1,
+   "alt": "바느질하다 놀라 일어선 오필리아 앞에, 단추가 풀리고 모자도 없이 창백하게 선 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.16,
+     0.55
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A small chamber with a sewing frame. Ophelia (a young girl with long loose hair in a plain pale gown) has risen from her sewing in fright; Hamlet (a young prince of about thirty in black, his doublet unbuttoned, no hat, his stockings fallen down to his ankles, pale as his shirt) holds her by the wrist at arm's length and stares at her face. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0502",
+   "ch": 5,
+   "at": 2,
+   "to": 2,
+   "alt": "왕과 왕비 앞에 고개 숙여 인사하는 햄릿의 옛 친구 두 사람",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A room of the castle. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown) receive two young courtiers in plain good clothes who bow low before them.",
+   "check": ""
+  },
+  {
+   "id": "hm0503",
+   "ch": 5,
+   "at": 3,
+   "to": 4,
+   "alt": "왕과 왕비 앞에서 편지를 펼쳐 읽어 주는 폴로니어스",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.28,
+     0.29
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room. Polonius (an old counsellor with a grey beard and a long dark gown) holds up an unfolded letter and reads from it with self-important gestures to King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown), who listen. The letter shows no legible writing.",
+   "check": ""
+  },
+  {
+   "id": "hm0505",
+   "ch": 5,
+   "at": 5,
+   "to": 5,
+   "alt": "책을 읽으며 복도를 걷는 햄릿과, 그에게 말을 거는 폴로니어스",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A long castle gallery. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) walks slowly reading a book, not looking up; Polonius (an old counsellor with a grey beard and a long dark gown) approaches him with a sideways, prying look.",
+   "check": ""
+  },
+  {
+   "id": "hm0600",
+   "ch": 6,
+   "at": 0,
+   "to": 1,
+   "alt": "반갑게 맞으면서도 두 친구를 살피는 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.64,
+     0.18
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle room with a window onto grey sky. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) greets two young courtiers in plain good clothes with outstretched hands, but his eyes search their faces.",
+   "check": ""
+  },
+  {
+   "id": "hm0602",
+   "ch": 6,
+   "at": 2,
+   "to": 2,
+   "alt": "성에 도착한 떠돌이 배우들을 맞는 햄릿, 대사를 읊으며 눈물짓는 배우",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The castle hall. A small troupe of travelling players with bundles, costumes and a drum has arrived; one older player stands declaiming with arms raised and tears in his eyes; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) watches him intently; Polonius (an old counsellor with a grey beard and a long dark gown) at one side.",
+   "check": ""
+  },
+  {
+   "id": "hm0603",
+   "ch": 6,
+   "at": 3,
+   "to": 3,
+   "alt": "배우 한 사람을 붙들고 은밀히 부탁하는 햄릿",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A corner of the hall. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) leans close to an older travelling player, speaking low, one hand on his shoulder. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0604",
+   "ch": 6,
+   "at": 4,
+   "to": 5,
+   "alt": "모두 떠난 방에서 홀로 자신을 꾸짖다가 계획을 떠올리는 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.18,
+     0.55
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An empty castle room at dusk, the players' drum and a costume left on a bench. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, standing with one fist clenched, his face turned towards the window as a thought comes to him. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0700",
+   "ch": 7,
+   "at": 0,
+   "to": 0,
+   "alt": "휘장 뒤에 숨는 왕과 폴로니어스, 책을 들고 홀로 선 오필리아",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle room hung with a large tapestry. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Polonius (an old counsellor with a grey beard and a long dark gown) slip behind the edge of the tapestry; Ophelia (a young girl with long loose hair in a plain pale gown) stands alone in the middle of the room holding a small book.",
+   "check": ""
+  },
+  {
+   "id": "hm0701",
+   "ch": 7,
+   "at": 1,
+   "to": 2,
+   "alt": "텅 빈 방에서 홀로 생각에 잠겨 걷는 햄릿",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.38,
+     0.26
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room, seemingly empty, the tapestry hanging still. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) walks slowly, alone, deep in thought, one hand at his brow. No other people visible.",
+   "check": ""
+  },
+  {
+   "id": "hm0703",
+   "ch": 7,
+   "at": 3,
+   "to": 4,
+   "alt": "선물을 돌려주려는 오필리아를 거칠게 밀어내는 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.38,
+     0.46
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room. Ophelia (a young girl with long loose hair in a plain pale gown) holds out a small bundle of letters and trinkets; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) recoils and flings out an arm, his face harsh. The tapestry behind them.",
+   "check": ""
+  },
+  {
+   "id": "hm0705",
+   "ch": 7,
+   "at": 5,
+   "to": 5,
+   "alt": "홀로 남아 무너지듯 주저앉은 오필리아, 휘장 뒤에서 나오는 왕",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room. Ophelia (a young girl with long loose hair in a plain pale gown) has sunk to the floor in grief, the letters scattered; behind her King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Polonius (an old counsellor with a grey beard and a long dark gown) step out from behind the tapestry, talking to each other, not looking at her.",
+   "check": ""
+  },
+  {
+   "id": "hm0800",
+   "ch": 8,
+   "at": 0,
+   "to": 1,
+   "alt": "연극을 앞두고 배우들에게 연기를 당부하는 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.39,
+     0.23
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle hall being made ready for a play, a simple raised stage with a curtain. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) gestures to a small group of players in costume, showing how to speak; Horatio (a plain young scholar in a simple dark gown, no ornaments) waits at one side.",
+   "check": ""
+  },
+  {
+   "id": "hm0802",
+   "ch": 8,
+   "at": 2,
+   "to": 3,
+   "alt": "횃불 아래 연극을 보는 왕과 왕비, 오필리아의 발치에 누운 햄릿",
+   "tr": "fade",
+   "fx": "embers:52,18",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.56,
+     0.57
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The great hall at night lit by torches. On the small stage players act a king and queen. In front, King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown) sit watching; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) lies on the floor at the feet of Ophelia (a young girl with long loose hair in a plain pale gown), watching the king.",
+   "check": "",
+   "amb": "fire"
+  },
+  {
+   "id": "hm0804",
+   "ch": 8,
+   "at": 4,
+   "to": 4,
+   "alt": "극 속 살인 장면에 벌떡 일어선 왕, 놀라 흩어지는 궁정",
+   "tr": "push",
+   "fx": "embers:4,17",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The torch-lit hall. On the stage a player in a dark cloak pours poison into the ear of a sleeping player king. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) has leapt to his feet, his face turned away, one hand raised against the light; courtiers rise in confusion; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) watches him from the floor.",
+   "check": "",
+   "amb": "fire"
+  },
+  {
+   "id": "hm0805",
+   "ch": 8,
+   "at": 5,
+   "to": 5,
+   "alt": "피리를 내밀며 길든스턴을 몰아세우는 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The emptied hall, the stage abandoned, torches burning low. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds out a wooden recorder to a young courtier in plain good clothes, who shakes his head; another young courtier stands beside him.",
+   "check": ""
+  },
+  {
+   "id": "hm0900",
+   "ch": 9,
+   "at": 0,
+   "to": 0,
+   "alt": "어두운 방에서 홀로 무릎 꿇고 기도하는 왕",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dim private room of the castle with a small altar and a single candle. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) kneels alone with clasped hands, head bowed. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm0901",
+   "ch": 9,
+   "at": 1,
+   "to": 1,
+   "alt": "기도하는 왕의 등 뒤에서 칼을 반쯤 뽑았다 멈춘 햄릿",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same dim room. King Claudius kneels with his back turned; in the doorway behind him Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands with his sword half drawn, hesitating.",
+   "check": ""
+  },
+  {
+   "id": "hm0902",
+   "ch": 9,
+   "at": 2,
+   "to": 2,
+   "alt": "왕비의 방, 어머니를 붙잡아 앉히는 햄릿, 커다란 휘장",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The queen's private chamber with a great tapestry on one wall and a candle on a table. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) takes Queen Gertrude (a queen in middle age, in a long gown with a crown) by the arm and makes her sit; she looks frightened.",
+   "check": ""
+  },
+  {
+   "id": "hm0903",
+   "ch": 9,
+   "at": 3,
+   "to": 3,
+   "alt": "휘장 너머로 칼을 찌른 햄릿, 놀라 비명을 지르는 왕비",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The queen's chamber. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) has thrust his sword through the hanging tapestry; Queen Gertrude (a queen in middle age, in a long gown with a crown) cries out with her hands to her face. Behind the tapestry only a dark shape is seen sagging; no blood shown.",
+   "check": ""
+  },
+  {
+   "id": "hm0904",
+   "ch": 9,
+   "at": 4,
+   "to": 4,
+   "alt": "두 개의 초상을 어머니 눈앞에 들이미는 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The queen's chamber by candlelight. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds up two small painted portrait miniatures side by side before Queen Gertrude (a queen in middle age, in a long gown with a crown), who turns her face away.",
+   "check": ""
+  },
+  {
+   "id": "hm0905",
+   "ch": 9,
+   "at": 5,
+   "to": 5,
+   "alt": "아들에게만 보이는 유령, 허공을 보는 아들을 두려워하는 왕비",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The queen's chamber. the Ghost of the dead king (a tall pale figure in the plain clothes he wore in life, no armour, no helmet, a grizzled beard of black streaked with silver, a sorrowful face; faint and grey like mist) stands by the door, seen only by Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), who stares at it; Queen Gertrude (a queen in middle age, in a long gown with a crown) looks at her son, not at the ghost, in fear.",
+   "check": ""
+  },
+  {
+   "id": "hm0906",
+   "ch": 9,
+   "at": 6,
+   "to": 6,
+   "alt": "촛불 앞에서 어머니와 마지막으로 이야기하는 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The queen's chamber, the candle burning low. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) kneels by Queen Gertrude (a queen in middle age, in a long gown with a crown), who sits weeping with her hand on her heart.",
+   "check": ""
+  },
+  {
+   "id": "hm1000",
+   "ch": 10,
+   "at": 0,
+   "to": 0,
+   "alt": "왕에게 간밤의 일을 털어놓는 왕비",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle room by night. Queen Gertrude (a queen in middle age, in a long gown with a crown) speaks urgently to King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), who listens grimly with his hand clenched.",
+   "check": ""
+  },
+  {
+   "id": "hm1001",
+   "ch": 10,
+   "at": 1,
+   "to": 2,
+   "alt": "병사들에게 둘러싸여 왕 앞에 끌려온 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.29,
+     0.2
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle room. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands before King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), guarded by two soldiers and two young courtiers in plain good clothes, answering with a mocking half-smile.",
+   "check": ""
+  },
+  {
+   "id": "hm1003",
+   "ch": 10,
+   "at": 3,
+   "to": 3,
+   "alt": "홀로 남아 봉인된 편지를 쥐고 서 있는 왕",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room, empty now. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) stands alone holding a sealed letter with a wax seal, looking after the door through which Hamlet left. No writing visible.",
+   "check": ""
+  },
+  {
+   "id": "hm1004",
+   "ch": 10,
+   "at": 4,
+   "to": 4,
+   "alt": "덴마크의 들판을 행군하는 노르웨이 군대, 대장에게 묻는 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A wide open plain in Denmark under a grey sky. A column of soldiers with spears and banners marches into the distance. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), in a travelling cloak, speaks with an army captain by the roadside; two young courtiers wait behind.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "hm1005",
+   "ch": 10,
+   "at": 5,
+   "to": 5,
+   "alt": "지나가는 군대를 바라보며 홀로 선 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same plain. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands alone on a low rise, watching the long column of soldiers disappear over the horizon. Wind in the grass. No other people near him.",
+   "check": "",
+   "amb": "wind"
+  },
+  {
+   "id": "hm1100",
+   "ch": 11,
+   "at": 0,
+   "to": 0,
+   "alt": "머리에 지푸라기를 꽂고 노래하는 오필리아, 놀란 왕비",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle room. Ophelia (a young girl with long loose hair in a pale gown, straws and wild flowers tangled in her hair, holding flowers) sings with a vacant look; Queen Gertrude (a queen in middle age, in a long gown with a crown) watches her in distress.",
+   "check": ""
+  },
+  {
+   "id": "hm1101",
+   "ch": 11,
+   "at": 1,
+   "to": 2,
+   "alt": "부서진 문으로 칼을 들고 뛰어든 레어티스, 맞서는 왕",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.16,
+     0.2
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A castle room with its door broken in. Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), sword drawn, confronts King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe), who stands calm; Queen Gertrude (a queen in middle age, in a long gown with a crown) clutches Laertes' arm. Angry people crowd at the doorway behind.",
+   "check": ""
+  },
+  {
+   "id": "hm1103",
+   "ch": 11,
+   "at": 3,
+   "to": 3,
+   "alt": "꽃을 하나씩 나눠 주는 오필리아, 넋을 잃은 오빠 레어티스",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The same room. Ophelia (a young girl with long loose hair in a pale gown, straws and wild flowers tangled in her hair, holding flowers) holds out a sprig of rosemary to her brother Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), who stares at her in anguish; flowers scattered at her feet.",
+   "check": ""
+  },
+  {
+   "id": "hm1104",
+   "ch": 11,
+   "at": 4,
+   "to": 4,
+   "alt": "뱃사람에게서 햄릿의 편지를 받는 호레이쇼",
+   "tr": "slide",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A plain castle room. Horatio (a plain young scholar in a simple dark gown, no ornaments) reads a letter while two rough sailors in sea clothes wait. No writing visible.",
+   "check": ""
+  },
+  {
+   "id": "hm1105",
+   "ch": 11,
+   "at": 5,
+   "to": 5,
+   "alt": "촛불 아래 레어티스와 은밀히 계책을 꾸미는 왕",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A dim castle room by candlelight. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) leans close to Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), speaking low; a sword lies on the table between them.",
+   "check": ""
+  },
+  {
+   "id": "hm1106",
+   "ch": 11,
+   "at": 6,
+   "to": 6,
+   "alt": "시냇가에 비스듬히 선 버드나무와 물 위에 떠 흘러가는 들꽃 화관",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A quiet brook in a green meadow. A willow tree leans over the glassy stream, its pale leaves reflected in the water. A garland of wild flowers floats on the water by the bank. No person in the picture.",
+   "check": ""
+  },
+  {
+   "id": "hm1200",
+   "ch": 12,
+   "at": 0,
+   "to": 0,
+   "alt": "교회 묘지에서 노래하며 무덤을 파는 늙은 인부",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "An old churchyard with leaning gravestones and a small church, grey day. An old gravedigger in rough working clothes with a spade stands waist-deep in a fresh grave, digging; a pile of earth beside him.",
+   "check": ""
+  },
+  {
+   "id": "hm1201",
+   "ch": 12,
+   "at": 1,
+   "to": 2,
+   "alt": "무덤가에서 인부가 던져 올린 해골을 바라보는 햄릿과 호레이쇼",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.35,
+     0.16
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The churchyard. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) (in a travelling cloak) and Horatio (a plain young scholar in a simple dark gown, no ornaments) stand at the edge of the open grave looking at a skull lying on the heap of earth; the old gravedigger in rough working clothes with a spade looks up at them from the grave.",
+   "check": ""
+  },
+  {
+   "id": "hm1203",
+   "ch": 12,
+   "at": 3,
+   "to": 3,
+   "alt": "요릭의 해골을 손에 들고 들여다보는 햄릿",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The churchyard. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) holds a skull in his hand at arm's length and gazes at it; Horatio (a plain young scholar in a simple dark gown, no ornaments) stands beside him.",
+   "check": ""
+  },
+  {
+   "id": "hm1204",
+   "ch": 12,
+   "at": 4,
+   "to": 4,
+   "alt": "초라한 장례 행렬이 묘지로 들어오고, 무덤가에 몸을 숨기는 두 사람",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The churchyard. A small funeral procession enters through the gate: a priest, bearers carrying a covered bier strewn with flowers, Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side), and King Claudius and Queen Gertrude in crowns with a few courtiers. Two figures watch half hidden behind a gravestone. The body is fully covered.",
+   "check": ""
+  },
+  {
+   "id": "hm1205",
+   "ch": 12,
+   "at": 5,
+   "to": 5,
+   "alt": "무덤 속에서 맞붙은 햄릿과 레어티스, 꽃을 손에 든 왕비",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The churchyard by the open grave. Laertes and Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) grapple at the edge of the grave while courtiers rush to pull them apart; Queen Gertrude (a queen in middle age, in a long gown with a crown) holds flowers, stricken. The bier with its cover lies beside.",
+   "check": ""
+  },
+  {
+   "id": "hm1300",
+   "ch": 13,
+   "at": 0,
+   "to": 1,
+   "alt": "배 안 어둠 속에서 몰래 편지 꾸러미를 뜯는 햄릿",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.36,
+     0.48
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The dark cabin of a ship at night, a swinging lantern. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face), with a sea-gown wrapped around him, breaks the wax seal of a packet of letters. No writing visible. No other people.",
+   "check": ""
+  },
+  {
+   "id": "hm1302",
+   "ch": 13,
+   "at": 2,
+   "to": 3,
+   "alt": "모자를 손에 들고 꾸민 인사를 하는 오즈릭, 호레이쇼와 듣고 선 햄릿",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [
+    [
+     0.29,
+     0.34
+    ]
+   ],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "A great hall of the castle. Osric (a young courtier in showy clothes, holding his feathered hat in his hand) bows elaborately; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and Horatio (a plain young scholar in a simple dark gown, no ornaments) listen with amused patience.",
+   "check": ""
+  },
+  {
+   "id": "hm1304",
+   "ch": 13,
+   "at": 4,
+   "to": 4,
+   "alt": "왕과 왕비가 지켜보는 가운데 칼을 겨루는 햄릿과 레어티스, 탁자 위의 잔",
+   "tr": "push",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The great hall. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) and Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) fence with rapiers; King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) and Queen Gertrude (a queen in middle age, in a long gown with a crown) watch from chairs; a table with wine cups and a jug stands near the king; Osric holds a judge's staff.",
+   "check": ""
+  },
+  {
+   "id": "hm1305",
+   "ch": 13,
+   "at": 5,
+   "to": 5,
+   "alt": "쓰러지는 왕비, 칼을 맞바꾼 채 서로를 찌른 두 젊은이, 혼란에 빠진 궁정",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The great hall in uproar. Queen Gertrude (a queen in middle age, in a long gown with a crown) sinks fainting from her chair, a cup fallen from her hand; Laertes staggers back wounded; Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands with a rapier, turning towards King Claudius. Courtiers cry out. No blood shown.",
+   "check": ""
+  },
+  {
+   "id": "hm1306",
+   "ch": 13,
+   "at": 6,
+   "to": 6,
+   "alt": "쓰러진 햄릿을 끌어안은 호레이쇼",
+   "tr": "fade",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The great hall, fallen still. Horatio (a plain young scholar in a simple dark gown, no ornaments) kneels on the floor holding Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) in his arms; Hamlet's eyes are closing. The scene around is dim. No blood shown.",
+   "check": ""
+  },
+  {
+   "id": "hm1307",
+   "ch": 13,
+   "at": 7,
+   "to": 7,
+   "alt": "군기를 든 병사들과 함께 들어서는 포틴브라스, 네 대장이 햄릿을 들어 올린다",
+   "tr": "dark",
+   "fx": "",
+   "f": [
+    0.5,
+    0.45
+   ],
+   "s": [],
+   "live": [],
+   "w": 1280,
+   "h": 853,
+   "uuid": "",
+   "scene": "The great hall. Fortinbras (a young prince in armour at the head of soldiers with banners) has entered; four captains in armour lift a body covered with a cloak onto their shoulders; Horatio (a plain young scholar in a simple dark gown, no ornaments) stands by with bowed head. Cold daylight through tall windows.",
+   "check": ""
+  }
+ ]
+}

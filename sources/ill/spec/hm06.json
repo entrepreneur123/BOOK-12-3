@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.64,
+    0.18
+   ]
+  ],
   "live": [],
   "scene": "A castle room with a window onto grey sky. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) greets two young courtiers in plain good clothes with outstretched hands, but his eyes search their faces.",
   "check": "",
@@ -64,7 +69,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.18,
+    0.55
+   ]
+  ],
   "live": [],
   "scene": "An empty castle room at dusk, the players' drum and a costume left on a bench. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) alone, standing with one fist clenched, his face turned towards the window as a thought comes to him. No other people.",
   "check": "",

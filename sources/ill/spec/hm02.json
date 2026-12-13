@@ -10,7 +10,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.17,
+    0.45
+   ]
+  ],
   "live": [],
   "scene": "A great hall of state in a medieval Danish castle, tall windows, banners. King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) sits on the throne beside Queen Gertrude (a queen in middle age, in a long gown with a crown), speaking to the assembled courtiers; Polonius (an old counsellor with a grey beard and a long dark gown) stands near the throne and Laertes (a young nobleman in travelling clothes, a short cloak and a sword at his side) bows before the king.",
   "check": "",
@@ -28,7 +33,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.44,
+    0.29
+   ]
+  ],
   "live": [],
   "scene": "The same hall of state. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) stands apart, eyes lowered, while Queen Gertrude (a queen in middle age, in a long gown with a crown) leans towards him from beside the throne, pleading; King Claudius (a heavy, bloated middle-aged king with a crown and a rich dark robe) watches from the throne. Courtiers blurred in the background.",
   "check": "",
@@ -82,7 +92,12 @@
    0.5,
    0.45
   ],
-  "s": [],
+  "s": [
+   [
+    0.47,
+    0.27
+   ]
+  ],
   "live": [],
   "scene": "A corner of the castle hall by a window. Hamlet (a young prince of about thirty, dressed entirely in black — black doublet, black hose and a short black cloak — bareheaded, with plain short dark hair and a thoughtful, unhandsome face) grips the arm of Horatio (a plain young scholar in a simple dark gown, no ornaments), listening intently; two sentries in cloaks stand a little behind them. Plain stone walls.",
   "check": "",
