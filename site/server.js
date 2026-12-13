@@ -18,8 +18,8 @@ const CSP = [
 ].join('; ');
 
 const BLOCKED = `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>오래된 문장</title><body style="margin:0;font:16px/1.7 system-ui,-apple-system,sans-serif;color:#1d1d1f;background:#fff">
-<main style="max-width:30em;margin:22vh auto 0;padding:0 24px"><h1 style="font-size:20px;margin:0 0 12px">오래된 문장</h1>
+<title>셈페르</title><body style="margin:0;font:16px/1.7 system-ui,-apple-system,sans-serif;color:#1d1d1f;background:#fff">
+<main style="max-width:30em;margin:22vh auto 0;padding:0 24px"><h1 style="font-size:20px;margin:0 0 12px">셈페르</h1>
 <p>죄송합니다. 이 서비스는 지금 대한민국에서만 이용할 수 있어요. 책마다 저작권 보호 기간이 나라에 따라 달라서, 다른 나라에서는 아직 열어 두지 않았습니다.</p>
 <p lang="en" style="color:#6e6e73;font-size:14px">This service is currently available in South Korea only, because copyright terms for these books differ by country.</p></main></body></html>`;
 

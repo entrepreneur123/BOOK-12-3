@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="고전을 30~40쪽으로. 『데미안』 『위대한 개츠비』 『싯다르타』 『인간 실격』을 원문 문장과 그림, 음악과 함께 읽는 책.">
-<title>오래된 문장</title>
+<title>셈페르</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/brand/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/brand/icon-192.png">
+<link rel="apple-touch-icon" href="img/brand/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="셈페르">
+<meta name="application-name" content="셈페르">
 <style>
 /*FONTS*/
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.1.woff2) format('woff2-variations');unicode-range:U+d723-d728, U+d72a-d733, U+d735-d748, U+d74a-d74f, U+d752-d753, U+d755-d757, U+d75a-d75f, U+d762-d764, U+d766-d768, U+d76a-d76b, U+d76d-d76f, U+d771-d787, U+d789-d78b, U+d78d-d78f, U+d791-d797, U+d79a, U+d79c, U+d79e-d7a3, U+f900-f909, U+f90b-f92e}
@@ -94,7 +99,7 @@
 @font-face{font-family:'Munjang Buri';font-style:normal;font-display:swap;font-weight:400;src:url(fonts/munjang-buri-400.woff2) format('woff2')}
 @font-face{font-family:'Munjang Buri';font-style:normal;font-display:swap;font-weight:600;src:url(fonts/munjang-buri-600.woff2) format('woff2')}
 /*/FONTS*/
-/* 오래된 문장 — 4판
+/* 셈페르 — 4판
    앱 화면: 흰 바탕·검은 글씨, 색은 표지와 그림이 맡는다(실제 책 앱의 문법).
    리더(2판 방식): 넓은 가로 화면(아이패드 가로·데스크톱)은 왼쪽 절반을 그림이 꽉 채우고 오른쪽에 글, 그림의 빛깔이 흐려진 채 글 쪽 배경까지 번진다.
          폰·세로 화면은 화면 위쪽 10분의 4에 그림이 고정되어 계속 움직이고, 글은 그 아래에서만 스크롤된다(경계를 넘으면 흐려지며 사라짐).
@@ -219,7 +224,13 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 /* ---------- 앱 머리·탭 ---------- */
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
 .top>div{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;height:56px;margin:0 auto;padding:0 20px;padding-top:env(safe-area-inset-top)}
-.logo{font:600 19px/1 var(--serif);letter-spacing:-.04em}
+.logo{display:flex;align-items:center;height:44px;padding:0 8px;margin-left:-8px;color:var(--ink)}
+.logo svg{display:block}.logo .lm{width:31px;height:26.9px;--sw:5.2}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+/* 시작 화면(앱을 열 때 한 번, 세션마다): 흰 바탕에 책 마크만(12-13 사용자: 글자 없이 로고만). 깊은 주소(책·리더)로 들어오면 띄우지 않는다 */
+#launch{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:4vh;background:#fff;color:#141414;transition:opacity .45s ease}
+#launch svg{display:block}#launch .lm{width:88px;height:76.3px;--sw:4.4}
+#launch.out{opacity:0;pointer-events:none}
 .tabs{display:flex;gap:2px}
 .tabs a{display:flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:10px;font-weight:500;color:var(--mute)}
 .tabs a[aria-current=page]{color:var(--ink);font-weight:700}
@@ -641,14 +652,17 @@ body.busy::before{content:'';position:fixed;top:0;left:0;z-index:80;height:2px;w
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input,textarea{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 img{-webkit-user-drag:none;-webkit-touch-callout:none}
-@media print{body>*{display:none!important}body::after{content:'오래된 문장의 책은 인쇄할 수 없어요.';display:block;padding:48px;font:16px/1.6 sans-serif}}
+@media print{body>*{display:none!important}body::after{content:'셈페르의 책은 인쇄할 수 없어요.';display:block;padding:48px;font:16px/1.6 sans-serif}}
 </style>
 <script>/* 리더로 바로 들어오는 주소: 첫 화면부터 어둡게, 흰 앱 틀(위 막대·아래 탭)을 한 프레임도 보이지 않는다(route가 리더를 띄우면 뗌) */if(/^#read-/.test(location.hash))document.documentElement.classList.add('dr')</script>
 <style>html.dr,html.dr body{background:#16161a}html.dr #top,html.dr .tabs,html.dr .view{visibility:hidden}</style>
 </head>
 <body>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="sm-mark" viewBox="0 0 120 104"><g fill="none" stroke="currentColor" style="stroke-width:var(--sw,4.2)" stroke-linejoin="round"><path d="M57.8,46 C39.84,31.6 17.439999999999998,29.8 4.0,37.0 L4.0,94 C17.439999999999998,86.8 39.84,88.6 57.8,100.6 Z"/><path d="M62.2,46 C80.16,31.6 102.56,29.8 116.0,37.0 L116.0,94 C102.56,86.8 80.16,88.6 62.2,100.6 Z"/></g><circle cx="60" cy="10" r="5.4" fill="currentColor"/></symbol></svg>
+<div id="launch" aria-hidden="true"><svg class="lm"><use href="#sm-mark"/></svg></div>
+<script>/* 시작 화면: 세션의 첫 진입이 홈일 때만. 0.8초(탐색 시작부터)와 DOM 준비 가운데 늦은 쪽에 0.45초 동안 사라진다. 움직임 줄이기면 바로 뗀다 */(function(){var L=document.getElementById('launch'),h=location.hash,s=null;try{s=sessionStorage.getItem('launch')}catch(e){}if(s||(h&&h!=='#home')){L.remove();return}try{sessionStorage.setItem('launch','1')}catch(e){}var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;function out(){if(rm||document.hidden){L.remove();return}L.classList.add('out');setTimeout(function(){L.remove()},520)}function go(){setTimeout(out,Math.max(0,800-performance.now()))}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>
 <header class="top" id="top"><div>
- <a class="logo" href="#home" aria-label="오래된 문장 홈">오래된 문장</a>
+ <a class="logo" href="#home" aria-label="셈페르 홈"><svg class="lm" aria-hidden="true"><use href="#sm-mark"/></svg></a>
  <nav class="tabs" aria-label="주요 메뉴">
   <a href="#home" data-v="home"><svg class="i" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg>홈</a>
   <a href="#shelf" data-v="shelf"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/><path d="M6 18.5a2 2 0 0 1 2-2h10"/></svg>서재</a>
@@ -892,7 +906,7 @@ function openAt(i,f){
  $('#rttl').textContent=cur?`${ROM[cur]}. ${c.t}`:B.title;
  CHN=cur?chars(c):0;whereS='';
  $('#prev').disabled=cur===0;$('#next').disabled=cur===PAGES.length-1;
- document.title=`${cur?ROM[cur]+'. '+c.t:B.title} · 오래된 문장`;
+ document.title=`${cur?ROM[cur]+'. '+c.t:B.title} · 셈페르`;
  scroller.scrollTop=f>0?f*(scroller.scrollHeight-scroller.clientHeight):0;
  wiReset();   /* 때·곳은 제목 아래(.lead)에만: 그림 위에 한 번 더 띄우면 같은 말이 두 번 보인다 */
  onScroll();Live.resize();FX.resize();motion();Player.follow();
@@ -1302,7 +1316,7 @@ const Music=(()=>{
  function rise(x,t){const now=ac.currentTime;x.g.gain.cancelScheduledValues(now);x.g.gain.setValueAtTime(x.g.gain.value,now);x.g.gain.linearRampToValueAtTime(1,now+t)}
  function meta(track){
   if(!('mediaSession' in navigator)||!window.MediaMetadata)return;
-  try{navigator.mediaSession.metadata=new MediaMetadata({title:B?B.title:'오래된 문장',artist:'오래된 문장',album:B?B.title+' · 오래된 문장':'오래된 문장',artwork:B&&B.cover&&B.cover.img?[{src:B.cover.img,sizes:'1280x960',type:'image/webp'}]:[]})}catch(_){}
+  try{navigator.mediaSession.metadata=new MediaMetadata({title:B?B.title:'셈페르',artist:'셈페르',album:B?B.title+' · 셈페르':'셈페르',artwork:B&&B.cover&&B.cover.img?[{src:B.cover.img,sizes:'1280x960',type:'image/webp'}]:[]})}catch(_){}
  }
  function stopAmb(){if(!amb)return;const a=amb;amb=null;const t=ac.currentTime;a.g.gain.cancelScheduledValues(t);a.g.gain.setValueAtTime(a.g.gain.value,t);a.g.gain.linearRampToValueAtTime(0,t+1.6);setTimeout(()=>a.src.forEach(s=>{try{s.stop()}catch(_){}}),1800)}
  /* 환경음은 녹음 아래 아주 작게 깐다(빗소리·바람·장작) */
@@ -1452,13 +1466,13 @@ function renderHome(){
    <div class="acts"><a class="btn" href="${readHref(fp.started?fp.pos:0,F)}">${fp.started?'이어 읽기':'읽기 시작'}</a><a class="btn line" href="#book-${F.id}">책 소개</a></div></div>
  </section>
  ${lp&&lp.started?`<section class="sec" aria-label="이어 읽기"><a class="cont" href="${readHref(lp.pos,lastB)}">${COVER(lastB)}<span><small>읽고 있는 책</small><b>${lastB.title}</b><small>${lp.pos?ROM[lp.pos]+'. '+esc(lastB.ch[lp.pos-1].t):'표지'} · ${lp.pct}%</small><span class="bar"><i style="width:${lp.pct}%"></i></span></span>${IC.arrow}</a></section>`:''}
- <section class="sec"><div class="hd"><h2>오래된 문장의 책</h2><a href="#shelf">서재 전체</a></div>
+ <section class="sec"><div class="hd"><h2>셈페르의 책</h2><a href="#shelf">서재 전체</a></div>
   <div class="rail shelf">${IDS.slice().reverse().slice(0,HOME_BOOKS).map(id=>{const b=BOOKS[id],s=stats(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div></a>`}).join('')}${IDS.length>HOME_BOOKS?`<a class="bk" href="#shelf"><span class="cover plain" style="--c:#efebe5;color:var(--ink)"><span></span><span><b>${IDS.length}권<br>모두 보기</b></span></span></a>`:''}</div></section>
  ${[...new Set([lp&&lp.started?lastB.id:null,...IDS.slice().reverse()].filter(Boolean))].slice(0,HOME_RAILS).map(id=>{const b=BOOKS[id];return`<section class="sec"><div class="hd"><h2>${b.cover.img?'장면':'문장'}으로 읽는 ${b.title}</h2><a href="#book-${id}">전체 목차</a></div>${sceneRail(b)}</section>`}).join('')}
  <section class="sec"><div class="hd"><h2>『${F.title}』이 남기는 세 가지</h2></div>${takeList(F)}</section>
  ${SOON.length?`<section class="sec"><div class="hd"><h2>곧 만나요</h2><small>저작권이 끝난 고전부터 차례로</small></div>
   <div class="rail shelf">${SOON.map(soonCard).join('')}</div></section>`:''}
- <footer class="foot">저작권 보호 기간이 끝난 원작을 원문에서 직접 옮기고 줄였습니다. 번역·축약·「지금, 나에게」: 오래된 문장 편집부. 책마다 원문 판본·그림·음악의 출처는 책 소개 맨 아래에 있어요. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
+ <footer class="foot">저작권 보호 기간이 끝난 원작을 원문에서 직접 옮기고 줄였습니다. 번역·축약·「지금, 나에게」: 셈페르 편집부. 책마다 원문 판본·그림·음악의 출처는 책 소개 맨 아래에 있어요. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
  Player.ui();
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const k=b.dataset.wish;wish.has(k)?wish.delete(k):wish.add(k);store.set('wish',[...wish]);$$('[data-wish]').forEach(x=>x.dataset.wish===k&&x.setAttribute('aria-pressed',wish.has(k)));toast(wish.has(k)?`『${k}』을 찜했어요. 나오면 가장 먼저 보여 드릴게요`:'찜을 해제했어요')});
@@ -1509,7 +1523,7 @@ function renderBook(){
   <ol class="toc">${B.ch.map((c,k)=>{const i=k+1;return`<li class="${visited.has(i)?'done':''}"><a href="${readHref(i)}"><span class="th">${thumb(c,i)}</span><span><small>${ROM[i]} · ${esc(c.sub)}</small><b>${esc(c.t)}</b></span><em>${visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'}</em></a></li>`}).join('')}</ol></section>
 
  <section class="sec"><p class="about">원문을 직접 옮긴 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 ${esc(B.source.replace(/^.*\), /,''))}과 한 글자씩 대조했습니다. 읽는 중에 <b>Aa</b> → 「${B.langName} 원문 함께 보기」를 켜면 그 문장 아래에 원문이 나와요. 나머지 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 ${B.authorShort}의 말이 아니라 편집자의 글입니다.${B.artNote?' '+esc(B.artNote):''}${Object.keys(TR).length?` 음악은 ${[...new Set(Object.values(TR).map(t=>t.perf).filter(Boolean))].map(esc).join(', ')}의 퍼블릭 도메인 녹음입니다.`:''} 원문 판본: ${esc(B.source)}.</p></section>`;
- document.title=`${B.title} · 오래된 문장`;
+ document.title=`${B.title} · 셈페르`;
  Player.ui();bookReviews();
 }
 /* ---- 책을 덮으며 · 독자 후기 (#end-ID, #end-ID-aft, #end-ID-cast) ----
@@ -1542,7 +1556,7 @@ function renderEnd(tab){
   <div class="rate"><span>이 책은 어땠나요?</span><span class="stars" role="radiogroup" aria-label="별점">${[1,2,3,4,5].map(k=>`<button type="button" role="radio" data-star="${k}" aria-checked="${k<=mine}" aria-label="별 ${k}개">${STAR}</button>`).join('')}</span></div></div></section>
  <nav class="etab" role="tablist" aria-label="책을 덮으며">${[['rv','독자 후기'],['aft','줄거리·해석'],['cast','등장인물']].map(([k,t])=>`<button type="button" role="tab" data-etab="${k}" aria-selected="${endTab===k}">${t}</button>`).join('')}</nav>
  <div id="endP"></div>`;
- endPanel();document.title=`책을 덮으며 · ${B.title} · 오래된 문장`;Player.ui();
+ endPanel();document.title=`책을 덮으며 · ${B.title} · 셈페르`;Player.ui();
 }
 function endPanel(){
  const P=$('#endP');if(!P)return;const A=B.after||{},done=finished(B);
@@ -1555,7 +1569,7 @@ function endPanel(){
    <h3>지금의 우리에게<small>편집부의 글</small></h3><ol class="les">${A.lessons.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
    <h3>여러 갈래의 해석</h3><div class="says">${A.readings.map(x=>`<div><b>${esc(x.h)}</b><p>${esc(x.p)}</p></div>`).join('')}</div>
    <h3>알아 두면 좋은 이야기</h3>${A.facts.map(x=>`<div class="fact"><b>${esc(x.t)}</b><p>${esc(x.p)}</p></div>`).join('')}
-   <p class="cnote" style="margin-top:18px">해석과 ‘이 책이 하고 싶은 말’은 오래된 문장 편집부가 정리한 읽기이며, ${esc(B.author)}의 말이 아닙니다.</p></div>`;return}
+   <p class="cnote" style="margin-top:18px">해석과 ‘이 책이 하고 싶은 말’은 셈페르 편집부가 정리한 읽기이며, ${esc(B.author)}의 말이 아닙니다.</p></div>`;return}
  /* 독자 후기 */
  const nick=store.get('nick','');
  /* 후기 서버가 없는 곳(아티팩트)에서는 쓰는 칸을 감추고 질문만 생각거리로 보여 준다 */
@@ -1573,7 +1587,7 @@ function revHTML(r,k){const op=RV.open.has(r.id);return`<li class="rv${RV.anim?'
  ${op?`<ul class="rps">${r.replies.map(p=>`<li><div class="h"><b>${esc(p.nick)}</b>${p.mine?'<span class="me">내 글</span>':''}<span>${ago(p.created)}</span>${p.mine?`<button type="button" data-rdel="${p.id}" data-kind="p" style="margin-left:auto;font-size:12.5px;color:var(--mute)">삭제</button>`:`<button type="button" data-rrpt="${p.id}" data-kind="p" style="margin-left:auto;font-size:12.5px;color:var(--mute)">신고</button>`}</div><p>${esc(p.body)}</p></li>`).join('')}<li><form data-rform="${r.id}"><input maxlength="500" placeholder="답글을 남겨 주세요" aria-label="답글"><button class="btn sub" type="submit">등록</button></form></li></ul>`:''}</li>`}
 function drawReviews(){
  const L=$('#rvList');if(!L)return;
- if(RV.err==='noapi'){L.innerHTML=`<div class="off">${SITE&&location.origin===SITE?'후기를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.':SITE?`다른 독자들의 후기는 오래된 문장 웹사이트에서 함께 나눌 수 있어요.<br><a href="${SITE}/#end-${B.id}" target="_blank" rel="noopener">${SITE.replace('https://','')}</a>`:'독자 후기는 오래된 문장 웹사이트가 열리면 함께 나눌 수 있어요.'}</div>`;return}
+ if(RV.err==='noapi'){L.innerHTML=`<div class="off">${SITE&&location.origin===SITE?'후기를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.':SITE?`다른 독자들의 후기는 셈페르 웹사이트에서 함께 나눌 수 있어요.<br><a href="${SITE}/#end-${B.id}" target="_blank" rel="noopener">${SITE.replace('https://','')}</a>`:'독자 후기는 셈페르 웹사이트가 열리면 함께 나눌 수 있어요.'}</div>`;return}
  if(RV.err){L.innerHTML=`<div class="off">후기를 불러오지 못했어요. <button type="button" data-rretry style="text-decoration:underline">다시 시도</button></div>`;return}
  if(!RV.data){L.innerHTML='<p class="cnote" style="margin-top:24px">후기를 불러오는 중…</p>';return}
  const d=RV.data;
@@ -1663,7 +1677,7 @@ async function route(){
  }else{if(!wasHidden){SWAP.forEach(clearTimeout);SWAP.clear();TOK++;wiReset()}   /* 리더를 떠나면 남은 그림 전환 예약을 버린다(다른 책으로 가면 PAGES가 바뀜) */
   /* 책을 덮으면(리더를 떠나 책 소개·책을 덮으며·홈 등으로 가면) 음악과 환경음도 함께 멈춘다(2026-12-11 사용자: “책 덮으면 노래도 꺼지게”). 음악은 리더(표지 = 0쪽 포함)에서만 켤 수 있다 */
   if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'))Player.stop();
-  motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='오래된 문장'}
+  motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='셈페르'}
  Player.ui();ROUTED=true;document.documentElement.classList.remove('dr');
 }
 window.addEventListener('hashchange',route);

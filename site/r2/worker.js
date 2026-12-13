@@ -10,8 +10,8 @@ const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 's
 const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', css: 'text/css; charset=utf-8',
   webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', svg: 'image/svg+xml', woff2: 'font/woff2', woff: 'font/woff', mp4: 'audio/mp4', m4a: 'audio/mp4', mp3: 'audio/mpeg', txt: 'text/plain; charset=utf-8' };
 const IMMUTABLE = 'public, max-age=31536000, immutable';
-const BLOCKED = '<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>오래된 문장</title>'
-  + '<body style="margin:0;font:16px/1.7 system-ui,sans-serif"><main style="max-width:30em;margin:22vh auto 0;padding:0 24px"><h1 style="font-size:20px">오래된 문장</h1>'
+const BLOCKED = '<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>셈페르</title>'
+  + '<body style="margin:0;font:16px/1.7 system-ui,sans-serif"><main style="max-width:30em;margin:22vh auto 0;padding:0 24px"><h1 style="font-size:20px">셈페르</h1>'
   + '<p>죄송합니다. 이 서비스는 지금 대한민국에서만 이용할 수 있어요. 책마다 저작권 보호 기간이 나라에 따라 달라서, 다른 나라에서는 아직 열어 두지 않았습니다.</p></main></body></html>';
 
 const enc = new TextEncoder();
