@@ -25,7 +25,7 @@ take:[
  ['확인하고 움직이기','유령의 말만으로 사람을 죽일 수 없었던 왕자는 연극으로 증거를 찾았다.'],
  ['준비가 전부','모든 것을 계산할 수는 없다. 다만 다가오는 것을 맞을 마음은 지금 갖출 수 있다.']
 ],
-cover:{img:'img/hm1203.webp',w:1280,h:853,alt:'요릭의 해골을 손에 들고 들여다보는 햄릿',c:'#2b2f36',o:'Hamlet',q:{ko:'사느냐, 죽느냐, 그것이 문제로다.',en:'To be, or not to be, that is the question:',who:'햄릿 · 제3막 제1장'}},
+cover:{img:'img/hm0604.webp',w:1280,h:853,alt:'모두 떠난 방에서 홀로 서서 생각에 잠긴 검은 옷의 햄릿',c:'#2b2f36',o:'Hamlet',q:{ko:'사느냐, 죽느냐, 그것이 문제로다.',en:'To be, or not to be, that is the question:',who:'햄릿 · 제3막 제1장'}},
 ch:[
 /*CH1*/
 {t:"성벽 위의 유령",sub:"제1막에서",when:"제1막 제1장 · 덴마크 엘시노어 성의 망루, 자정 무렵",qAt:7,img:'img/hm0100.webp',pics:[
