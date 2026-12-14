@@ -62,6 +62,7 @@ async function api(req, env, url) {
   // 읽음 알림(랭킹): 리더에서 20초 넘게 읽은 책. 같은 날·같은 기기·같은 책은 한 번만, 한 주소에서 하루 200번·책마다 20번까지
   if (path === 'read') {
     if (!bookOk(b.book)) return J({ error: 'book' }, 400);
+    if (req.headers.get('X-QA-Key')) return J({ ok: 0, qa: 1 });   // 운영 점검(site_e2e·walk)이 연 리더는 랭킹에 세지 않는다
     const day = Math.floor((now + 324e5) / 864e5), t = now - 864e5;
     const c = await db.prepare('SELECT COUNT(*) n, SUM(book=?) k FROM reads WHERE ip=? AND created>?').bind(b.book, ip, t).first();
     if (c.n >= 200 || (c.k || 0) >= 20) return J({ ok: 0 });
