@@ -8,7 +8,9 @@
      같은 이름으로 내용이 바뀌는 파일(글꼴 서브셋·다시 그린 그림)이 옛것으로 남지 않게 캐시를 먼저 보지 않는다.
    - /f/<열쇠>(내용 주소: 카탈로그·책 데이터)는 영원히 같은 내용이라 캐시 먼저. .js는 'shell'에 최근 8개만 둬 끊겨도 앱이 열린다.
    - 같은 책을 새 판으로 다시 받으면(바뀐 파일만 받음) 새 판에 없는 옛 파일은 지운다(다른 내려받은 책이 쓰면 남김).
-   12-14: 앱(서재의 ‘내려받기’)에 붙임. */
+   12-14: 앱(서재의 ‘내려받기’)에 붙임.
+   - 받는 중에는 '__part/<id>' 기록을 둔다(받다 만 파일의 주인). 끊기거나 워커가 꺼져도 기록이 남아 다시 받으면 이어 받고(받은 파일은 건너뜀),
+     'list'가 그 책을 part로 알려 주면 앱이 이어 받거나 'drop'으로 치운다(반쯤 받은 파일이 주인 없이 남지 않게). 같은 책의 받기·지우기는 차례로 한다. */
 const SHELL = 'shell-v1', BOOKS = 'books-v1', RT = 'rt-v1', META = 'meta-v1';
 const scope = new URL(self.registration.scope);
 const abs = (p) => new URL(p, scope).href;
@@ -18,19 +20,31 @@ self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); })
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
 
+const BOOK = (id) => abs(`__books/${id}.json`), PART = (id) => abs(`__part/${id}.json`);
+const running = new Set();   // 이 워커가 지금 받는 책(워커가 새로 뜨면 비어 있다)
+
 async function download(id, port) {
   const say = (m) => port ? port.postMessage(m) : null;
-  const res = await fetch(abs(`api/books/${id}`), { cache: 'no-store' });
-  if (!res.ok) throw new Error('목록 ' + res.status);
-  const man = await res.json();
-  const cache = await caches.open(BOOKS);
+  running.add(id);   // 기록을 쓰기 전에: 그 사이 'list'가 이 책을 받다 만 것(part)으로 알리지 않게
+  try {
+    const res = await fetch(abs(`api/books/${id}`), { cache: 'no-store' });
+    if (!res.ok) throw new Error('목록 ' + res.status);
+    const man = await res.json();
+    const cache = await caches.open(BOOKS), meta = await caches.open(META);
+    await meta.put(PART(id), new Response(JSON.stringify({ id, data: man.data, files: man.files })));
+    return await fetchAll(id, man, cache, meta, say);
+  } finally { running.delete(id); }
+}
+
+async function fetchAll(id, man, cache, meta, say) {
   const list = Object.entries(man.files);
   const total = list.reduce((s, [, f]) => s + f[1], 0);
-  let done = 0, got = 0, skipped = 0;
+  let done = 0, got = 0, skipped = 0, fail = null;
   const queue = list.slice();
   async function one() {
     for (;;) {
-      const it = queue.shift(); if (!it) return;
+      const it = queue.shift(); if (!it || fail) return;
+      try {
       const [path, [key, size, url]] = it;
       const have = await cache.match(abs(path));
       if (have && have.headers.get('ETag') === `"${key.slice(2, 34)}"`) { skipped++; done += size; say({ type: 'progress', id, done, total }); continue; }
@@ -41,16 +55,19 @@ async function download(id, port) {
       const h = new Headers(r.headers); h.delete('X-Src');
       await cache.put(abs(path), new Response(buf, { status: 200, headers: h }));
       got++; done += size; say({ type: 'progress', id, done, total });
+      } catch (err) { fail = fail || err; return; }
     }
   }
-  await Promise.all([one(), one(), one(), one()]);   // 동시에 넷
+  await Promise.all([one(), one(), one(), one()]);   // 동시에 넷. 하나가 실패하면 나머지도 받던 파일까지만 하고 멈춘다
+  if (fail) throw fail;
   // 책 데이터는 앱이 내용 주소(/f/<열쇠>)로 부르므로 그 주소로도 담는다(끊긴 채로 책을 열 수 있게)
   const dk = man.files[man.data] && man.files[man.data][0];
   if (dk) { const d = await cache.match(abs(man.data)); if (d) await cache.put(abs(dk), d); }
-  const meta = await caches.open(META), prev = await meta.match(abs(`__books/${id}.json`));
-  await meta.put(abs(`__books/${id}.json`), new Response(JSON.stringify({ id, ver: man.ver, data: man.data, files: man.files, at: Date.now() })));
+  const prev = await meta.match(BOOK(id));
+  await meta.put(BOOK(id), new Response(JSON.stringify({ id, ver: man.ver, data: man.data, files: man.files, at: Date.now() })));
+  await meta.delete(PART(id));
   if (prev) {   // 새 판에 없는 옛 파일 지우기
-    const old = await prev.json(), keep = await usedPaths();
+    const old = await prev.json(), keep = await usedPaths([]);
     for (const u of fileUrls(old)) if (!keep.has(u)) await cache.delete(u);
   }
   return { id, ver: man.ver, files: list.length, bytes: total, fetched: got, skipped };
@@ -58,45 +75,75 @@ async function download(id, port) {
 
 /* 내려받은 책 하나가 캐시에 둔 주소들: 원래 경로들 + 책 데이터의 내용 주소 */
 const fileUrls = (o) => [...Object.keys(o.files).map(abs), ...(o.data && o.files[o.data] ? [abs(o.files[o.data][0])] : [])];
-async function usedPaths(skipId) {
+const isBook = (u) => u.startsWith(abs('__books/')), isPart = (u) => u.startsWith(abs('__part/'));
+/* 기록(다 받은 책·받다 만 책)들이 쓰는 주소. skip = 빼고 셀 기록 주소들 */
+async function usedPaths(skip) {
   const meta = await caches.open(META), keep = new Set();
   for (const req of await meta.keys()) {
-    if (skipId && req.url === abs(`__books/${skipId}.json`)) continue;
+    if (skip.includes(req.url)) continue;
     fileUrls(await (await meta.match(req)).json()).forEach((u) => keep.add(u));
   }
   return keep;
 }
+/* 받다 만 기록 치우기: 그 판의 파일 가운데 다른 기록이 쓰지 않는 것을 지운다(같은 책의 옛 판을 다 받아 두었으면 그 파일은 남는다) */
+async function dropPart(id) {
+  const meta = await caches.open(META), cache = await caches.open(BOOKS), part = await meta.match(PART(id));
+  if (!part) return 0;
+  const keep = await usedPaths([PART(id)]);
+  let n = 0;
+  for (const u of fileUrls(await part.json())) if (!keep.has(u) && (await cache.delete(u))) n++;
+  await meta.delete(PART(id));
+  return n;
+}
 
 async function remove(id) {
   const meta = await caches.open(META), cache = await caches.open(BOOKS);
-  const mine = await meta.match(abs(`__books/${id}.json`));
-  if (!mine) return { id, removed: 0 };
-  const keep = await usedPaths(id);
+  const dropped = await dropPart(id);
+  const mine = await meta.match(BOOK(id));
+  if (!mine) return { id, removed: dropped };
+  const keep = await usedPaths([BOOK(id)]);
   let removed = 0;
   for (const u of fileUrls(await mine.json())) if (!keep.has(u) && (await cache.delete(u))) removed++;
-  await meta.delete(abs(`__books/${id}.json`));
+  await meta.delete(BOOK(id));
   return { id, removed, kept: keep.size };
 }
 
 async function listDownloaded() {
   const meta = await caches.open(META), out = [];
-  for (const req of await meta.keys()) { const o = await (await meta.match(req)).json(); out.push({ id: o.id, ver: o.ver, files: Object.keys(o.files).length }); }
+  for (const req of await meta.keys()) {
+    const part = isPart(req.url);
+    if (!part && !isBook(req.url)) continue;
+    const o = await (await meta.match(req)).json();
+    if (part) { if (!running.has(o.id)) out.push({ id: o.id, part: true }); continue; }   // 받다 만 책: 앱이 이어 받거나 drop
+    out.push({ id: o.id, ver: o.ver, files: Object.keys(o.files).length });
+  }
   return out;
+}
+
+/* 같은 책의 일은 차례로(받는 중에 지우기가 끼어들어 반쯤 지워진 책이 ‘내려받음’으로 남지 않게) */
+const locks = new Map();
+function lock(id, fn) {
+  const p = (locks.get(id) || Promise.resolve()).catch(() => {}).then(fn);
+  locks.set(id, p); p.finally(() => { if (locks.get(id) === p) locks.delete(id); }).catch(() => {});
+  return p;
 }
 
 self.addEventListener('message', (e) => {
   const d = e.data || {}, port = e.ports && e.ports[0];
-  const job = d.type === 'download' ? download(d.id, port) : d.type === 'remove' ? remove(d.id) : d.type === 'list' ? listDownloaded() : null;
+  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port)) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
+    : d.type === 'drop' ? lock(d.id, () => running.has(d.id) ? 0 : dropPart(d.id)) : d.type === 'list' ? listDownloaded() : null;
   if (!job) return;
-  e.waitUntil(job.then((r) => port && port.postMessage({ type: 'done', result: r }), (err) => port && port.postMessage({ type: 'error', error: String(err && err.message || err) })));
+  const hb = port && setInterval(() => port.postMessage({ type: 'alive' }), 2e4);   // 큰 파일 하나를 오래 받거나 차례를 기다려도 앱이 워커가 살아 있음을 안다
+  e.waitUntil(job.then((r) => port && port.postMessage({ type: 'done', result: r }), (err) => port && port.postMessage({ type: 'error', error: String(err && err.message || err) }))
+    .finally(() => clearInterval(hb)));
 });
 
 // 캐시에 있는 전체 파일에서 Range 조각을 잘라 206으로
 async function ranged(req, full) {
   const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.get('Range') || '');
+  if (!m) return full;   // 읽기 전에 돌려준다(읽은 몸통은 다시 못 쓴다)
   const buf = await full.arrayBuffer(), size = buf.byteLength;
   let a, b;
-  if (!m) return full;
   if (m[1] === '') { a = Math.max(0, size - +m[2]); b = size - 1; } else { a = +m[1]; b = m[2] === '' ? size - 1 : Math.min(+m[2], size - 1); }
   if (a >= size || a > b) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
   const h = new Headers(full.headers);
@@ -131,7 +178,9 @@ self.addEventListener('fetch', (e) => {
         const c = r.clone();
         e.waitUntil(caches.open(SHELL).then(async (s) => {
           await s.put(req.url, c);
-          const ks = (await s.keys()).filter((k) => new URL(k.url).pathname.includes('/f/'));
+          // 최근 8개만 두되, 저장된 앱 껍데기(index.html)가 부르는 파일(카탈로그)은 지우지 않는다: 끊긴 채로 앱을 열 수 있게
+          const home = await s.match(abs('./')), html = home ? await home.text() : '';
+          const ks = (await s.keys()).filter((k) => { const p = new URL(k.url).pathname; return p.includes('/f/') && !html.includes(p.slice(scope.pathname.length)); });
           for (const k of ks.slice(0, Math.max(0, ks.length - 8))) await s.delete(k);
         }));
       }

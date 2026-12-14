@@ -55,8 +55,8 @@ public class MainActivity extends Activity {
             });
         }
         makeWeb();
-        if (saved != null) web.restoreState(saved);
-        else web.loadUrl(SITE + "/");
+        // 되살리기에 실패하면(null) 빈 화면 대신 첫 화면을 연다
+        if (saved == null || web.restoreState(saved) == null) web.loadUrl(SITE + "/");
         if (Build.VERSION.SDK_INT >= 33) {
             getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::back);
         }
@@ -173,7 +173,7 @@ public class MainActivity extends Activity {
         else finish();
     }
 
-    /** Android 12 이하의 뒤로 키(13부터는 onCreate의 OnBackInvokedCallback — 대상 36은 예측 뒤로 가기가 기본) */
+    /** Android 12 이하의 뒤로 키. 13부터는 onCreate의 OnBackInvokedCallback이 받는다(매니페스트 enableOnBackInvokedCallback=true: 13~15에서 이것이 없으면 콜백이 무시되고 키로 와서 앱이 닫힌다) */
     @Override
     public boolean onKeyUp(int code, KeyEvent e) {
         if (code == KeyEvent.KEYCODE_BACK && Build.VERSION.SDK_INT < 33) { back(); return true; }

@@ -1,5 +1,5 @@
 // 내려받기 시험: Miniflare(https, 실제 _worker = site/api.js + site/r2/worker.js, R2·D1) 위에 운영 주소를 흉내 내고 앱의 서재·내려받기·오프라인·랭킹 알림·캡처 막기 신호를 본다
-// 쓰는 법: miniflare·playwright가 설치된 폴더에 이 파일을 복사해 그 폴더에서 `node dl_lab.mjs <저장소> <build_packages.py가 만든 꾸러미 폴더>` (ESM import는 파일이 있는 폴더 기준이라 복사해야 함. 13가지 점검, FAIL이 있으면 고칠 것)
+// 쓰는 법: miniflare·playwright가 설치된 폴더에 이 파일을 복사해 그 폴더에서 `node dl_lab.mjs <저장소> <build_packages.py가 만든 꾸러미 폴더>` (ESM import는 파일이 있는 폴더 기준이라 복사해야 함. 17가지 점검, FAIL이 있으면 고칠 것)
 import { Miniflare, convertV4MiniflareOptions } from 'miniflare';
 import { createRequire } from 'node:module';
 import fs from 'node:fs'; import path from 'node:path';
@@ -23,10 +23,11 @@ console.log('lab ready');
 const { chromium } = require('playwright');
 const br = await chromium.launch();
 const ctx = await br.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ignoreHTTPSErrors: true });
-let OFF = false;
+let OFF = false, FAIL = null;   // FAIL = n: 앞으로 n개 파일만 받고 그 뒤 요청은 끊긴 것처럼
 // 운영 주소로 가는 요청(서비스 워커가 보내는 것 포함)을 로컬 Miniflare로 돌린다. OFF면 연결 끊김처럼
 await ctx.route('https://oraedoen-munjang.pages.dev/**', async (route) => {
   if (OFF) return route.abort('internetdisconnected');
+  if (FAIL !== null && !/\/api\//.test(route.request().url()) && /\/f\//.test(route.request().url()) && FAIL-- <= 0) return route.abort('connectionreset');
   const h = { ...route.request().headers() }; if (h.origin) h.origin = 'https://127.0.0.1:8791';
   const resp = await route.fetch({ url: route.request().url().replace('https://oraedoen-munjang.pages.dev', 'https://127.0.0.1:8791'), headers: h });
   await route.fulfill({ response: resp });
@@ -83,6 +84,33 @@ pg.on('dialog', (d) => d.accept());
 await pg.goto(S + '/#book-animal'); await pg.waitForTimeout(1200); await pg.click('[data-dl]'); await pg.waitForTimeout(1500);
 const rm = await pg.evaluate(async () => ({ t: document.querySelector('[data-dl]').textContent, lib: JSON.parse(localStorage.getItem('ob-lib')), n: (await (await caches.open('books-v1')).keys()).length }));
 ok('기기에서 지우기(서재에는 남음, 캐시 비움)', /내려받기/.test(rm.t) && rm.lib.animal && !rm.lib.animal.off && rm.n === 0, JSON.stringify(rm));
+// 받다 끊김 → 이어 받기(받은 파일 건너뜀) / 서재에 없는 책은 다음 시작 때 반쯤 받은 파일 치우기
+{
+  const meta = () => pg.evaluate(async () => (await (await caches.open('meta-v1')).keys()).map((k) => new URL(k.url).pathname));
+  const nb = () => pg.evaluate(async () => (await (await caches.open('books-v1')).keys()).length);
+  await pg.goto(S + '/#book-hamlet'); await pg.waitForTimeout(1200);
+  FAIL = 6; await pg.click('[data-dl]');
+  for (let i = 0; i < 100; i++) { await pg.waitForTimeout(150); if (!/내려받는 중/.test(await pg.evaluate(() => document.querySelector('[data-dl]').textContent))) break; }
+  const f1 = await pg.evaluate(() => ({ t: document.querySelector('[data-dl]').textContent, toast: document.getElementById('toast').textContent, lib: JSON.parse(localStorage.getItem('ob-lib')) }));
+  const m1 = await meta(), n1 = await nb();
+  ok('끊기면 실패 안내·단추 되돌림·받다 만 기록', /내려받기/.test(f1.t) && /내려받지 못했어요/.test(f1.toast) && !f1.lib.hamlet && m1.includes('/__part/hamlet.json') && n1 > 0, JSON.stringify({ t: f1.t, m1, n1 }));
+  FAIL = null; await pg.click('[data-dl]');
+  for (let i = 0; i < 200; i++) { await pg.waitForTimeout(150); if (/내려받음/.test(await pg.evaluate(() => document.querySelector('[data-dl]').textContent))) break; }
+  const m2 = await meta();
+  ok('다시 누르면 끝까지(받다 만 기록 없어짐)', !m2.includes('/__part/hamlet.json') && m2.includes('/__books/hamlet.json'), JSON.stringify(m2));
+  // 서재에 없는 책이 끊김 → 새로 열면 치움
+  const before = await nb();
+  await pg.goto(S + '/#book-kafka'); await pg.waitForTimeout(1200);
+  FAIL = 5; await pg.click('[data-dl]');
+  for (let i = 0; i < 100; i++) { await pg.waitForTimeout(150); if (!/내려받는 중/.test(await pg.evaluate(() => document.querySelector('[data-dl]').textContent))) break; }
+  FAIL = null; const mid2 = await nb(), m3 = await meta();
+  await pg.goto(S + '/#home'); await pg.reload(); await pg.waitForTimeout(4000);
+  const m4 = await meta(), after = await nb();
+  ok('서재에 없는 받다 만 책은 다음 시작 때 치움', m3.includes('/__part/kafka.json') && !m4.includes('/__part/kafka.json') && mid2 > before && after === before, JSON.stringify({ before, mid2, after, m4 }));
+  // 받는 중에 서재에서 빼기 막기
+  const lib = await pg.evaluate(() => JSON.parse(localStorage.getItem('ob-lib')));
+  ok('받은 책들 서재 기록', !!(lib.hamlet && lib.hamlet.off) && !lib.kafka, JSON.stringify(Object.keys(lib)));
+}
 ok('오류 없음', !errs.length, errs.slice(0, 5).join(' | '));
 // 랭킹 API
 const rk = await pg.evaluate(async () => (await fetch('/api/rank')).json());

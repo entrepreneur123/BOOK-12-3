@@ -1290,16 +1290,18 @@ const UL=(()=>{
    const t=plain(p),[s,e2]=word(t,offAt(p,lp.x,lp.y));pick(p,s,e2);try{navigator.vibrate&&navigator.vibrate(8)}catch(_){}},450)}},{passive:true});
  scroller.addEventListener('pointermove',e=>{
   if(lp&&e.pointerId===lp.id&&!lp.done&&Math.hypot(e.clientX-lp.x,e.clientY-lp.y)>10){clearTimeout(lp.t);lp=null}
+  if(md&&!(e.buttons&1)){if(md.on)swEnd=performance.now();md=null}   /* 단추를 화면 밖·위아래 막대 위에서 뗐으면 끌기를 끝낸다 */
   if(md&&(md.on||Math.hypot(e.clientX-md.x,e.clientY-md.y)>6)){md.on=true;const t=plain(md.p),b=offAt(md.p,e.clientX,e.clientY),A=Math.min(md.a,b),Z=Math.max(md.a,b);
    pick(md.p,word(t,A)[0],Z>A?word(t,Z-1)[1]:word(t,A)[1])}},{passive:true});
  const lift=e=>{if(lp&&e.pointerId===lp.id){clearTimeout(lp.t);if(lp.done)swEnd=performance.now();lp=null}if(md){if(md.on)swEnd=performance.now();md=null}};
  scroller.addEventListener('pointerup',lift);scroller.addEventListener('pointercancel',lift);
- /* 손잡이 끌기: 손가락에 가리지 않게 손잡이 위 22px 자리의 글자를 잡는다. 서로 넘어가면 앞뒤를 바꾼다 */
+ /* 손잡이 끌기: 손가락에 가리지 않게 손잡이 위 22px 자리의 글자를 잡는다. 서로 넘어가면 앞뒤를 바꾼다.
+    draw()가 손잡이를 다시 만들면 포인터 붙잡기가 풀리므로 움직임·뗌은 window에서 듣는다(글 밖에서 떼어도 끝나게) */
  txt.addEventListener('pointerdown',e=>{const h=e.target.closest('.ulh');if(!h||!sel)return;e.preventDefault();e.stopPropagation();drag={id:e.pointerId,h:h.dataset.h};try{h.setPointerCapture(e.pointerId)}catch(_){}});
- txt.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id||!sel)return;const o=offAt(sel.p,e.clientX,e.clientY-22);
+ window.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id||!sel)return;if(e.pointerType==='mouse'&&!(e.buttons&1))return dend(e);const o=offAt(sel.p,e.clientX,e.clientY-22);
   let s=sel.s,en=sel.e;if(drag.h==='s')s=o;else en=o;if(s>en){[s,en]=[en,s];drag.h=drag.h==='s'?'e':'s'}if(en-s<1)return;sel.s=s;sel.e=en;draw()});
  const dend=e=>{if(drag&&e.pointerId===drag.id){drag=null;swEnd=performance.now();if(sel){const t=plain(sel.p);[sel.s,sel.e]=trim(t,sel.s,sel.e);draw()}}};
- txt.addEventListener('pointerup',dend);txt.addEventListener('pointercancel',dend);
+ window.addEventListener('pointerup',dend);window.addEventListener('pointercancel',dend);
  txt.addEventListener('click',e=>{const b=e.target.closest('[data-ul]');if(!b||!sel)return;e.stopPropagation();b.dataset.ul==='add'?add():(del(sel.id),toast('밑줄을 지웠어요'))});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sel)clear()});
  return{paint,clear,tap,del,all:()=>L,find:id=>L.find(x=>x.id===id)};
@@ -1604,8 +1606,10 @@ const takeList=b=>`<ol class="take">${b.take.map(t=>`<li><b>${esc(t[0])}</b><spa
 /* 오늘의 고전: 그림 표지(banner)가 있는 책 가운데 한국 날짜(KST)로 하루에 한 권. 같은 날에는 누구에게나 같은 책, 어제와 같은 책은 고르지 않는다 */
 const dayKST=(t=Date.now())=>Math.floor((t+324e5)/864e5);
 const hash32=n=>{n=Math.imul(n^n>>>16,0x45d9f3b);n=Math.imul(n^n>>>16,0x45d9f3b);return(n^n>>>16)>>>0};
+/* 날마다 같은 기기·같은 날이면 같은 책. 어제 ‘실제로 보인’ 책과 겹치면 다음 책: 이레 전부터 차례로 짚어 와 밀린 결과끼리도 겹치지 않게 */
 function todayPick(d=dayKST()){const L=IDS.filter(id=>BOOKS[id].banner);if(!L.length)return IDS[IDS.length-1];
- const at=x=>L[hash32(x*2654435761)%L.length],p=at(d);return L.length>1&&p===at(d-1)?L[(L.indexOf(p)+1)%L.length]:p}
+ const at=x=>L[hash32(x*2654435761)%L.length];let p=null;
+ for(let x=d-7;x<=d;x++){let q=at(x);if(L.length>1&&q===p)q=L[(L.indexOf(q)+1)%L.length];p=q}return p}
 /* 고전 랭킹: 사이트 서버(/api/rank)가 이 기기 저마다 ‘하루에 책 한 권 한 번’으로 센 읽은 수. 지어낸 숫자는 넣지 않는다.
    서버가 없거나(개발 판) 아직 그 기간에 읽은 기록이 없으면 새로 나온 순서로 보여 주고 그렇게 밝힌다(왕관은 실제 순위에만) */
 const RKP=[['d','일간','최근 24시간'],['w','주간','최근 7일'],['m','월간','최근 30일']];
@@ -1661,6 +1665,7 @@ function renderShelf(){
 document.addEventListener('click',async e=>{
  if(e.target.closest('[data-shedit]')){shEdit=!shEdit;renderShelf();return}
  const r=e.target.closest('[data-librm]');if(!r)return;const id=r.dataset.librm,b=BOOKS[id];
+ if(DL.busy(id)){toast('내려받는 중이에요. 다 받은 뒤에 빼 주세요');return}
  if(lib[id]&&lib[id].off&&!confirm(`${ttl(b.title)} 서재에서 빼고 기기에 내려받은 파일도 지울까요?`))return;
  if(lib[id]&&lib[id].off)await DL.remove(id);
  delete lib[id];libSave();if(!libIds().length)shEdit=false;renderShelf();toast(`${ttl(b.title)} 서재에서 뺐어요`)});
@@ -1680,7 +1685,8 @@ function renderAll(){
  ${SOON.length?`<section class="sec"><div class="hd"><h2>곧 만나요</h2><small>만드는 중인 책</small></div><div class="grid">${SOON.map(soonCard).join('')}</div></section>`:''}`;
  Player.ui();
 }
-document.addEventListener('click',e=>{if(e.target.closest('[data-back]')){if(ROUTED&&history.length>1)history.back();else location.hash='#home'}});
+/* 뒤로: 앱 안에서 홈에서 왔을 때만 history.back(). 다른 사이트·주소창에서 바로 왔으면 이 앱을 떠나지 않게 홈으로 바꿔 놓는다 */
+document.addEventListener('click',e=>{if(e.target.closest('[data-back]')){if(PREVV==='home')history.back();else location.replace('#home')}});
 document.addEventListener('input',e=>{if(e.target.id!=='shQ')return;shQ=e.target.value;$('#shG').innerHTML=allGrid()});
 /* ---- 내려받기(12-14 사용자: 서재 = 내가 내려받은 책) ----
    사이트(앱)에서는 서비스 워커(site/r2/sw.js)가 책의 글·그림·음악을 기기에 담는다(연결이 없어도 읽힘, 내용 해시를 확인하며 받음).
@@ -1690,17 +1696,20 @@ const DL=(()=>{
  let reg=null;const job={};
  const ready=()=>reg||(reg=navigator.serviceWorker.register('/sw.js',{scope:'/'}).then(()=>navigator.serviceWorker.ready).catch(()=>null));
  const send=(msg,onp)=>ready().then(r=>new Promise((ok,no)=>{const w=r&&(navigator.serviceWorker.controller||r.active);if(!w)return no(new Error('nosw'));
-  const ch=new MessageChannel();ch.port1.onmessage=e=>{const d=e.data||{};if(d.type==='progress')onp&&onp(d);else if(d.type==='done')ok(d.result);else if(d.type==='error')no(new Error(d.error))};w.postMessage(msg,[ch.port2])}));
+  /* 2분 넘게 아무 소식(진행·20초마다 ‘살아 있음’)이 없으면(워커가 꺼짐 등) 실패로 본다: 단추가 ‘내려받는 중’에 멈추지 않게. 다시 누르면 받은 파일은 건너뛰고 이어 받는다 */
+  const ch=new MessageChannel();let wd=0;const end=f=>x=>{clearTimeout(wd);ch.port1.onmessage=null;ch.port1.close();f(x)},fine=end(ok),bad=end(no),arm=()=>{clearTimeout(wd);wd=setTimeout(()=>bad(new Error('timeout')),12e4)};
+  ch.port1.onmessage=e=>{const d=e.data||{};if(d.type==='progress'||d.type==='alive'){arm();d.type==='progress'&&onp&&onp(d)}else if(d.type==='done')fine(d.result);else if(d.type==='error')bad(new Error(d.error))};arm();w.postMessage(msg,[ch.port2])}));
  const mb=b=>b._mb?` · ${b._mb<10?b._mb.toFixed(1):Math.round(b._mb)}MB`:'';
  function label(id){const b=BOOKS[id],j=job[id],e=lib[id];
   if(j)return`<span class="dlp" style="--p:${(j.total?j.done/j.total*100:0).toFixed(1)}%"></span><span>내려받는 중 ${j.total?Math.floor(j.done/j.total*100):0}%</span>`;
   if(e&&e.off)return`${offMark}<span>내려받음</span>`;
   return can()?`<span>내려받기${mb(b)}</span>`:`<span>${e?'서재에 있음':'서재에 담기'}</span>`}
+ const busy=id=>!!job[id];
  const btn=id=>`<button class="btn sub dl" type="button" data-dl="${id}" aria-pressed="${!!(lib[id]&&(lib[id].off||!can()))}">${label(id)}</button>`;
  const upd=id=>$$(`[data-dl="${id}"]`).forEach(x=>{x.innerHTML=label(id);x.setAttribute('aria-pressed',!!(lib[id]&&(lib[id].off||!can())));x.classList.toggle('busy',!!job[id])});
  async function get(id,quiet){if(job[id]||!BOOKS[id])return;const b=BOOKS[id];
   if(!can()){if(!lib[id]){lib[id]={a:Date.now()};libSave()}upd(id);if(!quiet)toast(`${ttl(b.title)} 서재에 담았어요`);return}
-  job[id]={done:0,total:0};upd(id);
+  job[id]={done:0,total:0};upd(id);store.set('dlAny',1);
   try{const r=await send({type:'download',id},d=>{job[id]={done:d.done,total:d.total};upd(id)});
    const e=lib[id]||(lib[id]={a:Date.now()});if(!quiet)e.a=Date.now();e.off=r.ver||1;libSave();if(!quiet)toast(`${ttl(b.title)} 내려받았어요. 연결이 없어도 읽을 수 있어요`)}
   catch(_){if(!quiet)toast('내려받지 못했어요. 연결을 확인하고 다시 눌러 주세요')}
@@ -1708,16 +1717,19 @@ const DL=(()=>{
  async function remove(id){if(can())try{await send({type:'remove',id})}catch(_){}if(lib[id])delete lib[id].off;libSave();upd(id)}
  /* 앱을 열 때: 내려받은 책 가운데 새 판이 나온 책은 바뀐 파일만 다시 받는다(연결이 있을 때) */
  function refresh(){if(!can()||!navigator.onLine)return;const L=Object.keys(lib).filter(id=>BOOKS[id]&&lib[id].off&&BOOKS[id]._ver&&lib[id].off!==BOOKS[id]._ver);
-  if(!Object.values(lib).some(e=>e.off))return;
+  if(!Object.values(lib).some(e=>e.off)&&!store.get('dlAny'))return;   /* 한 번도 받은 적 없으면 서비스 워커를 깨우지 않는다 */
   /* 기기 저장 공간을 브라우저가 비웠으면(설정에서 사이트 데이터 지우기 등) ‘내려받음’ 표시도 거둔다 */
-  send({type:'list'}).then(async have=>{const on=new Set((have||[]).map(x=>x.id));let ch=false;
+  send({type:'list'}).then(async have=>{have=have||[];const on=new Set(have.filter(x=>!x.part).map(x=>x.id));let ch=false;
    for(const id in lib)if(lib[id].off&&!on.has(id)){delete lib[id].off;ch=true}if(ch){libSave();if(!$('#v-shelf').hidden)renderShelf()}
-   for(const id of L)if(lib[id]&&lib[id].off)await get(id,true)}).catch(()=>{})}
+   /* 받다 만 책: 서재에 있으면 이어 받고(받은 파일은 건너뜀), 없으면(처음 받다 끊긴 책) 반쯤 받은 파일을 치운다 */
+   const part=have.filter(x=>x.part&&BOOKS[x.id]).map(x=>x.id);
+   for(const id of part)if(!lib[id])await send({type:'drop',id}).catch(()=>{});
+   for(const id of new Set([...L,...part.filter(id=>lib[id])]))if(lib[id])await get(id,true)}).catch(()=>{})}
  document.addEventListener('click',async e=>{const t=e.target.closest('[data-dl]');if(!t)return;const id=t.dataset.dl,b=BOOKS[id];if(job[id])return;
   if(lib[id]&&lib[id].off){if(confirm(`${ttl(b.title)} 기기에서 지울까요? 서재에는 남고, 읽을 때 다시 받아요.`)){await remove(id);toast('기기에서 지웠어요')}return}
   if(lib[id]&&!can()){toast('이미 서재에 있어요');return}
   get(id)});
- return{btn,get,remove,refresh,can};
+ return{btn,get,remove,refresh,can,busy};
 })();
 /* ---- 책 정보 ---- */
 function renderBook(){
@@ -1878,7 +1890,7 @@ let RPT=0;function readPing(id){clearTimeout(RPT);if(!id||!SITE||location.origin
  RPT=setTimeout(()=>{if(reader.hidden||!B||B.id!==id)return;api('read',{book:id}).then(()=>store.set(k,d)).catch(()=>{})},2e4)}
 /* ---- 화면 전환(#home · #shelf · #book-ID · #read-ID-N · #notes). 1판 주소(#demian, #read-N)도 받는다 ---- */
 async function fontsReady(){try{await Promise.all([document.fonts.load("400 16px 'Munjang Buri'",'가'),document.fonts.load("600 16px 'Munjang Buri'",'가')]);await document.fonts.ready}catch(_){}}
-let RTK=0,VT=0,ROUTED=false;
+let RTK=0,VT=0,ROUTED=false,PREVV=null,CURV=null;
 async function route(){
  const tk=++RTK;
  let h=location.hash.slice(1)||'home';
@@ -1890,6 +1902,7 @@ async function route(){
   try{await need(bid)}catch(_){bid=null;if(tk===RTK)history.replaceState(null,'','#home');toast('책을 받지 못했어요. 연결을 확인하고 다시 눌러 주세요')}   /* 주소를 홈으로 돌려야 같은 링크를 다시 눌렀을 때 또 받는다 */
   clearTimeout(bt);document.body.classList.remove('busy');if(tk!==RTK)return}   /* 받는 사이 다른 곳을 눌렀으면 그쪽이 이긴다 */
  const v=mr&&bid?'read':mb&&bid?'book':me&&bid?'end':['home','shelf','notes','all'].includes(h)?h:'home';
+ if(v==='read')secure(true);   /* 앱(안드로이드)의 캡처 막기는 리더가 한 프레임이라도 보이기 전에 켠다 */
  /* 화면 바꾸기(12-12 사용자: “장면 넘어가거나 그럴 때 화면 깜빡임 절대 없게”): 빈 화면을 한 프레임도 보이지 않는다.
     리더로 들어갈 때 = 지금 화면을 둔 채 첫 그림을 디코드하고(최대 0.9초) 리더를 그 위에 0.28초 겹쳐 띄운 뒤 아래 화면을 감춘다.
     리더에서 나갈 때 = 갈 화면을 아래에 먼저 그려 두고 리더를 0.28초 걷어 낸다.
@@ -1904,7 +1917,7 @@ async function route(){
   $('#top').hidden=v==='read';document.body.classList.toggle('lock',v==='read');document.body.classList.toggle('dk',v==='read'&&darkR())};
  if(!enter)views();
  const wasHidden=reader.hidden;
- if(fadeOut){reader.classList.add('xf','fadeout');VT=setTimeout(()=>{reader.hidden=true;reader.classList.remove('xf','fadeout','leave');motion()},300)}
+ if(fadeOut){reader.classList.add('xf','fadeout');VT=setTimeout(()=>{reader.hidden=true;reader.classList.remove('xf','fadeout','leave');secure(false);motion()},300)}
  else if(!enter)reader.hidden=v!=='read';
  $$('.tabs a').forEach(a=>a.dataset.v===(v==='book'||v==='end'?'shelf':v==='all'?'home':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $$('.sheet.open').forEach(s=>s.classList.remove('open'));hidePop();
@@ -1922,8 +1935,8 @@ async function route(){
   /* 책을 덮으면(리더를 떠나 책 소개·책을 덮으며·홈 등으로 가면) 음악과 환경음도 함께 멈춘다(2026-12-11 사용자: “책 덮으면 노래도 꺼지게”). 음악은 리더(표지 = 0쪽 포함)에서만 켤 수 있다 */
   if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'||v==='all'))Player.stop();
   motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='셈페르'}
- secure(v==='read');if(v==='read'){libTouch(B.id);readPing(B.id)}else readPing(null);
- Player.ui();ROUTED=true;document.documentElement.classList.remove('dr');
+ if(v==='read'){libTouch(B.id);readPing(B.id)}else{readPing(null);if(!fadeOut)secure(false)}   /* 걷어 내는 중이면 리더가 다 사라진 뒤에 푼다 */
+ Player.ui();ROUTED=true;if(v!==CURV){PREVV=CURV;CURV=v}document.documentElement.classList.remove('dr');
 }
 window.addEventListener('hashchange',route);
 /* 시험 도구(scripts/qa/flicker.js)가 지금 장을 읽는 창구: 읽기만 */
