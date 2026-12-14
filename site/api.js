@@ -8,6 +8,7 @@ const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: 
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
 const H = async (salt, s) => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(salt + '|' + s))).slice(0, 32);
 const clean = (s, max) => String(s ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f​-‏‪-‮⁦-⁩]/g, '').replace(/\r\n?/g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, max);
+const RANK = { t: 0, v: null }; // 랭킹 계산 결과(isolate마다 60초)
 const LIMIT = 8; // 기기 하나가 10분에 쓸 수 있는 글·답글 수
 
 async function api(req, env, url) {
@@ -34,6 +35,16 @@ async function api(req, env, url) {
     return J({ count: st.n, avg: st.avg ? Math.round(st.avg * 10) / 10 : 0, rated: st.rated || 0,
       items: rows.map((r) => ({ id: r.id, nick: r.nick, body: r.body, stars: r.stars, likes: r.likes, created: r.created, mine: !!dev && r.dev === dev, liked: liked.has(r.id), replies: by[r.id] || [] })) });
   }
+  // 고전 랭킹(12-14): 최근 24시간·7일·30일 동안 읽은 기기 수(기기마다 하루에 책 한 번). 같은 isolate 안에서는 60초 동안 다시 세지 않는다
+  if (req.method === 'GET' && path === 'rank') {
+    const now = Date.now();
+    if (!RANK.v || now - RANK.t > 60000) {
+      const q = (ms) => db.prepare('SELECT book b, COUNT(*) n FROM reads WHERE created>? GROUP BY book ORDER BY n DESC LIMIT 30').bind(now - ms);
+      const [d, w, m] = (await db.batch([q(864e5), q(6048e5), q(2592e6)])).map((r) => r.results.filter((x) => bookOk(x.b)));
+      RANK.v = { d, w, m }; RANK.t = now;
+    }
+    return J(RANK.v);
+  }
   if (req.method !== 'POST') return J({ error: 'method' }, 405);
   // 다른 사이트에서 보낸 요청은 받지 않는다
   const origin = req.headers.get('Origin');
@@ -48,6 +59,16 @@ async function api(req, env, url) {
     const r = await db.prepare('SELECT (SELECT COUNT(*) FROM reviews WHERE dev=? AND created>?)+(SELECT COUNT(*) FROM replies WHERE dev=? AND created>?) d, (SELECT COUNT(*) FROM reviews WHERE ip=? AND created>?)+(SELECT COUNT(*) FROM replies WHERE ip=? AND created>?) i').bind(dev, t, dev, t, ip, t, ip, t).first();
     return r.d >= LIMIT || r.i >= LIMIT * 4; // 같은 와이파이·통신사 주소를 여럿이 쓸 수 있어 IP는 넉넉히
   };
+  // 읽음 알림(랭킹): 리더에서 20초 넘게 읽은 책. 같은 날·같은 기기·같은 책은 한 번만, 한 주소에서 하루 200번·책마다 20번까지
+  if (path === 'read') {
+    if (!bookOk(b.book)) return J({ error: 'book' }, 400);
+    const day = Math.floor((now + 324e5) / 864e5), t = now - 864e5;
+    const c = await db.prepare('SELECT COUNT(*) n, SUM(book=?) k FROM reads WHERE ip=? AND created>?').bind(b.book, ip, t).first();
+    if (c.n >= 200 || (c.k || 0) >= 20) return J({ ok: 0 });
+    await db.prepare('INSERT OR IGNORE INTO reads(day,book,dev,ip,created) VALUES(?,?,?,?,?)').bind(day, b.book, dev, ip, now).run();
+    if (Math.random() < 0.01) await db.prepare('DELETE FROM reads WHERE created<?').bind(now - 35 * 864e5).run();
+    return J({ ok: 1 });
+  }
   const nick = clean(b.nick, 16) || '익명의 독자';
   if (path === 'reviews') {
     if (!bookOk(b.book)) return J({ error: 'book' }, 400);

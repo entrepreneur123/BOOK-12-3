@@ -397,6 +397,14 @@ def main_r2():
     os.makedirs(os.path.dirname(qa_file), exist_ok=True)
     open(qa_file, 'w').write(qa_key)
     os.chmod(qa_file, 0o600)
+    # 후기·랭킹 표(schema.sql: IF NOT EXISTS라 몇 번 돌려도 같다)와 서비스 워커(내려받기·오프라인 읽기, 운영 배포에서만 — QA 판이 운영 sw.js를 바꾸지 않게)
+    for st in [x.strip() for x in re.sub(r'--[^\n]*', '', open(f'{R}/schema.sql', encoding='utf-8').read()).split(';') if x.strip()]:
+        q(REVIEWS_DB, st)
+    if BRANCH == 'main':
+        swp = f'{R}/site/r2/sw.js'
+        if hashlib.md5(open(swp, 'rb').read()).hexdigest() != (have.get('sw.js') or (0, ''))[1]:
+            r2_put('sw.js', swp)
+            print('서비스 워커(sw.js) 올림')
     # 가리키는 곳을 바꾸고(이 순간부터 새 배포) 서버를 올린다
     tmp = f'{out}/{cur_key}'
     json.dump({'rel': rel}, open(tmp, 'w'))

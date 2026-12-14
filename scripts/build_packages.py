@@ -30,13 +30,13 @@ const vm=require('vm'),fs=require('fs');const out={};const [list]=process.argv.s
 const plain=s=>s.replace(/\|[^⟧]+⟧/g,'').replace(/⟪!?|[⟦⟫]/g,'');
 const chars=c=>(c.p||[]).reduce((n,p)=>n+plain(p).length,0)+(c.note||'').length+(c.q&&!c.cover?c.q.ko.length:0);
 const DROP=new Set(['gloss','after','cast','intro','tracks','playlists','source','sourceUrl','sourceUrls','art','artNote','warn']);   // 책 소개·리더에서만 쓰는 것(그때는 전체 데이터가 있다)
-for(const [f,src] of JSON.parse(list)){const w={BOOKS:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),{window:w});
+for(const [f,src,ver,bytes] of JSON.parse(list)){const w={BOOKS:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),{window:w});
  for(const [id,b] of Object.entries(w.BOOKS)){
   const t=[{...b.cover,t:b.title,cover:1},...b.ch].reduce((n,c)=>n+chars(c),0)+b.take.reduce((n,x)=>n+x.join('').length,0);
   const o={};for(const k of Object.keys(b))if(!DROP.has(k))o[k]=b[k];
   const {pics,...cv}=b.cover;o.cover=cv;
   o.ch=b.ch.map(c=>{const img=c.img||(c.pics&&c.pics[0]&&c.pics[0].img);const x={t:c.t,q:c.q,pics:[]};if(img)x.img=img;return x});
-  o._st={pages:Math.round(t/650),min:Math.round(t/500)};o._src=src;out[id]=o}}
+  o._st={pages:Math.round(t/650),min:Math.round(t/500)};o._src=src;o._ver=ver;o._mb=Math.round(bytes/1e5)/10;out[id]=o}}   // _ver·_mb: 내려받기(서재)에서 판 비교·용량 표시
 process.stdout.write(JSON.stringify(out));
 """
 
@@ -99,7 +99,7 @@ def main():
     gen = os.path.join(os.path.dirname(os.path.abspath(out)), 'gen')
     os.makedirs(gen, exist_ok=True)
     stubs = subprocess.check_output(['node', '-e', STUB, json.dumps(
-        [[f'{app}/{books[b]["data"]}', '/' + books[b]['files'][books[b]['data']][0]] for b in books])]).decode()
+        [[f'{app}/{books[b]["data"]}', '/' + books[b]['files'][books[b]['data']][0], books[b]['ver'], books[b]['bytes']] for b in books])]).decode()
     def gen_write(name, body):
         # 새 파일에 쓰고 바꿔 끼운다: 제자리 덮어쓰기는 앞 배포가 하드 링크한 f/<옛 열쇠>의 내용까지 바꿔 버린다(12-12 r2_lab에서 잡음)
         dst, tmp = f'{gen}/{name}', f'{gen}/.{name}.{os.getpid()}'

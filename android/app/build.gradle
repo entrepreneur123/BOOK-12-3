@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'app.semper.reader'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'app.semper.reader'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '0.1-test'
+    }
+    buildTypes {
+        release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

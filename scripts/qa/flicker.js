@@ -15,7 +15,7 @@ const BASE=process.env.BASE||'http://localhost:8899';const R=path.resolve(__dirn
 const DEV={phone:{viewport:{width:390,height:844},isMobile:true,hasTouch:true},ipad:{viewport:{width:820,height:1180},isMobile:true,hasTouch:true},
  'ipad-land':{viewport:{width:1180,height:820},isMobile:true,hasTouch:true},desk:{viewport:{width:1440,height:900}}};
 const PIC=process.env.PIC||'demian',TYPO=process.env.TYPO||'werther',DEEP=process.env.DEEP||'gatsby';
-const PROBE=()=>{window.__FL=[];window.__FLn=0;const V=['home','shelf','book','notes','end'];let ready=false;
+const PROBE=()=>{window.__FL=[];window.__FLn=0;const V=['home','shelf','book','notes','end','all'];let ready=false;
  const tick=()=>{try{const now=performance.now();window.__FLn++;
   if(!ready){ready=document.readyState!=='loading'&&window.__app&&window.__app.PAGES&&!document.body.classList.contains('busy')&&now>300}
   if(ready){const rd=document.querySelector('#v-read');const rv=rd&&!rd.hidden;

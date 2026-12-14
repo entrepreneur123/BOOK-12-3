@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">셈페르</string>
+    <string name="offline">연결이 없어요.\n내려받은 책은 연결 없이도 읽을 수 있어요.\n연결되면 다시 열어 주세요.</string>
+</resources>

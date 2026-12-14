@@ -286,23 +286,11 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .cont small{display:block;font-size:13px;color:var(--mute)}
 .bar{display:block;height:3px;margin-top:10px;border-radius:3px;background:#e3e1dd;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--ink)}
-.scard{width:clamp(150px,19vw,210px)}
-.qcard{display:flex;flex-direction:column;gap:12px;box-sizing:border-box;width:clamp(210px,24vw,270px);min-height:216px;padding:20px 20px 18px;border-radius:14px;background:var(--soft);color:var(--ink)}
-.qcard i{font:italic 400 15px/1 var(--latin);color:var(--mute)}
-.qcard p{flex:1;font:500 15.5px/1.75 var(--serif);letter-spacing:-.01em;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
-.qcard b{font-size:13px;font-weight:600;color:var(--ink2)}
-.scard .pic{display:block;position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#ebe7e0}
-.scard .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.scard:hover .pic img{transform:scale(1.05)}
-.scard .pic>span.n{position:absolute;left:10px;top:8px;font:600 13px/1 var(--latin);color:#fff;text-shadow:0 1px 6px #0009}
-.scard b{display:block;margin-top:10px;font-size:15px;font-weight:700}
-.scard p{margin-top:3px;font:14px/1.6 var(--serif);color:var(--ink2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .take{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none;counter-reset:t}
 .take li{padding:20px;border-radius:16px;background:var(--soft)}
 .take li::before{counter-increment:t;content:counter(t,decimal-leading-zero);display:block;margin-bottom:14px;font:600 13px/1 var(--latin);color:var(--mute)}
 .take b{display:block;font-size:16px;font-weight:700}
 .take span{display:block;margin-top:6px;font:15px/1.7 var(--serif);color:var(--ink2)}
-.shelf .bk{width:clamp(118px,14vw,150px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:24px 16px}
 .bk .bar{margin-top:8px}
 .bk .meta{display:flex;align-items:flex-start;justify-content:space-between;gap:4px;margin-top:10px}
@@ -314,12 +302,56 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .srch input{flex:1;min-width:0;height:100%;border:0;background:none;font:15px var(--ui);color:var(--ink);outline:none}
 .srch input::-webkit-search-cancel-button{opacity:.5}
 .srch:focus-within{box-shadow:0 0 0 1.5px var(--ink) inset}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 18px;padding:0 20px}
-.chips::-webkit-scrollbar{display:none}
-.chips button{flex:none;height:34px;padding:0 14px;border-radius:17px;box-shadow:0 0 0 1px var(--line) inset;font-size:13.5px;font-weight:500;color:var(--ink2,#444);white-space:nowrap}
-.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
 .foot{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.8;color:var(--mute)}
 @media(max-width:760px){.take{grid-template-columns:minmax(0,1fr)}.banner{min-height:520px;border-radius:16px}}
+/* 고전 랭킹(12-14): 기간 탭 + 1~3위 왕관 카드 + 4위부터 목록 + 책 전체보기 */
+.rkhd{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.rkhd small{font-size:12.5px;color:var(--mute)}
+.seg2{display:inline-flex;padding:3px;border-radius:11px;background:var(--soft)}
+.seg2 button{height:34px;padding:0 16px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--mute);transition:background-color .2s,color .2s,box-shadow .2s}
+.seg2 button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px #0000001f}
+.rk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.6vw,28px);padding-top:30px}
+.rk3 .cover:not(.plain) .ct,.rk3 .cover:not(.plain)::before{display:none}   /* 제목은 표지 아래에 있으니 그림 표지에는 겹쳐 쓰지 않는다 */
+@media(min-width:1000px){.rkw{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:56px;align-items:start}.rkw .rkl{grid-template-columns:minmax(0,1fr);margin-top:30px}}
+.rk{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:start}
+.rk .rc{position:relative;display:block}
+.rk3 .rc{grid-column:1/-1;margin-bottom:12px}
+.rk .rn b{display:block;min-width:1.1em;font:600 20px/1.05 var(--latin);color:var(--ink)}
+.rk3 .rn b{font-size:24px}
+.rk .rt b{display:block;font-size:14px;font-weight:600;line-height:1.4}
+.rk .rt small{display:block;margin-top:2px;font-size:12.5px;color:var(--mute)}
+.crn{position:absolute;left:50%;top:-17px;z-index:3;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;transform:translateX(-50%);box-shadow:0 0 0 1px #0000000d,0 6px 14px -6px #0006}
+.crn svg{width:20px;height:20px;fill:var(--g1);stroke:var(--g2);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
+.crn.c1{--g1:#f1c24b;--g2:#a8780c}.crn.c2{--g1:#cfd4da;--g2:#7c848d}.crn.c3{--g1:#dba27a;--g2:#94603b}
+.rkl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:28px;margin-top:26px;border-top:1px solid var(--line)}
+.rkl .rk{grid-template-columns:46px 30px minmax(0,1fr);column-gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.rkl .rn b{text-align:center}
+.rkl .cover{border-radius:3px;box-shadow:0 0 0 1px #0000000f}
+.rkl .cover>:not(img),.rkl .cover::before{display:none}
+.btn.wide{display:flex;width:100%;margin-top:22px}
+.btn .cnt{font-size:13px;font-weight:500;color:var(--mute)}
+/* 내 서재 · 전체 책 */
+.bkh{display:flex;align-items:center}.bkh .ib{width:40px;height:40px;margin:-8px 2px -8px -10px}
+.hdb{height:32px;padding:0 2px;font-size:14px;font-weight:600;color:var(--mute)}
+.hdb[aria-pressed=true]{color:var(--ink)}
+.shn{margin:-6px 0 18px;font-size:13px;color:var(--mute)}
+.grid.lib{grid-template-columns:repeat(auto-fill,minmax(clamp(96px,26vw,150px),1fr));gap:24px 14px}
+.grid.lib .bk{position:relative}
+.grid.lib .meta b{font-size:13.5px}
+.grid.lib.edit .cover{opacity:.72;transition:opacity .2s}
+.rmx{position:absolute;top:-9px;right:-9px;z-index:3;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;box-shadow:0 0 0 3px var(--bg)}
+.rmx svg.i{width:15px;height:15px;stroke-width:2.2}
+.offm{display:inline-flex;vertical-align:-2px;margin-right:3px}
+.offm svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn.dl{position:relative;overflow:hidden;isolation:isolate}
+.btn.dl>span{position:relative}
+.btn.dl .dlp{position:absolute;inset:0 auto 0 0;z-index:-1;width:var(--p);background:color-mix(in srgb,var(--ink) 13%,transparent);transition:width .25s}
+.btn.dl.busy{cursor:progress}
+.btn.dl .offm{margin-right:0}.btn.dl .offm svg{width:17px;height:17px}
+/* 밑줄 화면 */
+.nt-tab{margin:0 0 18px}
+.etab .cnt{margin-left:6px;font-size:13px;font-weight:500;color:var(--mute)}
+.nt .ul{background:linear-gradient(transparent 68%,var(--hl) 68%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* ---------- 책 정보 ---------- */
 .bi{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:end;padding-top:12px}
 .bi .tag{font-size:13px;font-weight:600;color:var(--mute)}
@@ -373,8 +405,35 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
    선명한 층과 흐린 층은 같은 자리·같은 크기로 겹쳐 움직이므로 경계선이 생기지 않는다(피사계 심도처럼). */
 .reader{position:fixed;inset:0;z-index:20;overflow:hidden;background:var(--tint);color:var(--rink);transition:--tint 1.2s,--sa 1.2s,--sb 1.2s,background-color 1s,--mt 2.4s cubic-bezier(.42,0,.18,1),--mb 2.4s cubic-bezier(.42,0,.18,1);
  --tint:#121829;--rink:#ece8e1;--rmute:#b4b0bb;--rline:#ffffff26;--rcard:#ffffff0f;--sa:78%;--sb:56%;--fw:58vw;--fh:100vh}
-.reader.t-paper{--tint:#f2eee6;--rink:#22201e;--rmute:#5f5a54;--rline:#0000001c;--rcard:#00000008;--sa:90%;--sb:70%}
 .reader.t-white{--tint:#ffffff;--rink:#1d1c1b;--rmute:#5f5a54;--rline:#0000001a;--rcard:#00000007;--sa:93%;--sb:74%}
+.reader.t-black{--tint:#121212;--rink:#e9e6e1;--rmute:#a5a29d;--rline:#ffffff1f;--rcard:#ffffff0b}
+/* 내 밑줄(12-14): 그어 둔 밑줄 = 글줄 아래쪽 굵은 띠, 고르는 중 = 옅은 파랑 상자 + 양 끝 손잡이 + 말풍선 */
+.reader{--ulc:#f0c55a75;--sel:#7fa6ff47;--hnd:#5b8cff}
+.reader.t-white{--ulc:#f3cd52a6;--sel:#3a6df02e;--hnd:#3a6df0}
+.txt .ul{background:linear-gradient(transparent 66%,var(--ulc) 66%,var(--ulc) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;cursor:pointer}
+.txt .ul.flash{animation:ulf 1.8s ease-out}
+@keyframes ulf{0%,35%{background-color:color-mix(in srgb,var(--ulc) 60%,transparent)}100%{background-color:transparent}}
+.selx{position:absolute;inset:0;z-index:4;pointer-events:none}
+.selx .sr{position:absolute;border-radius:2px;background:var(--sel)}
+.ulh{position:absolute;width:44px;height:40px;margin:-4px 0 0 -22px;pointer-events:auto;touch-action:none;cursor:ew-resize}
+.ulh::before{content:"";position:absolute;left:21px;top:-1.2em;width:2px;height:1.25em;background:var(--hnd)}
+.ulh::after{content:"";position:absolute;left:15px;top:2px;width:14px;height:14px;border-radius:50%;background:var(--hnd);box-shadow:0 1px 4px #0005}
+.ulb{position:absolute;z-index:5;transform:translate(-50%,calc(-100% - 12px));pointer-events:auto;border-radius:12px;background:#1d1d1f;color:#fff;box-shadow:0 10px 28px -10px #000a,0 0 0 1px #ffffff14;text-shadow:none;font:600 14px/1 var(--ui);animation:ulb .16s ease-out}
+.ulb.dn{transform:translate(-50%,34px)}
+.ulb button{height:42px;padding:0 18px;border-radius:12px;color:#fff;white-space:nowrap}
+.ulb button:focus-visible{outline-offset:-3px}
+@keyframes ulb{from{opacity:0}}
+/* 배경(12-14 사용자): 그라데이션 = 그림이 흐려지며 글 바탕까지 이어짐(예전 ‘장면’). 화이트·블랙 = 종이책처럼 그림 자리에는 그림만, 글 쪽은 흰·검은 바탕으로 바로 나뉜다.
+   나뉜 판(.split): 흐린 층·그늘을 쓰지 않고, 선명한 층은 그림 자리(넓은 화면 왼쪽 --fw, 세로 화면 위쪽 --sh)에서 잘라 경계가 곧다 */
+.reader.split .bd,.reader.split .shade{display:none}
+.reader.split .stage{-webkit-mask-image:none;mask-image:none;background:var(--tint)}
+.wide.split .stage{right:auto;width:var(--fw)}
+.wide.split .txt{width:calc(100% - var(--fw));max-width:none;margin-left:var(--fw);padding-left:clamp(28px,4vw,72px);padding-right:clamp(24px,4.6vw,80px)}
+.wide.split .rtop{background:linear-gradient(180deg,color-mix(in srgb,var(--tint) 70%,transparent),transparent)}
+.wide.split .rtop .ttl{color:var(--rink);text-shadow:none}.wide.split #rback{color:var(--rink);filter:none}
+.narrow.split .stage{bottom:auto;height:var(--sh)}
+.narrow.split .scroller{top:var(--sh)}
+.split .rbar{background:linear-gradient(0deg,var(--tint) 45%,transparent)}
 /* 흐린 층: 같은 그림을 미리 흐리게 만든 작은 파일(img/b/)로 깔고, 그림 밖은 거울처럼 이어 붙인다 */
 .bd{position:absolute;inset:0;overflow:hidden;background:var(--tint)}
 .bd .kb>img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none}
@@ -401,13 +460,13 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .scene.in{opacity:0}
 /* 풀이: 형광펜 */
 .gl{--hl:#f6d77a55;background:linear-gradient(transparent 62%,var(--hl) 62%,var(--hl) 94%,transparent 94%);border-radius:2px;cursor:pointer;transition:background-color .2s}
-.t-paper .gl,.t-white .gl{--hl:#f2c84b66}
+.t-white .gl{--hl:#f2c84b66}
 .gl.on,.gl:hover{background-color:#f6d77a33}
 .gl:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .glc{position:absolute;left:50%;bottom:calc(72px + env(safe-area-inset-bottom));z-index:30;width:min(520px,calc(100% - 24px));padding:16px 18px 14px;border-radius:16px;background:var(--rcardS,#1d1f27fa);color:#efece6;box-shadow:0 18px 50px #0007,0 0 0 1px #ffffff14;
  transform:translate(-50%,16px);opacity:0;transition:transform .25s cubic-bezier(.2,.7,.2,1),opacity .2s}
 .glc.open{transform:translate(-50%,0);opacity:1}
-.t-paper .glc,.t-white .glc{background:#fffffff5;color:#1d1c1b;box-shadow:0 18px 50px #0003,0 0 0 1px #0000000f}
+.t-white .glc{background:#fffffff5;color:#1d1c1b;box-shadow:0 18px 50px #0003,0 0 0 1px #0000000f}
 .wide .glc{left:75%;width:min(480px,calc(50% - 40px))}
 .glc .gk{display:flex;align-items:center;justify-content:space-between;margin:0 0 2px;font:600 12px/1 var(--ui);letter-spacing:.02em;opacity:.62}
 .glc .gk .ib{margin:-10px -10px -10px 0}
@@ -471,7 +530,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .typo2 p{font:400 13px/1.6 var(--ui);opacity:.7}
 .typo2 blockquote{margin:0;max-width:17em;font:500 clamp(19px,2vw,27px)/1.7 var(--serif);letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
 .typo2:has(blockquote) .rn{font-size:clamp(28px,3.2vw,42px)}
-.t-paper .typo2,.t-white .typo2{color:#2b2723}.t-paper .typo2 .ru,.t-white .typo2 .ru{background:#2b272355}
+.t-white .typo2{color:#2b2723}.t-white .typo2 .ru{background:#2b272355}
 /* 그림이 아직 없는 장: 넓은 화면은 왼쪽 그림 자리에 그 장의 문장, 폰은 그림 띠 없이 글부터 */
 .wide .typo2{right:auto;width:calc(var(--fw)*.8);padding:0 5%}
 .narrow .typo2{display:none}
@@ -513,13 +572,13 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 핵심 문장: 화면에 들어오면 그림의 빛깔이 천천히 스민다. 반전 문장은 맞은편 빛깔 */
 .key{font-style:normal;color:hsl(var(--kh,36) 58% 79%);text-shadow:0 0 22px hsl(var(--kh,36) 70% 60%/.28)}
 .key.turn{color:hsl(calc(var(--kh,36) + 150) 62% 82%);text-shadow:0 0 22px hsl(calc(var(--kh,36) + 150) 70% 62%/.3)}
-.t-paper .key,.t-white .key{color:hsl(var(--kh,36) 62% 27%);text-shadow:none}
-.t-paper .key.turn,.t-white .key.turn{color:hsl(calc(var(--kh,36) + 150) 64% 24%)}
+.t-white .key{color:hsl(var(--kh,36) 62% 27%);text-shadow:none}
+.t-white .key.turn{color:hsl(calc(var(--kh,36) + 150) 64% 24%)}
 .mv .txt p[data-k] .key{color:inherit;text-shadow:none;transition:color 1.6s .7s ease,text-shadow 1.6s .7s ease}
 .mv .txt p[data-k].seen .key{color:hsl(var(--kh,36) 58% 79%);text-shadow:0 0 22px hsl(var(--kh,36) 70% 60%/.28)}
 .mv .txt p[data-k].seen .key.turn{color:hsl(calc(var(--kh,36) + 150) 62% 82%);text-shadow:0 0 22px hsl(calc(var(--kh,36) + 150) 70% 62%/.3)}
-.mv.t-paper .txt p[data-k].seen .key,.mv.t-white .txt p[data-k].seen .key{color:hsl(var(--kh,36) 62% 27%);text-shadow:none}
-.mv.t-paper .txt p[data-k].seen .key.turn,.mv.t-white .txt p[data-k].seen .key.turn{color:hsl(calc(var(--kh,36) + 150) 64% 24%);text-shadow:none}
+.mv.t-white .txt p[data-k].seen .key{color:hsl(var(--kh,36) 62% 27%);text-shadow:none}
+.mv.t-white .txt p[data-k].seen .key.turn{color:hsl(calc(var(--kh,36) + 150) 64% 24%);text-shadow:none}
 /* 반전 문장이 든 문단: 한 박자 쉬고(위 여백) 문장이 늦게 떠오른다 */
 .txt p.beat{margin-top:2em}
 .mv .txt p[data-k] .key.turn{opacity:.16}
@@ -527,8 +586,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 핵심 문장: 화면에 들어오면 문장 아래로 가는 먹선이 왼쪽에서 오른쪽으로 그어진다(줄이 바뀌면 다음 줄로 이어서) */
 .key{background:linear-gradient(hsl(var(--kh,36) 55% 72%/.55),hsl(var(--kh,36) 55% 72%/.55)) 0 100%/100% 1.5px no-repeat}
 .key.turn{background-image:linear-gradient(hsl(calc(var(--kh,36) + 150) 58% 76%/.6),hsl(calc(var(--kh,36) + 150) 58% 76%/.6))}
-.t-paper .key,.t-white .key{background-image:linear-gradient(hsl(var(--kh,36) 50% 35%/.45),hsl(var(--kh,36) 50% 35%/.45))}
-.t-paper .key.turn,.t-white .key.turn{background-image:linear-gradient(hsl(calc(var(--kh,36) + 150) 50% 30%/.5),hsl(calc(var(--kh,36) + 150) 50% 30%/.5))}
+.t-white .key{background-image:linear-gradient(hsl(var(--kh,36) 50% 35%/.45),hsl(var(--kh,36) 50% 35%/.45))}
+.t-white .key.turn{background-image:linear-gradient(hsl(calc(var(--kh,36) + 150) 50% 30%/.5),hsl(calc(var(--kh,36) + 150) 50% 30%/.5))}
 .mv .txt p[data-k] .key{background-size:0% 1.5px;transition:color 1.6s .7s ease,text-shadow 1.6s .7s ease,background-size 2.2s .9s cubic-bezier(.5,0,.2,1)}
 .mv .txt p[data-k].seen .key{background-size:100% 1.5px}
 .mv .txt p[data-k] .key.turn{transition:color 1.6s .7s ease,text-shadow 1.6s .7s ease,opacity 1.6s 1s ease,background-size 2.2s 1.6s cubic-bezier(.5,0,.2,1)}
@@ -541,7 +600,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .q footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:.6em;font:13px/1.4 var(--ui);color:var(--rmute)}
 .txt .sv{flex:none;color:var(--rmute)}
 .txt .sv[aria-pressed=true]{color:#ff8a9b}
-.t-paper .txt .sv[aria-pressed=true],.t-white .txt .sv[aria-pressed=true]{color:#c8475a}
+.t-white .txt .sv[aria-pressed=true]{color:#c8475a}
 .note{margin:2.6em 0 1.4em;padding:16px 18px 20px 22px;border-radius:14px;background:var(--rcard);border:1px solid var(--rline);font:15.5px/1.85 var(--ui)}
 .note .nl{display:flex;gap:8px;align-items:center;margin:0 0 4px;font-weight:700;font-size:14px}
 .note .nl span{font-weight:400;font-size:12.5px;color:var(--rmute)}
@@ -579,7 +638,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .wide .scroller{-webkit-mask-image:linear-gradient(180deg,#0000 0,#0000 40px,#000 118px,#000 calc(100% - 104px - env(safe-area-inset-bottom)),#0000 calc(100% - 50px - env(safe-area-inset-bottom)));mask-image:linear-gradient(180deg,#0000 0,#0000 40px,#000 118px,#000 calc(100% - 104px - env(safe-area-inset-bottom)),#0000 calc(100% - 50px - env(safe-area-inset-bottom)))}
 /* 글: 그림 위에 바로 놓이므로 장면 테마에서는 아주 옅은 그림자로 글자 가장자리를 받친다 */
 /* 그림자 빛깔은 움직이지 않는 사본(--tx)을 쓴다: --tint가 1.2초 동안 바뀌는 사이 모든 글자를 매 프레임 다시 그리지 않게 */
-.reader:not(.t-paper):not(.t-white) .txt{text-shadow:0 0 1px color-mix(in srgb,var(--tx,var(--tint)) 70%,transparent),0 1px 14px color-mix(in srgb,var(--tx,var(--tint)) 60%,transparent)}
+.reader.t-grad .txt{text-shadow:0 0 1px color-mix(in srgb,var(--tx,var(--tint)) 70%,transparent),0 1px 14px color-mix(in srgb,var(--tx,var(--tint)) 60%,transparent)}
 /* 그림 설명: 그림이 바뀌면 잠깐 떠올랐다가 넓은 화면에서는 남고, 폰에서는 몇 초 뒤 사라진다 */
 .pcap{position:absolute;left:clamp(16px,2.4vw,32px);bottom:calc(68px + env(safe-area-inset-bottom));z-index:3;max-width:calc(var(--fw) * .78);padding:6px 12px;border-radius:999px;background:#0b0e1aa6;color:#f3efe8;font:12.5px/1.45 var(--ui);transition:opacity .6s;pointer-events:none}
 .pcap.off{opacity:0}
@@ -670,10 +729,11 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none}
  </nav>
 </div></header>
 
-<main class="view" id="v-home"><script>/* 책·리더로 바로 들어오는 주소면 빈 홈 틀을 한 번도 보이지 않는다 */if(/^#(read|book|end)-|^#(demian|shelf|notes)$/.test(location.hash))document.getElementById('v-home').hidden=true</script></main>
+<main class="view" id="v-home"><script>/* 책·리더로 바로 들어오는 주소면 빈 홈 틀을 한 번도 보이지 않는다 */if(/^#(read|book|end)-|^#(demian|shelf|notes|all)$/.test(location.hash))document.getElementById('v-home').hidden=true</script></main>
 <main class="view" id="v-shelf" hidden></main>
 <main class="view" id="v-book" hidden></main>
 <main class="view" id="v-notes" hidden></main>
+<main class="view" id="v-all" hidden></main>
 <main class="view" id="v-end" hidden></main>
 
 <section class="reader" id="v-read" hidden aria-label="책 읽기">
@@ -779,7 +839,7 @@ const LOADING={};
 function need(id){const b=BOOKS[id];if(!b||!b._src)return Promise.resolve(b);
  return LOADING[id]||(LOADING[id]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=b._src;s.async=true;
   const fail=()=>{delete LOADING[id];s.remove();no(new Error('book '+id))};
-  s.onload=()=>BOOKS[id]&&!BOOKS[id]._src?ok(BOOKS[id]):fail();s.onerror=fail;document.head.appendChild(s)}))}
+  s.onload=()=>{const f=BOOKS[id];if(!f||f._src)return fail();f._ver=b._ver;f._mb=b._mb;f._st=f._st||b._st;ok(f)};   /* 카탈로그가 잰 판·용량은 전체 데이터에도 남긴다(내려받기 단추) */s.onerror=fail;document.head.appendChild(s)}))}
 let B,PAGES,SC,TR;
 /* 장마다 그림 여러 장: pics=[{at:문단 번호, img, cap, f:[x,y], m:움직임, fx:입자}]. 글을 내리다 그 문단에 닿으면 위 그림이 바뀐다 */
 function picsOf(b){if(b._pics)return;b._pics=1;b.cover.pics=b.cover.pics||(!b.cover.img?[]:[{at:0,img:b.cover.img,cap:b.cover.cap,alt:b.cover.alt,fx:b.cover.fx,f:b.cover.f,s:b.cover.s,w:b.cover.w,h:b.cover.h}]);
@@ -850,7 +910,7 @@ function stageHTML(c,i){
 const MDEF=[['drift',.5,.14,.7,.2,.0022,1],['light',.5,.45,.35,.3,0,.5,.18]];
 function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
  if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2${B.title.length>12?' class="long"':''}>${nbT(B.title)}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
-  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 그 뒤로도 이름을 누르면 언제든 다시 볼 수 있어요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다.</p>
+  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 그 뒤로도 이름을 누르면 언제든 다시 볼 수 있어요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다. 마음에 남는 어구는 길게 누르면(컴퓨터에서는 끌어서) 밑줄을 그어 ‘내 밑줄’에 모아 둘 수 있어요.</p>
   ${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}<div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button>${Object.keys(TR).length?'<button class="btn line" type="button" data-mtoggle>음악과 함께 읽기</button>':''}</div>`;
  const at=c.qAt??c.p.length,sp=c.spots||[],brk=c.brk||[],nx=PAGES[i+1];
  const lead=c.when||c.prev?`<div class="lead">${c.when?`<p class="when">${esc(c.when)}</p>`:''}${c.prev?`<p class="prev"><b>지난 이야기</b>${esc(c.prev)}</p>`:''}</div>`:'';
@@ -865,11 +925,14 @@ function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
 /* ---- 리더 상태 ---- */
 const reader=$('#v-read'),stage=$('#stage'),txt=$('#txt'),scroller=$('#scroller');
 let cur=0,loadedCh=-1,visited=new Set(),wide=true,SH=0,lastW=0,enterT;
-const S=Object.assign({fs:2,lh:1,ff:'serif',th:'scene',de:false,mo:true,vol:55,pl:'scene',amb:true},store.get('set',{}));
+const S=Object.assign({fs:2,lh:1,ff:'serif',th:'grad',de:false,mo:true,vol:55,pl:'scene',amb:true},store.get('set',{}));
 /* 3판(펼친 책)에서 고른 종이색은 2판 배경으로 한 번 되돌린다 */
-if(S.v!==4){S.v=4;S.th='scene'}
-if(!['scene','paper','white'].includes(S.th))S.th='scene';
-const FS=[15,16.5,18,19.5,21],LH=[1.75,1.95,2.15],THS=[['scene','장면'],['paper','종이'],['white','화이트']];
+if(S.v!==4){S.v=4;S.th='grad'}
+/* 배경 이름 바뀜(12-14): 장면 → 그라데이션, 종이 → 화이트(가장 가까운 밝은 바탕), 새로 블랙 */
+S.th={scene:'grad',paper:'white'}[S.th]||S.th;
+if(!['grad','white','black'].includes(S.th))S.th='grad';
+const FS=[15,16.5,18,19.5,21],LH=[1.75,1.95,2.15],THS=[['grad','그라데이션'],['white','화이트'],['black','블랙']];
+const split=()=>S.th!=='grad',darkR=()=>S.th!=='white';
 const moving=()=>S.mo&&!reduceMQ.matches;
 /* 판형: 가로가 넉넉하면(아이패드 가로·데스크톱) 나란히, 아니면 그림이 뒤에 깔리는 스크롤. 바뀌었으면 true */
 /* 그림 자리(FR): 넓은 화면은 왼쪽 58%, 폰·세로 화면은 위쪽 10분의 3(선명) + 그 아래로 흐려지는 자리. tx·ty = 볼 곳을 놓을 화면 위치 */
@@ -884,7 +947,7 @@ function layout(){
  return was!==w;
 }
 const frac=()=>{const m=scroller.scrollHeight-scroller.clientHeight;return m>0?scroller.scrollTop/m:0};
-function tint(){reader.style.setProperty('--tint',S.th==='scene'?SC[cur].t:'');reader.style.setProperty('--tx',S.th==='scene'?SC[cur].t:'');paint(stage.querySelector('.scene:last-of-type img'))}
+function tint(){reader.style.setProperty('--tint',S.th==='grad'?SC[cur].t:'');reader.style.setProperty('--tx',S.th==='grad'?SC[cur].t:'');paint(stage.querySelector('.scene:last-of-type img'))}
 let stB=null;   /* 무대(.stage)의 그림이 어느 책의 것인지 */
 function openAt(i,f){
  cur=Math.max(0,Math.min(PAGES.length-1,i));closeGloss(false);
@@ -894,7 +957,7 @@ function openAt(i,f){
  else{stage.innerHTML=stageHTML(c,cur);bd.innerHTML=''}
  stB=B;SWAP.forEach(clearTimeout);SWAP.clear();clearTimeout(settleT);TOK++;WANT=-1;lastStart=0;VEL=0;
  txt.className='txt'+(c.cover?' cv':'');txt.innerHTML=pageHTML(c,cur);
- PARA=[...txt.querySelectorAll('p[data-k]')];NOTE=txt.querySelector('.note');TURN=PARA.map(p=>p.querySelector('em.turn'));
+ PARA=[...txt.querySelectorAll('p[data-k]')];NOTE=txt.querySelector('.note');TURN=PARA.map(p=>p.querySelector('em.turn'));UL.paint();
  reader.classList.toggle('mv',moving()&&!!seenIO);if(seenIO){seenIO.disconnect();PARA.forEach(p=>seenIO.observe(p))}
  tint();
  PK=-1;SHK='';reader.classList.toggle('nopic',!(c.pics&&c.pics.length));if(!(c.pics&&c.pics.length)){Live.detach();FX.set('',null);caption('')}
@@ -1049,7 +1112,7 @@ const lumOf=(r,g,b)=>{const c=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;
 function paint(img){if(!img)return;const f=()=>{try{const g=tintCv.getContext('2d',{willReadFrequently:true});g.drawImage(img,0,0,16,16);const d=g.getImageData(0,0,16,16).data,L=[];let r=0,gg=0,b=0;
   for(let i=0;i<d.length;i+=4){r+=d[i];gg+=d[i+1];b+=d[i+2];L.push(lumOf(d[i],d[i+1],d[i+2]))}const n=L.length;L.sort((a,b)=>a-b);let a;
   {const [kh,ks]=hsl(r/n,gg/n,b/n);reader.style.setProperty('--kh',ks>.06?kh.toFixed(0):'36')}
-  if(S.th==='scene'){const [h,sat]=hsl(r/n,gg/n,b/n);{const v=`hsl(${h.toFixed(0)} ${Math.min(34,sat*100*.8).toFixed(0)}% 10%)`;reader.style.setProperty('--tint',v);reader.style.setProperty('--tx',v)}
+  if(S.th==='grad'){const [h,sat]=hsl(r/n,gg/n,b/n);{const v=`hsl(${h.toFixed(0)} ${Math.min(34,sat*100*.8).toFixed(0)}% 10%)`;reader.style.setProperty('--tint',v);reader.style.setProperty('--tx',v)}
    const Lp=L[Math.floor(n*.98)];a=Math.min(.93,Math.max(.55,(Lp-.12)/(Lp-.012)))}
   else{const Lq=L[Math.floor(n*.25)],Lt=S.th==='white'?1:.85;a=Math.min(.95,Math.max(.72,(.36-Lq)/(Lt-Lq)))}
   reader.style.setProperty('--sa',Math.round(a*100)+'%');reader.style.setProperty('--sb',Math.round(a*72)+'%')}catch(_){}};
@@ -1137,6 +1200,7 @@ reader.addEventListener('click',e=>{if(performance.now()-swEnd<350){e.stopPropag
 /* 형광펜 낱말을 누르면 풀이. 손가락으로 스크롤하다 멈추려고 누른 것은 풀이를 열지 않는다(스크롤 직후 0.35초) */
 scroller.addEventListener('click',e=>{
  const gl=e.target.closest('.gl,.nm,.nr');if(gl){e.stopPropagation();if(e.detail&&performance.now()-lastScrollT<350)return;gl.dataset.c!==undefined?openWho(+gl.dataset.c,gl):openGloss(gl);return}
+ const u=e.target.closest('.ul');if(u){if(!(e.detail&&performance.now()-lastScrollT<350))UL.tap(u);return}
  const g=e.target.closest('[data-go]');if(g)turn(+g.dataset.go);
 });
 scroller.addEventListener('keydown',e=>{const gl=e.target.closest('.gl,.nm');if(gl&&(e.key==='Enter'||e.key===' ')){e.preventDefault();e.stopPropagation();gl.classList.contains('nm')?openWho(+gl.dataset.c,gl):openGloss(gl)}});
@@ -1159,7 +1223,88 @@ glc.addEventListener('click',e=>{if(e.target.closest('[data-glx]'))closeGloss(tr
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!glc.hidden)closeGloss(true)});
 document.addEventListener('pointerdown',e=>{if(!glc.hidden&&!glc.contains(e.target)&&!e.target.closest('.gl,.nm,.nr,.wi'))closeGloss(false)});
 function hidePop(){$$('.o.open').forEach(x=>{x.classList.remove('open');x.setAttribute('aria-expanded','false')})}
-let rsT;addEventListener('resize',()=>{if(reader.hidden)return;clearTimeout(rsT);rsT=setTimeout(()=>{const f=frac();if(layout())scroller.scrollTop=f*(scroller.scrollHeight-scroller.clientHeight);reaim();Live.resize();FX.resize();onScroll()},150)});
+/* ---- 내 밑줄(12-14 사용자: “특정 어구를 밑줄 지어서 내 밑줄 파트에 남길 수 있게”) ----
+   폰·패드 = 본문을 길게 누르면 그 낱말이 잡히고, 양 끝 손잡이를 끌어 넓히거나 좁힌다. 컴퓨터 = 끌어서 고른다.
+   고른 곳 위의 말풍선 「밑줄 긋기」로 저장, 그어 둔 밑줄을 누르면 「밑줄 지우기」. 밑줄은 문단 하나 안에서만(같은 문단에서 겹치면 하나로 합친다).
+   본문 복사 막기(user-select:none)는 그대로 두고, 고른 곳은 직접 그린다. 위치 = 문단(p[data-k]) 글자 가운데 원문(.de)을 뺀 글자 순번 s~e, 글이 고쳐져 순번이 어긋나면 저장한 글(t)로 다시 찾는다 */
+const UL=(()=>{
+ let L=store.get('uls',[]),sel=null,box=null,lp=null,md=null,drag=null;
+ const save=()=>store.set('uls',L);
+ const BD=/[\s.,!?…·—–\-()“”‘’"'「」『』《》〈〉:;]/;
+ const inDe=n=>{for(let e=n.parentElement;e&&e.tagName!=='P';e=e.parentElement)if(e.classList.contains('de'))return true;return false};
+ const nodes=p=>{const w=document.createTreeWalker(p,NodeFilter.SHOW_TEXT),a=[];let n;while((n=w.nextNode()))if(!inDe(n))a.push(n);return a};
+ const plain=p=>nodes(p).map(n=>n.data).join('');
+ function rangeOf(p,s,e){const r=document.createRange();let at=0,ok=0;
+  for(const n of nodes(p)){const l=n.data.length;if(!(ok&1)&&s<=at+l){r.setStart(n,s-at);ok|=1}if(e<=at+l){r.setEnd(n,e-at);ok|=2;break}at+=l}return ok===3?r:null}
+ /* 손가락·마우스 자리 → 문단 안 글자 순번(caret API, 없으면 글자 상자를 훑는다). 문단 위·아래로 벗어나면 처음·끝 */
+ function offAt(p,x,y){const R=p.getBoundingClientRect();if(y<R.top)return 0;if(y>R.bottom)return plain(p).length;
+  let n=null,o=0;try{if(document.caretPositionFromPoint){const c=document.caretPositionFromPoint(x,y);if(c){n=c.offsetNode;o=c.offset}}else if(document.caretRangeFromPoint){const c=document.caretRangeFromPoint(x,y);if(c){n=c.startContainer;o=c.startOffset}}}catch(_){}
+  if(n&&n.nodeType===3&&p.contains(n)&&!inDe(n)){let at=0;for(const t of nodes(p)){if(t===n)return at+o;at+=t.data.length}}
+  let at=0,best=0,bd=1e9;const r=document.createRange();
+  for(const t of nodes(p)){for(let i=0;i<t.data.length;i++){r.setStart(t,i);r.setEnd(t,i+1);const b=r.getBoundingClientRect();if(!b.width)continue;
+   const d=Math.abs(y-(b.top+b.bottom)/2)*4+(x<b.left?b.left-x:x>b.right?x-b.right:0);if(d<bd){bd=d;best=at+i+(x>(b.left+b.right)/2?1:0)}}at+=t.data.length}
+  return best}
+ /* 그 자리의 낱말(어절). 빈칸·문장부호를 눌렀으면 바로 뒤(없으면 앞)의 낱말 */
+ const word=(t,i)=>{let s=Math.min(i,t.length-1);if(s<0)return[0,0];
+  if(BD.test(t[s])){let f=s;while(f<t.length&&BD.test(t[f]))f++;if(f<t.length&&f-s<=2)s=f;else{let b=s;while(b>=0&&BD.test(t[b]))b--;if(b<0)return[s,s];s=b}}
+  let e=s;while(s>0&&!BD.test(t[s-1]))s--;while(e<t.length&&!BD.test(t[e]))e++;return[s,e]};
+ const trim=(t,s,e)=>{while(s<e&&/\s/.test(t[s]))s++;while(e>s&&/\s/.test(t[e-1]))e--;return[s,e]};
+ /* 그어 둔 밑줄 칠하기: 문단의 글자 노드를 잘라 <span class="ul">로 감싼다 */
+ function wrap(p,s,e,id){let at=0;for(const n of nodes(p)){const l=n.data.length,a=Math.max(s,at),b=Math.min(e,at+l);
+  if(a<b){let t=n;if(a>at)t=t.splitText(a-at);if(b<at+l)t.splitText(b-a);const sp=document.createElement('span');sp.className='ul';sp.dataset.u=id;t.parentNode.insertBefore(sp,t);sp.appendChild(t)}at+=l}}
+ function unwrap(p,id){p.querySelectorAll(`.ul[data-u="${id}"]`).forEach(sp=>sp.replaceWith(...sp.childNodes));p.normalize()}
+ const mine=()=>L.filter(u=>u.b===B.id&&u.i===cur);
+ function locate(u,p){const t=plain(p);if(t.slice(u.s,u.e)===u.t)return[u.s,u.e];const k=t.indexOf(u.t);return k<0?null:[k,k+u.t.length]}
+ function paint(){clear();for(const u of mine()){const p=txt.querySelector(`p[data-k="${u.k}"]`),r=p&&locate(u,p);if(r)wrap(p,r[0],r[1],u.id)}}
+ /* 고른 곳 그리기(줄마다 상자 하나) + 손잡이 + 말풍선 */
+ function lines(r){const T=txt.getBoundingClientRect(),o=[];
+  for(const b of r.getClientRects()){if(!b.width)continue;const l=o.find(x=>Math.abs(x.t-b.top)<4);if(l){l.l=Math.min(l.l,b.left);l.r=Math.max(l.r,b.right);l.b=Math.max(l.b,b.bottom)}else o.push({t:b.top,b:b.bottom,l:b.left,r:b.right})}
+  return o.map(x=>({t:x.t-T.top,b:x.b-T.top,l:x.l-T.left,r:x.r-T.left}))}
+ function draw(){if(!box){box=document.createElement('div');box.className='selx';box.setAttribute('aria-hidden','false')}
+  if(box.parentNode!==txt)txt.appendChild(box);
+  const r=rangeOf(sel.p,sel.s,sel.e),ls=r?lines(r):[];if(!ls.length){clear();return}
+  const f=ls[0],z=ls[ls.length-1],T=txt.clientWidth,sv=scroller.getBoundingClientRect(),top=f.t+txt.getBoundingClientRect().top;
+  const up=top-sv.top>70,bx=Math.min(T-96,Math.max(96,((up?f.l+f.r:z.l+z.r)/2)));
+  box.innerHTML=(sel.id?'':ls.map(x=>`<i class="sr" style="left:${x.l}px;top:${x.t}px;width:${x.r-x.l}px;height:${x.b-x.t}px"></i>`).join('')+
+   `<span class="ulh s" data-h="s" style="left:${f.l}px;top:${f.b}px"></span><span class="ulh e" data-h="e" style="left:${z.r}px;top:${z.b}px"></span>`)+
+   `<div class="ulb${up?'':' dn'}" role="toolbar" aria-label="밑줄" style="left:${bx}px;top:${up?f.t:z.b}px"><button type="button" data-ul="${sel.id?'del':'add'}">${sel.id?'밑줄 지우기':'밑줄 긋기'}</button></div>`;
+  box.querySelector('.ulb button').focus({preventScroll:true})}
+ function clear(){sel=null;if(box)box.remove()}
+ function pick(p,s,e,id){const t=plain(p);[s,e]=trim(t,s,e);if(e<=s&&!id){clear();return}sel={p,s,e,id};draw()}
+ function add(){const{p,s,e}=sel,k=+p.dataset.k;let S=s,E=e;
+  /* 같은 문단에서 겹치거나 맞닿은 밑줄은 하나로 합친다 */
+  const t=plain(p),old=mine().filter(u=>{if(u.k!==k)return false;const r=locate(u,p);if(!r||r[1]<S||r[0]>E)return false;S=Math.min(S,r[0]);E=Math.max(E,r[1]);return true});
+  old.forEach(u=>unwrap(p,u.id));L=L.filter(u=>!old.includes(u));
+  const u={id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),b:B.id,i:cur,k,s:S,e:E,t:t.slice(S,E),at:Date.now()};
+  L.unshift(u);save();wrap(p,S,E,u.id);clear();
+  if(!store.get('ulsaw',0)){store.set('ulsaw',1);toast('밑줄을 그었어요. 아래 ‘밑줄’ 탭의 ‘내 밑줄’에 모아 둘게요')}else toast('밑줄을 그었어요')}
+ function del(id){const u=L.find(x=>x.id===id);if(!u)return;L=L.filter(x=>x!==u);save();
+  if(!reader.hidden&&u.b===B.id&&u.i===cur){const p=txt.querySelector(`p[data-k="${u.k}"]`);if(p)unwrap(p,id)}clear()}
+ function tap(sp){const id=sp.dataset.u,p=sp.closest('p[data-k]'),u=L.find(x=>x.id===id),r=u&&p&&locate(u,p);if(r)pick(p,r[0],r[1],id)}
+ /* 길게 누르기(터치) · 끌기(마우스). 손이 10px 넘게 움직이면 스크롤·스와이프로 본다 */
+ scroller.addEventListener('pointerdown',e=>{
+  if(e.target.closest('.selx'))return;if(sel)clear();
+  const p=e.target.closest('.txt p[data-k]');if(!e.isPrimary||e.button>0||!p)return;
+  if(e.pointerType==='mouse'){md={x:e.clientX,y:e.clientY,p,a:offAt(p,e.clientX,e.clientY),on:false};return}
+  lp={x:e.clientX,y:e.clientY,id:e.pointerId,p,done:false,t:setTimeout(()=>{if(!lp||sw&&sw.on)return;lp.done=true;sw=null;
+   const t=plain(p),[s,e2]=word(t,offAt(p,lp.x,lp.y));pick(p,s,e2);try{navigator.vibrate&&navigator.vibrate(8)}catch(_){}},450)}},{passive:true});
+ scroller.addEventListener('pointermove',e=>{
+  if(lp&&e.pointerId===lp.id&&!lp.done&&Math.hypot(e.clientX-lp.x,e.clientY-lp.y)>10){clearTimeout(lp.t);lp=null}
+  if(md&&(md.on||Math.hypot(e.clientX-md.x,e.clientY-md.y)>6)){md.on=true;const t=plain(md.p),b=offAt(md.p,e.clientX,e.clientY),A=Math.min(md.a,b),Z=Math.max(md.a,b);
+   pick(md.p,word(t,A)[0],Z>A?word(t,Z-1)[1]:word(t,A)[1])}},{passive:true});
+ const lift=e=>{if(lp&&e.pointerId===lp.id){clearTimeout(lp.t);if(lp.done)swEnd=performance.now();lp=null}if(md){if(md.on)swEnd=performance.now();md=null}};
+ scroller.addEventListener('pointerup',lift);scroller.addEventListener('pointercancel',lift);
+ /* 손잡이 끌기: 손가락에 가리지 않게 손잡이 위 22px 자리의 글자를 잡는다. 서로 넘어가면 앞뒤를 바꾼다 */
+ txt.addEventListener('pointerdown',e=>{const h=e.target.closest('.ulh');if(!h||!sel)return;e.preventDefault();e.stopPropagation();drag={id:e.pointerId,h:h.dataset.h};try{h.setPointerCapture(e.pointerId)}catch(_){}});
+ txt.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id||!sel)return;const o=offAt(sel.p,e.clientX,e.clientY-22);
+  let s=sel.s,en=sel.e;if(drag.h==='s')s=o;else en=o;if(s>en){[s,en]=[en,s];drag.h=drag.h==='s'?'e':'s'}if(en-s<1)return;sel.s=s;sel.e=en;draw()});
+ const dend=e=>{if(drag&&e.pointerId===drag.id){drag=null;swEnd=performance.now();if(sel){const t=plain(sel.p);[sel.s,sel.e]=trim(t,sel.s,sel.e);draw()}}};
+ txt.addEventListener('pointerup',dend);txt.addEventListener('pointercancel',dend);
+ txt.addEventListener('click',e=>{const b=e.target.closest('[data-ul]');if(!b||!sel)return;e.stopPropagation();b.dataset.ul==='add'?add():(del(sel.id),toast('밑줄을 지웠어요'))});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sel)clear()});
+ return{paint,clear,tap,del,all:()=>L,find:id=>L.find(x=>x.id===id)};
+})();
+let rsT,rsW=innerWidth;addEventListener('resize',()=>{if(reader.hidden)return;if(innerWidth!==rsW){rsW=innerWidth;UL.clear()}clearTimeout(rsT);rsT=setTimeout(()=>{const f=frac();if(layout())scroller.scrollTop=f*(scroller.scrollHeight-scroller.clientHeight);reaim();Live.resize();FX.resize();onScroll()},150)});
 /* 등장인물: 이름 첫 글자 동그라미 + 이름·원어·역할·소개. 리더에서는 지금까지 읽은 장에 나온 인물만 */
 const avOf=n=>{const w=n.split(' ');return(w[w.length-1]==='부인'?w[0]:w[w.length-1])[0]};
 const castHTML=(l,cls='',now=-1)=>`<div class="cast ${cls}">${l.map(c=>`<article class="who"><span class="av${c.img?' ph':''}" aria-hidden="true">${c.img?`<img src="${c.img}" alt="" loading="lazy" decoding="async" width="56" height="56">`:esc(avOf(c.n))}</span><b>${esc(c.n)}<small lang="${B.lang}">${esc(c.o)}</small></b><span class="r">${esc(c.r)}${c.ch===now?'<em class="nw">이번 장에서 처음</em>':''}</span><p>${esc(c.d)}</p></article>`).join('')}</div>`;
@@ -1393,15 +1538,15 @@ document.addEventListener('click',e=>{
 function applySet(){
  reader.style.setProperty('--fs',FS[S.fs]+'px');reader.style.setProperty('--lh',LH[S.lh]);
  reader.classList.toggle('ff-sans',S.ff==='sans');reader.classList.toggle('de-all',S.de);
- reader.classList.remove('t-scene','t-paper','t-white');reader.classList.add('t-'+S.th);
- document.body.classList.toggle('dk',!reader.hidden&&S.th==='scene');
+ reader.classList.remove('t-grad','t-white','t-black');reader.classList.add('t-'+S.th);reader.classList.toggle('split',split());
+ document.body.classList.toggle('dk',!reader.hidden&&darkR());
  root.classList.toggle('still',!S.mo);reader.classList.toggle('mv',moving()&&!!seenIO);
  $('#oFs').innerHTML=FS.map((v,k)=>`<button type="button" data-fs="${k}" aria-pressed="${k===S.fs}" aria-label="글자 크기 ${k+1}단계"><span style="font-size:${12+k*2}px">가</span></button>`).join('');
  $('#oLh').innerHTML=['좁게','보통','넓게'].map((v,k)=>`<button type="button" data-lh="${k}" aria-pressed="${k===S.lh}">${v}</button>`).join('');
  $('#oFf').innerHTML=[['serif','명조','var(--serif)'],['sans','고딕','var(--ui)']].map(([v,l,f])=>`<button type="button" data-ff="${v}" aria-pressed="${S.ff===v}" style="font-family:${f}">${l}</button>`).join('');
  $('#oTh').innerHTML=THS.map(([v,l])=>`<button type="button" data-th="${v}" aria-pressed="${S.th===v}">${l}</button>`).join('');
  $('#oDe').setAttribute('aria-checked',S.de);$('#oMo').setAttribute('aria-checked',S.mo);$('#oAmb').setAttribute('aria-checked',S.amb);
- if(S.de)hidePop();
+ if(S.de)hidePop();UL.clear();
  store.set('set',S);
 }
 /* ---- 시트 ---- */
@@ -1440,11 +1585,12 @@ document.addEventListener('click',e=>{
  store.set('saved',saved);$$(`[data-save="${id}"]`).forEach(x=>x.setAttribute('aria-pressed',isSaved(id)));
  if(!$('#v-notes').hidden)renderNotes();
 });
-/* ---- 홈 ---- */
+/* 조사 고르기: 책 제목 끝 글자의 받침으로 을/를(숫자로 끝나면 읽는 소리로: 1984 → 사 → 를) */
+const josa=(w,a,b)=>{const c=String(w).trim().slice(-1),d='영일이삼사오육칠팔구'['0123456789'.indexOf(c)]||c,k=d.charCodeAt(0)-0xAC00;return w+(k>=0&&k<11172&&k%28?a:b)};
+const ttl=t=>josa('『'+t,'』을','』를');
+/* ---- 홈(12-14 개편, 사용자: “맨 위에 일마다 고전 랜덤으로 추천, 그 아래 이어 읽기, 그 아래 고전 랭킹(일간·주간·월간, 1·2·3등 왕관), 장면·명언 줄 같은 것은 전부 빼”) ---- */
 const soonCard=b=>`<article class="bk"><div class="cover plain" style="--c:${b.c}"><span class="mk">${b.mk}</span><span><b>${b.t}</b><small>${b.a}</small></span></div><div class="meta"><span><b>${b.t}</b><small>${b.a} · 만드는 중</small></span><button class="ib" type="button" data-wish="${esc(b.t)}" aria-pressed="${wish.has(b.t)}" aria-label="${b.t} 찜하기">${IC.heart}</button></div></article>`;
-/* 책이 많아져도 홈이 끝없이 길어지지 않게: 장면 줄은 읽고 있는 책 + 새 책까지 셋, 책 줄은 새 책 12권까지(나머지는 서재) */
-const HOME_RAILS=3,HOME_BOOKS=12;
-/* 곧 만나요 = 지금 만들고 있는 책(2026-12-11 민음사 세계문학전집 1차 묶음). 책이 나오면(BOOKS에 같은 제목) 저절로 빠진다 */
+/* 곧 만나요 = 지금 만들고 있는 책. 책이 나오면(BOOKS에 같은 제목) 저절로 빠진다. 전체 책 화면 맨 아래에만 보인다 */
 const SOON_ALL=[
  {t:'노인과 바다',a:'어니스트 헤밍웨이',y:'1952',c:'#2d5269',mk:'<svg viewBox="0 0 60 40" fill="none" stroke="#fff" stroke-width="1.3"><path d="M30 2v24M30 4l14 20H30M10 28h40l-6 6H16zM2 38c6-3 10 3 16 0s10 3 16 0 10 3 16 0"/></svg>'},
  {t:'동물농장',a:'조지 오웰',y:'1945',c:'#6b5a3a',mk:'<svg viewBox="0 0 60 40" fill="none" stroke="#fff" stroke-width="1.3"><path d="M6 38V18L30 4l24 14v20M6 18h48M22 38V26h16v12"/></svg>'},
@@ -1455,57 +1601,124 @@ const OLD_SOON=['차라투스트라는 이렇게 말했다','삶의 지혜를 �
 let wish=new Set(store.get('wish',[]).map(x=>typeof x==='number'?OLD_SOON[x]:x).filter(Boolean));
 const progOf=b=>{const n=b.ch.length,pos=Math.min(store.get(kk('pos',b),0),n),seen=store.get(kk('visited',b),[]);return{pos,started:pos>0||seen.length>1,pct:Math.round(pos/n*100),done:seen.length}};
 const takeList=b=>`<ol class="take">${b.take.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join('')}</ol>`;
-const sceneRail=b=>!b.cover.img?`<div class="rail">${b.ch.map((c,k)=>`<a class="qcard" href="${readHref(k+1,b)}"><i>${ROM[k+1]}</i><p>“${esc(c.q.ko)}”</p><b>${esc(c.t)}</b></a>`).join('')}</div>`:`<div class="rail">${b.ch.map((c,k)=>`<a class="scard" href="${readHref(k+1,b)}"><span class="pic">${thumb(c,k+1)}${c.img?`<span class="n">${ROM[k+1]}</span>`:''}</span><b>${esc(c.t)}</b><p>${esc(c.q.ko)}</p></a>`).join('')}</div>`;
+/* 오늘의 고전: 그림 표지(banner)가 있는 책 가운데 한국 날짜(KST)로 하루에 한 권. 같은 날에는 누구에게나 같은 책, 어제와 같은 책은 고르지 않는다 */
+const dayKST=(t=Date.now())=>Math.floor((t+324e5)/864e5);
+const hash32=n=>{n=Math.imul(n^n>>>16,0x45d9f3b);n=Math.imul(n^n>>>16,0x45d9f3b);return(n^n>>>16)>>>0};
+function todayPick(d=dayKST()){const L=IDS.filter(id=>BOOKS[id].banner);if(!L.length)return IDS[IDS.length-1];
+ const at=x=>L[hash32(x*2654435761)%L.length],p=at(d);return L.length>1&&p===at(d-1)?L[(L.indexOf(p)+1)%L.length]:p}
+/* 고전 랭킹: 사이트 서버(/api/rank)가 이 기기 저마다 ‘하루에 책 한 권 한 번’으로 센 읽은 수. 지어낸 숫자는 넣지 않는다.
+   서버가 없거나(개발 판) 아직 그 기간에 읽은 기록이 없으면 새로 나온 순서로 보여 주고 그렇게 밝힌다(왕관은 실제 순위에만) */
+const RKP=[['d','일간','최근 24시간'],['w','주간','최근 7일'],['m','월간','최근 30일']];
+const RK={p:'d',data:store.get('rank',null),busy:false};
+const crown=k=>`<span class="crn c${k}" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.6 8.4 8 12l4-6.2 4 6.2 4.4-3.6-1.7 9.1H5.3z"/><path d="M5.6 19.6h12.8"/></svg></span>`;
+function rankList(){const L=(RK.data&&RK.data[RK.p])||[],seen=new Set(),out=[];
+ for(const r of L)if(BOOKS[r.b]&&r.n>0&&!seen.has(r.b)){seen.add(r.b);out.push({id:r.b,n:r.n})}
+ const real=out.length;for(const id of IDS.slice().reverse())if(!seen.has(id))out.push({id,n:0});
+ return{list:out.slice(0,10),real}}
+function rankHTML(){const{list,real}=rankList(),P=RKP.find(x=>x[0]===RK.p);
+ const card=(x,i)=>{const b=BOOKS[x.id],top=i<3&&i<real;return`<a class="rk${top?' top':''}" href="#book-${x.id}"><span class="rc">${COVER(b)}${top?crown(i+1):''}</span><span class="rn"><b>${i+1}</b></span><span class="rt"><b>${nbT(b.title)}</b><small>${esc(b.author)}</small></span></a>`};
+ return`<div class="rkhd"><div class="seg2" role="tablist" aria-label="랭킹 기간">${RKP.map(([k,l])=>`<button type="button" role="tab" data-rk="${k}" aria-selected="${RK.p===k}">${l}</button>`).join('')}</div>
+  <small>${real?`${P[2]} 동안 셈페르 독자들이 가장 많이 읽은 책${real<list.length?` · ${real+1}위부터는 기록이 없어 새로 나온 순`:''}`:`${P[2]} 동안 집계된 기록이 아직 없어 새로 나온 순서로 보여 드려요`}</small></div>
+  <div class="rkw"><div class="rk3">${list.slice(0,3).map(card).join('')}</div><div class="rkl">${list.slice(3).map((x,i)=>card(x,i+3)).join('')}</div></div>
+  <a class="btn sub wide" href="#all">책 전체보기 <span class="cnt">${IDS.length}권</span></a>`}
+async function loadRank(force){if(RK.busy)return;const t=RK.data&&RK.data.t||0;if(!force&&Date.now()-t<3e5)return;RK.busy=true;
+ try{const d=await api('rank');RK.data={d:d.d||[],w:d.w||[],m:d.m||[],t:Date.now()};store.set('rank',RK.data);const el=$('#rank');if(el&&!$('#v-home').hidden)el.innerHTML=rankHTML()}catch(_){}finally{RK.busy=false}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rk]');if(!b)return;RK.p=b.dataset.rk;const el=$('#rank');if(el){el.innerHTML=rankHTML();el.querySelector(`[data-rk="${RK.p}"]`)?.focus({preventScroll:true})}});
 function renderHome(){
- const F=BOOKS[IDS.filter(id=>BOOKS[id].banner).pop()||IDS[0]],fq=F.ch[F.feature-1],fp=progOf(F);
+ const F=BOOKS[todayPick()],fn=Math.min(F.ch.length,Math.max(1,F.feature||1)),fq=F.ch[fn-1],fp=progOf(F);
  const lastB=BOOKS[store.get('last','')],lp=lastB&&progOf(lastB);
  $('#v-home').innerHTML=`
- <section class="banner" aria-label="새로 나온 고전"><img class="kb" src="${F.banner}" width="1280" height="960" alt="" fetchpriority="high" decoding="async">
-  <div class="say"><span class="eyebrow">새로 나온 고전 · ${F.author}</span><h1>${nbT(F.title)}</h1>
-   <blockquote>“${esc(fq.q.ko)}”</blockquote><span class="by">${ROM[F.feature]}장 「${esc(fq.t)}」에서</span>
+ <section class="banner" aria-label="오늘의 고전">${F.banner?`<img class="kb" src="${F.banner}" width="1280" height="960" alt="" fetchpriority="high" decoding="async">`:''}
+  <div class="say"><span class="eyebrow">오늘의 고전 · ${F.author}</span><h1>${nbT(F.title)}</h1>
+   ${fq&&fq.q?`<blockquote>“${esc(fq.q.ko)}”</blockquote><span class="by">${ROM[fn]}장 「${esc(fq.t)}」에서</span>`:''}
    <div class="acts"><a class="btn" href="${readHref(fp.started?fp.pos:0,F)}">${fp.started?'이어 읽기':'읽기 시작'}</a><a class="btn line" href="#book-${F.id}">책 소개</a></div></div>
  </section>
  ${lp&&lp.started?`<section class="sec" aria-label="이어 읽기"><a class="cont" href="${readHref(lp.pos,lastB)}">${COVER(lastB)}<span><small>읽고 있는 책</small><b>${lastB.title}</b><small>${lp.pos?ROM[lp.pos]+'. '+esc(lastB.ch[lp.pos-1].t):'표지'} · ${lp.pct}%</small><span class="bar"><i style="width:${lp.pct}%"></i></span></span>${IC.arrow}</a></section>`:''}
- <section class="sec"><div class="hd"><h2>셈페르의 책</h2><a href="#shelf">서재 전체</a></div>
-  <div class="rail shelf">${IDS.slice().reverse().slice(0,HOME_BOOKS).map(id=>{const b=BOOKS[id],s=stats(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div></a>`}).join('')}${IDS.length>HOME_BOOKS?`<a class="bk" href="#shelf"><span class="cover plain" style="--c:#efebe5;color:var(--ink)"><span></span><span><b>${IDS.length}권<br>모두 보기</b></span></span></a>`:''}</div></section>
- ${[...new Set([lp&&lp.started?lastB.id:null,...IDS.slice().reverse()].filter(Boolean))].slice(0,HOME_RAILS).map(id=>{const b=BOOKS[id];return`<section class="sec"><div class="hd"><h2>${b.cover.img?'장면':'문장'}으로 읽는 ${b.title}</h2><a href="#book-${id}">전체 목차</a></div>${sceneRail(b)}</section>`}).join('')}
- <section class="sec"><div class="hd"><h2>『${F.title}』이 남기는 세 가지</h2></div>${takeList(F)}</section>
- ${SOON.length?`<section class="sec"><div class="hd"><h2>곧 만나요</h2><small>저작권이 끝난 고전부터 차례로</small></div>
-  <div class="rail shelf">${SOON.map(soonCard).join('')}</div></section>`:''}
+ <section class="sec" aria-labelledby="rkT"><div class="hd"><h2 id="rkT">고전 랭킹</h2></div><div id="rank">${rankHTML()}</div></section>
  <footer class="foot">저작권 보호 기간이 끝난 원작을 원문에서 직접 옮기고 줄였습니다. 번역·축약·「지금, 나에게」: 셈페르 편집부. 책마다 원문 판본·그림·음악의 출처는 책 소개 맨 아래에 있어요. 읽은 위치와 밑줄은 이 기기에만 저장돼요.</footer>`;
+ Player.ui();loadRank();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const k=b.dataset.wish;wish.has(k)?wish.delete(k):wish.add(k);store.set('wish',[...wish]);$$('[data-wish]').forEach(x=>x.dataset.wish===k&&x.setAttribute('aria-pressed',wish.has(k)));toast(wish.has(k)?`${ttl(k)} 찜했어요. 나오면 가장 먼저 보여 드릴게요`:'찜을 해제했어요')});
+/* ---- 내 서재(12-14 사용자: “밀리의 서재처럼 내가 다운받은 책만, 가장 최근에 읽은 또는 최근에 다운받은 순서대로 왼쪽부터, 나라별 구별은 하지 마”) ----
+   lib = {id:{a 서재에 담은(내려받은) 때, r 마지막으로 읽은 때, off 기기에 내려받은 판}}. 읽기 시작한 책도 서재에 담긴다(밀리의 서재와 같음).
+   처음 이 판을 여는 사람은 이미 읽던 책을 서재에 옮겨 둔다 */
+let lib=store.get('lib',null);
+if(!lib||typeof lib!=='object'){lib={};IDS.forEach(id=>{if(progOf(BOOKS[id]).started)lib[id]={a:0,r:1}});store.set('lib',lib)}
+const libSave=()=>store.set('lib',lib);
+const libAt=e=>Math.max(e.a||0,e.r||0);
+const libIds=()=>Object.keys(lib).filter(id=>BOOKS[id]).sort((x,y)=>libAt(lib[y])-libAt(lib[x]));
+function libTouch(id){if(!BOOKS[id])return;const e=lib[id]||(lib[id]={a:Date.now()});e.r=Date.now();libSave()}
+let shEdit=false;
+const offMark='<span class="offm" title="기기에 내려받음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14"/></svg></span>';
+function renderShelf(){
+ const L=libIds();
+ $('#v-shelf').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>내 서재</h2>${L.length?`<button type="button" class="hdb" data-shedit aria-pressed="${shEdit}">${shEdit?'완료':'편집'}</button>`:''}</div>
+  ${L.length?`<p class="shn">${L.length}권 · 최근에 읽거나 내려받은 순</p><div class="grid lib${shEdit?' edit':''}">${L.map(id=>{const b=BOOKS[id],p=progOf(b),off=!!lib[id].off;
+   return`<div class="bk"><a href="#book-${id}"${shEdit?' tabindex="-1"':''}>${COVER(b)}</a>${shEdit?`<button class="rmx" type="button" data-librm="${id}" aria-label="『${esc(b.title)}』 서재에서 빼기">${IC.close}</button>`:''}<div class="meta"><span><b>${nbT(b.title)}</b><small>${off?offMark:''}${p.pct>=100?'다 읽음':p.started?p.pct+'% 읽음':'아직 안 읽음'}</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</div>`}).join('')}</div>`
+  :`<div class="empty"><p>아직 서재에 담긴 책이 없어요.<br>책을 내려받거나 읽기 시작하면 여기에 차례로 쌓여요.</p><a class="btn" href="#all">전체 책 보기</a></div>`}</section>`;
  Player.ui();
 }
-document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const k=b.dataset.wish;wish.has(k)?wish.delete(k):wish.add(k);store.set('wish',[...wish]);$$('[data-wish]').forEach(x=>x.dataset.wish===k&&x.setAttribute('aria-pressed',wish.has(k)));toast(wish.has(k)?`『${k}』을 찜했어요. 나오면 가장 먼저 보여 드릴게요`:'찜을 해제했어요')});
-/* ---- 서재 ---- */
-/* 서재(12-11): 책이 수백 권이 되어도 찾을 수 있게 검색(제목·작가·원제)과 거르기(읽는 중·다 읽음·나라). 입력할 때는 목록만 다시 그려 글자판이 닫히지 않게 */
-let shQ='',shF='all';
-const nation=b=>(b.tag||'').split(' · ')[1]||'';
+document.addEventListener('click',async e=>{
+ if(e.target.closest('[data-shedit]')){shEdit=!shEdit;renderShelf();return}
+ const r=e.target.closest('[data-librm]');if(!r)return;const id=r.dataset.librm,b=BOOKS[id];
+ if(lib[id]&&lib[id].off&&!confirm(`${ttl(b.title)} 서재에서 빼고 기기에 내려받은 파일도 지울까요?`))return;
+ if(lib[id]&&lib[id].off)await DL.remove(id);
+ delete lib[id];libSave();if(!libIds().length)shEdit=false;renderShelf();toast(`${ttl(b.title)} 서재에서 뺐어요`)});
+/* ---- 전체 책(#all): 랭킹의 ‘책 전체보기’. 제목·작가·원제로 찾기(띄어쓰기·문장부호 무시), 새로 나온 순 ---- */
+let shQ='';
 const fold=x=>String(x||'').toLowerCase().replace(/[\s·『』「」.,'’\-]/g,'');
-function shelfList(){
- const q=fold(shQ);
- return IDS.slice().reverse().filter(id=>{const b=BOOKS[id],p=progOf(b);
-  if(shF==='reading'&&!(p.started&&p.pct<100))return false;
-  if(shF==='done'&&p.pct<100)return false;
-  if(shF.startsWith('n:')&&nation(b)!==shF.slice(2))return false;
-  return!q||[b.title,b.author,b.authorEn,b.titleEn,b.cover&&b.cover.o,b.sub].some(x=>fold(x).includes(q))});
+function allList(){const q=fold(shQ);return IDS.slice().reverse().filter(id=>{const b=BOOKS[id];return!q||[b.title,b.author,b.authorEn,b.titleEn,b.cover&&b.cover.o,b.sub].some(x=>fold(x).includes(q))})}
+function allGrid(){
+ const L=allList();
+ return L.length?`<div class="grid">${L.map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div>`
+  :`<div class="empty"><p>‘${esc(shQ)}’에 맞는 책이 아직 없어요.${(()=>{const q=fold(shQ),m=q?SOON.filter(x=>fold(x.t+x.a).includes(q)):[];return m.length?`<br>${m.map(x=>`『${esc(x.t)}』`).join(', ')}은 지금 만들고 있어요.`:''})()}</p></div>`;
 }
-function shelfGrid(){
- const L=shelfList();
- return L.length?`<div class="grid">${L.map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽 · ${p.pct>=100?'다 읽음':p.started?p.pct+'% 읽음':'아직 안 읽음'}</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div>`
-  :`<div class="empty"><p>${shQ?`‘${esc(shQ)}’에 맞는 책이 아직 없어요.`:'여기에 맞는 책이 아직 없어요.'}${(()=>{const q=fold(shQ),m=q?SOON.filter(x=>fold(x.t+x.a).includes(q)):[];return m.length?`<br>${m.map(x=>`『${esc(x.t)}』`).join(', ')}은 지금 만들고 있어요.`:''})()}</p></div>`;
-}
-function renderShelf(){
- const nats=[...new Set(IDS.map(id=>nation(BOOKS[id])).filter(Boolean))];
- const chip=(v,l)=>`<button type="button" data-shf="${v}" aria-pressed="${shF===v}">${l}</button>`;
- $('#v-shelf').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>서재</h2><small>${IDS.length}권</small></div>
-  <label class="srch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="shQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="제목, 작가로 찾기" aria-label="서재에서 책 찾기" value="${esc(shQ)}"></label>
-  <div class="chips" role="group" aria-label="거르기">${chip('all','전체')}${chip('reading','읽는 중')}${chip('done','다 읽음')}${nats.map(n=>chip('n:'+n,esc(n))).join('')}</div>
-  <div id="shG">${shelfGrid()}</div></section>
+function renderAll(){
+ $('#v-all').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2 class="bkh"><button type="button" class="ib" data-back aria-label="뒤로"><svg class="i" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>전체 책</h2><small>${IDS.length}권</small></div>
+  <label class="srch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="shQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="제목, 작가로 찾기" aria-label="전체 책에서 찾기" value="${esc(shQ)}"></label>
+  <div id="shG">${allGrid()}</div></section>
  ${SOON.length?`<section class="sec"><div class="hd"><h2>곧 만나요</h2><small>만드는 중인 책</small></div><div class="grid">${SOON.map(soonCard).join('')}</div></section>`:''}`;
  Player.ui();
 }
-document.addEventListener('input',e=>{if(e.target.id!=='shQ')return;shQ=e.target.value;$('#shG').innerHTML=shelfGrid()});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-shf]');if(!b)return;shF=b.dataset.shf;$$('[data-shf]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.shf===shF));$('#shG').innerHTML=shelfGrid()});
+document.addEventListener('click',e=>{if(e.target.closest('[data-back]')){if(ROUTED&&history.length>1)history.back();else location.hash='#home'}});
+document.addEventListener('input',e=>{if(e.target.id!=='shQ')return;shQ=e.target.value;$('#shG').innerHTML=allGrid()});
+/* ---- 내려받기(12-14 사용자: 서재 = 내가 내려받은 책) ----
+   사이트(앱)에서는 서비스 워커(site/r2/sw.js)가 책의 글·그림·음악을 기기에 담는다(연결이 없어도 읽힘, 내용 해시를 확인하며 받음).
+   책이 고쳐져 새 판(_ver)이 나오면 다음에 열 때 바뀐 파일만 조용히 다시 받는다. 서비스 워커를 쓸 수 없는 곳(개발 판 등)에서는 서재에만 담는다 */
+const DL=(()=>{
+ const can=()=>!!(SITE&&location.origin===SITE&&'serviceWorker' in navigator);
+ let reg=null;const job={};
+ const ready=()=>reg||(reg=navigator.serviceWorker.register('/sw.js',{scope:'/'}).then(()=>navigator.serviceWorker.ready).catch(()=>null));
+ const send=(msg,onp)=>ready().then(r=>new Promise((ok,no)=>{const w=r&&(navigator.serviceWorker.controller||r.active);if(!w)return no(new Error('nosw'));
+  const ch=new MessageChannel();ch.port1.onmessage=e=>{const d=e.data||{};if(d.type==='progress')onp&&onp(d);else if(d.type==='done')ok(d.result);else if(d.type==='error')no(new Error(d.error))};w.postMessage(msg,[ch.port2])}));
+ const mb=b=>b._mb?` · ${b._mb<10?b._mb.toFixed(1):Math.round(b._mb)}MB`:'';
+ function label(id){const b=BOOKS[id],j=job[id],e=lib[id];
+  if(j)return`<span class="dlp" style="--p:${(j.total?j.done/j.total*100:0).toFixed(1)}%"></span><span>내려받는 중 ${j.total?Math.floor(j.done/j.total*100):0}%</span>`;
+  if(e&&e.off)return`${offMark}<span>내려받음</span>`;
+  return can()?`<span>내려받기${mb(b)}</span>`:`<span>${e?'서재에 있음':'서재에 담기'}</span>`}
+ const btn=id=>`<button class="btn sub dl" type="button" data-dl="${id}" aria-pressed="${!!(lib[id]&&(lib[id].off||!can()))}">${label(id)}</button>`;
+ const upd=id=>$$(`[data-dl="${id}"]`).forEach(x=>{x.innerHTML=label(id);x.setAttribute('aria-pressed',!!(lib[id]&&(lib[id].off||!can())));x.classList.toggle('busy',!!job[id])});
+ async function get(id,quiet){if(job[id]||!BOOKS[id])return;const b=BOOKS[id];
+  if(!can()){if(!lib[id]){lib[id]={a:Date.now()};libSave()}upd(id);if(!quiet)toast(`${ttl(b.title)} 서재에 담았어요`);return}
+  job[id]={done:0,total:0};upd(id);
+  try{const r=await send({type:'download',id},d=>{job[id]={done:d.done,total:d.total};upd(id)});
+   const e=lib[id]||(lib[id]={a:Date.now()});if(!quiet)e.a=Date.now();e.off=r.ver||1;libSave();if(!quiet)toast(`${ttl(b.title)} 내려받았어요. 연결이 없어도 읽을 수 있어요`)}
+  catch(_){if(!quiet)toast('내려받지 못했어요. 연결을 확인하고 다시 눌러 주세요')}
+  finally{delete job[id];upd(id);if(!$('#v-shelf').hidden)renderShelf()}}
+ async function remove(id){if(can())try{await send({type:'remove',id})}catch(_){}if(lib[id])delete lib[id].off;libSave();upd(id)}
+ /* 앱을 열 때: 내려받은 책 가운데 새 판이 나온 책은 바뀐 파일만 다시 받는다(연결이 있을 때) */
+ function refresh(){if(!can()||!navigator.onLine)return;const L=Object.keys(lib).filter(id=>BOOKS[id]&&lib[id].off&&BOOKS[id]._ver&&lib[id].off!==BOOKS[id]._ver);
+  if(!Object.values(lib).some(e=>e.off))return;
+  /* 기기 저장 공간을 브라우저가 비웠으면(설정에서 사이트 데이터 지우기 등) ‘내려받음’ 표시도 거둔다 */
+  send({type:'list'}).then(async have=>{const on=new Set((have||[]).map(x=>x.id));let ch=false;
+   for(const id in lib)if(lib[id].off&&!on.has(id)){delete lib[id].off;ch=true}if(ch){libSave();if(!$('#v-shelf').hidden)renderShelf()}
+   for(const id of L)if(lib[id]&&lib[id].off)await get(id,true)}).catch(()=>{})}
+ document.addEventListener('click',async e=>{const t=e.target.closest('[data-dl]');if(!t)return;const id=t.dataset.dl,b=BOOKS[id];if(job[id])return;
+  if(lib[id]&&lib[id].off){if(confirm(`${ttl(b.title)} 기기에서 지울까요? 서재에는 남고, 읽을 때 다시 받아요.`)){await remove(id);toast('기기에서 지웠어요')}return}
+  if(lib[id]&&!can()){toast('이미 서재에 있어요');return}
+  get(id)});
+ return{btn,get,remove,refresh,can};
+})();
 /* ---- 책 정보 ---- */
 function renderBook(){
  const p=progOf(B),st=stats(B);
@@ -1513,7 +1726,7 @@ function renderBook(){
  <section class="bi">${COVER()}
   <div><span class="tag">${esc(B.tag)}</span><h1>${nbT(B.title)}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>${B.vol?`<p class="vol">전 ${B.vol.of}권 중 ${B.vol.n}권${volOf(B,'prev')?` · <a href="#book-${B.vol.prev}">${B.vol.n-1}권 『${esc(volOf(B,'prev').title)}』</a>`:''}${volOf(B,'next')?` · <a href="#book-${B.vol.next}">${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』</a>`:''}</p>`:''}
    <div class="facts"><div><b>${B.ch.length}장</b><span>${B.cover.img?'장마다 그림':'그림은 준비 중'}</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
-   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a><a class="btn sub" href="#end-${B.id}-cast">등장인물</a></div></div>
+   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a>${DL.btn(B.id)}</div></div>
  </section>
  <section class="sec"><div class="hd"><h2>책 소개</h2></div><div class="prose">${B.intro.map(x=>`<p>${esc(x)}</p>`).join('')}${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}</div></section>
  <section class="sec"><div class="hd"><h2>이 책이 남기는 세 가지</h2></div>${takeList(B)}</section>
@@ -1626,13 +1839,43 @@ async function bookReviews(){const el=$('#bkRv');if(!el)return;const id=B.id;
  try{const d=await api(`reviews?book=${id}&sort=top`);if(B.id!==id||!$('#bkRv'))return;
   el.innerHTML=`<div class="hd"><h2>독자 후기</h2><a href="#end-${id}">${d.count?`${d.count}개 모두 보기`:'후기 남기기'}</a></div>${d.count?`<ul class="rvs">${d.items.slice(0,3).map(r=>`<li class="rv"><div class="h"><b>${esc(r.nick)}</b>${r.stars?starsRO(r.stars):''}<span>${ago(r.created)}</span></div><p>${esc(r.body.length>180?r.body.slice(0,180)+'…':r.body)}</p></li>`).join('')}</ul>`:`<div class="spo"><p>아직 후기가 없어요. 책을 덮은 뒤 첫 후기를 남겨 주세요.</p></div>`}`;el.hidden=false}
  catch(_){}}
-/* ---- 밑줄 ---- */
+/* ---- 밑줄 화면: 「내 밑줄」(본문에 직접 그은 어구) · 「마음에 담은 문장」(♡ 누른 인용·해설) ---- */
+let ntTab=store.get('ntTab','ul'),ULJ=null;
+const IC_COPY='<svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V5a1 1 0 0 1 1-1h9"/></svg>',
+ IC_GO='<svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/></svg>',
+ IC_DEL='<svg class="i" viewBox="0 0 24 24"><path d="M5 7h14M10 7V4.5h4V7M7 7l1 13h8l1-13"/></svg>';
 function renderNotes(){
- $('#v-notes').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>밑줄</h2><small>${saved.length}개의 문장</small></div>${saved.length?`<div class="notes">${saved.map(s=>{const b=BOOKS[s.b||'demian']||B;return`<article class="nt"><p><mark>${esc(s.ko)}</mark></p>${s.de?`<i lang="${b.lang}">${esc(s.de)}</i>`:''}<small>${esc(b.title)} · ${esc(s.who)}</small><div class="acts"><button class="ib" type="button" data-copy="${s.id}" aria-label="문장 복사"><svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2"/><path d="M5 16V5a1 1 0 0 1 1-1h9"/></svg></button><a class="ib" href="${readHref(s.i,b)}" aria-label="이 장면으로 가기"><svg class="i" viewBox="0 0 24 24"><path d="M6 3.5h10a2 2 0 0 1 2 2v15H8a2 2 0 0 1-2-2z"/></svg></a><button class="ib" type="button" data-save="${s.id}" aria-pressed="true" aria-label="밑줄에서 빼기" style="margin-left:auto">${IC.heart}</button></div></article>`}).join('')}</div>`:`<div class="empty"><p>아직 밑줄 그은 문장이 없어요.<br>읽다가 마음에 남는 문장의 ♡를 눌러 보세요.</p><a class="btn" href="#shelf">서재로 가기</a></div>`}</section>`;
+ const U=UL.all().filter(u=>BOOKS[u.b]),tab=(k,l,n)=>`<button type="button" role="tab" data-nt="${k}" aria-selected="${ntTab===k}">${l}<span class="cnt">${n}</span></button>`;
+ const chT=u=>{const c=BOOKS[u.b].ch[u.i-1];return c?`${ROM[u.i]}. ${esc(c.t)}`:''};
+ const ulCards=U.length?`<div class="notes">${U.map(u=>{const b=BOOKS[u.b];return`<article class="nt ulc"><p><span class="ul">${esc(u.t)}</span></p><small>${esc(b.title)}${chT(u)?' · '+chT(u):''}</small><div class="acts"><button class="ib" type="button" data-ulcopy="${u.id}" aria-label="밑줄 복사">${IC_COPY}</button><a class="ib" href="${readHref(u.i,b)}" data-jump="${u.id}" aria-label="이 밑줄로 가기">${IC_GO}</a><button class="ib" type="button" data-uldel="${u.id}" aria-label="밑줄 지우기" style="margin-left:auto">${IC_DEL}</button></div></article>`}).join('')}</div>`
+  :`<div class="empty"><p>아직 그은 밑줄이 없어요.<br>읽다가 마음에 남는 어구를 길게 누르면<br>(컴퓨터에서는 끌어서) 밑줄을 그을 수 있어요.</p><a class="btn" href="#shelf">서재로 가기</a></div>`;
+ const svCards=saved.length?`<div class="notes">${saved.map(s=>{const b=BOOKS[s.b||'demian']||B;return`<article class="nt"><p><mark>${esc(s.ko)}</mark></p>${s.de?`<i lang="${b.lang}">${esc(s.de)}</i>`:''}<small>${esc(b.title)} · ${esc(s.who)}</small><div class="acts"><button class="ib" type="button" data-copy="${s.id}" aria-label="문장 복사">${IC_COPY}</button><a class="ib" href="${readHref(s.i,b)}" aria-label="이 장면으로 가기">${IC_GO}</a><button class="ib" type="button" data-save="${s.id}" aria-pressed="true" aria-label="마음에 담은 문장에서 빼기" style="margin-left:auto">${IC.heart}</button></div></article>`}).join('')}</div>`
+  :`<div class="empty"><p>아직 마음에 담은 문장이 없어요.<br>장마다 나오는 인용 카드와 「지금, 나에게」의 ♡를 눌러 보세요.</p><a class="btn" href="#shelf">서재로 가기</a></div>`;
+ $('#v-notes').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>밑줄</h2></div>
+  <div class="etab nt-tab" role="tablist" aria-label="밑줄 종류">${tab('ul','내 밑줄',U.length)}${tab('sv','마음에 담은 문장',saved.length)}</div>
+  <div role="tabpanel">${ntTab==='ul'?ulCards:svCards}</div></section>`;
  Player.ui();
 }
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const s=saved.find(x=>x.id===b.dataset.copy);if(!s)return;const bk=BOOKS[s.b||'demian']||B;
- try{await navigator.clipboard.writeText(`“${s.ko}”\n— ${s.who}, ${bk.author} 『${bk.title}』`);toast('문장을 복사했어요')}catch(_){toast('복사할 수 없었어요. 길게 눌러 직접 복사해 주세요')}});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-nt]');if(!t)return;ntTab=t.dataset.nt;store.set('ntTab',ntTab);renderNotes()});
+const credit=(b,i)=>`${b.author} 『${b.title}』${i&&b.ch[i-1]?` ${ROM[i]}장`:''} · 셈페르`;
+async function clip(s){try{await navigator.clipboard.writeText(s);toast('복사했어요')}catch(_){toast('복사할 수 없었어요')}}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-copy]');if(c){const s=saved.find(x=>x.id===c.dataset.copy);if(!s)return;const bk=BOOKS[s.b||'demian']||B;clip(`“${s.ko}”\n— ${s.who}, ${bk.author} 『${bk.title}』`);return}
+ const u=e.target.closest('[data-ulcopy]');if(u){const x=UL.find(u.dataset.ulcopy);if(x)clip(`“${x.t}”\n— ${credit(BOOKS[x.b],x.i)}`);return}
+ const d=e.target.closest('[data-uldel]');if(d){UL.del(d.dataset.uldel);renderNotes();toast('밑줄을 지웠어요');return}
+ const j=e.target.closest('[data-jump]');if(j)ULJ=j.dataset.jump});
+/* 내 밑줄에서 ‘가기’를 누르면: 그 장을 열고 밑줄이 읽는 선(화면 34%)에 오도록 옮긴 뒤 잠깐 빛나게 */
+function ulJump(){const id=ULJ;ULJ=null;const sp=id&&txt.querySelector(`.ul[data-u="${id}"]`);if(!sp)return;
+ const y=sp.getBoundingClientRect().top-scroller.getBoundingClientRect().top+scroller.scrollTop-scroller.clientHeight*.34;scroller.scrollTop=Math.max(0,y);onScroll();
+ txt.querySelectorAll(`.ul[data-u="${id}"]`).forEach(x=>{x.classList.remove('flash');void x.offsetWidth;x.classList.add('flash')})}
+/* 앱(안드로이드 셈페르 앱, android/)과 잇는 다리. 브라우저에서는 아무 일도 하지 않는다(웹은 캡처를 막을 수 없음).
+   책을 펼친 동안(리더) = SemperApp.setReading(true): 화면 캡처·녹화 막기(FLAG_SECURE) + 상태 표시줄 숨김(12-14 사용자: “셈페르 앱 자체는 캡쳐·녹화되는데 책을 진짜로 들어가서 읽을 때부터는 다 막는”).
+   바탕이 어두우면(body.dk) SemperApp.setDark(true): 시스템 막대 아이콘을 밝게 */
+let SEC=null;const secure=on=>{on=!!on;if(SEC===on)return;SEC=on;try{window.SemperApp&&window.SemperApp.setReading(on)}catch(_){}};
+if(window.SemperApp&&window.SemperApp.setDark){let d=null;new MutationObserver(()=>{const k=document.body.classList.contains('dk');if(k!==d){d=k;try{window.SemperApp.setDark(k)}catch(_){}}}).observe(document.body,{attributes:true,attributeFilter:['class']})}
+/* 랭킹 집계: 리더에서 20초 넘게 머문 책을 하루(한국 날짜)에 한 번만 서버에 알린다(기기 토큰은 서버에서 소금 해시) */
+let RPT=0;function readPing(id){clearTimeout(RPT);if(!id||!SITE||location.origin!==SITE)return;const k='rd:'+id,d=dayKST();if(store.get(k,0)===d)return;
+ RPT=setTimeout(()=>{if(reader.hidden||!B||B.id!==id)return;api('read',{book:id}).then(()=>store.set(k,d)).catch(()=>{})},2e4)}
 /* ---- 화면 전환(#home · #shelf · #book-ID · #read-ID-N · #notes). 1판 주소(#demian, #read-N)도 받는다 ---- */
 async function fontsReady(){try{await Promise.all([document.fonts.load("400 16px 'Munjang Buri'",'가'),document.fonts.load("600 16px 'Munjang Buri'",'가')]);await document.fonts.ready}catch(_){}}
 let RTK=0,VT=0,ROUTED=false;
@@ -1646,7 +1889,7 @@ async function route(){
  if(bid&&BOOKS[bid]._src){const bt=setTimeout(()=>document.body.classList.add('busy'),150);
   try{await need(bid)}catch(_){bid=null;if(tk===RTK)history.replaceState(null,'','#home');toast('책을 받지 못했어요. 연결을 확인하고 다시 눌러 주세요')}   /* 주소를 홈으로 돌려야 같은 링크를 다시 눌렀을 때 또 받는다 */
   clearTimeout(bt);document.body.classList.remove('busy');if(tk!==RTK)return}   /* 받는 사이 다른 곳을 눌렀으면 그쪽이 이긴다 */
- const v=mr&&bid?'read':mb&&bid?'book':me&&bid?'end':['home','shelf','notes'].includes(h)?h:'home';
+ const v=mr&&bid?'read':mb&&bid?'book':me&&bid?'end':['home','shelf','notes','all'].includes(h)?h:'home';
  /* 화면 바꾸기(12-12 사용자: “장면 넘어가거나 그럴 때 화면 깜빡임 절대 없게”): 빈 화면을 한 프레임도 보이지 않는다.
     리더로 들어갈 때 = 지금 화면을 둔 채 첫 그림을 디코드하고(최대 0.9초) 리더를 그 위에 0.28초 겹쳐 띄운 뒤 아래 화면을 감춘다.
     리더에서 나갈 때 = 갈 화면을 아래에 먼저 그려 두고 리더를 0.28초 걷어 낸다.
@@ -1657,15 +1900,15 @@ async function route(){
   swap=mv&&v==='read'&&!reader.hidden&&B&&B.id!==bid&&!turnT;
  if(swap){reader.classList.add('leave');await new Promise(r=>setTimeout(r,250));if(tk!==RTK)return}
  if(bid)setBook(bid);
- const views=()=>{for(const id of['home','shelf','book','notes','end'])$('#v-'+id).hidden=v!==id;
-  $('#top').hidden=v==='read';document.body.classList.toggle('lock',v==='read');document.body.classList.toggle('dk',v==='read'&&S.th==='scene')};
+ const views=()=>{for(const id of['home','shelf','book','notes','end','all'])$('#v-'+id).hidden=v!==id;
+  $('#top').hidden=v==='read';document.body.classList.toggle('lock',v==='read');document.body.classList.toggle('dk',v==='read'&&darkR())};
  if(!enter)views();
  const wasHidden=reader.hidden;
  if(fadeOut){reader.classList.add('xf','fadeout');VT=setTimeout(()=>{reader.hidden=true;reader.classList.remove('xf','fadeout','leave');motion()},300)}
  else if(!enter)reader.hidden=v!=='read';
- $$('.tabs a').forEach(a=>a.dataset.v===(v==='book'||v==='end'?'shelf':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $$('.tabs a').forEach(a=>a.dataset.v===(v==='book'||v==='end'?'shelf':v==='all'?'home':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  $$('.sheet.open').forEach(s=>s.classList.remove('open'));hidePop();
- if(v==='home')renderHome();if(v==='shelf')renderShelf();if(v==='book')renderBook();if(v==='notes')renderNotes();if(v==='end')renderEnd(me[2]||'rv');
+ if(v==='home')renderHome();if(v==='shelf')renderShelf();if(v==='book')renderBook();if(v==='notes')renderNotes();if(v==='all')renderAll();if(v==='end')renderEnd(me[2]||'rv');
  if(v==='read'){
   const i=Math.min(+mr[2],PAGES.length-1);
   if(enter){const bt=setTimeout(()=>document.body.classList.add('busy'),150);await prePic(PAGES[i],900);clearTimeout(bt);document.body.classList.remove('busy');if(tk!==RTK)return;reader.classList.add('fadein');if(fadeIn)reader.classList.add('xf');reader.hidden=false}   /* 움직임 끄기여도 첫 그림이 무대에 오른 뒤에 한 번에 보인다 */
@@ -1674,10 +1917,12 @@ async function route(){
   if(!turnT)reader.classList.remove('leave');
   if(enter){await stageIn(500);if(tk!==RTK)return;void reader.offsetWidth;reader.classList.remove('fadein');if(fadeIn)VT=setTimeout(()=>{views();reader.classList.remove('xf')},300);else views()}
   if(wasHidden)scroller.focus({preventScroll:true});
- }else{if(!wasHidden){SWAP.forEach(clearTimeout);SWAP.clear();TOK++;wiReset()}   /* 리더를 떠나면 남은 그림 전환 예약을 버린다(다른 책으로 가면 PAGES가 바뀜) */
+  if(ULJ)ulJump();
+ }else{ULJ=null;if(!wasHidden){SWAP.forEach(clearTimeout);SWAP.clear();TOK++;wiReset()}   /* 리더를 떠나면 남은 그림 전환 예약을 버린다(다른 책으로 가면 PAGES가 바뀜) */
   /* 책을 덮으면(리더를 떠나 책 소개·책을 덮으며·홈 등으로 가면) 음악과 환경음도 함께 멈춘다(2026-12-11 사용자: “책 덮으면 노래도 꺼지게”). 음악은 리더(표지 = 0쪽 포함)에서만 켤 수 있다 */
-  if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'))Player.stop();
+  if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'||v==='all'))Player.stop();
   motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='셈페르'}
+ secure(v==='read');if(v==='read'){libTouch(B.id);readPing(B.id)}else readPing(null);
  Player.ui();ROUTED=true;document.documentElement.classList.remove('dr');
 }
 window.addEventListener('hashchange',route);
@@ -1693,6 +1938,7 @@ document.addEventListener('cut',e=>{if(!typing(e.target))e.preventDefault()});
 document.addEventListener('contextmenu',e=>{const t=e.target;if(t&&t.closest&&t.closest('img,.reader'))e.preventDefault()});
 document.addEventListener('dragstart',e=>{if(e.target&&e.target.tagName==='IMG')e.preventDefault()});document.addEventListener('mouseover',preOf,{passive:true});
 const last0=store.get('last','');   /* 처음 온 사람(읽던 책 없음)은 대표 책만 */
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{DL.refresh()});
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>[last0,IDS.filter(id=>BOOKS[id].banner).pop()].forEach(id=>id&&BOOKS[id]&&BOOKS[id]._src&&need(id).catch(()=>{})));
 setBook(store.get('last','')||IDS[0]);applySet();route();
 }
