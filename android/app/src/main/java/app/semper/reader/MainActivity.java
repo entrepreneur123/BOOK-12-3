@@ -67,6 +67,7 @@ public class MainActivity extends Activity {
     private View splash, offline;
     private TextView offTitle, offBody;
     private boolean dark = false, reading = false, failed = false, loading = false, unsafe = false;
+    private boolean alive = false;   // 웹 앱이 떠서 ready()를 불렀다(다시 불러오기 전까지 참)
     private long lastBack = 0;
     private ConnectivityManager.NetworkCallback netCb;
 
@@ -151,7 +152,8 @@ public class MainActivity extends Activity {
                 // 인증서를 믿을 수 없으면 절대 이어 가지 않는다(로그인이 필요한 Wi-Fi·기기 시계가 틀림·중간에서 가로챔).
                 // 웹 엔진은 이때 아무것도 알리지 않고 흰 화면만 남기므로, 앱 틀을 받다 그런 것이면 안내 화면을 띄운다.
                 h.cancel();
-                if (isShell(e == null ? null : e.getUrl())) { failed = true; loading = false; unsafe = true; showOffline(true); }
+                // 이미 떠 있는 앱은 덮지 않는다(앱이 뒤에서 앱 틀을 새로 받다 난 오류일 수 있다)
+                if (!alive && isShell(e == null ? null : e.getUrl())) { failed = true; loading = false; unsafe = true; showOffline(true); }
             }
 
             @Override
@@ -177,6 +179,7 @@ public class MainActivity extends Activity {
                 setReading(false);
                 makeWeb();
                 unsafe = false;
+                alive = false;
                 web.loadUrl(SITE + "/");
                 return true;
             }
@@ -283,6 +286,7 @@ public class MainActivity extends Activity {
 
     private void retry() {
         unsafe = false;   // 다시 받아 본다: 또 인증서 문제면 onReceivedSslError가 다시 켠다
+        alive = false;
         if (web != null) web.loadUrl(SITE + "/");
     }
 
@@ -313,7 +317,15 @@ public class MainActivity extends Activity {
 
         /** 첫 화면이 다 그려졌다 → 시작 화면을 걷는다 */
         @JavascriptInterface
-        public void ready() { runOnUiThread(() -> { if (ours()) hideSplash(); }); }
+        public void ready() {
+            runOnUiThread(() -> {
+                if (!ours()) return;
+                alive = true;
+                // 웹 앱이 실제로 떴다(저장해 둔 앱 틀로 열린 때 포함): 불러오다 뜬 안내 화면이 남아 있으면 걷는다
+                if (offlineShown()) { failed = false; showOffline(false); }
+                hideSplash();
+            });
+        }
 
         /** 손끝 떨림: tick(가벼운 눌림) · long(길게 눌러 잡음) · confirm(끝냄) · reject(안 됨) */
         @JavascriptInterface
