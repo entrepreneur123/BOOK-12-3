@@ -2,7 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<script>/* 셈페르 앱(android/) 안에서 열렸으면 html.app: 웹 시작 화면 대신 앱의 시작 화면을 쓰고, 뒤로 가기·탭을 앱답게 다룬다 */if(window.SemperApp)document.documentElement.classList.add('app')</script>
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="고전을 30~40쪽으로. 『데미안』 『위대한 개츠비』 『싯다르타』 『인간 실격』을 원문 문장과 그림, 음악과 함께 읽는 책.">
 <title>셈페르</title>
@@ -98,6 +99,13 @@
 @font-face{font-family:'Pretendard Variable';font-style:normal;font-display:swap;font-weight:45 920;src:url(fonts/pretendard/PretendardVariable.subset.91.woff2) format('woff2-variations');unicode-range:U+20-22, U+27-2a, U+2c-39, U+3a-3b, U+3f, U+41-4e, U+4f-5d, U+61-7b, U+7d, U+a0-a1, U+ab, U+ad-ae, U+b7, U+bb, U+bf, U+2013-2014, U+201c-201d, U+2122, U+ac00, U+ace0, U+ae30, U+b2e4, U+b85c, U+b9ac, U+c0ac, U+c2a4, U+c2dc, U+c774, U+c778, U+c9c0, U+d558}
 @font-face{font-family:'Munjang Buri';font-style:normal;font-display:swap;font-weight:400;src:url(fonts/munjang-buri-400.woff2) format('woff2')}
 @font-face{font-family:'Munjang Buri';font-style:normal;font-display:swap;font-weight:600;src:url(fonts/munjang-buri-600.woff2) format('woff2')}
+@font-face{font-family:'EB Garamond';font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/ebgaramond/eb-garamond-cyrillic-wght-normal.woff2) format('woff2-variations');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'EB Garamond';font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/ebgaramond/eb-garamond-latin-ext-wght-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/ebgaramond/eb-garamond-latin-wght-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';font-style:italic;font-display:swap;font-weight:400 800;src:url(fonts/ebgaramond/eb-garamond-cyrillic-wght-italic.woff2) format('woff2-variations');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'EB Garamond';font-style:italic;font-display:swap;font-weight:400 800;src:url(fonts/ebgaramond/eb-garamond-latin-ext-wght-italic.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';font-style:italic;font-display:swap;font-weight:400 800;src:url(fonts/ebgaramond/eb-garamond-latin-wght-italic.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Munjang Mincho';font-style:normal;font-display:swap;font-weight:400;src:url(fonts/munjang-mincho-400.woff2) format('woff2');unicode-range:U+2010-205F,U+3000-30FF,U+3400-4DBF,U+4E00-9FFF,U+FF00-FFEF}
 /*/FONTS*/
 /* 셈페르 — 4판
    앱 화면: 흰 바탕·검은 글씨, 색은 표지와 그림이 맡는다(실제 책 앱의 문법).
@@ -105,10 +113,13 @@
          폰·세로 화면은 화면 위쪽 10분의 4에 그림이 고정되어 계속 움직이고, 글은 그 아래에서만 스크롤된다(경계를 넘으면 흐려지며 사라짐).
          그림 속 불꽃·머리카락·물결·숨결이 스스로 움직이고(WebGL), 그 위로 별·비·불티가 난다. 3판(펼친 책)은 backup/v3-book에 있다.
    글꼴: 화면 글씨 Pretendard, 책 본문 마루 부리(서브셋 'Munjang Buri'), 원문 시스템 세리프 이탤릭. */
-:root{--ui:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;--serif:'Munjang Buri','MaruBuri','Noto Serif KR','AppleMyungjo','Batang',serif;--latin:Georgia,'Times New Roman',serif;--ja:'Hiragino Mincho ProN','Yu Mincho','YuMincho','Noto Serif JP','Noto Serif CJK JP','Source Han Serif JP',serif;
+:root{--ui:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;--serif:'Munjang Buri','MaruBuri','Noto Serif KR','AppleMyungjo','Batang',serif;--latin:'EB Garamond',Georgia,'Times New Roman',serif;--ja:'Munjang Mincho','Hiragino Mincho ProN','Yu Mincho','YuMincho','Noto Serif JP','Noto Serif CJK JP','Source Han Serif JP',serif;
  --bg:#fff;--ink:#141414;--ink2:#3d3d3d;--mute:#868686;--line:#ededed;--soft:#f6f5f3;--hl:#fff0a6;--on:#fff;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
+/* 앱다운 손맛(12-16 사용자: “앱이 어떻게 손가락으로 확대하면 확대가 돼?”): 손가락 벌려 확대·두 번 두드려 확대를 받지 않는다(글자 크기는 리더의 보기 설정, 컴퓨터의 Ctrl +/-는 그대로).
+   누를 때 뜨는 회색 상자 없음, 기기 글자 배율로 틀이 깨지지 않게 */
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x pan-y}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--ui);letter-spacing:-.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
 body.lock{overflow:hidden}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -119,7 +130,15 @@ h1,h2,h3,p{margin:0}
 [hidden]{display:none!important}
 svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .ib{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;flex:none}
-.ib:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+@media(hover:hover){.ib:hover{background:color-mix(in srgb,currentColor 8%,transparent)}}
+/* 누름 반응: 손가락이 닿으면 살짝 눌린다(앱의 단추처럼). 마우스가 올라간 표시(hover)는 마우스가 있는 기기에서만 — 손가락으로 누른 뒤 표시가 남지 않게 */
+.btn,.cont,.rk .rc,.bk .cover,.tabs a{transition:transform .13s ease,opacity .13s ease}
+.btn:active,.cont:active{transform:scale(.975)}
+.ib:active{background:color-mix(in srgb,currentColor 12%,transparent)}
+a.bk:active .cover,.bk>a:active .cover,.rk:active .rc{transform:scale(.97)}
+.tabs a:active{opacity:.55}
+.toc a:active{opacity:.6}
+@media(prefers-reduced-motion:reduce){.btn,.cont,.rk .rc,.bk .cover,.tabs a{transition:none}}
 .ib[aria-pressed=true] svg.heart{fill:currentColor}
 .ib:disabled{opacity:.3;cursor:default;background:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:48px;padding:0 20px;border-radius:12px;background:var(--ink);color:var(--on);font-weight:600;font-size:15px;white-space:nowrap}
@@ -190,7 +209,7 @@ svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .rv>p{margin-top:8px;font:15.5px/1.8 var(--serif);white-space:pre-line;color:var(--ink)}
 .rv .a{display:flex;align-items:center;gap:2px;margin:8px 0 0 -10px}
 .rv .a button{display:inline-flex;align-items:center;gap:4px;height:34px;padding:0 10px;border-radius:17px;font-size:13px;color:var(--mute)}
-.rv .a button:hover{background:var(--soft)}
+@media(hover:hover){.rv .a button:hover{background:var(--soft)}}.rv .a button:active{background:var(--soft)}
 .rv .a svg{width:17px;height:17px}
 .rv .a [aria-pressed=true]{color:#d0364d}
 .rv .a [aria-pressed=true] svg{fill:currentColor}
@@ -343,11 +362,17 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .rmx svg.i{width:15px;height:15px;stroke-width:2.2}
 .offm{display:inline-flex;vertical-align:-2px;margin-right:3px}
 .offm svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.btn.dl{position:relative;overflow:hidden;isolation:isolate}
-.btn.dl>span{position:relative}
-.btn.dl .dlp{position:absolute;inset:0 auto 0 0;z-index:-1;width:var(--p);background:color-mix(in srgb,var(--ink) 13%,transparent);transition:width .25s}
-.btn.dl.busy{cursor:progress}
-.btn.dl .offm{margin-right:0}.btn.dl .offm svg{width:17px;height:17px}
+/* 기기 저장 상태 줄(12-16): 단추는 ‘읽기’ 하나, 저장은 알아서. 이 줄은 상태를 알리고 누르면 미리 저장하거나 지운다 */
+.svl{position:relative;display:flex;align-items:center;gap:6px;width:100%;min-height:44px;margin-top:6px;padding:0 2px;font-size:13px;line-height:1.4;color:var(--mute);text-align:left}
+.svl .svt{flex:1}
+.svl small{font-size:inherit}.svl small::before{content:" · "}
+.svl b{flex:none;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent)}
+.svl .offm{color:var(--ink);margin-right:0}.svl .offm svg{width:15px;height:15px}
+.svl .svp{position:absolute;left:2px;right:2px;bottom:5px;height:2px;border-radius:2px;background:var(--line);overflow:hidden}
+.svl .svp i{display:block;height:100%;background:var(--ink);transition:width .25s}
+.svl.busy{cursor:progress}.svl:active{opacity:.6}
+.hdr{display:flex;align-items:center;gap:6px}.hdr .ib{width:44px;height:44px;margin:-10px -10px -10px 0;color:var(--ink2)}
+.svs{margin:-2px 0 0;font-size:15px}
 /* 밑줄 화면 */
 .nt-tab{margin:0 0 18px}
 .etab .cnt{margin-left:6px;font-size:13px;font-weight:500;color:var(--mute)}
@@ -356,13 +381,15 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .bi{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:end;padding-top:12px}
 .bi .tag{font-size:13px;font-weight:600;color:var(--mute)}
 .bi h1{margin-top:8px;font:600 clamp(36px,5vw,52px)/1.05 var(--serif);letter-spacing:-.04em}
+.bi .oti{margin-top:8px;font:italic 400 20px/1.3 var(--latin);color:var(--ink2);text-wrap:balance}
+.bi .oti:lang(ja){font:400 17px/1.4 var(--ja);letter-spacing:.14em}
 .bi .by{margin-top:10px;font-size:15px;color:var(--ink2)}
 .facts{display:flex;margin:22px 0;padding:14px 0;border-block:1px solid var(--line)}
 .facts div{flex:1;text-align:center}
 .facts div+div{border-left:1px solid var(--line)}
 .facts b{display:block;font-size:17px;font-weight:700}
 .facts span{font-size:12.5px;color:var(--mute)}
-.bi .acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.bi .acts{display:grid;gap:8px}
 .prose{max-width:720px;font:16px/1.9 var(--serif);color:var(--ink2)}
 .prose p+p{margin-top:.9em}
 .toc{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
@@ -461,7 +488,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 풀이: 형광펜 */
 .gl{--hl:#f6d77a55;background:linear-gradient(transparent 62%,var(--hl) 62%,var(--hl) 94%,transparent 94%);border-radius:2px;cursor:pointer;transition:background-color .2s}
 .t-white .gl{--hl:#f2c84b66}
-.gl.on,.gl:hover{background-color:#f6d77a33}
+.gl.on{background-color:#f6d77a33}@media(hover:hover){.gl:hover{background-color:#f6d77a33}}
 .gl:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .glc{position:absolute;left:50%;bottom:calc(72px + env(safe-area-inset-bottom));z-index:30;width:min(520px,calc(100% - 24px));padding:16px 18px 14px;border-radius:16px;background:var(--rcardS,#1d1f27fa);color:#efece6;box-shadow:0 18px 50px #0007,0 0 0 1px #ffffff14;
  transform:translate(-50%,16px);opacity:0;transition:transform .25s cubic-bezier(.2,.7,.2,1),opacity .2s}
@@ -476,7 +503,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 @media(prefers-reduced-motion:reduce){.glc{transition:none}}
 /* 처음 나오는 인물(12-06): 그 인물이 처음 나오는 곳의 이름만 가는 밑줄 + 조금 굵게. 누르면 인물 카드(초상·원어·역할·소개) */
 .nm{font-weight:600;text-decoration:underline 1px;text-decoration-color:color-mix(in srgb,currentColor 42%,transparent);text-underline-offset:.34em;text-decoration-skip-ink:auto;border-radius:2px;cursor:pointer}
-.nm.on,.nm:hover{text-decoration-color:currentColor}
+.nm.on{text-decoration-color:currentColor}@media(hover:hover){.nm:hover{text-decoration-color:currentColor}}
 .nm:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 /* 다시 나오는 이름: 표시 없이 누르면 인물 카드. 카드가 열린 동안만 옅게 */
 .nr{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:transparent}
@@ -530,6 +557,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .typo2 p{font:400 13px/1.6 var(--ui);opacity:.7}
 .typo2 blockquote{margin:0;max-width:17em;font:500 clamp(19px,2vw,27px)/1.7 var(--serif);letter-spacing:-.02em;word-break:keep-all;text-wrap:balance}
 .typo2:has(blockquote) .rn{font-size:clamp(28px,3.2vw,42px)}
+.typo2 .qo{margin:0;max-width:26em;font:italic 400 clamp(15px,1.3vw,18px)/1.6 var(--latin);opacity:.74;text-wrap:balance}
+.typo2 .qo:lang(ja){font:400 clamp(13px,1.1vw,15px)/1.9 var(--ja);letter-spacing:.04em}
 .t-white .typo2{color:#2b2723}.t-white .typo2 .ru{background:#2b272355}
 /* 그림이 아직 없는 장: 넓은 화면은 왼쪽 그림 자리에 그 장의 문장, 폰은 그림 띠 없이 글부터 */
 .wide .typo2{right:auto;width:calc(var(--fw)*.8);padding:0 5%}
@@ -548,8 +577,11 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .reader.xf{transition:opacity .28s ease}.reader.fadein,.reader.fadeout{opacity:0}.reader.fadeout{pointer-events:none}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 .ff-sans .txt{font-family:var(--ui)}
-.chn{display:flex;align-items:baseline;gap:12px;margin:0;font:500 13px/1.4 var(--ui);color:var(--rmute)}
-.chn b{font:600 15px/1 var(--latin);color:var(--rink);letter-spacing:.06em}
+/* 장 머리(12-16): 옛 책의 장 표제처럼 로마 숫자를 크게 두고 가는 선을 그은 뒤 부제 */
+.chn{display:flex;align-items:center;gap:14px;margin:0;font:500 13px/1.4 var(--ui);letter-spacing:.02em;color:var(--rmute)}
+.chn b{font:500 30px/1 var(--latin);color:var(--rink);letter-spacing:.04em}
+.chn b+span{display:flex;align-items:center;gap:14px;min-width:0}
+.chn b+span::before{content:"";flex:none;width:22px;height:1px;background:currentColor;opacity:.7}
 .txt h2{margin:14px 0 40px;font:600 clamp(32px,3.6vw,46px)/1.2 var(--serif);letter-spacing:-.04em;text-wrap:balance}
 .txt p{margin:0 0 1.1em;text-wrap:pretty}
 /* 장 머리(12-06): 장면의 때·곳과 '지난 이야기'(편집부가 쓴 앞 장 요약). 처음 읽는 사람이 어디서 무슨 일이 이어지는지 잡도록 */
@@ -558,17 +590,28 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .bi .vol{margin-top:6px;font-size:13.5px;color:var(--mute)}.bi .vol a{text-decoration:underline;text-underline-offset:3px}
 .lead .when{display:flex;align-items:center;gap:10px;margin:0 0 14px;font:500 13px/1.5 var(--ui);letter-spacing:.04em;color:var(--rmute)}
 .lead .when::before{content:"";width:22px;height:1px;background:currentColor;opacity:.7}
-.lead .prev{margin:0;padding:12px 16px 13px;border-radius:12px;background:var(--rcard);border:1px solid var(--rline);font:14.5px/1.75 var(--ui);color:var(--rink)}
-.lead .prev b{display:block;margin-bottom:3px;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--rmute)}
+.lead .prev{margin:0;padding:1px 0 2px 15px;border-left:1px solid var(--rline);font:14.5px/1.8 var(--ui);color:var(--rink)}
+.lead .prev b{display:block;margin-bottom:4px;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--rmute)}
 /* 장면이 바뀌는 곳: 옛 책의 장면 나눔처럼 가운데 점 셋 */
 .brk{display:flex;justify-content:center;gap:.9em;margin:2.2em 0 2em;line-height:1}
 .brk::before{content:"·  ·  ·";white-space:pre;font:600 1em/1 var(--serif);letter-spacing:.2em;color:var(--rmute)}
 /* 장 제목: 장이 열릴 때 붓으로 쓰듯 왼쪽부터 드러난다 */
 .mv .txt.enter h2{animation:wipe 1.4s .3s cubic-bezier(.6,0,.2,1) both}
 @keyframes wipe{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% 0 -10% 0)}}
-.de{display:none;margin:.45em 0 .7em;padding:.1em 0 .1em .9em;border-left:2px solid var(--rline);font:italic .9em/1.6 var(--latin);color:var(--rmute)}
+.de{display:none;margin:.45em 0 .7em;padding:.1em 0 .1em .9em;border-left:1px solid var(--rline);font:italic 400 1.02em/1.55 var(--latin);color:var(--rmute);text-shadow:none}
 .de-all .de{display:block}
-.de:lang(ja),.q .qd:lang(ja){font-style:normal;font-family:var(--ja);font-size:.84em;line-height:1.8}
+/* 핵심 문장의 원문(12-16): 빛깔이 든 문장 바로 아래에 지은이가 쓴 문장을 그대로 한 줄. 설정(Aa) 「원문」에서 모두·숨김으로 바꾼다 */
+.de-key .key .de{display:block}
+.key .de{border-left-color:hsl(var(--kh,36) 50% 72%/.6);color:color-mix(in srgb,var(--rink) 80%,transparent)}
+.key.turn .de{border-left-color:hsl(calc(var(--kh,36) + 150) 54% 76%/.65)}
+.t-white .key .de{border-left-color:hsl(var(--kh,36) 45% 35%/.5)}
+.t-white .key.turn .de{border-left-color:hsl(calc(var(--kh,36) + 150) 45% 30%/.55)}
+.mv .txt p[data-k] .key .de{opacity:0;transition:opacity 1.4s 1.6s ease}
+.mv .txt p[data-k].seen .key .de{opacity:1}
+.de:lang(ru),.q .qd:lang(ru),.typo2 .qo:lang(ru),.oti:lang(ru){font-style:normal}
+.de:lang(ja),.q .qd:lang(ja){font-style:normal;font-family:var(--ja);font-size:.86em;line-height:1.85}
+/* 일본어 원문은 일본어 조판 규칙으로 줄을 바꾼다(본문의 keep-all을 물려받으면 문장부호에서만 끊겨 줄이 들쭉날쭉하고, 세로쓰기에서는 줄 머리에 쉼표가 온다) */
+:lang(ja):is(.de,.qd,.qo,.oti){word-break:normal;line-break:strict}
 /* 핵심 문장: 화면에 들어오면 그림의 빛깔이 천천히 스민다. 반전 문장은 맞은편 빛깔 */
 .key{font-style:normal;color:hsl(var(--kh,36) 58% 79%);text-shadow:0 0 22px hsl(var(--kh,36) 70% 60%/.28)}
 .key.turn{color:hsl(calc(var(--kh,36) + 150) 62% 82%);text-shadow:0 0 22px hsl(calc(var(--kh,36) + 150) 70% 62%/.3)}
@@ -594,9 +637,11 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .spot{margin:2em auto;max-width:180px;text-align:center}
 .spot img{width:100%;height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover}
 .spot figcaption{margin-top:10px;font:12.5px/1.5 var(--ui);color:var(--rmute)}
-.q{margin:2.4em 0;padding:1.8em 0 1.2em;border-block:1px solid var(--rline)}
+/* 인용 카드(12-16): 옮긴 문장 아래 짧은 선을 긋고 원문을 같은 무게로 싣는다. 일본어 원문은 세로쓰기(한 줄 글자 수 --n) */
+.q{margin:2.6em 0;padding:1.9em 0 1.1em;border-block:1px solid var(--rline)}
 .q .qk{margin:0;font:600 1.16em/1.75 var(--serif);letter-spacing:-.02em}
-.q .qd{margin:.8em 0 0;font:italic .88em/1.6 var(--latin);color:var(--rmute)}
+.q .qd{margin:1.05em 0 0;padding-top:1.05em;background:linear-gradient(var(--rline),var(--rline)) 0 0/26px 1px no-repeat;font:italic 400 1.05em/1.55 var(--latin);color:color-mix(in srgb,var(--rink) 82%,transparent)}
+.q.vt .qd{writing-mode:vertical-rl;height:calc(var(--n,12)*1.07em + .1em);padding:0 1.1em 0 0;background-position:100% 0;background-size:1px 26px;font:400 .95em/1.95 var(--ja);letter-spacing:.07em}
 .q footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:.6em;font:13px/1.4 var(--ui);color:var(--rmute)}
 .txt .sv{flex:none;color:var(--rmute)}
 .txt .sv[aria-pressed=true]{color:#ff8a9b}
@@ -607,7 +652,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .note .nl .sv{margin-left:auto;margin-right:-8px}
 .note p:last-child{margin:0}
 .nx{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;margin-top:2.4em;padding:18px 20px;border-radius:14px;border:1px solid var(--rline);text-align:left;font-family:var(--ui);color:var(--rink)}
-.nx:hover{background:var(--rcard)}
+@media(hover:hover){.nx:hover{background:var(--rcard)}}.nx:active{background:var(--rcard)}
 .nx small{display:block;font-size:12.5px;color:var(--rmute)}
 .nx b{display:block;margin-top:2px;font:600 18px/1.35 var(--serif)}
 /* 다음 장 예고(12-06): 다음 장의 인용 한 줄 */
@@ -616,8 +661,17 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .cv .sub{color:var(--rmute);font-family:var(--ui);font-size:15px}
 .warn{margin-top:1.4em;padding-left:.9em;border-left:2px solid currentColor;font:13.5px/1.75 var(--ui);color:var(--ink2)}
 .txt .warn{color:var(--rmute)}
-.howto{margin-top:2em;padding:18px 20px;border-radius:14px;background:var(--rcard);border:1px solid var(--rline);font:14px/1.8 var(--ui);color:var(--rmute)}
-.howto u{color:var(--rink);text-decoration:underline dotted;text-underline-offset:.3em}
+/* 표지 쪽(12-16): 속표지처럼 제목 아래 원어 제목, 옮김·그림을 밝히는 글은 늘 보이게 한 줄, 쓰는 법은 접어 둔다 */
+.cv .oti{margin:0 0 8px;font:italic 400 clamp(19px,2vw,25px)/1.3 var(--latin);color:color-mix(in srgb,var(--rink) 84%,transparent);text-wrap:balance}
+.cv .oti:lang(ja){font:400 clamp(17px,1.8vw,22px)/1.4 var(--ja);letter-spacing:.14em}
+.reader.nopic.wide .cv .oti{display:none}
+.prov{margin:1.6em 0 0;font:13.5px/1.8 var(--ui);color:var(--rmute)}
+.howto{margin-top:1.2em;font:14px/1.8 var(--ui);color:var(--rmute)}
+.howto summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;font-weight:600;color:var(--rink)}
+.howto summary::-webkit-details-marker{display:none}
+.howto summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);opacity:.7}
+.howto[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.howto p{margin:2px 0 0}
 .cvacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
 .reader .btn{background:var(--rink);color:var(--tint)}
 .reader .btn.line{background:transparent;color:var(--rink);box-shadow:inset 0 0 0 1px var(--rline)}
@@ -670,20 +724,35 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 /* 문단이 처음 화면에 들어올 때 부드럽게 떠오른다 */
 .mv .txt p[data-k]{opacity:.08;transform:translateY(16px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
 .mv .txt p[data-k].seen{opacity:1;transform:none}
+/* 반전 문장의 한 박자(12-16): 반전 문장이 읽는 자리로 처음 올라오면 그 문단만 남고 다른 글이 3초쯤 물러났다가 돌아온다 */
+.mv .txt>*{transition:opacity 1.2s ease}
+.mv .txt.hold>p[data-k].seen:not(.now){opacity:.36;transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.mv .txt.hold>:not([data-k]):not(.selx){opacity:.36;transition:opacity .9s ease}
 .still .scene,.still .txt.enter,.still .kb{animation:none!important}
 .still .scene{transition:none}
 .still .pic>canvas.live,.still .pic>canvas.fx{display:none}
 .scene.dim,.still .scene.dim{transition:none}
 @media(prefers-reduced-motion:reduce){.scene,.txt.enter,.eq i,.kb{animation:none!important}.reader,.prog i,.pic>canvas.live,.rtop,.rtop .ttl,.scene,.pcap{transition:none}}
 /* ---------- 시트 ---------- */
-.sheet{position:fixed;inset:0;z-index:40;display:none;background:#0007}
-.sheet.open{display:block}
-.panel{position:absolute;top:0;right:0;bottom:0;width:min(400px,94vw);overflow:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom));background:#fff;color:#141414;--mute:#868686;--soft:#f4f3f1;--line:#ececec}
+/* 시트는 툭 뜨지 않고 올라온다(0.24초): 뒤 막이 짙어지며 판이 아래(넓은 화면은 오른쪽)에서 들어온다. 뒤 화면은 따라 움직이지 않는다 */
+.sheet{position:fixed;inset:0;z-index:40;background:#0007;visibility:hidden;opacity:0;transition:opacity .24s ease,visibility 0s .24s;touch-action:none}
+.sheet.open{visibility:visible;opacity:1;transition:opacity .24s ease}
+.panel{position:absolute;top:0;right:0;bottom:0;width:min(400px,94vw);overflow:auto;overscroll-behavior:none;touch-action:pan-y;padding:16px 16px calc(24px + env(safe-area-inset-bottom));background:#fff;color:#141414;--mute:#868686;--soft:#f4f3f1;--line:#ececec;transform:translateX(28px);transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.sheet.open .panel{transform:none}
 .dk .panel{background:#1b1c20;color:#ecebea;--mute:#9c9aa3;--soft:#26272d;--line:#2f3037;--ink:#ecebea;--ink2:#c8c6cc;--on:#1b1c20;--card:#3a3b42}
-@media(max-width:600px){.panel{top:auto;left:0;width:auto;max-height:86vh;border-radius:20px 20px 0 0}}
+@media(max-width:600px){.panel{top:auto;left:0;width:auto;max-height:86vh;border-radius:20px 20px 0 0;transform:translateY(100%)}
+ .panel::before{content:"";display:block;width:36px;height:4px;margin:-6px auto 10px;border-radius:2px;background:var(--line)}}
+/* 묻는 창(지우기·신고 같은 되돌릴 수 없는 일): 브라우저의 confirm 대신. 폰은 아래에서, 넓은 화면은 가운데 */
+.askp{top:50%;left:50%;right:auto;bottom:auto;width:min(360px,calc(100vw - 48px));padding:24px 20px 18px;border-radius:18px;transform:translate(-50%,-46%)}
+.sheet.open .askp{transform:translate(-50%,-50%)}
+#askT{font-size:16.5px;font-weight:700;line-height:1.5;letter-spacing:-.02em}
+.askd{margin-top:6px;font-size:14px;line-height:1.6;color:var(--mute)}
+.askb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+@media(max-width:600px){.askp{top:auto;left:0;right:0;bottom:0;width:auto;padding-bottom:calc(18px + env(safe-area-inset-bottom));border-radius:20px 20px 0 0;transform:translateY(100%)}.sheet.open .askp{transform:none}}
+@media(prefers-reduced-motion:reduce){.sheet,.sheet.open,.panel{transition:none}}
 .panel h3{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;padding-left:6px;font-size:18px;font-weight:700}
 .tl>button{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:0 8px;width:100%;padding:10px 8px;border-radius:12px;text-align:left}
-.tl>button:hover,.tl>button[aria-current=true]{background:var(--soft)}
+.tl>button[aria-current=true],.tl>button:active{background:var(--soft)}@media(hover:hover){.tl>button:hover{background:var(--soft)}}
 .tl .n{grid-row:span 2;font:600 14px/1.6 var(--latin);color:var(--mute)}
 .tl b{font-size:15px;font-weight:600}
 .tl em{grid-row:span 2;align-self:center;font:normal 12px var(--latin);color:var(--mute)}
@@ -698,6 +767,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .tg i::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0003;transition:transform .2s}
 .tg[aria-checked=true] i{background:#3a6df0}
 .tg[aria-checked=true] i::after{transform:translateX(18px)}
+.tg>span{flex:1}.tg small{display:block;margin-top:2px;font-size:12.5px;line-height:1.5;color:var(--mute)}.tg:disabled{opacity:.4;cursor:default}
 input[type=range]{width:100%;height:40px;accent-color:#3a6df0}
 .fine{margin:10px 6px 0;font-size:12.5px;line-height:1.7;color:var(--mute)}
 .toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,16px);opacity:0;max-width:calc(100vw - 32px);padding:12px 18px;border-radius:12px;background:#1f1f22;color:#fff;font-size:14px;pointer-events:none;transition:.25s;text-align:center}
@@ -719,7 +789,7 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none}
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false"><symbol id="sm-mark" viewBox="0 0 120 104"><g fill="none" stroke="currentColor" style="stroke-width:var(--sw,4.2)" stroke-linejoin="round"><path d="M57.8,46 C39.84,31.6 17.439999999999998,29.8 4.0,37.0 L4.0,94 C17.439999999999998,86.8 39.84,88.6 57.8,100.6 Z"/><path d="M62.2,46 C80.16,31.6 102.56,29.8 116.0,37.0 L116.0,94 C102.56,86.8 80.16,88.6 62.2,100.6 Z"/></g><circle cx="60" cy="10" r="5.4" fill="currentColor"/></symbol></svg>
 <div id="launch" aria-hidden="true"><svg class="lm"><use href="#sm-mark"/></svg></div>
-<script>/* 시작 화면: 세션의 첫 진입이 홈일 때만. 0.8초(탐색 시작부터)와 DOM 준비 가운데 늦은 쪽에 0.45초 동안 사라진다. 움직임 줄이기면 바로 뗀다 */(function(){var L=document.getElementById('launch'),h=location.hash,s=null;try{s=sessionStorage.getItem('launch')}catch(e){}if(s||(h&&h!=='#home')){L.remove();return}try{sessionStorage.setItem('launch','1')}catch(e){}var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;function out(){if(rm||document.hidden){L.remove();return}L.classList.add('out');setTimeout(function(){L.remove()},520)}function go(){setTimeout(out,Math.max(0,800-performance.now()))}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>
+<script>/* 시작 화면: 세션의 첫 진입이 홈일 때만. 0.8초(탐색 시작부터)와 DOM 준비 가운데 늦은 쪽에 0.45초 동안 사라진다. 움직임 줄이기면 바로 뗀다 */(function(){var L=document.getElementById('launch'),h=location.hash,s=null;try{s=sessionStorage.getItem('launch')}catch(e){}if(window.SemperApp||s||(h&&h!=='#home')){L.remove();return}try{sessionStorage.setItem('launch','1')}catch(e){}var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;function out(){if(rm||document.hidden){L.remove();return}L.classList.add('out');setTimeout(function(){L.remove()},520)}function go(){setTimeout(out,Math.max(0,800-performance.now()))}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})()</script>
 <header class="top" id="top"><div>
  <a class="logo" href="#home" aria-label="셈페르 홈"><svg class="lm" aria-hidden="true"><use href="#sm-mark"/></svg></a>
  <nav class="tabs" aria-label="주요 메뉴">
@@ -766,13 +836,15 @@ img{-webkit-user-drag:none;-webkit-touch-callout:none}
   <div><span>줄 간격</span><div class="seg" id="oLh"></div></div>
   <div><span>글꼴</span><div class="seg" id="oFf"></div></div>
   <div><span>배경</span><div class="seg" id="oTh"></div></div>
+  <div><span id="oDeL">원문</span><div class="seg" id="oDe"></div></div>
   <div>
-   <button class="tg" type="button" role="switch" id="oDe" aria-checked="false">독일어 원문 함께 보기<i></i></button>
    <button class="tg" type="button" role="switch" id="oMo" aria-checked="true">그림 속 움직임<i></i></button>
    <button class="tg" type="button" role="switch" id="oAmb" aria-checked="true">음악 아래 빗소리·장작 소리<i></i></button>
   </div>
  </div>
 </div></div>
+<div class="sheet" id="sSave" role="dialog" aria-modal="true" aria-label="저장 관리"><div class="panel" id="saveP"></div></div>
+<div class="sheet" id="sAsk" role="alertdialog" aria-modal="true" aria-labelledby="askT" aria-describedby="askD"><div class="panel askp"><p id="askT"></p><p class="askd" id="askD" hidden></p><div class="askb"><button type="button" class="btn sub" data-ask="0">취소</button><button type="button" class="btn" data-ask="1">확인</button></div></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="book-demian.js"></script>
@@ -813,6 +885,9 @@ const store={get(k,d){try{const v=localStorage.getItem('ob-'+k);return v===null?
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const plain=s=>s.replace(/\|[^⟧]+⟧/g,'').replace(/⟪!?|[⟦⟫]/g,'');
 const reduceMQ=matchMedia('(prefers-reduced-motion: reduce)');
+/* 안드로이드 셈페르 앱(android/) 안인가. 손끝 떨림은 앱에서는 기기의 표준 햅틱(SemperApp.haptic), 브라우저에서는 web=true인 곳만 짧은 진동 */
+const APP=!!window.SemperApp;
+const hap=(k,web)=>{try{const A=window.SemperApp;if(A&&A.haptic)A.haptic(k||'tick');else if(web&&navigator.vibrate)navigator.vibrate(8)}catch(_){}};
 const IC={
  play:'<svg class="i" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>',
  pause:'<svg class="i" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>',
@@ -850,7 +925,7 @@ IDS.forEach(id=>picsOf(BOOKS[id]));
 function setBook(id){if(B&&B===BOOKS[id])return;if(B&&B.id!==id&&Music.on)Player.stop();   /* 같은 책이라도 카탈로그 요약(_src)이 전체 데이터로 바뀌면 다시 잡는다 */   /* 다른 책으로 옮기면 앞 책의 음악은 멈춘다 */
  B=BOOKS[id]||BOOKS[IDS[0]];picsOf(B);PAGES=pagesOf(B);SC=B.scene;TR=B.tracks||{};loadedCh=-1;
  cur=Math.min(store.get(kk('pos'),0),PAGES.length-1);visited=new Set(store.get(kk('visited'),[]));
- $('#rback').href='#book-'+B.id;store.set('last',B.id);$('#oDe').firstChild.textContent=B.langName+' 원문 함께 보기'}
+ $('#rback').href='#book-'+B.id;store.set('last',B.id);$('#oDeL').textContent=B.langName+' 원문'}
 /* 목록용 작은 그림. 그림이 없는 장은 장 번호와 제목만 */
 const thumb=(c,i)=>c.img?`<img src="${c.img}" width="1280" height="960" alt="" loading="lazy" decoding="async">`:`<span class="typo"><i>${ROM[i]}</i><b>${esc(c.t)}</b></span>`;
 /* 표지 그림이 아직 없는 책(글 먼저 낸 책)은 글자 표지: 책 빛깔(cover.c) 위에 원제와 제목 */
@@ -890,7 +965,10 @@ const mark=(s,i)=>s.split(/(⟪[^⟫]*⟫)/).map(x=>{const m=/^⟪(!?)([^⟫]*)�
 let saved=store.get('saved',[]);
 const key=(i,k)=>(B.id==='demian'?'':B.id+'/')+i+':'+k,isSaved=id=>saved.some(x=>x.id===id);
 const saveBtn=(id,label)=>`<button class="ib sv" type="button" data-save="${id}" aria-pressed="${isSaved(id)}" aria-label="${label} 밑줄에 저장">${IC.heart}</button>`;
-const quote=(q,i,btn=true)=>`<blockquote class="q"><p class="qk">“${esc(q.ko)}”</p>${orig(q)?`<p class="qd" lang="${B.lang}">${esc(orig(q))}</p>`:''}<footer>${esc(q.who)}${btn?saveBtn(key(i,'q'),'이 문장'):''}</footer></blockquote>`;
+/* 인용 카드: 옮긴 문장 + 원문. 일본어 원문은 세로쓰기(vt): 한 줄 글자 수(--n)를 원문 길이에 맞춰 다섯 줄 안팎이 되게 잡는다(폰 너비를 넘지 않게) */
+const quote=(q,i,btn=true)=>{const o=orig(q),v=o&&B.lang==='ja'&&o.length<=110;   /* 세로쓰기는 110자(여섯 줄)까지: 더 길면 폰에서 첫 줄이 잘린다 */
+ 
+ return `<blockquote class="q${v?' vt':''}"><p class="qk">“${esc(q.ko)}”</p>${o?`<p class="qd" lang="${B.lang}"${v?` style="--n:${Math.min(20,Math.max(9,Math.ceil(o.length/5)))}"`:''}>${esc(o)}</p>`:''}<footer>${esc(q.who)}${btn?saveBtn(key(i,'q'),'이 문장'):''}</footer></blockquote>`};
 /* ---- 리더: 넓은 가로 화면은 왼쪽 그림·오른쪽 글, 폰·세로 화면은 위쪽 30%에 그림 고정 · 글은 그 아래에서 스크롤 ---- */
 const KB=['kbA','kbB','kbC','kbD'];
 /* 그림을 자를 때 남길 곳: 장면에 정해 둔 f, 없으면 그림 속 움직임(불꽃·숨결·빛)이 모인 곳, 그것도 없으면 가운데 */
@@ -903,15 +981,16 @@ const BDT=[[0,0],[-1,0],[1,0],[2,0],[0,-1],[-1,-1],[1,-1],[2,-1],[0,1],[-1,1],[1
 const blurHTML=(x,k)=>`<div class="scene in"><div class="kb" style="--kb:${KB[k%4]}">${BDT.map(([c,r])=>`<img${c||r?` style="left:calc(${c*100}% - ${c*2}px);top:calc(${r*100}% - ${r*2}px);transform:scale(${c%2?-1:1},${r%2?-1:1})"`:''} src="${blurOf(x.img)}" alt="" decoding="async">`).join('')}</div></div>`;
 function stageHTML(c,i){
  if(!(c.pics||[]).length)return c.cover?`<div class="typo2"><span class="rn sm" lang="${B.lang}">${esc(B.cover.o||B.titleEn)}</span><span class="ru"></span><h3>${esc(B.title)}</h3><p>${esc(B.author)} · ${B.year}</p></div>`
-  :`<div class="typo2"><span class="rn">${ROM[i]}</span><span class="ru"></span><blockquote>“${esc(c.q.ko)}”</blockquote><p>${esc(c.t)} · ${esc(c.sub)}</p></div>`;
+  :`<div class="typo2"><span class="rn">${ROM[i]}</span><span class="ru"></span><blockquote>“${esc(c.q.ko)}”</blockquote>${orig(c.q)?`<p class="qo" lang="${B.lang}">${esc(orig(c.q))}</p>`:''}<p>${esc(c.t)} · ${esc(c.sub)}</p></div>`;
  return '';
 }
 /* 그림 속 움직임: 그림마다 정해 둔 곳(m)이 없으면 하늘 쪽이 아주 느리게 흐르고 가운데 빛이 숨 쉬듯 */
 const MDEF=[['drift',.5,.14,.7,.2,.0022,1],['light',.5,.45,.35,.3,0,.5,.18]];
 function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
- if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2${B.title.length>12?' class="long"':''}>${nbT(B.title)}</h2><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
-  <p class="howto">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 오른쪽 위 <b>Aa</b>에서 「${B.langName} 원문 함께 보기」를 켜면 옮긴 문장 바로 아래에 원문이 나와요. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''} <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 그 뒤로도 이름을 누르면 언제든 다시 볼 수 있어요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다. 마음에 남는 어구는 길게 누르면(컴퓨터에서는 끌어서) 밑줄을 그어 ‘내 밑줄’에 모아 둘 수 있어요.</p>
-  ${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}<div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button>${Object.keys(TR).length?'<button class="btn line" type="button" data-mtoggle>음악과 함께 읽기</button>':''}</div>`;
+ if(c.cover)return `<p class="chn"><span>${B.author} · ${B.year}</span></p><h2${B.title.length>12?' class="long"':''}>${nbT(B.title)}</h2><p class="oti" lang="${B.lang}">${esc(B.cover?.o||B.titleEn)}</p><p class="sub">${B.sub}</p>${quote(c.q,0,false)}
+  <p class="prov">이 책의 많은 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 직접 옮긴 것이고, 나머지는 원작의 장면을 줄여 다시 쓴 부분입니다. 장 끝의 「지금, 나에게」는 편집자의 글입니다.${B.artNote?' '+B.artNote:''}</p>
+  ${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}<div class="cvacts"><button class="btn" type="button" data-go="1">첫 장 읽기 ${IC.arrow}</button>${Object.keys(TR).length?'<button class="btn line" type="button" data-mtoggle>음악과 함께 읽기</button>':''}</div>
+  <details class="howto"><summary>이 책 읽는 법</summary><p>빛깔이 든 핵심 문장 아래에는 ${B.langName} 원문이 함께 나와요. 오른쪽 위 <b>Aa</b>의 「${B.langName} 원문」에서 옮긴 문장 모두로 넓히거나 숨길 수 있어요. <span class="gl" style="pointer-events:none">형광펜</span>을 칠한 낱말은 누르면 뜻과 시대 배경, 건너뛴 이야기가 나와요. 인물이 처음 나오는 곳에는 <span class="nm" style="pointer-events:none">이름</span>에 밑줄이 있어, 누르면 누구인지 알려 드려요. 그 뒤로도 이름을 누르면 언제든 다시 볼 수 있어요. 장마다 첫머리의 ‘지난 이야기’는 편집부가 앞 장을 줄여 쓴 것입니다. 마음에 남는 어구는 길게 누르면(컴퓨터에서는 끌어서) 밑줄을 그어 ‘내 밑줄’에 모아 둘 수 있어요.</p></details>`;
  const at=c.qAt??c.p.length,sp=c.spots||[],brk=c.brk||[],nx=PAGES[i+1];
  const lead=c.when||c.prev?`<div class="lead">${c.when?`<p class="when">${esc(c.when)}</p>`:''}${c.prev?`<p class="prev"><b>지난 이야기</b>${esc(c.prev)}</p>`:''}</div>`:'';
  return `<p class="chn"><b>${ROM[i]}</b><span>${esc(c.sub)}</span></p><h2>${esc(c.t)}</h2>${lead}`+
@@ -925,7 +1004,9 @@ function pageHTML(c,i){glSeen=new Set();nmSeen=new Set();
 /* ---- 리더 상태 ---- */
 const reader=$('#v-read'),stage=$('#stage'),txt=$('#txt'),scroller=$('#scroller');
 let cur=0,loadedCh=-1,visited=new Set(),wide=true,SH=0,lastW=0,enterT;
-const S=Object.assign({fs:2,lh:1,ff:'serif',th:'grad',de:false,mo:true,vol:55,pl:'scene',amb:true},store.get('set',{}));
+const S=Object.assign({fs:2,lh:1,ff:'serif',th:'grad',de:1,mo:true,vol:55,pl:'scene',amb:true},store.get('set',{}));
+/* 원문 보기(12-16): 0 숨김 · 1 핵심 문장만(기본) · 2 옮긴 문장 모두. 예전 값(켬·끔)은 켬 → 모두, 끔 → 핵심 문장으로 옮긴다 */
+if(typeof S.de!=='number'||![0,1,2].includes(S.de))S.de=S.de===true?2:1;
 /* 3판(펼친 책)에서 고른 종이색은 2판 배경으로 한 번 되돌린다 */
 if(S.v!==4){S.v=4;S.th='grad'}
 /* 배경 이름 바뀜(12-14): 장면 → 그라데이션, 종이 → 화이트(가장 가까운 밝은 바탕), 새로 블랙 */
@@ -957,7 +1038,7 @@ function openAt(i,f){
  else{stage.innerHTML=stageHTML(c,cur);bd.innerHTML=''}
  stB=B;SWAP.forEach(clearTimeout);SWAP.clear();clearTimeout(settleT);TOK++;WANT=-1;lastStart=0;VEL=0;
  txt.className='txt'+(c.cover?' cv':'');txt.innerHTML=pageHTML(c,cur);
- PARA=[...txt.querySelectorAll('p[data-k]')];NOTE=txt.querySelector('.note');TURN=PARA.map(p=>p.querySelector('em.turn'));UL.paint();
+ PARA=[...txt.querySelectorAll('p[data-k]')];NOTE=txt.querySelector('.note');TURN=PARA.map(p=>p.querySelector('em.turn'));HELD=new Set();clearTimeout(holdT);holdT=0;holdAt=performance.now();UL.paint();
  reader.classList.toggle('mv',moving()&&!!seenIO);if(seenIO){seenIO.disconnect();PARA.forEach(p=>seenIO.observe(p))}
  tint();
  PK=-1;SHK='';reader.classList.toggle('nopic',!(c.pics&&c.pics.length));if(!(c.pics&&c.pics.length)){Live.detach();FX.set('',null);caption('')}
@@ -1140,15 +1221,27 @@ function syncPic(){const c=PAGES[cur];if(!(c.pics&&c.pics.length))return;const k
 txt.addEventListener('transitionend',e=>{if(e.propertyName==='transform'&&e.target.matches('p[data-k]')&&!reader.hidden&&!scRaf)scRaf=requestAnimationFrame(onScroll)});
 const seenIO='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');seenIO.unobserve(e.target)}}),{root:scroller,rootMargin:'0px 0px -6% 0px'}):null;
 function onScroll(){
- scRaf=0;const f=frac();syncPic();wiCheck();whereUp(f);
+ scRaf=0;const f=frac();syncPic();holdCheck();wiCheck();whereUp(f);
  $('#prog').style.width=((cur+f)/PAGES.length*100).toFixed(2)+'%';
  /* 폰: 장 제목이 경계 위로 올라가면 머리 막대에 제목을 띄운다 */
  reader.classList.toggle('up',!wide&&scroller.scrollTop>120);
  clearTimeout(pfT);pfT=setTimeout(()=>store.set(kk('pf'),f),250);
 }
+/* 반전 문장의 한 박자(12-16): 반전 문장(⟪!⟫)이 아래에서 읽는 자리로 처음 올라오면 그 문단만 남고 다른 글이 3초쯤 물러나며 음악이 낮아졌다가 돌아온다(장을 열 때마다 문장마다 한 번).
+   장을 연 직후 이미 화면에 올라와 있던 문장, 빠르게 넘기는 중(1.2px/ms 넘음), 움직임 끄기·줄이기에서는 하지 않는다. 박자는 시간으로 끝나므로 읽는 동안 글이 흐린 채 남지 않는다 */
+let HELD=new Set(),holdT=0,holdAt=0;
+function holdCheck(){
+ if(!TURN.some(Boolean))return;
+ const init=performance.now()-holdAt<900;if(!init&&(holdT||!moving()||Math.abs(VEL)>1.2||UL.active()))return;
+ const top=scroller.getBoundingClientRect().top,H=scroller.clientHeight,b=top+H*(wide?.6:.56);
+ for(let k=0;k<TURN.length;k++){const t=TURN[k];if(!t||HELD.has(k))continue;const y=t.getBoundingClientRect().top;if(y>=b)break;
+  HELD.add(k);if(init)continue;if(y>top+H*.16)hold(PARA[k]);break}
+}
+function hold(p){txt.classList.add('hold');p.classList.add('now');Music.duck(3.2);
+ holdT=setTimeout(()=>{txt.classList.remove('hold');holdT=setTimeout(()=>{p.classList.remove('now');holdT=0},1300)},3200)}
 let VEL=0,lastY=0,velT=0;
 scroller.addEventListener('scroll',()=>{const t=performance.now(),y=scroller.scrollTop,dt=Math.max(8,t-lastScrollT);VEL=t-lastScrollT>200?0:VEL*.5+(y-lastY)/dt*.5;lastY=y;lastScrollT=t;
- clearTimeout(velT);velT=setTimeout(()=>{VEL=0;if(!reader.hidden)syncPic()},150);if(!scRaf)scRaf=requestAnimationFrame(onScroll)},{passive:true});
+ clearTimeout(velT);velT=setTimeout(()=>{VEL=0;if(!reader.hidden){syncPic();holdCheck()}},150);if(!scRaf)scRaf=requestAnimationFrame(onScroll)},{passive:true});
 /* 효과(불꽃·비·눈)를 그릴지: 리더가 보이고, 탭이 보이고, 움직임을 켰고, 절전(데이터 절약·배터리 20% 아래로 충전 안 함)이 아닐 때만 */
 let LOWP=!!(navigator.connection&&navigator.connection.saveData);
 try{navigator.getBattery&&navigator.getBattery().then(bt=>{const f=()=>{LOWP=!!(navigator.connection&&navigator.connection.saveData)||(!bt.charging&&bt.level<.2);motion()};f();bt.addEventListener('levelchange',f);bt.addEventListener('chargingchange',f)}).catch(()=>{})}catch(_){}
@@ -1161,7 +1254,7 @@ function prePic(c,ms){const x=c&&(c.pics||[])[0];
 /* 그림 있는 장이면 첫 그림이 무대에 오를 때까지(ms 안) 기다린다 */
 function stageIn(ms){const c=PAGES[cur],t0=performance.now();if(!(c&&c.pics&&c.pics.length))return Promise.resolve();
  return new Promise(r=>{const f=()=>stage.querySelector('.scene')||performance.now()-t0>ms?r():requestAnimationFrame(f);f()})}
-let turnT=0;function turn(i){if(reader.hidden||i===cur)return openAt(i);if(turnT)return;turnT=1;
+let turnT=0;function turn(i){if(reader.hidden||i===cur)return openAt(i);if(turnT)return;turnT=1;hap('tick');
  /* 움직임 끄기·줄이기: 사라지는 0.25초 없이, 다음 장 첫 그림을 디코드해 둔 뒤 바로 연다(12-12: 그림 자리가 비는 프레임이 생기던 것) */
  if(!moving())return void prePic(PAGES[i],1400).then(()=>{turnT=0;if(!reader.hidden)openAt(i)});
  reader.classList.add('leave');
@@ -1258,7 +1351,9 @@ const UL=(()=>{
  function paint(){clear();for(const u of mine()){const p=txt.querySelector(`p[data-k="${u.k}"]`),r=p&&locate(u,p);if(r)wrap(p,r[0],r[1],u.id)}}
  /* 고른 곳 그리기(줄마다 상자 하나) + 손잡이 + 말풍선 */
  function lines(r){const T=txt.getBoundingClientRect(),o=[];
-  for(const b of r.getClientRects()){if(!b.width)continue;const l=o.find(x=>Math.abs(x.t-b.top)<4);if(l){l.l=Math.min(l.l,b.left);l.r=Math.max(l.r,b.right);l.b=Math.max(l.b,b.bottom)}else o.push({t:b.top,b:b.bottom,l:b.left,r:b.right})}
+  /* 문장 아래 펼친 원문 줄(.de)은 밑줄에 들지 않는 덧붙임이라 고른 곳 상자에서도 뺀다 */
+  const D=[...txt.querySelectorAll('.de')].filter(d=>d.offsetParent&&r.intersectsNode(d)).map(d=>d.getBoundingClientRect());
+  for(const b of r.getClientRects()){if(!b.width||D.some(d=>b.top>=d.top-1&&b.bottom<=d.bottom+1))continue;const l=o.find(x=>Math.abs(x.t-b.top)<4);if(l){l.l=Math.min(l.l,b.left);l.r=Math.max(l.r,b.right);l.b=Math.max(l.b,b.bottom)}else o.push({t:b.top,b:b.bottom,l:b.left,r:b.right})}
   return o.map(x=>({t:x.t-T.top,b:x.b-T.top,l:x.l-T.left,r:x.r-T.left}))}
  function draw(){if(!box){box=document.createElement('div');box.className='selx';box.setAttribute('aria-hidden','false')}
   if(box.parentNode!==txt)txt.appendChild(box);
@@ -1287,7 +1382,7 @@ const UL=(()=>{
   const p=e.target.closest('.txt p[data-k]');if(!e.isPrimary||e.button>0||!p)return;
   if(e.pointerType==='mouse'){md={x:e.clientX,y:e.clientY,p,a:offAt(p,e.clientX,e.clientY),on:false};return}
   lp={x:e.clientX,y:e.clientY,id:e.pointerId,p,done:false,t:setTimeout(()=>{if(!lp||sw&&sw.on)return;lp.done=true;sw=null;
-   const t=plain(p),[s,e2]=word(t,offAt(p,lp.x,lp.y));pick(p,s,e2);try{navigator.vibrate&&navigator.vibrate(8)}catch(_){}},450)}},{passive:true});
+   const t=plain(p),[s,e2]=word(t,offAt(p,lp.x,lp.y));pick(p,s,e2);hap('long',true)},450)}},{passive:true});
  scroller.addEventListener('pointermove',e=>{
   if(lp&&e.pointerId===lp.id&&!lp.done&&Math.hypot(e.clientX-lp.x,e.clientY-lp.y)>10){clearTimeout(lp.t);lp=null}
   if(md&&!(e.buttons&1)){if(md.on)swEnd=performance.now();md=null}   /* 단추를 화면 밖·위아래 막대 위에서 뗐으면 끌기를 끝낸다 */
@@ -1304,7 +1399,7 @@ const UL=(()=>{
  window.addEventListener('pointerup',dend);window.addEventListener('pointercancel',dend);
  txt.addEventListener('click',e=>{const b=e.target.closest('[data-ul]');if(!b||!sel)return;e.stopPropagation();b.dataset.ul==='add'?add():(del(sel.id),toast('밑줄을 지웠어요'))});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sel)clear()});
- return{paint,clear,tap,del,all:()=>L,find:id=>L.find(x=>x.id===id)};
+ return{paint,clear,tap,del,all:()=>L,find:id=>L.find(x=>x.id===id),active:()=>!!sel};
 })();
 let rsT,rsW=innerWidth;addEventListener('resize',()=>{if(reader.hidden)return;if(innerWidth!==rsW){rsW=innerWidth;UL.clear()}clearTimeout(rsT);rsT=setTimeout(()=>{const f=frac();if(layout())scroller.scrollTop=f*(scroller.scrollHeight-scroller.clientHeight);reaim();Live.resize();FX.resize();onScroll()},150)});
 /* 등장인물: 이름 첫 글자 동그라미 + 이름·원어·역할·소개. 리더에서는 지금까지 읽은 장에 나온 인물만 */
@@ -1495,7 +1590,9 @@ const Music=(()=>{
   },
   pause(){if(!ac||!on)return;on=false;clearInterval(crT);const t=ac.currentTime;master.gain.cancelScheduledValues(t);master.gain.setValueAtTime(master.gain.value,t);master.gain.linearRampToValueAtTime(0,t+.7);
    offT=setTimeout(()=>{if(!on){if(v)v.a.pause();ac.suspend().catch(()=>{})}},800);if('mediaSession' in navigator)navigator.mediaSession.playbackState='paused'},
-  vol(x){level=x*.9;if(ac&&on)master.gain.setTargetAtTime(level,ac.currentTime,.25)},
+  vol(x){level=x*.9;if(ac&&on){const t=ac.currentTime;master.gain.cancelScheduledValues(t);master.gain.setValueAtTime(master.gain.value,t);master.gain.setTargetAtTime(level,t,.25)}},
+  /* 반전 문장의 한 박자: 0.9초에 걸쳐 3분의 1로 낮췄다가 s초 뒤 2.6초에 걸쳐 돌아온다(환경음도 함께). 멈춤·음량 바꾸기가 끼어들면 그쪽이 이긴다 */
+  duck(s){if(!ac||!on)return;const t=ac.currentTime,g=master.gain,lo=level*.3;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(lo,t+.9);g.setValueAtTime(lo,t+s);g.linearRampToValueAtTime(level,t+s+2.6)},
   amb(){if(ac&&on){if(S.amb)startAmb(want);else stopAmb()}},
   /* 그림이 바뀔 때마다 부르므로, 빠르게 스크롤해 지나가는 그림에서는 소리를 켰다 껐다 하지 않게 잠깐 머문 뒤에 바꾼다 */
   setAmb(t,now){t=t||null;clearTimeout(ambT);if(t===want&&(!ac||!on||(amb?amb.type:null)===(S.amb?t:null)))return;const go=()=>{want=t;this.amb()};if(now)go();else ambT=setTimeout(go,1200)}
@@ -1539,7 +1636,7 @@ document.addEventListener('click',e=>{
 /* ---- 보기 설정 ---- */
 function applySet(){
  reader.style.setProperty('--fs',FS[S.fs]+'px');reader.style.setProperty('--lh',LH[S.lh]);
- reader.classList.toggle('ff-sans',S.ff==='sans');reader.classList.toggle('de-all',S.de);
+ reader.classList.toggle('ff-sans',S.ff==='sans');reader.classList.toggle('de-all',S.de===2);reader.classList.toggle('de-key',S.de===1);
  reader.classList.remove('t-grad','t-white','t-black');reader.classList.add('t-'+S.th);reader.classList.toggle('split',split());
  document.body.classList.toggle('dk',!reader.hidden&&darkR());
  root.classList.toggle('still',!S.mo);reader.classList.toggle('mv',moving()&&!!seenIO);
@@ -1547,24 +1644,43 @@ function applySet(){
  $('#oLh').innerHTML=['좁게','보통','넓게'].map((v,k)=>`<button type="button" data-lh="${k}" aria-pressed="${k===S.lh}">${v}</button>`).join('');
  $('#oFf').innerHTML=[['serif','명조','var(--serif)'],['sans','고딕','var(--ui)']].map(([v,l,f])=>`<button type="button" data-ff="${v}" aria-pressed="${S.ff===v}" style="font-family:${f}">${l}</button>`).join('');
  $('#oTh').innerHTML=THS.map(([v,l])=>`<button type="button" data-th="${v}" aria-pressed="${S.th===v}">${l}</button>`).join('');
- $('#oDe').setAttribute('aria-checked',S.de);$('#oMo').setAttribute('aria-checked',S.mo);$('#oAmb').setAttribute('aria-checked',S.amb);
- if(S.de)hidePop();UL.clear();
+ $('#oDe').innerHTML=[[0,'숨김'],[1,'핵심 문장'],[2,'모두']].map(([v,l])=>`<button type="button" data-de="${v}" aria-pressed="${S.de===v}">${l}</button>`).join('');$('#oMo').setAttribute('aria-checked',S.mo);$('#oAmb').setAttribute('aria-checked',S.amb);
+ if(S.de===2)hidePop();UL.clear();
  store.set('set',S);
 }
 /* ---- 시트 ---- */
 let opener=null;
-function sheet(el,v){el.classList.toggle('open',v);if(v){opener=document.activeElement;(el.querySelector('[aria-current=true]')||el.querySelector('button'))?.focus()}else opener?.focus?.()}
+function sheet(el,v){v=!!v;if(el.classList.contains('open')===v)return;el.classList.toggle('open',v);
+ if(v){const p=el.querySelector('.panel');if(p){p.style.transform='';p.style.transition=''}opener=document.activeElement;(el.querySelector('[aria-current=true]')||el.querySelector('button'))?.focus({preventScroll:true})}
+ else{opener?.focus?.({preventScroll:true});if(el.id==='sAsk'&&askR){const r=askR;askR=null;r(false)}}}
+/* 묻는 창: 브라우저의 confirm() 대신 앱 안의 시트(앱의 웹뷰에서는 confirm이 뜨지 않고 늘 ‘아니오’가 되어 지우기·신고가 먹지 않았다). 닫히면 ‘아니오’ */
+let askR=null;
+function ask(msg,ok,sub){return new Promise(res=>{const el=$('#sAsk');if(askR){const r=askR;askR=null;r(false)}
+ $('#askT').textContent=msg;const d=$('#askD');d.textContent=sub||'';d.hidden=!sub;el.querySelector('[data-ask="1"]').textContent=ok||'확인';
+ sheet(el,true);askR=res;el.querySelector('[data-ask="0"]').focus({preventScroll:true})})}
+/* 아래에서 올라온 시트(폰)는 맨 위에서 아래로 끌어 닫는다(앱의 바텀 시트처럼). 90px 넘게 끌거나 빠르게 튕기면 닫히고, 아니면 제자리 */
+{let sd=null;
+ document.addEventListener('touchstart',e=>{if(sd&&sd.on){sd.p.style.transition='';sd.p.style.transform=''}   /* 끄는 중에 다른 손가락이 닿으면 제자리로(끌던 자리에 굳지 않게) */
+  sd=null;const p=e.target.closest&&e.target.closest('.sheet.open .panel');if(!p||innerWidth>600||e.touches.length!==1||p.scrollTop>0||e.target.closest('input'))return;
+  sd={p,x:e.touches[0].clientX,y:e.touches[0].clientY,t:performance.now(),on:false,dy:0}},{passive:true});
+ document.addEventListener('touchmove',e=>{if(!sd)return;const dx=e.touches[0].clientX-sd.x,dy=e.touches[0].clientY-sd.y;
+  if(!sd.on){if(dy<-6||Math.abs(dx)>14||sd.p.scrollTop>0){sd=null;return}if(dy<10||dy<Math.abs(dx)*1.3)return;sd.on=true;sd.p.style.transition='none'}
+  sd.dy=Math.max(0,dy);sd.p.style.transform=`translateY(${sd.dy}px)`},{passive:true});
+ const end=()=>{if(!sd)return;const{p,dy,t,on}=sd;sd=null;if(!on)return;p.style.transition='';p.style.transform='';
+  if(dy>90||(dy>36&&dy/Math.max(1,performance.now()-t)>.55))sheet(p.parentElement,false)};
+ document.addEventListener('touchend',end);document.addEventListener('touchcancel',end)}
 $('#bToc').addEventListener('click',()=>{$('#tocList').innerHTML=tocHTML();sheet($('#sToc'),true)});
 $('#bSet').addEventListener('click',()=>sheet($('#sSet'),true));
 $$('.sheet').forEach(sh=>sh.addEventListener('click',e=>{
  if(e.target===sh||e.target.closest('[data-close]'))return sheet(sh,false);
  const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.ask!==undefined){const r=askR;askR=null;sheet(sh,false);if(r)r(t.dataset.ask==='1');return}
  if(t.dataset.ctab){tocTab=t.dataset.ctab;$('#tocList').innerHTML=tocHTML();$('#tocList').scrollTop=0;$(`[data-ctab=${tocTab}]`).focus();return}
  if(t.dataset.i){sheet(sh,false);openAt(+t.dataset.i);return}
  const f=reader.hidden?0:frac();
  if(t.dataset.fs)S.fs=+t.dataset.fs;else if(t.dataset.lh)S.lh=+t.dataset.lh;else if(t.dataset.ff)S.ff=t.dataset.ff;else if(t.dataset.th)S.th=t.dataset.th;
- else if(t.id==='oDe')S.de=!S.de;else if(t.id==='oMo')S.mo=!S.mo;else if(t.id==='oAmb'){S.amb=!S.amb;Music.amb()}else return;
- applySet();
+ else if(t.dataset.de)S.de=+t.dataset.de;else if(t.id==='oMo')S.mo=!S.mo;else if(t.id==='oAmb'){S.amb=!S.amb;Music.amb()}else return;
+ hap('tick');applySet();
  if(!reader.hidden){tint();scroller.scrollTop=f*(scroller.scrollHeight-scroller.clientHeight);onScroll();motion()}
 }));
 document.addEventListener('keydown',e=>{
@@ -1573,7 +1689,7 @@ document.addEventListener('keydown',e=>{
  if(open||reader.hidden||e.target.closest('input')||e.altKey||e.ctrlKey||e.metaKey)return;
  if(e.key==='ArrowRight'){e.preventDefault();step(1)}
  else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
- else if(e.key==='PageDown'||e.key==='PageUp'||(e.key===' '&&!e.target.closest('button,a,.o'))){e.preventDefault();const d=e.key==='PageUp'||(e.key===' '&&e.shiftKey)?-1:1;scroller.scrollBy({top:d*scroller.clientHeight*.85,behavior:reduceMQ.matches?'auto':'smooth'})}
+ else if(e.key==='PageDown'||e.key==='PageUp'||(e.key===' '&&!e.target.closest('button,a,summary,.o'))){e.preventDefault();const d=e.key==='PageUp'||(e.key===' '&&e.shiftKey)?-1:1;scroller.scrollBy({top:d*scroller.clientHeight*.85,behavior:reduceMQ.matches?'auto':'smooth'})}
 });
 let wasOn=false;
 document.addEventListener('visibilitychange',()=>{motion();if(document.hidden){wasOn=Music.on;if(wasOn)Player.stop()}else if(wasOn)Player.start()});
@@ -1644,7 +1760,7 @@ function renderHome(){
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-wish]');if(!b)return;const k=b.dataset.wish;wish.has(k)?wish.delete(k):wish.add(k);store.set('wish',[...wish]);$$('[data-wish]').forEach(x=>x.dataset.wish===k&&x.setAttribute('aria-pressed',wish.has(k)));toast(wish.has(k)?`${ttl(k)} 찜했어요. 나오면 가장 먼저 보여 드릴게요`:'찜을 해제했어요')});
 /* ---- 내 서재(12-14 사용자: “밀리의 서재처럼 내가 다운받은 책만, 가장 최근에 읽은 또는 최근에 다운받은 순서대로 왼쪽부터, 나라별 구별은 하지 마”) ----
-   lib = {id:{a 서재에 담은(내려받은) 때, r 마지막으로 읽은 때, off 기기에 내려받은 판}}. 읽기 시작한 책도 서재에 담긴다(밀리의 서재와 같음).
+   lib = {id:{a 서재에 담은(저장한) 때, r 마지막으로 읽은 때, off 기기에 저장한 판, w Wi-Fi를 기다리는 중, no 기기에서 지움(스스로 다시 받지 않음)}}. 읽기 시작한 책도 서재에 담긴다(밀리의 서재와 같음).
    처음 이 판을 여는 사람은 이미 읽던 책을 서재에 옮겨 둔다 */
 let lib=store.get('lib',null);
 if(!lib||typeof lib!=='object'){lib={};IDS.forEach(id=>{if(progOf(BOOKS[id]).started)lib[id]={a:0,r:1}});store.set('lib',lib)}
@@ -1653,20 +1769,20 @@ const libAt=e=>Math.max(e.a||0,e.r||0);
 const libIds=()=>Object.keys(lib).filter(id=>BOOKS[id]).sort((x,y)=>libAt(lib[y])-libAt(lib[x]));
 function libTouch(id){if(!BOOKS[id])return;const e=lib[id]||(lib[id]={a:Date.now()});e.r=Date.now();libSave()}
 let shEdit=false;
-const offMark='<span class="offm" title="기기에 내려받음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14"/></svg></span>';
+const offMark='<span class="offm" title="기기에 저장됨"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14"/></svg></span>';
 function renderShelf(){
  const L=libIds();
- $('#v-shelf').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>내 서재</h2>${L.length?`<button type="button" class="hdb" data-shedit aria-pressed="${shEdit}">${shEdit?'완료':'편집'}</button>`:''}</div>
-  ${L.length?`<p class="shn">${L.length}권 · 최근에 읽거나 내려받은 순</p><div class="grid lib${shEdit?' edit':''}">${L.map(id=>{const b=BOOKS[id],p=progOf(b),off=!!lib[id].off;
+ $('#v-shelf').innerHTML=`<section class="sec" style="margin-top:20px"><div class="hd"><h2>내 서재</h2><span class="hdr">${L.length?`<button type="button" class="hdb" data-shedit aria-pressed="${shEdit}">${shEdit?'완료':'편집'}</button>`:''}${DL.can()?`<button type="button" class="ib" data-svset aria-label="저장 관리" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 12h3M13 12h7M4 17h11"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="12" r="2.2"/><circle cx="18" cy="17" r="2.2"/></svg></button>`:''}</span></div>
+  ${L.length?`<p class="shn">${L.length}권 · 최근에 읽거나 저장한 순</p><div class="grid lib${shEdit?' edit':''}">${L.map(id=>{const b=BOOKS[id],p=progOf(b),off=!!lib[id].off;
    return`<div class="bk"><a href="#book-${id}"${shEdit?' tabindex="-1"':''}>${COVER(b)}</a>${shEdit?`<button class="rmx" type="button" data-librm="${id}" aria-label="『${esc(b.title)}』 서재에서 빼기">${IC.close}</button>`:''}<div class="meta"><span><b>${nbT(b.title)}</b><small>${off?offMark:''}${p.pct>=100?'다 읽음':p.started?p.pct+'% 읽음':'아직 안 읽음'}</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</div>`}).join('')}</div>`
-  :`<div class="empty"><p>아직 서재에 담긴 책이 없어요.<br>책을 내려받거나 읽기 시작하면 여기에 차례로 쌓여요.</p><a class="btn" href="#all">전체 책 보기</a></div>`}</section>`;
+  :`<div class="empty"><p>아직 서재에 담긴 책이 없어요.<br>읽기 시작한 책이 여기에 차례로 쌓여요.</p><a class="btn" href="#all">전체 책 보기</a></div>`}</section>`;
  Player.ui();
 }
 document.addEventListener('click',async e=>{
  if(e.target.closest('[data-shedit]')){shEdit=!shEdit;renderShelf();return}
  const r=e.target.closest('[data-librm]');if(!r)return;const id=r.dataset.librm,b=BOOKS[id];
- if(DL.busy(id)){toast('내려받는 중이에요. 다 받은 뒤에 빼 주세요');return}
- if(lib[id]&&lib[id].off&&!confirm(`${ttl(b.title)} 서재에서 빼고 기기에 내려받은 파일도 지울까요?`))return;
+ if(DL.busy(id)){toast('기기에 저장하는 중이에요. 끝난 뒤에 빼 주세요');return}
+ if(lib[id]&&lib[id].off&&!await ask(`${ttl(b.title)} 서재에서 뺄까요?`,'빼기','기기에 저장한 파일도 함께 지워요.'))return;
  if(lib[id]&&lib[id].off)await DL.remove(id);
  delete lib[id];libSave();if(!libIds().length)shEdit=false;renderShelf();toast(`${ttl(b.title)} 서재에서 뺐어요`)});
 /* ---- 전체 책(#all): 랭킹의 ‘책 전체보기’. 제목·작가·원제로 찾기(띄어쓰기·문장부호 무시), 새로 나온 순 ---- */
@@ -1687,58 +1803,123 @@ function renderAll(){
 }
 /* 뒤로: 앱 안에서 홈에서 왔을 때만 history.back(). 다른 사이트·주소창에서 바로 왔으면 이 앱을 떠나지 않게 홈으로 바꿔 놓는다 */
 document.addEventListener('click',e=>{if(e.target.closest('[data-back]')){if(PREVV==='home')history.back();else location.replace('#home')}});
+/* 리더의 뒤로(←)도 같다: 책 소개에서 왔으면 history.back(), 아니면 책 소개로 바꿔 놓는다. 링크로 두면 기록이 하나 더 쌓여 기기의 뒤로 단추가 리더를 다시 열었다(12-16) */
+$('#rback').addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();if(PREVV==='book')history.back();else location.replace('#book-'+B.id)});
 document.addEventListener('input',e=>{if(e.target.id!=='shQ')return;shQ=e.target.value;$('#shG').innerHTML=allGrid()});
-/* ---- 내려받기(12-14 사용자: 서재 = 내가 내려받은 책) ----
-   사이트(앱)에서는 서비스 워커(site/r2/sw.js)가 책의 글·그림·음악을 기기에 담는다(연결이 없어도 읽힘, 내용 해시를 확인하며 받음).
-   책이 고쳐져 새 판(_ver)이 나오면 다음에 열 때 바뀐 파일만 조용히 다시 받는다. 서비스 워커를 쓸 수 없는 곳(개발 판 등)에서는 서재에만 담는다 */
+/* ---- 기기에 저장(12-14 사용자: 서재 = 내가 내려받은 책 → 12-16 사용자: “그냥 읽기랑 다운받기 차이가 뭐야?”) ----
+   단추는 ‘읽기’ 하나. 읽기 시작한 책은 서재에 담기고, 20초 넘게 읽으면 그 책의 글·그림·음악을 알아서 기기에 담는다(서비스 워커 site/r2/sw.js, 내용 해시를 확인하며 받음)
+   → 다음부터는 연결이 없어도, 데이터를 쓰지 않고, 기다림 없이 열린다. 책 소개의 한 줄(‘기기에 저장됨’ 등)이 상태를 알리고, 누르면 미리 저장하거나 지운다.
+   - 데이터 요금이 드는 연결(모바일 데이터)에서는 Wi-Fi를 기다린다(저장 관리의 ‘모바일 데이터로도 저장’). 연결 종류를 알 수 없는 브라우저에서는 스스로 받지 않는다.
+   - 기기에서 지운 책은 다시 스스로 받지 않는다(lib[id].no). 책이 고쳐져 새 판(_ver)이 나오면 다음에 열 때 바뀐 파일만 조용히 다시 받는다.
+   - 서비스 워커를 쓸 수 없는 곳(개발 판 등)에서는 서재에만 담는다 */
+const AS=Object.assign({on:true,cell:false},store.get('as',{}));
 const DL=(()=>{
  const can=()=>!!(SITE&&location.origin===SITE&&'serviceWorker' in navigator);
- let reg=null;const job={};
- const ready=()=>reg||(reg=navigator.serviceWorker.register('/sw.js',{scope:'/'}).then(()=>navigator.serviceWorker.ready).catch(()=>null));
+ let reg=null,qRun=false,AT=0;const job={},q=[];
+ const ready=()=>reg||(reg=navigator.serviceWorker.register('/sw.js',{scope:'/'}).then(()=>navigator.serviceWorker.ready).catch(()=>{reg=null;return null}));
  const send=(msg,onp)=>ready().then(r=>new Promise((ok,no)=>{const w=r&&(navigator.serviceWorker.controller||r.active);if(!w)return no(new Error('nosw'));
-  /* 2분 넘게 아무 소식(진행·20초마다 ‘살아 있음’)이 없으면(워커가 꺼짐 등) 실패로 본다: 단추가 ‘내려받는 중’에 멈추지 않게. 다시 누르면 받은 파일은 건너뛰고 이어 받는다 */
+  /* 2분 넘게 아무 소식(진행·20초마다 ‘살아 있음’)이 없으면(워커가 꺼짐 등) 실패로 본다: 상태 줄이 ‘저장하는 중’에 멈추지 않게. 다시 누르면 받은 파일은 건너뛰고 이어 받는다 */
   const ch=new MessageChannel();let wd=0;const end=f=>x=>{clearTimeout(wd);ch.port1.onmessage=null;ch.port1.close();f(x)},fine=end(ok),bad=end(no),arm=()=>{clearTimeout(wd);wd=setTimeout(()=>bad(new Error('timeout')),12e4)};
   ch.port1.onmessage=e=>{const d=e.data||{};if(d.type==='progress'||d.type==='alive'){arm();d.type==='progress'&&onp&&onp(d)}else if(d.type==='done')fine(d.result);else if(d.type==='error')bad(new Error(d.error))};arm();w.postMessage(msg,[ch.port2])}));
- const mb=b=>b._mb?` · ${b._mb<10?b._mb.toFixed(1):Math.round(b._mb)}MB`:'';
- function label(id){const b=BOOKS[id],j=job[id],e=lib[id];
-  if(j)return`<span class="dlp" style="--p:${(j.total?j.done/j.total*100:0).toFixed(1)}%"></span><span>내려받는 중 ${j.total?Math.floor(j.done/j.total*100):0}%</span>`;
-  if(e&&e.off)return`${offMark}<span>내려받음</span>`;
-  return can()?`<span>내려받기${mb(b)}</span>`:`<span>${e?'서재에 있음':'서재에 담기'}</span>`}
+ /* 지금 연결: wifi(요금 걱정 없음) · cell(데이터 요금이 듦) · none(연결 없음) · unknown(알 수 없음). 앱은 기기에 묻고, 브라우저는 알려 주는 곳(안드로이드 크롬)에서만 안다 */
+ const net=()=>{try{const A=window.SemperApp;if(A&&A.metered){if(A.online?!A.online():navigator.onLine===false)return'none';return A.metered()?'cell':'wifi'}}catch(_){}
+  if(navigator.onLine===false)return'none';
+  const c=navigator.connection;if(c){if(c.saveData||c.type==='cellular')return'cell';if(c.type==='wifi'||c.type==='ethernet')return'wifi'}return'unknown'};
+ const mbT=b=>b&&b._mb?`${b._mb<10?b._mb.toFixed(1):Math.round(b._mb)}MB`:'';
+ const fresh=id=>{const e=lib[id],b=BOOKS[id];return!!(e&&e.off&&b&&(!b._ver||e.off===b._ver))};
+ const autoOK=id=>{const e=lib[id];return AS.on&&!(e&&e.no)&&net()!=='unknown'};
+ const onl=()=>net()!=='none',held=()=>!AS.on||(net()==='cell'&&!AS.cell);   /* held: 지금은 스스로 받으면 안 되는 때 */
+ function label(id){const b=BOOKS[id],j=job[id],e=lib[id],m=mbT(b);
+  if(j){const p=j.total?Math.floor(j.done/j.total*100):0;return`<span class="svt">기기에 저장하는 중 ${p}%</span><span class="svp" aria-hidden="true"><i style="width:${p}%"></i></span>`}
+  if(e&&e.off)return`${offMark}<span class="svt">기기에 저장됨<small>연결 없이도 읽어요</small></span>`;
+  if(!can())return`<span class="svt">${e?'서재에 있어요':'읽기 시작하면 서재에 담겨요'}</span>${e?'':'<b>서재에 담기</b>'}`;
+  if(e&&e.w&&AS.on)return`<span class="svt">Wi-Fi에 연결되면 기기에 저장해요</span><b>지금 저장</b>`;
+  if(autoOK(id))return`<span class="svt">읽으면 기기에 저장돼요${m?`<small>${m}</small>`:''}</span><b>미리 저장</b>`;
+  return`<span class="svt">연결 없이 읽으려면</span><b>기기에 저장${m?' · '+m:''}</b>`}
  const busy=id=>!!job[id];
- const btn=id=>`<button class="btn sub dl" type="button" data-dl="${id}" aria-pressed="${!!(lib[id]&&(lib[id].off||!can()))}">${label(id)}</button>`;
- const upd=id=>$$(`[data-dl="${id}"]`).forEach(x=>{x.innerHTML=label(id);x.setAttribute('aria-pressed',!!(lib[id]&&(lib[id].off||!can())));x.classList.toggle('busy',!!job[id])});
- async function get(id,quiet){if(job[id]||!BOOKS[id])return;const b=BOOKS[id];
+ const btn=id=>`<button class="svl${job[id]?' busy':''}" type="button" data-dl="${id}">${label(id)}</button>`;
+ const upd=id=>$$(`[data-dl="${id}"]`).forEach(x=>{x.innerHTML=label(id);x.classList.toggle('busy',!!job[id])});
+ const room=async b=>{try{const s=await navigator.storage.estimate();return!s.quota||s.quota-(s.usage||0)>(b._mb||40)*1.3e6}catch(_){return true}};
+ async function get(id,quiet,auto){const b=BOOKS[id];if(!b||(job[id]&&!job[id].q))return;   /* quiet: 알림 없이(스스로·이어 받기·새 판), auto: 읽어서 스스로 받는 것 */
   if(!can()){if(!lib[id]){lib[id]={a:Date.now()};libSave()}upd(id);if(!quiet)toast(`${ttl(b.title)} 서재에 담았어요`);return}
-  job[id]={done:0,total:0};upd(id);store.set('dlAny',1);
-  try{const r=await send({type:'download',id},d=>{job[id]={done:d.done,total:d.total};upd(id)});
-   const e=lib[id]||(lib[id]={a:Date.now()});if(!quiet)e.a=Date.now();e.off=r.ver||1;libSave();if(!quiet)toast(`${ttl(b.title)} 내려받았어요. 연결이 없어도 읽을 수 있어요`)}
-  catch(_){if(!quiet)toast('내려받지 못했어요. 연결을 확인하고 다시 눌러 주세요')}
+  job[id]={done:0,total:0};upd(id);let st=0,lt=0;
+  try{if(!await room(b)){if(!quiet)toast('기기에 저장할 공간이 부족해요');return}
+   store.set('dlAny',1);
+   const r=await send({type:'download',id,lite:!!quiet},d=>{job[id]={done:d.done,total:d.total};upd(id);
+    /* 조용히 받던 중에 사정이 바뀌면(모바일 데이터로 넘어감, 스스로 받던 책은 ‘읽는 책은 기기에 저장’을 꺼도) 받던 파일까지만 하고 멈춘다. 받은 파일은 남아 다음에 이어 받는다 */
+    if(quiet&&!st&&performance.now()-lt>1500){lt=performance.now();if(auto?held():net()==='cell'&&!AS.cell){st=1;send({type:'stop',id}).catch(()=>{})}}});
+   const e=lib[id]||(lib[id]={a:Date.now()});if(!quiet)e.a=Date.now();e.off=r.ver||1;delete e.w;delete e.no;libSave();
+   try{navigator.storage.persist&&navigator.storage.persist().catch(()=>{})}catch(_){}   /* 기기가 저장 공간을 멋대로 비우지 않게 청한다 */
+   if(!quiet)toast(`${ttl(b.title)} 기기에 저장했어요. 연결이 없어도 읽을 수 있어요`)}
+  catch(_){if(!quiet)toast('저장하지 못했어요. 연결을 확인하고 다시 눌러 주세요');
+   else{const e=lib[id];if(st&&auto&&!AS.on)send({type:'drop',id}).catch(()=>{});   /* 스스로 저장을 꺼서 멈춘 것이면 받다 만 것도 치운다 */
+    else if(e&&!e.off&&!e.no&&!e.w&&net()==='cell'&&!AS.cell){e.w=1;libSave()}}}
   finally{delete job[id];upd(id);if(!$('#v-shelf').hidden)renderShelf()}}
- async function remove(id){if(can())try{await send({type:'remove',id})}catch(_){}if(lib[id])delete lib[id].off;libSave();upd(id)}
- /* 앱을 열 때: 내려받은 책 가운데 새 판이 나온 책은 바뀐 파일만 다시 받는다(연결이 있을 때) */
- function refresh(){if(!can()||!navigator.onLine)return;const L=Object.keys(lib).filter(id=>BOOKS[id]&&lib[id].off&&BOOKS[id]._ver&&lib[id].off!==BOOKS[id]._ver);
-  if(!Object.values(lib).some(e=>e.off)&&!store.get('dlAny'))return;   /* 한 번도 받은 적 없으면 서비스 워커를 깨우지 않는다 */
-  /* 기기 저장 공간을 브라우저가 비웠으면(설정에서 사이트 데이터 지우기 등) ‘내려받음’ 표시도 거둔다 */
+ async function remove(id){if(can())try{await send({type:'remove',id})}catch(_){}const e=lib[id];if(e){delete e.off;delete e.w;e.no=1}libSave();upd(id)}
+ /* 스스로 저장: 서재에 있는(읽기 시작한) 책만, 한 권씩 차례로 */
+ async function drain(){if(qRun)return;qRun=true;try{while(q.length){const id=q.shift(),e=lib[id],n=net();
+   /* 줄 서 있는 사이 사정이 바뀌었으면 받지 않는다: 서재에서 뺌·기기에서 지움·스스로 저장 끔·연결 끊김. 모바일 데이터로 바뀌었으면 Wi-Fi를 기다린다 */
+   if(e&&AS.on&&!e.no&&n==='cell'&&!AS.cell&&!e.w){e.w=1;libSave()}
+   if(!e||e.no||n==='none'||n==='unknown'||held()){delete job[id];upd(id);continue}
+   await get(id,true,true)}}finally{qRun=false}}
+ function auto(id){const b=BOOKS[id],e=lib[id];if(!can()||!b||!e||job[id]||fresh(id)||!AS.on||e.no||!onl())return;
+  const n=net();if(n==='unknown')return;
+  if(n==='cell'&&!AS.cell){if(!e.w){e.w=1;libSave();upd(id)}return}
+  job[id]={done:0,total:0,q:1};upd(id);q.push(id);drain()}
+ /* 리더에 20초 넘게 머물면(랭킹의 ‘진짜 읽음’과 같은 기준) 그 책을 담기 시작한다 */
+ function autoSoon(id){clearTimeout(AT);if(id)AT=setTimeout(()=>{if(!reader.hidden&&B&&B.id===id)auto(id)},2e4)}
+ /* Wi-Fi를 기다리던 책: 연결이 바뀌거나 앱을 열 때 다시 본다 */
+ const again=()=>{if(!can()||!onl())return;for(const id of Object.keys(lib))if(BOOKS[id]&&lib[id].w)auto(id)};
+ addEventListener('online',again);try{navigator.connection&&navigator.connection.addEventListener('change',again)}catch(_){}
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)again()});   /* 앱으로 돌아왔을 때도(그 사이 Wi-Fi에 붙었을 수 있다) */
+ /* 앱을 열 때: 저장한 책 가운데 새 판이 나온 책은 바뀐 파일만 다시 받는다(연결이 있을 때). 모바일 데이터에서는 Wi-Fi까지 미룬다 */
+ function refresh(){if(!can())return;if(APP)ready();   /* 앱은 서비스 워커를 늘 둔다: 다음부터 앱 틀이 기기에서 바로 열리고, 연결이 없어도 서재가 열린다 */
+  if(!onl())return;const L=Object.keys(lib).filter(id=>BOOKS[id]&&lib[id].off&&BOOKS[id]._ver&&lib[id].off!==BOOKS[id]._ver);
+  if(!Object.values(lib).some(e=>e.off||e.w)&&!store.get('dlAny'))return;   /* 한 번도 받은 적 없으면 서비스 워커를 깨우지 않는다 */
+  const hold=net()==='cell'&&!AS.cell;
+  /* 기기 저장 공간을 브라우저가 비웠으면(설정에서 사이트 데이터 지우기 등) ‘저장됨’ 표시도 거둔다 */
   send({type:'list'}).then(async have=>{have=have||[];const on=new Set(have.filter(x=>!x.part).map(x=>x.id));let ch=false;
-   for(const id in lib)if(lib[id].off&&!on.has(id)){delete lib[id].off;ch=true}if(ch){libSave();if(!$('#v-shelf').hidden)renderShelf()}
+   for(const id in lib)if(lib[id].off&&!on.has(id)){delete lib[id].off;ch=true}
    /* 받다 만 책: 서재에 있으면 이어 받고(받은 파일은 건너뜀), 없으면(처음 받다 끊긴 책) 반쯤 받은 파일을 치운다 */
    const part=have.filter(x=>x.part&&BOOKS[x.id]).map(x=>x.id);
    for(const id of part)if(!lib[id])await send({type:'drop',id}).catch(()=>{});
-   for(const id of new Set([...L,...part.filter(id=>lib[id])]))if(lib[id])await get(id,true)}).catch(()=>{})}
- document.addEventListener('click',async e=>{const t=e.target.closest('[data-dl]');if(!t)return;const id=t.dataset.dl,b=BOOKS[id];if(job[id])return;
-  if(lib[id]&&lib[id].off){if(confirm(`${ttl(b.title)} 기기에서 지울까요? 서재에는 남고, 읽을 때 다시 받아요.`)){await remove(id);toast('기기에서 지웠어요')}return}
-  if(lib[id]&&!can()){toast('이미 서재에 있어요');return}
-  get(id)});
- return{btn,get,remove,refresh,can,busy};
+   if(hold)for(const id of part)if(lib[id]&&!lib[id].off&&!lib[id].no&&!lib[id].w){lib[id].w=1;ch=true}
+   if(ch){libSave();if(!$('#v-shelf').hidden)renderShelf()}
+   if(hold)return;
+   for(const id of new Set([...L,...part.filter(id=>lib[id])]))if(lib[id])await get(id,true);
+   again()}).catch(()=>{})}
+ document.addEventListener('click',async e=>{const t=e.target.closest('[data-dl]');if(!t)return;const id=t.dataset.dl,b=BOOKS[id];if(!b||job[id])return;
+  if(lib[id]&&lib[id].off){if(await ask(`${ttl(b.title)} 기기에서 지울까요?`,'지우기','서재와 읽은 자리, 밑줄은 그대로 남아요. 다시 읽을 때는 연결이 필요해요.')){await remove(id);toast('기기에서 지웠어요')}return}
+  if(!can()){if(lib[id])toast('이미 서재에 있어요');else get(id);return}
+  if(!onl()){toast('연결이 없어요. 연결된 뒤에 다시 눌러 주세요');return}
+  if(net()==='cell'&&!AS.cell&&!await ask('모바일 데이터로 저장할까요?','저장',`${mbT(b)?`약 ${mbT(b)}를 받아요. `:''}Wi-Fi에서 읽으면 알아서 저장돼요.`))return;
+  hap('tick');get(id)});
+ /* 저장 관리(서재 머리의 단추): 스스로 저장할지, 모바일 데이터로도 받을지, 기기에 담긴 책과 용량, 모두 지우기 */
+ const kept=()=>Object.keys(lib).filter(id=>BOOKS[id]&&lib[id].off);
+ function panel(){const L=kept(),mb=L.reduce((s,id)=>s+(BOOKS[id]._mb||0),0);let ver='';try{ver=APP&&window.SemperApp.version?window.SemperApp.version():''}catch(_){}
+  return`<h3>저장 관리<button class="ib" type="button" data-close aria-label="닫기">${IC.close}</button></h3>
+  <div class="set">
+   <div><button class="tg" type="button" role="switch" data-as="on" aria-checked="${AS.on}"><span>읽는 책은 기기에 저장<small>읽기 시작한 책의 글·그림·음악을 담아 두어, 연결이 없어도 기다림 없이 열려요</small></span><i></i></button>
+    <button class="tg" type="button" role="switch" data-as="cell" aria-checked="${AS.cell}"${AS.on?'':' disabled'}><span>모바일 데이터로도 저장<small>꺼 두면 Wi-Fi에서만 저장해요</small></span><i></i></button></div>
+   <div><span>기기에 저장한 책</span><p class="svs">${L.length?`${L.length}권 · 약 ${mb<10?mb.toFixed(1):Math.round(mb)}MB`:'아직 없어요'}</p>${L.length?`<button class="btn sub wide" type="button" data-svclear>모두 기기에서 지우기</button>`:''}</div>
+  </div><p class="fine">기기에서 지워도 서재와 읽은 자리, 밑줄은 그대로 남아요.${ver?` 셈페르 ${esc(ver)}`:''}</p>`}
+ document.addEventListener('click',async e=>{
+  if(e.target.closest('[data-svset]')){$('#saveP').innerHTML=panel();sheet($('#sSave'),true);return}
+  const t=e.target.closest('[data-as]');
+  if(t){const k=t.dataset.as;AS[k]=!AS[k];store.set('as',AS);hap('tick');$('#saveP').innerHTML=panel();$(`[data-as="${k}"]`)?.focus({preventScroll:true});$$('[data-dl]').forEach(x=>upd(x.dataset.dl));again();return}
+  if(e.target.closest('[data-svclear]')){const L=kept();sheet($('#sSave'),false);
+   if(!L.length||!await ask(`기기에 저장한 책 ${L.length}권을 모두 지울까요?`,'모두 지우기','서재와 읽은 자리, 밑줄은 그대로 남아요.'))return;
+   let left=0;for(const id of L){if(job[id])left++;else await remove(id)}if(!$('#v-shelf').hidden)renderShelf();toast(left?`기기에서 지웠어요. 저장하는 중인 ${left}권은 남겨 두었어요`:'기기에서 지웠어요')}});
+ return{btn,get,remove,refresh,can,busy,autoSoon};
 })();
 /* ---- 책 정보 ---- */
 function renderBook(){
  const p=progOf(B),st=stats(B);
  $('#v-book').innerHTML=`
  <section class="bi">${COVER()}
-  <div><span class="tag">${esc(B.tag)}</span><h1>${nbT(B.title)}</h1><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>${B.vol?`<p class="vol">전 ${B.vol.of}권 중 ${B.vol.n}권${volOf(B,'prev')?` · <a href="#book-${B.vol.prev}">${B.vol.n-1}권 『${esc(volOf(B,'prev').title)}』</a>`:''}${volOf(B,'next')?` · <a href="#book-${B.vol.next}">${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』</a>`:''}</p>`:''}
+  <div><span class="tag">${esc(B.tag)}</span><h1>${nbT(B.title)}</h1><p class="oti" lang="${B.lang}">${esc(B.cover?.o||B.titleEn)}</p><p class="by">${B.author} 지음 · ${B.langName} 원문에서 옮기고 줄임</p>${B.vol?`<p class="vol">전 ${B.vol.of}권 중 ${B.vol.n}권${volOf(B,'prev')?` · <a href="#book-${B.vol.prev}">${B.vol.n-1}권 『${esc(volOf(B,'prev').title)}』</a>`:''}${volOf(B,'next')?` · <a href="#book-${B.vol.next}">${B.vol.n+1}권 『${esc(volOf(B,'next').title)}』</a>`:''}</p>`:''}
    <div class="facts"><div><b>${B.ch.length}장</b><span>${B.cover.img?'장마다 그림':'그림은 준비 중'}</span></div><div><b>약 ${st.pages}쪽</b><span>종이책 환산</span></div><div><b>약 ${st.min}분</b><span>읽는 시간</span></div></div>
-   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a>${DL.btn(B.id)}</div></div>
+   <div class="acts"><a class="btn" href="${readHref(p.started?p.pos:0)}">${p.started?'이어 읽기':'읽기 시작'}</a></div>${DL.btn(B.id)}</div>
  </section>
  <section class="sec"><div class="hd"><h2>책 소개</h2></div><div class="prose">${B.intro.map(x=>`<p>${esc(x)}</p>`).join('')}${B.warn?`<p class="warn">${esc(B.warn)}</p>`:''}</div></section>
  <section class="sec"><div class="hd"><h2>이 책이 남기는 세 가지</h2></div>${takeList(B)}</section>
@@ -1747,7 +1928,7 @@ function renderBook(){
  <section class="sec"><div class="hd"><h2>목차</h2><small>${B.ch.length}개의 장 · 약 ${st.min}분</small></div>
   <ol class="toc">${B.ch.map((c,k)=>{const i=k+1;return`<li class="${visited.has(i)?'done':''}"><a href="${readHref(i)}"><span class="th">${thumb(c,i)}</span><span><small>${ROM[i]} · ${esc(c.sub)}</small><b>${esc(c.t)}</b></span><em>${visited.has(i)?'읽음':'약 '+Math.max(1,Math.round(chars(c)/500))+'분'}</em></a></li>`}).join('')}</ol></section>
 
- <section class="sec"><p class="about">원문을 직접 옮긴 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 ${esc(B.source.replace(/^.*\), /,''))}과 한 글자씩 대조했습니다. 읽는 중에 <b>Aa</b> → 「${B.langName} 원문 함께 보기」를 켜면 그 문장 아래에 원문이 나와요. 나머지 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 ${B.authorShort}의 말이 아니라 편집자의 글입니다.${B.artNote?' '+esc(B.artNote):''}${Object.keys(TR).length?` 음악은 ${[...new Set(Object.values(TR).map(t=>t.perf).filter(Boolean))].map(esc).join(', ')}의 퍼블릭 도메인 녹음입니다.`:''} 원문 판본: ${esc(B.source)}.</p></section>`;
+ <section class="sec"><p class="about">원문을 직접 옮긴 문장은 ${B.authorShort}의 ${B.langName} 원문(${B.year})을 ${esc(B.source.replace(/^.*\), /,''))}과 한 글자씩 대조했습니다. 읽는 중에 핵심 문장 아래에는 원문이 함께 나오고, <b>Aa</b> → 「${B.langName} 원문」에서 ‘모두’를 고르면 옮긴 문장마다 원문이 나와요. 나머지 문장은 원작의 장면을 줄여 다시 쓴 부분이며, 원작에 없는 사건이나 대사는 넣지 않았습니다. 「지금, 나에게」는 ${B.authorShort}의 말이 아니라 편집자의 글입니다.${B.artNote?' '+esc(B.artNote):''}${Object.keys(TR).length?` 음악은 ${[...new Set(Object.values(TR).map(t=>t.perf).filter(Boolean))].map(esc).join(', ')}의 퍼블릭 도메인 녹음입니다.`:''} 원문 판본: ${esc(B.source)}.</p></section>`;
  document.title=`${B.title} · 셈페르`;
  Player.ui();bookReviews();
 }
@@ -1832,8 +2013,8 @@ document.addEventListener('click',async e=>{
  if(t.matches('[data-rretry]')){loadReviews();return}
  if(t.dataset.ropen){const id=+t.dataset.ropen;RV.open.has(id)?RV.open.delete(id):RV.open.add(id);drawReviews();if(RV.open.has(id))$(`[data-rform="${id}"] input`)?.focus();return}
  if(t.dataset.rlike){if(RV.busy)return;RV.busy=true;try{const r=await api('like',{id:+t.dataset.rlike}),it=RV.data.items.find(x=>x.id===+t.dataset.rlike);if(it){it.liked=r.liked;it.likes=r.likes}drawReviews()}catch(e){rvFail(e)}finally{RV.busy=false}return}
- if(t.dataset.rdel){if(!confirm('이 글을 지울까요?'))return;try{await api('delete',{id:+t.dataset.rdel,kind:t.dataset.kind});toast('지웠어요');await loadReviews()}catch(e){rvFail(e)}return}
- if(t.dataset.rrpt){if(!confirm('이 글을 신고할까요? 신고가 쌓이면 가려져요.'))return;try{await api('report',{id:+t.dataset.rrpt,kind:t.dataset.kind});toast('신고했어요. 살펴볼게요')}catch(e){rvFail(e)}return}
+ if(t.dataset.rdel){if(!await ask('이 글을 지울까요?','지우기'))return;try{await api('delete',{id:+t.dataset.rdel,kind:t.dataset.kind});toast('지웠어요');await loadReviews()}catch(e){rvFail(e)}return}
+ if(t.dataset.rrpt){if(!await ask('이 글을 신고할까요?','신고하기','신고가 쌓이면 글이 가려져요.'))return;try{await api('report',{id:+t.dataset.rrpt,kind:t.dataset.kind});toast('신고했어요. 살펴볼게요')}catch(e){rvFail(e)}return}
 });
 document.addEventListener('input',e=>{if(e.target.id==='rvT')$('#rvC').textContent=e.target.value.length+' / 1000'});
 document.addEventListener('submit',async e=>{
@@ -1920,7 +2101,7 @@ async function route(){
  if(fadeOut){reader.classList.add('xf','fadeout');VT=setTimeout(()=>{reader.hidden=true;reader.classList.remove('xf','fadeout','leave');secure(false);motion()},300)}
  else if(!enter)reader.hidden=v!=='read';
  $$('.tabs a').forEach(a=>a.dataset.v===(v==='book'||v==='end'?'shelf':v==='all'?'home':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $$('.sheet.open').forEach(s=>s.classList.remove('open'));hidePop();
+ $$('.sheet.open').forEach(s=>sheet(s,false));hidePop();
  if(v==='home')renderHome();if(v==='shelf')renderShelf();if(v==='book')renderBook();if(v==='notes')renderNotes();if(v==='all')renderAll();if(v==='end')renderEnd(me[2]||'rv');
  if(v==='read'){
   const i=Math.min(+mr[2],PAGES.length-1);
@@ -1935,10 +2116,25 @@ async function route(){
   /* 책을 덮으면(리더를 떠나 책 소개·책을 덮으며·홈 등으로 가면) 음악과 환경음도 함께 멈춘다(2026-12-11 사용자: “책 덮으면 노래도 꺼지게”). 음악은 리더(표지 = 0쪽 포함)에서만 켤 수 있다 */
   if(Music.on&&(!wasHidden||v==='home'||v==='shelf'||v==='notes'||v==='all'))Player.stop();
   motion();window.scrollTo(0,0);if(v!=='book'&&v!=='end')document.title='셈페르'}
- if(v==='read'){libTouch(B.id);readPing(B.id)}else{readPing(null);if(!fadeOut)secure(false)}   /* 걷어 내는 중이면 리더가 다 사라진 뒤에 푼다 */
+ if(v==='read'){libTouch(B.id);readPing(B.id);DL.autoSoon(B.id)}else{readPing(null);DL.autoSoon(null);if(!fadeOut)secure(false)}   /* 걷어 내는 중이면 리더가 다 사라진 뒤에 푼다 */
  Player.ui();ROUTED=true;if(v!==CURV){PREVV=CURV;CURV=v}document.documentElement.classList.remove('dr');
 }
 window.addEventListener('hashchange',route);
+/* 앱의 뒤로 단추·몸짓(안드로이드): 열린 것부터 닫는다 — 시트, 풀이·인물 카드, 고르던 밑줄, 서재 편집 — 그다음이 화면 뒤로.
+   돌려주는 값: 'done' 여기서 처리 · 'exit' 홈이라 더 갈 곳 없음(앱이 ‘한 번 더 누르면 닫기’를 맡는다) · '' 앞 화면으로(앱이 history.back) */
+window.__semperBack=()=>{
+ const sh=document.querySelector('.sheet.open');if(sh){sheet(sh,false);return'done'}
+ if(!glc.hidden){closeGloss(true);return'done'}
+ if(UL.active()){UL.clear();return'done'}
+ if($('.o.open')){hidePop();return'done'}
+ if(CURV==='shelf'&&shEdit){shEdit=false;renderShelf();return'done'}
+ if(CURV==='home')return'exit';
+ if(CURV==='shelf'||CURV==='notes'){location.replace('#home');return'done'}
+ return''};
+/* 탭: 지금 있는 탭을 또 누르면 맨 위로. 앱에서는 홈·서재·밑줄을 오가도 뒤로 가기가 쌓이지 않는다(셋은 한 층) */
+document.addEventListener('click',e=>{const a=e.target.closest('.tabs a,.top .logo');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const to=a.getAttribute('href');
+ if((location.hash||'#home')===to){e.preventDefault();window.scrollTo({top:0,behavior:reduceMQ.matches?'auto':'smooth'});return}
+ if(APP&&['home','shelf','notes'].includes(CURV)){e.preventDefault();location.replace(to)}});
 /* 시험 도구(scripts/qa/flicker.js)가 지금 장을 읽는 창구: 읽기만 */
 Object.defineProperty(window,'__app',{value:Object.freeze({get cur(){return cur},get PAGES(){return PAGES}})});
 /* 미리 받기: 책으로 가는 링크에 손가락·마우스가 닿으면 그 책을, 쉬는 틈에 읽던 책과 대표 책을 */
@@ -1948,12 +2144,16 @@ document.addEventListener('pointerdown',preOf,{passive:true});
 const typing=t=>t&&t.closest&&t.closest('input,textarea');
 document.addEventListener('copy',e=>{if(!typing(e.target)){e.preventDefault();toast('책의 글과 그림은 복사할 수 없어요')}});
 document.addEventListener('cut',e=>{if(!typing(e.target))e.preventDefault()});
-document.addEventListener('contextmenu',e=>{const t=e.target;if(t&&t.closest&&t.closest('img,.reader'))e.preventDefault()});
-document.addEventListener('dragstart',e=>{if(e.target&&e.target.tagName==='IMG')e.preventDefault()});document.addEventListener('mouseover',preOf,{passive:true});
+document.addEventListener('contextmenu',e=>{const t=e.target;if(t&&t.closest&&((APP&&!typing(t))||t.closest('img,.reader')))e.preventDefault()});
+document.addEventListener('dragstart',e=>{if(!typing(e.target))e.preventDefault()});   /* 그림·링크·단추 어느 것도 끌려 나오지 않는다 */document.addEventListener('mouseover',preOf,{passive:true});
 const last0=store.get('last','');   /* 처음 온 사람(읽던 책 없음)은 대표 책만 */
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{DL.refresh()});
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>[last0,IDS.filter(id=>BOOKS[id].banner).pop()].forEach(id=>id&&BOOKS[id]&&BOOKS[id]._src&&need(id).catch(()=>{})));
-setBook(store.get('last','')||IDS[0]);applySet();route();
+setBook(store.get('last','')||IDS[0]);applySet();
+/* 앱의 시작 화면(안드로이드 쪽 흰 바탕 + 책 마크)은 첫 화면이 그려진 뒤에 걷는다: 홈이면 오늘의 고전 그림이 디코드될 때까지(최대 1.5초) */
+route().finally(async()=>{if(!APP||!window.SemperApp.ready)return;const im=$('#v-home:not([hidden]) .banner img');
+ if(im&&!im.complete)await Promise.race([im.decode().catch(()=>{}),new Promise(r=>setTimeout(r,1500))]);
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{try{window.SemperApp.ready()}catch(_){}}))});
 }
 </script>
 </body>

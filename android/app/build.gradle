@@ -1,5 +1,9 @@
 plugins { id 'com.android.application' }
 
+// 여는 주소. 기본은 운영 사이트. 에뮬레이터 시험은 이 컴퓨터의 개발 서버로: gradle assembleDebug -Psite=http://10.0.2.2:8765
+// (http 주소일 때만 평문 통신을 허용한다 — 나눠 주는 APK는 늘 https)
+def site = (project.findProperty('site') ?: 'https://oraedoen-munjang.pages.dev').toString()
+
 android {
     namespace 'app.semper.reader'
     compileSdk 36
@@ -7,9 +11,12 @@ android {
         applicationId 'app.semper.reader'
         minSdk 26
         targetSdk 36
-        versionCode 1
-        versionName '0.1-test'
+        versionCode 2
+        versionName '0.2-test'
+        buildConfigField 'String', 'SITE', "\"${site}\""
+        manifestPlaceholders = [cleartext: site.startsWith('http://') ? 'true' : 'false']
     }
+    buildFeatures { buildConfig true }
     buildTypes {
         release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro' }
     }

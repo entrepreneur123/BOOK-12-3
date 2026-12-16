@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 안드로이드 12+: 시스템 시작 화면도 흰 바탕 + 책 마크(앱 아이콘 판이 아니라 마크만) -->
+    <style name="Semper" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <!-- 카메라 구멍(노치) 자리까지 창을 펴고 여백은 코드에서 준다: 가로로 돌리거나 상태 표시줄을 감춘 리더에서 검은 띠가 생기지 않게 -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowSplashScreenBackground">@android:color/white</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_mark</item>
+    </style>
+</resources>

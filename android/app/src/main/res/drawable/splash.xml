@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 앱이 뜨는 동안의 창 바탕(안드로이드 11 이하의 시작 화면): 흰 바탕 가운데 책 마크. 12부터는 시스템 시작 화면(values-v31)이 같은 모양으로 뜬다 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/white" />
+    <item android:drawable="@drawable/ic_mark" android:width="288dp" android:height="288dp" android:gravity="center" />
+</layer-list>

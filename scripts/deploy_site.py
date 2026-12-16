@@ -309,7 +309,8 @@ def main_r2():
     info = json.loads(res.stdout.strip().splitlines()[-1])
     rel = info['rel']
     have = r2_list()
-    local = []
+    need = {e[0] for e in json.load(open(f'{out}/paths/{rel}.json', encoding='utf-8')).values()}   # 이번 판이 쓰는 내용 파일
+    local, stale = [], 0
     for d, _, fs in os.walk(out):
         for f in fs:
             k = os.path.relpath(os.path.join(d, f), out).replace(os.sep, '/')
@@ -317,11 +318,19 @@ def main_r2():
                 continue
             if k.startswith(('f/', 'books/', 'shell/')) and k in have and have[k][0] == os.path.getsize(os.path.join(d, f)):
                 continue                      # 내용 주소·버전 이름: 같은 이름 = 같은 내용
+            if k.startswith('f/') and hashlib.sha256(open(os.path.join(d, f), 'rb').read()).hexdigest()[:32] != k[2:34]:
+                # 이름(내용 주소)과 내용이 다름: 꾸러미는 app/ 파일의 하드 링크라, 만든 뒤 원본을 제자리에서 고치면
+                # (subset_fonts·patch 등) 옛 이름에 새 내용이 든다. 올리면 R2의 바른 파일을 덮어쓰므로 올리지 않는다(12-16)
+                if k in need:
+                    raise SystemExit(f'꾸러미가 낡음: {k} 의 내용이 이름과 다름 — build/r2 를 지우고 다시 배포')
+                os.unlink(os.path.join(d, f)); stale += 1
+                continue
             if k.startswith(('releases/', 'paths/')) and k != f'releases/{rel}.json' and k != f'paths/{rel}.json' and k in have:
                 continue
             local.append((k, os.path.join(d, f)))
     total = sum(os.path.getsize(p) for _, p in local)
-    print(f'배포 {rel}: 책 {len(info["books"])}권 · 파일 {info["objects"]}개({info["stored_MB"]}MB) · R2에 새로 올릴 것 {len(local)}개({total / 1e6:.1f}MB)')
+    print(f'배포 {rel}: 책 {len(info["books"])}권 · 파일 {info["objects"]}개({info["stored_MB"]}MB) · R2에 새로 올릴 것 {len(local)}개({total / 1e6:.1f}MB)'
+          + (f' · 낡은 링크 {stale}개는 올리지 않고 지움' if stale else ''))
     if DRY:
         print(sorted(k for k, _ in local)[:30])
         return

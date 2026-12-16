@@ -1,5 +1,5 @@
 /* 오래된 문장 — 서비스 워커(시험용). 큰 책 앱의 '내려받기 → 비행기 모드에서도 읽기'를 웹에서 흉내 낸다.
-   - 앱 껍데기(index.html·글꼴)는 'shell' 캐시: index.html은 네트워크 먼저(새 배포 반영), 끊기면 캐시.
+   - 앱 껍데기(index.html·글꼴)는 'shell' 캐시: index.html은 네트워크 먼저(새 배포 반영), 끊기거나 3초 넘게 느리면 캐시.
    - 책 내려받기: 페이지가 postMessage({type:'download', id})를 보내면 /api/books/<id> 목록대로 모든 파일을 /f/<열쇠>에서 받아
      내용 해시(열쇠 앞 32자 = sha256)를 확인한 뒤 원래 경로(img/…·music/…·book-*.js)로 'books' 캐시에 넣는다. 진행은 {type:'progress'}로 알린다.
    - 지우기: {type:'remove', id} — 다른 내려받은 책도 쓰는 파일(같은 음악 등)은 남긴다.
@@ -22,28 +22,32 @@ const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart
 
 const BOOK = (id) => abs(`__books/${id}.json`), PART = (id) => abs(`__part/${id}.json`);
 const running = new Set();   // 이 워커가 지금 받는 책(워커가 새로 뜨면 비어 있다)
+const halt = new Set();      // 앱이 멈추라고 한 책(받는 중에 모바일 데이터로 바뀜 등): 받던 파일까지만 하고 멈춘다. 받은 파일은 남아 다음에 이어 받는다
 
-async function download(id, port) {
+async function download(id, port, lite) {
   const say = (m) => port ? port.postMessage(m) : null;
   running.add(id);   // 기록을 쓰기 전에: 그 사이 'list'가 이 책을 받다 만 것(part)으로 알리지 않게
+  halt.delete(id);
   try {
     const res = await fetch(abs(`api/books/${id}`), { cache: 'no-store' });
     if (!res.ok) throw new Error('목록 ' + res.status);
     const man = await res.json();
     const cache = await caches.open(BOOKS), meta = await caches.open(META);
     await meta.put(PART(id), new Response(JSON.stringify({ id, data: man.data, files: man.files })));
-    return await fetchAll(id, man, cache, meta, say);
-  } finally { running.delete(id); }
+    return await fetchAll(id, man, cache, meta, say, lite);
+  } finally { running.delete(id); halt.delete(id); }
 }
 
-async function fetchAll(id, man, cache, meta, say) {
+async function fetchAll(id, man, cache, meta, say, lite) {
   const list = Object.entries(man.files);
   const total = list.reduce((s, [, f]) => s + f[1], 0);
   let done = 0, got = 0, skipped = 0, fail = null;
   const queue = list.slice();
   async function one() {
     for (;;) {
-      const it = queue.shift(); if (!it || fail) return;
+      if (fail) return;
+      if (halt.has(id)) { fail = new Error('stopped'); return; }
+      const it = queue.shift(); if (!it) return;
       try {
       const [path, [key, size, url]] = it;
       const have = await cache.match(abs(path));
@@ -58,7 +62,8 @@ async function fetchAll(id, man, cache, meta, say) {
       } catch (err) { fail = fail || err; return; }
     }
   }
-  await Promise.all([one(), one(), one(), one()]);   // 동시에 넷. 하나가 실패하면 나머지도 받던 파일까지만 하고 멈춘다
+  // 동시에 넷(읽는 동안 조용히 담을 때는 둘: 읽고 있는 장의 그림·음악이 밀리지 않게). 하나가 실패하면 나머지도 받던 파일까지만 하고 멈춘다
+  await Promise.all(lite ? [one(), one()] : [one(), one(), one(), one()]);
   if (fail) throw fail;
   // 책 데이터는 앱이 내용 주소(/f/<열쇠>)로 부르므로 그 주소로도 담는다(끊긴 채로 책을 열 수 있게)
   const dk = man.files[man.data] && man.files[man.data][0];
@@ -130,8 +135,9 @@ function lock(id, fn) {
 
 self.addEventListener('message', (e) => {
   const d = e.data || {}, port = e.ports && e.ports[0];
-  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port)) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
-    : d.type === 'drop' ? lock(d.id, () => running.has(d.id) ? 0 : dropPart(d.id)) : d.type === 'list' ? listDownloaded() : null;
+  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port, d.lite)) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
+    : d.type === 'drop' ? lock(d.id, () => running.has(d.id) ? 0 : dropPart(d.id)) : d.type === 'list' ? listDownloaded()
+    : d.type === 'stop' ? Promise.resolve(running.has(d.id) ? (halt.add(d.id), 1) : 0) : null;   // stop은 차례를 기다리지 않는다(받는 일이 끝나기를 기다리면 뜻이 없다)
   if (!job) return;
   const hb = port && setInterval(() => port.postMessage({ type: 'alive' }), 2e4);   // 큰 파일 하나를 오래 받거나 차례를 기다려도 앱이 워커가 살아 있음을 안다
   e.waitUntil(job.then((r) => port && port.postMessage({ type: 'done', result: r }), (err) => port && port.postMessage({ type: 'error', error: String(err && err.message || err) }))
@@ -164,8 +170,20 @@ self.addEventListener('fetch', (e) => {
   const path = url.pathname.slice(scope.pathname.length);
   if (path.startsWith('api/') || path === 'sw.js') return;   // 목록·후기는 늘 네트워크
   if (req.mode === 'navigate' || path === '' || path === 'index.html') {
-    e.respondWith(fetch(req).then((r) => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(SHELL).then((s) => s.put(abs('./'), c))); } return r; })
-      .catch(async () => (await caches.match(abs('./'), { cacheName: SHELL })) || new Response('오프라인이에요.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } })));
+    // 네트워크 먼저(새 배포 반영). 다만 저장해 둔 앱 틀이 있으면 3초까지만 기다린다: 연결이 붙은 듯 느릴 때 앱이 흰 화면에 서 있지 않게
+    // (그때도 네트워크 응답은 끝까지 받아 다음 실행을 위해 저장한다)
+    const net = fetch(req);
+    // 앱 틀로 저장하는 것은 진짜 앱 문서뿐(주소창에 그림 주소를 쳐서 연 것 같은 다른 문서를 앱 틀 자리에 넣지 않는다)
+    const isShell = (path === '' || path === 'index.html');
+    e.waitUntil(net.then((r) => { if (!r.ok || !isShell || !/text\/html/i.test(r.headers.get('Content-Type') || '')) return null; const c = r.clone(); return caches.open(SHELL).then((s) => s.put(abs('./'), c)); }).catch(() => {}));
+    e.respondWith((async () => {
+      const kept = await caches.match(abs('./'), { cacheName: SHELL });
+      const none = () => new Response('오프라인이에요.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+      if (!kept) return net.catch(none);
+      let t;
+      const late = new Promise((ok) => { t = setTimeout(() => ok(null), 3000); });
+      try { return (await Promise.race([net, late])) || kept; } catch (err) { return kept; } finally { clearTimeout(t); }
+    })());
     return;
   }
   if (path.startsWith('f/')) {   // 내용 주소: 바뀌지 않으니 캐시 먼저

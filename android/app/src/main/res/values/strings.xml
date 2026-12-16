@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">셈페르</string>
-    <string name="offline">연결이 없어요.\n내려받은 책은 연결 없이도 읽을 수 있어요.\n연결되면 다시 열어 주세요.</string>
+    <string name="offline_title">인터넷에 연결되어 있지 않아요</string>
+    <string name="offline">처음 한 번은 연결이 필요해요.\n연결되면 바로 다시 열게요.</string>
+    <string name="retry">다시 시도</string>
+    <string name="back_again">한 번 더 누르면 셈페르를 닫아요</string>
 </resources>

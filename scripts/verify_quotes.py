@@ -47,7 +47,8 @@ def fetch(url, cache=True):
     for t in range(5):
         try:
             raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60).read()
-            if b"too many requests" not in raw[:400].lower(): break
+            h = raw[:600].lower()   # 요청 제한 안내나 봇 확인 쪽(‘One moment, please...’, 200으로 옴)을 원전으로 저장하지 않는다
+            if not (b"too many requests" in h or b"one moment, please" in h or (url.lower().endswith(".txt") and h.lstrip().startswith(b"<!doctype html"))): break
         except urllib.error.HTTPError as e:
             if e.code not in (429, 503): raise
         time.sleep(10 * (t + 1))
