@@ -223,9 +223,11 @@ async function ranged(req, full) {
   return new Response(buf.slice(a, b + 1), { status: 206, headers: h });
 }
 
+// 임시 보관(rt)은 300개까지: 워커가 깨어난 뒤 첫 저장 때와 그 뒤 25번마다 오래된 것부터 지운다.
+// (12-16: 예전에는 25번째마다만 지웠는데, 세는 수가 워커가 잠들 때마다 0으로 돌아가 조금씩 읽으면 영영 지워지지 않을 수 있었다 → 많아야 324개가 되게)
 let rtCount = 0;
 async function trimRT() {
-  if (++rtCount % 25) return;
+  if (rtCount++ % 25) return;
   const c = await caches.open(RT), ks = await c.keys();
   for (const k of ks.slice(0, Math.max(0, ks.length - 300))) await c.delete(k);
 }

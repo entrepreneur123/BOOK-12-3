@@ -3,6 +3,9 @@
 //       python3 scripts/build_packages.py --out <그 폴더>/pkg
 // 실행: node test.mjs <저장소 경로> <그 폴더>/pkg [stage...]   stage: integrity range geo version signed pass browser (기본 전부)
 // pass(12-16) = 이용권: 배포와 같이 site/api.js + worker.js를 이어 붙이고 D1(schema.sql)을 묶어, 열어 둔 때(PAYWALL 없음)와 잠근 때(PAYWALL=1)를 본다.
+// 2026-12-16 밤: 앱이 ‘누르면 바로 읽기’로 바뀜(사용자: “다운받기는 약간 진입장벽있으니 그냥 웹툰처럼 누르면 바로 볼수있게 예전형식처럼”) — 읽기는 연결해서 바로, 기기에 저장은 책 소개에서 고른 책만.
+//   이 시험은 그대로 95/95(고친 점검 없음): browser ①은 처음부터 연결해서 바로 읽는 길(홈 → 리더 주소)이고, ②와 pass의 서비스 워커 대목은 워커에 'download'·'remove'를 직접 보내는 것이라 앱 화면의 흐름과 상관없다
+//   (워커에 보내는 일의 이름 'download'는 그대로다 = 앱의 ‘기기에 저장’이 부르는 일. 점검 이름의 download·not-downloaded도 그 뜻). 앱 화면의 바로 읽기·기기에 저장·이용권 잠금은 dl_lab.mjs가 본다.
 // 2026-12-16: 이용권(pass 41가지 + browser 3가지)을 더해 95/95. 서비스 워커에 보낸 일은 끝난 답(done·error)만 기다린다(받는 중 알림 core가 생김).
 // 2026-12-12: 가벼운 시작(카탈로그) 뒤 integrity·range·geo·version 33/33. 2026-12-11 결과: 52/52 통과(바이트 동일 1722개, Range·304·나라 제한·서명·버전 갱신/되돌리기·오프라인 내려받기)
 import { Miniflare, convertV4MiniflareOptions } from 'miniflare';
@@ -367,7 +370,7 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     ok('revisit uses browser cache', true, `${reqs.length - before} requests reached server on revisit (304 or uncached)`);
     await ctx.close();
 
-    // ② 서비스 워커: 내려받기 → 비행기 모드 → 읽기
+    // ② 서비스 워커: 기기에 저장(워커에 'download'를 직접 보냄) → 비행기 모드 → 읽기. 12-16 밤부터 읽기에는 이것이 필요 없고(①처럼 바로 열림), 앱은 책 소개의 ‘기기에 저장’을 누른 책에만 이 일을 보낸다
     ctx = await br.newContext({ viewport: { width: 1440, height: 900 } }); pg = await ctx.newPage();
     const perr = []; pg.on('pageerror', (e) => perr.push(e.message));
     await pg.goto(base + '/');
@@ -426,7 +429,7 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     await adm('/api/pass/set', { code, until: Date.now() - 1000 });
     const p1 = await api('/api/pass'), ended = await st();
     ok('browser pass: pass ended → /api/pass clears the cookie → blocked again', p1.j.ok === false && ended === '403 403 blocked' && !(await ctx.cookies()).some((c) => c.name === 'sp'), `${JSON.stringify(p1.j)} ${ended}`);
-    // 내려받기(서비스 워커): 이용권이 없으면 목록부터 막히고, 있으면 다 받는다 — 책 데이터가 no-store로 와도 기기에 담겨 끊긴 채로 열린다
+    // 기기에 저장(서비스 워커의 'download'): 이용권이 없으면 목록부터 막히고, 있으면 다 받는다 — 책 데이터가 no-store로 와도 기기에 담겨 끊긴 채로 열린다
     await inPage(async () => { await navigator.serviceWorker.register('/sw.js'); await navigator.serviceWorker.ready; }); await pg.reload(); await pg.waitForTimeout(1000);
     const dl0 = await send({ type: 'download', id: 'animal' }), rd2 = await api('/api/pass/redeem', { code: code2 }), dl1 = await send({ type: 'download', id: 'animal' });
     await ctx.setOffline(true);

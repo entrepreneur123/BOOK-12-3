@@ -3,6 +3,8 @@
 사용자 지시(12-16 저녁): “밀리의 서재랑 아예 똑같이 운영 … 밀리의서재 전부 벤치마킹.”
 조사 작업자가 이날 실제로 받아 읽은 페이지만 적는다. 기억으로 쓴 것은 없다.
 
+**우리 앱이 따르지 않기로 한 것(12-16 밤 사용자 결정, `PLAYBOOK.md` ㉑)**: 읽기 전 내려받기 의무(1절)와 읽어주기(4절)는 채택하지 않는다 — 누르면 바로 읽고, 기기에 저장은 고르는 것. 이 문서는 밀리의 서재가 어떻게 하는지의 조사 기록으로만 남긴다.
+
 **출처 등급** — [직접] 페이지를 직접 받아 읽음. [색인] millie.co.kr 고객센터 FAQ·공지는 자바스크립트로 그려져 직접 받으면 제목만 나와, 검색 색인이 보여 준 그 주소의 발췌로만 확인(문구는 다시 확인할 것). 나무위키는 받지 못함(403).
 
 약어: 약관 = https://corp.millie.co.kr/policy/terms/ (시행 2026-12-15) · FAQ869/873/879 = https://www.millie.co.kr/v3/customer/faq/<번호>?type=category · 공지 = https://www.millie.co.kr/v3/customer/notice · AppStore = https://apps.apple.com/kr/app/id1213788923 · Play = https://play.google.com/store/apps/details?id=kr.co.millie.millieshelf

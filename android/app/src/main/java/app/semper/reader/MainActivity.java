@@ -1,12 +1,9 @@
 package app.semper.reader;
 
-import android.Manifest;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
-import android.content.SharedPreferences;
-import android.content.pm.PackageManager;
 import android.content.res.ColorStateList;
 import android.graphics.Bitmap;
 import android.graphics.Color;
@@ -46,8 +43,6 @@ import android.widget.TextView;
 import android.widget.Toast;
 import android.window.OnBackInvokedDispatcher;
 
-import org.json.JSONObject;
-
 /**
  * 셈페르 시험 앱. 책의 본문은 웹 엔진(WebView)이 그리고, 앱다운 부분은 이 껍데기가 맡는다.
  * - 시작 화면: 흰 바탕 + 책 마크(시스템 시작 화면과 같은 자리·크기). 웹의 첫 화면이 다 그려져 SemperApp.ready()를 부르면 걷는다.
@@ -58,8 +53,6 @@ import org.json.JSONObject;
  * - 책을 펼쳐 읽는 동안(웹의 리더 화면)에는 웹이 SemperApp.setReading(true)를 불러 FLAG_SECURE를 켠다:
  *   스크린샷·화면 녹화·최근 앱 미리보기·화면 공유에 검은 화면만 남는다. 상태 표시줄을 숨기고, 화면이 꺼지지 않게 한다(손대지 않은 지 10분이면 풀림).
  * - 셈페르 주소 밖의 링크(출처 페이지 등)는 기기 브라우저로 연다. 웹 다리는 셈페르 주소에서만 쓰인다.
- * - 읽어주기: 웹이 SemperApp.ttsSpeak로 문장을 넘기면 기기의 글자 읽어주기 엔진으로 읽는다(Tts). 화면이 꺼지거나 앱이 뒤로 가도
- *   알림과 함께 계속 읽고(TtsService), 그동안에는 웹뷰를 쉬게 하지 않는다(다음 문장·다음 장을 웹이 넘겨줘야 하므로).
  */
 public class MainActivity extends Activity {
     static final String SITE = BuildConfig.SITE;
@@ -71,8 +64,6 @@ public class MainActivity extends Activity {
     private FrameLayout root;
     private View splash, offline;
     private boolean dark = false, reading = false, failed = false, loading = false;
-    private boolean resumed = false, webPaused = false;
-    private volatile Tts tts;   // 다리 스레드도 읽는다
     private long lastBack = 0;
     private ConnectivityManager.NetworkCallback netCb;
 
@@ -92,7 +83,6 @@ public class MainActivity extends Activity {
                 return WindowInsets.CONSUMED;
             });
         }
-        tts = new Tts(this);
         makeWeb();
         showSplash();
         // 되살리기에 실패하면(null) 빈 화면 대신 첫 화면을 연다
@@ -113,7 +103,6 @@ public class MainActivity extends Activity {
 
     private void makeWeb() {
         web = new WebView(this);
-        webPaused = false;
         web.setBackgroundColor(Color.WHITE);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -146,12 +135,7 @@ public class MainActivity extends Activity {
             }
 
             @Override
-            public void onPageStarted(WebView v, String url, Bitmap icon) {
-                failed = false;
-                loading = true;
-                // 페이지가 새로 뜬다(새로 고침·다시 열기): 읽어주던 페이지가 사라졌으니 말을 끊고 알림을 걷는다
-                if (tts != null) tts.close();
-            }
+            public void onPageStarted(WebView v, String url, Bitmap icon) { failed = false; loading = true; }
 
             @Override
             public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
@@ -180,9 +164,7 @@ public class MainActivity extends Activity {
                 root.removeView(web);
                 web.destroy();
                 setReading(false);
-                if (tts != null) tts.close();
                 makeWeb();
-                webPause();
                 web.loadUrl(SITE + "/");
                 return true;
             }
@@ -333,94 +315,12 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface
         public String version() { return BuildConfig.VERSION_NAME; }
-
-        /* 읽어주기. 웹이 무엇을 읽을지 정하고 앱은 말하기만 한다. 소식은 window.__semperTts(…)로 돌아간다(ttsEmit) */
-
-        /** 이 다리에 읽어주기가 있다는 표시 */
-        @JavascriptInterface
-        public String ttsInfo() { return "{\"v\":1}"; }
-
-        /** 엔진을 잇고 한국어 목소리를 알린다 → {t:'init', ok, err?, engine, voices:[{id,name,lang,net,q}], def} */
-        @JavascriptInterface
-        public void ttsInit() { runOnUiThread(() -> { Tts t = tts; if (t != null && ours()) t.init(); }); }
-
-        /**
-         * {seq, list:[{i,s}], rate, voice, title, sub}: 하던 것을 버리고 이 목록을 읽는다 → start·done(문장마다)·end·error.
-         * 부르는 순간(이 다리 스레드에서) 낭독 번호를 올려, 그 전 낭독의 소식이 더는 웹에 가지 않게 한다
-         */
-        @JavascriptInterface
-        public void ttsSpeak(String json) {
-            final Tts t = tts;
-            if (t == null) return;
-            final int g = t.gen.incrementAndGet();
-            runOnUiThread(() -> { if (tts == t && ours()) t.speak(json, g); });
-        }
-
-        /** 말을 끊는다. keep이면 멈춘 알림을 남기고(거기서 이어 읽기), 아니면 알림까지 걷는다 */
-        @JavascriptInterface
-        public void ttsStop(boolean keep) {
-            final Tts t = tts;
-            if (t == null) return;
-            t.gen.incrementAndGet();
-            runOnUiThread(() -> { if (tts == t && ours()) t.stop(keep); });
-        }
-
-        /** ttsEmit이 보낸 소식이 웹에 닿은 순간 아직 그 낭독이 살아 있는지(웹은 부르지 않는다) */
-        @JavascriptInterface
-        public boolean ttsLive(int g) { Tts t = tts; return t != null && t.gen.get() == g; }
-
-        /** 기기의 글자 읽어주기 설정을 연다(엔진·한국어 목소리가 없다고 안내할 때) */
-        @JavascriptInterface
-        public void ttsSettings() {
-            runOnUiThread(() -> {
-                if (!ours()) return;
-                try { startActivity(new Intent("com.android.settings.TTS_SETTINGS")); } catch (RuntimeException ignored) { }
-            });
-        }
     }
 
     /** 셈페르 주소의 페이지가 부를 때만 따른다(밖의 페이지가 다리를 쓰지 못하게) */
     private boolean ours() {
         String u = web == null ? null : web.getUrl();
         return u != null && u.startsWith(SITE + "/");
-    }
-
-    /* ---------- 읽어주기 ---------- */
-
-    /**
-     * 읽어주기 소식을 웹에 알린다: window.__semperTts(o). g가 0 이상이면 그 낭독의 소식(start·done·end·error)이다 —
-     * 웹이 그사이 ttsSpeak·ttsStop을 불렀으면 버린다. 여기서 보낸 글이 웹에서 돌기까지 틈이 있어, 닿은 순간 웹 쪽에서 한 번 더 묻는다(ttsLive)
-     */
-    void ttsEmit(JSONObject o, int g) {
-        if (web == null) return;
-        web.evaluateJavascript("(function(){var f=window.__semperTts;if(typeof f==='function'"
-                + (g >= 0 ? "&&window.SemperApp.ttsLive(" + g + ")" : "") + ")f(" + o + ")})()", null);
-    }
-
-    /** 읽어주기가 닫혔다: 앱이 뒤에 있으면 미뤄 둔 웹뷰 쉬기를 이제 한다 */
-    void ttsClosed() { webPause(); }
-
-    /** 처음 읽어 줄 때 한 번, 알림을 보여도 되는지 묻는다(13+). 거절해도 읽기는 그대로 된다(알림만 보이지 않는다) */
-    void askNotify() {
-        if (Build.VERSION.SDK_INT < 33 || !resumed) return;
-        if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) return;
-        SharedPreferences p = getSharedPreferences("semper", MODE_PRIVATE);
-        if (p.getBoolean("askedNotify", false)) return;
-        p.edit().putBoolean("askedNotify", true).apply();
-        requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
-    }
-
-    @Override
-    public void onRequestPermissionsResult(int code, String[] perms, int[] res) {
-        super.onRequestPermissionsResult(code, perms, res);
-        if (code == 1 && res.length > 0 && res[0] == PackageManager.PERMISSION_GRANTED) TtsService.refresh(this);
-    }
-
-    /** 앱이 뒤로 가면 웹뷰를 쉬게 한다. 읽어 주는 동안은 예외(웹이 다음 문장을 넘겨줘야 한다) — 읽어주기가 닫히면 그때 쉰다 */
-    private void webPause() {
-        if (web == null || resumed || webPaused || (tts != null && tts.open())) return;
-        web.onPause();
-        webPaused = true;
     }
 
     void haptic(String kind) {
@@ -532,25 +432,18 @@ public class MainActivity extends Activity {
     @Override
     protected void onPause() {
         super.onPause();
-        resumed = false;
-        webPause();
+        if (web != null) web.onPause();
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        resumed = true;
         if (web != null) web.onResume();
-        webPaused = false;
         if (reading) awake();
     }
 
     @Override
     protected void onDestroy() {
-        // 읽어주기: 말·알림·서비스·엔진까지 모두 놓는다
-        final Tts t = tts;
-        tts = null;
-        if (t != null) t.shutdown();
         ui.removeCallbacksAndMessages(null);
         if (netCb != null) {
             ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
