@@ -3,6 +3,8 @@
     <string name="app_name">셈페르</string>
     <string name="offline_title">인터넷에 연결되어 있지 않아요</string>
     <string name="offline">처음 한 번은 연결이 필요해요.\n연결되면 바로 다시 열게요.</string>
+    <string name="unsafe_title">안전하게 연결하지 못했어요</string>
+    <string name="unsafe">로그인이 필요한 Wi-Fi이거나\n기기의 날짜·시간이 맞지 않을 수 있어요.</string>
     <string name="retry">다시 시도</string>
     <string name="back_again">한 번 더 누르면 셈페르를 닫아요</string>
 </resources>

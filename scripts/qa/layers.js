@@ -11,12 +11,27 @@
 //  ⑨ 사이트 판 흉내: 운영 주소를 이 서버로 돌려(서비스 워커는 막음) ‘기기에 저장’ 상태 줄·저장 관리 시트를, 이용권이 끝난 답을 주어 잠금 알림·이용권 시트를 잰다
 //     (개발 판에는 저장도 이용권도 없어 이 화면들이 나오지 않는다 — 나오지 않으면 어김으로 센다: 조용히 건너뛰지 않는다)
 //  ⑩ 폰의 책 소개: ‘읽기’ 단추 막대가 아래 탭 바로 위에 붙어 늘 보이는가(뜨거나 겹치지 않는가, 단추가 가려지지 않는가)
+//  ⑪ 옆 노치 흉내(가로로 든 노치 폰: 안전 영역 왼·오른 47): 홈·책 소개·서재·전체·리더(가장 큰 글자)·목차와 설정 시트에서
+//     글과 누를 것이 옆 안전 영역에 들지 않는가(그림·바탕은 끝까지 펴도 됨. 옆으로 미는 줄 안의 것은 빼고 그 줄의 테두리를 봄)
 // 사용: (cd app && python3 -m http.server 8770) 를 띄우고
 //   BASE=http://localhost:8770 node scripts/qa/layers.js [기기,…] [--self]   → 어김 0이면 exit 0
-//   --self: 일부러 여섯 가지 흠(머리와 같은 끈끈이·잘린 글자·넘치는 표지 글·노치를 무시한 머리·글을 가리는 왕관·머리 위로 올라온 왕관)을 넣어
+//   --self: 일부러 일곱 가지 흠(머리와 같은 끈끈이·잘린 글자·넘치는 표지 글·노치를 무시한 머리·글을 가리는 왕관·옆 노치를 무시한 리더 단추·머리 위로 올라온 왕관)을 넣어
 //           이 점검이 기기마다 잡는 길 하나하나로 다 잡는지 본다(자가 시험, 기본 기기는 폰과 PC)
 const { chromium } = require('playwright');
 const BASE = process.env.BASE || 'http://localhost:8770';
+/* ⑪ 옆 안전 영역(왼·오른 I px)에 든 글과 누를 것을 찾는다(브라우저 안에서 돈다) */
+const SIDE = (I) => { const W = innerWidth, H = innerHeight, out = [], seen = new Set();
+  const nm = (e) => e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (typeof e.className === 'string' && e.className.trim() ? '.' + e.className.trim().split(/\s+/).slice(0, 2).join('.') : '');
+  const vis = (e) => { const r = e.getBoundingClientRect(); if (!r.width || !r.height || r.bottom <= 0 || r.top >= H || r.right <= 0 || r.left >= W) return null;
+    for (let x = e; x && x.nodeType === 1; x = x.parentElement) { if (x.hidden) return null; const g = getComputedStyle(x); if (g.display === 'none' || g.visibility === 'hidden' || +g.opacity < 0.05) return null; } return r; };
+  /* 옆으로 미는 줄(레일) 안의 것은 가장자리로 흘러 들어가는 것이 정상: 건너뛰고 줄 자체가 화면 폭을 넘지 않는지만 본다 */
+  const rail = (e) => { for (let x = e.parentElement; x && x !== document.body; x = x.parentElement) { const g = getComputedStyle(x); if (/(auto|scroll)/.test(g.overflowX) && x.scrollWidth > x.clientWidth + 1) return x; } return null; };
+  const add = (kind, e, r, t) => { const k = kind + nm(e) + Math.round(r.left / 6); if (seen.has(k)) return; seen.add(k); out.push(`옆 노치에 걸림(${kind}): ${nm(e)} 왼 ${r.left.toFixed(0)} · 오른 ${r.right.toFixed(0)} (안전 ${I}~${W - I})${t ? ' “' + t + '”' : ''}`); };
+  for (const e of document.querySelectorAll('a,button,[role=button],input,select,textarea')) { const r = vis(e); if (!r || rail(e)) continue; if (r.left < I - 0.5 || r.right > W - I + 0.5) add('누름', e, r, (e.getAttribute('aria-label') || e.textContent || '').trim().slice(0, 12)); }
+  const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), rg = document.createRange(); let n;
+  while ((n = tw.nextNode())) { if (!n.nodeValue.trim()) continue; const pe = n.parentElement; if (!pe || !vis(pe) || rail(pe)) continue; rg.selectNodeContents(n);
+    for (const r of rg.getClientRects()) { if (!r.width || r.bottom <= 0 || r.top >= H) continue; if (r.left < I - 0.5 || r.right > W - I + 0.5) { add('글', pe, r, n.nodeValue.trim().slice(0, 12)); break; } } }
+  return out; };
 const DEV = {
   phone: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
   small: { viewport: { width: 360, height: 640 }, isMobile: true, hasTouch: true },
@@ -168,7 +183,8 @@ function rankInSitu(want) { const out = [], K = [...document.querySelectorAll('#
         + '.rkl .rt b{display:block;height:9px;overflow:hidden}'                              /* ㉯ 잘린 글자 */
         + '.cover.type b{font-size:34px!important}'                                           /* ㉰ 표지 밖으로 넘치는 제목 */
         + '.top>div{padding-top:0!important;height:56px!important}'                           /* ㉱ 노치를 무시한 머리 */
-        + '.rkt .cover.type i{text-indent:0!important}';                                      /* ㉲ 글을 가리는 왕관(원어 제목을 들여 쓰지 않음) */
+        + '.rkt .cover.type i{text-indent:0!important}'                                       /* ㉲ 글을 가리는 왕관(원어 제목을 들여 쓰지 않음) */
+        + '.rtop{padding-left:6px!important}';                                                /* ㉴ 옆 노치를 무시한 리더 단추 */
       document.head.append(s); }));
     const go = async (h, ms = 700) => { await p.goto(BASE + '/index.html#' + h); await p.waitForTimeout(ms); };
     const sweep = mkSweep(p, dev);
@@ -231,6 +247,24 @@ function rankInSitu(want) { const out = [], K = [...document.querySelectorAll('#
         await go('read-demian-1', 1800);
         log(dev, '노치: 리더', await p.evaluate(() => { const out = []; for (const e of document.querySelectorAll('.rtop .ib')) { if (e.hidden) continue; const r = e.getBoundingClientRect(); if (r.width && r.top < 47 - 0.5) out.push(`리더 위 단추가 노치에 걸림: ${e.id} ${r.top.toFixed(1)}`); }
           for (const e of document.querySelectorAll('.rbar .ib')) { const r = e.getBoundingClientRect(); if (r.width && r.bottom > innerHeight - 34 + 0.5) out.push(`리더 아래 단추가 홈 막대에 걸림: ${e.id} ${r.bottom.toFixed(1)}`); } return out; })); }
+      /* ⑪ 옆 노치 흉내 */
+      if (!skipNotch[dev]) { await s.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 0, bottom: 21, left: 47, right: 47 } });
+        const side = async (where) => log(dev, '옆 노치: ' + where, await p.evaluate(SIDE, 47));
+        await go('home', 900);
+        const sl = await p.evaluate(() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;left:0;top:0;padding-left:env(safe-area-inset-left)'; document.body.append(d); const v = parseFloat(getComputedStyle(d).paddingLeft) || 0; d.remove(); return v; });
+        if (sl < 40) { console.log(`· [${dev}] 옆 노치 흉내가 이 브라우저에서 먹지 않음(env ${sl}px) — 건너뜀`); skipNotch[dev] = 1; }
+        else { await side('home'); await p.evaluate(() => scrollTo(0, 900)); await p.waitForTimeout(300); await side('home 내림');
+          await go('book-demian', 900); await side('book-demian'); await p.evaluate(() => scrollTo(0, 700)); await p.waitForTimeout(300); await side('book-demian 내림');
+          await go('book-bovary', 900); await side('book-bovary');
+          await go('shelf'); await side('shelf'); await go('notes'); await side('notes'); await go('all'); await side('all');
+          await go('read-demian-1', 1800); await side('리더');
+          await p.evaluate(() => document.querySelector('#v-read').style.setProperty('--fs', '26px')); await p.waitForTimeout(300); await side('리더 큰 글자');
+          await p.evaluate(() => document.querySelector('#v-read').style.removeProperty('--fs'));
+          for (const [btn, sh, nm] of [['#bToc', '#sToc', '목차 시트'], ['#bSet', '#sSet', '설정 시트']]) { await p.click(btn); await p.waitForTimeout(500);
+            if (!(await p.evaluate((q) => document.querySelector(q).classList.contains('open'), sh))) log(dev, '옆 노치: ' + nm, ['시트가 열리지 않음']); else await side(nm);
+            await p.evaluate((q) => document.querySelector(q).classList.remove('open'), sh); await p.waitForTimeout(350); }
+          await go('read-bovary-1', 1800); await side('리더(그림 없는 책)'); }
+        await s.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 47, bottom: 34 } }); }
     } catch (e) { console.log(`· [${dev}] 노치 흉내를 쓸 수 없음: ${String(e.message).slice(0, 80)}`); skipNotch[dev] = 1; }
     log(dev, '콘솔 오류', errs.slice(0, 6));
     await c.close();
@@ -278,12 +312,12 @@ function rankInSitu(want) { const out = [], K = [...document.querySelectorAll('#
       await c3.close(); }
   }
   await b.close();
-  if (SELF) { const A = [['㉮ 머리와 같은 끈끈이 — ② 뜻밖의 sticky', /뜻밖의 sticky/], ['㉮ 머리와 같은 끈끈이 — ① 머리 자리에 올라탐', /앱 머리 자리에 올라탐/], ['㉯ 잘린 글자', /글자 잘림/], ['㉰ 넘치는 표지 글', /글자 표지: 글이/], ['㉱ 노치를 무시한 머리', /노치에 걸림/], ['㉲ 글을 가리는 왕관', /글자 표지: 왕관이 글을 가림/]],
+  if (SELF) { const A = [['㉮ 머리와 같은 끈끈이 — ② 뜻밖의 sticky', /뜻밖의 sticky/], ['㉮ 머리와 같은 끈끈이 — ① 머리 자리에 올라탐', /앱 머리 자리에 올라탐/], ['㉯ 잘린 글자', /글자 잘림/], ['㉰ 넘치는 표지 글', /글자 표지: 글이/], ['㉱ 노치를 무시한 머리', /노치에 걸림/], ['㉲ 글을 가리는 왕관', /글자 표지: 왕관이 글을 가림/], ['㉴ 옆 노치를 무시한 리더 단추', /옆 노치: 리더[^\n]*옆 노치에 걸림\(누름\)[^\n]*rback/]],
       B = [['㉳ 머리 위로 올라온 왕관 — ② 높은 z-index', /높은 z-index 90[^\n]*crw/], ['㉳ 머리 위로 올라온 왕관 — ① 머리 자리에 올라탐', /앱 머리 자리에 올라탐[^\n]*crw/]];
     const miss = []; for (const dev of devs) { if (!DEV[dev]) continue;
       for (const [n, re] of A) { if (/노치/.test(n) && skipNotch[dev]) { console.log(`· [${dev}] 노치 흉내가 없어 ‘${n}’은 이 기기에서 보지 못함`); continue; } if (!(got[dev + 'A'] || []).some((m) => re.test(m))) miss.push(`[${dev}] ${n}`); }
       for (const [n, re] of B) if (!(got[dev + 'B'] || []).some((m) => re.test(m))) miss.push(`[${dev}] ${n}`); }
     if (devs.every((d) => skipNotch[d])) miss.push('노치 흉내가 어느 기기에서도 먹지 않음');
-    console.log(miss.length ? `자가 시험 실패: 일부러 넣은 흠 가운데 못 잡은 것 — ${miss.join(', ')}` : `자가 시험 통과: 일부러 넣은 흠 여섯 가지를 기기 ${devs.length}대에서 잡는 길 여덟 갈래로 모두 잡음(어김 ${bad}건)`); process.exit(miss.length ? 1 : 0); }
+    console.log(miss.length ? `자가 시험 실패: 일부러 넣은 흠 가운데 못 잡은 것 — ${miss.join(', ')}` : `자가 시험 통과: 일부러 넣은 흠 일곱 가지를 기기 ${devs.length}대에서 잡는 길 아홉 갈래로 모두 잡음(어김 ${bad}건)`); process.exit(miss.length ? 1 : 0); }
   console.log(`겹침·잘림 점검: 기기 ${devs.length} · 점검 ${checks} · 어김 ${bad}`); process.exit(bad ? 1 : 0);
 })();

@@ -14,6 +14,7 @@ import android.net.ConnectivityManager;
 import android.net.Network;
 import android.net.NetworkCapabilities;
 import android.net.Uri;
+import android.net.http.SslError;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
@@ -30,6 +31,7 @@ import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
 import android.webkit.RenderProcessGoneDetail;
+import android.webkit.SslErrorHandler;
 import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -63,7 +65,8 @@ public class MainActivity extends Activity {
     private WebView web;
     private FrameLayout root;
     private View splash, offline;
-    private boolean dark = false, reading = false, failed = false, loading = false;
+    private TextView offTitle, offBody;
+    private boolean dark = false, reading = false, failed = false, loading = false, unsafe = false;
     private long lastBack = 0;
     private ConnectivityManager.NetworkCallback netCb;
 
@@ -144,6 +147,14 @@ public class MainActivity extends Activity {
             }
 
             @Override
+            public void onReceivedSslError(WebView v, SslErrorHandler h, SslError e) {
+                // 인증서를 믿을 수 없으면 절대 이어 가지 않는다(로그인이 필요한 Wi-Fi·기기 시계가 틀림·중간에서 가로챔).
+                // 웹 엔진은 이때 아무것도 알리지 않고 흰 화면만 남기므로, 앱 틀을 받다 그런 것이면 안내 화면을 띄운다.
+                h.cancel();
+                if (isShell(e == null ? null : e.getUrl())) { failed = true; loading = false; unsafe = true; showOffline(true); }
+            }
+
+            @Override
             public void onReceivedHttpError(WebView v, WebResourceRequest r, WebResourceResponse resp) {
                 // 서버가 5xx로 답했거나, 저장해 둔 앱 틀 없이 끊겨 서비스 워커가 503을 지어 준 때: 웹의 맨 오류 글 대신 안내 화면
                 if (r.isForMainFrame() && resp.getStatusCode() >= 500) { failed = true; showOffline(true); }
@@ -165,11 +176,20 @@ public class MainActivity extends Activity {
                 web.destroy();
                 setReading(false);
                 makeWeb();
+                unsafe = false;
                 web.loadUrl(SITE + "/");
                 return true;
             }
         });
         root.addView(web, 0, fill());   // 시작 화면·연결 안내보다 아래
+    }
+
+    /** 앱 틀(첫 문서)의 주소인가: 이 앱이 여는 문서는 SITE의 뿌리 하나뿐이다(그림·책 데이터 같은 딸린 파일은 아님) */
+    private static boolean isShell(String url) {
+        if (url == null) return false;
+        Uri u = Uri.parse(url);
+        String p = u.getPath();
+        return inSite(u) && (p == null || p.isEmpty() || p.equals("/") || p.equals("/index.html"));
     }
 
     private static boolean inSite(Uri u) {
@@ -211,14 +231,14 @@ public class MainActivity extends Activity {
         box.setClickable(true);
         box.setPadding(dp(32), dp(32), dp(32), dp(32));
         TextView t = new TextView(this);
-        t.setText(R.string.offline_title);
+        offTitle = t;
         t.setTextColor(Color.rgb(20, 20, 20));
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19);
         t.setTypeface(Typeface.DEFAULT_BOLD);
         t.setGravity(Gravity.CENTER);
         box.addView(t, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
         TextView d = new TextView(this);
-        d.setText(R.string.offline);
+        offBody = d;
         d.setTextColor(Color.rgb(134, 134, 134));
         d.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14.5f);
         d.setGravity(Gravity.CENTER);
@@ -248,9 +268,12 @@ public class MainActivity extends Activity {
         if (on) {
             hideSplash();
             if (offline == null) { offline = makeOffline(); root.addView(offline, fill()); }
+            offTitle.setText(unsafe ? R.string.unsafe_title : R.string.offline_title);
+            offBody.setText(unsafe ? R.string.unsafe : R.string.offline);
             offline.setVisibility(View.VISIBLE);
             if (web != null) web.setVisibility(View.INVISIBLE);   // 웹 엔진의 오류 페이지를 보이지 않는다
         } else {
+            unsafe = false;
             if (web != null) web.setVisibility(View.VISIBLE);
             if (offline != null) offline.setVisibility(View.GONE);
         }
@@ -259,6 +282,7 @@ public class MainActivity extends Activity {
     private boolean offlineShown() { return offline != null && offline.getVisibility() == View.VISIBLE; }
 
     private void retry() {
+        unsafe = false;   // 다시 받아 본다: 또 인증서 문제면 onReceivedSslError가 다시 켠다
         if (web != null) web.loadUrl(SITE + "/");
     }
 

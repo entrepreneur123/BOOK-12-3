@@ -604,13 +604,20 @@ info('‘읽기’를 누른 뒤 리더가 다 보이기까지(이 시험 기계
   await pg.evaluate(() => { location.hash = '#read-hamlet-1'; }); await sleep(1800);
   const dw = { ...(await sheetOf()), h: await hashOf(), r: await inReader() }; await closeSheet();
   ok('잠긴 채: 홈의 ‘읽기’는 그 자리에서, 리더 주소는 책 소개로 돌려 이용권 안내(리더는 열리지 않음)', hw.open && hw.h === '#home' && !hw.r && /이용권이 필요해요/.test(hw.t) && dw.open && dw.h === '#book-hamlet' && !dw.r && /이용권이 필요해요/.test(dw.t), JSON.stringify({ hw, dw }));
-  // 책 데이터가 기기 어디에도 없는 책(한 번도 연 적 없음)을 잠긴 채 열려 하면: 서버가 책 데이터를 내주지 않는다 → 리더는 열리지 않고, 연결 탓 대신 이용권 안내. 그때 닿는 주소는 적어만 둔다
+  // 책 데이터가 기기 어디에도 없는 책(한 번도 연 적 없음)을 잠긴 채 열려 하면(12-17): 서버가 책 데이터를 내주지 않는다 → 리더는 열리지 않는다.
+  //   그래도 책 소개는 보인다(본문 없는 소개 자료 _pre로 그림 — 둘러보기는 열어 둠). 리더 주소로 왔으면 책 소개 위에 이용권 안내, 책 소개 주소로 왔으면 안내 없이 책 소개만. ‘읽기’·목차를 누르면 그때 안내
+  const bkOf = () => pg.evaluate(() => { const v = document.getElementById('v-book'); const cta = v.querySelector('[data-cta]'); return { page: !v.hidden, cta: cta ? cta.textContent.trim() : null, intro: (v.querySelector('.prose') || {}).textContent || '', toc: v.querySelectorAll('.toc li').length, sub: [...v.querySelectorAll('.toc small')].every((x) => / · \S/.test(x.textContent)), stub: !!window.BOOKS[location.hash.slice(6)]._src, about: /원문 판본: \S/.test((v.querySelector('.about') || {}).textContent || '') }; });
   await toastClr(); await pg.evaluate((id) => { location.hash = `#read-${id}-1`; }, NEVER); await sleep(2500);
-  const nw1 = { ...(await sheetOf()), h: await hashOf(), r: await inReader(), toast: await toastT() }; await closeSheet();
-  await toastClr(); await pg.evaluate((id) => { location.hash = '#book-' + id; }, NEVER); await sleep(2500);
-  const nw2 = { ...(await sheetOf()), h: await hashOf(), r: await inReader(), toast: await toastT(), page: await pg.evaluate(() => !document.getElementById('v-book').hidden) }; await closeSheet();
-  ok('잠긴 채 한 번도 연 적 없는 책(책 데이터가 기기에 없음): 리더는 열리지 않고, 연결 탓 대신 이용권 안내', nw1.open && !nw1.r && /이용권이 필요해요/.test(nw1.t) && !nw1.toast && nw2.open && !nw2.r && /이용권이 필요해요/.test(nw2.t) && !nw2.toast, JSON.stringify({ nw1, nw2 }));
-  info('잠긴 채 한 번도 연 적 없는 책: 닿는 주소(리더 주소로 / 책 소개 주소로)와 책 소개가 보이는지', `${nw1.h} / ${nw2.h} · 책 소개 ${nw2.page ? '보임' : '보이지 않음'}`);
+  const nw1 = { ...(await sheetOf()), h: await hashOf(), r: await inReader(), toast: await toastT(), bk: await bkOf() }; await shot('20b-locked-never-read'); await closeSheet();
+  await toastClr(); await pg.goto(S + '/#home'); await sleep(900); await pg.evaluate((id) => { location.hash = '#book-' + id; }, NEVER); await sleep(2500);
+  const nw2 = { ...(await sheetOf()), h: await hashOf(), r: await inReader(), toast: await toastT(), bk: await bkOf() }; await shot('20c-locked-never-book');
+  ok('잠긴 채 한 번도 연 적 없는 책, 리더 주소로: 리더는 열리지 않고 책 소개 위에 이용권 안내(연결 탓 없음)', nw1.open && !nw1.r && /이용권이 필요해요/.test(nw1.t) && !nw1.toast && nw1.h === '#book-' + NEVER && nw1.bk.page, JSON.stringify(nw1));
+  ok('잠긴 채 한 번도 연 적 없는 책, 책 소개 주소로: 책 소개가 보인다(소개 글·목차·판본, 안내는 띄우지 않음) · 단추는 ‘이용권으로 읽기’', !nw2.open && !nw2.r && !nw2.toast && nw2.h === '#book-' + NEVER && nw2.bk.page && nw2.bk.cta === '이용권으로 읽기' && nw2.bk.intro.length > 80 && nw2.bk.toc >= 3 && nw2.bk.sub && nw2.bk.about && nw2.bk.stub, JSON.stringify(nw2));
+  await pg.click('[data-cta]'); await sleep(900); const nw3 = { ...(await sheetOf()), h: await hashOf(), r: await inReader() }; await closeSheet();
+  await pg.evaluate(() => document.querySelector('#v-book .toc a').scrollIntoView({ block: 'center' })); await sleep(300); await pg.click('#v-book .toc li:nth-child(2) a'); await sleep(900); const nw4 = { ...(await sheetOf()), h: await hashOf(), r: await inReader() }; await closeSheet();
+  ok('그 책 소개에서 ‘이용권으로 읽기’·목차를 누르면 이용권 안내(리더는 열리지 않음)', nw3.open && !nw3.r && /이용권이 필요해요/.test(nw3.t) && nw3.h === '#book-' + NEVER && nw4.open && !nw4.r && nw4.h === '#book-' + NEVER, JSON.stringify({ nw3, nw4 }));
+  const preG = await pg.evaluate(async (id) => { const b = window.BOOKS[id]; const r = await fetch(b._pre, { cache: 'no-store' }); const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch (_) {} return { st: r.status, keys: j ? Object.keys(j).sort().join(',') : null, bytes: t.length, body: /"p":|⟦|⟪/.test(t) }; }, NEVER);
+  ok('책 소개 자료(_pre): 이용권 없이 200, 본문·원문 표시는 들어 있지 않음(소개 글·주의·판본·장 부제·연주자뿐)', preG.st === 200 && preG.keys === 'artNote,intro,perf,source,sub,warn' && !preG.body && preG.bytes < 20000, JSON.stringify(preG));
   // 서버 관문: 책 목록·책 데이터는 403(앱을 고쳐도 받을 수 없다). 책 데이터는 ① 기기 어디에도 없는 책(X3)의 내용 주소 ② 아까 읽은 책(햄릿)의 경로 이름(book-hamlet.js) ③ 햄릿의 내용 주소를 서버에 바로(srv: 서비스 워커·브라우저 캐시를 거치지 않음) 청해 본다
   //   앱 안에서 햄릿의 내용 주소를 청하면(dev) 서비스 워커가 앱 틀 캐시(shell-v1: 최근에 연 책 데이터 8권)에 남은 것을 내줄 수 있다 → 그것은 적어만 둔다
   const hk = '/' + manOf('hamlet').files[manOf('hamlet').data][0];

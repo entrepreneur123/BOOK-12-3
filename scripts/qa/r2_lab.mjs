@@ -71,7 +71,9 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     for (const [p] of Object.entries(pmap)) {
       const r = await get(mf, '/' + p.split('/').map(encodeURIComponent).join('/'));
       const b = Buffer.from(await r.arrayBuffer()); n++; bytes += b.length;
-      if (r.status !== 200 || (!['index.html', 'catalog.js'].includes(p) && sha(b) !== sha(fs.readFileSync(`${APP}/${p}`)))) bad.push(p + ' ' + r.status);   // 배포 판이 만든 둘은 아래 내용 주소 비교로 본다
+      /* 배포 판이 만든 파일: index.html·catalog.js는 아래 내용 주소 비교로 보고, 책 소개 자료(pre/<id>.json)는 꾸러미 옆 gen/의 것과 비교한다 */
+      const made = /^pre\/([\w-]+)\.json$/.exec(p), src = made ? `${path.dirname(path.resolve(PKG))}/gen/pre-${made[1]}.json` : `${APP}/${p}`;
+      if (r.status !== 200 || (!['index.html', 'catalog.js'].includes(p) && sha(b) !== sha(fs.readFileSync(src)))) bad.push(p + ' ' + r.status);
     }
     ok('legacy paths byte-identical', !bad.length, `${n} files ${(bytes / 1e6).toFixed(0)}MB ${((Date.now() - t) / 1000).toFixed(0)}s ${bad.slice(0, 3)}`);
     // 내용 주소 /f/: 받은 내용의 sha256 앞 32자 = 열쇠
@@ -186,7 +188,8 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     const bookKey = pmap['book-animal.js'][0], catKey = pmap['catalog.js'][0], bookSrc = fs.readFileSync(`${APP}/book-animal.js`);
     const img = Object.keys(pmap).find((p) => /^img\/af\d+\.webp$/.test(p)), font = Object.keys(pmap).find((p) => p.startsWith('fonts/') && p.endsWith('.woff2')), music = Object.keys(pmap).find((p) => p.startsWith('music/'));
     const GATED = ['/api/books/animal', '/' + bookKey, '/book-animal.js'];
-    const PUBLIC = ['/', '/index.html', '/catalog.js', '/' + catKey, '/' + img, '/' + pmap[img][0], '/' + font, '/' + music, '/' + pmap[music][0], '/api/release', '/sw.js'];
+    const preKey = pmap['pre/animal.json'][0], thumbP = Object.keys(pmap).find((p) => /^img\/t\/c-/.test(p));   // 책 소개 자료·작은 표지: 잠겨도 책 소개 화면이 서야 한다
+    const PUBLIC = ['/', '/index.html', '/catalog.js', '/' + catKey, '/' + img, '/' + pmap[img][0], '/' + font, '/' + music, '/' + pmap[music][0], '/api/release', '/sw.js', '/' + preKey, '/pre/animal.json', '/' + thumbP, '/' + pmap[thumbP][0]];
     const gated = async (m, o = {}) => { const out = []; for (const u of GATED) out.push(await call(m, u, o)); return out; };
     const all = (rs, st) => rs.every((r) => r.st === st), sts = (rs) => rs.map((r) => r.st).join(' ');
     const denied = (rs) => rs.every((r) => r.st === 403 && r.j && r.j.error === 'pass' && /no-store/.test(r.cc));
@@ -225,7 +228,7 @@ const get = (mf, p, init = {}) => mf.dispatchFetch('http://lab.local' + p, { cf:
     ok('pass paid: no pass → book list·data 403 {error:pass}, no-store (also HEAD·Range·If-None-Match·junk cookie; edge-cached copy not served)', denied(g) && [gh, gr, gi, gj].every((x) => x.st === 403), `${sts(g)} ${gh.st} ${gr.st} ${gi.st} ${gj.st}`);
     const pub = []; for (const u of PUBLIC) pub.push(await call(mf, u));
     const mr = await call(mf, '/' + music, { headers: { Range: 'bytes=0-99' } });
-    ok('pass paid: catalog·index·fonts·images·music stay public', all(pub, 200) && mr.st === 206 && /immutable/.test(pub[3].cc) && pub.every((x) => !x.sc), sts(pub) + ' ' + mr.st);
+    ok('pass paid: catalog·index·fonts·images·music·book intro(pre)·cover thumbs stay public', all(pub, 200) && mr.st === 206 && /immutable/.test(pub[3].cc) && pub.every((x) => !x.sc), sts(pub) + ' ' + mr.st);
     const adm = [await call(mf, '/api/pass/stat'), await call(mf, '/api/pass/stat', { admin: 'x'.repeat(48) }), await call(mf, '/api/pass/codes', { body: { days: 30, n: 1 } }),
       await call(mf, '/api/pass/codes', { admin: ADMIN.slice(0, -1) + 'x', body: { days: 30, n: 1 } }), await call(mf, '/api/pass/set', { body: { code: cO, until: 0 } }), await call(mf, '/api/pass/set', { admin: '', body: { code: cO, until: 0 } })];
     ok('pass admin: missing/wrong X-Admin → 404', all(adm, 404) && (await db.prepare('SELECT COUNT(*) n FROM pass_codes').first('n')) === minted, sts(adm));
