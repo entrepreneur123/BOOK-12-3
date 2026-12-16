@@ -4,12 +4,16 @@
 // 앱(또는 서비스 워커)은 /api/books/<id>로 목록을 받아 /f/<열쇠>를 받는다: 영원히 안 바뀌므로 1년 immutable 캐시.
 // 지금 앱처럼 상대 경로(img/…)로 부르면 paths/<rel>.json 색인으로 찾아 준다(옮겨 가는 동안의 호환).
 // 유료 책 대비: SIGN_KEY가 있으면 /f/는 서명된 짧은 수명 주소만 받는다(?e=만료초&s=서명). 나라 제한은 운영과 같다(ALLOW, 기본 KR).
+// 이용권 관문(12-16, 월정액 대비): PAYWALL='1'이면 책 본문을 내주는 요청 — 책 목록(/api/books/<id>) · 책 데이터(/f/<열쇠>.js, book-<id>.js) — 은
+// 서명된 쿠키 sp(site/api.js의 passOk, D1 읽기 없음)가 있어야 하고, 없으면 403 {error:'pass'}. 카탈로그·index.html·글꼴·그림·음악은 그대로 열려 있다(둘러보기).
+// PAYWALL이 없으면(기본) 아래 관문 코드는 아무것도 하지 않는다.
 // 바인딩: BOOKS(R2). 후기 API(site/api.js + D1)는 운영 그대로 붙인다(deploy 때 이어 붙임).
 
 const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'";
 const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json; charset=utf-8', css: 'text/css; charset=utf-8',
   webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', svg: 'image/svg+xml', woff2: 'font/woff2', woff: 'font/woff', mp4: 'audio/mp4', m4a: 'audio/mp4', mp3: 'audio/mpeg', txt: 'text/plain; charset=utf-8' };
 const IMMUTABLE = 'public, max-age=31536000, immutable';
+const HELD = 'private, no-store';   // 이용권이 있어야 받는 답: 브라우저·중간 캐시에 남지 않게(끝난 뒤 캐시에서 꺼내 읽지 못하게). 엣지 캐시에도 넣지 않는다
 const BLOCKED = '<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>셈페르</title>'
   + '<body style="margin:0;font:16px/1.7 system-ui,sans-serif"><main style="max-width:30em;margin:22vh auto 0;padding:0 24px"><h1 style="font-size:20px">셈페르</h1>'
   + '<p>죄송합니다. 이 서비스는 지금 대한민국에서만 이용할 수 있어요. 책마다 저작권 보호 기간이 나라에 따라 달라서, 다른 나라에서는 아직 열어 두지 않았습니다.</p></main></body></html>';
@@ -49,6 +53,31 @@ async function verify(env, key, url) {
   const e = +url.searchParams.get('e'), s = url.searchParams.get('s') || '';
   if (!e || e < Date.now() / 1000) return false;
   return same(s, await hmac(env, `${key}:${e}`));
+}
+
+// 이용권 관문이 가리는 것. 책 데이터 = 경로 book-<id>.js(build_packages.py가 index.html의 <script src="book-…">에서 고른 파일)
+const isBookData = (path) => /^book-[\w-]+\.js$/.test(path);
+// 지금 배포에서 이용권 없이 열려 있는 .js(책 데이터가 아닌 것 = 카탈로그)의 내용 주소들. paths 색인에서 뽑아 배포가 바뀔 때만 다시 만든다
+let OPEN = { rel: '', keys: new Set() };
+async function openJS(env) {
+  const rel = await current(env);
+  if (rel && OPEN.rel !== rel) {
+    const map = await paths(env, rel);
+    if (map) OPEN = { rel, keys: new Set(Object.entries(map).filter(([p]) => p.endsWith('.js') && !isBookData(p)).map(([, e]) => e[0])) };
+  }
+  return OPEN.keys;
+}
+// 지금 배포의 색인에 없는 .js는 잠그되, 지난 배포의 카탈로그만은 열어 둔다(배포가 바뀌는 30초 사이·저장해 둔 옛 앱 틀이 부른다: 잠그면 홈이 빈다).
+// 내용 주소만으로는 알 수 없어 첫머리(build_packages.py가 카탈로그에 쓰는 주석)로 가린다. 책 파일은 '/* 『제목』 원고 데이터'로 시작한다
+const CATALOG = /^\/\*[^\n]*카탈로그\(build_packages\.py/;
+const sniffed = new Map();
+async function oldCatalog(env, key) {
+  if (sniffed.has(key)) return sniffed.get(key);
+  const o = await env.BOOKS.get(key, { range: { offset: 0, length: 96 } });
+  const v = !!o && CATALOG.test(await o.text());
+  if (sniffed.size > 256) sniffed.clear();
+  sniffed.set(key, v);
+  return v;
 }
 
 function headers(ext, hash, cc) {
@@ -94,16 +123,26 @@ async function serveObject(req, env, ctx, key, size, cc, cacheKey) {
   return res;
 }
 
-async function handle(req, env, ctx, url) {
+async function handle(req, env, ctx, url, qa) {
   const p = url.pathname;
+  // 이용권 관문: 점검 열쇠(X-QA-Key)는 건너뛴다. 관문 코드(api.js)가 붙지 않은 채 PAYWALL만 켜지면 잠근 채로 둔다
+  const paid = env.PAYWALL === '1';
+  const locked = async () => !qa && !(typeof passOk === 'function' && (await passOk(req, env)));
+  const deny = () => json({ error: 'pass' }, 403);
   // ① 내용 주소 파일
   let m = /^\/(f\/[0-9a-f]{32}\.[a-z0-9]+)$/.exec(p);
   if (m) {
     const key = m[1];
     if (env.SIGN_KEY && !(await verify(env, key, url))) return text('서명이 없거나 지났어요.', 403);
+    // 이용권 관문: 지금 배포의 열린 .js(카탈로그)가 아닌 .js는 책 데이터로 본다(지난 배포의 책 데이터도 잠긴다). 캐시를 보기 전에 가린다
+    let held = false;
+    if (paid && key.endsWith('.js') && !(await openJS(env)).has(key)) {
+      if (!(await locked())) held = true;
+      else if (!(await oldCatalog(env, key))) return deny();
+    }
     // R2 읽기(Class B)를 아낀다: 304는 열쇠 속 해시로 바로, Range 없는 GET은 엣지 캐시를 먼저 본 뒤에만 R2로
-    const ck = new Request(url.origin + '/' + key);
-    if (!req.headers.has('Range') && !req.headers.has('If-None-Match') && req.method === 'GET' && typeof caches !== 'undefined') {
+    const ck = held ? null : new Request(url.origin + '/' + key);
+    if (ck && !req.headers.has('Range') && !req.headers.has('If-None-Match') && req.method === 'GET' && typeof caches !== 'undefined') {
       const hit = await caches.default.match(ck);
       if (hit) { const h = headers(key.split('.').pop(), key.slice(2, 34), IMMUTABLE); h.set('X-Src', 'cache'); return new Response(hit.body, { status: 200, headers: h }); }
     }
@@ -113,7 +152,7 @@ async function handle(req, env, ctx, url) {
       if (!head) return text('찾는 쪽이 없어요.', 404);
       size = head.size;
     }
-    return (await serveObject(req, env, ctx, key, size, IMMUTABLE, ck)) || text('찾는 쪽이 없어요.', 404);
+    return (await serveObject(req, env, ctx, key, size, held ? HELD : IMMUTABLE, ck)) || text('찾는 쪽이 없어요.', 404);
   }
   // ② API: 카탈로그 · 책 목록
   if (p === '/api/release' || p === '/api/catalog') {
@@ -123,6 +162,7 @@ async function handle(req, env, ctx, url) {
   }
   m = /^\/api\/books\/([\w-]+)$/.exec(p);
   if (m) {
+    if (paid && (await locked())) return deny();   // 이용권 관문: 내려받기(서비스 워커)가 받는 책 파일 목록
     const rel = await current(env); const r = rel && (await release(env, rel));
     const b = r && r.books.find((x) => x.id === m[1]);
     if (!b) return json({ error: 'book' }, 404);
@@ -135,7 +175,7 @@ async function handle(req, env, ctx, url) {
       for (const [path, [key, size]] of Object.entries(man.files)) files[path] = [key, size, await signed(env, key)];
       return json({ ...man, files, signedUntil: Math.floor(Date.now() / 1000) + 3600 }, 200, 'private, no-store');
     }
-    return json(man, 200, ver === b.ver ? 'private, max-age=60' : 'private, max-age=31536000, immutable');
+    return json(man, 200, paid ? HELD : ver === b.ver ? 'private, max-age=60' : 'private, max-age=31536000, immutable');
   }
   if (p.startsWith('/api/')) return null;   // 후기 API 등은 운영 코드가 맡는다
   // ③ 서비스 워커(앱 껍데기와 같은 곳에서 내준다)
@@ -148,16 +188,18 @@ async function handle(req, env, ctx, url) {
   let path;
   try { path = decodeURIComponent(p).replace(/^\/+/, ''); } catch { path = ''; }
   if (path === '' || path === 'index') path = 'index.html';
+  const held = paid && isBookData(path);   // 이용권 관문: 책 데이터를 옛 경로로 부를 때
+  if (held && (await locked())) return deny();
   const rel = await current(env); const map = rel && (await paths(env, rel));
   const e = map && map[path];
   if (!e) return text('찾는 쪽이 없어요.', 404);
   const [key, size] = e;
   if (env.SIGN_KEY && /^music\//.test(path)) return text('서명된 주소로만 받을 수 있어요.', 403);   // 유료 책을 흉내 낼 때: 음악은 /f/ 서명 주소로만
-  const cc = path === 'index.html' ? 'private, no-cache'
+  const cc = held ? HELD : path === 'index.html' ? 'private, no-cache'
     : /^(img|music|fonts)\//.test(path) ? 'public, max-age=86400, stale-while-revalidate=604800'
     : 'private, max-age=300, must-revalidate';
   // 경로는 배포마다 내용이 바뀔 수 있으니 엣지 캐시 열쇠는 경로가 아니라 내용 주소로 둔다(옛 내용이 섞이지 않음)
-  return serveObject(req, env, ctx, key, size, cc, new Request(url.origin + '/' + key));
+  return serveObject(req, env, ctx, key, size, cc, held ? null : new Request(url.origin + '/' + key));
 }
 
 export default {
@@ -180,7 +222,7 @@ export default {
       return url.pathname.startsWith('/api/') && typeof api === 'function' ? api(req, env, url) : text('method', 405, { Allow: 'GET, HEAD' });
     }
     try {
-      const r = await handle(req, env, ctx, url);
+      const r = await handle(req, env, ctx, url, qa);
       if (r) return r;
       if (typeof api === 'function') return await api(req, env, url);
       return json({ error: 'not found' }, 404);

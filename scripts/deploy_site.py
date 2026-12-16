@@ -12,6 +12,12 @@
   python3 scripts/deploy_site.py --dry      # 무엇을 올릴지만 보기
   python3 scripts/deploy_site.py --qa       # 점검용 미리보기 주소에만 배포(운영 주소는 그대로)
   python3 scripts/deploy_site.py --prune    # 배포 뒤, 지금 쓰지 않는 옛 파일 조각을 D1에서 지움
+  python3 scripts/deploy_site.py --paywall on|off   # 이용권 관문(월정액 대비)을 켜고 끈다. 없으면 지금 값 그대로(처음에는 꺼짐). --qa와 함께 쓰면 미리보기만
+
+이용권(12-16, site/api.js의 /api/pass… · site/r2/worker.js의 관문 · 표는 schema.sql의 pass_*): 배포할 때마다 표를 만들고(IF NOT EXISTS),
+  쿠키 서명 열쇠 PASS_KEY는 SALT처럼 Pages 비밀값으로 처음 한 번만 만든다. 운영 열쇠 ADMIN_KEY(머리 X-Admin, scripts/pass_admin.py)는 점검 열쇠처럼
+  R2의 _meta/admin-key(서버가 내주지 않는 곳)에 하나만 두고 build/admin_key(600)에 받아 둔다 — 세션마다 새로 만들지 않게. 값은 화면에 찍지 않는다.
+  관문은 Pages 환경 변수 PAYWALL='1'일 때만 잠근다(--paywall on). 켜면 이용권이 없는 기기는 책 본문을 받지 못하니, 앱과 결제가 준비된 뒤에만 켠다.
 
 왜 이렇게 하나: 이 작업 환경의 프록시가 api.cloudflare.com으로 가는 Authorization 머리를 계정 토큰으로 바꿔 끼워,
 Pages 정적 파일 올리기(업로드용 JWT)가 막힌다(오류 8000013). 그래서
@@ -271,9 +277,9 @@ def r2_get(key):
         if e.code == 404: return None
         raise
 
-def shared_qa_key(qa_file):
-    """점검 열쇠는 세션마다 새로 만들면 서로의 열쇠를 무효로 만든다 → R2의 _qa/key(서버가 내주지 않는 곳)에 하나만 두고 모두 같이 쓴다."""
-    req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/_qa/key', headers={'Authorization': 'Bearer proxy-injected'})
+def shared_key(name, file, what='점검 열쇠'):
+    """세션끼리 같이 쓰는 열쇠: R2의 <name>(서버가 내주지 않는 곳)에 하나만 둔다. 없으면 file의 값(없으면 새 값)을 올린다."""
+    req = urllib.request.Request(f'{API}/r2/buckets/{BUCKET}/objects/{name}', headers={'Authorization': 'Bearer proxy-injected'})
     try:
         with urllib.request.urlopen(req, context=ctx, timeout=60) as r:
             k = r.read().decode().strip()
@@ -281,12 +287,39 @@ def shared_qa_key(qa_file):
             return k
     except urllib.error.HTTPError as e:
         if e.code != 404:
-            raise SystemExit(f'점검 열쇠 읽기 실패: {e}')
-    k = open(qa_file).read().strip() if os.path.exists(qa_file) else secrets.token_hex(24)
-    os.makedirs(os.path.dirname(qa_file), exist_ok=True)
-    open(qa_file, 'w').write(k)
-    r2_put('_qa/key', qa_file)
+            raise SystemExit(f'{what} 읽기 실패: {e}')
+    k = open(file).read().strip() if os.path.exists(file) else secrets.token_hex(24)
+    keep_key(file, k)
+    r2_put(name, file)
     return k
+
+
+def keep_key(file, k):
+    """열쇠를 build/ 아래(커밋하지 않는 곳)에 나만 읽게(600) 적어 둔다."""
+    os.makedirs(os.path.dirname(file), exist_ok=True)
+    with open(os.open(file, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600), 'w') as fh:
+        fh.write(k)
+    os.chmod(file, 0o600)
+
+
+def shared_qa_key(qa_file):
+    """점검 열쇠는 세션마다 새로 만들면 서로의 열쇠를 무효로 만든다 → R2의 _qa/key(서버가 내주지 않는 곳)에 하나만 두고 모두 같이 쓴다."""
+    return shared_key('_qa/key', qa_file)
+
+
+def paywall_arg():
+    """--paywall on|off → '1'|'0'. 옵션이 없으면 None(지금 값을 건드리지 않는다)."""
+    if '--paywall' not in sys.argv:
+        return None
+    v = (sys.argv + [''])[sys.argv.index('--paywall') + 1]
+    if v not in ('on', 'off'):
+        raise SystemExit('--paywall on 또는 --paywall off')
+    return '1' if v == 'on' else '0'
+
+
+def walled(c):
+    """이 환경(production·preview)의 이용권 관문이 켜져 있는가(PAYWALL='1')."""
+    return ((c.get('env_vars') or {}).get('PAYWALL') or {}).get('value') == '1'
 
 
 def gate():
@@ -298,6 +331,7 @@ def gate():
 
 
 def main_r2():
+    paywall = paywall_arg()
     guard()
     gate()
     if BRANCH == 'main' and not DRY:
@@ -351,6 +385,9 @@ def main_r2():
     cur_key = 'current.json' if BRANCH == 'main' else 'current-qa.json'
     qa_file = f'{R}/build/qa_key'
     qa_key = shared_qa_key(qa_file)
+    admin_file = f'{R}/build/admin_key'
+    admin_key = shared_key('_meta/admin-key', admin_file, '운영 열쇠')   # 이용권 운영(코드 만들기·끝내기)
+    wall_env = 'production' if BRANCH == 'main' else 'preview'            # --paywall이 바꾸는 곳: 지금 배포하는 쪽만
     # 프로젝트 설정은 바꾼 직후 잠깐 빈 채로 읽힐 때가 있다(12-12 호손 세션: env_vars []). 빈 채로 읽고 SALT를 새로 만들면
     # 후기 기기 토큰 해시가 모두 바뀐다(자기 후기 지우기·횟수 제한이 깨짐) → 여러 번 읽고, SALT를 둔 적이 있으면(R2 _meta/salt-set) 절대 새로 만들지 않는다.
     salt_was_set = r2_get('_meta/salt-set') is not None
@@ -365,11 +402,15 @@ def main_r2():
         cur = (proj.get('deployment_configs') or {}).get(env) or {}
         if salt_was_set and not (cur.get('env_vars') or {}).get('SALT'):
             raise SystemExit(f'프로젝트 설정({env})에 SALT가 안 보임: 바꾼 직후라 늦게 읽힌 것일 수 있다. 1분 뒤 다시 돌린다(SALT는 새로 만들지 않음).')
-        ev = {'QA_KEY': {'type': 'secret_text', 'value': qa_key}}
+        ev = {'QA_KEY': {'type': 'secret_text', 'value': qa_key}, 'ADMIN_KEY': {'type': 'secret_text', 'value': admin_key}}
         if not (cur.get('env_vars') or {}).get('SALT'):
             ev['SALT'] = {'type': 'secret_text', 'value': secrets.token_hex(24)}
+        if not (cur.get('env_vars') or {}).get('PASS_KEY'):   # 이용권 쿠키 서명 열쇠: 처음 한 번만(바꾸면 나눠 준 쿠키가 모두 무효 → 앱이 /api/pass를 다시 불러 새로 받는다)
+            ev['PASS_KEY'] = {'type': 'secret_text', 'value': secrets.token_hex(32)}
         if env == 'preview':
             ev['CURRENT'] = {'type': 'plain_text', 'value': 'current-qa.json'}
+        if paywall is not None and env == wall_env:
+            ev['PAYWALL'] = {'type': 'plain_text', 'value': paywall}
         cfg[env] = {'compatibility_date': '2026-11-01', 'compatibility_flags': ['nodejs_compat'],
                     'd1_databases': {**{k: {'id': v['id']} for k, v in (cur.get('d1_databases') or {}).items()}, 'DB': {'id': REVIEWS_DB}},
                     'r2_buckets': {'BOOKS': {'name': BUCKET}}, 'env_vars': ev}
@@ -377,8 +418,9 @@ def main_r2():
     # 설정이 이미 다 있으면 PATCH를 건너뛰고, 서버 코드(api.js + r2/worker.js)가 지난번과 같으면 서버 배포도 건너뛴다.
     def has_all(c, env):
         ev = c.get('env_vars') or {}
-        return ({'SALT', 'QA_KEY'} <= set(ev) and (env != 'preview' or (ev.get('CURRENT') or {}).get('value') == 'current-qa.json')
-                and (c.get('r2_buckets') or {}).get('BOOKS', {}).get('name') == BUCKET and (c.get('d1_databases') or {}).get('DB', {}).get('id') == REVIEWS_DB)
+        return ({'SALT', 'QA_KEY', 'PASS_KEY', 'ADMIN_KEY'} <= set(ev) and (env != 'preview' or (ev.get('CURRENT') or {}).get('value') == 'current-qa.json')
+                and (c.get('r2_buckets') or {}).get('BOOKS', {}).get('name') == BUCKET and (c.get('d1_databases') or {}).get('DB', {}).get('id') == REVIEWS_DB
+                and (paywall is None or env != wall_env or walled(c) == (paywall == '1')))   # 관문을 바꾸면 설정 PATCH + 서버 배포(환경 변수는 새 배포부터 쓰인다)
     need_patch = '--force-config' in sys.argv or not all(has_all((proj.get('deployment_configs') or {}).get(e) or {}, e) for e in ('production', 'preview'))
     if not need_patch:
         print('프로젝트 설정: 바뀐 것 없음(PATCH 건너뜀)')
@@ -388,8 +430,9 @@ def main_r2():
     for t in range(8 if need_patch else 0):   # 바꾼 직후에는 빈 채로 읽힐 수 있어 몇 번 다시 읽는다
         after = call('GET', f'/pages/projects/{PROJECT}')['deployment_configs']
         bad = [env for env in ('production', 'preview')
-               if not {'SALT', 'QA_KEY'} <= set(after[env].get('env_vars') or {})
-               or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET]
+               if not {'SALT', 'QA_KEY', 'PASS_KEY', 'ADMIN_KEY'} <= set(after[env].get('env_vars') or {})
+               or (after[env].get('r2_buckets') or {}).get('BOOKS', {}).get('name') != BUCKET
+               or (paywall is not None and env == wall_env and walled(after[env]) != (paywall == '1'))]
         if not bad:
             break
         time.sleep(5)
@@ -406,6 +449,11 @@ def main_r2():
     os.makedirs(os.path.dirname(qa_file), exist_ok=True)
     open(qa_file, 'w').write(qa_key)
     os.chmod(qa_file, 0o600)
+    keep_key(admin_file, admin_key)
+    on = {e: walled((after or {}).get(e) or {}) for e in ('production', 'preview')}
+    print(f'이용권 관문(PAYWALL): 운영 {"켜짐" if on["production"] else "꺼짐"} · 미리보기 {"켜짐" if on["preview"] else "꺼짐"}'
+          + (' — 켜진 쪽은 이용권(쿠키 sp)이 없는 기기에 책 본문을 내주지 않는다' if any(on.values()) else '')
+          + f'. 운영 열쇠(X-Admin)는 {os.path.relpath(admin_file, R)} (값은 찍지 않음, scripts/pass_admin.py가 읽는다)')
     # 후기·랭킹 표(schema.sql: IF NOT EXISTS라 몇 번 돌려도 같다)와 서비스 워커(내려받기·오프라인 읽기, 운영 배포에서만 — QA 판이 운영 sw.js를 바꾸지 않게)
     for st in [x.strip() for x in re.sub(r'--[^\n]*', '', open(f'{R}/schema.sql', encoding='utf-8').read()).split(';') if x.strip()]:
         q(REVIEWS_DB, st)

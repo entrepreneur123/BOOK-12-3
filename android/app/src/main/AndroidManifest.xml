@@ -3,6 +3,15 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <!-- 연결이 돌아오면 스스로 다시 열기, 모바일 데이터에서는 책 저장을 Wi-Fi까지 미루기(묻는 창 없는 일반 권한) -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 읽어주기: 화면이 꺼지거나 앱이 뒤로 가도 계속 읽는다(미디어 재생 포그라운드 서비스 + 알림 + 읽는 동안만 CPU 깨워 두기) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- 안드로이드 11+: 기기의 글자 읽어주기(TTS) 엔진을 찾으려면 밝혀 두어야 한다 -->
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
     <application
         android:label="@string/app_name"
         android:icon="@mipmap/ic_launcher"
@@ -23,5 +32,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- 읽어주기 알림과 뒤에서 버티기(말하기는 Tts) -->
+        <service
+            android:name=".TtsService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
     </application>
 </manifest>

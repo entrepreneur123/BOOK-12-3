@@ -2,6 +2,8 @@
    - 앱 껍데기(index.html·글꼴)는 'shell' 캐시: index.html은 네트워크 먼저(새 배포 반영), 끊기거나 3초 넘게 느리면 캐시.
    - 책 내려받기: 페이지가 postMessage({type:'download', id})를 보내면 /api/books/<id> 목록대로 모든 파일을 /f/<열쇠>에서 받아
      내용 해시(열쇠 앞 32자 = sha256)를 확인한 뒤 원래 경로(img/…·music/…·book-*.js)로 'books' 캐시에 넣는다. 진행은 {type:'progress'}로 알린다.
+     12-16 저녁(내려받아야 읽기): 글·그림(음악이 아닌 파일)을 먼저 다 받으면 그 책은 읽을 수 있다 → 기록에 part:1(음악이 남음)을 달아 두고 {type:'core'}를 알린 뒤
+     음악을 이어 받는다. {core:true}로 부르면(모바일 데이터) 글·그림까지만 받고 끝낸다. 'list'는 그런 책을 core:true로 알린다.
    - 지우기: {type:'remove', id} — 다른 내려받은 책도 쓰는 파일(같은 음악 등)은 남긴다.
    - 음악은 Range 요청으로 오므로 캐시의 파일에서 206 조각을 잘라 준다(오프라인 재생·건너뛰기).
    - 내려받지 않은 그림·글꼴은 네트워크 먼저(브라우저 HTTP 캐시를 거침) → 끊기면 'rt'·'shell' 캐시(음악 제외, 최근 300개).
@@ -23,26 +25,37 @@ const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart
 const BOOK = (id) => abs(`__books/${id}.json`), PART = (id) => abs(`__part/${id}.json`);
 const running = new Set();   // 이 워커가 지금 받는 책(워커가 새로 뜨면 비어 있다)
 const halt = new Set();      // 앱이 멈추라고 한 책(받는 중에 모바일 데이터로 바뀜 등): 받던 파일까지만 하고 멈춘다. 받은 파일은 남아 다음에 이어 받는다
+const aborts = new Map();    // 받는 책 → 그 일의 AbortController(같은 책을 새로 청하면 받던 일을 바로 끊고 새 청으로 잇는다)
 
-async function download(id, port, lite) {
+async function download(id, port, lite, coreOnly) {
   const say = (m) => port ? port.postMessage(m) : null;
   running.add(id);   // 기록을 쓰기 전에: 그 사이 'list'가 이 책을 받다 만 것(part)으로 알리지 않게
   halt.delete(id);
+  const ac = new AbortController(); aborts.set(id, ac);
   try {
-    const res = await fetch(abs(`api/books/${id}`), { cache: 'no-store' });
-    if (!res.ok) throw new Error('목록 ' + res.status);
+    const res = await fetch(abs(`api/books/${id}`), { cache: 'no-store', signal: ac.signal });
+    if (!res.ok) {
+      // 403이고 본문이 {error:'pass'}일 때만 이용권 탓(서버가 책 글을 내주지 않는다). 다른 403(방화벽 등)을 이용권 안내로 잘못 알리지 않는다
+      let pass = false;
+      if (res.status === 403) try { pass = (await res.json()).error === 'pass'; } catch (_) {}
+      throw new Error(pass ? 'pass' : '목록 ' + res.status);
+    }
     const man = await res.json();
     const cache = await caches.open(BOOKS), meta = await caches.open(META);
     await meta.put(PART(id), new Response(JSON.stringify({ id, data: man.data, files: man.files })));
-    return await fetchAll(id, man, cache, meta, say, lite);
-  } finally { running.delete(id); halt.delete(id); }
+    return await fetchAll(id, man, cache, meta, say, lite, coreOnly, ac.signal);
+  } catch (err) { throw halt.has(id) ? new Error('stopped') : err; }
+  finally { running.delete(id); halt.delete(id); if (aborts.get(id) === ac) aborts.delete(id); }
 }
 
-async function fetchAll(id, man, cache, meta, say, lite) {
+async function fetchAll(id, man, cache, meta, say, lite, coreOnly, signal) {
   const list = Object.entries(man.files);
-  const total = list.reduce((s, [, f]) => s + f[1], 0);
-  let done = 0, got = 0, skipped = 0, fail = null;
-  const queue = list.slice();
+  const isMusic = (p) => p.startsWith('music/');
+  const sum = (l) => l.reduce((s, [, f]) => s + f[1], 0);
+  const core = list.filter(([p]) => !isMusic(p)), music = list.filter(([p]) => isMusic(p));
+  const total = sum(list), ctotal = sum(core);
+  let done = 0, got = 0, skipped = 0, fail = null, queue = [];
+  const tell = () => say({ type: 'progress', id, done, total, ctotal });
   async function one() {
     for (;;) {
       if (fail) return;
@@ -51,31 +64,41 @@ async function fetchAll(id, man, cache, meta, say, lite) {
       try {
       const [path, [key, size, url]] = it;
       const have = await cache.match(abs(path));
-      if (have && have.headers.get('ETag') === `"${key.slice(2, 34)}"`) { skipped++; done += size; say({ type: 'progress', id, done, total }); continue; }
-      const r = await fetch(abs(url ? url.replace(/^\//, '') : key), { cache: 'no-store' });
+      if (have && have.headers.get('ETag') === `"${key.slice(2, 34)}"`) { skipped++; done += size; tell(); continue; }
+      const r = await fetch(abs(url ? url.replace(/^\//, '') : key), { cache: 'no-store', signal });
       if (!r.ok) throw new Error(path + ' ' + r.status);
       const buf = await r.arrayBuffer();
       if (buf.byteLength !== size || hex(await crypto.subtle.digest('SHA-256', buf)).slice(0, 32) !== key.slice(2, 34)) throw new Error('내용이 달라요: ' + path);
       const h = new Headers(r.headers); h.delete('X-Src');
       await cache.put(abs(path), new Response(buf, { status: 200, headers: h }));
-      got++; done += size; say({ type: 'progress', id, done, total });
+      got++; done += size; tell();
       } catch (err) { fail = fail || err; return; }
     }
   }
   // 동시에 넷(읽는 동안 조용히 담을 때는 둘: 읽고 있는 장의 그림·음악이 밀리지 않게). 하나가 실패하면 나머지도 받던 파일까지만 하고 멈춘다
-  await Promise.all(lite ? [one(), one()] : [one(), one(), one(), one()]);
-  if (fail) throw fail;
-  // 책 데이터는 앱이 내용 주소(/f/<열쇠>)로 부르므로 그 주소로도 담는다(끊긴 채로 책을 열 수 있게)
-  const dk = man.files[man.data] && man.files[man.data][0];
-  if (dk) { const d = await cache.match(abs(man.data)); if (d) await cache.put(abs(dk), d); }
-  const prev = await meta.match(BOOK(id));
-  await meta.put(BOOK(id), new Response(JSON.stringify({ id, ver: man.ver, data: man.data, files: man.files, at: Date.now() })));
-  await meta.delete(PART(id));
-  if (prev) {   // 새 판에 없는 옛 파일 지우기
-    const old = await prev.json(), keep = await usedPaths([]);
-    for (const u of fileUrls(old)) if (!keep.has(u)) await cache.delete(u);
-  }
-  return { id, ver: man.ver, files: list.length, bytes: total, fetched: got, skipped };
+  const run = async (items) => { queue = items.slice(); await Promise.all(lite ? [one(), one()] : [one(), one(), one(), one()]); if (fail) throw fail; };
+  /* 기록 남기기. part = 음악이 아직 남았는가(글·그림은 다 있어 읽을 수 있다). 받다 만 기록(__part)은 다 받았을 때만 지운다 */
+  const commit = async (part) => {
+    // 책 데이터는 앱이 내용 주소(/f/<열쇠>)로 부르므로 그 주소로도 담는다(끊긴 채로 책을 열 수 있게)
+    const dk = man.files[man.data] && man.files[man.data][0];
+    if (dk) { const d = await cache.match(abs(man.data)); if (d) await cache.put(abs(dk), d); }
+    const prev = await meta.match(BOOK(id));
+    await meta.put(BOOK(id), new Response(JSON.stringify({ id, ver: man.ver, data: man.data, files: man.files, at: Date.now(), ...(part ? { part: 1 } : {}) })));
+    if (!part) await meta.delete(PART(id));
+    if (prev) {   // 새 판에 없는 옛 파일 지우기
+      const old = await prev.json();
+      if (old.ver !== man.ver) { const keep = await usedPaths([]); for (const u of fileUrls(old)) if (!keep.has(u)) await cache.delete(u); }
+    }
+  };
+  const out = (o) => ({ id, ver: man.ver, files: list.length, bytes: total, fetched: got, skipped, ...o });
+  await run(core);   // ① 글·그림: 여기까지 받으면 읽을 수 있다
+  if (!music.length) { await commit(false); return out({}); }
+  await commit(true);
+  say({ type: 'core', id, ver: man.ver });
+  if (coreOnly) return out({ core: true });
+  await run(music);  // ② 음악
+  await commit(false);
+  return out({});
 }
 
 /* 내려받은 책 하나가 캐시에 둔 주소들: 원래 경로들 + 책 데이터의 내용 주소 */
@@ -120,7 +143,7 @@ async function listDownloaded() {
     if (!part && !isBook(req.url)) continue;
     const o = await (await meta.match(req)).json();
     if (part) { if (!running.has(o.id)) out.push({ id: o.id, part: true }); continue; }   // 받다 만 책: 앱이 이어 받거나 drop
-    out.push({ id: o.id, ver: o.ver, files: Object.keys(o.files).length });
+    out.push({ id: o.id, ver: o.ver, files: Object.keys(o.files).length, ...(o.part ? { core: true } : {}) });   // core: 글·그림만 있음(음악이 남음)
   }
   return out;
 }
@@ -135,9 +158,13 @@ function lock(id, fn) {
 
 self.addEventListener('message', (e) => {
   const d = e.data || {}, port = e.ports && e.ports[0];
-  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port, d.lite)) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
+  /* 같은 책을 다시 청하면(받는 중에 앱을 새로 고침 → 다시 ‘읽기’) 받던 일을 바로 끊는다: 앞의 일이 음악까지 다 받기를 기다리지 않고,
+     새 청이 받은 파일은 건너뛰며 이어 받아 글·그림이 다 있으면 곧바로 알린다. 끊긴 일은 'stopped'로 끝난다 */
+  if (d.type === 'download' && running.has(d.id)) { halt.add(d.id); const a = aborts.get(d.id); if (a) a.abort(); }
+  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port, d.lite, d.core)) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
     : d.type === 'drop' ? lock(d.id, () => running.has(d.id) ? 0 : dropPart(d.id)) : d.type === 'list' ? listDownloaded()
-    : d.type === 'stop' ? Promise.resolve(running.has(d.id) ? (halt.add(d.id), 1) : 0) : null;   // stop은 차례를 기다리지 않는다(받는 일이 끝나기를 기다리면 뜻이 없다)
+    : d.type === 'stop' ? Promise.resolve(running.has(d.id) ? (halt.add(d.id), 1) : 0)   // stop은 차례를 기다리지 않는다(받는 일이 끝나기를 기다리면 뜻이 없다)
+    : d.type === 'ver' ? Promise.resolve(2) : null;   // ver: 이 워커가 아는 내려받기 방식(2 = 글·그림 먼저, 음악은 뒤에). 옛 워커는 답하지 않는다
   if (!job) return;
   const hb = port && setInterval(() => port.postMessage({ type: 'alive' }), 2e4);   // 큰 파일 하나를 오래 받거나 차례를 기다려도 앱이 워커가 살아 있음을 안다
   e.waitUntil(job.then((r) => port && port.postMessage({ type: 'done', result: r }), (err) => port && port.postMessage({ type: 'error', error: String(err && err.message || err) }))

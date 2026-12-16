@@ -11,6 +11,9 @@ from PIL import Image
 d = sys.argv[1]
 meta = json.load(open(os.path.join(d, 'frames.json')))
 F, segs, W, H = meta['frames'], meta['segs'], meta['W'], meta['H']
+# 화면 송출 프레임은 가끔 찍힌 순서와 다르게 도착한다(12-16: 464번이 463번보다 50ms 먼저 찍혔는데 뒤에 옴 → 없는 번쩍임으로 잡힘).
+# 찍힌 시각(metadata.timestamp) 순으로 세운 뒤에 본다. 같은 시각이면 도착한 순서 그대로.
+F = sorted(F, key=lambda f: f['t'])
 GX, GY = 6, 8
 lum, tstd, ts = [], [], []
 for f in F:

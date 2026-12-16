@@ -11,12 +11,123 @@ const clean = (s, max) => String(s ?? '').replace(/[\u0000-\u0008\u000b\u000c\u0
 const RANK = { t: 0, v: null }; // 랭킹 계산 결과(isolate마다 60초)
 const LIMIT = 8; // 기기 하나가 10분에 쓸 수 있는 글·답글 수
 
+/* ---- 이용권(12-16, 월정액 대비). PAYWALL='1'일 때만 잠근다 — 그 전에는 'open'(지금처럼 누구나 읽음)이고 GET /api/pass는 D1도 쿠키도 건드리지 않는다.
+   기기(X-Dev 해시, 후기와 같은 값)가 코드를 넣으면 D1(pass_codes, schema.sql)에 그 코드가 맡은 구간(start~until, ms)을 적는다. 기기의 끝 시각 = 쥔 코드들의 MAX(until).
+   확인된 기기에는 쿠키 sp=<기기 해시>.<끝>.<만료>.<HMAC>을 주고, 책 본문 요청(site/r2/worker.js의 관문)은 passOk()로 그 쿠키만 본다(D1 읽기 없음).
+   그래서 코드를 옮기거나 운영자가 끝낸 기기의 옛 쿠키는 만료(PASS_TTL, 길어야 끝 시각)까지는 통한다: 앱이 /api/pass를 다시 부르면 그때 지워진다.
+   비밀값(deploy_site.py가 만듦): PASS_KEY(쿠키 서명) · ADMIN_KEY(운영: 머리 X-Admin, scripts/pass_admin.py). ---- */
+const DAY = 864e5, MOVES = 3;                    // MOVES: 코드 하나를 다른 기기로 옮길 수 있는 횟수
+const ABC = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';   // 코드 글자: 헷갈리는 0·O·1·I·L을 뺀 31자
+const keyOk = (k) => typeof k === 'string' && k.length >= 32;
+const eqStr = (a, b) => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; };   // 걸린 시간으로 값이 새지 않게
+const passTTL = (env) => { const n = Math.floor(+env.PASS_TTL); return n > 0 ? n : 604800; };   // 앱이 이 답을 끊긴 채로 믿어도 되는 시간(초) = 쿠키 수명
+const passCode = (s) => { const c = String(s ?? '').slice(0, 64).toUpperCase().replace(/[\s-]/g, ''); return /^[2-9A-HJKMNP-Z]{12}$/.test(c) ? c : ''; };   // 소문자·빈칸·줄표는 받아 준다
+function newCode() {
+  let s = '';
+  while (s.length < 12) for (const x of crypto.getRandomValues(new Uint8Array(16))) if (x < 248 && s.length < 12) s += ABC[x % 31];   // 248 = 31×8: 치우침 없이
+  return s;
+}
+const PK = { k: '', v: null };   // 가져온 서명 열쇠(isolate마다 한 번)
+async function passSig(env, msg) {
+  if (PK.k !== env.PASS_KEY) { PK.v = await crypto.subtle.importKey('raw', new TextEncoder().encode(env.PASS_KEY), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); PK.k = env.PASS_KEY; }
+  const s = new Uint8Array(await crypto.subtle.sign('HMAC', PK.v, new TextEncoder().encode(msg)));
+  return btoa(String.fromCharCode(...s)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+// 관문이 부른다: 쿠키 sp의 서명이 맞고 만료 전인가. D1을 읽지 않는다
+async function passOk(req, env) {
+  if (!keyOk(env.PASS_KEY)) return false;
+  const m = /(?:^|;\s*)sp=([0-9a-f]{32}\.\d{1,15}\.(\d{1,15}))\.([\w-]{43})\s*(?:;|$)/.exec(req.headers.get('Cookie') || '');
+  return !!m && +m[2] > Date.now() && eqStr(m[3], await passSig(env, m[1]));
+}
+// 기기의 지금 상태를 답하고 쿠키를 맞춘다: 이용권이 있으면 새로 서명해 주고, 잠근 동안 없으면 지운다
+async function passReply(env, db, dev, now) {
+  const paid = env.PAYWALL === '1', ttl = passTTL(env);
+  const until = dev ? (await db.prepare('SELECT MAX(until) u FROM pass_codes WHERE dev=?').bind(dev).first('u')) || 0 : 0;
+  const r = J({ mode: paid ? 'paid' : 'open', ok: !paid || until > now, until, now, ttl: paid ? ttl : 86400 });
+  const tail = '; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=';
+  if (until > now && keyOk(env.PASS_KEY)) {
+    const msg = `${dev}.${until}.${Math.min(until, now + ttl * 1000)}`;
+    r.headers.append('Set-Cookie', `sp=${msg}.${await passSig(env, msg)}${tail}${Math.min(ttl, Math.ceil((until - now) / 1000))}`);
+  } else if (paid) r.headers.append('Set-Cookie', `sp=${tail}0`);
+  return r;
+}
+// /api/pass · /api/pass/redeem · 운영(/api/pass/codes · set · stat). 모르는 주소면 null(아래 후기 API가 예전처럼 답한다)
+async function pass(req, env, url, path, dev, salt) {
+  const db = env.DB, paid = env.PAYWALL === '1', now = Date.now(), get = req.method === 'GET', post = req.method === 'POST';
+  const admin = (get && path === 'pass/stat') || (post && (path === 'pass/codes' || path === 'pass/set'));
+  if (!admin && !(get && path === 'pass') && !(post && path === 'pass/redeem')) return null;
+  // 운영 열쇠가 없거나 틀리면 없는 주소처럼 답한다
+  if (admin && !(keyOk(env.ADMIN_KEY) && eqStr(req.headers.get('X-Admin') || '', env.ADMIN_KEY))) return J({ error: 'not-found' }, 404);
+  if (path === 'pass' && !paid) return J({ mode: 'open', ok: true, until: 0, now, ttl: 86400 });   // 열어 둔 동안: D1도 쿠키도 없음
+  if (!db) return J({ error: 'no-db' }, 503);
+  if (!admin && paid && !keyOk(env.PASS_KEY)) return J({ error: 'no-key' }, 503);
+  if (path === 'pass') return passReply(env, db, dev, now);
+  if (path === 'pass/stat') return J(await db.prepare('SELECT COUNT(*) codes, COUNT(dev) used, COUNT(DISTINCT CASE WHEN until>? THEN dev END) active FROM pass_codes').bind(now).first());   // active = 지금 이용권이 있는 기기 수
+  const origin = req.headers.get('Origin');
+  if (origin && origin !== url.origin) return J({ error: 'origin' }, 403);
+  if (!admin && !dev) return J({ error: 'dev' }, 400);
+  if ((req.headers.get('Content-Type') || '').split(';')[0] !== 'application/json') return J({ error: 'type' }, 415);
+  let b;
+  try { b = JSON.parse((await req.text()).slice(0, 8000)); } catch { return J({ error: 'json' }, 400); }
+  if (!b || typeof b !== 'object') b = {};
+  if (path === 'pass/codes') {
+    const days = +b.days, n = +b.n;
+    if (!Number.isInteger(days) || days < 1 || days > 3660) return J({ error: 'days' }, 400);
+    if (!Number.isInteger(n) || n < 1 || n > 200) return J({ error: 'n' }, 400);
+    const { results } = await db.prepare('INSERT OR IGNORE INTO pass_codes(code,days,note,created) SELECT value,?1,?2,?3 FROM json_each(?4) RETURNING code')
+      .bind(days, clean(b.note, 80), now, JSON.stringify(Array.from({ length: n }, newCode))).all();
+    return J({ codes: results.map((x) => x.code) });
+  }
+  const code = passCode(b.code);
+  if (!code) return J({ error: 'code' }, 400);   // 모양부터 틀린 코드: D1을 읽지 않는다
+  if (path === 'pass/set') {
+    // 이 코드가 주는 끝 시각을 바꾼다(끝내기·늘리기). 아직 아무도 쓰지 않은 코드에는 끝 시각이 없다
+    const until = +b.until;
+    if (!Number.isInteger(until) || until < 0 || until > 1e14) return J({ error: 'until' }, 400);
+    const r = await db.prepare('UPDATE pass_codes SET until=?1,start=MIN(start,?1) WHERE code=?2 AND dev IS NOT NULL').bind(until, code).run();
+    if (r.meta.changes) return J({ ok: true });
+    return J({ error: (await db.prepare('SELECT 1 x FROM pass_codes WHERE code=?').bind(code).first()) ? 'unused' : 'code' }, 400);
+  }
+  // 코드 넣기. 맞히기 막기: 틀린 시도(pass_tries)를 기기·주소마다 10분에 묶는다(후기와 같은 한도)
+  const ip = await H(salt, 'i' + (req.headers.get('CF-Connecting-IP') || '')), t = now - 600000;
+  const n = await db.prepare('SELECT (SELECT COUNT(*) FROM pass_tries WHERE dev=?1 AND created>?3) d, (SELECT COUNT(*) FROM pass_tries WHERE ip=?2 AND created>?3) i').bind(dev, ip, t).first();
+  if (n.d >= LIMIT || n.i >= LIMIT * 4) return J({ error: 'slow' }, 429);
+  const miss = async (error, status) => {
+    await db.prepare('INSERT INTO pass_tries(dev,ip,created) VALUES(?,?,?)').bind(dev, ip, now).run();
+    if (Math.random() < 0.01) await db.prepare('DELETE FROM pass_tries WHERE created<?').bind(now - DAY).run();
+    return J({ error }, status);
+  };
+  const top = 'MAX(?2,COALESCE((SELECT MAX(until) FROM pass_codes WHERE dev=?1),0))';   // 구간의 시작: 이 기기의 이용권이 남았으면 그 끝에 잇고, 아니면 지금
+  for (let i = 0; ; i++) {   // 같은 코드를 여럿이 한꺼번에 넣으면 조건(dev·moves·until)이 어긋난다 → 다시 읽는다. 옮기기가 3번까지라 몇 번 안에 답이 정해진다
+    if (i > 5) return J({ error: 'busy' }, 503);
+    const c = await db.prepare('SELECT dev,start,until,moves FROM pass_codes WHERE code=?').bind(code).first();
+    if (!c) return miss('code', 400);
+    if (c.dev === dev) break;     // 이 기기가 이미 넣은 코드: 바뀌는 것 없음
+    if (!c.dev) {                 // 처음 쓰는 코드
+      const r = await db.prepare(`UPDATE pass_codes SET dev=?1,used=?2,start=${top},until=${top}+days*${DAY} WHERE code=?3 AND dev IS NULL`).bind(dev, now, code).run();
+      if (r.meta.changes) break;
+      continue;
+    }
+    // 다른 기기가 쓰던 코드: 이 코드에서 남은 시간만 이 기기로 옮긴다. 옛 기기에서 이 코드 뒤에 이어 둔 코드들은 그만큼 앞당긴다(옮겨서 시간이 늘지 않게)
+    const left = c.until - Math.max(now, c.start);
+    if (left <= 0) break;         // 다 쓴 코드: 옮길 시간이 없다
+    if (c.moves >= MOVES) return miss('moved', 409);
+    const r = await db.batch([
+      db.prepare('UPDATE pass_codes SET start=start-?1,until=until-?1 WHERE dev=?2 AND code<>?3 AND start>=?4 AND EXISTS(SELECT 1 FROM pass_codes WHERE code=?3 AND dev=?2 AND moves=?5 AND until=?4)').bind(left, c.dev, code, c.until, c.moves),
+      db.prepare(`UPDATE pass_codes SET dev=?1,moves=moves+1,start=${top},until=${top}+?3 WHERE code=?4 AND dev=?5 AND moves=?6 AND until=?7`).bind(dev, now, left, code, c.dev, c.moves, c.until),
+    ]);
+    if (r[1].meta.changes) break;
+  }
+  return passReply(env, db, dev, now);
+}
+
 async function api(req, env, url) {
   const db = env.DB, salt = env.SALT || '';
-  if (!db) return J({ error: 'no-db' }, 503);
   const tok = req.headers.get('X-Dev') || '';
   const dev = /^[A-Za-z0-9-]{16,64}$/.test(tok) ? await H(salt, 'd' + tok) : '';
   const path = url.pathname.slice(5);
+  if (path === 'pass' || path.startsWith('pass/')) { const r = await pass(req, env, url, path, dev, salt); if (r) return r; }
+  if (!db) return J({ error: 'no-db' }, 503);
   if (req.method === 'GET' && path === 'reviews') {
     const book = url.searchParams.get('book');
     if (!bookOk(book)) return J({ error: 'book' }, 400);

@@ -5,4 +5,11 @@
     <string name="offline">처음 한 번은 연결이 필요해요.\n연결되면 바로 다시 열게요.</string>
     <string name="retry">다시 시도</string>
     <string name="back_again">한 번 더 누르면 셈페르를 닫아요</string>
+    <!-- 읽어주기 알림 -->
+    <string name="tts_channel">읽어주기</string>
+    <string name="tts_prev">이전 문장</string>
+    <string name="tts_play">재생</string>
+    <string name="tts_pause">멈춤</string>
+    <string name="tts_next">다음 문장</string>
+    <string name="tts_close">닫기</string>
 </resources>
