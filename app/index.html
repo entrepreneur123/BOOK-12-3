@@ -1925,6 +1925,7 @@ const DL=(()=>{
   if(j&&e&&e.off){const p=pct(j);return`${offMark}<span class="svt">${j.ph==='music'?'음악을 받는 중':'새 판을 받는 중'} ${p}%</span>${bar(p)}`}
   if(e&&e.off&&e.mu)return`${offMark}<span class="svt">${cellHold()?'음악은 Wi-Fi에서 받아요':'음악을 아직 다 받지 못했어요'}</span><b>${cellHold()?'지금 받기':'이어 받기'}</b>`;
   if(e&&e.off)return`${offMark}<span class="svt">기기에 저장됨<small>연결 없이도 읽어요</small></span>`;
+  if(Pass.why())return`<span class="svt">이용권이 있으면 기기에 저장해 연결 없이도 읽어요</span>`;   /* 잠긴 동안: 저장을 권하지 않는다(눌러도 이용권 안내) */
   if(!can())return`<span class="svt">${e?'서재에 있어요':'읽기 시작하면 서재에 담겨요'}</span>${e?'':'<b>서재에 담기</b>'}`;
   const c=coreT(b),m=musT(b);
   return`<span class="svt">연결 없이 읽으려면${c?`<small>글·그림 ${c}${m?`, 음악 ${m}`:''}</small>`:''}</span><b>기기에 저장</b>`}
@@ -1972,8 +1973,10 @@ const DL=(()=>{
   if(Pass.why()&&Pass.why()!=='end'&&onl())await within(Pass.check(true),2500);
   if(Pass.why()){Pass.wall();return}
   if(u)ULJ=u;if(location.hash!==readHref(n,b))location.hash=readHref(n,b)}
- document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const a=e.target.closest('a[href^="#read-"]');if(!a)return;
-  const m=/^#read-([a-z][a-z0-9]*)-(\d+)$/.exec(a.getAttribute('href'));if(!m||!BOOKS[m[1]]||!Pass.why())return;e.preventDefault();open(m[1],+m[2],a.dataset.jump)},true);
+ document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const a=e.target.closest('a[href^="#read-"],a[href^="#end-"]');if(!a||!Pass.why())return;
+  const h=a.getAttribute('href'),m=/^#read-([a-z][a-z0-9]*)-(\d+)$/.exec(h),n=/^#end-([a-z][a-z0-9]*)/.exec(h);
+  if(m&&BOOKS[m[1]]){e.preventDefault();open(m[1],+m[2],a.dataset.jump)}
+  else if(n&&BOOKS[n[1]]){e.preventDefault();Pass.wall()}},true);   /* ‘책을 덮으며’·후기 모두 보기도 제자리에서 안내한다(화면을 잃지 않게) */
  /* 조용히 이어 받기: 기기에 저장한 책의 남은 음악과 새 판을, 한 권씩 차례로 */
  /* 새 판: 앱 틀이 아는 판과 다르고, 이번에 서버에서 맞춘 판도 아닐 때(열어 둔 앱 틀보다 서버가 새것이면 받은 판이 앱 틀의 판과 달라, 그대로 두면 연결이 바뀔 때마다 다시 받는다) */
  const due=id=>{const b=BOOKS[id],e=lib[id];return!!(b&&e&&e.off&&(e.mu||(b._ver&&e.off!==b._ver&&got[id]!==e.off)))};
@@ -2082,7 +2085,7 @@ const Pass=(()=>{
  /* 잠김이 바뀌면 보이는 화면을 맞춘다. 읽는 중에 잠기면 책 소개로 돌려보내고 까닭을 알린다 */
  function changed(){const y=why();
   if(y&&!reader.hidden&&B){if(PREVV==='book')history.back();else location.replace('#book-'+B.id);setTimeout(wall,400);return}   /* 책 소개에서 들어왔으면 그리로 돌아간다(같은 화면이 기록에 두 번 남지 않게) */
-  if(CURV==='shelf')renderShelf();else if(CURV==='book'&&B){if(!y&&B._src)route();else DL.upd(B.id)}   /* 소개 자료로 그린 책 소개(B가 아직 카탈로그 요약)는 풀리자마자 전체 데이터로 다시 그린다 */
+  if(CURV==='shelf')renderShelf();else if(CURV==='book'&&B){if(!y&&B._src){const sy=scrollY,id=B.id;route().then(()=>{if(CURV==='book'&&B&&B.id===id)scrollTo(0,sy)}).catch(()=>{})}else DL.upd(B.id)}   /* 소개 자료로 그린 책 소개(B가 아직 카탈로그 요약)는 풀리자마자 전체 데이터로 다시 그린다 */
   if(!y)DL.refresh()}
  function check(force){if(!live())return Promise.resolve(P);if(run)return run;if(!force&&P&&Date.now()-last<36e5&&!why())return Promise.resolve(P);
   const was=why(),n0=note();
@@ -2253,7 +2256,7 @@ async function route(){
  const mr=h.match(/^read-([a-z][a-z0-9]*)-(\d+)$/),mb=h.match(/^book-([a-z][a-z0-9]*)$/),me=h.match(/^end-([a-z][a-z0-9]*)(?:-(aft|cast))?$/);
  const m0=mr||mb||me;let bid=m0&&BOOKS[m0[1]]?m0[1]:null;
  /* 리더 주소는 바로 열린다(링크·새로 고침·홈의 ‘이어 읽기’). 이용권이 잠겨 있을 때만 책 소개로 돌려 거기서 안내한다 */
- if(mr&&bid){const y0=Pass.why();
+ if((mr||me)&&bid){const y0=Pass.why();
   if(Pass.unknown()||((y0==='stale'||y0==='clock')&&navigator.onLine!==false)){await Promise.race([Pass.check(true),new Promise(r=>setTimeout(r,2500))]);if(tk!==RTK)return}   /* 아직 모르거나 확인이 낡았으면 서버에 먼저 묻는다 */
   if(Pass.why()){try{history.replaceState(null,'','#book-'+bid)}catch(_){}
    await route();   /* 책 소개를 먼저 그린다(화면이 바뀌며 열린 시트를 닫으므로 안내는 그 뒤에) */
@@ -2262,8 +2265,10 @@ async function route(){
   let have=false;try{await need(bid);have=true}catch(_){}
   /* 유료 모드에서 이용권은 멀쩡한데 기기의 표(쿠키)만 사라졌으면 서버가 책을 내주지 않는다: 서버에 다시 물어 표를 되살리고 한 번만 더 받는다(연결 탓을 하는 틀린 안내를 내지 않게) */
   if(!have&&tk===RTK&&Pass.paid()&&!Pass.why()&&navigator.onLine!==false){await Pass.check(true);if(tk===RTK&&!Pass.why())try{await need(bid);have=true}catch(_){}}
+  /* 이용권 상태를 아직 모르는 채 못 받았으면(처음 온 기기가 책 주소로 바로 옴: 이용권 확인은 쉬는 틈에야 시작한다) 서버에 먼저 묻는다 — 열려 있으면 한 번 더 받고, 잠겨 있으면 아래에서 소개 자료로 그린다 */
+  else if(!have&&tk===RTK&&Pass.unknown()&&navigator.onLine!==false){await Promise.race([Pass.check(true),new Promise(r=>setTimeout(r,2500))]);if(tk===RTK&&!Pass.unknown()&&!Pass.why())try{await need(bid);have=true}catch(_){}}
   /* 이용권이 잠겨 책 데이터를 받지 못했어도 책 소개는 보여 준다(소개 자료로 그림). 읽기·목차를 누르면 그때 이용권을 안내한다(누름 가로채기) */
-  if(!have&&mb&&tk===RTK&&Pass.why())have=await needPre(bid);
+  if(!have&&mb&&tk===RTK&&(Pass.why()||BOOKS[bid].intro))have=await needPre(bid);   /* intro: 소개 자료로 이미 그린 책(이용권이 방금 풀렸는데 책 데이터를 못 받은 때에도 홈으로 튕기지 않는다) */
   if(!have){bid=null;if(tk===RTK)history.replaceState(null,'','#home');   /* 주소를 홈으로 돌려야 같은 링크를 다시 눌렀을 때 또 받는다 */
    /* 이용권이 없어 서버가 책을 내주지 않은 것이면(잠근 동안) 연결 탓을 하지 않고 이용권을 안내한다. 기기가 아는 상태가 낡았을 수 있으니 서버에 다시 묻는다 */
    if(Pass.why())setTimeout(Pass.wall,350);
@@ -2326,7 +2331,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('.tabs a,.top .lo
 /* 시험 도구(scripts/qa/flicker.js)가 지금 장을 읽는 창구: 읽기만 */
 Object.defineProperty(window,'__app',{value:Object.freeze({get cur(){return cur},get PAGES(){return PAGES}})});
 /* 미리 받기: 책으로 가는 링크에 손가락·마우스가 닿으면 그 책을, 쉬는 틈에 읽던 책과 대표 책을 */
-const preOf=e=>{const a=e.target.closest&&e.target.closest('a[href^="#book-"],a[href^="#read-"],a[href^="#end-"]'),m=a&&a.getAttribute('href').match(/^#(?:book|read|end)-([a-z][a-z0-9]*)/);if(m&&BOOKS[m[1]]&&BOOKS[m[1]]._src)need(m[1]).catch(()=>{})};
+const preOf=e=>{const a=e.target.closest&&e.target.closest('a[href^="#book-"],a[href^="#read-"],a[href^="#end-"]'),m=a&&a.getAttribute('href').match(/^#(?:book|read|end)-([a-z][a-z0-9]*)/);if(m&&BOOKS[m[1]]&&BOOKS[m[1]]._src&&!Pass.why())need(m[1]).catch(()=>{})};
 document.addEventListener('pointerdown',preOf,{passive:true});
 /* 무단 복제 줄이기: 입력 칸 밖에서는 복사·잘라내기를, 그림과 리더에서는 오른쪽 단추·길게 누름 메뉴(이미지 저장)를, 그림은 끌어 옮기기를 받지 않는다 */
 const typing=t=>t&&t.closest&&t.closest('input,textarea');
@@ -2336,7 +2341,7 @@ document.addEventListener('contextmenu',e=>{const t=e.target;if(t&&t.closest&&((
 document.addEventListener('dragstart',e=>{if(!typing(e.target))e.preventDefault()});   /* 그림·링크·단추 어느 것도 끌려 나오지 않는다 */document.addEventListener('mouseover',preOf,{passive:true});
 const last0=store.get('last','');   /* 처음 온 사람(읽던 책 없음)은 대표 책만 */
 (window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>{DL.refresh();Pass.check()});
-(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>[last0,IDS.filter(id=>BOOKS[id].banner).pop()].forEach(id=>id&&BOOKS[id]&&BOOKS[id]._src&&need(id).catch(()=>{})));
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>[last0,IDS.filter(id=>BOOKS[id].banner).pop()].forEach(id=>id&&BOOKS[id]&&BOOKS[id]._src&&!Pass.why()&&need(id).catch(()=>{})));
 setBook(store.get('last','')||IDS[0]);applySet();
 /* 앱의 시작 화면(안드로이드 쪽 흰 바탕 + 책 마크)은 첫 화면이 그려진 뒤에 걷는다: 홈이면 오늘의 고전 그림이 디코드될 때까지(최대 1.5초) */
 route().finally(async()=>{if(!APP||!window.SemperApp.ready)return;const im=$('#v-home:not([hidden]) .banner img');

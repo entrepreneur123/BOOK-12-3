@@ -596,7 +596,7 @@ info('‘읽기’를 누른 뒤 리더가 다 보이기까지(이 시험 기계
   ok('책 소개: 단추 ‘이용권으로 읽기’ → 누르면 이용권 안내(리더는 열리지 않음)', c0 === '이용권으로 읽기' && w0.open && /이용권이 필요해요/.test(w0.t) && w0.d === '이용권이 있으면 모든 책을 읽을 수 있어요.' && w0.h0 === '#book-hamlet' && !w0.r, JSON.stringify({ c0, w0 }));
   await closeSheet(); const d0 = await line(); await pg.click('[data-dl]'); await sleep(700);
   const w1 = { ...(await sheetOf()), ask: (await askOf()).open }; await closeSheet();
-  ok('상태 줄 ‘기기에 저장’도 이용권 안내로(묻지도 받지도 않음)', SAVE.test(d0) && w1.open && !w1.ask && !(await libOf()).hamlet.off && !(await metaK()).some((x) => /hamlet/.test(x)), JSON.stringify({ d0, w1 }));
+  ok('잠긴 책의 상태 줄: 저장을 권하지 않고(‘이용권이 있으면 …’) 눌러도 이용권 안내로(묻지도 받지도 않음)', /이용권이 있으면/.test(d0) && !/연결 없이 읽으려면/.test(d0) && w1.open && !w1.ask && !(await libOf()).hamlet.off && !(await metaK()).some((x) => /hamlet/.test(x)), JSON.stringify({ d0, w1 }));
   // 홈의 ‘읽기’·리더 주소로도 리더가 아니라 이용권 안내
   await pg.goto(S + '/#home'); await sleep(900);
   await pg.click('#v-home .banner a[href^="#read-"]'); await sleep(900);
@@ -618,6 +618,26 @@ info('‘읽기’를 누른 뒤 리더가 다 보이기까지(이 시험 기계
   ok('그 책 소개에서 ‘이용권으로 읽기’·목차를 누르면 이용권 안내(리더는 열리지 않음)', nw3.open && !nw3.r && /이용권이 필요해요/.test(nw3.t) && nw3.h === '#book-' + NEVER && nw4.open && !nw4.r && nw4.h === '#book-' + NEVER, JSON.stringify({ nw3, nw4 }));
   const preG = await pg.evaluate(async (id) => { const b = window.BOOKS[id]; const r = await fetch(b._pre, { cache: 'no-store' }); const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch (_) {} return { st: r.status, keys: j ? Object.keys(j).sort().join(',') : null, bytes: t.length, body: /"p":|⟦|⟪/.test(t) }; }, NEVER);
   ok('책 소개 자료(_pre): 이용권 없이 200, 본문·원문 표시는 들어 있지 않음(소개 글·주의·판본·장 부제·연주자뿐)', preG.st === 200 && preG.keys === 'artNote,intro,perf,source,sub,warn' && !preG.body && preG.bytes < 20000, JSON.stringify(preG));
+  // ‘후기 남기기·모두 보기’(#end-)도 제자리에서 안내한다(홈으로 튕기지 않음) · 잠긴 책 소개의 저장 줄은 저장을 권하지 않는다
+  const endA = await pg.evaluate((id) => { const a = document.querySelector(`#v-book a[href^="#end-${id}"]`); if (a) a.scrollIntoView({ block: 'center' }); return { link: !!a, svl: (document.querySelector('#v-book .svl') || {}).textContent || '' }; }, NEVER);
+  let nw5 = null; if (endA.link) { await sleep(300); await pg.click(`#v-book a[href^="#end-${NEVER}"]`); await sleep(900); nw5 = { ...(await sheetOf()), h: await hashOf(), bk: (await bkOf()).page }; await closeSheet(); }
+  await pg.evaluate((id) => { location.hash = '#end-' + id; }, NEVER); await sleep(1800); const nw6 = { ...(await sheetOf()), h: await hashOf(), bk: (await bkOf()).page, end: await pg.evaluate(() => !document.getElementById('v-end').hidden) }; await closeSheet();
+  ok('잠긴 책 소개의 ‘후기’ 링크(#end-)·‘책을 덮으며’ 주소: 책 소개에 머문 채 이용권 안내(홈으로 튕기지 않음) · 저장 줄은 저장을 권하지 않음', endA.link && nw5 && nw5.open && nw5.h === '#book-' + NEVER && nw5.bk && nw6.open && nw6.h === '#book-' + NEVER && nw6.bk && !nw6.end && /이용권이 있으면/.test(endA.svl) && !/연결 없이 읽으려면/.test(endA.svl), JSON.stringify({ endA, nw5, nw6 }));
+  // 잠긴 동안에는 책 링크에 닿아도 책 데이터를 미리 청하지 않는다(받을 수 없는 것을 닿을 때마다 청하지 않게)
+  { const seen = []; const on = (r) => { if (/\/f\/[0-9a-f]+\.js(?:\?|$)/.test(r.url()) || /\/book-[a-z0-9]+\.js/.test(r.url())) seen.push(r.url().split('/').pop()); }; pg.on('request', on);
+    await pg.evaluate(() => { for (const a of [...document.querySelectorAll('#v-book .toc a')].slice(0, 6)) { a.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true })); a.dispatchEvent(new MouseEvent('mouseover', { bubbles: true })); } }); await sleep(900); pg.off('request', on);
+    ok('잠긴 동안: 책 링크에 닿아도 책 데이터를 청하지 않음', seen.length === 0, JSON.stringify(seen.slice(0, 4))); }
+  // 처음 온 기기(이용권 상태를 아직 모름)가 잠긴 책 소개 주소로 바로 온다: 홈으로 튕기거나 연결 탓을 하지 않고 책 소개가 선다
+  { const c5 = await fresh({}), p5 = await c5.newPage(), e5 = []; p5.on('pageerror', (e) => e5.push('PE ' + e.message));
+    await p5.goto(S + '/#book-' + NEVER); await until(() => p5.evaluate(() => !!document.querySelector('#v-book:not([hidden]) [data-cta]') || (location.hash === '#home' && !!document.querySelector('#v-home:not([hidden])'))), 15000, 100); await sleep(1800);
+    const f1 = await p5.evaluate(() => { const v = document.getElementById('v-book'), cta = v.querySelector('[data-cta]'); return { h: location.hash, page: !v.hidden, cta: cta ? cta.textContent.trim() : null, toast: document.getElementById('toast').textContent, sheet: !!document.querySelector('.sheet.open'), intro: (v.querySelector('.prose') || {}).textContent ? v.querySelector('.prose').textContent.length : 0, toc: v.querySelectorAll('.toc li').length, pass: JSON.parse(localStorage.getItem('ob-pass') || 'null') }; });
+    if (process.env.SHOTS) await p5.screenshot({ path: path.join(process.env.SHOTS, '20d-fresh-locked-book.png') }).catch(() => {});
+    ok('처음 온 기기가 잠긴 책 소개 주소로 바로: 홈으로 튕기지 않고 책 소개(연결 탓 없음) · ‘이용권으로 읽기’', f1.h === '#book-' + NEVER && f1.page && f1.cta === '이용권으로 읽기' && !/연결|열지 못/.test(f1.toast) && !f1.sheet && f1.intro > 80 && f1.toc >= 3 && !e5.length, JSON.stringify({ ...f1, e5 }));
+    // 같은 새 기기가 리더 주소로 바로: 책 소개 위에 이용권 안내
+    const c6 = await fresh({}), p6 = await c6.newPage(); await p6.goto(S + '/#read-' + NEVER + '-1'); await until(() => p6.evaluate(() => !!document.querySelector('#sPass.open') || (location.hash === '#home' && !!document.querySelector('#v-home:not([hidden])'))), 15000, 100); await sleep(1200);
+    const f2 = await p6.evaluate(() => ({ h: location.hash, page: !document.getElementById('v-book').hidden, wall: document.querySelector('#sPass').classList.contains('open'), r: !document.getElementById('v-read').hidden, toast: document.getElementById('toast').textContent }));
+    ok('처음 온 기기가 잠긴 리더 주소로 바로: 책 소개 위에 이용권 안내(리더는 열리지 않음, 연결 탓 없음)', f2.h === '#book-' + NEVER && f2.page && f2.wall && !f2.r && !/연결|열지 못/.test(f2.toast), JSON.stringify(f2));
+    await c5.close(); await c6.close(); }
   // 서버 관문: 책 목록·책 데이터는 403(앱을 고쳐도 받을 수 없다). 책 데이터는 ① 기기 어디에도 없는 책(X3)의 내용 주소 ② 아까 읽은 책(햄릿)의 경로 이름(book-hamlet.js) ③ 햄릿의 내용 주소를 서버에 바로(srv: 서비스 워커·브라우저 캐시를 거치지 않음) 청해 본다
   //   앱 안에서 햄릿의 내용 주소를 청하면(dev) 서비스 워커가 앱 틀 캐시(shell-v1: 최근에 연 책 데이터 8권)에 남은 것을 내줄 수 있다 → 그것은 적어만 둔다
   const hk = '/' + manOf('hamlet').files[manOf('hamlet').data][0];

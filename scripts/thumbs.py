@@ -24,7 +24,7 @@ LOAD = r"""
 const vm=require('vm'),fs=require('fs');const out={};
 for(const f of process.argv.slice(1)){const w={BOOKS:{}};vm.runInNewContext(fs.readFileSync(f,'utf8'),{window:w});
  for(const [id,b] of Object.entries(w.BOOKS)) out[id]={file:f.split('/').pop(),cover:(b.cover&&b.cover.img)||null,
-  ch:(b.ch||[]).map(c=>c.img||(c.pics&&c.pics[0]&&c.pics[0].img)||null).filter(Boolean)};}
+  ch:(b.ch||[]).map(c=>(c.pics&&c.pics.length?c.pics[0].img:c.img)||null).filter(Boolean)};}   // 앱의 picsOf와 같은 규칙(그림 목록이 있으면 그 첫 그림)
 process.stdout.write(JSON.stringify(out));
 """
 
@@ -106,7 +106,10 @@ def main():
         for f in sorted(os.listdir(f'{APP}/img/t')):
             if f'img/t/{f}' not in n:
                 os.remove(f'{APP}/img/t/{f}'); gone.append(f)
-    json.dump({'_v': VER, **{t: cur[t] for t in sorted(n)}}, open(MAN, 'w'), indent=0, sort_keys=True)
+    tmp = f'{MAN}.{os.getpid()}.tmp'   # 쓰다 끊겨도 목록이 깨지지 않게(관문·꾸러미·파일 점검이 모두 이 파일을 읽는다)
+    with open(tmp, 'w') as fh:
+        json.dump({'_v': VER, **{t: cur[t] for t in sorted(n)}}, fh, indent=0, sort_keys=True)
+    os.replace(tmp, MAN)
     size = sum(os.path.getsize(f'{APP}/{t}') for t in n)
     print(f'작은 그림 {len(n)}개(목차 {sum(1 for _, k in n.values() if k == "toc")} · 표지 {sum(1 for _, k in n.values() if k != "toc")}) · {size / 1e6:.2f}MB · 새로 만든 것 {len(todo)} · 지운 것 {len(gone)}')
 

@@ -89,7 +89,7 @@ def ui_test():
         env = {**os.environ, 'BASE': f'http://localhost:{port}'}
         ok = all(subprocess.run(['node', f'{R}/scripts/qa/flicker.js', *devs], env={**env, **extra}).returncode == 0
                  for devs, extra in ((['phone', 'ipad-land'], {}), (['phone'], {'RM': '1'})))
-        # 겹침·잘림(12-16): 여섯 화면 크기로 모든 화면을 훑고, 일부러 넣은 흠 네 가지를 잡는지도 본다
+        # 겹침·잘림(12-16): 일곱 화면 크기로 모든 화면을 훑고(옆 노치 포함), 일부러 넣은 흠 여덟 가지를 잡는지도 본다
         ok = ok and all(subprocess.run(['node', f'{R}/scripts/qa/layers.js', *a], env=env).returncode == 0 for a in ([], ['--self']))
     finally:
         srv.kill()
