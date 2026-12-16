@@ -43,7 +43,13 @@ def one(it):
     # 그 밖의 파일은 app/ 원본과도 맞춰 본다(다른 세션 배포와 내 작업본이 다르면 여기서 드러난다)
     ok = st == 200 and hashlib.sha256(b).hexdigest()[:32] == k[2:34]
     gen = p in ('index.html', 'catalog.js')
-    src = b'' if gen else open(f'{R}/app/{p}', 'rb').read()
+    src = b''
+    if p.startswith('pre/') and p.endswith('.json'):   # 책 소개 자료(12-16): 배포 판이 만든 파일 — 이 기계의 build/gen에 있으면 그것과도 맞춰 본다
+        g = f"{R}/build/gen/pre-{p[4:-5]}.json"
+        if os.path.exists(g): src = open(g, 'rb').read()
+        else: gen = True
+    elif not gen:
+        src = open(f'{R}/app/{p}', 'rb').read()
     if not ok or (not gen and hashlib.sha256(b).digest() != hashlib.sha256(src).digest()):
         bad.append((p, st, len(b), len(src)))
     return len(b)
