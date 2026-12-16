@@ -171,7 +171,7 @@ a.bk:active .cover,.bk>a:active .cover,.rk:active .rc{transform:scale(.97)}
 /* ---------- 책을 덮으며 ---------- */
 .fin{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-items:center;padding-top:16px}
 .fin .cover{border-radius:10px}
-.fin small{font-size:13px;font-weight:600;color:var(--mute)}
+.fin>div>small{font-size:13px;font-weight:600;color:var(--mute)}
 .fin h1{margin-top:4px;font:600 clamp(26px,4vw,36px)/1.2 var(--serif);letter-spacing:-.03em}
 .fin .st{margin-top:8px;font-size:14px;color:var(--ink2)}
 .rate{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
@@ -242,7 +242,7 @@ a.bk:active .cover,.bk>a:active .cover,.rk:active .rc{transform:scale(.97)}
 .spo .btn{margin-top:14px}
 /* ---------- 앱 머리·탭 ---------- */
 .top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
-.top>div{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;height:56px;margin:0 auto;padding:0 20px;padding-top:env(safe-area-inset-top)}
+.top>div{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;height:calc(56px + env(safe-area-inset-top));margin:0 auto;padding:0 20px;padding-top:env(safe-area-inset-top)}
 .logo{display:flex;align-items:center;height:44px;padding:0 8px;margin-left:-8px;color:var(--ink)}
 .logo svg{display:block}.logo .lm{width:31px;height:26.9px;--sw:5.2}
 .sprite{position:absolute;width:0;height:0;overflow:hidden}
@@ -284,9 +284,15 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .cover.plain::before{display:none}
 .cover.plain b{font-size:clamp(16px,1.8vw,21px)}
 .cover.plain .mk{width:38%;align-self:flex-start;opacity:.9}
-.cover.type i{font:italic 400 clamp(11px,1.1vw,14px)/1.35 var(--latin);opacity:.78;letter-spacing:.01em}
+/* 글자 표지의 글은 표지 너비를 따라 커지고 줄어든다(12-16: 화면 너비로만 정해 긴 제목이 작은 표지 밖으로 넘쳐 잘리던 것).
+   --tb = 제목 길이에 따른 글자 크기(표지 안쪽 너비의 %), COVER()가 넣는다. 원어 제목은 세 줄까지(표지가 좁으면 두 줄·한 줄, 넘치면 줄임표. 아주 작은 표지에서는 뺀다). 제목·지은이는 자르지 않는다 — 넘치는 책이 생기면 layers.js가 잡는다 */
+.cover.type i{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;flex:0 1 auto;min-height:0;padding-inline:.15em;margin-inline:-.15em;font:italic 400 clamp(11px,1.1vw,14px)/1.35 var(--latin);opacity:.78;letter-spacing:.01em}
 .cover.type i:lang(ja){font-style:normal;font-family:var(--ja);letter-spacing:.12em}
-.cover.type>span{padding-top:10%;border-top:1px solid #ffffff3d}
+.cover.type>span{flex:none;margin-top:auto;padding-top:10%;border-top:1px solid #ffffff3d}
+@supports (font-size:1cqw){.cover.type b{font-size:clamp(calc(8px + var(--tb,15)*.15px),calc(var(--tb,15)*1cqw),21px)}.cover.type i{font-size:clamp(9px,9.5cqw,14px)}.cover.type small{font-size:clamp(9.5px,7.75cqw,12px)}}
+@container (max-width:84px){.cover.type i{-webkit-line-clamp:2}}
+@container (max-width:74px){.cover.type i{-webkit-line-clamp:1}}
+@container (max-width:66px){.cover.type i{display:none}}   /* 이어 읽기 카드의 작은 표지(72px): 제목과 지은이만 */
 /* ---------- 홈 ---------- */
 .banner{position:relative;display:grid;align-items:end;min-height:min(560px,72vh);border-radius:20px;overflow:hidden;background:#101932;color:#fff;isolation:isolate}
 .banner>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 40%;transform-origin:62% 40%}
@@ -301,8 +307,8 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .banner .btn.line{background:#ffffff1a;color:#fff;box-shadow:inset 0 0 0 1px #ffffff40;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 @keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
 .cont{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px;border-radius:16px;background:var(--soft)}
-.cont b{display:block;font-size:16px;font-weight:700}
-.cont small{display:block;font-size:13px;color:var(--mute)}
+.cont>span>b{display:block;font-size:16px;font-weight:700}   /* >: 표지 안의 제목·지은이까지 물들이지 않게(12-16: 표지 속 지은이가 회색으로 죽고 제목 굵기가 바뀌던 것) */
+.cont>span>small{display:block;font-size:13px;color:var(--mute)}
 .bar{display:block;height:3px;margin-top:10px;border-radius:3px;background:#e3e1dd;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--ink)}
 .take{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none;counter-reset:t}
@@ -329,19 +335,35 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .seg2{display:inline-flex;padding:3px;border-radius:11px;background:var(--soft)}
 .seg2 button{height:34px;padding:0 16px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--mute);transition:background-color .2s,color .2s,box-shadow .2s}
 .seg2 button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px #0000001f}
-.rk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.6vw,28px);padding-top:30px}
+.rk3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.6vw,28px);padding-top:20px}
 .rk3 .cover:not(.plain) .ct,.rk3 .cover:not(.plain)::before{display:none}   /* 제목은 표지 아래에 있으니 그림 표지에는 겹쳐 쓰지 않는다 */
-@media(min-width:1000px){.rkw{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:56px;align-items:start}.rkw .rkl{grid-template-columns:minmax(0,1fr);margin-top:30px}}
-.rk{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:start}
+@media(min-width:1000px){.rkw{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);gap:56px;align-items:start}.rkw .rkl{grid-template-columns:minmax(0,1fr);margin-top:20px}}
+.rk{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:start;align-content:start}   /* align-content: 옆 책의 제목이 두 줄이어도 표지 아래 글이 내려앉지 않게(늘어난 높이를 줄들이 나눠 갖지 않음) */
 .rk .rc{position:relative;display:block}
 .rk3 .rc{grid-column:1/-1;margin-bottom:12px}
 .rk .rn b{display:block;min-width:1.1em;font:600 20px/1.05 var(--latin);color:var(--ink)}
 .rk3 .rn b{font-size:24px}
 .rk .rt b{display:block;font-size:14px;font-weight:600;line-height:1.4}
 .rk .rt small{display:block;margin-top:2px;font-size:12.5px;color:var(--mute)}
-.crn{position:absolute;left:50%;top:-17px;z-index:3;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;transform:translateX(-50%);box-shadow:0 0 0 1px #0000000d,0 6px 14px -6px #0006}
-.crn svg{width:20px;height:20px;fill:var(--g1);stroke:var(--g2);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}
-.crn.c1{--g1:#f1c24b;--g2:#a8780c}.crn.c2{--g1:#cfd4da;--g2:#7c848d}.crn.c3{--g1:#dba27a;--g2:#94603b}
+.rk3 .rt b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.rk3 .rt small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* 순위 왕관(12-16 사용자: “내가 준 시안처럼 왕관 디자인, 색깔 나눠서, 숫자 위에다가”): 표지 왼쪽 위 모서리에 걸친 왕관 모양 딱지 — 봉우리 셋 아래에 순위 숫자.
+   1·2·3위를 금·은·동으로 나눈다. 시안처럼 가로로 넓은 몸통·둥근 봉우리·흰 테두리(스티커). 꼴은 직접 그린 것(남의 앱 그림을 가져오지 않는다).
+   번들거리는 그라데이션·흰 동그라미 칩·선으로만 그린 왕관은 쓰지 않는다. 진짜 순위에만 단다.
+   z-index를 주지 않는다: 표지와 같은 층이라 앱 머리 밑을 함께 지나간다 */
+.crw{position:absolute;left:-8px;top:-13px;width:clamp(34px,28%,60px);aspect-ratio:48/42;pointer-events:none;filter:drop-shadow(0 1px 2px #00000042);container-type:inline-size}
+.crw svg{display:block;width:100%;height:100%;overflow:visible}
+.crw path{stroke-linejoin:round}
+.crw .k0{fill:#fff;stroke:#fff;stroke-width:11}
+.crw .k1{fill:var(--k1);stroke:var(--k1);stroke-width:7}
+.crw b{position:absolute;left:0;right:0;top:44%;bottom:9%;display:grid;place-items:center;font:700 15px/1 var(--latin);font-variant-numeric:lining-nums;color:var(--k3)}
+@supports (font-size:1cqw){.crw b{font-size:41cqw}}
+.crw.c1{--k1:#efb92e;--k3:#3a2800}.crw.c2{--k1:#c4c9d0;--k3:#262b33}.crw.c3{--k1:#d09462;--k3:#371f0e}
+.rkt .rt{grid-column:1/-1}
+.rkv{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}   /* 화면 낭독기에만 들리는 순위(왕관은 aria-hidden) */
+/* 글자 표지: 원어 제목의 첫 줄이 왕관 밑으로 들어가지 않게, 왕관이 표지 안으로 들어온 만큼 첫 줄만 들여 쓴다(왕관은 첫 줄 높이를 넘지 않는다 — layers.js가 잰다).
+   cqw는 표지의 안쪽 너비(양옆 여백 10%를 뺀 80%) 기준 — 표지 너비의 28% = 35cqw, 왼쪽 여백 = 12.5cqw */
+.rkt .cover.type i{text-indent:20px}
+@supports (font-size:1cqw){.rkt .cover.type i{text-indent:calc(clamp(34px,35cqw,60px) - 3px - 12.5cqw)}}
 .rkl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:28px;margin-top:26px;border-top:1px solid var(--line)}
 .rkl .rk{grid-template-columns:46px 30px minmax(0,1fr);column-gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .rkl .rn b{text-align:center}
@@ -705,7 +727,7 @@ main.view{max-width:1120px;margin:0 auto;padding:12px 20px 72px}
 .seg.tt button{min-width:40px;padding:0 3px;font-size:13.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ttsb .ttsr{min-width:54px;height:44px;padding:0 8px;font:600 13.5px var(--ui);font-variant-numeric:tabular-nums;color:inherit;white-space:nowrap}
 .ttsb .ttsr.tm::after{content:"";display:inline-block;width:5px;height:5px;margin-left:5px;border-radius:50%;background:currentColor;vertical-align:middle}
-#bTts[hidden]{display:none}.reader .rtop #bTts.ib[aria-pressed=true]{color:#f0c55a}.reader.wide.t-white .rtop #bTts.ib[aria-pressed=true]{color:#8a5a00}
+#bTts[hidden]{display:none}#bTts[aria-busy=true]{opacity:.5}.reader .rtop #bTts.ib[aria-pressed=true]{color:#f0c55a}.reader.wide.t-white .rtop #bTts.ib[aria-pressed=true]{color:#8a5a00}
 .wide .ttsb{left:calc(var(--fw) + (100% - var(--fw))/2)}   /* 넓은 화면: 글 자리 가운데 */
 .prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:color-mix(in srgb,var(--rink) 14%,transparent)}
 .prog i{display:block;height:100%;width:0;background:var(--rink);transition:width .3s}
@@ -964,8 +986,9 @@ function setBook(id){if(B&&B===BOOKS[id])return;if(B&&B.id!==id&&Music.on)Player
 /* 목록용 작은 그림. 그림이 없는 장은 장 번호와 제목만 */
 const thumb=(c,i)=>c.img?`<img src="${c.img}" width="1280" height="960" alt="" loading="lazy" decoding="async">`:`<span class="typo"><i>${ROM[i]}</i><b>${esc(c.t)}</b></span>`;
 /* 표지 그림이 아직 없는 책(글 먼저 낸 책)은 글자 표지: 책 빛깔(cover.c) 위에 원제와 제목 */
+const TB=t=>{const n=String(t).length;return n<=6?17:n<=11?15:n<=18?13:11};   // 글자 표지의 제목 크기: 길수록 작게(잘리지 않게)
 const COVER=(b=B)=>b.cover.img?`<span class="cover"><img src="${b.cover.img}" width="1280" height="960" alt="" decoding="async"><span class="ct"><b>${nbT(b.title)}</b><small>${b.author}</small></span></span>`
- :`<span class="cover plain type" style="--c:${b.cover.c||'#3b3f46'}"><i lang="${b.lang}">${esc(b.cover.o||b.titleEn)}</i><span><b>${nbT(b.title)}</b><small>${b.author}</small></span></span>`;
+ :`<span class="cover plain type" style="--c:${b.cover.c||'#3b3f46'};--tb:${TB(b.title)}"><i lang="${b.lang}">${esc(b.cover.o||b.titleEn)}</i><span><b>${nbT(b.title)}</b><small>${b.author}</small></span></span>`;
 /* ---- 본문 조판 ---- */
 /* 풀이(BOOK.gloss: w 낱말·ch 장·k 종류·d 설명): 장마다 처음 나오는 곳 하나에만 형광펜을 칠하고, 누르면 풀이 카드가 열린다 */
 let glSeen=new Set(),nmSeen=new Set();
@@ -1763,16 +1786,17 @@ function todayPick(d=dayKST()){const L=IDS.filter(id=>BOOKS[id].banner);if(!L.le
  const at=x=>L[hash32(x*2654435761)%L.length];let p=null;
  for(let x=d-7;x<=d;x++){let q=at(x);if(L.length>1&&q===p)q=L[(L.indexOf(q)+1)%L.length];p=q}return p}
 /* 고전 랭킹: 사이트 서버(/api/rank)가 이 기기 저마다 ‘하루에 책 한 권 한 번’으로 센 읽은 수. 지어낸 숫자는 넣지 않는다.
-   서버가 없거나(개발 판) 아직 그 기간에 읽은 기록이 없으면 새로 나온 순서로 보여 주고 그렇게 밝힌다(왕관은 실제 순위에만) */
+   서버가 없거나(개발 판) 아직 그 기간에 읽은 기록이 없으면 새로 나온 순서로 보여 주고 그렇게 밝힌다(왕관은 실제 순위에만 — 왕관 안에 순위 숫자가 있어 표지 아래의 숫자는 뺀다) */
 const RKP=[['d','일간','최근 24시간'],['w','주간','최근 7일'],['m','월간','최근 30일']];
 const RK={p:'d',data:store.get('rank',null),busy:false};
-const crown=k=>`<span class="crn c${k}" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.6 8.4 8 12l4-6.2 4 6.2 4.4-3.6-1.7 9.1H5.3z"/><path d="M5.6 19.6h12.8"/></svg></span>`;
+const CRW='M5.5 33.5V13.5L16 20.5 24 6.5 32 20.5 42.5 13.5v20a2 2 0 0 1-2 2h-33a2 2 0 0 1-2-2z';   // 왕관 딱지의 꼴(두 번 그린다: 흰 테두리 + 빛깔)
+const crown=k=>`<span class="crw c${k}" aria-hidden="true"><svg viewBox="0 0 48 42"><path class="k0" d="${CRW}"/><path class="k1" d="${CRW}"/></svg><b>${k}</b></span>`;
 function rankList(){const L=(RK.data&&RK.data[RK.p])||[],seen=new Set(),out=[];
  for(const r of L)if(BOOKS[r.b]&&r.n>0&&!seen.has(r.b)){seen.add(r.b);out.push({id:r.b,n:r.n})}
  const real=out.length;for(const id of IDS.slice().reverse())if(!seen.has(id))out.push({id,n:0});
  return{list:out.slice(0,10),real}}
 function rankHTML(){const{list,real}=rankList(),P=RKP.find(x=>x[0]===RK.p);
- const card=(x,i)=>{const b=BOOKS[x.id],top=i<3&&i<real;return`<a class="rk${top?' top':''}" href="#book-${x.id}"><span class="rc">${COVER(b)}${top?crown(i+1):''}</span><span class="rn"><b>${i+1}</b></span><span class="rt"><b>${nbT(b.title)}</b><small>${esc(b.author)}</small></span></a>`};
+ const card=(x,i)=>{const b=BOOKS[x.id],top=i<3&&i<real;return`<a class="rk${top?' rkt':''}" href="#book-${x.id}"><span class="rc">${COVER(b)}${top?crown(i+1):''}</span>${top?`<span class="rkv">${i+1}위</span>`:`<span class="rn"><b>${i+1}</b></span>`}<span class="rt"><b>${nbT(b.title)}</b><small>${esc(b.author)}</small></span></a>`};
  return`<div class="rkhd"><div class="seg2" role="tablist" aria-label="랭킹 기간">${RKP.map(([k,l])=>`<button type="button" role="tab" data-rk="${k}" aria-selected="${RK.p===k}">${l}</button>`).join('')}</div>
   <small>${real?`${P[2]} 동안 셈페르 독자들이 가장 많이 읽은 책${real<list.length?` · ${real+1}위부터는 기록이 없어 새로 나온 순`:''}`:`${P[2]} 동안 집계된 기록이 아직 없어 새로 나온 순서로 보여 드려요`}</small></div>
   <div class="rkw"><div class="rk3">${list.slice(0,3).map(card).join('')}</div><div class="rkl">${list.slice(3).map((x,i)=>card(x,i+3)).join('')}</div></div>
@@ -1828,7 +1852,7 @@ const fold=x=>String(x||'').toLowerCase().replace(/[\s·『』「」.,'’\-]/g,
 function allList(){const q=fold(shQ);return IDS.slice().reverse().filter(id=>{const b=BOOKS[id];return!q||[b.title,b.author,b.authorEn,b.titleEn,b.cover&&b.cover.o,b.sub].some(x=>fold(x).includes(q))})}
 function allGrid(){
  const L=allList();
- return L.length?`<div class="grid">${L.map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · 약 ${s.pages}쪽</small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div>`
+ return L.length?`<div class="grid">${L.map(id=>{const b=BOOKS[id],s=stats(b),p=progOf(b);return`<a class="bk" href="#book-${id}">${COVER(b)}<div class="meta"><span><b>${nbT(b.title)}</b><small>${b.author} · <span style="white-space:nowrap">약 ${s.pages}쪽</span></small></span></div>${p.started?`<span class="bar"><i style="width:${p.pct}%"></i></span>`:''}</a>`}).join('')}</div>`
   :`<div class="empty"><p>‘${esc(shQ)}’에 맞는 책이 아직 없어요.${(()=>{const q=fold(shQ),m=q?SOON.filter(x=>fold(x.t+x.a).includes(q)):[];return m.length?`<br>${m.map(x=>`『${esc(x.t)}』`).join(', ')}은 지금 만들고 있어요.`:''})()}</p></div>`;
 }
 function renderAll(){
@@ -2140,7 +2164,7 @@ const Voice=(()=>{
  for(const k of['wheel','touchmove','pointerdown','keydown'])scroller.addEventListener(k,()=>{userAt=performance.now()},{passive:true});
  /* 준비: 앱은 엔진을 깨워 한국어 음성 목록을 받고, 브라우저는 목소리 목록을 기다린다(없어도 일단 말해 본다) */
  function init(){if(initP)return initP;const a=NA();
-  if(a)return initP=new Promise(res=>{initR=res;setTimeout(()=>{if(initR===res){initR=null;res({ok:false,err:'engine'})}},8000);a.ttsInit()}).then(r=>{if(!r.ok)initP=null;return r});
+  if(a)return initP=new Promise(res=>{initR=res;setTimeout(()=>{if(initR===res){initR=null;res({ok:false,err:'engine'})}},22e3);a.ttsInit()}).then(r=>{if(!r.ok)initP=null;return r});
   return initP=new Promise(res=>{const sy=speechSynthesis,load=()=>{voices=sy.getVoices().filter(v=>/^ko\b/i.test(v.lang||'')).map(v=>({id:v.voiceURI||v.name,name:String(v.name).replace(/\s*\(.*\)\s*$/,''),net:v.localService===false,v}));return voices.length};
    if(load())return res({ok:true});
    const t=setTimeout(()=>{load();res({ok:true})},1200);try{sy.addEventListener('voiceschanged',()=>{if(load()){clearTimeout(t);res({ok:true})}})}catch(_){}})}
@@ -2185,11 +2209,14 @@ const Voice=(()=>{
  function setSleep(m){sleep=m;clearTimeout(sleepT);sleepAt=m>0?Date.now()+m*6e4:0;if(m>0)sleepT=setTimeout(tick,m*6e4+300);ui()}
  function tick(){if(sleepAt&&Date.now()>=sleepAt){sleepAt=0;sleep=0;clearTimeout(sleepT);const was=playing;pause();
    if(was){if(Music.on)Player.stop();toast('예약한 시간이 되어 읽어주기를 멈췄어요')}else ui()}}   /* 문장이 시작될 때도 본다: 화면이 꺼지면 타이머가 늦는다. 잠들려고 맞춘 예약이니 음악도 함께 멈춘다 */
- let primed=false;
+ let primed=false,askN=0;
  async function start(){if(on||pend||!can()||reader.hidden)return;if(Pass.why()){Pass.wall();return}
   if(!primed&&!NA()&&web()){primed=true;try{const u0=new SpeechSynthesisUtterance(' ');u0.volume=0;u0.lang='ko-KR';speechSynthesis.speak(u0)}catch(_){}}   /* 누른 그 자리에서 소리 없는 한 마디: 뒤에(장을 넘기거나 목소리를 기다린 뒤) 하는 첫 말이 누름 밖이라 무시되지 않게 */
   if(!cur){pend=true;turn(1);return}   /* 표지에서는 첫 장부터 */
-  const r=await init();if(reader.hidden||on)return;
+  /* 엔진을 깨우는 데 시간이 걸리면(그날 처음, 느린 기기 — 12-16 에뮬레이터에서는 8초를 넘겼다) 누른 것이 먹었음을 알린다: 단추를 흐리게 + 한 줄 안내. 앱이 엔진을 20초까지 기다리고, 화면은 그 답을 22초까지 기다린다 */
+  const my=++askN,bt=$('#bTts'),wt=setTimeout(()=>{if(my===askN&&!on&&!reader.hidden){bt.setAttribute('aria-busy','true');toast('음성을 준비하고 있어요')}},700);
+  const r=await init();clearTimeout(wt);if(my!==askN)return;bt.removeAttribute('aria-busy');
+  if(reader.hidden||on)return;
   if(!r.ok){tell(r.err==='lang'?'lang':'engine');return}
   on=true;build();chAt=B.id+':'+cur;hap('tick');play(first())}
  /* 장이 열릴 때마다(openAt): 읽는 중이면 새 장을 이어 읽는다. 같은 장을 다시 그린 것이면 읽던 문장부터 */

@@ -30,7 +30,7 @@ const fakeApp = () => {
     ttsInfo: () => '{"v":1}',
     ttsLive: () => true,
     ttsInit() { st.inits++; setTimeout(() => emit(window.__noKo ? { t: 'init', ok: false, err: 'lang', engine: 'fake', voices: [], def: null }
-      : { t: 'init', ok: true, engine: 'fake', voices: [{ id: 'ko-kr-x-aaa-local', name: 'ko-kr-x-aaa-local', lang: 'ko-KR', net: false, q: 400 }, { id: 'ko-kr-x-bbb-network', name: 'ko-kr-x-bbb-network', lang: 'ko-KR', net: true, q: 400 }], def: 'ko-kr-x-aaa-local' }), 30); },
+      : { t: 'init', ok: true, engine: 'fake', voices: [{ id: 'ko-kr-x-aaa-local', name: 'ko-kr-x-aaa-local', lang: 'ko-KR', net: false, q: 400 }, { id: 'ko-kr-x-bbb-network', name: 'ko-kr-x-bbb-network', lang: 'ko-KR', net: true, q: 400 }], def: 'ko-kr-x-aaa-local' }), window.__initMs || 30); },   // __initMs: 엔진이 늦게 깨어나는 기기
     ttsSpeak(json) { const o = JSON.parse(json); st.calls.push({ seq: o.seq, n: o.list.length, first: o.list[0] && o.list[0].i, rate: o.rate, voice: o.voice, title: o.title, sub: o.sub }); clearTimeout(st.t); st.job = o; let k = 0;
       const step = () => { if (st.job !== o) return; if (k >= o.list.length) { st.job = null; emit({ t: 'end', seq: o.seq }); return; }
         const it = o.list[k]; st.said.push(it.s); emit({ t: 'start', seq: o.seq, i: it.i });
@@ -163,6 +163,17 @@ async function run(br, kind) {
     await p.evaluate(() => window.__emit({ t: 'cmd', c: 'stop' })); const e = await V();
     ok(tag + '알림의 닫기: 읽어주기가 꺼지고 앱에도 알림을 걷으라고 알린다', !e.on && await p.evaluate(() => window.__ttsApp.stops.slice(-1)[0] === false), e.on);
     await p.click('#bTts'); await p.waitForFunction(() => window.__V().on && window.__V().playing);
+  }
+  if (kind === 'app') {   // 엔진을 깨우는 데 오래 걸리는 기기(12-16 에뮬레이터: 첫 연결이 8초를 넘겨 첫 누름이 실패 안내로 끝났다) → 준비 중임을 알리고 20초까지 기다려 읽는다
+    await p.click('#bTts'); await p.waitForFunction(() => !window.__V().on);
+    await p.reload(); await p.waitForSelector('#v-read:not([hidden])'); await p.waitForTimeout(700);
+    await p.evaluate(() => { window.__initMs = 9500; });
+    await p.click('#bTts'); await p.waitForTimeout(1200);
+    const w1 = await p.evaluate(() => ({ busy: document.querySelector('#bTts').getAttribute('aria-busy'), toast: document.getElementById('toast').textContent, on: window.__V().on }));
+    const st9 = await p.waitForFunction(() => window.__V().on && window.__V().playing, null, { timeout: 15000 }).then(() => true, () => false);
+    const w2 = await p.evaluate(() => ({ busy: document.querySelector('#bTts').getAttribute('aria-busy'), ask: !!document.querySelector('#sAsk.open') }));
+    ok(tag + '엔진이 늦게 깨어나도(9.5초) 준비 중임을 알리고 기다려 읽는다', w1.busy === 'true' && /준비/.test(w1.toast) && !w1.on && st9 && w2.busy === null && !w2.ask, { w1, st9, w2 });
+    await p.evaluate(() => { window.__initMs = 0; });
   }
   // 리더를 떠나면 멈춘다
   await p.click('#rback'); await p.waitForSelector('#v-read[hidden]', { state: 'attached' });

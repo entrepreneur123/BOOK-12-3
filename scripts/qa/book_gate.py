@@ -13,7 +13,7 @@
      그리고 sources/music.json에 출처·md5 기록, 다른 책과 같은 곡 금지(vol로 이어진 같은 작품의 권끼리는 허용)
   ④ 파일: site_check 없는 파일 0
   ⑤ 깜빡임 0(12-12 사용자: “장면 넘어갈 때 화면 깜빡임 같은 자잘한 오류 절대 없게”): 화면 코드(app/index.html, 책 줄 빼고)가
-     바뀌면 `--ui`로 scripts/qa/flicker.js(폰·패드 가로, 움직임 줄이기 폰)를 통과시켜 sources/qa/ui_ok.json에 그 해시를 남겨야 한다
+     바뀌면 `--ui`로 scripts/qa/flicker.js(폰·패드 가로, 움직임 줄이기 폰)와 scripts/qa/layers.js(겹침·잘림, 여섯 화면 크기 + 자가 시험)를 통과시켜 sources/qa/ui_ok.json에 그 해시를 남겨야 한다
      (해시는 책 줄과 subset_fonts가 만드는 /*FONTS*/ 규칙을 뺀 화면 코드)
   ⑦ 책 구조: scene 수 = 장 수+1(표지 몫), 그림 at·인용 카드 qAt·인물 첫 등장 장이 범위 안
   ⑥ 글꼴(12-12): 앱에 쓰인 글자 가운데 원본 글꼴에 있는 글자는 모두 서브셋(munjang-buri·Pretendard 조각)에 들어 있어야 한다
@@ -89,17 +89,19 @@ def ui_test():
         env = {**os.environ, 'BASE': f'http://localhost:{port}'}
         ok = all(subprocess.run(['node', f'{R}/scripts/qa/flicker.js', *devs], env={**env, **extra}).returncode == 0
                  for devs, extra in ((['phone', 'ipad-land'], {}), (['phone'], {'RM': '1'})))
+        # 겹침·잘림(12-16): 여섯 화면 크기로 모든 화면을 훑고, 일부러 넣은 흠 네 가지를 잡는지도 본다
+        ok = ok and all(subprocess.run(['node', f'{R}/scripts/qa/layers.js', *a], env=env).returncode == 0 for a in ([], ['--self']))
     finally:
         srv.kill()
     if ok:
         json.dump({'index': ui_hash(), 'at': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}, open(f'{R}/sources/qa/ui_ok.json', 'w'))
-        print('깜빡임 시험 통과 → sources/qa/ui_ok.json 기록(커밋할 것)')
+        print('깜빡임·겹침 시험 통과 → sources/qa/ui_ok.json 기록(커밋할 것)')
     return ok
 
 
 def main():
     if '--ui' in sys.argv and not ui_test():
-        print('✗  깜빡임 시험(scripts/qa/flicker.js) 실패 — build/flicker/<기기>/report.json')
+        print('✗  화면 시험 실패 — 깜빡임(scripts/qa/flicker.js, build/flicker/<기기>/report.json) 또는 겹침·잘림(scripts/qa/layers.js, 위의 ✗ 줄)')
         sys.exit(1)
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     fast = '--fast' in sys.argv

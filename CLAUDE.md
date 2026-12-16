@@ -58,7 +58,7 @@
 ## 4. 작업 방식
 - 사용자 요청: 만들고 → 검증하고 → 사이트로 배포(푸시)까지 이어서 한다. 다른 고전 작업도 같다.
 - 작업 중에는 영어 등 편한 언어로 해도 되지만, **사용자에게 하는 최종 보고는 반드시 한국어로** 한다.
-- **책 관문(12-12)**: `python3 scripts/qa/book_gate.py`(사실·친절한 초반 read_ease·음악 권리·파일)를 `deploy_site.py`가 배포 전에 돌려 어기면 배포하지 않고, `.claude/settings.json` 훅이 `git push` 전에 `--fast`로 막는다. 고치는 중인 책만 `sources/qa/gate.json` waive에 [기준, 이유, 세션]. 사용자가 새 기준을 말하면 관문에 검사를 더한다. 화면 코드(index.html)를 바꾸면 `book_gate.py --ui`(깜빡임 시험 `scripts/qa/flicker.js`: 앱 상태를 매 프레임 + 화면 송출 프레임을 분석, 일부러 넣은 깜빡임을 잡는 자가 시험 포함)를 통과시켜 `sources/qa/ui_ok.json`을 커밋해야 배포된다. 글꼴 서브셋에 빠진 글자가 있어도 막는다(합친 뒤 `subset_fonts.py`). 책 구조(scene = 장 수+1, 그림 at·qAt·인물 ch 범위)도 잰다.
+- **책 관문(12-12)**: `python3 scripts/qa/book_gate.py`(사실·친절한 초반 read_ease·음악 권리·파일)를 `deploy_site.py`가 배포 전에 돌려 어기면 배포하지 않고, `.claude/settings.json` 훅이 `git push` 전에 `--fast`로 막는다. 고치는 중인 책만 `sources/qa/gate.json` waive에 [기준, 이유, 세션]. 사용자가 새 기준을 말하면 관문에 검사를 더한다. 화면 코드(index.html)를 바꾸면 `book_gate.py --ui`(깜빡임 시험 `scripts/qa/flicker.js`: 앱 상태를 매 프레임 + 화면 송출 프레임을 분석, 일부러 넣은 깜빡임을 잡는 자가 시험 포함, 그리고 12-16부터 겹침·잘림 시험 `scripts/qa/layers.js`: 여섯 화면 크기로 모든 화면을 훑어 머리·아래 탭에 올라탄 것·뜻밖의 고정/끈끈이·잘린 글자·화면 밖 시트·노치·글자 표지의 글 넘침을 잼, `--self` 자가 시험 포함)를 통과시켜 `sources/qa/ui_ok.json`을 커밋해야 배포된다. 글꼴 서브셋에 빠진 글자가 있어도 막는다(합친 뒤 `subset_fonts.py`). 책 구조(scene = 장 수+1, 그림 at·qAt·인물 ch 범위)도 잰다.
 - 배포 전 점검: `python3 scripts/verify_quotes.py app/book-<id>.js` 불일치 0, Playwright로 네 기기(폰·패드 세로·패드 가로·PC) 화면과 콘솔 오류 확인.
 - 본문이나 화면 글자를 바꾸면 `python3 scripts/subset_fonts.py`를 다시 돌린다(안 쓰던 글자는 글꼴에 없음).
 - 유료 생성(ElevenLabs 음악·영상 등 크레딧 사용)은 비용을 알리고 허락받은 뒤에만. 그림 생성은 추가 결제 없는 방법만 쓴다(5절 ‘그림’ 참고).
@@ -114,7 +114,7 @@
 - `PLAYBOOK.md` — 사용자가 요청한 디테일의 기록(글·그림·움직임·UI·음악·배포)과 새 책 만드는 순서.
 - `app/book-demian.js`, `app/book-gatsby.js`, `app/book-siddhartha.js`, `app/book-ningen.js` — 원고 데이터(책 하나 = 파일 하나, `window.BOOKS`에 등록).
 - `app/img/`·`app/music/` — 그림·음악(2026-12-04 저녁부터 저장소에 있음: 사이트 배포와 여러 세션이 함께 쓰려고). 개츠비 그림은 지금 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`, 삽화로 바뀌는 중), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`. 안 쓰는 파일은 `python3 scripts/site_check.py --prune`.
-- `android/` — 안드로이드 앱 껍데기(WebView. 확대 끔·시작 화면·연결 없음 화면·뒤로 가기 규칙·햅틱·리더에서만 `FLAG_SECURE` 캡처 막기와 화면 켜 두기, 읽어주기 `Tts.java`·`TtsService.java`(재생 알림·화면 꺼져도 이어 읽기), `PLAYBOOK.md` ⑰·⑱·⑲). 빌드 `cd android && gradle assembleDebug`(시험 주소는 `-Psite=`). `local.properties`·빌드 결과·서명 열쇠는 커밋하지 않는다. 화면 코드에서 브라우저 `confirm()`·확대 허용·새 `.sv` 같은 겹치는 클래스 이름을 쓰지 않는다.
+- `android/` — 안드로이드 앱 껍데기(WebView. 확대 끔·시작 화면·연결 없음 화면·뒤로 가기 규칙·햅틱·리더에서만 `FLAG_SECURE` 캡처 막기와 화면 켜 두기, 읽어주기 `Tts.java`·`TtsService.java`(재생 알림·화면 꺼져도 이어 읽기), `PLAYBOOK.md` ⑰·⑱·⑲). 빌드 `cd android && gradle assembleDebug`(시험 주소는 `-Psite=`). `local.properties`·빌드 결과·서명 열쇠는 커밋하지 않는다. 화면 코드에서 브라우저 `confirm()`·확대 허용·새 `.sv`·`.top` 같은 겹치는 클래스 이름을 쓰지 않는다(12-16 밤: 랭킹 카드의 `top`이 앱 머리 `.top`과 겹쳐 카드가 머리 위로 올라탐 — 새 이름은 부품 머리글자를 붙이고 짓기 전에 찾아본다, `PLAYBOOK.md` ⑳).
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
 - `scripts/apply_ill.py` — 삽화 명세(`sources/<책>-ill.json`)를 책 데이터의 `pics`·표지에 적용. `sources/ill/` — 삽화 지침·화풍·장면 프롬프트·장별 명세·도구.
