@@ -1,5 +1,6 @@
 /* 오래된 문장 — 서비스 워커(시험용). 큰 책 앱의 '내려받기 → 비행기 모드에서도 읽기'를 웹에서 흉내 낸다.
    - 앱 껍데기(index.html·글꼴)는 'shell' 캐시: index.html은 네트워크 먼저(새 배포 반영), 끊기거나 3초 넘게 느리면 캐시.
+     앱 틀이 부르는 책 목록(.js)·글꼴도 함께 둔다(fillShell): 연결 없이 앱을 새로 켜도 서게(12-16).
    - 책 내려받기: 페이지가 postMessage({type:'download', id})를 보내면 /api/books/<id> 목록대로 모든 파일을 /f/<열쇠>에서 받아
      내용 해시(열쇠 앞 32자 = sha256)를 확인한 뒤 원래 경로(img/…·music/…·book-*.js)로 'books' 캐시에 넣는다. 진행은 {type:'progress'}로 알린다.
      12-16 저녁(내려받아야 읽기): 글·그림(음악이 아닌 파일)을 먼저 다 받으면 그 책은 읽을 수 있다 → 기록에 part:1(음악이 남음)을 달아 두고 {type:'core'}를 알린 뒤
@@ -17,7 +18,44 @@ const SHELL = 'shell-v1', BOOKS = 'books-v1', RT = 'rt-v1', META = 'meta-v1';
 const scope = new URL(self.registration.scope);
 const abs = (p) => new URL(p, scope).href;
 
-self.addEventListener('install', (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(['./'].map(abs))).catch(() => {}).then(() => self.skipWaiting())); });
+/* 앱 틀이 부르는 것(책 목록 .js · 글꼴)을 'shell'에 채운다. 처음 켠 날에는 이 워커가 자리 잡기 전에 페이지가 그것들을 받아 가 캐시에 없다 →
+   그 채로 연결 없이 앱을 새로 켜면 틀(index.html)만 있고 책 목록이 없어 앱이 서지 못했다(12-16 운영 점검에서 찾음).
+   fonts: 0 = 책 목록만(설치할 때·앱 틀이 바뀔 때) · 1 = 글꼴은 브라우저가 이미 가진 것만(모바일 데이터: 새로 받지 않는다) · 2 = 글꼴 모두(책을 받을 때)
+   이미 둔 것은 건너뛴다. 하나가 실패해도 나머지는 채운다. 돌려주는 값 = 새로 둔 개수 */
+async function fillShell(fonts) {
+  const s = await caches.open(SHELL), home = await s.match(abs('./'));
+  if (!home) return 0;
+  const html = await home.text(), js = [], ft = [];
+  const add = (a, p) => { try { const u = new URL(p, scope); if (u.origin === scope.origin && !a.includes(u.href)) a.push(u.href); } catch (err) {} };
+  for (const m of html.matchAll(/<script[^>]+src="([^"]+)"/g)) add(js, m[1]);
+  if (fonts) for (const m of html.matchAll(/url\(\s*["']?([^"')\s]+\.woff2)["']?\s*\)/g)) add(ft, m[1]);
+  let n = 0;
+  // 여섯 개씩 받아 둔다. 돌려주는 값 = 이번에 두지 못한 주소들
+  const pool = async (list, opt) => {
+    let k = 0; const left = [];
+    const one = async () => {
+      while (k < list.length) {
+        const u = list[k++];
+        try {
+          if (await s.match(u)) continue;
+          const r = await fetch(u, opt);
+          if (r.status === 200) { await s.put(u, r); n++; } else left.push(u);
+        } catch (err) { left.push(u); }
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, one));
+    return left;
+  };
+  await pool(js, {});
+  if (ft.length) {
+    // ① 브라우저가 이미 가진 글꼴(앱이 방금 쓴 것)부터: 네트워크를 쓰지 않는다 ② 나머지는 책을 받을 때만(fonts 2), 본문·원문 글꼴 먼저(화면 글꼴 Pretendard는 조각이 많아 뒤에)
+    const left = await pool(ft, { cache: 'only-if-cached', mode: 'same-origin' });
+    if (fonts === 2) await pool(left.sort((x, y) => /pretendard/i.test(x) - /pretendard/i.test(y)), {});
+  }
+  return n;
+}
+
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(['./'].map(abs))).catch(() => {}).then(() => fillShell(0)).catch(() => {}).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -27,7 +65,7 @@ const running = new Set();   // 이 워커가 지금 받는 책(워커가 새로
 const halt = new Set();      // 앱이 멈추라고 한 책(받는 중에 모바일 데이터로 바뀜 등): 받던 파일까지만 하고 멈춘다. 받은 파일은 남아 다음에 이어 받는다
 const aborts = new Map();    // 받는 책 → 그 일의 AbortController(같은 책을 새로 청하면 받던 일을 바로 끊고 새 청으로 잇는다)
 
-async function download(id, port, lite, coreOnly) {
+async function download(id, port, lite, coreOnly, hold) {
   const say = (m) => port ? port.postMessage(m) : null;
   running.add(id);   // 기록을 쓰기 전에: 그 사이 'list'가 이 책을 받다 만 것(part)으로 알리지 않게
   halt.delete(id);
@@ -43,12 +81,12 @@ async function download(id, port, lite, coreOnly) {
     const man = await res.json();
     const cache = await caches.open(BOOKS), meta = await caches.open(META);
     await meta.put(PART(id), new Response(JSON.stringify({ id, data: man.data, files: man.files })));
-    return await fetchAll(id, man, cache, meta, say, lite, coreOnly, ac.signal);
+    return await fetchAll(id, man, cache, meta, say, lite, coreOnly, ac.signal, hold);
   } catch (err) { throw halt.has(id) ? new Error('stopped') : err; }
   finally { running.delete(id); halt.delete(id); if (aborts.get(id) === ac) aborts.delete(id); }
 }
 
-async function fetchAll(id, man, cache, meta, say, lite, coreOnly, signal) {
+async function fetchAll(id, man, cache, meta, say, lite, coreOnly, signal, hold) {
   const list = Object.entries(man.files);
   const isMusic = (p) => p.startsWith('music/');
   const sum = (l) => l.reduce((s, [, f]) => s + f[1], 0);
@@ -92,6 +130,7 @@ async function fetchAll(id, man, cache, meta, say, lite, coreOnly, signal) {
   };
   const out = (o) => ({ id, ver: man.ver, files: list.length, bytes: total, fetched: got, skipped, ...o });
   await run(core);   // ① 글·그림: 여기까지 받으면 읽을 수 있다
+  if (hold) hold(fillShell(lite ? 1 : 2).catch(() => 0));   // 받은 책을 연결 없이 앱을 새로 켜서도 읽게: 앱 틀의 책 목록·글꼴도 기기에 둔다(책 받기와 따로 — 기다리게 하지 않고, 실패해도 책은 그대로)
   if (!music.length) { await commit(false); return out({}); }
   await commit(true);
   say({ type: 'core', id, ver: man.ver });
@@ -161,7 +200,7 @@ self.addEventListener('message', (e) => {
   /* 같은 책을 다시 청하면(받는 중에 앱을 새로 고침 → 다시 ‘읽기’) 받던 일을 바로 끊는다: 앞의 일이 음악까지 다 받기를 기다리지 않고,
      새 청이 받은 파일은 건너뛰며 이어 받아 글·그림이 다 있으면 곧바로 알린다. 끊긴 일은 'stopped'로 끝난다 */
   if (d.type === 'download' && running.has(d.id)) { halt.add(d.id); const a = aborts.get(d.id); if (a) a.abort(); }
-  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port, d.lite, d.core)) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
+  const job = d.type === 'download' ? lock(d.id, () => download(d.id, port, d.lite, d.core, (p) => { try { e.waitUntil(p); } catch (err) {} })) : d.type === 'remove' ? lock(d.id, () => remove(d.id))
     : d.type === 'drop' ? lock(d.id, () => running.has(d.id) ? 0 : dropPart(d.id)) : d.type === 'list' ? listDownloaded()
     : d.type === 'stop' ? Promise.resolve(running.has(d.id) ? (halt.add(d.id), 1) : 0)   // stop은 차례를 기다리지 않는다(받는 일이 끝나기를 기다리면 뜻이 없다)
     : d.type === 'ver' ? Promise.resolve(2) : null;   // ver: 이 워커가 아는 내려받기 방식(2 = 글·그림 먼저, 음악은 뒤에). 옛 워커는 답하지 않는다
@@ -202,7 +241,7 @@ self.addEventListener('fetch', (e) => {
     const net = fetch(req);
     // 앱 틀로 저장하는 것은 진짜 앱 문서뿐(주소창에 그림 주소를 쳐서 연 것 같은 다른 문서를 앱 틀 자리에 넣지 않는다)
     const isShell = (path === '' || path === 'index.html');
-    e.waitUntil(net.then((r) => { if (!r.ok || !isShell || !/text\/html/i.test(r.headers.get('Content-Type') || '')) return null; const c = r.clone(); return caches.open(SHELL).then((s) => s.put(abs('./'), c)); }).catch(() => {}));
+    e.waitUntil(net.then((r) => { if (!r.ok || !isShell || !/text\/html/i.test(r.headers.get('Content-Type') || '')) return null; const c = r.clone(); return caches.open(SHELL).then((s) => s.put(abs('./'), c)).then(() => fillShell(0)); }).catch(() => {}));   // 새 앱 틀을 두면 그 틀이 부르는 책 목록도 함께(늦게 온 새 틀만 저장되고 목록은 옛것인 채 끊기지 않게)
     e.respondWith((async () => {
       const kept = await caches.match(abs('./'), { cacheName: SHELL });
       const none = () => new Response('오프라인이에요.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

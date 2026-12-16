@@ -387,6 +387,30 @@ ok('없는 책 알림은 거절', bad === 400, String(bad));
     await (async () => { const t = Date.now(); for (;;) { const e = await p4.evaluate(() => JSON.parse(localStorage.getItem('ob-lib') || '{}').siddhartha); if (e && e.off && !e.mu) return; if (Date.now() - t > 120000) return; await p4.waitForTimeout(250); } })();
     await c4.close(); await br2.close();
   } else console.log('SKIP 옛 서비스 워커 시험(옛 판을 읽을 수 없음)');
+  // 처음 켠 날(서비스 워커가 자리 잡기 전에 페이지가 책 목록·글꼴을 받아 간 날) 책을 받고, 다시 켠 적 없이 연결이 끊긴 채 앱을 새로 켠다.
+  // 앱 틀(index.html)만 저장돼 있고 그 틀이 부르는 책 목록(.js)이 없어 앱이 서지 못하던 것(12-16 운영 점검에서 찾음) → 워커가 책 목록·글꼴도 함께 둔다(fillShell)
+  {
+    const c5 = await fresh(); const p5 = await c5.newPage();
+    await p5.goto(S + '/#book-heart'); await p5.waitForSelector('[data-cta]'); await p5.waitForTimeout(1500);
+    const sh0 = await p5.evaluate(async () => (await (await caches.open('shell-v1')).keys()).map((k) => new URL(k.url).pathname));
+    ok('앱을 처음 켜면 앱 틀과 책 목록이 기기에 저장됨(책을 받기 전에도)', sh0.includes('/') && sh0.some((x) => /^\/f\/[0-9a-f]+\.js$/.test(x)), JSON.stringify(sh0));
+    await p5.click('[data-cta]');
+    await p5.waitForFunction(() => location.hash === '#read-heart-0' && !document.getElementById('v-read').hidden, null, { timeout: 60000 }).catch(() => {});
+    await p5.waitForFunction(() => { const e = JSON.parse(localStorage.getItem('ob-lib') || '{}').heart; return e && e.off && !e.mu; }, null, { timeout: 120000 }).catch(() => {});
+    const nf = () => p5.evaluate(async () => (await (await caches.open('shell-v1')).keys()).filter((k) => /\/fonts\//.test(k.url)).length);
+    let fonts5 = -1; { const t = Date.now(); let same = 0; for (;;) { const n = await nf(); if (n === fonts5) same++; else { same = 0; fonts5 = n; } if (same >= 6 || Date.now() - t > 90000) break; await p5.waitForTimeout(500); } }   // 글꼴 채우기가 가라앉을 때까지
+    OFF = true; await c5.setOffline(true); await p5.close();
+    const p6 = await c5.newPage(); const e6 = []; p6.on('pageerror', (e) => e6.push('PE ' + e.message));   // 앱을 새로 켬(연결 없음)
+    await p6.goto(S + '/#read-heart-1').catch(() => {});
+    await p6.waitForFunction(() => window.__app && window.__app.cur === 1 && !document.getElementById('v-read').hidden, null, { timeout: 20000 }).catch(() => {});
+    await p6.waitForTimeout(2500);
+    const cold = await p6.evaluate(() => ({ books: window.BOOKS ? Object.keys(window.BOOKS).length : 0, hash: location.hash, reader: !!document.getElementById('v-read') && !document.getElementById('v-read').hidden, text: (document.querySelector('#txt') || {}).innerText?.length || 0,
+      buri: document.fonts.check('16px "Munjang Buri"', '가나다'), loaded: [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replace(/["']/g, '')).filter((v, i, a) => a.indexOf(v) === i), bad: [...document.fonts].filter((f) => f.status === 'error').length }));
+    ok('처음 켠 날 받은 책: 연결 없이 앱을 새로 켜도 책 목록·리더·글꼴이 모두 섬', cold.books >= 30 && cold.hash === '#read-heart-1' && cold.reader && cold.text > 500 && cold.buri && cold.loaded.includes('Munjang Buri') && cold.loaded.includes('Pretendard Variable') && !cold.bad && fonts5 > 3 && !e6.length, JSON.stringify({ cold, fonts5, e6 }));
+    await p6.evaluate(() => { location.hash = '#home'; }); await p6.waitForTimeout(1200);
+    ok('연결 없이 새로 켠 앱: 홈도 열림', await p6.evaluate(() => !!document.querySelector('.banner') && document.getElementById('v-read').hidden));
+    OFF = false; await c5.setOffline(false); await c5.close();
+  }
 }
 // ---- ⑪ 이용권(월정액 대비): 서버를 유료 모드로 바꾼 뒤. 이용권이 없거나 끝난 기기는 내려받은 책도 열 수 없다 ----
 {
