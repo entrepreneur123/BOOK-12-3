@@ -11,7 +11,7 @@
        - 올해-101년(2026년엔 1925년)까지 녹음·발매(perf에 연도, 미국 1923~46년 발매 녹음은 발매 후 100년 보호) 또는
        - 권리자가 직접 퍼블릭 도메인으로 내놓은 현대 녹음(Musopen·CC0, 또는 gate.json music_basis에 근거를 적은 것)
      그리고 sources/music.json에 출처·md5 기록, 다른 책과 같은 곡 금지(vol로 이어진 같은 작품의 권끼리는 허용)
-  ④ 파일: site_check 없는 파일 0 · 목록용 작은 그림(img/t/, scripts/thumbs.py)이 빠지거나 원본과 어긋나지 않음
+  ④ 파일: site_check 없는 파일 0 · 목록용 작은 그림(img/t/, scripts/thumbs.py)이 빠지거나 원본과 어긋나지 않음 · 시험 APK(android/dist/)의 서명 지문이 android/signing.json과 같음(scripts/apk.py check)
   ⑤ 깜빡임 0(12-12 사용자: “장면 넘어갈 때 화면 깜빡임 같은 자잘한 오류 절대 없게”): 화면 코드(app/index.html, 책 줄 빼고)가
      바뀌면 `--ui`로 scripts/qa/flicker.js(폰·패드 가로, 움직임 줄이기 폰)와 scripts/qa/layers.js(겹침·잘림, 여섯 화면 크기 + 자가 시험)를 통과시켜 sources/qa/ui_ok.json에 그 해시를 남겨야 한다
      (해시는 책 줄과 subset_fonts가 만드는 /*FONTS*/ 규칙을 뺀 화면 코드)
@@ -191,6 +191,11 @@ def main():
     if r.returncode:
         out = r.stdout.strip().splitlines()[1:]   # 어긴 줄만 보인다(쓰지 않는 파일 줄은 알림일 뿐): 없는 파일·25MiB 넘는 파일·낡은 작은 그림(img/t/)
         fails.append('site_check: ' + ' / '.join([l[:300] for l in out if not l.startswith(('없는 파일 0개', '쓰지 않는 파일'))] or out[:2]) + (r.stderr.strip()[-300:] if not out else ''))
+
+    # ④-2 시험 APK의 서명: 지문이 android/signing.json과 다르면 폰에 깔린 앱 위에 설치되지 않는다(12-17 ‘설치가 안돼’)
+    r = subprocess.run([sys.executable, f'{R}/scripts/apk.py', 'check'], capture_output=True, text=True, cwd=R)
+    if r.returncode:
+        fails.append('시험 APK: ' + ((r.stdout.strip() or r.stderr.strip())[-500:]))
 
     # ⑤ 깜빡임: 화면 코드가 시험을 통과한 그 코드인가
     try:

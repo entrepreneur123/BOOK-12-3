@@ -115,11 +115,12 @@
 - `PLAYBOOK.md` — 사용자가 요청한 디테일의 기록(글·그림·움직임·UI·음악·배포)과 새 책 만드는 순서.
 - `app/book-demian.js`, `app/book-gatsby.js`, `app/book-siddhartha.js`, `app/book-ningen.js` — 원고 데이터(책 하나 = 파일 하나, `window.BOOKS`에 등록).
 - `app/img/`·`app/music/` — 그림·음악(2026-12-04 저녁부터 저장소에 있음: 사이트 배포와 여러 세션이 함께 쓰려고). 개츠비 그림은 지금 시카고 미술관·메트로폴리탄 미술관 퍼블릭 도메인 작품(`sources/gatsby-art.json`, 삽화로 바뀌는 중), 데미안 그림은 `sources/demian-art.json`, 음악은 `sources/music.json`. 안 쓰는 파일은 `python3 scripts/site_check.py --prune`.
-- `android/` — 안드로이드 앱 껍데기(WebView. 확대 끔·시작 화면·연결 없음 화면·인증서 오류 화면(12-16 밤: 믿을 수 없는 연결은 이어 가지 않고 ‘안전하게 연결하지 못했어요’)·뒤로 가기 규칙·햅틱·리더에서만 `FLAG_SECURE` 캡처 막기와 화면 켜 두기, `PLAYBOOK.md` ⑰·⑱·⑲·㉑). 빌드 `cd android && gradle assembleDebug`(시험 주소는 `-Psite=`). `local.properties`·빌드 결과·서명 열쇠는 커밋하지 않는다. 화면 코드에서 브라우저 `confirm()`·확대 허용·새 `.sv`·`.top` 같은 겹치는 클래스 이름을 쓰지 않는다(12-16 밤: 랭킹 카드의 `top`이 앱 머리 `.top`과 겹쳐 카드가 머리 위로 올라탐 — 새 이름은 부품 머리글자를 붙이고 짓기 전에 찾아본다, `PLAYBOOK.md` ⑳).
+- `android/` — 안드로이드 앱 껍데기(WebView. 확대 끔·시작 화면·연결 없음 화면·인증서 오류 화면(12-16 밤: 믿을 수 없는 연결은 이어 가지 않고 ‘안전하게 연결하지 못했어요’)·뒤로 가기 규칙·햅틱·리더에서만 `FLAG_SECURE` 캡처 막기와 화면 켜 두기, `PLAYBOOK.md` ⑰·⑱·⑲·㉑·㉓). **나눠 주는 APK는 `python3 scripts/apk.py build`로만 만든다(12-17 ‘설치가 안돼’)**: 시험 서명 열쇠는 하나 — R2 `_meta/android-test.keystore`에 두고 `apk.py`가 받아 `android/test.keystore`에 놓으며, 인증서 지문은 `android/signing.json`. 서명이 다른 APK는 폰에 깔린 앞 판 위에 설치되지 않으므로(컨테이너마다 새로 생기는 디버그 열쇠로 만들지 않는다) 책 관문이 `android/dist/`의 서명을 잰다(`apk.py check`). 설치 시험은 에뮬레이터(소프트웨어 방식, `PLAYBOOK.md` ㉓)에서 `scripts/qa/apk_install.sh`. 손으로 만들 때는 `cd android && gradle assembleDebug`(시험 주소는 `-Psite=`, dist에 두지 않음). `local.properties`·빌드 결과·서명 열쇠는 커밋하지 않는다. 화면 코드에서 브라우저 `confirm()`·확대 허용·새 `.sv`·`.top` 같은 겹치는 클래스 이름을 쓰지 않는다(12-16 밤: 랭킹 카드의 `top`이 앱 머리 `.top`과 겹쳐 카드가 머리 위로 올라탐 — 새 이름은 부품 머리글자를 붙이고 짓기 전에 찾아본다, `PLAYBOOK.md` ⑳).
 - `scripts/verify_quotes.py` — 원문 인용 검증 + 분량(쪽수) 계산.
 - `scripts/subset_fonts.py` — 쓰인 글자만 남긴 웹 글꼴 생성(app/fonts/), 라이선스 파일 포함.
 - `scripts/apply_ill.py` — 삽화 명세(`sources/<책>-ill.json`)를 책 데이터의 `pics`·표지에 적용. `sources/ill/` — 삽화 지침·화풍·장면 프롬프트·장별 명세·도구.
 - `scripts/oil_paint.py`·`scripts/face_planes.py`·`scripts/simplify_faces.py` — 삽화 전체를 사실주의 유화 느낌으로 다시 칠하기, 얼굴 묘사 줄이기(흐리지 않음), 얼굴 검출·붓질 함수.
 - `scripts/people_points.py` — 삽화 속 사람을 찾아 머리카락·숨 쉴 자리를 잰다(확인용 그림 포함). 결과는 검수해 `sources/<책>-people.json`에.
+- `scripts/apk.py` — 안드로이드 시험 APK 만들기와 서명 지키기(`key`·`build`·`check`·`cert`), 설치 시험 `scripts/qa/apk_install.sh`.
 - `scripts/thumbs.py` — 목록용 작은 그림(`app/img/t/`, `sources/thumbs.json`). 그림을 바꾸면 다시 돌린다.
 - `scripts/scene_points.py`·`scripts/apply_points.py` — 그림마다 카메라 관심점 `s`와 흐린 배경 사본(`img/b/`)을 만들고 책 데이터에 넣는다.
